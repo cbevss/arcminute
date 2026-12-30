@@ -1,0 +1,110 @@
+{
+ "schema": "arcminute.game/1",
+ "id": "rust",
+ "name": "Rust",
+ "build": "Not recorded",
+ "checked": "2026-12-30",
+ "hip": {
+  "setting": "Mouse Sensitivity",
+  "min": 0.1,
+  "max": 2,
+  "step": 0.1,
+  "default": 0.3,
+  "claim": "practice",
+  "model": "linear",
+  "yaw": 0.1125,
+  "note": "Sources report that the view setting also changes turn speed. The formula assumes the default view."
+ },
+ "fov": {
+  "kind": "Vertical",
+  "min": 70,
+  "max": 90,
+  "default": 75,
+  "claim": "practice",
+  "note": "Vertical degrees per one guide (90 = 121.3 horizontal at 16:9)"
+ },
+ "sights": [
+  {
+   "id": "ads1",
+   "name": "ADS",
+   "setting": "Separate ADS sensitivity multiplier",
+   "model": "unknown",
+   "zoom": 1.35,
+   "note": "How this slider scales was not established by any source found."
+  }
+ ],
+ "options": [],
+ "skills": {
+  "flick": 1,
+  "tracking": 1,
+  "precision": 1.1
+ },
+ "testDrills": {
+  "flick": "shared.flick_field",
+  "tracking": "shared.crossing_rail",
+  "precision": "shared.fine_marks"
+ },
+ "references": [
+  {
+   "value": 0.1173,
+   "dpi": 1600,
+   "cm360": 43,
+   "url": "https://clip.dor.gg/en/blog/rust-sensitivity-range",
+   "tolerance": 0.02
+  }
+ ],
+ "evidence": [
+  {
+   "url": "https://clip.dor.gg/en/blog/rust-sensitivity-range",
+   "kind": "measurement",
+   "claim": "Reports one player's measurement: about 43 cm/360 at 1600 DPI, sens 0.1173 (0.1125 predicts 43.3). Second-hand, no link, no FOV given. Also slider 0.1-2 step 0.1, finer via console, FOV 70-90 default 75",
+   "accessed": "2026-12-30"
+  },
+  {
+   "url": "https://sensswap.com/guides/game-yaw-values/",
+   "kind": "community",
+   "claim": "0.1125, community-measured",
+   "accessed": "2026-12-30"
+  },
+  {
+   "url": "https://keymap.io/sensitivity-converter/",
+   "kind": "community",
+   "claim": "0.1125, two datasets within about 1%",
+   "accessed": "2026-12-30"
+  },
+  {
+   "url": "https://senscalc.org/games/",
+   "kind": "community",
+   "claim": "0.1125",
+   "accessed": "2026-12-30"
+  },
+  {
+   "url": "https://csdb.gg/sensitivity-converter/?dpi=400&sens=2.9",
+   "kind": "community",
+   "claim": "0.1125",
+   "accessed": "2026-12-30"
+  },
+  {
+   "url": "https://steamdb.com/en/tools/sens-converter/rust",
+   "kind": "community",
+   "claim": "Turn = sens * vertical FOV; 0.2 @ 800 = 42.3 cm, 0.21 @ 800 = 40.3 cm, implying about 0.135 deg/count (calculator output, NOT an independent measurement)",
+   "accessed": "2026-12-30"
+  },
+  {
+   "url": "https://www.mouse-sensitivity.com/forums/topic/67-rust",
+   "kind": "community",
+   "claim": "Sensitivity is derived from FOV; old-scale default 5 (search-result snippet; page refuses automated fetch)",
+   "accessed": "2026-12-30"
+  }
+ ],
+ "conflicts": [
+  "steamdb.com implies about 0.135 deg/count at FOV 90 versus 0.1125 elsewhere: a 20% disagreement.",
+  "FOV dependence: steamdb and mouse-sensitivity.com say hipfire turn depends on FOV; clip.dor.gg says it does not.",
+  "Outliers 0.0486, 0.072, 0.0066, 0.006, 0.00222.",
+  "Step: 0.1 in the slider per clip.dor.gg, 0.01 per steamdb."
+ ],
+ "missing": [
+  "A second independent measured point, ideally at two FOVs, to settle FOV dependence.",
+  "ADS setting details."
+ ]
+}

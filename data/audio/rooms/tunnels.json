@@ -1,0 +1,359 @@
+{
+ "schema": "arcminute.room/1",
+ "id": "tunnels",
+ "name": "Service tunnels",
+ "about": "Concrete tunnels with standing water, a pump room and a metal deck. Long echoes.",
+ "ambience": "underground",
+ "noise": -44,
+ "light": 0.85,
+ "outdoor": false,
+ "rooms": [
+  {
+   "id": "main",
+   "name": "Main tunnel",
+   "box": [
+    -2.2,
+    0.0,
+    -18,
+    2.2,
+    3.0,
+    18
+   ],
+   "wall": "concrete",
+   "floor": "concrete",
+   "ceil": "concrete",
+   "open": [],
+   "patches": [
+    {
+     "box": [
+      -2.2,
+      4,
+      2.2,
+      11
+     ],
+     "mat": "water"
+    }
+   ]
+  },
+  {
+   "id": "pump",
+   "name": "Pump room",
+   "box": [
+    -12,
+    0.0,
+    -8,
+    -2.2,
+    3.6,
+    2
+   ],
+   "wall": "concrete",
+   "floor": "metal",
+   "ceil": "concrete",
+   "open": [],
+   "patches": []
+  },
+  {
+   "id": "store",
+   "name": "Dry store",
+   "box": [
+    -12,
+    0.0,
+    4,
+    -2.2,
+    3.0,
+    12
+   ],
+   "wall": "concrete",
+   "floor": "debris",
+   "ceil": "concrete",
+   "open": [],
+   "patches": []
+  },
+  {
+   "id": "sump",
+   "name": "Flooded chamber",
+   "box": [
+    2.2,
+    0.0,
+    -4,
+    11,
+    3.6,
+    6
+   ],
+   "wall": "concrete",
+   "floor": "water",
+   "ceil": "concrete",
+   "open": [],
+   "patches": []
+  },
+  {
+   "id": "side",
+   "name": "Side tunnel",
+   "box": [
+    2.2,
+    0.0,
+    8.5,
+    11,
+    2.6,
+    12
+   ],
+   "wall": "concrete",
+   "floor": "gravel",
+   "ceil": "concrete",
+   "open": [],
+   "patches": []
+  },
+  {
+   "id": "control",
+   "name": "Control room",
+   "box": [
+    2.2,
+    0.0,
+    -14,
+    9,
+    2.8,
+    -7
+   ],
+   "wall": "concrete",
+   "floor": "rubber",
+   "ceil": "concrete",
+   "open": [],
+   "patches": []
+  },
+  {
+   "id": "deck",
+   "name": "Lower deck",
+   "box": [
+    -12,
+    -3.2,
+    -8,
+    -2.2,
+    -0.2,
+    2
+   ],
+   "wall": "concrete",
+   "floor": "metalstair",
+   "ceil": "concrete",
+   "open": [],
+   "patches": []
+  }
+ ],
+ "doors": [
+  {
+   "id": "pump_door",
+   "name": "Pump room door",
+   "kind": "door",
+   "at": [
+    -2.2,
+    0.0,
+    -3
+   ],
+   "n": "x",
+   "w": 1.2,
+   "h": 2.1,
+   "a": "main",
+   "b": "pump",
+   "open": 1.0,
+   "leaf": "metal",
+   "walk": true
+  },
+  {
+   "id": "store_door",
+   "name": "Store doorway",
+   "kind": "opening",
+   "at": [
+    -2.2,
+    0.0,
+    8
+   ],
+   "n": "x",
+   "w": 1.4,
+   "h": 2.1,
+   "a": "main",
+   "b": "store",
+   "open": 1.0,
+   "leaf": "wood",
+   "walk": true
+  },
+  {
+   "id": "sump_door",
+   "name": "Chamber opening",
+   "kind": "opening",
+   "at": [
+    2.2,
+    0.0,
+    1
+   ],
+   "n": "x",
+   "w": 2,
+   "h": 2.4,
+   "a": "main",
+   "b": "sump",
+   "open": 1.0,
+   "leaf": "wood",
+   "walk": true
+  },
+  {
+   "id": "side_door",
+   "name": "Side tunnel mouth",
+   "kind": "opening",
+   "at": [
+    2.2,
+    0.0,
+    10.2
+   ],
+   "n": "x",
+   "w": 2.4,
+   "h": 2.4,
+   "a": "main",
+   "b": "side",
+   "open": 1.0,
+   "leaf": "wood",
+   "walk": true
+  },
+  {
+   "id": "control_door",
+   "name": "Control room door",
+   "kind": "door",
+   "at": [
+    2.2,
+    0.0,
+    -10.5
+   ],
+   "n": "x",
+   "w": 1.0,
+   "h": 2.1,
+   "a": "main",
+   "b": "control",
+   "open": 1.0,
+   "leaf": "metal",
+   "walk": true
+  }
+ ],
+ "stairs": [
+  {
+   "id": "ladder",
+   "a": "deck",
+   "b": "pump",
+   "at": [
+    -10.8,
+    -3.2,
+    1.2
+   ],
+   "yaw": 180,
+   "run": 4.6,
+   "w": 1.2,
+   "mat": "metalstair"
+  }
+ ],
+ "props": [
+  {
+   "p": "box",
+   "at": [
+    -6.5,
+    0.0,
+    -5.4
+   ],
+   "s": [
+    2,
+    1.8,
+    1.4
+   ],
+   "mat": "metal"
+  },
+  {
+   "p": "box",
+   "at": [
+    -5,
+    0.0,
+    -0.4
+   ],
+   "s": [
+    1.2,
+    1.4,
+    1.2
+   ],
+   "mat": "metal"
+  },
+  {
+   "p": "box",
+   "at": [
+    6.6,
+    0.0,
+    -8
+   ],
+   "s": [
+    2.6,
+    0.9,
+    0.7
+   ],
+   "mat": "metal"
+  },
+  {
+   "p": "box",
+   "at": [
+    -9,
+    0.0,
+    10.6
+   ],
+   "s": [
+    3,
+    1.2,
+    1
+   ],
+   "mat": "debris"
+  },
+  {
+   "p": "box",
+   "at": [
+    -6,
+    -3.2,
+    -5
+   ],
+   "s": [
+    1.4,
+    1.6,
+    1.4
+   ],
+   "mat": "metal"
+  }
+ ],
+ "stands": [
+  {
+   "id": "main",
+   "at": [
+    0,
+    0.0,
+    -0.6
+   ],
+   "yaw": 0
+  },
+  {
+   "id": "north",
+   "at": [
+    0,
+    0.0,
+    13.6
+   ],
+   "yaw": 180
+  },
+  {
+   "id": "pump",
+   "at": [
+    -4,
+    0.0,
+    -3
+   ],
+   "yaw": -90
+  },
+  {
+   "id": "control",
+   "at": [
+    3.6,
+    0.0,
+    -10.5
+   ],
+   "yaw": -90
+  }
+ ]
+}

@@ -1,0 +1,7 @@
+ok   warzone.canopy_drop                    perfect  993  spam   33  idle    0    62s est   65s
+ok   warzone.far_lateral                    perfect 1000  spam   30  idle    0    65s est   68s
+ok   warzone.finish_it                      perfect  919  spam  123  idle    0    30s est   64s
+ok   warzone.low_cover_run                  perfect  855  spam   91  idle    0    30s est   52s
+ok   warzone.roof_to_street                 perfect  953  spam   89  idle    0    31s est   69s
+ok   warzone.slide_sight                    perfect  990  spam  117  idle    0    30s est   63s
+6 drills, 54 runs, 0 problems

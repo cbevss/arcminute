@@ -1,0 +1,91 @@
+{
+ "schema": "arcminute.game/1",
+ "id": "pubg",
+ "name": "PUBG Battlegrounds",
+ "build": "Not recorded",
+ "checked": "2026-12-30",
+ "hip": {
+  "setting": "General Sensitivity",
+  "min": 1,
+  "max": 100,
+  "step": 1,
+  "default": 40,
+  "claim": "practice",
+  "model": "exp",
+  "yaw": 0.04444,
+  "mid": 50,
+  "range": 50,
+  "note": "Sources report that the view setting also changes turn speed. The formula assumes the default view."
+ },
+ "fov": {
+  "kind": "Hor169",
+  "min": 80,
+  "max": 103,
+  "default": 90,
+  "claim": "practice",
+  "note": "Degrees; TPP fixed 80, FPP camera FOV adjustable"
+ },
+ "sights": [
+  {
+   "id": "ads1",
+   "name": "ADS / Targeting / per-scope",
+   "setting": "Targeting, Aiming (ADS) and per-scope sliders",
+   "model": "unknown",
+   "zoom": 1.35,
+   "note": "How this slider scales was not established by any source found."
+  }
+ ],
+ "options": [],
+ "skills": {
+  "flick": 1,
+  "tracking": 1,
+  "precision": 1.1
+ },
+ "testDrills": {
+  "flick": "shared.flick_field",
+  "tracking": "shared.crossing_rail",
+  "precision": "shared.fine_marks"
+ },
+ "references": [],
+ "evidence": [
+  {
+   "url": "https://miniwebtool.com/game-sensitivity-converter/",
+   "kind": "community",
+   "claim": "0.004444*10^(s/50)",
+   "accessed": "2026-12-30"
+  },
+  {
+   "url": "https://sensswap.com/guides/game-yaw-values/",
+   "kind": "community",
+   "claim": "Same exponential, community-measured",
+   "accessed": "2026-12-30"
+  },
+  {
+   "url": "https://senscalc.org/games/",
+   "kind": "community",
+   "claim": "Exponential and depends on FPP FOV",
+   "accessed": "2026-12-30"
+  },
+  {
+   "url": "https://steamdb.com/en/tools/sens-converter/pubg",
+   "kind": "community",
+   "claim": "CS2 equivalents 30=0.804, 35=1.012, 40=1.275, 45=1.605, 50=2.02; 40 @ 800 = 40.8 cm; FPP FOV above 80 turns faster (calculator output, NOT an independent measurement)",
+   "accessed": "2026-12-30"
+  },
+  {
+   "url": "https://www.mouse-sensitivity.com/forums/topic/607-pubg-battlegrounds-playerunknowns-battlegrounds",
+   "kind": "community",
+   "claim": "0-100 default 50; FPP FOV 80-103 default 90 (search-result snippet; page refuses automated fetch)",
+   "accessed": "2026-12-30"
+  }
+ ],
+ "conflicts": [
+  "Linear values 0.002222, 0.0066, 0.00545 published elsewhere are incompatible with the exponential slider.",
+  "Slider minimum: 1 (steamdb) vs 0 (mouse-sensitivity.com snippet)."
+ ],
+ "missing": [
+  "No physically measured (sens, DPI, cm/360) pair found from a source independent of the formula; published cm/360 figures seen are calculator outputs and are listed under evidence only.",
+  "Exact FPP FOV scaling rule.",
+  "Targeting/scope slider defaults and formulas."
+ ]
+}

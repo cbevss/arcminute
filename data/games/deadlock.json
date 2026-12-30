@@ -1,0 +1,95 @@
+{
+ "schema": "arcminute.game/1",
+ "id": "deadlock",
+ "name": "Deadlock",
+ "build": "Not recorded",
+ "checked": "2026-12-30",
+ "hip": {
+  "setting": "Mouse Sensitivity",
+  "min": 0.05,
+  "max": 8,
+  "step": 0.01,
+  "default": 0.8,
+  "claim": "practice",
+  "model": "linear",
+  "yaw": 0.044
+ },
+ "fov": {
+  "kind": "Hor169",
+  "min": 75,
+  "max": 90,
+  "default": 90,
+  "claim": "practice",
+  "note": "Horizontal degrees (camera FOV)"
+ },
+ "sights": [
+  {
+   "id": "ads1",
+   "name": "Zoom",
+   "setting": "Zoom Sensitivity Ratio (config citadel_hero_settings.lst for",
+   "model": "unknown",
+   "zoom": 1.35,
+   "note": "How this slider scales was not established by any source found."
+  }
+ ],
+ "options": [],
+ "skills": {
+  "flick": 0.9,
+  "tracking": 1.3,
+  "switching": 0.9
+ },
+ "testDrills": {
+  "flick": "shared.flick_field",
+  "tracking": "shared.crossing_rail",
+  "switching": "shared.pair_switch"
+ },
+ "references": [],
+ "evidence": [
+  {
+   "url": "https://steamdb.com/en/tools/sens-converter/deadlock",
+   "kind": "community",
+   "claim": "0.044; step 0.01; 0.65 @ 800 = 40 cm (calculator output, NOT an independent measurement)",
+   "accessed": "2026-12-30"
+  },
+  {
+   "url": "https://sensswap.com/guides/game-yaw-values/",
+   "kind": "community",
+   "claim": "0.044, community-measured",
+   "accessed": "2026-12-30"
+  },
+  {
+   "url": "https://miniwebtool.com/game-sensitivity-converter/",
+   "kind": "community",
+   "claim": "0.044",
+   "accessed": "2026-12-30"
+  },
+  {
+   "url": "https://keymap.io/sensitivity-converter/",
+   "kind": "community",
+   "claim": "0.044",
+   "accessed": "2026-12-30"
+  },
+  {
+   "url": "https://prosettings.net/guides/deadlock-options/",
+   "kind": "community",
+   "claim": "Zoom Sensitivity Ratio 1 recommended",
+   "accessed": "2026-12-30"
+  },
+  {
+   "url": "https://www.mouse-sensitivity.com/forums/topic/9424-deadlock",
+   "kind": "community",
+   "claim": "Sens 0.05-8 default 1.25; scale changed by a patch; camera FOV 75-90 (search-result snippet; page refuses automated fetch)",
+   "accessed": "2026-12-30"
+  }
+ ],
+ "conflicts": [
+  "0.022 on csdb.gg and one other site; probably assumes stock Source m_yaw.",
+  "Default was 0.59 in an older build."
+ ],
+ "missing": [
+  "No physically measured (sens, DPI, cm/360) pair found from a source independent of the formula; published cm/360 figures seen are calculator outputs and are listed under evidence only.",
+  "In-development game: constant already changed once.",
+  "Exact in-game menu label and path of the mouse sensitivity setting not confirmed; settingName is descriptive.",
+  "Zoom FOVs."
+ ]
+}

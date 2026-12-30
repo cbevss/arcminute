@@ -1,0 +1,108 @@
+{
+ "schema": "arcminute.audio-game/1",
+ "game": "pubg",
+ "about": "Long quiet stretches, then steps on the stairs.",
+ "presets": [
+  {
+   "id": "crack",
+   "name": "Where Was That Shot",
+   "about": "Direction of single shots far away.",
+   "drill": "blindturn",
+   "env": "ring",
+   "level": "intermediate",
+   "focus": [
+    "direction"
+   ],
+   "tune": {
+    "set": {
+     "near": 25,
+     "far": 90,
+     "repeats": 1,
+     "elev": 0,
+     "window": 5
+    },
+    "sounds": [
+     "fight.close",
+     "fight.far",
+     "fight.quiet"
+    ]
+   }
+  },
+  {
+   "id": "range",
+   "name": "Range the Shot",
+   "about": "Metres, from one shot.",
+   "drill": "nearfar",
+   "env": "ring",
+   "level": "advanced",
+   "focus": [
+    "distance"
+   ],
+   "tune": {
+    "set": {
+     "near": 20,
+     "far": 100,
+     "repeats": 1,
+     "exact": 1
+    },
+    "sounds": [
+     "fight.close",
+     "fight.far"
+    ]
+   }
+  },
+  {
+   "id": "stairs",
+   "name": "On the Stairs",
+   "about": "Bare wooden stairs in a small house.",
+   "drill": "whichfloor",
+   "env": "townhouse",
+   "level": "intermediate",
+   "focus": [
+    "vertical"
+   ],
+   "tune": {
+    "set": {
+     "length": 3,
+     "window": 5,
+     "exact": 1
+    },
+    "moves": [
+     "walk",
+     "run",
+     "crouch"
+    ]
+   },
+   "room": {
+    "floor": "wood"
+   }
+  },
+  {
+   "id": "grass",
+   "name": "Crawling Closer",
+   "about": "Quiet steps in grass, close to you.",
+   "drill": "follow",
+   "env": "woods",
+   "level": "intermediate",
+   "focus": [
+    "tracking"
+   ],
+   "tune": {
+    "set": {
+     "near": 3,
+     "far": 10,
+     "speed": 0.7,
+     "silence": 0.2,
+     "tol": 20
+    },
+    "moves": [
+     "crouch",
+     "slow"
+    ]
+   },
+   "room": {
+    "floor": "grass"
+   }
+  }
+ ]
+}

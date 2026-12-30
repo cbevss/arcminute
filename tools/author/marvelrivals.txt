@@ -1,0 +1,18 @@
+ok   marvelrivals.above_and_below           perfect  945  spam   17  idle    0    21s est   56s
+FAIL marvelrivals.camera_blind_side         perfect  789  spam  125  idle    0    29s est   53s
+       Advanced/7919: opportunity 2 (wave 0): target never clearly visible
+       Advanced/7919: opportunity 12 (wave 0): not completed by the precise bot, 2/3 hits, 2 shots, 0 blocked
+       Advanced/15838: opportunity 5 (wave 0): not completed by the precise bot, 2/3 hits, 2 shots, 0 blocked
+       Advanced/15838: opportunity 13 (wave 0): target never clearly visible
+       Beginner/7919: opportunity 2 (wave 0): target never clearly visible (x3)
+       Beginner/23757: opportunity 3 (wave 0): target never clearly visible (x3)
+       Beginner/15838: opportunity 5 (wave 0): target never clearly visible (x2)
+       Standard/7919: opportunity 2 (wave 0): target never clearly visible (x2)
+       Standard/23757: opportunity 3 (wave 0): target never clearly visible (x2)
+       Standard/23757: opportunity 7 (wave 0): not completed by the precise bot, 2/3 hits, 2 shots, 0 blocked
+       Standard/15838: opportunity 13 (wave 0): target never clearly visible
+ok   marvelrivals.close_circle              perfect 1000  spam   31  idle   12    65s est   67s
+ok   marvelrivals.curving_flight            perfect  939  spam  470  idle    0    35s est   74s
+ok   marvelrivals.guard_duty                perfect  941  spam   39  idle    0    24s est   53s
+ok   marvelrivals.in_and_out                perfect  985  spam   29  idle   73    67s est   71s
+6 drills, 54 runs, 8 problems

@@ -1,0 +1,13 @@
+.toolchain/
+bin/
+obj/
+.godot/
+dist/
+TestResults/
+*.user
+out/
+
+# Private working notes, kept on this computer only.
+/HANDOFF.md
+/docs/AUDIO_SPEC.md
+/playdata/

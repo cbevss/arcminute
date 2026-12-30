@@ -1,0 +1,784 @@
+{
+ "schema": "arcminute.room/1",
+ "id": "office",
+ "name": "Office floors",
+ "about": "Two carpeted floors with glass meeting rooms and hollow raised flooring in the corridors.",
+ "ambience": "vent",
+ "noise": -45,
+ "light": 1.0,
+ "outdoor": false,
+ "rooms": [
+  {
+   "id": "cor0",
+   "name": "Ground corridor",
+   "box": [
+    -14,
+    0,
+    -1.3,
+    14,
+    3,
+    1.3
+   ],
+   "wall": "plaster",
+   "floor": "hollow",
+   "ceil": "plaster",
+   "open": [],
+   "patches": []
+  },
+  {
+   "id": "open0",
+   "name": "Ground open plan",
+   "box": [
+    -14,
+    0,
+    1.3,
+    -2,
+    3,
+    10
+   ],
+   "wall": "plaster",
+   "floor": "carpet",
+   "ceil": "plaster",
+   "open": [],
+   "patches": []
+  },
+  {
+   "id": "meet0",
+   "name": "Ground meeting room",
+   "box": [
+    -2,
+    0,
+    1.3,
+    5,
+    3,
+    7
+   ],
+   "wall": "glass",
+   "floor": "carpet",
+   "ceil": "plaster",
+   "open": [],
+   "patches": []
+  },
+  {
+   "id": "kit0",
+   "name": "Ground kitchen",
+   "box": [
+    5,
+    0,
+    1.3,
+    14,
+    3,
+    7
+   ],
+   "wall": "plaster",
+   "floor": "tile",
+   "ceil": "plaster",
+   "open": [],
+   "patches": []
+  },
+  {
+   "id": "cells0",
+   "name": "Ground small offices",
+   "box": [
+    -14,
+    0,
+    -8,
+    -4,
+    3,
+    -1.3
+   ],
+   "wall": "plaster",
+   "floor": "carpet",
+   "ceil": "plaster",
+   "open": [],
+   "patches": []
+  },
+  {
+   "id": "core0",
+   "name": "Ground stairwell",
+   "box": [
+    -4,
+    0,
+    -8,
+    4,
+    3,
+    -1.3
+   ],
+   "wall": "concrete",
+   "floor": "concrete",
+   "ceil": "concrete",
+   "open": [],
+   "patches": []
+  },
+  {
+   "id": "server0",
+   "name": "Ground server room",
+   "box": [
+    4,
+    0,
+    -8,
+    14,
+    3,
+    -1.3
+   ],
+   "wall": "plaster",
+   "floor": "metal",
+   "ceil": "plaster",
+   "open": [],
+   "patches": []
+  },
+  {
+   "id": "cor3.2",
+   "name": "First corridor",
+   "box": [
+    -14,
+    3.2,
+    -1.3,
+    14,
+    6.2,
+    1.3
+   ],
+   "wall": "plaster",
+   "floor": "hollow",
+   "ceil": "plaster",
+   "open": [],
+   "patches": []
+  },
+  {
+   "id": "open3.2",
+   "name": "First open plan",
+   "box": [
+    -14,
+    3.2,
+    1.3,
+    -2,
+    6.2,
+    10
+   ],
+   "wall": "plaster",
+   "floor": "carpet",
+   "ceil": "plaster",
+   "open": [],
+   "patches": []
+  },
+  {
+   "id": "meet3.2",
+   "name": "First meeting room",
+   "box": [
+    -2,
+    3.2,
+    1.3,
+    5,
+    6.2,
+    7
+   ],
+   "wall": "glass",
+   "floor": "carpet",
+   "ceil": "plaster",
+   "open": [],
+   "patches": []
+  },
+  {
+   "id": "kit3.2",
+   "name": "First kitchen",
+   "box": [
+    5,
+    3.2,
+    1.3,
+    14,
+    6.2,
+    7
+   ],
+   "wall": "plaster",
+   "floor": "tile",
+   "ceil": "plaster",
+   "open": [],
+   "patches": []
+  },
+  {
+   "id": "cells3.2",
+   "name": "First small offices",
+   "box": [
+    -14,
+    3.2,
+    -8,
+    -4,
+    6.2,
+    -1.3
+   ],
+   "wall": "plaster",
+   "floor": "carpet",
+   "ceil": "plaster",
+   "open": [],
+   "patches": []
+  },
+  {
+   "id": "core3.2",
+   "name": "First stairwell",
+   "box": [
+    -4,
+    3.2,
+    -8,
+    4,
+    6.2,
+    -1.3
+   ],
+   "wall": "concrete",
+   "floor": "concrete",
+   "ceil": "concrete",
+   "open": [],
+   "patches": []
+  },
+  {
+   "id": "server3.2",
+   "name": "First server room",
+   "box": [
+    4,
+    3.2,
+    -8,
+    14,
+    6.2,
+    -1.3
+   ],
+   "wall": "plaster",
+   "floor": "metal",
+   "ceil": "plaster",
+   "open": [],
+   "patches": []
+  }
+ ],
+ "doors": [
+  {
+   "id": "open0",
+   "name": "Open plan door",
+   "kind": "door",
+   "at": [
+    -9,
+    0,
+    1.3
+   ],
+   "n": "z",
+   "w": 1.4,
+   "h": 2.1,
+   "a": "cor0",
+   "b": "open0",
+   "open": 1.0,
+   "leaf": "glass",
+   "walk": true
+  },
+  {
+   "id": "meet0",
+   "name": "Meeting room door",
+   "kind": "door",
+   "at": [
+    1.5,
+    0,
+    1.3
+   ],
+   "n": "z",
+   "w": 1.0,
+   "h": 2.1,
+   "a": "cor0",
+   "b": "meet0",
+   "open": 1.0,
+   "leaf": "glass",
+   "walk": true
+  },
+  {
+   "id": "kit0",
+   "name": "Kitchen door",
+   "kind": "door",
+   "at": [
+    9,
+    0,
+    1.3
+   ],
+   "n": "z",
+   "w": 1.0,
+   "h": 2.1,
+   "a": "cor0",
+   "b": "kit0",
+   "open": 1.0,
+   "leaf": "wood",
+   "walk": true
+  },
+  {
+   "id": "cells0",
+   "name": "Small office door",
+   "kind": "door",
+   "at": [
+    -9.5,
+    0,
+    -1.3
+   ],
+   "n": "z",
+   "w": 1.0,
+   "h": 2.1,
+   "a": "cor0",
+   "b": "cells0",
+   "open": 1.0,
+   "leaf": "wood",
+   "walk": true
+  },
+  {
+   "id": "core0",
+   "name": "Stairwell door",
+   "kind": "door",
+   "at": [
+    0,
+    0,
+    -1.3
+   ],
+   "n": "z",
+   "w": 1.2,
+   "h": 2.1,
+   "a": "cor0",
+   "b": "core0",
+   "open": 1.0,
+   "leaf": "wood",
+   "walk": true
+  },
+  {
+   "id": "server0",
+   "name": "Server room door",
+   "kind": "door",
+   "at": [
+    9,
+    0,
+    -1.3
+   ],
+   "n": "z",
+   "w": 1.0,
+   "h": 2.1,
+   "a": "cor0",
+   "b": "server0",
+   "open": 1.0,
+   "leaf": "metal",
+   "walk": true
+  },
+  {
+   "id": "om0",
+   "name": "Glass door",
+   "kind": "door",
+   "at": [
+    -2,
+    0,
+    4
+   ],
+   "n": "x",
+   "w": 1.0,
+   "h": 2.1,
+   "a": "open0",
+   "b": "meet0",
+   "open": 1.0,
+   "leaf": "glass",
+   "walk": true
+  },
+  {
+   "id": "open3_2",
+   "name": "Open plan door",
+   "kind": "door",
+   "at": [
+    -9,
+    3.2,
+    1.3
+   ],
+   "n": "z",
+   "w": 1.4,
+   "h": 2.1,
+   "a": "cor3.2",
+   "b": "open3.2",
+   "open": 1.0,
+   "leaf": "glass",
+   "walk": true
+  },
+  {
+   "id": "meet3_2",
+   "name": "Meeting room door",
+   "kind": "door",
+   "at": [
+    1.5,
+    3.2,
+    1.3
+   ],
+   "n": "z",
+   "w": 1.0,
+   "h": 2.1,
+   "a": "cor3.2",
+   "b": "meet3.2",
+   "open": 1.0,
+   "leaf": "glass",
+   "walk": true
+  },
+  {
+   "id": "kit3_2",
+   "name": "Kitchen door",
+   "kind": "door",
+   "at": [
+    9,
+    3.2,
+    1.3
+   ],
+   "n": "z",
+   "w": 1.0,
+   "h": 2.1,
+   "a": "cor3.2",
+   "b": "kit3.2",
+   "open": 1.0,
+   "leaf": "wood",
+   "walk": true
+  },
+  {
+   "id": "cells3_2",
+   "name": "Small office door",
+   "kind": "door",
+   "at": [
+    -9.5,
+    3.2,
+    -1.3
+   ],
+   "n": "z",
+   "w": 1.0,
+   "h": 2.1,
+   "a": "cor3.2",
+   "b": "cells3.2",
+   "open": 1.0,
+   "leaf": "wood",
+   "walk": true
+  },
+  {
+   "id": "core3_2",
+   "name": "Stairwell door",
+   "kind": "door",
+   "at": [
+    0,
+    3.2,
+    -1.3
+   ],
+   "n": "z",
+   "w": 1.2,
+   "h": 2.1,
+   "a": "cor3.2",
+   "b": "core3.2",
+   "open": 1.0,
+   "leaf": "wood",
+   "walk": true
+  },
+  {
+   "id": "server3_2",
+   "name": "Server room door",
+   "kind": "door",
+   "at": [
+    9,
+    3.2,
+    -1.3
+   ],
+   "n": "z",
+   "w": 1.0,
+   "h": 2.1,
+   "a": "cor3.2",
+   "b": "server3.2",
+   "open": 1.0,
+   "leaf": "metal",
+   "walk": true
+  },
+  {
+   "id": "om3_2",
+   "name": "Glass door",
+   "kind": "door",
+   "at": [
+    -2,
+    3.2,
+    4
+   ],
+   "n": "x",
+   "w": 1.0,
+   "h": 2.1,
+   "a": "open3.2",
+   "b": "meet3.2",
+   "open": 1.0,
+   "leaf": "glass",
+   "walk": true
+  }
+ ],
+ "stairs": [
+  {
+   "id": "core",
+   "a": "core0",
+   "b": "core3.2",
+   "at": [
+    -2.6,
+    0,
+    -7.2
+   ],
+   "yaw": 0,
+   "run": 4.8,
+   "w": 1.3,
+   "mat": "concrete"
+  }
+ ],
+ "props": [
+  {
+   "p": "table",
+   "at": [
+    -12,
+    0,
+    7
+   ],
+   "s": [
+    1.6,
+    0.75,
+    2.4
+   ],
+   "mat": "wood"
+  },
+  {
+   "p": "table",
+   "at": [
+    -8.4,
+    0,
+    7
+   ],
+   "s": [
+    1.6,
+    0.75,
+    2.4
+   ],
+   "mat": "wood"
+  },
+  {
+   "p": "table",
+   "at": [
+    -5,
+    0,
+    7
+   ],
+   "s": [
+    1.6,
+    0.75,
+    2.4
+   ],
+   "mat": "wood"
+  },
+  {
+   "p": "table",
+   "at": [
+    1.5,
+    0,
+    4.4
+   ],
+   "s": [
+    3,
+    0.75,
+    1.2
+   ],
+   "mat": "wood"
+  },
+  {
+   "p": "box",
+   "at": [
+    12.6,
+    0,
+    6.4
+   ],
+   "s": [
+    2.4,
+    0.9,
+    0.6
+   ],
+   "mat": "plastic"
+  },
+  {
+   "p": "table",
+   "at": [
+    -11,
+    0,
+    -6
+   ],
+   "s": [
+    1.6,
+    0.75,
+    0.8
+   ],
+   "mat": "wood"
+  },
+  {
+   "p": "box",
+   "at": [
+    9,
+    0,
+    -6.4
+   ],
+   "s": [
+    6,
+    2,
+    0.8
+   ],
+   "mat": "metal"
+  },
+  {
+   "p": "box",
+   "at": [
+    9,
+    0,
+    -4.2
+   ],
+   "s": [
+    6,
+    2,
+    0.8
+   ],
+   "mat": "metal"
+  },
+  {
+   "p": "table",
+   "at": [
+    -12,
+    3.2,
+    7
+   ],
+   "s": [
+    1.6,
+    0.75,
+    2.4
+   ],
+   "mat": "wood"
+  },
+  {
+   "p": "table",
+   "at": [
+    -8.4,
+    3.2,
+    7
+   ],
+   "s": [
+    1.6,
+    0.75,
+    2.4
+   ],
+   "mat": "wood"
+  },
+  {
+   "p": "table",
+   "at": [
+    -5,
+    3.2,
+    7
+   ],
+   "s": [
+    1.6,
+    0.75,
+    2.4
+   ],
+   "mat": "wood"
+  },
+  {
+   "p": "table",
+   "at": [
+    1.5,
+    3.2,
+    4.4
+   ],
+   "s": [
+    3,
+    0.75,
+    1.2
+   ],
+   "mat": "wood"
+  },
+  {
+   "p": "box",
+   "at": [
+    12.6,
+    3.2,
+    6.4
+   ],
+   "s": [
+    2.4,
+    0.9,
+    0.6
+   ],
+   "mat": "plastic"
+  },
+  {
+   "p": "table",
+   "at": [
+    -11,
+    3.2,
+    -6
+   ],
+   "s": [
+    1.6,
+    0.75,
+    0.8
+   ],
+   "mat": "wood"
+  },
+  {
+   "p": "box",
+   "at": [
+    9,
+    3.2,
+    -6.4
+   ],
+   "s": [
+    6,
+    2,
+    0.8
+   ],
+   "mat": "metal"
+  },
+  {
+   "p": "box",
+   "at": [
+    9,
+    3.2,
+    -4.2
+   ],
+   "s": [
+    6,
+    2,
+    0.8
+   ],
+   "mat": "metal"
+  }
+ ],
+ "stands": [
+  {
+   "id": "corridor",
+   "at": [
+    0,
+    0.0,
+    0
+   ],
+   "yaw": 0
+  },
+  {
+   "id": "open",
+   "at": [
+    -8,
+    0.0,
+    3.6
+   ],
+   "yaw": 0
+  },
+  {
+   "id": "corridor_up",
+   "at": [
+    -4,
+    3.2,
+    0
+   ],
+   "yaw": 90
+  },
+  {
+   "id": "meeting",
+   "at": [
+    3.6,
+    0.0,
+    2.4
+   ],
+   "yaw": -60
+  }
+ ]
+}

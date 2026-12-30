@@ -1,0 +1,119 @@
+{
+ "schema": "arcminute.game/1",
+ "id": "mw3_2023",
+ "name": "Call of Duty Modern Warfare III (2023)",
+ "build": "Not recorded",
+ "checked": "2026-12-30",
+ "hip": {
+  "setting": "Mouse Sensitivity",
+  "min": 0.01,
+  "max": 99,
+  "step": 0.01,
+  "default": 6,
+  "claim": "practice",
+  "model": "linear",
+  "yaw": 0.0066
+ },
+ "fov": {
+  "kind": "Hor169",
+  "min": 60,
+  "max": 120,
+  "default": 80,
+  "claim": "practice",
+  "note": "UI degrees, horizontal at 16:9 per community; exact convention not confirmed"
+ },
+ "sights": [
+  {
+   "id": "rel1.35",
+   "name": "Relative ADS, 1.35x",
+   "setting": "ADS Sensitivity Multiplier",
+   "model": "distance",
+   "coef": 1.33,
+   "zoom": 1.35,
+   "note": "Assumes ADS Sensitivity Type is Relative with a coefficient of 1.33. The true zoom of each optic was not found."
+  },
+  {
+   "id": "rel2.5",
+   "name": "Relative ADS, 2.5x",
+   "setting": "ADS Sensitivity Multiplier",
+   "model": "distance",
+   "coef": 1.33,
+   "zoom": 2.5,
+   "note": "Assumes ADS Sensitivity Type is Relative with a coefficient of 1.33. The true zoom of each optic was not found."
+  },
+  {
+   "id": "rel4",
+   "name": "Relative ADS, 4x",
+   "setting": "ADS Sensitivity Multiplier",
+   "model": "distance",
+   "coef": 1.33,
+   "zoom": 4,
+   "note": "Assumes ADS Sensitivity Type is Relative with a coefficient of 1.33. The true zoom of each optic was not found."
+  }
+ ],
+ "options": [],
+ "skills": {
+  "flick": 0.9,
+  "tracking": 1.3,
+  "switching": 0.9
+ },
+ "testDrills": {
+  "flick": "shared.flick_field",
+  "tracking": "shared.crossing_rail",
+  "switching": "shared.pair_switch"
+ },
+ "references": [],
+ "evidence": [
+  {
+   "url": "https://steamdb.com/en/tools/sens-converter/call-of-duty",
+   "kind": "community",
+   "claim": "0.0066 shared by BO7, BO6, Warzone and MWIII; step 0.01; 4.5 @ 800 = 38.5 cm, 4.24 @ 800 = 40.8 cm (calculator output, NOT an independent measurement)",
+   "accessed": "2026-12-30"
+  },
+  {
+   "url": "https://sensswap.com/guides/game-yaw-values/",
+   "kind": "community",
+   "claim": "0.0066 listed per title",
+   "accessed": "2026-12-30"
+  },
+  {
+   "url": "https://miniwebtool.com/game-sensitivity-converter/",
+   "kind": "community",
+   "claim": "0.0066",
+   "accessed": "2026-12-30"
+  },
+  {
+   "url": "https://keymap.io/sensitivity-converter/",
+   "kind": "community",
+   "claim": "0.0066; MW3/Warzone/BO6 marked as 360-checked, BO7 as community",
+   "accessed": "2026-12-30"
+  },
+  {
+   "url": "https://www.recharge.com/blog/en-gb/mouse-sensitivity-converter-calculator-for-23-fps-games",
+   "kind": "community",
+   "claim": "0.0066; Monitor Distance Coefficient default 1.33",
+   "accessed": "2026-12-30"
+  },
+  {
+   "url": "https://mouse-sensitivity.com/forums/topic/8613-monitor-distance-coefficient",
+   "kind": "community",
+   "claim": "1.33 = legacy 4:3 default, 1.78 = 16:9 equivalent (search-result snippet; page refuses automated fetch)",
+   "accessed": "2026-12-30"
+  },
+  {
+   "url": "https://www.mouse-sensitivity.com/n/call-of-duty-modern-warfare-iii-2023-modern-warfare-ii-2022-warzone-2-0/",
+   "kind": "community",
+   "claim": "Sens 0.01-99 default 8; FOV 60-120 default 80 (search-result snippet; page refuses automated fetch)",
+   "accessed": "2026-12-30"
+  }
+ ],
+ "conflicts": [
+  "Legacy ADS base FOV is disputed (see ads)."
+ ],
+ "missing": [
+  "No physically measured (sens, DPI, cm/360) pair found from a source independent of the formula; published cm/360 figures seen are calculator outputs and are listed under evidence only.",
+  "Optic zoom FOVs.",
+  "No Activision document for the constant was found.",
+  "Vertical multiplier setting not researched to a source."
+ ]
+}

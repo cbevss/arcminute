@@ -1,0 +1,97 @@
+{
+ "schema": "arcminute.audio-game/1",
+ "game": "deltaforce",
+ "about": "Wide fields that end in tight buildings.",
+ "presets": [
+  {
+   "id": "field",
+   "name": "Shots From the Field",
+   "about": "Fire at 20 to 100 metres.",
+   "drill": "nearfar",
+   "env": "ring",
+   "level": "intermediate",
+   "focus": [
+    "distance"
+   ],
+   "tune": {
+    "set": {
+     "near": 20,
+     "far": 100,
+     "exact": 0
+    },
+    "sounds": [
+     "fight.auto",
+     "fight.close",
+     "fight.burst"
+    ]
+   }
+  },
+  {
+   "id": "indoor",
+   "name": "Inside the Bunker",
+   "about": "Steps along hard corridors.",
+   "drill": "partition",
+   "env": "tunnels",
+   "level": "intermediate",
+   "focus": [
+    "environment"
+   ],
+   "tune": {
+    "set": {
+     "near": 4,
+     "far": 16,
+     "length": 3.4
+    },
+    "moves": [
+     "run",
+     "walk",
+     "crouch"
+    ]
+   }
+  },
+  {
+   "id": "way",
+   "name": "Wall or Corridor",
+   "about": "Say how the sound reached you.",
+   "drill": "blocked",
+   "env": "tunnels",
+   "level": "intermediate",
+   "focus": [
+    "environment"
+   ],
+   "tune": {
+    "set": {
+     "near": 4,
+     "far": 18
+    },
+    "sounds": [
+     "eq.reload",
+     "fight.quiet",
+     "eq.deploy"
+    ]
+   }
+  },
+  {
+   "id": "team",
+   "name": "Three Operators",
+   "about": "Stay with the first of three.",
+   "drill": "routes",
+   "env": "ring",
+   "level": "intermediate",
+   "focus": [
+    "multi"
+   ],
+   "tune": {
+    "set": {
+     "sources": 3,
+     "near": 5,
+     "far": 18
+    },
+    "moves": [
+     "run",
+     "walk"
+    ]
+   }
+  }
+ ]
+}

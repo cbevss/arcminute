@@ -1,0 +1,42 @@
+# How runs are scored
+
+The rules live in `core/Scoring.cs` (scoring version 1). The same code scores live play, replays and the scripted test players.
+
+## One round
+
+Every round gets a score from 0 to 1.
+
+**Shooting rounds.** `completion x speed x care`
+
+- Completion is 1 when every required hit landed. Otherwise it is half the share of hits you landed. No hits scores 0.
+- Speed is `1 - SpeedShare x time used / time allowed`. SpeedShare is set per drill, 0.5 by default.
+- Care multiplies the score by the drill's miss factor (0.8 by default) for each shot that hit nothing and each shot fired before a target was there. Holding the trigger therefore loses to aiming.
+
+**Sustained fire.** Care is `0.25 + 0.75 x share of shots that hit`, because single misses are normal there.
+
+**Tracking.** 70% is the share of visible time spent on the target. 30% is how close the crosshair stayed when it was off. Time behind cover is not counted against you, but a round is judged over at least 30% of its window, so waiting for the target to hide does not help.
+
+**Protected targets.** Hitting one multiplies the round by 0.25. Hitting a target in the wrong order multiplies it by 0.6. Touching a hazard while moving multiplies it by 0.8.
+
+**Hold-fire rounds.** Full score for not shooting. Hitting the protected target scores 0.
+
+## One run
+
+The run score is 1000 times the average of the shooting rounds. If the drill has hold-fire rounds, that is multiplied by `0.4 + 0.6 x hold-fire average`. Refusing to shoot and shooting at everything both lose.
+
+Rounds cut short by a pause, lost focus or a frame stall are not scored. They stay in the record with their reason and are shown as "not counted".
+
+## Fairness rules
+
+- **Order grace.** In drills with an order, a target that has just become valid cannot make a shot at another target "wrong" for 0.35 s. That covers reaction time.
+- **Shots on their way.** A projectile fired before the order changed is not counted as wrong when it lands.
+- **Weapon ready.** Every round starts with a loaded weapon that can fire at once.
+- **The frame you saw.** A shot is resolved against the picture that was on screen when you pressed, not against a later simulation step.
+
+## What is compared with what
+
+Personal bests, trends and leaderboards only compare runs with the same drill version, difficulty, length, input type and sight. Tuned runs, test blocks and controller runs are kept apart.
+
+## How drills are checked
+
+`arcminute-tool content` plays every drill at every difficulty with scripted players. A precise player must be able to finish. Ordinary play must beat firing constantly and must beat doing nothing. These are simulated players. They show that a drill can be completed and cannot be cheated in those two ways, not that it is fun or that it improves your aim.

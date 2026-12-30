@@ -1,0 +1,108 @@
+{
+ "schema": "arcminute.audio-game/1",
+ "game": "quakechampions",
+ "about": "Item timing and jump sounds in a hard, echoing arena.",
+ "presets": [
+  {
+   "id": "item",
+   "name": "Item Taken",
+   "about": "A pick-up somewhere in the arena.",
+   "drill": "blindturn",
+   "env": "warehouse",
+   "level": "intermediate",
+   "focus": [
+    "direction"
+   ],
+   "tune": {
+    "set": {
+     "near": 5,
+     "far": 18,
+     "repeats": 1,
+     "window": 2.6,
+     "elev": 25
+    },
+    "sounds": [
+     "eq.interact",
+     "eq.activate",
+     "tone.beep"
+    ],
+    "speed": 0.35
+   }
+  },
+  {
+   "id": "jump",
+   "name": "Jump Rhythm",
+   "about": "Follow landings at high speed.",
+   "drill": "follow",
+   "env": "ring",
+   "level": "advanced",
+   "focus": [
+    "tracking"
+   ],
+   "tune": {
+    "set": {
+     "speed": 1.5,
+     "near": 5,
+     "far": 18,
+     "tol": 22
+    },
+    "moves": [
+     "land",
+     "sprint"
+    ]
+   }
+  },
+  {
+   "id": "levels",
+   "name": "Three Levels",
+   "about": "Above, level or below at full speed.",
+   "drill": "whichfloor",
+   "env": "carpark",
+   "level": "advanced",
+   "focus": [
+    "vertical"
+   ],
+   "tune": {
+    "set": {
+     "length": 1.4,
+     "window": 2.6,
+     "speed": 1.4
+    },
+    "moves": [
+     "sprint",
+     "land"
+    ]
+   },
+   "room": {
+    "floor": "metal"
+   }
+  },
+  {
+   "id": "intercept",
+   "name": "Meet Them There",
+   "about": "Pre-aim the way out of the corridor.",
+   "drill": "exit",
+   "env": "kit",
+   "level": "intermediate",
+   "focus": [
+    "preaim"
+   ],
+   "tune": {
+    "set": {
+     "speed": 1.4,
+     "length": 3.5,
+     "window": 1.2,
+     "moving": 1
+    },
+    "moves": [
+     "sprint"
+    ]
+   },
+   "room": {
+    "floor": "metal",
+    "wall": "metal",
+    "reverb": 1.3
+   }
+  }
+ ]
+}

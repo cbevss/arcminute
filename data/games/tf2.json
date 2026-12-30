@@ -1,0 +1,104 @@
+{
+ "schema": "arcminute.game/1",
+ "id": "tf2",
+ "name": "Team Fortress 2",
+ "build": "Not recorded",
+ "checked": "2026-12-30",
+ "hip": {
+  "setting": "Mouse sensitivity",
+  "min": 0.01,
+  "max": 20,
+  "step": 0.001,
+  "default": 1.5,
+  "claim": "practice",
+  "model": "linear",
+  "yaw": 0.022
+ },
+ "fov": {
+  "kind": "Hor43",
+  "min": 75,
+  "max": 90,
+  "default": 75,
+  "claim": "practice",
+  "note": "Horizontal degrees on a 4:3 base, Hor+ (fov_desired)"
+ },
+ "sights": [
+  {
+   "id": "scope",
+   "name": "Sniper scope",
+   "setting": "zoom_sensitivity_ratio",
+   "model": "degrees",
+   "zoomDeg": 20,
+   "hipDeg": 75,
+   "zoom": 4,
+   "max": 5,
+   "step": 0.001,
+   "note": "Assumes the default view of 75."
+  }
+ ],
+ "options": [],
+ "skills": {
+  "flick": 0.9,
+  "tracking": 1.3,
+  "switching": 0.9
+ },
+ "testDrills": {
+  "flick": "shared.flick_field",
+  "tracking": "shared.crossing_rail",
+  "switching": "shared.pair_switch"
+ },
+ "references": [],
+ "evidence": [
+  {
+   "url": "https://github.com/ValveSoftware/source-sdk-2013/blob/master/src/game/client/in_mouse.cpp",
+   "kind": "engine-docs",
+   "claim": "m_yaw 0.022, m_pitch 0.022; sensitivity default 3, min 0.0001, max 10000000 (convar limits, not menu slider)",
+   "accessed": "2026-12-30"
+  },
+  {
+   "url": "https://github.com/ValveSoftware/source-sdk-2013/blob/master/src/game/shared/tf/tf_shareddefs.h",
+   "kind": "engine-docs",
+   "claim": "TF_WEAPON_ZOOM_FOV 20",
+   "accessed": "2026-12-30"
+  },
+  {
+   "url": "https://github.com/ValveSoftware/source-sdk-2013/blob/master/src/game/client/tf/clientmode_tf.cpp",
+   "kind": "engine-docs",
+   "claim": "fov_desired default 90, min 20 in the SDK source; default_fov 75",
+   "accessed": "2026-12-30"
+  },
+  {
+   "url": "https://wiki.teamfortress.com/wiki/Fov",
+   "kind": "community",
+   "claim": "fov_desired 75-90, default 75 (search-result snippet)",
+   "accessed": "2026-12-30"
+  },
+  {
+   "url": "https://www.teamfortress.tv/37632/zoom-sensitivity-ratio-on-4-3",
+   "kind": "community",
+   "claim": "Ratio formula and 0.793471",
+   "accessed": "2026-12-30"
+  },
+  {
+   "url": "https://steamdb.com/en/tools/sens-converter/team-fortress-2",
+   "kind": "community",
+   "claim": "0.022; step 0.001; 1.3 @ 800 = 40 cm (calculator output, NOT an independent measurement)",
+   "accessed": "2026-12-30"
+  },
+  {
+   "url": "https://keymap.io/sensitivity-converter/",
+   "kind": "community",
+   "claim": "0.022",
+   "accessed": "2026-12-30"
+  }
+ ],
+ "conflicts": [
+  "fov_desired default is 90 (min 20) in the public SDK source but 75 (range 75-90) for the live game per the wiki; the wiki values are used."
+ ],
+ "missing": [
+  "No physically measured (sens, DPI, cm/360) pair found from a source independent of the formula; published cm/360 figures seen are calculator outputs and are listed under evidence only.",
+  "Menu slider min/max; zoom_sensitivity_ratio default.",
+  "Exact in-game menu label and path of the mouse sensitivity setting not confirmed; settingName is descriptive.",
+  "The slider limits are not confirmed, so wide limits are used."
+ ]
+}

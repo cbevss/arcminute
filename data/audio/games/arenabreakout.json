@@ -1,0 +1,102 @@
+{
+ "schema": "arcminute.audio-game/1",
+ "game": "arenabreakout",
+ "about": "Slow indoor searches with heavy gear and many surfaces.",
+ "presets": [
+  {
+   "id": "search",
+   "name": "Someone Searching",
+   "about": "Handling sounds from another room.",
+   "drill": "blocked",
+   "env": "bungalow",
+   "level": "intermediate",
+   "focus": [
+    "environment"
+   ],
+   "tune": {
+    "set": {
+     "near": 3,
+     "far": 12,
+     "block": 0.8
+    },
+    "sounds": [
+     "eq.interact",
+     "eq.gear",
+     "eq.magin"
+    ]
+   }
+  },
+  {
+   "id": "heavy",
+   "name": "Heavy Gear",
+   "about": "Weighty steps that stop and start.",
+   "drill": "partition",
+   "env": "office",
+   "level": "intermediate",
+   "focus": [
+    "environment"
+   ],
+   "tune": {
+    "set": {
+     "near": 3,
+     "far": 14,
+     "length": 4.5,
+     "window": 6
+    },
+    "moves": [
+     "heavy",
+     "crouch"
+    ]
+   },
+   "room": {
+    "floor": "concrete"
+   }
+  },
+  {
+   "id": "floor",
+   "name": "One Flight Up",
+   "about": "Heavy steps above or below in a concrete block.",
+   "drill": "whichfloor",
+   "env": "office",
+   "level": "intermediate",
+   "focus": [
+    "vertical"
+   ],
+   "tune": {
+    "set": {
+     "length": 3,
+     "window": 6
+    },
+    "moves": [
+     "heavy",
+     "walk"
+    ]
+   },
+   "room": {
+    "floor": "concrete"
+   }
+  },
+  {
+   "id": "range",
+   "name": "How Far Is That Shot",
+   "about": "Quiet and loud shots at 8 to 45 metres.",
+   "drill": "nearfar",
+   "env": "yard",
+   "level": "intermediate",
+   "focus": [
+    "distance"
+   ],
+   "tune": {
+    "set": {
+     "near": 8,
+     "far": 45,
+     "exact": 1
+    },
+    "sounds": [
+     "fight.quiet",
+     "fight.close"
+    ]
+   }
+  }
+ ]
+}

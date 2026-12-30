@@ -1,0 +1,110 @@
+{
+ "schema": "arcminute.audio-game/1",
+ "game": "tf2",
+ "about": "Clear, exaggerated cues: a cloak, a sapper, a rocket jump.",
+ "presets": [
+  {
+   "id": "spy",
+   "name": "Something Uncloaked",
+   "about": "A short cue, nearly always behind you, answered fast.",
+   "drill": "blindturn",
+   "env": "yard",
+   "level": "intermediate",
+   "focus": [
+    "direction",
+    "reaction"
+   ],
+   "tune": {
+    "set": {
+     "near": 2,
+     "far": 9,
+     "repeats": 1,
+     "window": 2.2,
+     "elev": 0,
+     "rear": 0.9
+    },
+    "sounds": [
+     "eq.activate",
+     "eq.click",
+     "eq.swap"
+    ],
+    "speed": 0.4
+   }
+  },
+  {
+   "id": "rocket",
+   "name": "Rocket Jump",
+   "about": "Landings from high above.",
+   "drill": "blindturn",
+   "env": "ring",
+   "level": "intermediate",
+   "focus": [
+    "vertical"
+   ],
+   "tune": {
+    "set": {
+     "elev": 70,
+     "near": 4,
+     "far": 16,
+     "repeats": 2
+    },
+    "sounds": [
+     "step.concrete.land",
+     "fight.explosion",
+     "fight.impact"
+    ]
+   }
+  },
+  {
+   "id": "order",
+   "name": "Cue Memory",
+   "about": "Remember the order of loud cues.",
+   "drill": "echo",
+   "env": "ring",
+   "level": "intermediate",
+   "focus": [
+    "memory"
+   ],
+   "tune": {
+    "set": {
+     "seq": 6,
+     "near": 5,
+     "far": 14,
+     "elev": 20
+    },
+    "sounds": [
+     "fight.impact",
+     "eq.activate",
+     "env.glass",
+     "eq.deploy"
+    ]
+   }
+  },
+  {
+   "id": "nest",
+   "name": "Around the Nest",
+   "about": "Machines hum while someone walks.",
+   "drill": "signal",
+   "env": "warehouse",
+   "level": "intermediate",
+   "focus": [
+    "discrimination"
+   ],
+   "tune": {
+    "set": {
+     "noise": 9,
+     "distract": 3
+    },
+    "sounds": [
+     "step",
+     "eq.interact"
+    ],
+    "distract": [
+     "env.machine",
+     "fight.mech",
+     "env.hum"
+    ]
+   }
+  }
+ ]
+}

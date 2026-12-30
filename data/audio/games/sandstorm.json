@@ -1,0 +1,115 @@
+{
+ "schema": "arcminute.audio-game/1",
+ "game": "sandstorm",
+ "about": "Hard-hitting indoor fights with loud weapons and thin walls.",
+ "presets": [
+  {
+   "id": "thin",
+   "name": "Thin Walls",
+   "about": "Steps through plaster and wood.",
+   "drill": "partition",
+   "env": "bungalow",
+   "level": "intermediate",
+   "focus": [
+    "environment"
+   ],
+   "tune": {
+    "set": {
+     "near": 2,
+     "far": 11,
+     "length": 3,
+     "noise": 5
+    },
+    "moves": [
+     "walk",
+     "run",
+     "crouch"
+    ]
+   },
+   "room": {
+    "wall": "plaster",
+    "floor": "debris"
+   }
+  },
+  {
+   "id": "after",
+   "name": "After the Blast",
+   "about": "Hear steps again after an explosion.",
+   "drill": "signal",
+   "env": "street",
+   "level": "advanced",
+   "focus": [
+    "discrimination"
+   ],
+   "tune": {
+    "set": {
+     "distract": 3,
+     "noise": 10,
+     "near": 3,
+     "far": 12
+    },
+    "sounds": [
+     "step",
+     "eq.reload"
+    ],
+    "distract": [
+     "fight.explosion",
+     "env.break",
+     "fight.auto"
+    ]
+   }
+  },
+  {
+   "id": "stack",
+   "name": "Stacked Outside",
+   "about": "Someone waits at one door, then comes in, sometimes by another.",
+   "drill": "exit",
+   "env": "kit",
+   "level": "intermediate",
+   "focus": [
+    "preaim"
+   ],
+   "tune": {
+    "set": {
+     "length": 4,
+     "fakes": 0.4,
+     "window": 1.5,
+     "size": 0.9
+    },
+    "moves": [
+     "walk",
+     "heavy"
+    ]
+   },
+   "room": {
+    "wall": "brick",
+    "floor": "debris"
+   }
+  },
+  {
+   "id": "floor",
+   "name": "Floor Above",
+   "about": "Boots on concrete above and below.",
+   "drill": "whichfloor",
+   "env": "office",
+   "level": "intermediate",
+   "focus": [
+    "vertical"
+   ],
+   "tune": {
+    "set": {
+     "length": 2.8,
+     "window": 5,
+     "noise": 5
+    },
+    "moves": [
+     "heavy",
+     "run"
+    ]
+   },
+   "room": {
+    "floor": "concrete"
+   }
+  }
+ ]
+}

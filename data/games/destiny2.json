@@ -1,0 +1,88 @@
+{
+ "schema": "arcminute.game/1",
+ "id": "destiny2",
+ "name": "Destiny 2",
+ "build": "Not recorded",
+ "checked": "2026-12-30",
+ "hip": {
+  "setting": "Mouse sensitivity",
+  "min": 1,
+  "max": 100,
+  "step": 1,
+  "default": 6,
+  "claim": "practice",
+  "model": "linear",
+  "yaw": 0.0066
+ },
+ "fov": {
+  "kind": "Hor169",
+  "min": 55,
+  "max": 105,
+  "default": 85,
+  "claim": "practice",
+  "note": "UI degrees; UI 105 renders about 100.8 per community; convention not confirmed"
+ },
+ "sights": [
+  {
+   "id": "ads1",
+   "name": "ADS",
+   "setting": "ADS Sensitivity Modifier",
+   "model": "unknown",
+   "zoom": 1.35,
+   "note": "How this slider scales was not established by any source found."
+  }
+ ],
+ "options": [],
+ "skills": {
+  "flick": 0.9,
+  "tracking": 1.3,
+  "precision": 0.9
+ },
+ "testDrills": {
+  "flick": "shared.flick_field",
+  "tracking": "shared.crossing_rail",
+  "precision": "destiny2.charged_moment"
+ },
+ "references": [],
+ "evidence": [
+  {
+   "url": "https://steamdb.com/en/tools/sens-converter/destiny-2",
+   "kind": "community",
+   "claim": "0.0066; whole-number step; 4 @ 800 = 43.3 cm, 5 @ 800 = 34.6 cm (calculator output, NOT an independent measurement)",
+   "accessed": "2026-12-30"
+  },
+  {
+   "url": "https://sensswap.com/guides/game-yaw-values/",
+   "kind": "community",
+   "claim": "0.0066",
+   "accessed": "2026-12-30"
+  },
+  {
+   "url": "https://keymap.io/sensitivity-converter/",
+   "kind": "community",
+   "claim": "0.0066, listed as documented",
+   "accessed": "2026-12-30"
+  },
+  {
+   "url": "https://csdb.gg/sensitivity-converter/?dpi=400&sens=2.9",
+   "kind": "community",
+   "claim": "0.0066",
+   "accessed": "2026-12-30"
+  },
+  {
+   "url": "https://www.mouse-sensitivity.com/forums/topic/777-destiny-2",
+   "kind": "community",
+   "claim": "Sens 1-100 default 15; FOV 55-105 default 85; ADS scaling (search-result snippet; page refuses automated fetch)",
+   "accessed": "2026-12-30"
+  }
+ ],
+ "conflicts": [
+  "Sensitivity max: 20 (steamdb) vs 100 (mouse-sensitivity.com).",
+  "ADS modifier scale: 0.5-1.5 vs a later 5-15 display."
+ ],
+ "missing": [
+  "No physically measured (sens, DPI, cm/360) pair found from a source independent of the formula; published cm/360 figures seen are calculator outputs and are listed under evidence only.",
+  "Weapon zoom FOVs; which slider max is current.",
+  "Exact in-game menu label and path of the mouse sensitivity setting not confirmed; settingName is descriptive."
+ ]
+}

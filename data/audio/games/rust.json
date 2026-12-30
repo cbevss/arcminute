@@ -1,0 +1,111 @@
+{
+ "schema": "arcminute.audio-game/1",
+ "game": "rust",
+ "about": "Open ground, sudden shots and people outside your walls.",
+ "presets": [
+  {
+   "id": "outside",
+   "name": "Outside the Walls",
+   "about": "Steps circle a small metal building. Aim through the wall.",
+   "drill": "partition",
+   "env": "bungalow",
+   "level": "intermediate",
+   "focus": [
+    "environment"
+   ],
+   "tune": {
+    "set": {
+     "near": 3,
+     "far": 10,
+     "length": 4
+    },
+    "moves": [
+     "run",
+     "walk",
+     "crouch"
+    ]
+   },
+   "room": {
+    "wall": "metal",
+    "floor": "wood",
+    "size": 0.8
+   }
+  },
+  {
+   "id": "shot",
+   "name": "Shot From Where",
+   "about": "Shots from any side at long range.",
+   "drill": "blindturn",
+   "env": "ring",
+   "level": "intermediate",
+   "focus": [
+    "direction"
+   ],
+   "tune": {
+    "set": {
+     "near": 15,
+     "far": 80,
+     "repeats": 1,
+     "elev": 0
+    },
+    "sounds": [
+     "fight.close",
+     "fight.auto",
+     "fight.quiet"
+    ]
+   }
+  },
+  {
+   "id": "door",
+   "name": "Door Camper",
+   "about": "Someone waits by one of the ways in.",
+   "drill": "exit",
+   "env": "kit",
+   "level": "intermediate",
+   "focus": [
+    "preaim"
+   ],
+   "tune": {
+    "set": {
+     "length": 6,
+     "fakes": 0.6,
+     "window": 1.6
+    },
+    "moves": [
+     "walk",
+     "crouch"
+    ]
+   },
+   "room": {
+    "floor": "gravel",
+    "wall": "metal"
+   }
+  },
+  {
+   "id": "ground",
+   "name": "Gravel or Grass",
+   "about": "Tell steps on gravel, grass, sand and metal apart.",
+   "drill": "signal",
+   "env": "yard",
+   "level": "intermediate",
+   "focus": [
+    "discrimination"
+   ],
+   "tune": {
+    "set": {
+     "distract": 2,
+     "similar": 1,
+     "repeats": 5,
+     "near": 4,
+     "far": 16
+    },
+    "sounds": [
+     "step.gravel.run",
+     "step.grass.run",
+     "step.sand.run",
+     "step.metal.run"
+    ]
+   }
+  }
+ ]
+}

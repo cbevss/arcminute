@@ -1,0 +1,103 @@
+{
+ "schema": "arcminute.audio-game/1",
+ "game": "overwatch2",
+ "about": "Every character sounds different, and enemies come from above.",
+ "presets": [
+  {
+   "id": "who",
+   "name": "Light or Heavy",
+   "about": "Find the weight of step you were told about.",
+   "drill": "signal",
+   "env": "yard",
+   "level": "intermediate",
+   "focus": [
+    "discrimination"
+   ],
+   "tune": {
+    "set": {
+     "distract": 3,
+     "similar": 1,
+     "repeats": 4,
+     "near": 4,
+     "far": 14
+    },
+    "sounds": [
+     "step.concrete.heavy",
+     "step.concrete.light",
+     "step.concrete.run",
+     "step.concrete.slide"
+    ]
+   }
+  },
+  {
+   "id": "high",
+   "name": "High Ground",
+   "about": "Which level are they on?",
+   "drill": "whichfloor",
+   "env": "carpark",
+   "level": "intermediate",
+   "focus": [
+    "vertical"
+   ],
+   "tune": {
+    "set": {
+     "length": 2.2,
+     "window": 3.6
+    },
+    "moves": [
+     "heavy",
+     "light",
+     "run"
+    ]
+   }
+  },
+  {
+   "id": "flank",
+   "name": "Flanker",
+   "about": "Steps that slip round behind you.",
+   "drill": "follow",
+   "env": "street",
+   "level": "intermediate",
+   "focus": [
+    "tracking"
+   ],
+   "tune": {
+    "set": {
+     "near": 3,
+     "far": 13,
+     "silence": 0.2,
+     "tol": 20
+    },
+    "moves": [
+     "light",
+     "run"
+    ]
+   }
+  },
+  {
+   "id": "order",
+   "name": "Call Them Out",
+   "about": "Remember where each cue came from.",
+   "drill": "echo",
+   "env": "calibration",
+   "level": "intermediate",
+   "focus": [
+    "memory"
+   ],
+   "tune": {
+    "set": {
+     "seq": 5,
+     "near": 4,
+     "far": 7,
+     "delay0": 1
+    },
+    "sounds": [
+     "eq.activate",
+     "eq.deploy",
+     "eq.throw",
+     "fight.mech"
+    ]
+   }
+  }
+ ]
+}

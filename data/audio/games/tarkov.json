@@ -1,0 +1,164 @@
+{
+ "schema": "arcminute.audio-game/1",
+ "game": "tarkov",
+ "about": "Quiet, slow and tense. Cloth, a loose strap or one careful step is all you get.",
+ "presets": [
+  {
+   "id": "quiet",
+   "name": "One Careful Step",
+   "about": "Very quiet movement on noisy ground, with long pauses.",
+   "drill": "partition",
+   "env": "office",
+   "level": "advanced",
+   "focus": [
+    "environment"
+   ],
+   "tune": {
+    "set": {
+     "near": 2,
+     "far": 10,
+     "length": 5,
+     "window": 8
+    },
+    "moves": [
+     "slow",
+     "crouch"
+    ]
+   },
+   "room": {
+    "floor": "debris"
+   }
+  },
+  {
+   "id": "gear",
+   "name": "Cloth and Straps",
+   "about": "Small equipment sounds among each other.",
+   "drill": "signal",
+   "env": "bungalow",
+   "level": "advanced",
+   "focus": [
+    "discrimination"
+   ],
+   "tune": {
+    "set": {
+     "near": 2,
+     "far": 9,
+     "distract": 3,
+     "similar": 1,
+     "repeats": 3,
+     "window": 7
+    },
+    "sounds": [
+     "eq.gear",
+     "eq.rattle",
+     "eq.ads",
+     "eq.click",
+     "eq.magout"
+    ]
+   }
+  },
+  {
+   "id": "ground",
+   "name": "What They Walk On",
+   "about": "Find the steps on the ground you are told about.",
+   "drill": "signal",
+   "env": "yard",
+   "level": "intermediate",
+   "focus": [
+    "discrimination"
+   ],
+   "tune": {
+    "set": {
+     "near": 4,
+     "far": 16,
+     "distract": 3,
+     "similar": 1,
+     "repeats": 5,
+     "window": 7
+    },
+    "sounds": [
+     "step.gravel.walk",
+     "step.glass.walk",
+     "step.wood.walk",
+     "step.metal.walk",
+     "step.grass.walk"
+    ]
+   }
+  },
+  {
+   "id": "inout",
+   "name": "In From Outside",
+   "about": "Movement between a street and the shops beside it.",
+   "drill": "partition",
+   "env": "street",
+   "level": "intermediate",
+   "focus": [
+    "environment"
+   ],
+   "tune": {
+    "set": {
+     "near": 3,
+     "far": 16,
+     "length": 5,
+     "window": 7
+    },
+    "moves": [
+     "walk",
+     "slow",
+     "run"
+    ]
+   }
+  },
+  {
+   "id": "rooms",
+   "name": "Three Rooms Deep",
+   "about": "Through walls, doorways or straight: say which, then aim.",
+   "drill": "blocked",
+   "env": "office",
+   "level": "advanced",
+   "focus": [
+    "environment"
+   ],
+   "tune": {
+    "set": {
+     "near": 4,
+     "far": 18,
+     "block": 0.85,
+     "repeats": 2
+    },
+    "sounds": [
+     "eq.gear",
+     "eq.reload",
+     "env.dooropen"
+    ]
+   }
+  },
+  {
+   "id": "stop",
+   "name": "They Stopped Too",
+   "about": "Steps go silent whenever you might notice.",
+   "drill": "follow",
+   "env": "yard",
+   "level": "advanced",
+   "focus": [
+    "tracking"
+   ],
+   "tune": {
+    "set": {
+     "silence": 0.45,
+     "near": 4,
+     "far": 16,
+     "tol": 20,
+     "length": 16
+    },
+    "moves": [
+     "walk",
+     "slow"
+    ]
+   },
+   "room": {
+    "floor": "gravel"
+   }
+  }
+ ]
+}

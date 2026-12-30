@@ -1,0 +1,102 @@
+{
+ "schema": "arcminute.game/1",
+ "id": "tarkov",
+ "name": "Escape from Tarkov",
+ "build": "Not recorded",
+ "checked": "2026-12-30",
+ "hip": {
+  "setting": "Mouse Sensitivity",
+  "min": 0.1,
+  "max": 5,
+  "step": 0.01,
+  "default": 0.3,
+  "claim": "practice",
+  "model": "linear",
+  "yaw": 0.125
+ },
+ "fov": {
+  "kind": "Vertical",
+  "min": 50,
+  "max": 75,
+  "default": 50,
+  "claim": "practice",
+  "note": "Vertical degrees"
+ },
+ "sights": [
+  {
+   "id": "ads1",
+   "name": "Aiming",
+   "setting": "Aiming sensitivity (Mouse sensitivity while aiming)",
+   "model": "unknown",
+   "zoom": 1.35,
+   "note": "How this slider scales was not established by any source found."
+  },
+  {
+   "id": "ads2",
+   "name": "Variable scope",
+   "setting": "Scope zoom adjustment sensitivity",
+   "model": "unknown",
+   "zoom": 2.5,
+   "note": "How this slider scales was not established by any source found."
+  }
+ ],
+ "options": [],
+ "skills": {
+  "flick": 1,
+  "tracking": 1,
+  "precision": 1.1
+ },
+ "testDrills": {
+  "flick": "shared.flick_field",
+  "tracking": "shared.crossing_rail",
+  "precision": "shared.fine_marks"
+ },
+ "references": [],
+ "evidence": [
+  {
+   "url": "https://steamdb.com/en/tools/sens-converter/escape-from-tarkov",
+   "kind": "community",
+   "claim": "0.125; step 0.01; 0.2 @ 800 = 45.7 cm, 0.23 @ 800 = 39.8 cm (calculator output, NOT an independent measurement)",
+   "accessed": "2026-12-30"
+  },
+  {
+   "url": "https://sensswap.com/guides/game-yaw-values/",
+   "kind": "community",
+   "claim": "0.125, community-measured",
+   "accessed": "2026-12-30"
+  },
+  {
+   "url": "https://keymap.io/sensitivity-converter/",
+   "kind": "community",
+   "claim": "0.125, two datasets within about 1%",
+   "accessed": "2026-12-30"
+  },
+  {
+   "url": "https://senscalc.org/games/",
+   "kind": "community",
+   "claim": "0.125",
+   "accessed": "2026-12-30"
+  },
+  {
+   "url": "https://csdb.gg/sensitivity-converter/?dpi=400&sens=2.9",
+   "kind": "community",
+   "claim": "0.125",
+   "accessed": "2026-12-30"
+  },
+  {
+   "url": "https://www.mouse-sensitivity.com/n/escape-from-tarkov/",
+   "kind": "community",
+   "claim": "Sens 0.1-5 default 0.7; FOV vertical 50-75 in game; armor turn-speed penalty input 0-99% (search-result snippet; page refuses automated fetch)",
+   "accessed": "2026-12-30"
+  }
+ ],
+ "conflicts": [
+  "0.113636 and 0.0066 on two low-quality sites.",
+  "senscalc.org says aiming sensitivity is scaled by optic magnification; forum users say it is not."
+ ],
+ "missing": [
+  "No physically measured (sens, DPI, cm/360) pair found from a source independent of the formula; published cm/360 figures seen are calculator outputs and are listed under evidence only.",
+  "Gear turn-speed penalties change real cm/360; test unarmored.",
+  "Aiming sensitivity range/default."
+ ]
+}

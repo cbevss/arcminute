@@ -1,0 +1,7 @@
+ok   bo7.back_slide                         perfect  788  spam   61  idle    0    47s est   68s
+ok   bo7.called_turn                        perfect  993  spam   46  idle    0    30s est   69s
+ok   bo7.closing_doors                      perfect  957  spam   46  idle    0    23s est   59s
+ok   bo7.diagonal_line                      perfect  930  spam  117  idle    0    28s est   61s
+ok   bo7.room_entry                         perfect  972  spam   56  idle    0    17s est   68s
+ok   bo7.side_dive                          perfect  858  spam   76  idle    0    35s est   55s
+6 drills, 54 runs, 0 problems

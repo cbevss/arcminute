@@ -1,0 +1,113 @@
+{
+ "schema": "arcminute.audio-game/1",
+ "game": "destiny2",
+ "about": "Bright, layered fights with jumps and floating targets.",
+ "presets": [
+  {
+   "id": "layers",
+   "name": "Under the Effects",
+   "about": "Steps below a wash of effects.",
+   "drill": "signal",
+   "env": "warehouse",
+   "level": "intermediate",
+   "focus": [
+    "discrimination"
+   ],
+   "tune": {
+    "set": {
+     "noise": 9,
+     "distract": 4,
+     "near": 4,
+     "far": 16
+    },
+    "sounds": [
+     "step",
+     "eq.reload"
+    ],
+    "distract": [
+     "fight.mech",
+     "eq.activate",
+     "fight.burst",
+     "env.hum"
+    ]
+   }
+  },
+  {
+   "id": "jump",
+   "name": "Jump and Land",
+   "about": "Take-off and landing around you.",
+   "drill": "blindturn",
+   "env": "ring",
+   "level": "intermediate",
+   "focus": [
+    "direction",
+    "vertical"
+   ],
+   "tune": {
+    "set": {
+     "elev": 40,
+     "near": 4,
+     "far": 16,
+     "repeats": 2
+    },
+    "sounds": [
+     "step.concrete.jump",
+     "step.concrete.land",
+     "step.metal.land"
+    ]
+   }
+  },
+  {
+   "id": "slide",
+   "name": "Shoulder Slide",
+   "about": "Slides that end in a doorway.",
+   "drill": "exit",
+   "env": "kit",
+   "level": "intermediate",
+   "focus": [
+    "preaim"
+   ],
+   "tune": {
+    "set": {
+     "speed": 1.2,
+     "length": 3.4,
+     "window": 1.5,
+     "moving": 0.8
+    },
+    "moves": [
+     "sprint",
+     "slide"
+    ]
+   },
+   "room": {
+    "floor": "metal",
+    "wall": "metal"
+   }
+  },
+  {
+   "id": "special",
+   "name": "Heard the Swap",
+   "about": "A swap or a charge, then the target.",
+   "drill": "sight",
+   "env": "yard",
+   "level": "intermediate",
+   "focus": [
+    "preaim"
+   ],
+   "tune": {
+    "set": {
+     "near": 5,
+     "far": 18,
+     "delay0": 0.7,
+     "delay1": 1.6,
+     "moving": 0.8,
+     "window": 1.8
+    },
+    "sounds": [
+     "eq.swap",
+     "eq.activate"
+    ]
+   }
+  }
+ ]
+}

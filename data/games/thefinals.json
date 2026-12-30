@@ -1,0 +1,101 @@
+{
+ "schema": "arcminute.game/1",
+ "id": "thefinals",
+ "name": "THE FINALS",
+ "build": "Not recorded",
+ "checked": "2026-12-30",
+ "hip": {
+  "setting": "Mouse look sensitivity",
+  "min": 1,
+  "max": 100,
+  "step": 0.1,
+  "default": 30,
+  "claim": "practice",
+  "model": "linear",
+  "yaw": 0.001,
+  "note": "Sources report that the view setting also changes turn speed. The formula assumes the default view."
+ },
+ "fov": {
+  "kind": "Vertical",
+  "min": 45,
+  "max": 100,
+  "default": 71,
+  "claim": "practice",
+  "note": "Vertical degrees"
+ },
+ "sights": [
+  {
+   "id": "ads1",
+   "name": "Zoom",
+   "setting": "Mouse zoom sensitivity multiplier (percent)",
+   "model": "unknown",
+   "zoom": 1.35,
+   "note": "How this slider scales was not established by any source found."
+  }
+ ],
+ "options": [],
+ "skills": {
+  "flick": 0.9,
+  "tracking": 1.3,
+  "switching": 0.9
+ },
+ "testDrills": {
+  "flick": "shared.flick_field",
+  "tracking": "shared.crossing_rail",
+  "switching": "shared.pair_switch"
+ },
+ "references": [],
+ "evidence": [
+  {
+   "url": "https://steamdb.com/en/tools/sens-converter/the-finals",
+   "kind": "community",
+   "claim": "0.001; step 0.1; 30 @ 800 = 38.1 cm, 28 @ 800 = 40.8 cm (calculator output, NOT an independent measurement)",
+   "accessed": "2026-12-30"
+  },
+  {
+   "url": "https://sensswap.com/guides/game-yaw-values/",
+   "kind": "community",
+   "claim": "0.001, community-measured",
+   "accessed": "2026-12-30"
+  },
+  {
+   "url": "https://miniwebtool.com/game-sensitivity-converter/",
+   "kind": "community",
+   "claim": "0.001",
+   "accessed": "2026-12-30"
+  },
+  {
+   "url": "https://keymap.io/sensitivity-converter/",
+   "kind": "community",
+   "claim": "0.001",
+   "accessed": "2026-12-30"
+  },
+  {
+   "url": "https://senscalc.org/games/",
+   "kind": "community",
+   "claim": "0.001",
+   "accessed": "2026-12-30"
+  },
+  {
+   "url": "https://www.thefinals.wiki/wiki/Settings",
+   "kind": "community",
+   "claim": "Setting names incl. focal length scaling toggle",
+   "accessed": "2026-12-30"
+  },
+  {
+   "url": "https://www.mouse-sensitivity.com/forums/topic/8704-the-finals",
+   "kind": "community",
+   "claim": "Config 0.1-100 default 50, UI 1-100; FOV 45-100 default 71 vertical; 360 distance changes with FOV (search-result snippet; page refuses automated fetch)",
+   "accessed": "2026-12-30"
+  }
+ ],
+ "conflicts": [
+  "0.0066 (recharge.com, dcprosens) and 0.022 (two low-quality sites) also published.",
+  "Mainstream converters treat yaw as constant; mouse-sensitivity.com says hipfire depends on FOV."
+ ],
+ "missing": [
+  "No physically measured (sens, DPI, cm/360) pair found from a source independent of the formula; published cm/360 figures seen are calculator outputs and are listed under evidence only.",
+  "Exact FOV dependence of hipfire.",
+  "Optic zoom FOVs."
+ ]
+}

@@ -1,0 +1,109 @@
+{
+ "schema": "arcminute.audio-game/1",
+ "game": "thefinals",
+ "about": "Buildings change, walls fall and floors open up.",
+ "presets": [
+  {
+   "id": "collapse",
+   "name": "Falling Building",
+   "about": "Steps while material breaks around you.",
+   "drill": "signal",
+   "env": "warehouse",
+   "level": "advanced",
+   "focus": [
+    "discrimination"
+   ],
+   "tune": {
+    "set": {
+     "noise": 9,
+     "distract": 4
+    },
+    "sounds": [
+     "step",
+     "eq.interact"
+    ],
+    "distract": [
+     "env.break",
+     "env.wallhit",
+     "fight.explosion",
+     "env.glass"
+    ]
+   }
+  },
+  {
+   "id": "levels",
+   "name": "Any Floor",
+   "about": "Above, level or below, with floors of one material.",
+   "drill": "whichfloor",
+   "env": "office",
+   "level": "intermediate",
+   "focus": [
+    "vertical"
+   ],
+   "tune": {
+    "set": {
+     "similar": 1,
+     "length": 2,
+     "window": 3.4,
+     "speed": 1.15
+    },
+    "moves": [
+     "sprint",
+     "heavy",
+     "light"
+    ]
+   }
+  },
+  {
+   "id": "vault",
+   "name": "Hold the Vault",
+   "about": "Open doors on every side.",
+   "drill": "exit",
+   "env": "kit",
+   "level": "intermediate",
+   "focus": [
+    "preaim"
+   ],
+   "tune": {
+    "set": {
+     "length": 3.6,
+     "window": 1.5,
+     "fakes": 0.3,
+     "moving": 0.9
+    },
+    "moves": [
+     "sprint",
+     "heavy",
+     "slide"
+    ]
+   },
+   "room": {
+    "doors": 1,
+    "floor": "tile"
+   }
+  },
+  {
+   "id": "wall",
+   "name": "Through the New Hole",
+   "about": "Which opening did it come through?",
+   "drill": "blocked",
+   "env": "office",
+   "level": "intermediate",
+   "focus": [
+    "environment"
+   ],
+   "tune": {
+    "set": {
+     "block": 0.9,
+     "near": 3,
+     "far": 14
+    },
+    "sounds": [
+     "eq.interact",
+     "eq.reload",
+     "fight.quiet"
+    ]
+   }
+  }
+ ]
+}

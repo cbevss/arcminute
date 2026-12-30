@@ -1,0 +1,7 @@
+ok   bf2042.dirt_track                      perfect  963  spam   26  idle   44    70s est   73s
+ok   bf2042.fly_past                        perfect  964  spam  575  idle    0    29s est   64s
+ok   bf2042.hard_landing                    perfect  994  spam    3  idle    0    21s est   63s
+ok   bf2042.long_descent                    perfect  996  spam   19  idle    0    77s est   80s
+ok   bf2042.turning_blades                  perfect  981  spam  271  idle    0    22s est   70s
+ok   bf2042.two_sights                      perfect  828  spam   51  idle    0    38s est   65s
+6 drills, 54 runs, 0 problems

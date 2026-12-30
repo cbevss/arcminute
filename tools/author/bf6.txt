@@ -1,0 +1,7 @@
+ok   bf6.barricade_lead                     perfect  784  spam   31  idle    0    43s est   75s
+ok   bf6.exposed_vent                       perfect  956  spam    0  idle    0    23s est   64s
+ok   bf6.four_doors                         perfect  819  spam   87  idle    0    44s est   70s
+ok   bf6.ridge_plate                        perfect  975  spam  226  idle    0    40s est   81s
+ok   bf6.truck_bed                          perfect  877  spam    7  idle    0    26s est   48s
+ok   bf6.under_the_bridge                   perfect  969  spam   55  idle    0    28s est   73s
+6 drills, 54 runs, 0 problems

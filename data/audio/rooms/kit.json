@@ -1,0 +1,461 @@
+{
+ "schema": "arcminute.room/1",
+ "id": "kit",
+ "name": "Kit house",
+ "about": "A plywood training house. One tall room with doors on every side, a balcony and a window, and corridors all round.",
+ "ambience": "none",
+ "noise": -52,
+ "light": 1.0,
+ "outdoor": false,
+ "rooms": [
+  {
+   "id": "pit",
+   "name": "Main room",
+   "box": [
+    -4,
+    0.0,
+    -4,
+    4,
+    5.8,
+    4
+   ],
+   "wall": "wood",
+   "floor": "concrete",
+   "ceil": "wood",
+   "open": [],
+   "patches": []
+  },
+  {
+   "id": "north",
+   "name": "North corridor",
+   "box": [
+    -9,
+    0.0,
+    4,
+    9,
+    2.8,
+    8
+   ],
+   "wall": "wood",
+   "floor": "wood",
+   "ceil": "wood",
+   "open": [],
+   "patches": []
+  },
+  {
+   "id": "south",
+   "name": "South corridor",
+   "box": [
+    -9,
+    0.0,
+    -8,
+    9,
+    2.8,
+    -4
+   ],
+   "wall": "wood",
+   "floor": "concrete",
+   "ceil": "wood",
+   "open": [],
+   "patches": []
+  },
+  {
+   "id": "west",
+   "name": "West room",
+   "box": [
+    -9,
+    0.0,
+    -4,
+    -4,
+    2.8,
+    4
+   ],
+   "wall": "wood",
+   "floor": "metal",
+   "ceil": "wood",
+   "open": [],
+   "patches": []
+  },
+  {
+   "id": "east",
+   "name": "East room",
+   "box": [
+    4,
+    0.0,
+    -4,
+    9,
+    2.8,
+    4
+   ],
+   "wall": "wood",
+   "floor": "hollow",
+   "ceil": "wood",
+   "open": [],
+   "patches": []
+  },
+  {
+   "id": "gallery",
+   "name": "North gallery",
+   "box": [
+    -9,
+    3,
+    4,
+    9,
+    5.8,
+    8
+   ],
+   "wall": "wood",
+   "floor": "metal",
+   "ceil": "wood",
+   "open": [],
+   "patches": []
+  },
+  {
+   "id": "perch",
+   "name": "East perch",
+   "box": [
+    4,
+    3,
+    -8,
+    9,
+    5.8,
+    4
+   ],
+   "wall": "wood",
+   "floor": "wood",
+   "ceil": "wood",
+   "open": [],
+   "patches": []
+  }
+ ],
+ "doors": [
+  {
+   "id": "nw",
+   "name": "North door, left",
+   "kind": "door",
+   "at": [
+    -2.3,
+    0.0,
+    4
+   ],
+   "n": "z",
+   "w": 1.0,
+   "h": 2.1,
+   "a": "pit",
+   "b": "north",
+   "open": 1.0,
+   "leaf": "wood",
+   "walk": true
+  },
+  {
+   "id": "ne",
+   "name": "North door, right",
+   "kind": "door",
+   "at": [
+    2.3,
+    0.0,
+    4
+   ],
+   "n": "z",
+   "w": 1.0,
+   "h": 2.1,
+   "a": "pit",
+   "b": "north",
+   "open": 1.0,
+   "leaf": "wood",
+   "walk": true
+  },
+  {
+   "id": "w",
+   "name": "West door",
+   "kind": "door",
+   "at": [
+    -4,
+    0.0,
+    0.6
+   ],
+   "n": "x",
+   "w": 1.0,
+   "h": 2.1,
+   "a": "pit",
+   "b": "west",
+   "open": 1.0,
+   "leaf": "wood",
+   "walk": true
+  },
+  {
+   "id": "e",
+   "name": "East door",
+   "kind": "door",
+   "at": [
+    4,
+    0.0,
+    1.2
+   ],
+   "n": "x",
+   "w": 1.0,
+   "h": 2.1,
+   "a": "pit",
+   "b": "east",
+   "open": 1.0,
+   "leaf": "wood",
+   "walk": true
+  },
+  {
+   "id": "s",
+   "name": "South door",
+   "kind": "door",
+   "at": [
+    0,
+    0.0,
+    -4
+   ],
+   "n": "z",
+   "w": 1.2,
+   "h": 2.1,
+   "a": "pit",
+   "b": "south",
+   "open": 1.0,
+   "leaf": "wood",
+   "walk": true
+  },
+  {
+   "id": "balcony",
+   "name": "Balcony",
+   "kind": "opening",
+   "at": [
+    0,
+    3,
+    4
+   ],
+   "n": "z",
+   "w": 2.6,
+   "h": 2.2,
+   "a": "pit",
+   "b": "gallery",
+   "open": 1.0,
+   "leaf": "wood",
+   "walk": false
+  },
+  {
+   "id": "window",
+   "name": "Upper window",
+   "kind": "window",
+   "at": [
+    4,
+    3.7,
+    -1.6
+   ],
+   "n": "x",
+   "w": 1.5,
+   "h": 1.2,
+   "a": "pit",
+   "b": "perch",
+   "open": 1.0,
+   "leaf": "wood",
+   "walk": false
+  },
+  {
+   "id": "nwc",
+   "name": "North-west gap",
+   "kind": "opening",
+   "at": [
+    -6.8,
+    0.0,
+    4
+   ],
+   "n": "z",
+   "w": 1.3,
+   "h": 2.1,
+   "a": "north",
+   "b": "west",
+   "open": 1.0,
+   "leaf": "wood",
+   "walk": true
+  },
+  {
+   "id": "nec",
+   "name": "North-east gap",
+   "kind": "opening",
+   "at": [
+    6.8,
+    0.0,
+    4
+   ],
+   "n": "z",
+   "w": 1.3,
+   "h": 2.1,
+   "a": "north",
+   "b": "east",
+   "open": 1.0,
+   "leaf": "wood",
+   "walk": true
+  },
+  {
+   "id": "swc",
+   "name": "South-west gap",
+   "kind": "opening",
+   "at": [
+    -6.8,
+    0.0,
+    -4
+   ],
+   "n": "z",
+   "w": 1.3,
+   "h": 2.1,
+   "a": "south",
+   "b": "west",
+   "open": 1.0,
+   "leaf": "wood",
+   "walk": true
+  },
+  {
+   "id": "sec",
+   "name": "South-east gap",
+   "kind": "opening",
+   "at": [
+    6.8,
+    0.0,
+    -4
+   ],
+   "n": "z",
+   "w": 1.3,
+   "h": 2.1,
+   "a": "south",
+   "b": "east",
+   "open": 1.0,
+   "leaf": "wood",
+   "walk": true
+  },
+  {
+   "id": "gp",
+   "name": "Gallery corner",
+   "kind": "opening",
+   "at": [
+    6.8,
+    3,
+    4
+   ],
+   "n": "z",
+   "w": 1.4,
+   "h": 2.1,
+   "a": "gallery",
+   "b": "perch",
+   "open": 1.0,
+   "leaf": "wood",
+   "walk": true
+  }
+ ],
+ "stairs": [
+  {
+   "id": "stairs",
+   "a": "north",
+   "b": "gallery",
+   "at": [
+    -8.0,
+    0,
+    7.2
+   ],
+   "yaw": 90,
+   "run": 4.5,
+   "w": 1.2,
+   "mat": "woodstair"
+  }
+ ],
+ "props": [
+  {
+   "p": "box",
+   "at": [
+    -7.8,
+    0.0,
+    -1.8
+   ],
+   "s": [
+    1,
+    1.1,
+    1.6
+   ],
+   "mat": "wood"
+  },
+  {
+   "p": "box",
+   "at": [
+    7.9,
+    0.0,
+    2.8
+   ],
+   "s": [
+    1,
+    1.4,
+    1
+   ],
+   "mat": "wood"
+  },
+  {
+   "p": "box",
+   "at": [
+    -2.6,
+    0.0,
+    -2.6
+   ],
+   "s": [
+    1,
+    1,
+    1
+   ],
+   "mat": "wood"
+  },
+  {
+   "p": "box",
+   "at": [
+    3,
+    0.0,
+    -7.2
+   ],
+   "s": [
+    1.6,
+    1.1,
+    0.8
+   ],
+   "mat": "plastic"
+  }
+ ],
+ "stands": [
+  {
+   "id": "pit",
+   "at": [
+    0,
+    0.0,
+    -2.6
+   ],
+   "yaw": 0
+  },
+  {
+   "id": "pit_mid",
+   "at": [
+    0,
+    0.0,
+    -0.4
+   ],
+   "yaw": 0
+  },
+  {
+   "id": "south",
+   "at": [
+    -3,
+    0.0,
+    -6
+   ],
+   "yaw": 0
+  },
+  {
+   "id": "west",
+   "at": [
+    -5.4,
+    0.0,
+    -0.6
+   ],
+   "yaw": 90
+  }
+ ]
+}

@@ -1,0 +1,84 @@
+{
+ "schema": "arcminute.game/1",
+ "id": "readyornot",
+ "name": "Ready or Not",
+ "build": "Not recorded",
+ "checked": "2026-12-30",
+ "hip": {
+  "setting": "Mouse Sensitivity",
+  "min": 0.001,
+  "max": 5,
+  "step": 0.001,
+  "default": 0.2,
+  "claim": "practice",
+  "model": "linear",
+  "yaw": 0.175,
+  "note": "Sources report that the view setting also changes turn speed. The formula assumes the default view."
+ },
+ "fov": {
+  "kind": "Hor169",
+  "min": 70,
+  "max": 110,
+  "default": 90,
+  "claim": "practice",
+  "note": "Horizontal degrees"
+ },
+ "sights": [
+  {
+   "id": "ads1",
+   "name": "ADS",
+   "setting": "ADS Sensitivity Multiplier (per senscalc.org); older reports",
+   "model": "unknown",
+   "zoom": 1.35,
+   "note": "How this slider scales was not established by any source found."
+  }
+ ],
+ "options": [],
+ "skills": {
+  "flick": 1,
+  "tracking": 1,
+  "precision": 1.1
+ },
+ "testDrills": {
+  "flick": "shared.flick_field",
+  "tracking": "shared.crossing_rail",
+  "precision": "shared.fine_marks"
+ },
+ "references": [],
+ "evidence": [
+  {
+   "url": "https://www.exitlag.com/blog/ready-or-not-sens-converter/",
+   "kind": "community",
+   "claim": "0.175; 0.1886 @ 800 = 34.6 cm, 0.15 @ 800 = 43.5 cm (calculator output, NOT an independent measurement) (search-result snippet; page refuses automated fetch)",
+   "accessed": "2026-12-30"
+  },
+  {
+   "url": "https://sensconverters.com/ready-or-not-sens-converter/",
+   "kind": "community",
+   "claim": "0.17181 at default FOV 90, scales with FOV; 0.15 @ 800 = 44.4 cm; 3-decimal menu (calculator output, NOT an independent measurement)",
+   "accessed": "2026-12-30"
+  },
+  {
+   "url": "https://senscalc.org/games/",
+   "kind": "community",
+   "claim": "No fixed constant; recommends measuring",
+   "accessed": "2026-12-30"
+  },
+  {
+   "url": "https://www.mouse-sensitivity.com/n/ready-or-not/",
+   "kind": "community",
+   "claim": "Horizontal FOV; ADS behaviour; config file (search-result snippet; page refuses automated fetch)",
+   "accessed": "2026-12-30"
+  }
+ ],
+ "conflicts": [
+  "0.175 vs 0.17181 (1.9% apart); another site claims 1:1 with CS2.",
+  "Whether an independent ADS setting exists is disputed."
+ ],
+ "missing": [
+  "No physically measured (sens, DPI, cm/360) pair found from a source independent of the formula; published cm/360 figures seen are calculator outputs and are listed under evidence only.",
+  "Slider and FOV ranges; FOV scaling rule.",
+  "Exact in-game menu label and path of the mouse sensitivity setting not confirmed; settingName is descriptive.",
+  "The slider limits are not confirmed, so wide limits are used."
+ ]
+}

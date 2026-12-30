@@ -1,0 +1,82 @@
+{
+ "schema": "arcminute.game/1",
+ "id": "squad",
+ "name": "Squad",
+ "build": "Not recorded",
+ "checked": "2026-12-30",
+ "hip": {
+  "setting": "Mouse Sensitivity",
+  "min": 0.001,
+  "max": 5,
+  "step": 0.001,
+  "default": 0.2,
+  "claim": "practice",
+  "model": "linear",
+  "yaw": 0.174983
+ },
+ "fov": {
+  "kind": "Hor169",
+  "min": 75,
+  "max": 100,
+  "default": 90,
+  "claim": "practice",
+  "note": "Convention not confirmed"
+ },
+ "sights": [
+  {
+   "id": "ads1",
+   "name": "Zoom",
+   "setting": "Zoom Sensitivity Scaling (off by default) with a slider per ",
+   "model": "unknown",
+   "zoom": 1.35,
+   "note": "How this slider scales was not established by any source found."
+  }
+ ],
+ "options": [],
+ "skills": {
+  "flick": 1,
+  "tracking": 1,
+  "precision": 1.1
+ },
+ "testDrills": {
+  "flick": "shared.flick_field",
+  "tracking": "shared.crossing_rail",
+  "precision": "shared.fine_marks"
+ },
+ "references": [],
+ "evidence": [
+  {
+   "url": "https://keymap.io/sensitivity-converter/",
+   "kind": "community",
+   "claim": "0.174983, two community datasets within about 1%",
+   "accessed": "2026-12-30"
+  },
+  {
+   "url": "https://www.mouse-sensitivity.com/forums/topic/370-squad/page/3/",
+   "kind": "community",
+   "claim": "GlobalSensitivity and zoom scaling option (search-result snippet; page refuses automated fetch)",
+   "accessed": "2026-12-30"
+  },
+  {
+   "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2070137778",
+   "kind": "community",
+   "claim": "Post Scriptum/Squad 44 guide on SoldierZoomSensitivities (search-result snippet)",
+   "accessed": "2026-12-30"
+  },
+  {
+   "url": "https://sens-converter-0422.pages.dev/game/squad/",
+   "kind": "community",
+   "claim": "0.022, appears to be a placeholder default",
+   "accessed": "2026-12-30"
+  }
+ ],
+ "conflicts": [
+  "0.022 on one site that uses it as a default for many games."
+ ],
+ "missing": [
+  "No physically measured (sens, DPI, cm/360) pair found from a source independent of the formula; published cm/360 figures seen are calculator outputs and are listed under evidence only.",
+  "Slider and FOV ranges and defaults.",
+  "Exact in-game menu label and path of the mouse sensitivity setting not confirmed; settingName is descriptive.",
+  "The slider limits are not confirmed, so wide limits are used."
+ ]
+}

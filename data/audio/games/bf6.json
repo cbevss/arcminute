@@ -1,0 +1,110 @@
+{
+ "schema": "arcminute.audio-game/1",
+ "game": "bf6",
+ "about": "Close street fights inside a loud battle.",
+ "presets": [
+  {
+   "id": "street",
+   "name": "Side Street",
+   "about": "Movement between shops and a road.",
+   "drill": "partition",
+   "env": "street",
+   "level": "intermediate",
+   "focus": [
+    "environment"
+   ],
+   "tune": {
+    "set": {
+     "near": 4,
+     "far": 18,
+     "length": 3,
+     "noise": 8
+    },
+    "moves": [
+     "run",
+     "sprint"
+    ]
+   }
+  },
+  {
+   "id": "breach",
+   "name": "Which Wall Breaks",
+   "about": "Breaking material from any side.",
+   "drill": "blindturn",
+   "env": "yard",
+   "level": "intermediate",
+   "focus": [
+    "direction",
+    "reaction"
+   ],
+   "tune": {
+    "set": {
+     "near": 3,
+     "far": 14,
+     "repeats": 1,
+     "window": 2.8,
+     "elev": 15
+    },
+    "sounds": [
+     "env.break",
+     "env.wallhit",
+     "fight.explosion"
+    ],
+    "speed": 0.3
+   }
+  },
+  {
+   "id": "clear",
+   "name": "Clear the Room",
+   "about": "Hold the ways in while the battle goes on.",
+   "drill": "exit",
+   "env": "kit",
+   "level": "intermediate",
+   "focus": [
+    "preaim"
+   ],
+   "tune": {
+    "set": {
+     "noise": 10,
+     "length": 4,
+     "fakes": 0.3,
+     "window": 1.7
+    },
+    "moves": [
+     "run",
+     "sprint"
+    ]
+   },
+   "room": {
+    "wall": "brick",
+    "floor": "debris"
+   }
+  },
+  {
+   "id": "squad",
+   "name": "Squad Steps",
+   "about": "Follow one runner among several.",
+   "drill": "routes",
+   "env": "yard",
+   "level": "intermediate",
+   "focus": [
+    "multi"
+   ],
+   "tune": {
+    "set": {
+     "sources": 3,
+     "near": 4,
+     "far": 18,
+     "noise": 5
+    },
+    "moves": [
+     "run",
+     "sprint"
+    ]
+   },
+   "room": {
+    "floor": "debris"
+   }
+  }
+ ]
+}

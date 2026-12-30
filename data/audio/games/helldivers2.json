@@ -1,0 +1,112 @@
+{
+ "schema": "arcminute.audio-game/1",
+ "game": "helldivers2",
+ "about": "Swarms from all sides under constant explosions.",
+ "presets": [
+  {
+   "id": "swarm",
+   "name": "Edges of the Swarm",
+   "about": "Which side is the nearest one on?",
+   "drill": "blindturn",
+   "env": "ring",
+   "level": "intermediate",
+   "focus": [
+    "direction"
+   ],
+   "tune": {
+    "set": {
+     "noise": 14,
+     "near": 3,
+     "far": 16,
+     "distract": 2,
+     "elev": 0,
+     "repeats": 4
+    },
+    "sounds": [
+     "step.dirt.heavy",
+     "step.sand.heavy",
+     "fight.mech"
+    ],
+    "distract": [
+     "fight.explosion",
+     "fight.auto",
+     "env.wind"
+    ]
+   }
+  },
+  {
+   "id": "heavy",
+   "name": "The Big One",
+   "about": "One heavy walker among light ones.",
+   "drill": "routes",
+   "env": "ring",
+   "level": "intermediate",
+   "focus": [
+    "multi"
+   ],
+   "tune": {
+    "set": {
+     "sources": 3,
+     "near": 5,
+     "far": 20,
+     "speed": 0.8,
+     "similar": 0
+    },
+    "moves": [
+     "heavy",
+     "light",
+     "run"
+    ]
+   }
+  },
+  {
+   "id": "range",
+   "name": "Danger Close",
+   "about": "How far away did that land?",
+   "drill": "nearfar",
+   "env": "ring",
+   "level": "intermediate",
+   "focus": [
+    "distance"
+   ],
+   "tune": {
+    "set": {
+     "near": 5,
+     "far": 80,
+     "exact": 0,
+     "repeats": 1
+    },
+    "sounds": [
+     "fight.explosion"
+    ]
+   }
+  },
+  {
+   "id": "under",
+   "name": "Under the Barrage",
+   "about": "Pick a device out of a barrage.",
+   "drill": "signal",
+   "env": "ring",
+   "level": "advanced",
+   "focus": [
+    "discrimination"
+   ],
+   "tune": {
+    "set": {
+     "noise": 16,
+     "distract": 5
+    },
+    "sounds": [
+     "eq.activate",
+     "eq.deploy",
+     "eq.reload"
+    ],
+    "distract": [
+     "fight.explosion",
+     "fight.auto",
+     "fight.burst"
+    ]
+   }
+  }
+ ]
+}

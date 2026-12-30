@@ -1,0 +1,121 @@
+{
+ "schema": "arcminute.game/1",
+ "id": "overwatch2",
+ "name": "Overwatch 2",
+ "build": "Not recorded",
+ "checked": "2026-12-30",
+ "hip": {
+  "setting": "Sensitivity (%)",
+  "min": 0.01,
+  "max": 100,
+  "step": 0.01,
+  "default": 5,
+  "claim": "practice",
+  "model": "linear",
+  "yaw": 0.0066
+ },
+ "fov": {
+  "kind": "Hor169",
+  "min": 80,
+  "max": 103,
+  "default": 103,
+  "claim": "practice",
+  "note": "Horizontal degrees at 16:9 (103 H = 70.53 V)"
+ },
+ "sights": [
+  {
+   "id": "wide",
+   "name": "Ashe sight",
+   "setting": "Relative Aim Sensitivity While Zoomed",
+   "model": "ratio",
+   "unit": 100,
+   "default": 30,
+   "min": 0.01,
+   "max": 100,
+   "step": 0.01,
+   "zoom": 1.943
+  },
+  {
+   "id": "scope",
+   "name": "Widowmaker and Ana scope",
+   "setting": "Relative Aim Sensitivity While Zoomed",
+   "model": "ratio",
+   "unit": 100,
+   "default": 30,
+   "min": 0.01,
+   "max": 100,
+   "step": 0.01,
+   "zoom": 2.639
+  }
+ ],
+ "options": [],
+ "skills": {
+  "flick": 0.9,
+  "tracking": 1.4,
+  "switching": 0.9
+ },
+ "testDrills": {
+  "flick": "shared.flick_field",
+  "tracking": "shared.crossing_rail",
+  "switching": "shared.pair_switch"
+ },
+ "references": [],
+ "evidence": [
+  {
+   "url": "https://github.com/KovaaK/SensitivityMatcher",
+   "kind": "measurement",
+   "claim": "Overwatch preset 0.0066 in the turn-measuring tool",
+   "accessed": "2026-12-30"
+  },
+  {
+   "url": "https://steamdb.com/en/tools/sens-converter/overwatch-2",
+   "kind": "community",
+   "claim": "0.0066; step 0.01; 4.24 @ 800 = 40.8 cm, 4.5 @ 800 = 38.5 cm (calculator output, NOT an independent measurement)",
+   "accessed": "2026-12-30"
+  },
+  {
+   "url": "https://sensswap.com/guides/game-yaw-values/",
+   "kind": "community",
+   "claim": "0.0066",
+   "accessed": "2026-12-30"
+  },
+  {
+   "url": "https://miniwebtool.com/game-sensitivity-converter/",
+   "kind": "community",
+   "claim": "0.0066",
+   "accessed": "2026-12-30"
+  },
+  {
+   "url": "https://csdb.gg/sensitivity-converter/?dpi=400&sens=2.9",
+   "kind": "community",
+   "claim": "0.0066; 5.0 @ 800 = 34.6 cm (calculator output, NOT an independent measurement)",
+   "accessed": "2026-12-30"
+  },
+  {
+   "url": "https://www.mouse-sensitivity.com/forums/topic/268-overwatch-2/page/8/",
+   "kind": "community",
+   "claim": "Zoom FOV 30 deg vertical (Widowmaker/Ana), 40 deg vertical (Ashe); FOV 103 horizontal; zoom percent 0.01-100 default 30; 37.89 and 51.47 match values (search-result snippet; page refuses automated fetch)",
+   "accessed": "2026-12-30"
+  },
+  {
+   "url": "https://us.forums.blizzard.com/en/overwatch/t/is-there-a-general-rule-of-thumb-for-setting-the-relative-scoped-aim-sens/584513",
+   "kind": "community",
+   "claim": "User post on Blizzard forum: 37.94 / 51.44 match values",
+   "accessed": "2026-12-30"
+  },
+  {
+   "url": "https://us.forums.blizzard.com/en/overwatch/t/sensitivity-settings-of-overwatch-pros/355820",
+   "kind": "community",
+   "claim": "User post: 400 DPI sens 8.5 = 40.75 cm; equals the formula to 4 digits, so probably calculated",
+   "accessed": "2026-12-30"
+  }
+ ],
+ "conflicts": [
+  "Match values differ slightly by source (37.89 vs 37.94, 51.47 vs 51.44); 37.89 and 51.47 recomputed exactly from 30/40 deg."
+ ],
+ "missing": [
+  "No physically measured (sens, DPI, cm/360) pair found from a source independent of the formula; published cm/360 figures seen are calculator outputs and are listed under evidence only.",
+  "No Blizzard document for the constant or zoom FOVs.",
+  "Zoom behaviour of other scoped heroes."
+ ]
+}

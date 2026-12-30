@@ -1,0 +1,107 @@
+{
+ "schema": "arcminute.audio-game/1",
+ "game": "titanfall2",
+ "about": "Wall runs and long slides at high speed, with heavy machines nearby.",
+ "presets": [
+  {
+   "id": "wallrun",
+   "name": "Wall Run",
+   "about": "Very fast passes around you.",
+   "drill": "follow",
+   "env": "ring",
+   "level": "advanced",
+   "focus": [
+    "tracking"
+   ],
+   "tune": {
+    "set": {
+     "speed": 1.7,
+     "near": 5,
+     "far": 20,
+     "tol": 26
+    },
+    "moves": [
+     "sprint",
+     "slide"
+    ]
+   }
+  },
+  {
+   "id": "drop",
+   "name": "Drop In",
+   "about": "Landings above and around you.",
+   "drill": "blindturn",
+   "env": "ring",
+   "level": "intermediate",
+   "focus": [
+    "direction",
+    "vertical"
+   ],
+   "tune": {
+    "set": {
+     "elev": 60,
+     "near": 4,
+     "far": 26,
+     "repeats": 1,
+     "window": 3
+    },
+    "sounds": [
+     "step.metal.land",
+     "step.dirt.land",
+     "fight.impact"
+    ]
+   }
+  },
+  {
+   "id": "giant",
+   "name": "Next to a Giant",
+   "about": "Light steps beside heavy ones.",
+   "drill": "routes",
+   "env": "ring",
+   "level": "intermediate",
+   "focus": [
+    "multi"
+   ],
+   "tune": {
+    "set": {
+     "sources": 3,
+     "near": 5,
+     "far": 18,
+     "similar": 0,
+     "speed": 1.2
+    },
+    "moves": [
+     "light",
+     "heavy",
+     "sprint"
+    ]
+   }
+  },
+  {
+   "id": "catch",
+   "name": "Catch the Landing",
+   "about": "A sound, then a target already moving.",
+   "drill": "sight",
+   "env": "ring",
+   "level": "intermediate",
+   "focus": [
+    "preaim"
+   ],
+   "tune": {
+    "set": {
+     "near": 8,
+     "far": 28,
+     "delay0": 0.3,
+     "delay1": 0.8,
+     "moving": 1,
+     "window": 1.7,
+     "size": 1.3
+    },
+    "sounds": [
+     "step",
+     "eq.activate"
+    ]
+   }
+  }
+ ]
+}

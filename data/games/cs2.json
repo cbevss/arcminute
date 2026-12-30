@@ -1,0 +1,154 @@
+{
+ "schema": "arcminute.game/1",
+ "id": "cs2",
+ "name": "Counter-Strike 2",
+ "build": "Not recorded",
+ "checked": "2026-12-30",
+ "hip": {
+  "setting": "Mouse Sensitivity",
+  "min": 0.01,
+  "max": 8,
+  "step": 0.001,
+  "default": 1.25,
+  "claim": "practice",
+  "model": "linear",
+  "yaw": 0.022
+ },
+ "fov": {
+  "kind": "Hor43",
+  "min": 90,
+  "max": 90,
+  "default": 90,
+  "claim": "practice",
+  "note": "Horizontal degrees on a 4:3 base, Hor+ (90 => 106.26 at 16:9); not user-changeable without cheats",
+  "fixed": true
+ },
+ "sights": [
+  {
+   "id": "awp1",
+   "name": "AWP, first zoom",
+   "setting": "Zoom Sensitivity Multiplier",
+   "model": "degrees",
+   "zoomDeg": 40,
+   "hipDeg": 90,
+   "zoom": 2.25,
+   "max": 5,
+   "step": 0.001
+  },
+  {
+   "id": "awp2",
+   "name": "AWP, second zoom",
+   "setting": "Zoom Sensitivity Multiplier",
+   "model": "degrees",
+   "zoomDeg": 10,
+   "hipDeg": 90,
+   "zoom": 9.0,
+   "max": 5,
+   "step": 0.001
+  },
+  {
+   "id": "ssg2",
+   "name": "SSG 08, second zoom",
+   "setting": "Zoom Sensitivity Multiplier",
+   "model": "degrees",
+   "zoomDeg": 15,
+   "hipDeg": 90,
+   "zoom": 6.0,
+   "max": 5,
+   "step": 0.001
+  },
+  {
+   "id": "aug",
+   "name": "AUG and SG 553",
+   "setting": "Zoom Sensitivity Multiplier",
+   "model": "degrees",
+   "zoomDeg": 45,
+   "hipDeg": 90,
+   "zoom": 2.0,
+   "max": 5,
+   "step": 0.001,
+   "note": "Zoom angles date from the previous game."
+  }
+ ],
+ "options": [],
+ "skills": {
+  "flick": 1.2,
+  "tracking": 0.7,
+  "precision": 1.2
+ },
+ "testDrills": {
+  "flick": "shared.flick_field",
+  "tracking": "shared.crossing_rail",
+  "precision": "cs2.long_offset"
+ },
+ "references": [],
+ "evidence": [
+  {
+   "url": "https://github.com/ValveSoftware/source-sdk-2013/blob/master/src/game/client/in_mouse.cpp",
+   "kind": "engine-docs",
+   "claim": "Source SDK: m_yaw default 0.022, m_pitch 0.022; view yaw -= m_yaw * mouse_x (Source 1 code, CS2 itself is Source 2)",
+   "accessed": "2026-12-30"
+  },
+  {
+   "url": "https://csdb.gg/command/m-yaw/",
+   "kind": "community",
+   "claim": "CS2 m_yaw default 0.022, usable without sv_cheats",
+   "accessed": "2026-12-30"
+  },
+  {
+   "url": "https://csdb.gg/command/zoom-sensitivity-ratio/",
+   "kind": "community",
+   "claim": "zoom_sensitivity_ratio default 1.0",
+   "accessed": "2026-12-30"
+  },
+  {
+   "url": "https://liquipedia.net/counterstrike/Mouse_Settings",
+   "kind": "community",
+   "claim": "Turn circumference = 360 / (CPI * sensitivity * m_yaw) (search-result snippet; page refuses automated fetch)",
+   "accessed": "2026-12-30"
+  },
+  {
+   "url": "https://keymap.io/sensitivity-converter/",
+   "kind": "community",
+   "claim": "0.022, page claims engine default plus in-game 360 check",
+   "accessed": "2026-12-30"
+  },
+  {
+   "url": "https://github.com/KovaaK/SensitivityMatcher",
+   "kind": "measurement",
+   "claim": "Quake/Source preset 0.022",
+   "accessed": "2026-12-30"
+  },
+  {
+   "url": "https://steamdb.com/en/tools/sens-converter/cs2",
+   "kind": "community",
+   "claim": "1.3 @ 800 = 40 cm, 1.273 @ 800 = 40.8 cm; menu step 0.001 (calculator output, NOT an independent measurement)",
+   "accessed": "2026-12-30"
+  },
+  {
+   "url": "https://cs2cm360-com.pages.dev/pro-cm360/",
+   "kind": "community",
+   "claim": "@400 DPI: 3.09=33.6, 2=52, 1.66=62.6, 1.5=69.3 cm (calculator output, NOT an independent measurement)",
+   "accessed": "2026-12-30"
+  },
+  {
+   "url": "https://gamehub-sea.pages.dev/guides/cs2-weapon-guide-awp-guide",
+   "kind": "community",
+   "claim": "AWP zoom FOV 40/10, SSG 08 40/15 (search-result snippet; page refuses automated fetch)",
+   "accessed": "2026-12-30"
+  },
+  {
+   "url": "https://www.gosugamers.net/counterstrike/news/51346-analysis-is-0-81893-really-the-best-zoom-sensitivity",
+   "kind": "community",
+   "claim": "zoom ratio analysis, 0.818933 (CS:GO era)",
+   "accessed": "2026-12-30"
+  }
+ ],
+ "conflicts": [],
+ "missing": [
+  "No physically measured (sens, DPI, cm/360) pair found from a source independent of the formula; published cm/360 figures seen are calculator outputs and are listed under evidence only.",
+  "Menu slider min/max.",
+  "SCAR-20 / G3SG1 zoom FOV; AUG/SG 553 value not reconfirmed for CS2.",
+  "The slider limits are not confirmed, so wide limits are used."
+ ]
+}

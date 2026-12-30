@@ -1,0 +1,112 @@
+{
+ "schema": "arcminute.audio-game/1",
+ "game": "squad",
+ "about": "Large distances and long patience, with vehicles in the background.",
+ "presets": [
+  {
+   "id": "contact",
+   "name": "Contact, How Far",
+   "about": "Fire at 30 to 100 metres.",
+   "drill": "nearfar",
+   "env": "ring",
+   "level": "advanced",
+   "focus": [
+    "distance"
+   ],
+   "tune": {
+    "set": {
+     "near": 30,
+     "far": 100,
+     "exact": 1,
+     "repeats": 2
+    },
+    "sounds": [
+     "fight.burst",
+     "fight.far",
+     "fight.auto"
+    ]
+   }
+  },
+  {
+   "id": "bearing",
+   "name": "Give a Bearing",
+   "about": "Very precise direction calls. Accuracy counts, speed does not.",
+   "drill": "blindturn",
+   "env": "ring",
+   "level": "intermediate",
+   "focus": [
+    "direction"
+   ],
+   "tune": {
+    "set": {
+     "near": 20,
+     "far": 90,
+     "repeats": 4,
+     "elev": 0,
+     "window": 8
+    },
+    "sounds": [
+     "fight.burst",
+     "fight.far"
+    ],
+    "full": 2,
+    "none": 30,
+    "speed": 0
+   }
+  },
+  {
+   "id": "wood",
+   "name": "Patrol in the Wood",
+   "about": "Several people pass through the trees.",
+   "drill": "routes",
+   "env": "woods",
+   "level": "intermediate",
+   "focus": [
+    "multi"
+   ],
+   "tune": {
+    "set": {
+     "sources": 4,
+     "near": 8,
+     "far": 24,
+     "speed": 0.9,
+     "length": 16
+    },
+    "moves": [
+     "walk",
+     "run"
+    ]
+   },
+   "room": {
+    "floor": "grass"
+   }
+  },
+  {
+   "id": "vehicle",
+   "name": "Vehicle or Not",
+   "about": "Pick steps next to engines and wind.",
+   "drill": "signal",
+   "env": "woods",
+   "level": "intermediate",
+   "focus": [
+    "discrimination"
+   ],
+   "tune": {
+    "set": {
+     "noise": 9,
+     "distract": 3,
+     "near": 5,
+     "far": 20
+    },
+    "sounds": [
+     "step",
+     "eq.gear"
+    ],
+    "distract": [
+     "env.vehicle",
+     "env.wind"
+    ]
+   }
+  }
+ ]
+}

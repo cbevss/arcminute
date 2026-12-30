@@ -1,0 +1,188 @@
+{
+ "schema": "arcminute.audio-game/1",
+ "game": "cs2",
+ "about": "Steps differ clearly by surface, and running, walking and landing each tell you something.",
+ "presets": [
+  {
+   "id": "surface",
+   "name": "Metal, Stone or Wood",
+   "about": "Find the steps on the ground you are told about.",
+   "drill": "signal",
+   "env": "yard",
+   "level": "intermediate",
+   "focus": [
+    "discrimination"
+   ],
+   "tune": {
+    "set": {
+     "near": 4,
+     "far": 14,
+     "distract": 2,
+     "similar": 1,
+     "repeats": 4
+    },
+    "sounds": [
+     "step.metal.run",
+     "step.concrete.run",
+     "step.wood.run",
+     "step.gravel.run",
+     "step.tile.run"
+    ]
+   }
+  },
+  {
+   "id": "runwalk",
+   "name": "Run Then Walk",
+   "about": "They run, then drop to a walk. Track them through the quiet part.",
+   "drill": "follow",
+   "env": "yard",
+   "level": "intermediate",
+   "focus": [
+    "tracking"
+   ],
+   "tune": {
+    "set": {
+     "silence": 0.3,
+     "near": 4,
+     "far": 14,
+     "tol": 18
+    },
+    "moves": [
+     "run",
+     "slow"
+    ]
+   },
+   "room": {
+    "floor": "concrete"
+   }
+  },
+  {
+   "id": "site",
+   "name": "Into the Site",
+   "about": "Wait on the entrance they choose. Fast, narrow peeks.",
+   "drill": "exit",
+   "env": "kit",
+   "level": "advanced",
+   "focus": [
+    "preaim"
+   ],
+   "tune": {
+    "set": {
+     "size": 0.8,
+     "window": 1.1,
+     "fakes": 0.5,
+     "moving": 1
+    },
+    "moves": [
+     "run",
+     "walk"
+    ]
+   },
+   "room": {
+    "floor": "concrete",
+    "wall": "brick"
+   }
+  },
+  {
+   "id": "bomb",
+   "name": "Which One Was It",
+   "about": "Similar handling sounds from different directions.",
+   "drill": "signal",
+   "env": "warehouse",
+   "level": "advanced",
+   "focus": [
+    "discrimination"
+   ],
+   "tune": {
+    "set": {
+     "near": 4,
+     "far": 16,
+     "distract": 4,
+     "similar": 1
+    },
+    "sounds": [
+     "eq.magout",
+     "eq.magin",
+     "eq.swap",
+     "eq.deploy",
+     "eq.throw"
+    ]
+   }
+  },
+  {
+   "id": "distance",
+   "name": "Long, Mid or Close",
+   "about": "Running steps on concrete at map distances.",
+   "drill": "nearfar",
+   "env": "yard",
+   "level": "intermediate",
+   "focus": [
+    "distance"
+   ],
+   "tune": {
+    "set": {
+     "near": 4,
+     "far": 28,
+     "exact": 0,
+     "repeats": 4
+    },
+    "sounds": [
+     "step.concrete.run",
+     "step.metal.run"
+    ]
+   }
+  },
+  {
+   "id": "tunnel",
+   "name": "Tunnel Echo",
+   "about": "Steps in hard, echoing passages where the room smears direction.",
+   "drill": "partition",
+   "env": "tunnels",
+   "level": "intermediate",
+   "focus": [
+    "environment"
+   ],
+   "tune": {
+    "set": {
+     "near": 4,
+     "far": 16,
+     "length": 3
+    },
+    "moves": [
+     "run"
+    ]
+   },
+   "room": {
+    "reverb": 1.4
+   }
+  },
+  {
+   "id": "land",
+   "name": "Drop Down",
+   "about": "A single landing. Turn to it at once.",
+   "drill": "blindturn",
+   "env": "yard",
+   "level": "advanced",
+   "focus": [
+    "direction",
+    "reaction"
+   ],
+   "tune": {
+    "set": {
+     "near": 3,
+     "far": 14,
+     "elev": 0,
+     "repeats": 1,
+     "length": 0.4,
+     "window": 2.4
+    },
+    "sounds": [
+     "step.concrete.land",
+     "step.metal.land",
+     "step.wood.land"
+    ],
+    "speed": 0.3
+   }
+  }
+ ]
+}

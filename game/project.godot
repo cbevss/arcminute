@@ -1,0 +1,49 @@
+config_version=5
+
+[application]
+config/name="Arcminute"
+config/version="1.0.0"
+config/description="Free offline aim trainer and blind sensitivity test"
+run/main_scene="res://main.tscn"
+config/features=PackedStringArray("4.7", "C#", "Forward Plus")
+config/icon="res://icon.svg"
+config/use_custom_user_dir=true
+config/custom_user_dir_name="Arcminute"
+boot_splash/show_image=false
+boot_splash/bg_color=Color(0.082, 0.09, 0.094, 1)
+run/delta_smoothing=false
+
+[audio]
+driver/output_latency=10
+
+[display]
+window/size/viewport_width=1920
+window/size/viewport_height=1080
+window/size/mode=0
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
+window/vsync/vsync_mode=0
+window/dpi/allow_hidpi=true
+
+[dotnet]
+project/assembly_name="Arcminute"
+
+[input_devices]
+buffering/agile_event_flushing=true
+
+[rendering]
+rendering_device/driver.windows="vulkan"
+rendering_device/vsync/frame_queue_size=2
+rendering_device/vsync/swapchain_image_count=3
+environment/defaults/default_clear_color=Color(0.118, 0.125, 0.133, 1)
+anti_aliasing/quality/msaa_3d=2
+lights_and_shadows/directional_shadow/size=1024
+occlusion_culling/use_occlusion_culling=false
+textures/vram_compression/import_s3tc_bptc=true
+
+[shader_globals]
+arc_wall={ "type": "color", "value": Color(0.30, 0.32, 0.335, 1) }
+arc_edge={ "type": "color", "value": Color(0.60, 0.61, 0.60, 1) }
+arc_floor={ "type": "color", "value": Color(0.165, 0.175, 0.184, 1) }
+arc_line={ "type": "color", "value": Color(0.52, 0.53, 0.52, 1) }
+arc_fog={ "type": "color", "value": Color(0.20, 0.212, 0.224, 1) }

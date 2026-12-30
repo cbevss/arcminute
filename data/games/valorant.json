@@ -1,0 +1,155 @@
+{
+ "schema": "arcminute.game/1",
+ "id": "valorant",
+ "name": "VALORANT",
+ "build": "release-13.11 (build 2026-11-24, per valorant-api.com)",
+ "checked": "2026-12-30",
+ "hip": {
+  "setting": "Sensitivity: Aim",
+  "min": 0.01,
+  "max": 10,
+  "step": 0.001,
+  "default": 0.4,
+  "claim": "practice",
+  "model": "linear",
+  "yaw": 0.07
+ },
+ "fov": {
+  "kind": "Hor169",
+  "min": 103,
+  "max": 103,
+  "default": 103,
+  "claim": "practice",
+  "note": "Horizontal degrees at 16:9, fixed (no setting)",
+  "fixed": true
+ },
+ "sights": [
+  {
+   "id": "op1",
+   "name": "Operator, first zoom",
+   "setting": "Scoped Sensitivity Multiplier",
+   "model": "distance",
+   "coef": 1.7778,
+   "zoom": 2.5,
+   "note": "Community analysis describes a match at the screen edge at 1.0."
+  },
+  {
+   "id": "op2",
+   "name": "Operator, second zoom",
+   "setting": "Scoped Sensitivity Multiplier",
+   "model": "distance",
+   "coef": 1.7778,
+   "zoom": 5,
+   "note": "Community analysis describes a match at the screen edge at 1.0."
+  },
+  {
+   "id": "marshal",
+   "name": "Marshal and Outlaw",
+   "setting": "Scoped Sensitivity Multiplier",
+   "model": "distance",
+   "coef": 1.7778,
+   "zoom": 3.5,
+   "note": "Community analysis describes a match at the screen edge at 1.0."
+  },
+  {
+   "id": "guardian",
+   "name": "Guardian sight",
+   "setting": "ADS Sensitivity Multiplier",
+   "model": "distance",
+   "coef": 1.7778,
+   "zoom": 1.5,
+   "note": "Community analysis describes a match at the screen edge at 1.0."
+  },
+  {
+   "id": "rifle",
+   "name": "Rifle sight",
+   "setting": "ADS Sensitivity Multiplier",
+   "model": "distance",
+   "coef": 1.7778,
+   "zoom": 1.25,
+   "note": "Community analysis describes a match at the screen edge at 1.0."
+  }
+ ],
+ "options": [],
+ "skills": {
+  "flick": 1.2,
+  "tracking": 0.6,
+  "precision": 1.2
+ },
+ "testDrills": {
+  "flick": "shared.flick_field",
+  "tracking": "shared.crossing_rail",
+  "precision": "shared.fine_marks"
+ },
+ "references": [],
+ "evidence": [
+  {
+   "url": "https://steamdb.com/en/tools/sens-converter/valorant",
+   "kind": "community",
+   "claim": "0.07; menu step 0.001; 0.4 @ 800 = 40.8 cm, 0.409 @ 800 = 39.9 cm (calculator output, NOT an independent measurement)",
+   "accessed": "2026-12-30"
+  },
+  {
+   "url": "https://sensswap.com/guides/game-yaw-values/",
+   "kind": "community",
+   "claim": "0.07",
+   "accessed": "2026-12-30"
+  },
+  {
+   "url": "https://miniwebtool.com/game-sensitivity-converter/",
+   "kind": "community",
+   "claim": "0.07",
+   "accessed": "2026-12-30"
+  },
+  {
+   "url": "https://csdb.gg/sensitivity-converter/?dpi=400&sens=2.9",
+   "kind": "community",
+   "claim": "0.07",
+   "accessed": "2026-12-30"
+  },
+  {
+   "url": "https://www.recharge.com/blog/en-gb/mouse-sensitivity-converter-calculator-for-23-fps-games",
+   "kind": "community",
+   "claim": "0.07",
+   "accessed": "2026-12-30"
+  },
+  {
+   "url": "https://keymap.io/sensitivity-converter/",
+   "kind": "community",
+   "claim": "0.07, page claims developer documentation and a 360 check; no link to either",
+   "accessed": "2026-12-30"
+  },
+  {
+   "url": "https://valorant-api.com/v1/weapons",
+   "kind": "community",
+   "claim": "Zoom multipliers: Operator 2.5 (DualZoom), Marshal/Outlaw 3.5, Warden 2, Guardian 1.5, Vandal/Phantom/Bulldog 1.25, Spectre/Stinger/Ares/Odin 1.15; third-party mirror of game data",
+   "accessed": "2026-12-30"
+  },
+  {
+   "url": "https://win.gg/news/the-complete-guide-to-effectively-using-the-operator-in-valorant/",
+   "kind": "community",
+   "claim": "Operator maximum zoom 5x (from a search-result snippet that did not say which listed page it came from; this Operator guide is the likely one, not opened)",
+   "accessed": "2026-12-30"
+  },
+  {
+   "url": "https://mouse-sensitivity.com/forums/topic/6717-valorant/page/2",
+   "kind": "community",
+   "claim": "ADS at 1.0 corresponds to 100% horizontal monitor distance; fixed 103 FOV; range 0.01-10 default 1 (search-result snippet; page refuses automated fetch)",
+   "accessed": "2026-12-30"
+  },
+  {
+   "url": "https://www.setup.gg/game/valorant/best-sens/",
+   "kind": "community",
+   "claim": "ADS and Scoped multipliers default 1.0; eDPI 240/280/320 = 54.4/46.7/40.8 cm (calculator output, NOT an independent measurement)",
+   "accessed": "2026-12-30"
+  }
+ ],
+ "conflicts": [
+  "Marshal zoom: 3.5x in game-data mirror vs 2.5x in an older weapon guide; 3.5x used."
+ ],
+ "missing": [
+  "No physically measured (sens, DPI, cm/360) pair found from a source independent of the formula; published cm/360 figures seen are calculator outputs and are listed under evidence only.",
+  "No Riot document stating 0.07 or the ADS scaling rule was opened.",
+  "ADS/Scoped multiplier min, max, step."
+ ]
+}

@@ -1,0 +1,106 @@
+{
+ "schema": "arcminute.audio-game/1",
+ "game": "haloinfinite",
+ "about": "Mid-range arenas with ramps, lifts and long jumps.",
+ "presets": [
+  {
+   "id": "ramp",
+   "name": "Ramp Above",
+   "about": "Movement on the ramps around you.",
+   "drill": "whichfloor",
+   "env": "carpark",
+   "level": "intermediate",
+   "focus": [
+    "vertical"
+   ],
+   "tune": {
+    "set": {
+     "length": 2.6,
+     "window": 4
+    },
+    "moves": [
+     "run",
+     "heavy"
+    ]
+   },
+   "room": {
+    "floor": "metal"
+   }
+  },
+  {
+   "id": "strafe",
+   "name": "Strafing Steps",
+   "about": "Steady movement at mid range.",
+   "drill": "follow",
+   "env": "yard",
+   "level": "intermediate",
+   "focus": [
+    "tracking"
+   ],
+   "tune": {
+    "set": {
+     "near": 6,
+     "far": 16,
+     "tol": 16
+    },
+    "moves": [
+     "run"
+    ]
+   },
+   "room": {
+    "floor": "metal"
+   }
+  },
+  {
+   "id": "pickup",
+   "name": "Who Took It",
+   "about": "A pick-up sound on the far side.",
+   "drill": "signal",
+   "env": "yard",
+   "level": "intermediate",
+   "focus": [
+    "discrimination"
+   ],
+   "tune": {
+    "set": {
+     "near": 7,
+     "far": 20,
+     "distract": 3
+    },
+    "sounds": [
+     "eq.interact",
+     "eq.swap",
+     "eq.activate",
+     "step.metal.run"
+    ]
+   }
+  },
+  {
+   "id": "ways",
+   "name": "Four Ways In",
+   "about": "Hold the middle and read each entrance.",
+   "drill": "exit",
+   "env": "kit",
+   "level": "intermediate",
+   "focus": [
+    "preaim"
+   ],
+   "tune": {
+    "set": {
+     "length": 5,
+     "window": 2.4,
+     "size": 1.15,
+     "moving": 0.6
+    },
+    "moves": [
+     "run"
+    ]
+   },
+   "room": {
+    "floor": "metal",
+    "wall": "concrete",
+    "size": 1.2
+   }
+  }
+ ]
+}

@@ -1,0 +1,7 @@
+ok   overwatch2.beacon_round                perfect  938  spam   44  idle    0    28s est   66s
+ok   overwatch2.dash_behind                 perfect  966  spam   51  idle    0    63s est   66s
+ok   overwatch2.falling_catch               perfect  928  spam    0  idle    0    36s est   58s
+ok   overwatch2.marked_first                perfect  867  spam    4  idle    0    43s est   71s
+ok   overwatch2.rising_arc                  perfect  991  spam   88  idle    0    59s est   63s
+ok   overwatch2.sharp_turns                 perfect  997  spam   37  idle  110    63s est   66s
+6 drills, 54 runs, 0 problems

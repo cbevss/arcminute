@@ -1,0 +1,7 @@
+ok   cs2.burst_wait_burst                   perfect  896  spam   47  idle    0    29s est   60s
+ok   cs2.counter_step                       perfect  831  spam   28  idle    0    31s est   52s
+ok   cs2.crossing_pair                      perfect  877  spam   62  idle    0    31s est   54s
+ok   cs2.edge_by_edge                       perfect  751  spam    4  idle    0    44s est   59s
+ok   cs2.long_offset                        perfect  994  spam   72  idle    0    36s est   82s
+ok   cs2.sudden_rush                        perfect  920  spam  115  idle    0    42s est   71s
+6 drills, 54 runs, 0 problems

@@ -1,0 +1,444 @@
+{
+ "schema": "arcminute.room/1",
+ "id": "warehouse",
+ "name": "Warehouse",
+ "about": "A tall concrete hall with metal racks, a row of offices and a walkway above them.",
+ "ambience": "machine",
+ "noise": -48,
+ "light": 1.0,
+ "outdoor": false,
+ "rooms": [
+  {
+   "id": "hall",
+   "name": "Main hall",
+   "box": [
+    -18,
+    0.0,
+    -11,
+    14,
+    8.0,
+    11
+   ],
+   "wall": "metal",
+   "floor": "concrete",
+   "ceil": "metal",
+   "open": [],
+   "patches": [
+    {
+     "box": [
+      -18,
+      -11,
+      -13,
+      11
+     ],
+     "mat": "metal"
+    }
+   ]
+  },
+  {
+   "id": "office",
+   "name": "Dispatch office",
+   "box": [
+    14,
+    0.0,
+    -11,
+    21,
+    2.8,
+    -3
+   ],
+   "wall": "plaster",
+   "floor": "carpet",
+   "ceil": "plaster",
+   "open": [],
+   "patches": []
+  },
+  {
+   "id": "dock",
+   "name": "Loading dock",
+   "box": [
+    14,
+    0.0,
+    -3,
+    21,
+    2.8,
+    11
+   ],
+   "wall": "concrete",
+   "floor": "rubber",
+   "ceil": "plaster",
+   "open": [],
+   "patches": []
+  },
+  {
+   "id": "walkway",
+   "name": "Upper walkway",
+   "box": [
+    14,
+    3,
+    -11,
+    21,
+    7.6,
+    11
+   ],
+   "wall": "metal",
+   "floor": "metal",
+   "ceil": "metal",
+   "open": [],
+   "patches": []
+  }
+ ],
+ "doors": [
+  {
+   "id": "office_door",
+   "name": "Office door",
+   "kind": "door",
+   "at": [
+    14,
+    0.0,
+    -7
+   ],
+   "n": "x",
+   "w": 1.0,
+   "h": 2.1,
+   "a": "hall",
+   "b": "office",
+   "open": 1.0,
+   "leaf": "wood",
+   "walk": true
+  },
+  {
+   "id": "dock_door",
+   "name": "Dock shutter",
+   "kind": "opening",
+   "at": [
+    14,
+    0.0,
+    5
+   ],
+   "n": "x",
+   "w": 3,
+   "h": 2.6,
+   "a": "hall",
+   "b": "dock",
+   "open": 1.0,
+   "leaf": "wood",
+   "walk": true
+  },
+  {
+   "id": "office_dock",
+   "name": "Inner door",
+   "kind": "door",
+   "at": [
+    17.5,
+    0.0,
+    -3
+   ],
+   "n": "z",
+   "w": 1.0,
+   "h": 2.1,
+   "a": "office",
+   "b": "dock",
+   "open": 1.0,
+   "leaf": "wood",
+   "walk": true
+  },
+  {
+   "id": "rail",
+   "name": "Walkway edge",
+   "kind": "opening",
+   "at": [
+    14,
+    3,
+    0
+   ],
+   "n": "x",
+   "w": 16,
+   "h": 3.6,
+   "a": "hall",
+   "b": "walkway",
+   "open": 1.0,
+   "leaf": "wood",
+   "walk": false
+  }
+ ],
+ "stairs": [
+  {
+   "id": "stairs",
+   "a": "dock",
+   "b": "walkway",
+   "at": [
+    20.2,
+    0,
+    10
+   ],
+   "yaw": 180,
+   "run": 5,
+   "w": 1.2,
+   "mat": "metalstair"
+  }
+ ],
+ "props": [
+  {
+   "p": "shelf",
+   "at": [
+    -9.5,
+    0.0,
+    -6.2
+   ],
+   "s": [
+    1,
+    3.6,
+    4.6
+   ],
+   "mat": "metal"
+  },
+  {
+   "p": "shelf",
+   "at": [
+    -9.5,
+    0.0,
+    1.2
+   ],
+   "s": [
+    1,
+    3.6,
+    3.6
+   ],
+   "mat": "metal"
+  },
+  {
+   "p": "shelf",
+   "at": [
+    -9.5,
+    0.0,
+    7.4
+   ],
+   "s": [
+    1,
+    3.6,
+    4.6
+   ],
+   "mat": "metal"
+  },
+  {
+   "p": "shelf",
+   "at": [
+    -4.5,
+    0.0,
+    -6.2
+   ],
+   "s": [
+    1,
+    3.6,
+    4.6
+   ],
+   "mat": "metal"
+  },
+  {
+   "p": "shelf",
+   "at": [
+    -4.5,
+    0.0,
+    1.2
+   ],
+   "s": [
+    1,
+    3.6,
+    3.6
+   ],
+   "mat": "metal"
+  },
+  {
+   "p": "shelf",
+   "at": [
+    -4.5,
+    0.0,
+    7.4
+   ],
+   "s": [
+    1,
+    3.6,
+    4.6
+   ],
+   "mat": "metal"
+  },
+  {
+   "p": "shelf",
+   "at": [
+    0.5,
+    0.0,
+    -6.2
+   ],
+   "s": [
+    1,
+    3.6,
+    4.6
+   ],
+   "mat": "metal"
+  },
+  {
+   "p": "shelf",
+   "at": [
+    0.5,
+    0.0,
+    1.2
+   ],
+   "s": [
+    1,
+    3.6,
+    3.6
+   ],
+   "mat": "metal"
+  },
+  {
+   "p": "shelf",
+   "at": [
+    0.5,
+    0.0,
+    7.4
+   ],
+   "s": [
+    1,
+    3.6,
+    4.6
+   ],
+   "mat": "metal"
+  },
+  {
+   "p": "shelf",
+   "at": [
+    5.5,
+    0.0,
+    -6.2
+   ],
+   "s": [
+    1,
+    3.6,
+    4.6
+   ],
+   "mat": "metal"
+  },
+  {
+   "p": "shelf",
+   "at": [
+    5.5,
+    0.0,
+    1.2
+   ],
+   "s": [
+    1,
+    3.6,
+    3.6
+   ],
+   "mat": "metal"
+  },
+  {
+   "p": "shelf",
+   "at": [
+    5.5,
+    0.0,
+    7.4
+   ],
+   "s": [
+    1,
+    3.6,
+    4.6
+   ],
+   "mat": "metal"
+  },
+  {
+   "p": "box",
+   "at": [
+    10,
+    0.0,
+    -8.6
+   ],
+   "s": [
+    1.6,
+    1.4,
+    1.6
+   ],
+   "mat": "wood"
+  },
+  {
+   "p": "box",
+   "at": [
+    10.6,
+    0.0,
+    8.6
+   ],
+   "s": [
+    2.2,
+    1.8,
+    1.4
+   ],
+   "mat": "plastic"
+  },
+  {
+   "p": "box",
+   "at": [
+    -15.6,
+    0.0,
+    8
+   ],
+   "s": [
+    2.4,
+    2,
+    2.4
+   ],
+   "mat": "metal"
+  },
+  {
+   "p": "table",
+   "at": [
+    19,
+    0.0,
+    -9
+   ],
+   "s": [
+    1.6,
+    0.75,
+    0.8
+   ],
+   "mat": "wood"
+  }
+ ],
+ "stands": [
+  {
+   "id": "floor",
+   "at": [
+    -2,
+    0.0,
+    -1.8
+   ],
+   "yaw": 90
+  },
+  {
+   "id": "aisle",
+   "at": [
+    3,
+    0.0,
+    3.6
+   ],
+   "yaw": 0
+  },
+  {
+   "id": "walkway",
+   "at": [
+    16,
+    3,
+    0
+   ],
+   "yaw": -90
+  },
+  {
+   "id": "dock",
+   "at": [
+    16.5,
+    0.0,
+    1.5
+   ],
+   "yaw": -90
+  }
+ ]
+}

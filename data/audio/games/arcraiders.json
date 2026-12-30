@@ -1,0 +1,115 @@
+{
+ "schema": "arcminute.audio-game/1",
+ "game": "arcraiders",
+ "about": "Machines and people share the same open ground.",
+ "presets": [
+  {
+   "id": "machine",
+   "name": "Person or Machine",
+   "about": "Find human steps under the noise of machines.",
+   "drill": "signal",
+   "env": "yard",
+   "level": "intermediate",
+   "focus": [
+    "discrimination"
+   ],
+   "tune": {
+    "set": {
+     "near": 5,
+     "far": 20,
+     "distract": 3,
+     "noise": 10
+    },
+    "sounds": [
+     "step",
+     "eq.interact"
+    ],
+    "distract": [
+     "env.machine",
+     "env.hum",
+     "env.vehicle",
+     "fight.mech"
+    ]
+   }
+  },
+  {
+   "id": "scrap",
+   "name": "Scrap Yard",
+   "about": "Someone crosses debris behind cover.",
+   "drill": "partition",
+   "env": "warehouse",
+   "level": "intermediate",
+   "focus": [
+    "environment"
+   ],
+   "tune": {
+    "set": {
+     "near": 4,
+     "far": 18,
+     "length": 4
+    },
+    "moves": [
+     "run",
+     "walk",
+     "crouch"
+    ]
+   },
+   "room": {
+    "floor": "debris"
+   }
+  },
+  {
+   "id": "above",
+   "name": "Overhead Threat",
+   "about": "Sounds high above and level with you.",
+   "drill": "blindturn",
+   "env": "ring",
+   "level": "intermediate",
+   "focus": [
+    "vertical",
+    "direction"
+   ],
+   "tune": {
+    "set": {
+     "elev": 70,
+     "near": 6,
+     "far": 30,
+     "repeats": 3
+    },
+    "sounds": [
+     "fight.mech",
+     "eq.activate",
+     "fight.burst"
+    ]
+   }
+  },
+  {
+   "id": "exit",
+   "name": "Before the Exit",
+   "about": "Someone reaches the way out first. Which way will they come?",
+   "drill": "exit",
+   "env": "kit",
+   "level": "intermediate",
+   "focus": [
+    "preaim"
+   ],
+   "tune": {
+    "set": {
+     "fakes": 0.3,
+     "length": 6,
+     "size": 1,
+     "window": 2.2
+    },
+    "moves": [
+     "run",
+     "walk"
+    ]
+   },
+   "room": {
+    "floor": "metal",
+    "wall": "metal",
+    "ambience": "machine"
+   }
+  }
+ ]
+}

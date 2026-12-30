@@ -1,0 +1,111 @@
+{
+ "schema": "arcminute.audio-game/1",
+ "game": "dayz",
+ "about": "Long waits in quiet country, broken by one clue.",
+ "presets": [
+  {
+   "id": "wait",
+   "name": "Long Wait",
+   "about": "Up to eight seconds of nothing, then one sound.",
+   "drill": "blindturn",
+   "env": "woods",
+   "level": "intermediate",
+   "focus": [
+    "direction"
+   ],
+   "tune": {
+    "set": {
+     "delay0": 3,
+     "delay1": 8,
+     "near": 6,
+     "far": 35,
+     "repeats": 1,
+     "elev": 0,
+     "window": 6
+    },
+    "sounds": [
+     "step.grass.walk",
+     "env.fall",
+     "eq.reload",
+     "step.debris.walk"
+    ]
+   },
+   "trials": 10
+  },
+  {
+   "id": "treeline",
+   "name": "Steps in the Trees",
+   "about": "Follow slow steps on grass and dirt.",
+   "drill": "follow",
+   "env": "woods",
+   "level": "intermediate",
+   "focus": [
+    "tracking"
+   ],
+   "tune": {
+    "set": {
+     "near": 6,
+     "far": 24,
+     "speed": 0.9,
+     "silence": 0.25,
+     "length": 18
+    },
+    "moves": [
+     "walk",
+     "run"
+    ]
+   },
+   "room": {
+    "floor": "grass"
+   }
+  },
+  {
+   "id": "shot",
+   "name": "Count the Metres",
+   "about": "Single shots from 15 to 58 metres.",
+   "drill": "nearfar",
+   "env": "woods",
+   "level": "advanced",
+   "focus": [
+    "distance"
+   ],
+   "tune": {
+    "set": {
+     "near": 15,
+     "far": 58,
+     "repeats": 1,
+     "exact": 1
+    },
+    "sounds": [
+     "fight.close",
+     "fight.quiet"
+    ]
+   }
+  },
+  {
+   "id": "house",
+   "name": "Someone in the House",
+   "about": "Slow steps on old boards, above or below.",
+   "drill": "whichfloor",
+   "env": "townhouse",
+   "level": "intermediate",
+   "focus": [
+    "vertical"
+   ],
+   "tune": {
+    "set": {
+     "length": 4,
+     "window": 8,
+     "similar": 1
+    },
+    "moves": [
+     "walk",
+     "slow"
+    ]
+   },
+   "room": {
+    "floor": "hollow"
+   }
+  }
+ ]
+}

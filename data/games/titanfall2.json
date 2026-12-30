@@ -1,0 +1,92 @@
+{
+ "schema": "arcminute.game/1",
+ "id": "titanfall2",
+ "name": "Titanfall 2",
+ "build": "Not recorded",
+ "checked": "2026-12-30",
+ "hip": {
+  "setting": "Mouse Sensitivity",
+  "min": 0.1,
+  "max": 20,
+  "step": 0.01,
+  "default": 1.5,
+  "claim": "practice",
+  "model": "linear",
+  "yaw": 0.022
+ },
+ "fov": {
+  "kind": "Hor43",
+  "min": 70,
+  "max": 110,
+  "default": 70,
+  "claim": "practice",
+  "note": "Horizontal degrees on 4:3 base = 70 * cl_fovScale; the menu's 110 gives cl_fovScale about 1.55 (108.5)"
+ },
+ "sights": [
+  {
+   "id": "ads1",
+   "name": "ADS",
+   "setting": "ADS mouse sensitivity (config mouse_sensitivity_zoomed)",
+   "model": "unknown",
+   "zoom": 1.35,
+   "note": "How this slider scales was not established by any source found."
+  }
+ ],
+ "options": [],
+ "skills": {
+  "flick": 0.9,
+  "tracking": 1.3,
+  "switching": 0.9
+ },
+ "testDrills": {
+  "flick": "shared.flick_field",
+  "tracking": "shared.crossing_rail",
+  "switching": "titanfall2.panel_to_marker"
+ },
+ "references": [],
+ "evidence": [
+  {
+   "url": "https://github.com/ValveSoftware/source-sdk-2013/blob/master/src/game/client/in_mouse.cpp",
+   "kind": "engine-docs",
+   "claim": "Stock Source m_yaw 0.022 (modified Source engine; not a Titanfall document)",
+   "accessed": "2026-12-30"
+  },
+  {
+   "url": "https://sensswap.com/guides/game-yaw-values/",
+   "kind": "community",
+   "claim": "0.022",
+   "accessed": "2026-12-30"
+  },
+  {
+   "url": "https://keymap.io/sensitivity-converter/",
+   "kind": "community",
+   "claim": "0.022, community measurement",
+   "accessed": "2026-12-30"
+  },
+  {
+   "url": "https://csdb.gg/sensitivity-converter/?dpi=400&sens=2.9",
+   "kind": "community",
+   "claim": "0.022; 1.5 @ 800 = 34.6 cm (calculator output, NOT an independent measurement)",
+   "accessed": "2026-12-30"
+  },
+  {
+   "url": "https://noskill.gitbook.io/titanfall2/modding/weapon-config-info/weapon-fov",
+   "kind": "community",
+   "claim": "zoom_fov values, cl_fovScale = FOV/70, 4:3 horizontal",
+   "accessed": "2026-12-30"
+  },
+  {
+   "url": "https://www.mouse-sensitivity.com/forums/topic/517-titanfall-2",
+   "kind": "community",
+   "claim": "ADS scaling locked to FOV 70 (search-result snippet; page refuses automated fetch)",
+   "accessed": "2026-12-30"
+  }
+ ],
+ "conflicts": [],
+ "missing": [
+  "No physically measured (sens, DPI, cm/360) pair found from a source independent of the formula; published cm/360 figures seen are calculator outputs and are listed under evidence only.",
+  "Slider min/max/step; per-weapon zoom FOV list.",
+  "Exact in-game menu label and path of the mouse sensitivity setting not confirmed; settingName is descriptive.",
+  "The slider limits are not confirmed, so wide limits are used."
+ ]
+}

@@ -1,0 +1,105 @@
+{
+ "schema": "arcminute.audio-game/1",
+ "game": "bf2042",
+ "about": "Vehicles, wind and huge distances hide the few steps that matter.",
+ "presets": [
+  {
+   "id": "vehicle",
+   "name": "Engine Nearby",
+   "about": "Steps next to a running vehicle.",
+   "drill": "signal",
+   "env": "yard",
+   "level": "advanced",
+   "focus": [
+    "discrimination"
+   ],
+   "tune": {
+    "set": {
+     "noise": 16,
+     "distract": 3,
+     "near": 4,
+     "far": 16
+    },
+    "sounds": [
+     "step"
+    ],
+    "distract": [
+     "env.vehicle",
+     "env.wind",
+     "fight.far"
+    ]
+   }
+  },
+  {
+   "id": "range",
+   "name": "Open Field",
+   "about": "Fire between 25 and 100 metres.",
+   "drill": "nearfar",
+   "env": "ring",
+   "level": "intermediate",
+   "focus": [
+    "distance"
+   ],
+   "tune": {
+    "set": {
+     "near": 25,
+     "far": 100,
+     "exact": 1
+    },
+    "sounds": [
+     "fight.auto",
+     "fight.explosion",
+     "fight.far"
+    ]
+   }
+  },
+  {
+   "id": "sprint",
+   "name": "Sprint Past Cover",
+   "about": "Fast movers on open ground.",
+   "drill": "follow",
+   "env": "ring",
+   "level": "intermediate",
+   "focus": [
+    "tracking"
+   ],
+   "tune": {
+    "set": {
+     "near": 6,
+     "far": 26,
+     "speed": 1.15,
+     "noise": 6
+    },
+    "moves": [
+     "sprint",
+     "run"
+    ]
+   }
+  },
+  {
+   "id": "storm",
+   "name": "In the Storm",
+   "about": "Direction calls in rain and wind.",
+   "drill": "blindturn",
+   "env": "ring",
+   "level": "intermediate",
+   "focus": [
+    "direction"
+   ],
+   "tune": {
+    "set": {
+     "noise": 15,
+     "near": 5,
+     "far": 30,
+     "repeats": 3,
+     "elev": 20
+    },
+    "distract": [
+     "env.rain",
+     "env.wind",
+     "env.thunder"
+    ]
+   }
+  }
+ ]
+}

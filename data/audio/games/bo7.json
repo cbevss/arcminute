@@ -1,0 +1,113 @@
+{
+ "schema": "arcminute.audio-game/1",
+ "game": "bo7",
+ "about": "Very fast rooms: slides, dives and doors on every side.",
+ "presets": [
+  {
+   "id": "slide",
+   "name": "Slide In",
+   "about": "Sliding and sprinting between rooms.",
+   "drill": "partition",
+   "env": "bungalow",
+   "level": "intermediate",
+   "focus": [
+    "environment"
+   ],
+   "tune": {
+    "set": {
+     "length": 1.8,
+     "near": 2,
+     "far": 9,
+     "window": 2.4,
+     "speed": 1.2
+    },
+    "moves": [
+     "sprint",
+     "slide"
+    ],
+    "none": 45
+   },
+   "room": {
+    "floor": "tile"
+   }
+  },
+  {
+   "id": "peek",
+   "name": "Door Peek",
+   "about": "The way in is open for less than a second and a half.",
+   "drill": "exit",
+   "env": "kit",
+   "level": "advanced",
+   "focus": [
+    "preaim",
+    "reaction"
+   ],
+   "tune": {
+    "set": {
+     "window": 1.1,
+     "length": 3,
+     "speed": 1.25,
+     "moving": 1,
+     "fakes": 0.2
+    },
+    "moves": [
+     "sprint",
+     "run"
+    ]
+   },
+   "room": {
+    "size": 0.85,
+    "floor": "tile"
+   }
+  },
+  {
+   "id": "spin",
+   "name": "Behind You",
+   "about": "Short sounds, answered within two seconds.",
+   "drill": "blindturn",
+   "env": "yard",
+   "level": "intermediate",
+   "focus": [
+    "direction",
+    "reaction"
+   ],
+   "tune": {
+    "set": {
+     "near": 2,
+     "far": 10,
+     "elev": 0,
+     "repeats": 1,
+     "window": 2,
+     "length": 0.4,
+     "rear": 1
+    },
+    "speed": 0.4
+   }
+  },
+  {
+   "id": "chain",
+   "name": "Next One",
+   "about": "A sound and a target, again and again.",
+   "drill": "sight",
+   "env": "yard",
+   "level": "intermediate",
+   "focus": [
+    "preaim"
+   ],
+   "tune": {
+    "set": {
+     "delay0": 0.3,
+     "delay1": 0.6,
+     "window": 1.1,
+     "near": 4,
+     "far": 14,
+     "moving": 1
+    },
+    "sounds": [
+     "step",
+     "eq.reload"
+    ]
+   }
+  }
+ ]
+}

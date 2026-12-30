@@ -1,0 +1,106 @@
+{
+ "schema": "arcminute.audio-game/1",
+ "game": "marvelrivals",
+ "about": "Loud team fights with flyers and quick flanks.",
+ "presets": [
+  {
+   "id": "flyer",
+   "name": "Flyer",
+   "about": "Sounds high above and passing by.",
+   "drill": "blindturn",
+   "env": "ring",
+   "level": "intermediate",
+   "focus": [
+    "vertical",
+    "direction"
+   ],
+   "tune": {
+    "set": {
+     "elev": 70,
+     "near": 5,
+     "far": 22,
+     "repeats": 3
+    },
+    "sounds": [
+     "eq.activate",
+     "fight.mech",
+     "fight.burst"
+    ]
+   }
+  },
+  {
+   "id": "flank",
+   "name": "Flank From Behind",
+   "about": "Fast steps, often behind you.",
+   "drill": "sight",
+   "env": "street",
+   "level": "intermediate",
+   "focus": [
+    "preaim"
+   ],
+   "tune": {
+    "set": {
+     "near": 4,
+     "far": 14,
+     "delay0": 0.4,
+     "delay1": 1,
+     "window": 1.6,
+     "moving": 1,
+     "size": 1.2,
+     "rear": 0.6
+    },
+    "sounds": [
+     "step"
+    ]
+   }
+  },
+  {
+   "id": "ult",
+   "name": "One Voice in the Noise",
+   "about": "One effect to find while everyone fights.",
+   "drill": "signal",
+   "env": "street",
+   "level": "advanced",
+   "focus": [
+    "discrimination"
+   ],
+   "tune": {
+    "set": {
+     "distract": 5,
+     "noise": 12,
+     "similar": 0.5
+    },
+    "sounds": [
+     "eq.activate",
+     "fight.mech",
+     "eq.throw",
+     "env.wallhit"
+    ]
+   }
+  },
+  {
+   "id": "team",
+   "name": "Peel for One",
+   "about": "Follow one runner through a team fight.",
+   "drill": "routes",
+   "env": "ring",
+   "level": "intermediate",
+   "focus": [
+    "multi"
+   ],
+   "tune": {
+    "set": {
+     "sources": 4,
+     "near": 4,
+     "far": 15,
+     "noise": 6
+    },
+    "moves": [
+     "run",
+     "sprint",
+     "heavy"
+    ]
+   }
+  }
+ ]
+}

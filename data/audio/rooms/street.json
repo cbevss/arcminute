@@ -1,0 +1,529 @@
+{
+ "schema": "arcminute.room/1",
+ "id": "street",
+ "name": "Side street",
+ "about": "A road between buildings with open shop doors, an alley and hard echoes.",
+ "ambience": "city",
+ "noise": -42,
+ "light": 1.0,
+ "outdoor": true,
+ "rooms": [
+  {
+   "id": "road",
+   "name": "Road",
+   "box": [
+    -5,
+    0.0,
+    -34,
+    5,
+    16.0,
+    34
+   ],
+   "wall": "brick",
+   "floor": "concrete",
+   "ceil": "plaster",
+   "open": [
+    "z0",
+    "z1",
+    "top"
+   ],
+   "patches": [
+    {
+     "box": [
+      -5,
+      -34,
+      -2.8,
+      34
+     ],
+     "mat": "tile"
+    },
+    {
+     "box": [
+      2.8,
+      -34,
+      5,
+      34
+     ],
+     "mat": "tile"
+    }
+   ]
+  },
+  {
+   "id": "cafe",
+   "name": "Cafe",
+   "box": [
+    -15,
+    0.0,
+    -12,
+    -5,
+    3.4,
+    -3
+   ],
+   "wall": "brick",
+   "floor": "tile",
+   "ceil": "plaster",
+   "open": [],
+   "patches": []
+  },
+  {
+   "id": "shop",
+   "name": "Shop",
+   "box": [
+    -15,
+    0.0,
+    -3,
+    -5,
+    3.4,
+    8
+   ],
+   "wall": "brick",
+   "floor": "wood",
+   "ceil": "plaster",
+   "open": [],
+   "patches": []
+  },
+  {
+   "id": "garage",
+   "name": "Workshop",
+   "box": [
+    -15,
+    0.0,
+    10.6,
+    -5,
+    3.4,
+    22
+   ],
+   "wall": "brick",
+   "floor": "concrete",
+   "ceil": "plaster",
+   "open": [],
+   "patches": []
+  },
+  {
+   "id": "lobby",
+   "name": "Lobby",
+   "box": [
+    5,
+    0.0,
+    -14,
+    15,
+    3.4,
+    -4
+   ],
+   "wall": "brick",
+   "floor": "tile",
+   "ceil": "plaster",
+   "open": [],
+   "patches": []
+  },
+  {
+   "id": "store",
+   "name": "Store",
+   "box": [
+    5,
+    0.0,
+    -1.4,
+    15,
+    3.4,
+    9
+   ],
+   "wall": "brick",
+   "floor": "carpet",
+   "ceil": "plaster",
+   "open": [],
+   "patches": []
+  },
+  {
+   "id": "gym",
+   "name": "Gym",
+   "box": [
+    5,
+    0.0,
+    9,
+    15,
+    3.4,
+    20
+   ],
+   "wall": "brick",
+   "floor": "rubber",
+   "ceil": "plaster",
+   "open": [],
+   "patches": []
+  },
+  {
+   "id": "alley",
+   "name": "Alley",
+   "box": [
+    5,
+    0.0,
+    -4,
+    26,
+    12.0,
+    -1.4
+   ],
+   "wall": "brick",
+   "floor": "gravel",
+   "ceil": "plaster",
+   "open": [
+    "x1",
+    "top"
+   ],
+   "patches": []
+  },
+  {
+   "id": "passage",
+   "name": "Passage",
+   "box": [
+    -24,
+    0.0,
+    8,
+    -5,
+    12.0,
+    10.6
+   ],
+   "wall": "brick",
+   "floor": "debris",
+   "ceil": "plaster",
+   "open": [
+    "x0",
+    "top"
+   ],
+   "patches": []
+  },
+  {
+   "id": "flat",
+   "name": "First floor flat",
+   "box": [
+    5,
+    3.6,
+    -14,
+    15,
+    6.4,
+    -4
+   ],
+   "wall": "brick",
+   "floor": "wood",
+   "ceil": "plaster",
+   "open": [],
+   "patches": []
+  }
+ ],
+ "doors": [
+  {
+   "id": "cafe_door",
+   "name": "Cafe door",
+   "kind": "door",
+   "at": [
+    -5,
+    0.0,
+    -7
+   ],
+   "n": "x",
+   "w": 1.3,
+   "h": 2.2,
+   "a": "road",
+   "b": "cafe",
+   "open": 1.0,
+   "leaf": "glass",
+   "walk": true
+  },
+  {
+   "id": "shop_door",
+   "name": "Shop door",
+   "kind": "door",
+   "at": [
+    -5,
+    0.0,
+    2
+   ],
+   "n": "x",
+   "w": 1.3,
+   "h": 2.2,
+   "a": "road",
+   "b": "shop",
+   "open": 1.0,
+   "leaf": "glass",
+   "walk": true
+  },
+  {
+   "id": "garage_door",
+   "name": "Workshop shutter",
+   "kind": "door",
+   "at": [
+    -5,
+    0.0,
+    16
+   ],
+   "n": "x",
+   "w": 2.6,
+   "h": 2.6,
+   "a": "road",
+   "b": "garage",
+   "open": 1.0,
+   "leaf": "glass",
+   "walk": true
+  },
+  {
+   "id": "lobby_door",
+   "name": "Lobby door",
+   "kind": "door",
+   "at": [
+    5,
+    0.0,
+    -9
+   ],
+   "n": "x",
+   "w": 1.3,
+   "h": 2.2,
+   "a": "road",
+   "b": "lobby",
+   "open": 1.0,
+   "leaf": "glass",
+   "walk": true
+  },
+  {
+   "id": "store_door",
+   "name": "Store door",
+   "kind": "door",
+   "at": [
+    5,
+    0.0,
+    4
+   ],
+   "n": "x",
+   "w": 1.3,
+   "h": 2.2,
+   "a": "road",
+   "b": "store",
+   "open": 1.0,
+   "leaf": "glass",
+   "walk": true
+  },
+  {
+   "id": "gym_door",
+   "name": "Gym door",
+   "kind": "door",
+   "at": [
+    5,
+    0.0,
+    14
+   ],
+   "n": "x",
+   "w": 1.3,
+   "h": 2.2,
+   "a": "road",
+   "b": "gym",
+   "open": 1.0,
+   "leaf": "glass",
+   "walk": true
+  },
+  {
+   "id": "alley_mouth",
+   "name": "Alley mouth",
+   "kind": "opening",
+   "at": [
+    5,
+    0.0,
+    -2.7
+   ],
+   "n": "x",
+   "w": 2.4,
+   "h": 11,
+   "a": "road",
+   "b": "alley",
+   "open": 1.0,
+   "leaf": "wood",
+   "walk": true
+  },
+  {
+   "id": "passage_mouth",
+   "name": "Passage mouth",
+   "kind": "opening",
+   "at": [
+    -5,
+    0.0,
+    9.3
+   ],
+   "n": "x",
+   "w": 2.4,
+   "h": 11,
+   "a": "road",
+   "b": "passage",
+   "open": 1.0,
+   "leaf": "wood",
+   "walk": true
+  },
+  {
+   "id": "flat_window",
+   "name": "Flat window",
+   "kind": "window",
+   "at": [
+    5,
+    4.4,
+    -9
+   ],
+   "n": "x",
+   "w": 1.6,
+   "h": 1.3,
+   "a": "road",
+   "b": "flat",
+   "open": 1.0,
+   "leaf": "wood",
+   "walk": false
+  }
+ ],
+ "stairs": [
+  {
+   "id": "flat_stairs",
+   "a": "lobby",
+   "b": "flat",
+   "at": [
+    13.9,
+    0,
+    -5.2
+   ],
+   "yaw": 180,
+   "run": 5.4,
+   "w": 1.2,
+   "mat": "concrete"
+  }
+ ],
+ "props": [
+  {
+   "p": "box",
+   "at": [
+    -3.9,
+    0.0,
+    -16
+   ],
+   "s": [
+    1.8,
+    1.4,
+    4.2
+   ],
+   "mat": "metal"
+  },
+  {
+   "p": "box",
+   "at": [
+    3.8,
+    0.0,
+    24
+   ],
+   "s": [
+    1.8,
+    1.4,
+    4.2
+   ],
+   "mat": "metal"
+  },
+  {
+   "p": "box",
+   "at": [
+    -4,
+    0.0,
+    25
+   ],
+   "s": [
+    0.8,
+    1.1,
+    0.8
+   ],
+   "mat": "plastic"
+  },
+  {
+   "p": "box",
+   "at": [
+    3.9,
+    0.0,
+    -20
+   ],
+   "s": [
+    1.8,
+    1.4,
+    4.2
+   ],
+   "mat": "metal"
+  },
+  {
+   "p": "box",
+   "at": [
+    -10,
+    0.0,
+    -4.4
+   ],
+   "s": [
+    4,
+    1,
+    0.7
+   ],
+   "mat": "wood"
+  },
+  {
+   "p": "shelf",
+   "at": [
+    -10,
+    0.0,
+    5
+   ],
+   "s": [
+    0.6,
+    1.8,
+    3.4
+   ],
+   "mat": "wood"
+  },
+  {
+   "p": "shelf",
+   "at": [
+    10,
+    0.0,
+    6.6
+   ],
+   "s": [
+    3.6,
+    1.8,
+    0.6
+   ],
+   "mat": "wood"
+  }
+ ],
+ "stands": [
+  {
+   "id": "road",
+   "at": [
+    0,
+    0.0,
+    0
+   ],
+   "yaw": 0
+  },
+  {
+   "id": "south",
+   "at": [
+    -1,
+    0.0,
+    -14
+   ],
+   "yaw": 10
+  },
+  {
+   "id": "shop",
+   "at": [
+    -7,
+    0.0,
+    1
+   ],
+   "yaw": 90
+  },
+  {
+   "id": "north",
+   "at": [
+    1,
+    0.0,
+    12
+   ],
+   "yaw": 180
+  }
+ ]
+}

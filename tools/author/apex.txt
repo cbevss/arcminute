@@ -1,0 +1,8 @@
+FAIL apex.gap_runner                        perfect  982  spam   56  idle    0    29s est   75s
+       Advanced/7919: constant fire scores 34 against 37 for normal play
+ok   apex.over_the_crest                    perfect  948  spam   43  idle   16    64s est   67s
+ok   apex.round_the_rock                    perfect  989  spam    9  idle   14    63s est   66s
+ok   apex.slide_down                        perfect  972  spam  157  idle   25    52s est   55s
+ok   apex.split_the_burst                   perfect  736  spam   26  idle    0    37s est   57s
+ok   apex.strafe_mirror                     perfect 1000  spam   19  idle   92    63s est   66s
+6 drills, 54 runs, 1 problems

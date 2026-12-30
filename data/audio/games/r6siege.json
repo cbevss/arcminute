@@ -1,0 +1,424 @@
+{
+ "schema": "arcminute.audio-game/1",
+ "game": "r6siege",
+ "about": "Tight indoor rooms on several floors. Sound comes through floors, soft walls and doorways, and one step often decides a round.",
+ "presets": [
+  {
+   "id": "above_below",
+   "name": "Same Boards, Other Floor",
+   "about": "Someone moves on the floor above or below you. Every floor is the same wood, so only height tells them apart.",
+   "drill": "whichfloor",
+   "env": "townhouse",
+   "level": "intermediate",
+   "focus": [
+    "vertical"
+   ],
+   "tune": {
+    "set": {
+     "similar": 1,
+     "exact": 1
+    },
+    "moves": [
+     "walk",
+     "crouch",
+     "run"
+    ]
+   },
+   "room": {
+    "floor": "wood"
+   }
+  },
+  {
+   "id": "overhead",
+   "name": "Straight Overhead",
+   "about": "Steps very close to straight above or below, the hardest place to judge.",
+   "drill": "whichfloor",
+   "env": "office",
+   "level": "advanced",
+   "focus": [
+    "vertical"
+   ],
+   "tune": {
+    "set": {
+     "near": 0.5,
+     "far": 4.5,
+     "similar": 0.5,
+     "window": 5
+    }
+   }
+  },
+  {
+   "id": "crouch",
+   "name": "Crouch Behind Drywall",
+   "about": "Slow, quiet crouch steps behind thin walls.",
+   "drill": "partition",
+   "env": "bungalow",
+   "level": "advanced",
+   "focus": [
+    "environment",
+    "direction"
+   ],
+   "tune": {
+    "set": {
+     "near": 2,
+     "far": 8,
+     "length": 4,
+     "window": 6
+    },
+    "moves": [
+     "crouch",
+     "slow"
+    ]
+   },
+   "room": {
+    "wall": "plaster",
+    "floor": "wood"
+   }
+  },
+  {
+   "id": "sprint",
+   "name": "Sprint and Freeze",
+   "about": "A sprint through the building that stops without warning. Aim where it stopped, not where it was going.",
+   "drill": "partition",
+   "env": "office",
+   "level": "intermediate",
+   "focus": [
+    "environment",
+    "tracking"
+   ],
+   "tune": {
+    "set": {
+     "length": 3,
+     "speed": 1.1,
+     "window": 4
+    },
+    "moves": [
+     "sprint",
+     "run"
+    ]
+   },
+   "room": {
+    "floor": "hollow"
+   }
+  },
+  {
+   "id": "creep",
+   "name": "Slow Creep",
+   "about": "The quietest movement, with long gaps between steps.",
+   "drill": "partition",
+   "env": "townhouse",
+   "level": "advanced",
+   "focus": [
+    "environment"
+   ],
+   "tune": {
+    "set": {
+     "near": 1.5,
+     "far": 6,
+     "length": 4.5,
+     "window": 7
+    },
+    "moves": [
+     "slow"
+    ],
+    "full": 8
+   },
+   "room": {
+    "floor": "carpet"
+   }
+  },
+  {
+   "id": "stairs",
+   "name": "Stair Read",
+   "about": "Someone uses the stairs. Say which floor they end on.",
+   "drill": "whichfloor",
+   "env": "townhouse",
+   "level": "advanced",
+   "focus": [
+    "vertical"
+   ],
+   "tune": {
+    "set": {
+     "length": 3.5,
+     "window": 5,
+     "stairs": 1
+    },
+    "moves": [
+     "walk",
+     "run"
+    ]
+   },
+   "room": {
+    "floor": "hollow"
+   }
+  },
+  {
+   "id": "doors",
+   "name": "Doorway Hold",
+   "about": "Several doors, a balcony and a window. Pre-aim the one they will use.",
+   "drill": "exit",
+   "env": "kit",
+   "level": "intermediate",
+   "focus": [
+    "preaim"
+   ],
+   "tune": {
+    "set": {
+     "fakes": 0.35,
+     "size": 0.85,
+     "window": 1.8
+    },
+    "moves": [
+     "walk",
+     "crouch",
+     "run"
+    ]
+   },
+   "room": {
+    "wall": "plaster",
+    "floor": "wood"
+   }
+  },
+  {
+   "id": "fakes",
+   "name": "Shoulder and Rotate",
+   "about": "They stop at one door, then go round to another.",
+   "drill": "exit",
+   "env": "kit",
+   "level": "advanced",
+   "focus": [
+    "preaim",
+    "tracking"
+   ],
+   "tune": {
+    "set": {
+     "fakes": 1,
+     "length": 6,
+     "size": 0.8,
+     "window": 1.6
+    },
+    "moves": [
+     "run",
+     "sprint"
+    ]
+   },
+   "room": {
+    "floor": "hollow"
+   }
+  },
+  {
+   "id": "gadget",
+   "name": "Gadget Sounds",
+   "about": "Pick a device being placed or switched on out of steps and other equipment.",
+   "drill": "signal",
+   "env": "office",
+   "level": "intermediate",
+   "focus": [
+    "discrimination"
+   ],
+   "tune": {
+    "set": {
+     "near": 2,
+     "far": 9,
+     "distract": 3
+    },
+    "sounds": [
+     "eq.deploy",
+     "eq.activate",
+     "eq.interact",
+     "eq.throw",
+     "step"
+    ]
+   }
+  },
+  {
+   "id": "reload",
+   "name": "Reload Behind the Wall",
+   "about": "Find a reload among other handling sounds, at close range.",
+   "drill": "signal",
+   "env": "bungalow",
+   "level": "advanced",
+   "focus": [
+    "discrimination"
+   ],
+   "tune": {
+    "set": {
+     "near": 2,
+     "far": 7,
+     "distract": 4,
+     "repeats": 2,
+     "similar": 1
+    },
+    "sounds": [
+     "eq.reload",
+     "eq.magout",
+     "eq.swap",
+     "eq.ads",
+     "eq.rattle"
+    ]
+   }
+  },
+  {
+   "id": "pair",
+   "name": "Two Attackers",
+   "about": "Follow the first person through the rooms while a second joins on the same floor.",
+   "drill": "routes",
+   "env": "office",
+   "level": "intermediate",
+   "focus": [
+    "multi"
+   ],
+   "tune": {
+    "set": {
+     "sources": 2,
+     "similar": 1,
+     "near": 3,
+     "far": 9
+    },
+    "moves": [
+     "walk",
+     "run"
+    ]
+   },
+   "room": {
+    "floor": "concrete"
+   }
+  },
+  {
+   "id": "corner",
+   "name": "Corner by Ear",
+   "about": "A person steps out close to the last sound you heard. Small target, little time.",
+   "drill": "sight",
+   "env": "warehouse",
+   "level": "advanced",
+   "focus": [
+    "preaim",
+    "direction"
+   ],
+   "tune": {
+    "set": {
+     "near": 3,
+     "far": 9,
+     "size": 0.75,
+     "window": 1.3,
+     "delay0": 0.5,
+     "delay1": 1.6
+    },
+    "sounds": [
+     "step",
+     "eq.gear",
+     "eq.reload"
+    ]
+   },
+   "room": {
+    "floor": "wood"
+   }
+  },
+  {
+   "id": "opening",
+   "name": "Hole, Hatch or Wall",
+   "about": "Did it come through a wall, a floor or an opening? Then aim at the opening.",
+   "drill": "blocked",
+   "env": "townhouse",
+   "level": "intermediate",
+   "focus": [
+    "environment"
+   ],
+   "tune": {
+    "set": {
+     "block": 0.85,
+     "near": 2,
+     "far": 9
+    },
+    "sounds": [
+     "eq.reload",
+     "eq.deploy",
+     "eq.interact"
+    ]
+   }
+  },
+  {
+   "id": "nearfar",
+   "name": "Next Room or Two Rooms Away",
+   "about": "Are the steps in the next room or two rooms away? Judge short indoor distances.",
+   "drill": "nearfar",
+   "env": "office",
+   "level": "intermediate",
+   "focus": [
+    "distance"
+   ],
+   "tune": {
+    "set": {
+     "near": 1.5,
+     "far": 16,
+     "block": 0.5,
+     "exact": 1
+    },
+    "moves": [
+     "walk",
+     "run"
+    ],
+    "sounds": [
+     "step"
+    ]
+   }
+  },
+  {
+   "id": "noise",
+   "name": "Movement Under Fire",
+   "about": "Footsteps during distant shots and falling debris.",
+   "drill": "partition",
+   "env": "townhouse",
+   "level": "advanced",
+   "focus": [
+    "environment"
+   ],
+   "tune": {
+    "set": {
+     "noise": 8,
+     "near": 2,
+     "far": 9,
+     "window": 5,
+     "distract": 5
+    },
+    "moves": [
+     "walk",
+     "run"
+    ],
+    "distract": [
+     "fight.far",
+     "env.fall",
+     "fight.quiet"
+    ]
+   },
+   "room": {
+    "ambience": "machine"
+   }
+  },
+  {
+   "id": "approach",
+   "name": "Coming or Going",
+   "about": "Keep your crosshair on someone who closes in and backs off through rooms.",
+   "drill": "follow",
+   "env": "townhouse",
+   "level": "intermediate",
+   "focus": [
+    "tracking"
+   ],
+   "tune": {
+    "set": {
+     "near": 2,
+     "far": 10,
+     "silence": 0.25,
+     "tol": 18,
+     "approach": 0.8
+    },
+    "moves": [
+     "walk",
+     "crouch",
+     "run"
+    ]
+   }
+  }
+ ]
+}

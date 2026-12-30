@@ -1,0 +1,113 @@
+{
+ "schema": "arcminute.audio-game/1",
+ "game": "doometernal",
+ "about": "Constant movement with a dozen threats and no quiet moment.",
+ "presets": [
+  {
+   "id": "horde",
+   "name": "In the Horde",
+   "about": "Four movers at close range.",
+   "drill": "routes",
+   "env": "ring",
+   "level": "intermediate",
+   "focus": [
+    "multi"
+   ],
+   "tune": {
+    "set": {
+     "sources": 4,
+     "near": 3,
+     "far": 12,
+     "speed": 1.3,
+     "tol": 26,
+     "length": 11
+    },
+    "moves": [
+     "sprint",
+     "heavy",
+     "land"
+    ]
+   }
+  },
+  {
+   "id": "order",
+   "name": "Kill Order",
+   "about": "Hold a row of sounds in your head.",
+   "drill": "echo",
+   "env": "ring",
+   "level": "advanced",
+   "focus": [
+    "memory"
+   ],
+   "tune": {
+    "set": {
+     "seq": 6,
+     "near": 5,
+     "far": 14,
+     "elev": 30,
+     "delay0": 0.3,
+     "window": 10
+    },
+    "sounds": [
+     "fight.mech",
+     "env.wallhit",
+     "fight.impact",
+     "eq.activate"
+    ]
+   }
+  },
+  {
+   "id": "behind",
+   "name": "Behind You, Now",
+   "about": "Loud, short sounds, answered in under two seconds.",
+   "drill": "blindturn",
+   "env": "ring",
+   "level": "intermediate",
+   "focus": [
+    "direction",
+    "reaction"
+   ],
+   "tune": {
+    "set": {
+     "near": 2,
+     "far": 9,
+     "repeats": 1,
+     "window": 1.9,
+     "elev": 35,
+     "rear": 1
+    },
+    "sounds": [
+     "fight.impact",
+     "env.wallhit",
+     "step.metal.land"
+    ],
+    "full": 10,
+    "none": 75,
+    "speed": 0.45
+   }
+  },
+  {
+   "id": "orbit",
+   "name": "Orbit",
+   "about": "Keep a fast heavy mover centred.",
+   "drill": "follow",
+   "env": "ring",
+   "level": "intermediate",
+   "focus": [
+    "tracking"
+   ],
+   "tune": {
+    "set": {
+     "near": 3,
+     "far": 10,
+     "speed": 1.35,
+     "tol": 28
+    },
+    "moves": [
+     "heavy",
+     "sprint"
+    ]
+   }
+  }
+ ]
+}

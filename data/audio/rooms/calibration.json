@@ -1,0 +1,43 @@
+{
+ "schema": "arcminute.room/1",
+ "id": "calibration",
+ "name": "Calibration room",
+ "about": "An empty, quiet room for checking your headphones.",
+ "ambience": "none",
+ "noise": -70,
+ "light": 1.0,
+ "outdoor": false,
+ "rooms": [
+  {
+   "id": "room",
+   "name": "Room",
+   "box": [
+    -7,
+    0.0,
+    -7,
+    7,
+    4.0,
+    7
+   ],
+   "wall": "plaster",
+   "floor": "carpet",
+   "ceil": "foam",
+   "open": [],
+   "patches": []
+  }
+ ],
+ "doors": [],
+ "stairs": [],
+ "props": [],
+ "stands": [
+  {
+   "id": "mid",
+   "at": [
+    0,
+    0.0,
+    0
+   ],
+   "yaw": 0
+  }
+ ]
+}

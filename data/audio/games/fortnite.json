@@ -1,0 +1,168 @@
+{
+ "schema": "arcminute.audio-game/1",
+ "game": "fortnite",
+ "about": "Quick height changes, hollow structures and fights that turn around you in a second.",
+ "presets": [
+  {
+   "id": "floors",
+   "name": "Above the Ramp",
+   "about": "Fast steps on hollow boards above, level or below.",
+   "drill": "whichfloor",
+   "env": "townhouse",
+   "level": "intermediate",
+   "focus": [
+    "vertical"
+   ],
+   "tune": {
+    "set": {
+     "length": 1.6,
+     "window": 3,
+     "speed": 1.2,
+     "near": 0.5,
+     "far": 7
+    },
+    "moves": [
+     "run",
+     "sprint",
+     "land"
+    ]
+   },
+   "room": {
+    "floor": "hollow",
+    "wall": "wood"
+   }
+  },
+  {
+   "id": "box",
+   "name": "Boxed In",
+   "about": "Someone circles a small wooden room. Aim through the wall.",
+   "drill": "partition",
+   "env": "bungalow",
+   "level": "intermediate",
+   "focus": [
+    "environment"
+   ],
+   "tune": {
+    "set": {
+     "near": 1.5,
+     "far": 6,
+     "length": 2.4,
+     "window": 2.8
+    },
+    "moves": [
+     "run",
+     "sprint"
+    ]
+   },
+   "room": {
+    "wall": "wood",
+    "floor": "hollow",
+    "size": 0.8
+   }
+  },
+  {
+   "id": "turns",
+   "name": "Quick Turns",
+   "about": "Close steps that change direction often.",
+   "drill": "follow",
+   "env": "ring",
+   "level": "advanced",
+   "focus": [
+    "tracking"
+   ],
+   "tune": {
+    "set": {
+     "near": 2,
+     "far": 8,
+     "speed": 1.2,
+     "tol": 22
+    },
+    "moves": [
+     "run",
+     "sprint"
+    ]
+   }
+  },
+  {
+   "id": "build",
+   "name": "Build or Break",
+   "about": "Tell breaking material from handling sounds and steps.",
+   "drill": "signal",
+   "env": "yard",
+   "level": "intermediate",
+   "focus": [
+    "discrimination"
+   ],
+   "tune": {
+    "set": {
+     "near": 3,
+     "far": 12,
+     "distract": 3
+    },
+    "sounds": [
+     "env.break",
+     "env.wallhit",
+     "eq.deploy",
+     "step.hollow.run",
+     "eq.reload"
+    ]
+   }
+  },
+  {
+   "id": "height",
+   "name": "High Ground",
+   "about": "Sounds well above and below you.",
+   "drill": "blindturn",
+   "env": "ring",
+   "level": "intermediate",
+   "focus": [
+    "vertical",
+    "direction"
+   ],
+   "tune": {
+    "set": {
+     "elev": 65,
+     "near": 3,
+     "far": 14,
+     "repeats": 3
+    },
+    "sounds": [
+     "step.hollow.land",
+     "eq.reload",
+     "env.break",
+     "eq.deploy"
+    ]
+   }
+  },
+  {
+   "id": "edit",
+   "name": "Open Then Shoot",
+   "about": "A sound right beside you, then a target.",
+   "drill": "sight",
+   "env": "yard",
+   "level": "intermediate",
+   "focus": [
+    "preaim",
+    "reaction"
+   ],
+   "tune": {
+    "set": {
+     "near": 3,
+     "far": 9,
+     "delay0": 0.3,
+     "delay1": 0.7,
+     "window": 1.2,
+     "size": 1.2
+    },
+    "sounds": [
+     "eq.activate",
+     "step",
+     "env.break"
+    ]
+   },
+   "room": {
+    "floor": "hollow"
+   }
+  }
+ ]
+}

@@ -1,0 +1,142 @@
+{
+ "schema": "arcminute.audio-game/1",
+ "game": "hunt",
+ "about": "Mostly silence. A twig, a splash or a shot far away carries a long way.",
+ "presets": [
+  {
+   "id": "far",
+   "name": "One Shot, Far Off",
+   "about": "Judge a single distant shot.",
+   "drill": "nearfar",
+   "env": "woods",
+   "level": "intermediate",
+   "focus": [
+    "distance"
+   ],
+   "tune": {
+    "set": {
+     "near": 15,
+     "far": 58,
+     "repeats": 1,
+     "exact": 1,
+     "window": 9
+    },
+    "sounds": [
+     "fight.close",
+     "fight.quiet"
+    ]
+   }
+  },
+  {
+   "id": "water",
+   "name": "Through the Shallows",
+   "about": "Pick steps in water, mud or on boards.",
+   "drill": "signal",
+   "env": "woods",
+   "level": "intermediate",
+   "focus": [
+    "discrimination"
+   ],
+   "tune": {
+    "set": {
+     "near": 6,
+     "far": 24,
+     "distract": 2,
+     "similar": 1,
+     "repeats": 5,
+     "window": 8
+    },
+    "sounds": [
+     "step.water.walk",
+     "step.mud.walk",
+     "step.hollow.walk",
+     "step.grass.walk"
+    ]
+   }
+  },
+  {
+   "id": "twig",
+   "name": "Something Moved",
+   "about": "One quiet sound from any side, in wind and rain.",
+   "drill": "blindturn",
+   "env": "woods",
+   "level": "advanced",
+   "focus": [
+    "direction"
+   ],
+   "tune": {
+    "set": {
+     "near": 8,
+     "far": 30,
+     "elev": 0,
+     "repeats": 2,
+     "noise": 6,
+     "window": 6
+    },
+    "sounds": [
+     "step.debris.crouch",
+     "eq.rattle",
+     "eq.gear",
+     "step.water.slow"
+    ],
+    "distract": [
+     "env.wind",
+     "env.rain",
+     "env.water"
+    ]
+   }
+  },
+  {
+   "id": "stalk",
+   "name": "Stalked",
+   "about": "Slow steps circle you in the trees.",
+   "drill": "follow",
+   "env": "woods",
+   "level": "intermediate",
+   "focus": [
+    "tracking"
+   ],
+   "tune": {
+    "set": {
+     "near": 6,
+     "far": 20,
+     "silence": 0.35,
+     "speed": 0.85,
+     "length": 16,
+     "tol": 20
+    },
+    "moves": [
+     "walk",
+     "crouch",
+     "slow"
+    ]
+   }
+  },
+  {
+   "id": "signs",
+   "name": "Read the Compound",
+   "about": "Doors, glass and chains: find the one you were told about.",
+   "drill": "signal",
+   "env": "street",
+   "level": "intermediate",
+   "focus": [
+    "discrimination"
+   ],
+   "tune": {
+    "set": {
+     "near": 6,
+     "far": 20,
+     "distract": 3,
+     "window": 7
+    },
+    "sounds": [
+     "env.dooropen",
+     "env.glass",
+     "eq.rattle",
+     "env.fall",
+     "env.break"
+    ]
+   }
+  }
+ ]
+}

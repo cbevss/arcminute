@@ -1,0 +1,185 @@
+{
+ "schema": "arcminute.audio-game/1",
+ "game": "valorant",
+ "about": "Clear, short-range footsteps in tight lanes. Walking is silent beyond a few metres, so the last loud step matters.",
+ "presets": [
+  {
+   "id": "lane",
+   "name": "First Loud Step",
+   "about": "One short run, then silence. Aim at where it stopped.",
+   "drill": "partition",
+   "env": "bungalow",
+   "level": "intermediate",
+   "focus": [
+    "direction",
+    "environment"
+   ],
+   "tune": {
+    "set": {
+     "length": 2.2,
+     "near": 3,
+     "far": 12,
+     "window": 3.5
+    },
+    "moves": [
+     "run"
+    ]
+   },
+   "room": {
+    "floor": "concrete",
+    "wall": "concrete"
+   }
+  },
+  {
+   "id": "walk",
+   "name": "Slow Walk",
+   "about": "Quiet walking close to you.",
+   "drill": "blindturn",
+   "env": "yard",
+   "level": "advanced",
+   "focus": [
+    "direction"
+   ],
+   "tune": {
+    "set": {
+     "near": 2,
+     "far": 6,
+     "elev": 0,
+     "repeats": 4,
+     "length": 0.4
+    },
+    "sounds": [
+     "step.concrete.slow",
+     "step.tile.slow",
+     "step.wood.slow"
+    ]
+   }
+  },
+  {
+   "id": "angle",
+   "name": "Hold by Sound",
+   "about": "Hold a tight angle and be on the right opening when they swing.",
+   "drill": "exit",
+   "env": "kit",
+   "level": "intermediate",
+   "focus": [
+    "preaim"
+   ],
+   "tune": {
+    "set": {
+     "size": 0.75,
+     "window": 1.2,
+     "fakes": 0.4,
+     "moving": 0.8
+    },
+    "moves": [
+     "run",
+     "slow"
+    ]
+   },
+   "room": {
+    "floor": "tile",
+    "wall": "concrete"
+   }
+  },
+  {
+   "id": "push",
+   "name": "Three Coming In",
+   "about": "Several runners arrive at once. Stay on the first.",
+   "drill": "routes",
+   "env": "ring",
+   "level": "advanced",
+   "focus": [
+    "multi"
+   ],
+   "tune": {
+    "set": {
+     "sources": 3,
+     "near": 4,
+     "far": 14,
+     "similar": 0.8
+    },
+    "moves": [
+     "run"
+    ]
+   }
+  },
+  {
+   "id": "ability",
+   "name": "Ability Cue",
+   "about": "Pick one short device sound out of similar ones.",
+   "drill": "signal",
+   "env": "yard",
+   "level": "intermediate",
+   "focus": [
+    "discrimination"
+   ],
+   "tune": {
+    "set": {
+     "near": 4,
+     "far": 14,
+     "distract": 3,
+     "similar": 1,
+     "repeats": 2
+    },
+    "sounds": [
+     "eq.activate",
+     "eq.deploy",
+     "eq.throw",
+     "eq.swap",
+     "eq.reload"
+    ]
+   }
+  },
+  {
+   "id": "reload",
+   "name": "Punish the Reload",
+   "about": "A reload close by, then a target. Fast shots count.",
+   "drill": "sight",
+   "env": "yard",
+   "level": "intermediate",
+   "focus": [
+    "preaim",
+    "reaction"
+   ],
+   "tune": {
+    "set": {
+     "near": 4,
+     "far": 12,
+     "delay0": 0.4,
+     "delay1": 1,
+     "window": 1.4,
+     "size": 0.8
+    },
+    "sounds": [
+     "eq.reload"
+    ]
+   },
+   "room": {
+    "floor": "concrete"
+   }
+  },
+  {
+   "id": "short",
+   "name": "Short Range Reads",
+   "about": "Quick left, right and rear calls at close range.",
+   "drill": "blindturn",
+   "env": "calibration",
+   "level": "intermediate",
+   "focus": [
+    "direction"
+   ],
+   "tune": {
+    "set": {
+     "near": 2,
+     "far": 6,
+     "elev": 0,
+     "length": 0.3,
+     "repeats": 2,
+     "window": 2.6
+    },
+    "speed": 0.35
+   }
+  }
+ ]
+}

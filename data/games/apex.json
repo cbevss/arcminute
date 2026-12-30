@@ -1,0 +1,127 @@
+{
+ "schema": "arcminute.game/1",
+ "id": "apex",
+ "name": "Apex Legends",
+ "build": "Not recorded",
+ "checked": "2026-12-30",
+ "hip": {
+  "setting": "Mouse Sensitivity",
+  "min": 0.2,
+  "max": 20,
+  "step": 0.01,
+  "default": 1.5,
+  "claim": "practice",
+  "model": "linear",
+  "yaw": 0.022
+ },
+ "fov": {
+  "kind": "Hor43",
+  "min": 70,
+  "max": 110,
+  "default": 70,
+  "claim": "practice",
+  "note": "Slider degrees, horizontal on 4:3 base (Source convention; Apex-specific confirmation not opened)"
+ },
+ "sights": [
+  {
+   "id": "ads1",
+   "name": "All optics",
+   "setting": "ADS Mouse Sensitivity Multiplier",
+   "model": "unknown",
+   "zoom": 1.35,
+   "note": "How this slider scales was not established by any source found."
+  },
+  {
+   "id": "ads2",
+   "name": "Per Optic: 1x",
+   "setting": "Per Optic ADS Sensitivity (config mouse_zoomed_sensitivity_s",
+   "model": "unknown",
+   "zoom": 2.5,
+   "note": "How this slider scales was not established by any source found."
+  },
+  {
+   "id": "ads3",
+   "name": "Per Optic: 2x HCOG",
+   "setting": "Per Optic ADS Sensitivity (config mouse_zoomed_sensitivity_s",
+   "model": "unknown",
+   "zoom": 4,
+   "note": "How this slider scales was not established by any source found."
+  }
+ ],
+ "options": [],
+ "skills": {
+  "flick": 0.8,
+  "tracking": 1.6,
+  "switching": 0.8
+ },
+ "testDrills": {
+  "flick": "shared.flick_field",
+  "tracking": "shared.crossing_rail",
+  "switching": "shared.pair_switch"
+ },
+ "references": [],
+ "evidence": [
+  {
+   "url": "https://help.ea.com/en/articles/apex-legends/best-settings-pc/",
+   "kind": "publisher",
+   "claim": "FOV default 70, 90-110 recommended; suggested sens 3-5; ADS multiplier and per-optic ADS settings",
+   "accessed": "2026-12-30"
+  },
+  {
+   "url": "https://github.com/ValveSoftware/source-sdk-2013/blob/master/src/game/client/in_mouse.cpp",
+   "kind": "engine-docs",
+   "claim": "Stock Source m_yaw 0.022 (Apex runs a modified Source engine; not an Apex document)",
+   "accessed": "2026-12-30"
+  },
+  {
+   "url": "https://liquipedia.net/apexlegends/Mouse_settings",
+   "kind": "community",
+   "claim": "Uses the 0.022 formula",
+   "accessed": "2026-12-30"
+  },
+  {
+   "url": "https://steamdb.com/en/tools/sens-converter/apex-legends",
+   "kind": "community",
+   "claim": "0.022; step 0.01; 1.3 @ 800 = 40 cm, 1.27 @ 800 = 40.8 cm (calculator output, NOT an independent measurement)",
+   "accessed": "2026-12-30"
+  },
+  {
+   "url": "https://sensswap.com/guides/game-yaw-values/",
+   "kind": "community",
+   "claim": "0.022",
+   "accessed": "2026-12-30"
+  },
+  {
+   "url": "https://miniwebtool.com/game-sensitivity-converter/",
+   "kind": "community",
+   "claim": "0.022",
+   "accessed": "2026-12-30"
+  },
+  {
+   "url": "https://keymap.io/sensitivity-converter/",
+   "kind": "community",
+   "claim": "0.022, page claims a 360 check",
+   "accessed": "2026-12-30"
+  },
+  {
+   "url": "https://www.mouse-sensitivity.com/n/apex-legends/",
+   "kind": "community",
+   "claim": "Sens 0.2-20 default 5; FOV 70-120 listed (search-result snippet; page refuses automated fetch)",
+   "accessed": "2026-12-30"
+  },
+  {
+   "url": "https://steamcommunity.com/app/1172470/discussions/0/3129415222161819298",
+   "kind": "community",
+   "claim": "Per-optic FOV scale figures, Oct 2023; user-reported",
+   "accessed": "2026-12-30"
+  }
+ ],
+ "conflicts": [
+  "FOV max: 110 in the menu (EA) vs 120 listed by mouse-sensitivity.com; above 110 needs config edits."
+ ],
+ "missing": [
+  "No physically measured (sens, DPI, cm/360) pair found from a source independent of the formula; published cm/360 figures seen are calculator outputs and are listed under evidence only.",
+  "Official per-optic FOVs and ADS formula.",
+  "ADS multiplier min/max/step."
+ ]
+}

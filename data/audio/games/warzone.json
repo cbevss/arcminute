@@ -1,0 +1,160 @@
+{
+ "schema": "arcminute.audio-game/1",
+ "game": "warzone",
+ "about": "From shots across a field to steps in the next room, with heavy background noise.",
+ "presets": [
+  {
+   "id": "far",
+   "name": "Across the Map",
+   "about": "Shots between 20 and 100 metres away.",
+   "drill": "nearfar",
+   "env": "ring",
+   "level": "intermediate",
+   "focus": [
+    "distance"
+   ],
+   "tune": {
+    "set": {
+     "near": 20,
+     "far": 100,
+     "exact": 1,
+     "repeats": 2
+    },
+    "sounds": [
+     "fight.far",
+     "fight.auto",
+     "fight.burst"
+    ]
+   }
+  },
+  {
+   "id": "room",
+   "name": "Next Room",
+   "about": "Fast steps through a building.",
+   "drill": "partition",
+   "env": "bungalow",
+   "level": "intermediate",
+   "focus": [
+    "environment"
+   ],
+   "tune": {
+    "set": {
+     "near": 2,
+     "far": 11,
+     "length": 2.6,
+     "window": 3.2
+    },
+    "moves": [
+     "sprint",
+     "run"
+    ]
+   },
+   "room": {
+    "floor": "hollow"
+   }
+  },
+  {
+   "id": "floors",
+   "name": "Stairwell Push",
+   "about": "Which floor are they on? Fast movement, short time.",
+   "drill": "whichfloor",
+   "env": "office",
+   "level": "intermediate",
+   "focus": [
+    "vertical"
+   ],
+   "tune": {
+    "set": {
+     "speed": 1.2,
+     "length": 2,
+     "window": 3.2
+    },
+    "moves": [
+     "sprint",
+     "run",
+     "walk"
+    ]
+   }
+  },
+  {
+   "id": "busy",
+   "name": "Steps Under Gunfire",
+   "about": "Find footsteps while weapons fire around you.",
+   "drill": "signal",
+   "env": "yard",
+   "level": "advanced",
+   "focus": [
+    "discrimination"
+   ],
+   "tune": {
+    "set": {
+     "near": 3,
+     "far": 14,
+     "distract": 5,
+     "noise": 12
+    },
+    "sounds": [
+     "step"
+    ],
+    "distract": [
+     "fight.far",
+     "fight.burst",
+     "fight.auto",
+     "env.vehicle",
+     "fight.explosion"
+    ]
+   }
+  },
+  {
+   "id": "squad",
+   "name": "Whole Squad",
+   "about": "Four people around you. Keep the first.",
+   "drill": "routes",
+   "env": "yard",
+   "level": "advanced",
+   "focus": [
+    "multi"
+   ],
+   "tune": {
+    "set": {
+     "sources": 4,
+     "near": 4,
+     "far": 20,
+     "speed": 1.15
+    },
+    "moves": [
+     "sprint",
+     "run",
+     "walk"
+    ]
+   }
+  },
+  {
+   "id": "chase",
+   "name": "Closing In",
+   "about": "Someone approaches and backs away. Stay on them.",
+   "drill": "follow",
+   "env": "yard",
+   "level": "intermediate",
+   "focus": [
+    "tracking"
+   ],
+   "tune": {
+    "set": {
+     "near": 3,
+     "far": 22,
+     "speed": 1.15,
+     "silence": 0.15
+    },
+    "moves": [
+     "sprint",
+     "run",
+     "crouch"
+    ]
+   },
+   "room": {
+    "floor": "gravel"
+   }
+  }
+ ]
+}

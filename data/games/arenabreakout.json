@@ -1,0 +1,68 @@
+{
+ "schema": "arcminute.game/1",
+ "id": "arenabreakout",
+ "name": "Arena Breakout Infinite",
+ "build": "Not recorded",
+ "checked": "2026-12-30",
+ "hip": {
+  "setting": "Mouse Sensitivity",
+  "min": 0.1,
+  "max": 4,
+  "step": 0.01,
+  "default": 0.4,
+  "claim": "practice",
+  "model": "linear",
+  "yaw": 0.102375
+ },
+ "fov": {
+  "kind": "Hor169",
+  "min": 75,
+  "max": 110,
+  "default": 90,
+  "claim": "practice",
+  "note": "Horizontal degrees at 16:9"
+ },
+ "sights": [
+  {
+   "id": "ads1",
+   "name": "ADS/scopes",
+   "setting": "Not found",
+   "model": "unknown",
+   "zoom": 1.35,
+   "note": "How this slider scales was not established by any source found."
+  }
+ ],
+ "options": [],
+ "skills": {
+  "flick": 1,
+  "tracking": 1,
+  "precision": 1.1
+ },
+ "testDrills": {
+  "flick": "shared.flick_field",
+  "tracking": "shared.crossing_rail",
+  "precision": "shared.fine_marks"
+ },
+ "references": [],
+ "evidence": [
+  {
+   "url": "https://keymap.io/sensitivity-converter/",
+   "kind": "community",
+   "claim": "0.102375, listed as two community datasets within about 1% (datasets not named)",
+   "accessed": "2026-12-30"
+  },
+  {
+   "url": "https://www.mouse-sensitivity.com/n/arena-breakout-infinite/",
+   "kind": "community",
+   "claim": "Sens 0.1-4 default 1; FOV 75-110 default 90; Windows pointer speed affects it (search-result snippet; page refuses automated fetch)",
+   "accessed": "2026-12-30"
+  }
+ ],
+ "conflicts": [
+  "No second source opened gives a value; steamdb and sensswap omit the game."
+ ],
+ "missing": [
+  "No physically measured (sens, DPI, cm/360) pair found from a source independent of the formula; published cm/360 figures seen are calculator outputs and are listed under evidence only.",
+  "Slider step; ADS model."
+ ]
+}

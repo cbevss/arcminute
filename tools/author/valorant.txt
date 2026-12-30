@@ -1,0 +1,7 @@
+ok   valorant.dead_stop                     perfect  988  spam  267  idle    0    20s est   58s
+ok   valorant.second_look                   perfect  993  spam   28  idle    0    32s est   64s
+ok   valorant.short_or_wide                 perfect  930  spam   71  idle    0    49s est   75s
+ok   valorant.shoulder_bait                 perfect  758  spam    0  idle    0    66s est   82s
+ok   valorant.stair_line                    perfect  992  spam  182  idle    0    29s est   67s
+ok   valorant.two_bursts                    perfect  854  spam  122  idle    0    35s est   56s
+6 drills, 54 runs, 0 problems

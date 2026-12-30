@@ -1,0 +1,156 @@
+{
+ "schema": "arcminute.audio-game/1",
+ "game": "apex",
+ "about": "Fast movement in every direction, with slides, drops and several squads at once.",
+ "presets": [
+  {
+   "id": "slide",
+   "name": "Slide Past",
+   "about": "Sliding and sprinting around you without a pause.",
+   "drill": "follow",
+   "env": "ring",
+   "level": "intermediate",
+   "focus": [
+    "tracking"
+   ],
+   "tune": {
+    "set": {
+     "speed": 1.25,
+     "near": 3,
+     "far": 16,
+     "tol": 24,
+     "length": 14
+    },
+    "moves": [
+     "sprint",
+     "slide",
+     "run"
+    ]
+   }
+  },
+  {
+   "id": "climb",
+   "name": "Up and Over",
+   "about": "Quick changes between floors.",
+   "drill": "whichfloor",
+   "env": "carpark",
+   "level": "intermediate",
+   "focus": [
+    "vertical"
+   ],
+   "tune": {
+    "set": {
+     "length": 1.8,
+     "window": 3.5,
+     "speed": 1.2
+    },
+    "moves": [
+     "sprint",
+     "run"
+    ]
+   }
+  },
+  {
+   "id": "air",
+   "name": "Landing Zone",
+   "about": "Jumps and landings above and below you.",
+   "drill": "blindturn",
+   "env": "ring",
+   "level": "intermediate",
+   "focus": [
+    "direction",
+    "vertical"
+   ],
+   "tune": {
+    "set": {
+     "elev": 55,
+     "near": 4,
+     "far": 24,
+     "repeats": 2,
+     "length": 0.5
+    },
+    "sounds": [
+     "step.dirt.land",
+     "step.metal.land",
+     "step.dirt.jump",
+     "step.metal.slide"
+    ]
+   }
+  },
+  {
+   "id": "third",
+   "name": "Third Squad",
+   "about": "Three groups move at once. Stay on the first.",
+   "drill": "routes",
+   "env": "ring",
+   "level": "advanced",
+   "focus": [
+    "multi"
+   ],
+   "tune": {
+    "set": {
+     "sources": 4,
+     "near": 5,
+     "far": 22,
+     "speed": 1.25,
+     "tol": 20
+    },
+    "moves": [
+     "sprint",
+     "run"
+    ]
+   }
+  },
+  {
+   "id": "swap",
+   "name": "Swap Sides",
+   "about": "Sound, target, next sound. Little time between them.",
+   "drill": "sight",
+   "env": "yard",
+   "level": "intermediate",
+   "focus": [
+    "preaim",
+    "reaction"
+   ],
+   "tune": {
+    "set": {
+     "near": 6,
+     "far": 24,
+     "delay0": 0.3,
+     "delay1": 0.8,
+     "window": 1.6,
+     "moving": 1,
+     "size": 1.1
+    },
+    "sounds": [
+     "step",
+     "eq.reload",
+     "eq.activate"
+    ]
+   }
+  },
+  {
+   "id": "fight",
+   "name": "Fight in the Distance",
+   "about": "Name how far away a fight is.",
+   "drill": "nearfar",
+   "env": "ring",
+   "level": "intermediate",
+   "focus": [
+    "distance"
+   ],
+   "tune": {
+    "set": {
+     "near": 10,
+     "far": 100,
+     "exact": 1
+    },
+    "sounds": [
+     "fight.burst",
+     "fight.auto",
+     "fight.far"
+    ]
+   }
+  }
+ ]
+}

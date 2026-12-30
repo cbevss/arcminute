@@ -1,0 +1,83 @@
+{
+ "schema": "arcminute.game/1",
+ "id": "sandstorm",
+ "name": "Insurgency Sandstorm",
+ "build": "Not recorded",
+ "checked": "2026-12-30",
+ "hip": {
+  "setting": "Mouse Sensitivity",
+  "min": 0.01,
+  "max": 2,
+  "step": 0.01,
+  "default": 0.25,
+  "claim": "practice",
+  "model": "linear",
+  "yaw": 0.14
+ },
+ "fov": {
+  "kind": "Vert75",
+  "min": 70,
+  "max": 100,
+  "default": 90,
+  "claim": "practice",
+  "note": "UI value * 0.75 = vertical degrees (UI 90 = 67.5 V)"
+ },
+ "sights": [
+  {
+   "id": "ads1",
+   "name": "ADS",
+   "setting": "ADS Sensitivity slider + per-magnification sensitivity scale",
+   "model": "unknown",
+   "zoom": 1.35,
+   "note": "How this slider scales was not established by any source found."
+  }
+ ],
+ "options": [],
+ "skills": {
+  "flick": 1,
+  "tracking": 1,
+  "precision": 1.1
+ },
+ "testDrills": {
+  "flick": "shared.flick_field",
+  "tracking": "shared.crossing_rail",
+  "precision": "sandstorm.sliver_hold"
+ },
+ "references": [],
+ "evidence": [
+  {
+   "url": "https://github.com/KovaaK/SensitivityMatcher",
+   "kind": "measurement",
+   "claim": "CustomYawList entry 0.14 (file last changed 2019)",
+   "accessed": "2026-12-30"
+  },
+  {
+   "url": "https://keymap.io/sensitivity-converter/",
+   "kind": "community",
+   "claim": "0.14, two datasets within about 1%",
+   "accessed": "2026-12-30"
+  },
+  {
+   "url": "https://www.mouse-sensitivity.com/forums/topic/4607-insurgency-sandstorm/page/3/",
+   "kind": "community",
+   "claim": "UI FOV times 0.75 gives vertical FOV; scaling options (search-result snippet; page refuses automated fetch)",
+   "accessed": "2026-12-30"
+  },
+  {
+   "url": "https://www.mouse-sensitivity.com/n/insurgency-sandstorm/",
+   "kind": "community",
+   "claim": "Sens 0.01-2 default 1; FOV 70-100 default 90 (search-result snippet; page refuses automated fetch)",
+   "accessed": "2026-12-30"
+  }
+ ],
+ "conflicts": [
+  "0.022 on one low-quality site (Source-game carry-over).",
+  "Users report ADS scaling against a different FOV than the rendered one."
+ ],
+ "missing": [
+  "No physically measured (sens, DPI, cm/360) pair found from a source independent of the formula; published cm/360 figures seen are calculator outputs and are listed under evidence only.",
+  "The two sources may share an origin.",
+  "ADS defaults/ranges.",
+  "Exact in-game menu label and path of the mouse sensitivity setting not confirmed; settingName is descriptive."
+ ]
+}

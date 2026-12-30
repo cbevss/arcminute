@@ -1,0 +1,268 @@
+{
+ "schema": "arcminute.room/1",
+ "id": "yard",
+ "name": "Training yard",
+ "about": "An outdoor course with lanes of gravel, sand, dirt and grass, low walls and a timber shed.",
+ "ambience": "outdoor",
+ "noise": -46,
+ "light": 1.0,
+ "outdoor": true,
+ "rooms": [
+  {
+   "id": "yard",
+   "name": "Yard",
+   "box": [
+    -32,
+    0.0,
+    -26,
+    32,
+    14.0,
+    26
+   ],
+   "wall": "brick",
+   "floor": "dirt",
+   "ceil": "plaster",
+   "open": [
+    "top"
+   ],
+   "patches": [
+    {
+     "box": [
+      -32,
+      -26,
+      -16,
+      26
+     ],
+     "mat": "gravel"
+    },
+    {
+     "box": [
+      16,
+      -26,
+      32,
+      26
+     ],
+     "mat": "sand"
+    },
+    {
+     "box": [
+      -16,
+      8,
+      16,
+      26
+     ],
+     "mat": "grass"
+    }
+   ]
+  },
+  {
+   "id": "shed",
+   "name": "Timber shed",
+   "box": [
+    32,
+    0.0,
+    -5,
+    41,
+    3.0,
+    5
+   ],
+   "wall": "wood",
+   "floor": "hollow",
+   "ceil": "wood",
+   "open": [],
+   "patches": []
+  }
+ ],
+ "doors": [
+  {
+   "id": "shed_door",
+   "name": "Shed door",
+   "kind": "door",
+   "at": [
+    32,
+    0.0,
+    0
+   ],
+   "n": "x",
+   "w": 1.6,
+   "h": 2.1,
+   "a": "yard",
+   "b": "shed",
+   "open": 1.0,
+   "leaf": "wood",
+   "walk": true
+  }
+ ],
+ "stairs": [],
+ "props": [
+  {
+   "p": "box",
+   "at": [
+    -9,
+    0.0,
+    6
+   ],
+   "s": [
+    3.4,
+    1.5,
+    0.3
+   ],
+   "mat": "concrete"
+  },
+  {
+   "p": "box",
+   "at": [
+    9,
+    0.0,
+    6
+   ],
+   "s": [
+    3.4,
+    2.4,
+    0.3
+   ],
+   "mat": "wood"
+  },
+  {
+   "p": "box",
+   "at": [
+    -20,
+    0.0,
+    -9
+   ],
+   "s": [
+    0.3,
+    2.4,
+    5
+   ],
+   "mat": "metal"
+  },
+  {
+   "p": "box",
+   "at": [
+    21,
+    0.0,
+    -8
+   ],
+   "s": [
+    0.3,
+    1.6,
+    5
+   ],
+   "mat": "concrete"
+  },
+  {
+   "p": "box",
+   "at": [
+    0,
+    0.0,
+    15
+   ],
+   "s": [
+    5,
+    2.6,
+    0.3
+   ],
+   "mat": "brick"
+  },
+  {
+   "p": "box",
+   "at": [
+    -24,
+    0.0,
+    13
+   ],
+   "s": [
+    2.6,
+    2.6,
+    2.6
+   ],
+   "mat": "metal"
+  },
+  {
+   "p": "box",
+   "at": [
+    24,
+    0.0,
+    14
+   ],
+   "s": [
+    2.6,
+    2.6,
+    2.6
+   ],
+   "mat": "wood"
+  },
+  {
+   "p": "box",
+   "at": [
+    -7,
+    0.0,
+    -14
+   ],
+   "s": [
+    2.4,
+    1.2,
+    0.8
+   ],
+   "mat": "wood"
+  },
+  {
+   "p": "box",
+   "at": [
+    8,
+    0.0,
+    -15
+   ],
+   "s": [
+    4,
+    2.4,
+    0.3
+   ],
+   "mat": "metal"
+  },
+  {
+   "p": "box",
+   "at": [
+    -13,
+    0.0,
+    -20
+   ],
+   "s": [
+    2,
+    2,
+    2
+   ],
+   "mat": "plastic"
+  }
+ ],
+ "stands": [
+  {
+   "id": "mid",
+   "at": [
+    0,
+    0.0,
+    0
+   ],
+   "yaw": 0
+  },
+  {
+   "id": "west",
+   "at": [
+    -14,
+    0.0,
+    2
+   ],
+   "yaw": 90
+  },
+  {
+   "id": "south",
+   "at": [
+    2,
+    0.0,
+    -20
+   ],
+   "yaw": 0
+  }
+ ]
+}

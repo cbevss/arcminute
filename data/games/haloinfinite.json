@@ -1,0 +1,118 @@
+{
+ "schema": "arcminute.game/1",
+ "id": "haloinfinite",
+ "name": "Halo Infinite",
+ "build": "Not recorded",
+ "checked": "2026-12-30",
+ "hip": {
+  "setting": "Mouse Sensitivity",
+  "min": 0.1,
+  "max": 10,
+  "step": 0.1,
+  "default": 1.5,
+  "claim": "practice",
+  "model": "linear",
+  "yaw": 0.0225
+ },
+ "fov": {
+  "kind": "Hor169",
+  "min": 65,
+  "max": 120,
+  "default": 78,
+  "claim": "practice",
+  "note": "Degrees, convention not confirmed (config SpecControlSettings.json spec_control_field_of_view)"
+ },
+ "sights": [
+  {
+   "id": "z1.4",
+   "name": "1.4x zoom",
+   "setting": "Zoom sensitivity 1.4x",
+   "model": "unknown",
+   "zoom": 1.4,
+   "note": "The slider is per zoom, but how 1.0 relates to hipfire was not found."
+  },
+  {
+   "id": "z2.5",
+   "name": "2.5x zoom",
+   "setting": "Zoom sensitivity 2.5x",
+   "model": "unknown",
+   "zoom": 2.5,
+   "note": "The slider is per zoom, but how 1.0 relates to hipfire was not found."
+  },
+  {
+   "id": "z3",
+   "name": "3x zoom",
+   "setting": "Zoom sensitivity 3x",
+   "model": "unknown",
+   "zoom": 3,
+   "note": "The slider is per zoom, but how 1.0 relates to hipfire was not found."
+  },
+  {
+   "id": "z5",
+   "name": "5x zoom",
+   "setting": "Zoom sensitivity 5x",
+   "model": "unknown",
+   "zoom": 5,
+   "note": "The slider is per zoom, but how 1.0 relates to hipfire was not found."
+  }
+ ],
+ "options": [],
+ "skills": {
+  "flick": 0.9,
+  "tracking": 1.3,
+  "switching": 0.9
+ },
+ "testDrills": {
+  "flick": "shared.flick_field",
+  "tracking": "shared.crossing_rail",
+  "switching": "haloinfinite.weakest_first"
+ },
+ "references": [],
+ "evidence": [
+  {
+   "url": "https://support.halowaypoint.com/hc/en-us/articles/4408359189652-How-to-Change-the-Field-of-View-FOV-Setting-in-Halo-Infinite",
+   "kind": "publisher",
+   "claim": "Default FOV 78 (search-result snippet; page refuses automated fetch)",
+   "accessed": "2026-12-30"
+  },
+  {
+   "url": "https://steamdb.com/en/tools/sens-converter/halo-infinite",
+   "kind": "community",
+   "claim": "0.0225; step 0.1; 1.2 @ 800 = 42.3 cm, 1.3 @ 800 = 39.1 cm (calculator output, NOT an independent measurement)",
+   "accessed": "2026-12-30"
+  },
+  {
+   "url": "https://miniwebtool.com/game-sensitivity-converter/",
+   "kind": "community",
+   "claim": "0.0225",
+   "accessed": "2026-12-30"
+  },
+  {
+   "url": "https://keymap.io/sensitivity-converter/",
+   "kind": "community",
+   "claim": "0.0225",
+   "accessed": "2026-12-30"
+  },
+  {
+   "url": "https://sensswap.com/guides/game-yaw-values/",
+   "kind": "community",
+   "claim": "0.022222",
+   "accessed": "2026-12-30"
+  },
+  {
+   "url": "https://www.mouse-sensitivity.com/forums/topic/7840-halo-infinite",
+   "kind": "community",
+   "claim": "Per-zoom multipliers default 1.0 (search-result snippet; page refuses automated fetch)",
+   "accessed": "2026-12-30"
+  }
+ ],
+ "conflicts": [
+  "0.0225 vs 0.022222 (1.2% apart) vs 0.022; 0.135 on one low-quality site is an outlier."
+ ],
+ "missing": [
+  "No physically measured (sens, DPI, cm/360) pair found from a source independent of the formula; published cm/360 figures seen are calculator outputs and are listed under evidence only.",
+  "Slider min/max; FOV min/max.",
+  "Exact in-game menu label and path of the mouse sensitivity setting not confirmed; settingName is descriptive.",
+  "The slider limits are not confirmed, so wide limits are used."
+ ]
+}

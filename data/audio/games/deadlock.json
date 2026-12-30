@@ -1,0 +1,104 @@
+{
+ "schema": "arcminute.audio-game/1",
+ "game": "deadlock",
+ "about": "Three lanes, rooftops and movement above you.",
+ "presets": [
+  {
+   "id": "roof",
+   "name": "On the Roof",
+   "about": "Movement above, level and below.",
+   "drill": "whichfloor",
+   "env": "carpark",
+   "level": "intermediate",
+   "focus": [
+    "vertical"
+   ],
+   "tune": {
+    "set": {
+     "length": 2.4,
+     "window": 4,
+     "speed": 1.15
+    },
+    "moves": [
+     "run",
+     "sprint",
+     "slide"
+    ]
+   }
+  },
+  {
+   "id": "dash",
+   "name": "Dash and Slide",
+   "about": "Fast arcs around you.",
+   "drill": "follow",
+   "env": "ring",
+   "level": "intermediate",
+   "focus": [
+    "tracking"
+   ],
+   "tune": {
+    "set": {
+     "near": 4,
+     "far": 18,
+     "speed": 1.3,
+     "tol": 24
+    },
+    "moves": [
+     "sprint",
+     "slide"
+    ]
+   }
+  },
+  {
+   "id": "cast",
+   "name": "Which Effect",
+   "about": "Pick one short effect from similar ones.",
+   "drill": "signal",
+   "env": "street",
+   "level": "intermediate",
+   "focus": [
+    "discrimination"
+   ],
+   "tune": {
+    "set": {
+     "near": 5,
+     "far": 18,
+     "distract": 3,
+     "similar": 0.7
+    },
+    "sounds": [
+     "eq.activate",
+     "eq.throw",
+     "eq.deploy",
+     "fight.mech",
+     "env.wallhit"
+    ]
+   }
+  },
+  {
+   "id": "order",
+   "name": "What Happened Where",
+   "about": "Remember a fight's sounds in order.",
+   "drill": "echo",
+   "env": "ring",
+   "level": "intermediate",
+   "focus": [
+    "memory"
+   ],
+   "tune": {
+    "set": {
+     "seq": 5,
+     "near": 6,
+     "far": 18,
+     "elev": 30
+    },
+    "sounds": [
+     "eq.activate",
+     "fight.burst",
+     "fight.impact",
+     "env.wallhit"
+    ]
+   }
+  }
+ ]
+}

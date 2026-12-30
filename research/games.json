@@ -1,0 +1,3061 @@
+{
+  "checked": "2026-12-30",
+  "games": {
+    "r6siege": {
+      "name": "Tom Clancy's Rainbow Six Siege (Siege X)",
+      "hip": {
+        "degPerCountAtSens1": 0.00572958,
+        "formula": "deg/count = MouseSensitivityHorizontal * MouseSensitivityMultiplierUnit * 0.286479 (= 0.005 rad); at default unit 0.02: slider * 0.00572958 (= 0.0001 rad per slider step). cm/360 = 914.4 / (DPI * slider * unit * 0.286479)",
+        "settingName": "Options > Controls > Mouse Sensitivity Horizontal (GameSettings.ini [INPUT], MouseSensitivityMultiplierUnit default 0.02)",
+        "min": 1,
+        "max": 100,
+        "step": 1,
+        "verticalSetting": "Mouse Sensitivity Vertical (separate slider, default 50)",
+        "pitchNote": "Ubisoft gives the same formula for pitch using the vertical slider and the same MouseSensitivityMultiplierUnit; equal sliders assumed to give equal yaw and pitch."
+      },
+      "fov": {
+        "convention": "Vertical degrees. HFOV = 2*atan(tan(VFOV/2)*aspect); if HFOV would exceed 150, VFOV = 2*atan(tan(75deg)/aspect). Weapon FOV = FOV * optic FOV multiplier",
+        "min": 60,
+        "max": 90,
+        "default": 60
+      },
+      "ads": [
+        {
+          "mode": "1.0x",
+          "setting": "Mouse ADS Sensitivity, Advanced, 1.0x (config ADSMouseSensitivity1x; global ADSMouseSensitivityGlobal, toggle ADSMouseUseSpecific)",
+          "default": 50,
+          "min": 1,
+          "max": 200,
+          "step": 1,
+          "scaling": "Y5S3+ model: ADS deg/count = hip deg/count * (slider * XFactorAiming) * tan(FOVMult*VFOV/2)/tan(VFOV/2). XFactorAiming default 0.02, so slider 50 is neutral (focal-length / 0% monitor distance match). Neutral slider = 1/XFactorAiming. This single-line form is derived from Ubisoft's published pieces, not quoted. Pre-Y5S3 conversion: NewADS = OldADS * ADSMultiplier / FOVAdjustment, ADSMultiplier 0.6, FOVAdjustment = tan(FOVMult*VFOV/2)/tan(VFOV/2).",
+          "zoomFov": "vertical zoom FOV = 0.9 * vertical hip FOV"
+        },
+        {
+          "mode": "1.5x (not in the current pro menu listing; see conflicts)",
+          "setting": "Mouse ADS Sensitivity, Advanced, 1.5x (config ADSMouseSensitivity1xHalf; global ADSMouseSensitivityGlobal, toggle ADSMouseUseSpecific)",
+          "default": 50,
+          "min": 1,
+          "max": 200,
+          "step": 1,
+          "scaling": "Y5S3+ model: ADS deg/count = hip deg/count * (slider * XFactorAiming) * tan(FOVMult*VFOV/2)/tan(VFOV/2). XFactorAiming default 0.02, so slider 50 is neutral (focal-length / 0% monitor distance match). Neutral slider = 1/XFactorAiming. This single-line form is derived from Ubisoft's published pieces, not quoted. Pre-Y5S3 conversion: NewADS = OldADS * ADSMultiplier / FOVAdjustment, ADSMultiplier 0.59, FOVAdjustment = tan(FOVMult*VFOV/2)/tan(VFOV/2).",
+          "zoomFov": "vertical zoom FOV = 0.59 * vertical hip FOV"
+        },
+        {
+          "mode": "2.0x (not in the current pro menu listing; see conflicts)",
+          "setting": "Mouse ADS Sensitivity, Advanced, 2.0x (config ADSMouseSensitivity2x; global ADSMouseSensitivityGlobal, toggle ADSMouseUseSpecific)",
+          "default": 50,
+          "min": 1,
+          "max": 200,
+          "step": 1,
+          "scaling": "Y5S3+ model: ADS deg/count = hip deg/count * (slider * XFactorAiming) * tan(FOVMult*VFOV/2)/tan(VFOV/2). XFactorAiming default 0.02, so slider 50 is neutral (focal-length / 0% monitor distance match). Neutral slider = 1/XFactorAiming. This single-line form is derived from Ubisoft's published pieces, not quoted. Pre-Y5S3 conversion: NewADS = OldADS * ADSMultiplier / FOVAdjustment, ADSMultiplier 0.49, FOVAdjustment = tan(FOVMult*VFOV/2)/tan(VFOV/2).",
+          "zoomFov": "vertical zoom FOV = 0.49 * vertical hip FOV"
+        },
+        {
+          "mode": "2.5x",
+          "setting": "Mouse ADS Sensitivity, Advanced, 2.5x (config ADSMouseSensitivity2xHalf; global ADSMouseSensitivityGlobal, toggle ADSMouseUseSpecific)",
+          "default": 50,
+          "min": 1,
+          "max": 200,
+          "step": 1,
+          "scaling": "Y5S3+ model: ADS deg/count = hip deg/count * (slider * XFactorAiming) * tan(FOVMult*VFOV/2)/tan(VFOV/2). XFactorAiming default 0.02, so slider 50 is neutral (focal-length / 0% monitor distance match). Neutral slider = 1/XFactorAiming. This single-line form is derived from Ubisoft's published pieces, not quoted. Pre-Y5S3 conversion: NewADS = OldADS * ADSMultiplier / FOVAdjustment, ADSMultiplier 0.42, FOVAdjustment = tan(FOVMult*VFOV/2)/tan(VFOV/2).",
+          "zoomFov": "vertical zoom FOV = 0.42 * vertical hip FOV"
+        },
+        {
+          "mode": "3.5x (Telescopic)",
+          "setting": "Mouse ADS Sensitivity, Advanced, 3.5x",
+          "default": 50,
+          "min": 1,
+          "max": 200,
+          "step": 1,
+          "scaling": "Y5S3+ model: ADS deg/count = hip deg/count * (slider * XFactorAiming) * tan(FOVMult*VFOV/2)/tan(VFOV/2). XFactorAiming default 0.02, so slider 50 is neutral (focal-length / 0% monitor distance match). Neutral slider = 1/XFactorAiming. This single-line form is derived from Ubisoft's published pieces, not quoted. FOV multiplier for this zoom NOT FOUND.",
+          "zoomFov": null
+        },
+        {
+          "mode": "3.0x (not in the current pro menu listing; see conflicts)",
+          "setting": "Mouse ADS Sensitivity, Advanced, 3.0x (config ADSMouseSensitivity3x; global ADSMouseSensitivityGlobal, toggle ADSMouseUseSpecific)",
+          "default": 50,
+          "min": 1,
+          "max": 200,
+          "step": 1,
+          "scaling": "Y5S3+ model: ADS deg/count = hip deg/count * (slider * XFactorAiming) * tan(FOVMult*VFOV/2)/tan(VFOV/2). XFactorAiming default 0.02, so slider 50 is neutral (focal-length / 0% monitor distance match). Neutral slider = 1/XFactorAiming. This single-line form is derived from Ubisoft's published pieces, not quoted. Pre-Y5S3 conversion: NewADS = OldADS * ADSMultiplier / FOVAdjustment, ADSMultiplier 0.35, FOVAdjustment = tan(FOVMult*VFOV/2)/tan(VFOV/2).",
+          "zoomFov": "vertical zoom FOV = 0.35 * vertical hip FOV"
+        },
+        {
+          "mode": "4.0x (not in the current pro menu listing; see conflicts)",
+          "setting": "Mouse ADS Sensitivity, Advanced, 4.0x (config ADSMouseSensitivity4x; global ADSMouseSensitivityGlobal, toggle ADSMouseUseSpecific)",
+          "default": 50,
+          "min": 1,
+          "max": 200,
+          "step": 1,
+          "scaling": "Y5S3+ model: ADS deg/count = hip deg/count * (slider * XFactorAiming) * tan(FOVMult*VFOV/2)/tan(VFOV/2). XFactorAiming default 0.02, so slider 50 is neutral (focal-length / 0% monitor distance match). Neutral slider = 1/XFactorAiming. This single-line form is derived from Ubisoft's published pieces, not quoted. Pre-Y5S3 conversion: NewADS = OldADS * ADSMultiplier / FOVAdjustment, ADSMultiplier 0.3, FOVAdjustment = tan(FOVMult*VFOV/2)/tan(VFOV/2).",
+          "zoomFov": "vertical zoom FOV = 0.3 * vertical hip FOV"
+        },
+        {
+          "mode": "5.0x",
+          "setting": "Mouse ADS Sensitivity, Advanced, 5.0x (config ADSMouseSensitivity5x; global ADSMouseSensitivityGlobal, toggle ADSMouseUseSpecific)",
+          "default": 50,
+          "min": 1,
+          "max": 200,
+          "step": 1,
+          "scaling": "Y5S3+ model: ADS deg/count = hip deg/count * (slider * XFactorAiming) * tan(FOVMult*VFOV/2)/tan(VFOV/2). XFactorAiming default 0.02, so slider 50 is neutral (focal-length / 0% monitor distance match). Neutral slider = 1/XFactorAiming. This single-line form is derived from Ubisoft's published pieces, not quoted. Pre-Y5S3 conversion: NewADS = OldADS * ADSMultiplier / FOVAdjustment, ADSMultiplier 0.22, FOVAdjustment = tan(FOVMult*VFOV/2)/tan(VFOV/2).",
+          "zoomFov": "vertical zoom FOV = 0.22 * vertical hip FOV"
+        },
+        {
+          "mode": "12.0x",
+          "setting": "Mouse ADS Sensitivity, Advanced, 12.0x (config ADSMouseSensitivity12x; global ADSMouseSensitivityGlobal, toggle ADSMouseUseSpecific)",
+          "default": 50,
+          "min": 1,
+          "max": 200,
+          "step": 1,
+          "scaling": "Y5S3+ model: ADS deg/count = hip deg/count * (slider * XFactorAiming) * tan(FOVMult*VFOV/2)/tan(VFOV/2). XFactorAiming default 0.02, so slider 50 is neutral (focal-length / 0% monitor distance match). Neutral slider = 1/XFactorAiming. This single-line form is derived from Ubisoft's published pieces, not quoted. Pre-Y5S3 conversion: NewADS = OldADS * ADSMultiplier / FOVAdjustment, ADSMultiplier 0.14, FOVAdjustment = tan(FOVMult*VFOV/2)/tan(VFOV/2).",
+          "zoomFov": "vertical zoom FOV = 0.092 * vertical hip FOV"
+        }
+      ],
+      "references": [],
+      "evidence": [
+        {
+          "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/6kY6b5JByBY3P6vQWWinla/fov-and-input-sensitivity",
+          "kind": "publisher",
+          "claim": "Hipfire input yaw = input yaw * (MouseSensitivityMultiplierUnit * horizontal slider); same for pitch with vertical slider. Unit default 0.02 in GameSettings.ini; H/V sliders default 50, range 1-100; FOV slider 60-90; XFactorAiming default 0.02",
+          "accessed": "2026-12-30"
+        },
+        {
+          "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/6kY6b5JByBY3P6vQWWinla/fov-and-input-sensitivity",
+          "kind": "publisher",
+          "claim": "Worked example: unit 0.003872 at slider 50 gives 30 cm/360, mouse DPI not stated. With 0.00572958 this implies 549.6 DPI, i.e. close to a round 550; consistent but not proof",
+          "accessed": "2026-12-30"
+        },
+        {
+          "url": "https://www.ubisoft.com/en-gb/game/rainbow-six/siege/news-updates/3IMlDGlaRFgdvQNq3BOSFv",
+          "kind": "publisher",
+          "claim": "Y5S3 ADS guide: per-zoom FOV and ADS multiplier table (1.0x-12.0x), FOVAdjustment and NewADS formulas, vertical-FOV and aspect-ratio formula, 150 deg horizontal cap, neutral value 50 (or 1/XFactorAiming). Formulas are images, read visually",
+          "accessed": "2026-12-30"
+        },
+        {
+          "url": "https://www.ubisoft.com/en-au/game/rainbow-six/siege/news-updates/3D6v1UHB1uL9bJRhVBshjw/y5s3-shadow-legacy-patch-notes-addendum",
+          "kind": "publisher",
+          "claim": "ADS sensitivity slider goes up to 200",
+          "accessed": "2026-12-30"
+        },
+        {
+          "url": "https://www.ubisoft.com/en-us/help/rainbow-six-siege/gameplay/article/adjusting-aim-down-sight-sensitivity-in-rainbow-six-siege/000101246",
+          "kind": "publisher",
+          "claim": "Menu path Options > Controls; Mouse ADS Sensitivity and Controller ADS Sensitivity",
+          "accessed": "2026-12-30"
+        },
+        {
+          "url": "https://www.ubisoft.com/en-au/game/rainbow-six/siege/news-updates/seasons/deadlyomen",
+          "kind": "publisher",
+          "claim": "Y9S1: former 1.5x becomes Magnified 2.5x; former 2.0x and 3.0x become Telescopic 3.5x",
+          "accessed": "2026-12-30"
+        },
+        {
+          "url": "https://www.ubisoft.com/en-ca/game/rainbow-six/siege/news-updates/1nbdKLg2LMwkBmEtiWcQMr/y11s41-patch-notes",
+          "kind": "publisher",
+          "claim": "Y11S4.1 notes (2026-12-15) mention no sensitivity, FOV or aspect change",
+          "accessed": "2026-12-30"
+        },
+        {
+          "url": "https://github.com/KovaaK/SensitivityMatcher",
+          "kind": "measurement",
+          "claim": "Turn-measuring tool ships a Rainbow6/Reflex preset of 0.0001 rad = 0.00572958 deg/count",
+          "accessed": "2026-12-30"
+        },
+        {
+          "url": "https://sensswap.com/guides/game-yaw-values/",
+          "kind": "community",
+          "claim": "0.00572958 deg/count",
+          "accessed": "2026-12-30"
+        },
+        {
+          "url": "https://miniwebtool.com/game-sensitivity-converter/",
+          "kind": "community",
+          "claim": "0.00572958 deg/count",
+          "accessed": "2026-12-30"
+        },
+        {
+          "url": "https://senscalc.org/games/",
+          "kind": "community",
+          "claim": "0.00572958 at multiplier unit 0.02",
+          "accessed": "2026-12-30"
+        },
+        {
+          "url": "https://keymap.io/sensitivity-converter/",
+          "kind": "community",
+          "claim": "0.00572957, listed as documented from Ubisoft config default",
+          "accessed": "2026-12-30"
+        },
+        {
+          "url": "https://steamdb.com/en/tools/sens-converter/rainbow-six-siege",
+          "kind": "community",
+          "claim": "0.00573; whole-number menu step; 6 @ 800 = 33.2 cm, 5 @ 800 = 39.9 cm (calculator output, NOT an independent measurement)",
+          "accessed": "2026-12-30"
+        },
+        {
+          "url": "https://axeetech.com/best-r6-settings/",
+          "kind": "community",
+          "claim": "@800 DPI: 4=49.9, 5=39.9, 7=28.5, 10=20.0, 15=13.3, 20=10.0 cm (calculator output, NOT an independent measurement)",
+          "accessed": "2026-12-30"
+        },
+        {
+          "url": "https://siegeranks.com/guides/r6-ads-sensitivity/",
+          "kind": "community",
+          "claim": "Dated 2026-12-16: H/V sliders 1-100 default 50; ADS sliders default 50; XFactorAiming default 0.02; lists eight zoom sliders 1.0x-12.0x",
+          "accessed": "2026-12-30"
+        },
+        {
+          "url": "https://www.setup.gg/beaulo-rainbow-six-siege-settings/",
+          "kind": "community",
+          "claim": "Checked 2026-11-29: pro settings list exactly 1.0x, 2.5x, 3.5x, 5.0x, 12.0x ADS sliders; values up to 161",
+          "accessed": "2026-12-30"
+        },
+        {
+          "url": "https://kurtextrem.de/sens2.html",
+          "kind": "community",
+          "claim": "Config key names for per-zoom ADS sliders",
+          "accessed": "2026-12-30"
+        }
+      ],
+      "conflicts": [
+        "The absolute constant (0.00572958 per slider step at unit 0.02) is not published by Ubisoft; only the formula shape and defaults are. The constant is community/measurement-tool sourced, hence not rated strong.",
+        "Hipfire slider maximum: Ubisoft (older) and siegeranks (Dec 2026) say 100; a mouse-sensitivity.com snippet lists 200. Ubisoft's 200 statement is only about the ADS slider.",
+        "Zoom list: setup.gg (Nov 2026) shows five sliders 1.0/2.5/3.5/5.0/12.0; siegeranks (Dec 2026) still lists the eight Y5S3 levels. Y9S1 sight rework supports the shorter list.",
+        "One community source quotes a 0.00223-type value; this looks like a multiplier-unit setting mistaken for yaw.",
+        "FOV: some guides call the slider horizontal; Ubisoft documents vertical."
+      ],
+      "missing": [
+        "No physically measured (sens, DPI, cm/360) pair found from a source independent of the formula; published cm/360 figures seen are calculator outputs and are listed under evidence only.",
+        "FOV multiplier for the 3.5x Telescopic optic.",
+        "Whether the multipliers of 2.5x/5.0x/12.0x changed after Y5S3 (table is from Aug 2020).",
+        "No official statement confirming Siege X left mouse math unchanged; only absence of patch-note mentions."
+      ],
+      "confidence": "moderate",
+      "build": "Y11S4.1 (2026-12-15)"
+    },
+    "valorant": {
+      "name": "VALORANT",
+      "hip": {
+        "degPerCountAtSens1": 0.07,
+        "formula": "deg/count = sens * 0.07; cm/360 = 914.4 / (DPI * sens * 0.07)",
+        "settingName": "Settings > General > Mouse > Sensitivity: Aim",
+        "min": 0.01,
+        "max": 10,
+        "step": 0.001,
+        "verticalSetting": null,
+        "pitchNote": "No source opened states pitch separately; pitch = yaw is unconfirmed."
+      },
+      "fov": {
+        "convention": "Horizontal degrees at 16:9, fixed (no setting)",
+        "min": 103,
+        "max": 103,
+        "default": 103
+      },
+      "ads": [
+        {
+          "mode": "Scoped: Operator",
+          "setting": "Scoped Sensitivity Multiplier",
+          "default": 1.0,
+          "min": null,
+          "max": null,
+          "step": null,
+          "scaling": "At 1.0, community analysis says 100% horizontal monitor-distance match (effectively rotation reduced by the zoom factor); multiplier is linear on top",
+          "zoomFov": "2.5x first zoom; dual zoom, second 5x per a guide (zoom multiplier; exact degrees not published)"
+        },
+        {
+          "mode": "Scoped: Marshal, Outlaw",
+          "setting": "Scoped Sensitivity Multiplier",
+          "default": 1.0,
+          "min": null,
+          "max": null,
+          "step": null,
+          "scaling": "At 1.0, community analysis says 100% horizontal monitor-distance match (effectively rotation reduced by the zoom factor); multiplier is linear on top",
+          "zoomFov": "3.5x (zoom multiplier; exact degrees not published)"
+        },
+        {
+          "mode": "ADS: Warden",
+          "setting": "ADS Sensitivity Multiplier",
+          "default": 1.0,
+          "min": null,
+          "max": null,
+          "step": null,
+          "scaling": "At 1.0, community analysis says 100% horizontal monitor-distance match (effectively rotation reduced by the zoom factor); multiplier is linear on top",
+          "zoomFov": "2x (zoom multiplier; exact degrees not published)"
+        },
+        {
+          "mode": "ADS: Guardian",
+          "setting": "ADS Sensitivity Multiplier",
+          "default": 1.0,
+          "min": null,
+          "max": null,
+          "step": null,
+          "scaling": "At 1.0, community analysis says 100% horizontal monitor-distance match (effectively rotation reduced by the zoom factor); multiplier is linear on top",
+          "zoomFov": "1.5x (zoom multiplier; exact degrees not published)"
+        },
+        {
+          "mode": "ADS: Vandal, Phantom, Bulldog",
+          "setting": "ADS Sensitivity Multiplier",
+          "default": 1.0,
+          "min": null,
+          "max": null,
+          "step": null,
+          "scaling": "At 1.0, community analysis says 100% horizontal monitor-distance match (effectively rotation reduced by the zoom factor); multiplier is linear on top",
+          "zoomFov": "1.25x (zoom multiplier; exact degrees not published)"
+        },
+        {
+          "mode": "ADS: Spectre, Stinger, Ares, Odin",
+          "setting": "ADS Sensitivity Multiplier",
+          "default": 1.0,
+          "min": null,
+          "max": null,
+          "step": null,
+          "scaling": "At 1.0, community analysis says 100% horizontal monitor-distance match (effectively rotation reduced by the zoom factor); multiplier is linear on top",
+          "zoomFov": "1.15x (zoom multiplier; exact degrees not published)"
+        }
+      ],
+      "references": [],
+      "evidence": [
+        {
+          "url": "https://steamdb.com/en/tools/sens-converter/valorant",
+          "kind": "community",
+          "claim": "0.07; menu step 0.001; 0.4 @ 800 = 40.8 cm, 0.409 @ 800 = 39.9 cm (calculator output, NOT an independent measurement)",
+          "accessed": "2026-12-30"
+        },
+        {
+          "url": "https://sensswap.com/guides/game-yaw-values/",
+          "kind": "community",
+          "claim": "0.07",
+          "accessed": "2026-12-30"
+        },
+        {
+          "url": "https://miniwebtool.com/game-sensitivity-converter/",
+          "kind": "community",
+          "claim": "0.07",
+          "accessed": "2026-12-30"
+        },
+        {
+          "url": "https://csdb.gg/sensitivity-converter/?dpi=400&sens=2.9",
+          "kind": "community",
+          "claim": "0.07",
+          "accessed": "2026-12-30"
+        },
+        {
+          "url": "https://www.recharge.com/blog/en-gb/mouse-sensitivity-converter-calculator-for-23-fps-games",
+          "kind": "community",
+          "claim": "0.07",
+          "accessed": "2026-12-30"
+        },
+        {
+          "url": "https://keymap.io/sensitivity-converter/",
+          "kind": "community",
+          "claim": "0.07, page claims developer documentation and a 360 check; no link to either",
+          "accessed": "2026-12-30"
+        },
+        {
+          "url": "https://valorant-api.com/v1/weapons",
+          "kind": "community",
+          "claim": "Zoom multipliers: Operator 2.5 (DualZoom), Marshal/Outlaw 3.5, Warden 2, Guardian 1.5, Vandal/Phantom/Bulldog 1.25, Spectre/Stinger/Ares/Odin 1.15; third-party mirror of game data",
+          "accessed": "2026-12-30"
+        },
+        {
+          "url": "https://win.gg/news/the-complete-guide-to-effectively-using-the-operator-in-valorant/",
+          "kind": "community",
+          "claim": "Operator maximum zoom 5x (from a search-result snippet that did not say which listed page it came from; this Operator guide is the likely one, not opened)",
+          "accessed": "2026-12-30"
+        },
+        {
+          "url": "https://mouse-sensitivity.com/forums/topic/6717-valorant/page/2",
+          "kind": "community",
+          "claim": "ADS at 1.0 corresponds to 100% horizontal monitor distance; fixed 103 FOV; range 0.01-10 default 1 (search-result snippet; page refuses automated fetch)",
+          "accessed": "2026-12-30"
+        },
+        {
+          "url": "https://www.setup.gg/game/valorant/best-sens/",
+          "kind": "community",
+          "claim": "ADS and Scoped multipliers default 1.0; eDPI 240/280/320 = 54.4/46.7/40.8 cm (calculator output, NOT an independent measurement)",
+          "accessed": "2026-12-30"
+        }
+      ],
+      "conflicts": [
+        "Marshal zoom: 3.5x in game-data mirror vs 2.5x in an older weapon guide; 3.5x used."
+      ],
+      "missing": [
+        "No physically measured (sens, DPI, cm/360) pair found from a source independent of the formula; published cm/360 figures seen are calculator outputs and are listed under evidence only.",
+        "No Riot document stating 0.07 or the ADS scaling rule was opened.",
+        "ADS/Scoped multiplier min, max, step."
+      ],
+      "confidence": "moderate",
+      "build": "release-13.11 (build 2026-11-24, per valorant-api.com)"
+    },
+    "cs2": {
+      "name": "Counter-Strike 2",
+      "hip": {
+        "degPerCountAtSens1": 0.022,
+        "formula": "deg/count = sensitivity * m_yaw (m_yaw 0.022); cm/360 = 914.4 / (DPI * sensitivity * 0.022)",
+        "settingName": "Settings > Keyboard / Mouse > Mouse Sensitivity (convar sensitivity)",
+        "min": null,
+        "max": null,
+        "step": 0.001,
+        "verticalSetting": "m_pitch / m_yaw ratio (console)",
+        "pitchNote": "m_pitch 0.022 by default in Source SDK."
+      },
+      "fov": {
+        "convention": "Horizontal degrees on a 4:3 base, Hor+ (90 => 106.26 at 16:9); not user-changeable without cheats",
+        "min": 90,
+        "max": 90,
+        "default": 90
+      },
+      "ads": [
+        {
+          "mode": "AWP zoom 1 / 2",
+          "setting": "zoom_sensitivity_ratio (Zoom Sensitivity Multiplier)",
+          "default": 1.0,
+          "min": null,
+          "max": null,
+          "step": null,
+          "scaling": "deg/count = sensitivity * m_yaw * ratio * zoomFOV/90; ratio 0.818933 gives focal-length match for a 40 deg zoom at 16:9",
+          "zoomFov": "40 / 10 (4:3 horizontal deg)"
+        },
+        {
+          "mode": "SSG 08 zoom 1 / 2",
+          "setting": "zoom_sensitivity_ratio (Zoom Sensitivity Multiplier)",
+          "default": 1.0,
+          "min": null,
+          "max": null,
+          "step": null,
+          "scaling": "deg/count = sensitivity * m_yaw * ratio * zoomFOV/90; ratio 0.818933 gives focal-length match for a 40 deg zoom at 16:9",
+          "zoomFov": "40 / 15 (4:3 horizontal deg)"
+        },
+        {
+          "mode": "AUG / SG 553",
+          "setting": "zoom_sensitivity_ratio (Zoom Sensitivity Multiplier)",
+          "default": 1.0,
+          "min": null,
+          "max": null,
+          "step": null,
+          "scaling": "deg/count = sensitivity * m_yaw * ratio * zoomFOV/90; ratio 0.818933 gives focal-length match for a 40 deg zoom at 16:9",
+          "zoomFov": "45 (CS:GO-era figure)"
+        }
+      ],
+      "references": [],
+      "evidence": [
+        {
+          "url": "https://github.com/ValveSoftware/source-sdk-2013/blob/master/src/game/client/in_mouse.cpp",
+          "kind": "engine-docs",
+          "claim": "Source SDK: m_yaw default 0.022, m_pitch 0.022; view yaw -= m_yaw * mouse_x (Source 1 code, CS2 itself is Source 2)",
+          "accessed": "2026-12-30"
+        },
+        {
+          "url": "https://csdb.gg/command/m-yaw/",
+          "kind": "community",
+          "claim": "CS2 m_yaw default 0.022, usable without sv_cheats",
+          "accessed": "2026-12-30"
+        },
+        {
+          "url": "https://csdb.gg/command/zoom-sensitivity-ratio/",
+          "kind": "community",
+          "claim": "zoom_sensitivity_ratio default 1.0",
+          "accessed": "2026-12-30"
+        },
+        {
+          "url": "https://liquipedia.net/counterstrike/Mouse_Settings",
+          "kind": "community",
+          "claim": "Turn circumference = 360 / (CPI * sensitivity * m_yaw) (search-result snippet; page refuses automated fetch)",
+          "accessed": "2026-12-30"
+        },
+        {
+          "url": "https://keymap.io/sensitivity-converter/",
+          "kind": "community",
+          "claim": "0.022, page claims engine default plus in-game 360 check",
+          "accessed": "2026-12-30"
+        },
+        {
+          "url": "https://github.com/KovaaK/SensitivityMatcher",
+          "kind": "measurement",
+          "claim": "Quake/Source preset 0.022",
+          "accessed": "2026-12-30"
+        },
+        {
+          "url": "https://steamdb.com/en/tools/sens-converter/cs2",
+          "kind": "community",
+          "claim": "1.3 @ 800 = 40 cm, 1.273 @ 800 = 40.8 cm; menu step 0.001 (calculator output, NOT an independent measurement)",
+          "accessed": "2026-12-30"
+        },
+        {
+          "url": "https://cs2cm360-com.pages.dev/pro-cm360/",
+          "kind": "community",
+          "claim": "@400 DPI: 3.09=33.6, 2=52, 1.66=62.6, 1.5=69.3 cm (calculator output, NOT an independent measurement)",
+          "accessed": "2026-12-30"
+        },
+        {
+          "url": "https://gamehub-sea.pages.dev/guides/cs2-weapon-guide-awp-guide",
+          "kind": "community",
+          "claim": "AWP zoom FOV 40/10, SSG 08 40/15 (search-result snippet; page refuses automated fetch)",
+          "accessed": "2026-12-30"
+        },
+        {
+          "url": "https://www.gosugamers.net/counterstrike/news/51346-analysis-is-0-81893-really-the-best-zoom-sensitivity",
+          "kind": "community",
+          "claim": "zoom ratio analysis, 0.818933 (CS:GO era)",
+          "accessed": "2026-12-30"
+        }
+      ],
+      "conflicts": [],
+      "missing": [
+        "No physically measured (sens, DPI, cm/360) pair found from a source independent of the formula; published cm/360 figures seen are calculator outputs and are listed under evidence only.",
+        "Menu slider min/max.",
+        "SCAR-20 / G3SG1 zoom FOV; AUG/SG 553 value not reconfirmed for CS2."
+      ],
+      "confidence": "strong",
+      "build": null
+    },
+    "apex": {
+      "name": "Apex Legends",
+      "hip": {
+        "degPerCountAtSens1": 0.022,
+        "formula": "deg/count = sens * 0.022 (Source m_yaw); cm/360 = 914.4 / (DPI * sens * 0.022)",
+        "settingName": "Settings > Mouse/Keyboard > Mouse Sensitivity",
+        "min": 0.2,
+        "max": 20,
+        "step": 0.01,
+        "verticalSetting": null,
+        "pitchNote": "No source opened states pitch separately; pitch = yaw is unconfirmed."
+      },
+      "fov": {
+        "convention": "Slider degrees, horizontal on 4:3 base (Source convention; Apex-specific confirmation not opened)",
+        "min": 70,
+        "max": 110,
+        "default": 70
+      },
+      "ads": [
+        {
+          "mode": "All optics",
+          "setting": "ADS Mouse Sensitivity Multiplier",
+          "default": 1.0,
+          "min": null,
+          "max": null,
+          "step": null,
+          "scaling": "Per Titanfall-lineage analysis, neutral 1.0 is zoom/hip match locked to a 70 deg base FOV; not confirmed for Apex",
+          "zoomFov": null
+        },
+        {
+          "mode": "Per Optic: 1x",
+          "setting": "Per Optic ADS Sensitivity (config mouse_zoomed_sensitivity_scalar_N)",
+          "default": 1.0,
+          "min": null,
+          "max": null,
+          "step": null,
+          "scaling": "Same as above, per optic",
+          "zoomFov": "1.0 x hip FOV (community, disputed)"
+        },
+        {
+          "mode": "Per Optic: 2x HCOG",
+          "setting": "Per Optic ADS Sensitivity (config mouse_zoomed_sensitivity_scalar_N)",
+          "default": 1.0,
+          "min": null,
+          "max": null,
+          "step": null,
+          "scaling": "Same as above, per optic",
+          "zoomFov": "0.9 x hip FOV (community, disputed)"
+        },
+        {
+          "mode": "Per Optic: 3x",
+          "setting": "Per Optic ADS Sensitivity (config mouse_zoomed_sensitivity_scalar_N)",
+          "default": 1.0,
+          "min": null,
+          "max": null,
+          "step": null,
+          "scaling": "Same as above, per optic",
+          "zoomFov": "0.75 x hip FOV (community, disputed)"
+        },
+        {
+          "mode": "Per Optic: 4x-10x low end",
+          "setting": "Per Optic ADS Sensitivity (config mouse_zoomed_sensitivity_scalar_N)",
+          "default": 1.0,
+          "min": null,
+          "max": null,
+          "step": null,
+          "scaling": "Same as above, per optic",
+          "zoomFov": "0.36 x hip FOV (community, disputed)"
+        },
+        {
+          "mode": "Per Optic: 6x",
+          "setting": "Per Optic ADS Sensitivity (config mouse_zoomed_sensitivity_scalar_N)",
+          "default": 1.0,
+          "min": null,
+          "max": null,
+          "step": null,
+          "scaling": "Same as above, per optic",
+          "zoomFov": "0.3 x hip FOV (community, disputed)"
+        },
+        {
+          "mode": "Per Optic: 8x",
+          "setting": "Per Optic ADS Sensitivity (config mouse_zoomed_sensitivity_scalar_N)",
+          "default": 1.0,
+          "min": null,
+          "max": null,
+          "step": null,
+          "scaling": "Same as above, per optic",
+          "zoomFov": "0.2 x hip FOV (community, disputed)"
+        },
+        {
+          "mode": "Per Optic: 10x",
+          "setting": "Per Optic ADS Sensitivity (config mouse_zoomed_sensitivity_scalar_N)",
+          "default": 1.0,
+          "min": null,
+          "max": null,
+          "step": null,
+          "scaling": "Same as above, per optic",
+          "zoomFov": "0.18 x hip FOV (community, disputed)"
+        }
+      ],
+      "references": [],
+      "evidence": [
+        {
+          "url": "https://help.ea.com/en/articles/apex-legends/best-settings-pc/",
+          "kind": "publisher",
+          "claim": "FOV default 70, 90-110 recommended; suggested sens 3-5; ADS multiplier and per-optic ADS settings",
+          "accessed": "2026-12-30"
+        },
+        {
+          "url": "https://github.com/ValveSoftware/source-sdk-2013/blob/master/src/game/client/in_mouse.cpp",
+          "kind": "engine-docs",
+          "claim": "Stock Source m_yaw 0.022 (Apex runs a modified Source engine; not an Apex document)",
+          "accessed": "2026-12-30"
+        },
+        {
+          "url": "https://liquipedia.net/apexlegends/Mouse_settings",
+          "kind": "community",
+          "claim": "Uses the 0.022 formula",
+          "accessed": "2026-12-30"
+        },
+        {
+          "url": "https://steamdb.com/en/tools/sens-converter/apex-legends",
+          "kind": "community",
+          "claim": "0.022; step 0.01; 1.3 @ 800 = 40 cm, 1.27 @ 800 = 40.8 cm (calculator output, NOT an independent measurement)",
+          "accessed": "2026-12-30"
+        },
+        {
+          "url": "https://sensswap.com/guides/game-yaw-values/",
+          "kind": "community",
+          "claim": "0.022",
+          "accessed": "2026-12-30"
+        },
+        {
+          "url": "https://miniwebtool.com/game-sensitivity-converter/",
+          "kind": "community",
+          "claim": "0.022",
+          "accessed": "2026-12-30"
+        },
+        {
+          "url": "https://keymap.io/sensitivity-converter/",
+          "kind": "community",
+          "claim": "0.022, page claims a 360 check",
+          "accessed": "2026-12-30"
+        },
+        {
+          "url": "https://www.mouse-sensitivity.com/n/apex-legends/",
+          "kind": "community",
+          "claim": "Sens 0.2-20 default 5; FOV 70-120 listed (search-result snippet; page refuses automated fetch)",
+          "accessed": "2026-12-30"
+        },
+        {
+          "url": "https://steamcommunity.com/app/1172470/discussions/0/3129415222161819298",
+          "kind": "community",
+          "claim": "Per-optic FOV scale figures, Oct 2023; user-reported",
+          "accessed": "2026-12-30"
+        }
+      ],
+      "conflicts": [
+        "FOV max: 110 in the menu (EA) vs 120 listed by mouse-sensitivity.com; above 110 needs config edits."
+      ],
+      "missing": [
+        "No physically measured (sens, DPI, cm/360) pair found from a source independent of the formula; published cm/360 figures seen are calculator outputs and are listed under evidence only.",
+        "Official per-optic FOVs and ADS formula.",
+        "ADS multiplier min/max/step."
+      ],
+      "confidence": "moderate",
+      "build": null
+    },
+    "overwatch2": {
+      "name": "Overwatch 2",
+      "hip": {
+        "degPerCountAtSens1": 0.0066,
+        "formula": "deg/count = sens * 0.0066; cm/360 = 914.4 / (DPI * sens * 0.0066)",
+        "settingName": "Options > Controls > General > Sensitivity (shown as percent)",
+        "min": 0.01,
+        "max": 100,
+        "step": 0.01,
+        "verticalSetting": null,
+        "pitchNote": "No source opened states pitch separately; pitch = yaw is unconfirmed."
+      },
+      "fov": {
+        "convention": "Horizontal degrees at 16:9 (103 H = 70.53 V)",
+        "min": 80,
+        "max": 103,
+        "default": 103
+      },
+      "ads": [
+        {
+          "mode": "Widowmaker / Ana scope",
+          "setting": "Relative Aim Sensitivity While Zoomed",
+          "default": 30,
+          "min": 0.01,
+          "max": 100,
+          "step": null,
+          "scaling": "Percent of hipfire deg/count (100 = same deg/count). Focal-length match = 100*tan(zoomVFOV/2)/tan(hipVFOV/2); at 103 FOV that is 37.89",
+          "zoomFov": "30 deg vertical"
+        },
+        {
+          "mode": "Ashe ADS",
+          "setting": "Relative Aim Sensitivity While Zoomed",
+          "default": 30,
+          "min": 0.01,
+          "max": 100,
+          "step": null,
+          "scaling": "Percent of hipfire deg/count (100 = same deg/count). Focal-length match = 100*tan(zoomVFOV/2)/tan(hipVFOV/2); at 103 FOV that is 51.47",
+          "zoomFov": "40 deg vertical"
+        }
+      ],
+      "references": [],
+      "evidence": [
+        {
+          "url": "https://github.com/KovaaK/SensitivityMatcher",
+          "kind": "measurement",
+          "claim": "Overwatch preset 0.0066 in the turn-measuring tool",
+          "accessed": "2026-12-30"
+        },
+        {
+          "url": "https://steamdb.com/en/tools/sens-converter/overwatch-2",
+          "kind": "community",
+          "claim": "0.0066; step 0.01; 4.24 @ 800 = 40.8 cm, 4.5 @ 800 = 38.5 cm (calculator output, NOT an independent measurement)",
+          "accessed": "2026-12-30"
+        },
+        {
+          "url": "https://sensswap.com/guides/game-yaw-values/",
+          "kind": "community",
+          "claim": "0.0066",
+          "accessed": "2026-12-30"
+        },
+        {
+          "url": "https://miniwebtool.com/game-sensitivity-converter/",
+          "kind": "community",
+          "claim": "0.0066",
+          "accessed": "2026-12-30"
+        },
+        {
+          "url": "https://csdb.gg/sensitivity-converter/?dpi=400&sens=2.9",
+          "kind": "community",
+          "claim": "0.0066; 5.0 @ 800 = 34.6 cm (calculator output, NOT an independent measurement)",
+          "accessed": "2026-12-30"
+        },
+        {
+          "url": "https://www.mouse-sensitivity.com/forums/topic/268-overwatch-2/page/8/",
+          "kind": "community",
+          "claim": "Zoom FOV 30 deg vertical (Widowmaker/Ana), 40 deg vertical (Ashe); FOV 103 horizontal; zoom percent 0.01-100 default 30; 37.89 and 51.47 match values (search-result snippet; page refuses automated fetch)",
+          "accessed": "2026-12-30"
+        },
+        {
+          "url": "https://us.forums.blizzard.com/en/overwatch/t/is-there-a-general-rule-of-thumb-for-setting-the-relative-scoped-aim-sens/584513",
+          "kind": "community",
+          "claim": "User post on Blizzard forum: 37.94 / 51.44 match values",
+          "accessed": "2026-12-30"
+        },
+        {
+          "url": "https://us.forums.blizzard.com/en/overwatch/t/sensitivity-settings-of-overwatch-pros/355820",
+          "kind": "community",
+          "claim": "User post: 400 DPI sens 8.5 = 40.75 cm; equals the formula to 4 digits, so probably calculated",
+          "accessed": "2026-12-30"
+        }
+      ],
+      "conflicts": [
+        "Match values differ slightly by source (37.89 vs 37.94, 51.47 vs 51.44); 37.89 and 51.47 recomputed exactly from 30/40 deg."
+      ],
+      "missing": [
+        "No physically measured (sens, DPI, cm/360) pair found from a source independent of the formula; published cm/360 figures seen are calculator outputs and are listed under evidence only.",
+        "No Blizzard document for the constant or zoom FOVs.",
+        "Zoom behaviour of other scoped heroes."
+      ],
+      "confidence": "moderate",
+      "build": null
+    },
+    "warzone": {
+      "name": "Call of Duty: Warzone",
+      "hip": {
+        "degPerCountAtSens1": 0.0066,
+        "formula": "deg/count = sens * 0.0066; cm/360 = 914.4 / (DPI * sens * 0.0066)",
+        "settingName": "Settings > Keyboard & Mouse > Mouse Sensitivity",
+        "min": 0.01,
+        "max": 99,
+        "step": 0.01,
+        "verticalSetting": null,
+        "pitchNote": "No source opened states pitch separately; pitch = yaw is unconfirmed."
+      },
+      "fov": {
+        "convention": "UI degrees, horizontal at 16:9 per community; exact convention not confirmed",
+        "min": 60,
+        "max": 120,
+        "default": 80
+      },
+      "ads": [
+        {
+          "mode": "Relative",
+          "setting": "ADS Sensitivity Type = Relative, with ADS Sensitivity Multiplier and Monitor Distance Coefficient",
+          "default": 1.0,
+          "min": null,
+          "max": null,
+          "step": null,
+          "scaling": "Monitor-distance match at the coefficient: 1.33 = same as CS 133% vertical, 1.78 = 100% horizontal at 16:9, 0 = focal length; multiplier linear on top. Coefficient default 1.33",
+          "zoomFov": "Depends on optic and ADS Field of View (Affected / Independent); values not found"
+        },
+        {
+          "mode": "Legacy",
+          "setting": "ADS Sensitivity Type = Legacy",
+          "default": 1.0,
+          "min": null,
+          "max": null,
+          "step": null,
+          "scaling": "Conflicting community accounts: focal length based on a fixed 65 deg 4:3 FOV, or on the player's own FOV",
+          "zoomFov": null
+        },
+        {
+          "mode": "Per zoom",
+          "setting": "Custom Sensitivity Per Zoom (Off by default in guides)",
+          "default": 1.0,
+          "min": null,
+          "max": null,
+          "step": null,
+          "scaling": "Per-magnification multipliers on top of the above",
+          "zoomFov": null
+        }
+      ],
+      "references": [],
+      "evidence": [
+        {
+          "url": "https://steamdb.com/en/tools/sens-converter/call-of-duty",
+          "kind": "community",
+          "claim": "0.0066 shared by BO7, BO6, Warzone and MWIII; step 0.01; 4.5 @ 800 = 38.5 cm, 4.24 @ 800 = 40.8 cm (calculator output, NOT an independent measurement)",
+          "accessed": "2026-12-30"
+        },
+        {
+          "url": "https://sensswap.com/guides/game-yaw-values/",
+          "kind": "community",
+          "claim": "0.0066 listed per title",
+          "accessed": "2026-12-30"
+        },
+        {
+          "url": "https://miniwebtool.com/game-sensitivity-converter/",
+          "kind": "community",
+          "claim": "0.0066",
+          "accessed": "2026-12-30"
+        },
+        {
+          "url": "https://keymap.io/sensitivity-converter/",
+          "kind": "community",
+          "claim": "0.0066; MW3/Warzone/BO6 marked as 360-checked, BO7 as community",
+          "accessed": "2026-12-30"
+        },
+        {
+          "url": "https://www.recharge.com/blog/en-gb/mouse-sensitivity-converter-calculator-for-23-fps-games",
+          "kind": "community",
+          "claim": "0.0066; Monitor Distance Coefficient default 1.33",
+          "accessed": "2026-12-30"
+        },
+        {
+          "url": "https://mouse-sensitivity.com/forums/topic/8613-monitor-distance-coefficient",
+          "kind": "community",
+          "claim": "1.33 = legacy 4:3 default, 1.78 = 16:9 equivalent (search-result snippet; page refuses automated fetch)",
+          "accessed": "2026-12-30"
+        },
+        {
+          "url": "https://www.mouse-sensitivity.com/n/call-of-duty-modern-warfare-iii-2023-modern-warfare-ii-2022-warzone-2-0/",
+          "kind": "community",
+          "claim": "Sens 0.01-99 default 8; FOV 60-120 default 80 (search-result snippet; page refuses automated fetch)",
+          "accessed": "2026-12-30"
+        },
+        {
+          "url": "https://www.setup.gg/game/warzone/best-keyboard-mouse-settings/",
+          "kind": "community",
+          "claim": "Recommends Relative, coefficient 1.78, multiplier 1.00 (updated 2026-09-11)",
+          "accessed": "2026-12-30"
+        }
+      ],
+      "conflicts": [
+        "Legacy ADS base FOV is disputed (see ads)."
+      ],
+      "missing": [
+        "No physically measured (sens, DPI, cm/360) pair found from a source independent of the formula; published cm/360 figures seen are calculator outputs and are listed under evidence only.",
+        "Optic zoom FOVs.",
+        "No Activision document for the constant was found.",
+        "Range/default figures come from the MW-era Warzone page, not the current build.",
+        "Vertical multiplier setting not researched to a source."
+      ],
+      "confidence": "moderate",
+      "build": null
+    },
+    "bo7": {
+      "name": "Call of Duty: Black Ops 7",
+      "hip": {
+        "degPerCountAtSens1": 0.0066,
+        "formula": "deg/count = sens * 0.0066; cm/360 = 914.4 / (DPI * sens * 0.0066)",
+        "settingName": "Settings > Keyboard & Mouse > Mouse Sensitivity",
+        "min": 0.01,
+        "max": 99,
+        "step": 0.01,
+        "verticalSetting": null,
+        "pitchNote": "No source opened states pitch separately; pitch = yaw is unconfirmed."
+      },
+      "fov": {
+        "convention": "UI degrees, horizontal at 16:9 per community; exact convention not confirmed",
+        "min": 60,
+        "max": 120,
+        "default": 90
+      },
+      "ads": [
+        {
+          "mode": "Relative",
+          "setting": "ADS Sensitivity Type = Relative, with ADS Sensitivity Multiplier and Monitor Distance Coefficient",
+          "default": 1.0,
+          "min": null,
+          "max": null,
+          "step": null,
+          "scaling": "Monitor-distance match at the coefficient: 1.33 = same as CS 133% vertical, 1.78 = 100% horizontal at 16:9, 0 = focal length; multiplier linear on top. Coefficient default 1.33",
+          "zoomFov": "Depends on optic and ADS Field of View (Affected / Independent); values not found"
+        },
+        {
+          "mode": "Legacy",
+          "setting": "ADS Sensitivity Type = Legacy",
+          "default": 1.0,
+          "min": null,
+          "max": null,
+          "step": null,
+          "scaling": "Conflicting community accounts: focal length based on a fixed 65 deg 4:3 FOV, or on the player's own FOV",
+          "zoomFov": null
+        },
+        {
+          "mode": "Per zoom",
+          "setting": "Custom Sensitivity Per Zoom (Off by default in guides)",
+          "default": 1.0,
+          "min": null,
+          "max": null,
+          "step": null,
+          "scaling": "Per-magnification multipliers on top of the above",
+          "zoomFov": null
+        }
+      ],
+      "references": [],
+      "evidence": [
+        {
+          "url": "https://steamdb.com/en/tools/sens-converter/call-of-duty",
+          "kind": "community",
+          "claim": "0.0066 shared by BO7, BO6, Warzone and MWIII; step 0.01; 4.5 @ 800 = 38.5 cm, 4.24 @ 800 = 40.8 cm (calculator output, NOT an independent measurement)",
+          "accessed": "2026-12-30"
+        },
+        {
+          "url": "https://sensswap.com/guides/game-yaw-values/",
+          "kind": "community",
+          "claim": "0.0066 listed per title",
+          "accessed": "2026-12-30"
+        },
+        {
+          "url": "https://miniwebtool.com/game-sensitivity-converter/",
+          "kind": "community",
+          "claim": "0.0066",
+          "accessed": "2026-12-30"
+        },
+        {
+          "url": "https://keymap.io/sensitivity-converter/",
+          "kind": "community",
+          "claim": "0.0066; MW3/Warzone/BO6 marked as 360-checked, BO7 as community",
+          "accessed": "2026-12-30"
+        },
+        {
+          "url": "https://www.recharge.com/blog/en-gb/mouse-sensitivity-converter-calculator-for-23-fps-games",
+          "kind": "community",
+          "claim": "0.0066; Monitor Distance Coefficient default 1.33",
+          "accessed": "2026-12-30"
+        },
+        {
+          "url": "https://mouse-sensitivity.com/forums/topic/8613-monitor-distance-coefficient",
+          "kind": "community",
+          "claim": "1.33 = legacy 4:3 default, 1.78 = 16:9 equivalent (search-result snippet; page refuses automated fetch)",
+          "accessed": "2026-12-30"
+        },
+        {
+          "url": "https://dotesports.com/?p=1577392",
+          "kind": "community",
+          "claim": "BO7 guide: Relative, coefficient 1.33, custom per zoom off, ADS multiplier 0.95 recommended",
+          "accessed": "2026-12-30"
+        },
+        {
+          "url": "https://www.mouse-sensitivity.com/n/call-of-duty-black-ops-6/",
+          "kind": "community",
+          "claim": "Sens 0.01-99 default 8; FOV 60-120 default 90 (BO6/BO7) (search-result snippet; page refuses automated fetch)",
+          "accessed": "2026-12-30"
+        }
+      ],
+      "conflicts": [
+        "Legacy ADS base FOV is disputed (see ads)."
+      ],
+      "missing": [
+        "No physically measured (sens, DPI, cm/360) pair found from a source independent of the formula; published cm/360 figures seen are calculator outputs and are listed under evidence only.",
+        "Optic zoom FOVs.",
+        "No Activision document for the constant was found.",
+        "Vertical multiplier setting not researched to a source."
+      ],
+      "confidence": "moderate",
+      "build": null
+    },
+    "mw3_2023": {
+      "name": "Call of Duty: Modern Warfare III (2023)",
+      "hip": {
+        "degPerCountAtSens1": 0.0066,
+        "formula": "deg/count = sens * 0.0066; cm/360 = 914.4 / (DPI * sens * 0.0066)",
+        "settingName": "Settings > Keyboard & Mouse > Mouse Sensitivity",
+        "min": 0.01,
+        "max": 99,
+        "step": 0.01,
+        "verticalSetting": null,
+        "pitchNote": "No source opened states pitch separately; pitch = yaw is unconfirmed."
+      },
+      "fov": {
+        "convention": "UI degrees, horizontal at 16:9 per community; exact convention not confirmed",
+        "min": 60,
+        "max": 120,
+        "default": 80
+      },
+      "ads": [
+        {
+          "mode": "Relative",
+          "setting": "ADS Sensitivity Type = Relative, with ADS Sensitivity Multiplier and Monitor Distance Coefficient",
+          "default": 1.0,
+          "min": null,
+          "max": null,
+          "step": null,
+          "scaling": "Monitor-distance match at the coefficient: 1.33 = same as CS 133% vertical, 1.78 = 100% horizontal at 16:9, 0 = focal length; multiplier linear on top. Coefficient default 1.33",
+          "zoomFov": "Depends on optic and ADS Field of View (Affected / Independent); values not found"
+        },
+        {
+          "mode": "Legacy",
+          "setting": "ADS Sensitivity Type = Legacy",
+          "default": 1.0,
+          "min": null,
+          "max": null,
+          "step": null,
+          "scaling": "Conflicting community accounts: focal length based on a fixed 65 deg 4:3 FOV, or on the player's own FOV",
+          "zoomFov": null
+        },
+        {
+          "mode": "Per zoom",
+          "setting": "Custom Sensitivity Per Zoom (Off by default in guides)",
+          "default": 1.0,
+          "min": null,
+          "max": null,
+          "step": null,
+          "scaling": "Per-magnification multipliers on top of the above",
+          "zoomFov": null
+        }
+      ],
+      "references": [],
+      "evidence": [
+        {
+          "url": "https://steamdb.com/en/tools/sens-converter/call-of-duty",
+          "kind": "community",
+          "claim": "0.0066 shared by BO7, BO6, Warzone and MWIII; step 0.01; 4.5 @ 800 = 38.5 cm, 4.24 @ 800 = 40.8 cm (calculator output, NOT an independent measurement)",
+          "accessed": "2026-12-30"
+        },
+        {
+          "url": "https://sensswap.com/guides/game-yaw-values/",
+          "kind": "community",
+          "claim": "0.0066 listed per title",
+          "accessed": "2026-12-30"
+        },
+        {
+          "url": "https://miniwebtool.com/game-sensitivity-converter/",
+          "kind": "community",
+          "claim": "0.0066",
+          "accessed": "2026-12-30"
+        },
+        {
+          "url": "https://keymap.io/sensitivity-converter/",
+          "kind": "community",
+          "claim": "0.0066; MW3/Warzone/BO6 marked as 360-checked, BO7 as community",
+          "accessed": "2026-12-30"
+        },
+        {
+          "url": "https://www.recharge.com/blog/en-gb/mouse-sensitivity-converter-calculator-for-23-fps-games",
+          "kind": "community",
+          "claim": "0.0066; Monitor Distance Coefficient default 1.33",
+          "accessed": "2026-12-30"
+        },
+        {
+          "url": "https://mouse-sensitivity.com/forums/topic/8613-monitor-distance-coefficient",
+          "kind": "community",
+          "claim": "1.33 = legacy 4:3 default, 1.78 = 16:9 equivalent (search-result snippet; page refuses automated fetch)",
+          "accessed": "2026-12-30"
+        },
+        {
+          "url": "https://www.mouse-sensitivity.com/n/call-of-duty-modern-warfare-iii-2023-modern-warfare-ii-2022-warzone-2-0/",
+          "kind": "community",
+          "claim": "Sens 0.01-99 default 8; FOV 60-120 default 80 (search-result snippet; page refuses automated fetch)",
+          "accessed": "2026-12-30"
+        }
+      ],
+      "conflicts": [
+        "Legacy ADS base FOV is disputed (see ads)."
+      ],
+      "missing": [
+        "No physically measured (sens, DPI, cm/360) pair found from a source independent of the formula; published cm/360 figures seen are calculator outputs and are listed under evidence only.",
+        "Optic zoom FOVs.",
+        "No Activision document for the constant was found.",
+        "Vertical multiplier setting not researched to a source."
+      ],
+      "confidence": "moderate",
+      "build": null
+    },
+    "fortnite": {
+      "name": "Fortnite",
+      "hip": {
+        "degPerCountAtSens1": 0.005555,
+        "formula": "deg/count = percent * 0.005555 (config fraction 0.064 = 6.4%, i.e. 0.5555 per 1.0); cm/360 = 914.4 / (DPI * percent * 0.005555)",
+        "settingName": "Mouse Sensitivity X (percent)",
+        "min": null,
+        "max": null,
+        "step": 0.1,
+        "verticalSetting": "Mouse Sensitivity Y (percent)",
+        "pitchNote": "Separate Y slider; equal X and Y assumed equal deg/count, not confirmed."
+      },
+      "fov": {
+        "convention": "Horizontal degrees, fixed, clamped horizontal",
+        "min": 80,
+        "max": 80,
+        "default": 80
+      },
+      "ads": [
+        {
+          "mode": "ADS",
+          "setting": "Targeting Sensitivity (percent)",
+          "default": null,
+          "min": null,
+          "max": null,
+          "step": null,
+          "scaling": "Community: 100% horizontal monitor-distance match at 100%; linear percent multiplier",
+          "zoomFov": null
+        },
+        {
+          "mode": "Scoped",
+          "setting": "Scope Sensitivity (percent)",
+          "default": null,
+          "min": null,
+          "max": null,
+          "step": null,
+          "scaling": "As targeting, for scoped weapons",
+          "zoomFov": null
+        }
+      ],
+      "references": [],
+      "evidence": [
+        {
+          "url": "https://github.com/KovaaK/SensitivityMatcher",
+          "kind": "measurement",
+          "claim": "Fortnite slider preset 0.5555 per unit slider (0.005555 per 1%); config preset 2.222",
+          "accessed": "2026-12-30"
+        },
+        {
+          "url": "https://steamdb.com/en/tools/sens-converter/fortnite",
+          "kind": "community",
+          "claim": "0.005555 per 1%; step 0.1%; 5% @ 800 = 41.2 cm (calculator output, NOT an independent measurement)",
+          "accessed": "2026-12-30"
+        },
+        {
+          "url": "https://sensswap.com/guides/game-yaw-values/",
+          "kind": "community",
+          "claim": "0.005555",
+          "accessed": "2026-12-30"
+        },
+        {
+          "url": "https://miniwebtool.com/game-sensitivity-converter/",
+          "kind": "community",
+          "claim": "0.005555",
+          "accessed": "2026-12-30"
+        },
+        {
+          "url": "https://keymap.io/sensitivity-converter/",
+          "kind": "community",
+          "claim": "0.005555 per percent",
+          "accessed": "2026-12-30"
+        },
+        {
+          "url": "https://mouse-sensitivity.com/forums/topic/744-fortnite",
+          "kind": "community",
+          "claim": "ADS scaling equals 100% horizontal monitor distance; 80 FOV fixed (search-result snippet; page refuses automated fetch)",
+          "accessed": "2026-12-30"
+        }
+      ],
+      "conflicts": [
+        "Constant appears as 0.5555, 0.005555 or 2.222 depending on whether slider fraction, percent or config value is meant."
+      ],
+      "missing": [
+        "No physically measured (sens, DPI, cm/360) pair found from a source independent of the formula; published cm/360 figures seen are calculator outputs and are listed under evidence only.",
+        "Slider min/max/default: a 1/28/100 triple was seen but its field was ambiguous.",
+        "Targeting/scope defaults and optic FOVs."
+      ],
+      "confidence": "moderate",
+      "build": null
+    },
+    "marvelrivals": {
+      "name": "Marvel Rivals",
+      "hip": {
+        "degPerCountAtSens1": 0.0175,
+        "formula": "deg/count = sens * 0.0175; cm/360 = 914.4 / (DPI * sens * 0.0175)",
+        "settingName": "Settings > Keyboard > Combat > Mouse Horizontal Sensitivity",
+        "min": 0.01,
+        "max": 40,
+        "step": 0.01,
+        "verticalSetting": "Mouse Vertical Sensitivity",
+        "pitchNote": "No source opened states pitch separately; pitch = yaw is unconfirmed."
+      },
+      "fov": {
+        "convention": "Horizontal degrees at 16:9, locked",
+        "min": 90,
+        "max": 90,
+        "default": 90
+      },
+      "ads": [
+        {
+          "mode": "Hero-specific zoom",
+          "setting": "Per-hero zoom/scoped sensitivity",
+          "default": null,
+          "min": null,
+          "max": null,
+          "step": null,
+          "scaling": "Not documented in sources opened",
+          "zoomFov": null
+        }
+      ],
+      "references": [],
+      "evidence": [
+        {
+          "url": "https://steamdb.com/en/tools/sens-converter/marvel-rivals",
+          "kind": "community",
+          "claim": "0.0175; 1.6 @ 800 = 40.8 cm (calculator output, NOT an independent measurement)",
+          "accessed": "2026-12-30"
+        },
+        {
+          "url": "https://sensswap.com/guides/game-yaw-values/",
+          "kind": "community",
+          "claim": "0.0175, community-measured",
+          "accessed": "2026-12-30"
+        },
+        {
+          "url": "https://miniwebtool.com/game-sensitivity-converter/",
+          "kind": "community",
+          "claim": "0.0175",
+          "accessed": "2026-12-30"
+        },
+        {
+          "url": "https://keymap.io/sensitivity-converter/",
+          "kind": "community",
+          "claim": "0.0175",
+          "accessed": "2026-12-30"
+        },
+        {
+          "url": "https://senscalc.org/games/",
+          "kind": "community",
+          "claim": "0.0175; 1.257x from CS2",
+          "accessed": "2026-12-30"
+        },
+        {
+          "url": "https://community.skin.club/pro/tools/mouse-sensitivity-converter/cs2-to-marvel-rivals",
+          "kind": "community",
+          "claim": "1.257 @ 800 = 51.95, 1.571 = 41.56, 2.514 = 25.98 cm (calculator output, NOT an independent measurement)",
+          "accessed": "2026-12-30"
+        },
+        {
+          "url": "https://www.mouse-sensitivity.com/n/marvel-rivals/",
+          "kind": "community",
+          "claim": "Sens 0.01-40 default 4; FOV locked 90 (search-result snippet; page refuses automated fetch)",
+          "accessed": "2026-12-30"
+        }
+      ],
+      "conflicts": [
+        "csdb.gg and dcprosens use 0.022, recharge.com 0.0066, one site 0.07; most sources agree on 0.0175.",
+        "One site claims 103 FOV instead of 90."
+      ],
+      "missing": [
+        "No physically measured (sens, DPI, cm/360) pair found from a source independent of the formula; published cm/360 figures seen are calculator outputs and are listed under evidence only.",
+        "Hero zoom multipliers and defaults."
+      ],
+      "confidence": "moderate",
+      "build": null
+    },
+    "thefinals": {
+      "name": "THE FINALS",
+      "hip": {
+        "degPerCountAtSens1": 0.001,
+        "formula": "deg/count = sens * 0.001; cm/360 = 914.4 / (DPI * sens * 0.001). Community reports cm/360 varies with in-game FOV; base FOV for 0.001 believed to be the default 71",
+        "settingName": "Mouse look sensitivity",
+        "min": 1,
+        "max": 100,
+        "step": 0.1,
+        "verticalSetting": null,
+        "pitchNote": "No source opened states pitch separately; pitch = yaw is unconfirmed."
+      },
+      "fov": {
+        "convention": "Vertical degrees",
+        "min": 45,
+        "max": 100,
+        "default": 71
+      },
+      "ads": [
+        {
+          "mode": "Zoom",
+          "setting": "Mouse zoom sensitivity multiplier (percent)",
+          "default": null,
+          "min": null,
+          "max": null,
+          "step": null,
+          "scaling": "With 'Mouse focal length sensitivity scaling' on: focal-length (0% monitor distance) scaling. Off: not established",
+          "zoomFov": null
+        }
+      ],
+      "references": [],
+      "evidence": [
+        {
+          "url": "https://steamdb.com/en/tools/sens-converter/the-finals",
+          "kind": "community",
+          "claim": "0.001; step 0.1; 30 @ 800 = 38.1 cm, 28 @ 800 = 40.8 cm (calculator output, NOT an independent measurement)",
+          "accessed": "2026-12-30"
+        },
+        {
+          "url": "https://sensswap.com/guides/game-yaw-values/",
+          "kind": "community",
+          "claim": "0.001, community-measured",
+          "accessed": "2026-12-30"
+        },
+        {
+          "url": "https://miniwebtool.com/game-sensitivity-converter/",
+          "kind": "community",
+          "claim": "0.001",
+          "accessed": "2026-12-30"
+        },
+        {
+          "url": "https://keymap.io/sensitivity-converter/",
+          "kind": "community",
+          "claim": "0.001",
+          "accessed": "2026-12-30"
+        },
+        {
+          "url": "https://senscalc.org/games/",
+          "kind": "community",
+          "claim": "0.001",
+          "accessed": "2026-12-30"
+        },
+        {
+          "url": "https://www.thefinals.wiki/wiki/Settings",
+          "kind": "community",
+          "claim": "Setting names incl. focal length scaling toggle",
+          "accessed": "2026-12-30"
+        },
+        {
+          "url": "https://www.mouse-sensitivity.com/forums/topic/8704-the-finals",
+          "kind": "community",
+          "claim": "Config 0.1-100 default 50, UI 1-100; FOV 45-100 default 71 vertical; 360 distance changes with FOV (search-result snippet; page refuses automated fetch)",
+          "accessed": "2026-12-30"
+        }
+      ],
+      "conflicts": [
+        "0.0066 (recharge.com, dcprosens) and 0.022 (two low-quality sites) also published.",
+        "Mainstream converters treat yaw as constant; mouse-sensitivity.com says hipfire depends on FOV."
+      ],
+      "missing": [
+        "No physically measured (sens, DPI, cm/360) pair found from a source independent of the formula; published cm/360 figures seen are calculator outputs and are listed under evidence only.",
+        "Exact FOV dependence of hipfire.",
+        "Optic zoom FOVs."
+      ],
+      "confidence": "moderate",
+      "build": null
+    },
+    "bf6": {
+      "name": "Battlefield 6",
+      "hip": {
+        "degPerCountAtSens1": null,
+        "formula": "deg/count = 2.31496 * (s/1333.33 + 0.001) = 0.00173622*s + 0.00231496 (linear with offset; do not scale by ratio)",
+        "settingName": "Infantry Mouse Aim Sensitivity (config GstInput.MouseSensitivity in PROFSAVE_profile)",
+        "min": 0,
+        "max": 200,
+        "step": 1,
+        "verticalSetting": null,
+        "pitchNote": "No source opened states pitch separately; pitch = yaw is unconfirmed."
+      },
+      "fov": {
+        "convention": "UI: horizontal degrees at 16:9; config stores vertical",
+        "min": 85,
+        "max": 120,
+        "default": 90
+      },
+      "ads": [
+        {
+          "mode": "Uniform infantry aiming on",
+          "setting": "Zoom Sensitivity Coefficient",
+          "default": 178,
+          "min": null,
+          "max": null,
+          "step": null,
+          "scaling": "Monitor-distance coefficient in percent: 178 = 16:9 screen edge, 133 = 4:3, 0 = focal length",
+          "zoomFov": null
+        },
+        {
+          "mode": "Uniform infantry aiming off",
+          "setting": "Per-zoom sensitivities",
+          "default": null,
+          "min": null,
+          "max": null,
+          "step": null,
+          "scaling": "Community: behaves as coefficient 0",
+          "zoomFov": null
+        }
+      ],
+      "references": [],
+      "evidence": [
+        {
+          "url": "https://miniwebtool.com/game-sensitivity-converter/",
+          "kind": "community",
+          "claim": "2.31496*(s/1333.33+0.001)",
+          "accessed": "2026-12-30"
+        },
+        {
+          "url": "https://sensswap.com/guides/game-yaw-values/",
+          "kind": "community",
+          "claim": "Same offset formula, community-measured",
+          "accessed": "2026-12-30"
+        },
+        {
+          "url": "https://steamdb.com/en/tools/sens-converter/battlefield-6",
+          "kind": "community",
+          "claim": "15 @ 800 = 40.3 cm, whole-number step; formula reproduces it (calculator output, NOT an independent measurement)",
+          "accessed": "2026-12-30"
+        },
+        {
+          "url": "https://help.ea.com/en/articles/battlefield/battlefield-6/pc-and-controller-settings-guide/",
+          "kind": "publisher",
+          "claim": "EA guide recommends sens 20, coefficient 178, FOV 110 (search-result snippet; page body did not load)",
+          "accessed": "2026-12-30"
+        },
+        {
+          "url": "https://www.mouse-sensitivity.com/forums/topic/10585-battlefield-6",
+          "kind": "community",
+          "claim": "Config 0.009687 = UI 12.9 in BF6 vs 6.5 in BF2042, consistent with 1333.33 vs 666.67 divisors; range 0-200 default 20; FOV 85-120 default 90 (search-result snippet; page refuses automated fetch)",
+          "accessed": "2026-12-30"
+        }
+      ],
+      "conflicts": [
+        "One low-quality site lists a linear 0.00573; contradicts the offset formula.",
+        "keymap.io and senscalc.org decline to give any constant for BF6."
+      ],
+      "missing": [
+        "No physically measured (sens, DPI, cm/360) pair found from a source independent of the formula; published cm/360 figures seen are calculator outputs and are listed under evidence only.",
+        "Per-zoom slider ranges; optic FOVs; coefficient min/max."
+      ],
+      "confidence": "moderate",
+      "build": null
+    },
+    "bf2042": {
+      "name": "Battlefield 2042",
+      "hip": {
+        "degPerCountAtSens1": null,
+        "formula": "deg/count = 2.29183 * (s/666.67 + 0.005) = 0.00343773*s + 0.01145915 (linear with offset); equivalently 2.29183 * (config + 0.005)",
+        "settingName": "Mouse Aim Sensitivity (config GstInput.MouseSensitivity = s * 0.0015)",
+        "min": 0,
+        "max": 100,
+        "step": null,
+        "verticalSetting": "Vertical Mouse Aim Ratio (0-100, default 48; snippet)",
+        "pitchNote": "Vertical is scaled by its own ratio setting."
+      },
+      "fov": {
+        "convention": "Vertical degrees in config (GstRender.FieldOfViewVertical)",
+        "min": 50,
+        "max": 105,
+        "default": 55
+      },
+      "ads": [
+        {
+          "mode": "Uniform soldier aiming",
+          "setting": "Uniform Soldier Aiming coefficient",
+          "default": null,
+          "min": null,
+          "max": null,
+          "step": null,
+          "scaling": "Monitor-distance coefficient: 1.7778 = 16:9 edge, 1.3333 = 4:3, 0 = focal length",
+          "zoomFov": null
+        }
+      ],
+      "references": [],
+      "evidence": [
+        {
+          "url": "https://miniwebtool.com/game-sensitivity-converter/",
+          "kind": "community",
+          "claim": "2.29183*(s/666.67+0.005)",
+          "accessed": "2026-12-30"
+        },
+        {
+          "url": "https://gist.github.com/Jotunn/91e7493ffec3a6319005f182843d27ed",
+          "kind": "community",
+          "claim": "Config -0.001717 (UI about -1.1) @ 1600 DPI = 75.9601 cm/360; formula gives 75.95. The gist does not say whether it was measured or calculated. One UI step = 0.0015 config",
+          "accessed": "2026-12-30"
+        },
+        {
+          "url": "https://sensswap.com/guides/game-yaw-values/",
+          "kind": "community",
+          "claim": "Same formula for BF1/BFV/BF4; BF2042 excluded because sources conflict",
+          "accessed": "2026-12-30"
+        },
+        {
+          "url": "https://www.mouse-sensitivity.com/forums/topic/7848-battlefield-2042",
+          "kind": "community",
+          "claim": "Config -0.00499 to 1 default 0.03; UI 0-100 default 20; vertical FOV 50-105 default 55 (search-result snippet; page refuses automated fetch)",
+          "accessed": "2026-12-30"
+        }
+      ],
+      "conflicts": [
+        "Linear values 0.0066, 0.0055555, 0.002222 and 0.00573 are published by lower-quality converters and disagree with each other.",
+        "sensswap excludes this game over conflicting data."
+      ],
+      "missing": [
+        "No physically measured (sens, DPI, cm/360) pair found from a source independent of the formula; published cm/360 figures seen are calculator outputs and are listed under evidence only.",
+        "Coefficient default in this title (133 suspected, unconfirmed).",
+        "UI step; optic FOVs."
+      ],
+      "confidence": "moderate",
+      "build": null
+    },
+    "pubg": {
+      "name": "PUBG: Battlegrounds",
+      "hip": {
+        "degPerCountAtSens1": null,
+        "formula": "deg/count = 0.004444 * 10^(s/50) (exponential) at FOV 80; s=40 gives 0.02804. Scales with FPP FOV above 80 (rule not stated)",
+        "settingName": "Settings > Control > Mouse > General Sensitivity",
+        "min": 1,
+        "max": 100,
+        "step": 1,
+        "verticalSetting": "Vertical sensitivity multiplier: name/range not confirmed",
+        "pitchNote": "No source opened states pitch separately; pitch = yaw is unconfirmed."
+      },
+      "fov": {
+        "convention": "Degrees; TPP fixed 80, FPP camera FOV adjustable",
+        "min": 80,
+        "max": 103,
+        "default": 90
+      },
+      "ads": [
+        {
+          "mode": "ADS / Targeting / per-scope",
+          "setting": "Targeting, Aiming (ADS) and per-scope sliders",
+          "default": null,
+          "min": null,
+          "max": null,
+          "step": null,
+          "scaling": "Separate sliders; scaling not established",
+          "zoomFov": null
+        }
+      ],
+      "references": [],
+      "evidence": [
+        {
+          "url": "https://miniwebtool.com/game-sensitivity-converter/",
+          "kind": "community",
+          "claim": "0.004444*10^(s/50)",
+          "accessed": "2026-12-30"
+        },
+        {
+          "url": "https://sensswap.com/guides/game-yaw-values/",
+          "kind": "community",
+          "claim": "Same exponential, community-measured",
+          "accessed": "2026-12-30"
+        },
+        {
+          "url": "https://senscalc.org/games/",
+          "kind": "community",
+          "claim": "Exponential and depends on FPP FOV",
+          "accessed": "2026-12-30"
+        },
+        {
+          "url": "https://steamdb.com/en/tools/sens-converter/pubg",
+          "kind": "community",
+          "claim": "CS2 equivalents 30=0.804, 35=1.012, 40=1.275, 45=1.605, 50=2.02; 40 @ 800 = 40.8 cm; FPP FOV above 80 turns faster (calculator output, NOT an independent measurement)",
+          "accessed": "2026-12-30"
+        },
+        {
+          "url": "https://www.mouse-sensitivity.com/forums/topic/607-pubg-battlegrounds-playerunknowns-battlegrounds",
+          "kind": "community",
+          "claim": "0-100 default 50; FPP FOV 80-103 default 90 (search-result snippet; page refuses automated fetch)",
+          "accessed": "2026-12-30"
+        }
+      ],
+      "conflicts": [
+        "Linear values 0.002222, 0.0066, 0.00545 published elsewhere are incompatible with the exponential slider.",
+        "Slider minimum: 1 (steamdb) vs 0 (mouse-sensitivity.com snippet)."
+      ],
+      "missing": [
+        "No physically measured (sens, DPI, cm/360) pair found from a source independent of the formula; published cm/360 figures seen are calculator outputs and are listed under evidence only.",
+        "Exact FPP FOV scaling rule.",
+        "Targeting/scope slider defaults and formulas."
+      ],
+      "confidence": "moderate",
+      "build": null
+    },
+    "deltaforce": {
+      "name": "Delta Force",
+      "hip": {
+        "degPerCountAtSens1": 0.01,
+        "formula": "deg/count = Mouse Sensitivity * Horizontal Sensitivity * 0.01 (product form assumed); hipfire also reported to depend on Monitor Distance Coefficient",
+        "settingName": "Mouse Sensitivity",
+        "min": 0.1,
+        "max": 50,
+        "step": 0.01,
+        "verticalSetting": "Vertical Sensitivity (separate multiplier; not confirmed)",
+        "pitchNote": "No source opened states pitch separately; pitch = yaw is unconfirmed."
+      },
+      "fov": {
+        "convention": "Degrees, convention not confirmed",
+        "min": 60,
+        "max": 120,
+        "default": 90
+      },
+      "ads": [
+        {
+          "mode": "Zoom",
+          "setting": "Monitor Distance Coefficient + per-magnification sliders",
+          "default": 1.33,
+          "min": 0,
+          "max": 5,
+          "step": null,
+          "scaling": "Monitor-distance match at the coefficient",
+          "zoomFov": null
+        }
+      ],
+      "references": [],
+      "evidence": [
+        {
+          "url": "https://steamdb.com/en/tools/sens-converter/delta-force",
+          "kind": "community",
+          "claim": "0.01; 2.86 @ 800 = 40 cm, 3 @ 800 = 38.1 cm (calculator output, NOT an independent measurement)",
+          "accessed": "2026-12-30"
+        },
+        {
+          "url": "https://miniwebtool.com/game-sensitivity-converter/",
+          "kind": "community",
+          "claim": "0.01",
+          "accessed": "2026-12-30"
+        },
+        {
+          "url": "https://senscalc.org/games/",
+          "kind": "community",
+          "claim": "No fixed yaw; recommends measuring",
+          "accessed": "2026-12-30"
+        },
+        {
+          "url": "https://sensswap.com/guides/game-yaw-values/",
+          "kind": "community",
+          "claim": "Excluded because sources conflict",
+          "accessed": "2026-12-30"
+        },
+        {
+          "url": "https://www.mouse-sensitivity.com/forums/topic/9303-delta-force-",
+          "kind": "community",
+          "claim": "Mouse 0.1-50 default 3; Horizontal 0.1-6 default 1; coefficient 0-5 default 1.33; FOV 60-120 default 90; hipfire affected by coefficient (search-result snippet; page refuses automated fetch)",
+          "accessed": "2026-12-30"
+        }
+      ],
+      "conflicts": [
+        "0.022 on one low-quality site; two sites refuse to publish a constant."
+      ],
+      "missing": [
+        "No physically measured (sens, DPI, cm/360) pair found from a source independent of the formula; published cm/360 figures seen are calculator outputs and are listed under evidence only.",
+        "How FOV and coefficient alter hipfire."
+      ],
+      "confidence": "weak",
+      "build": null
+    },
+    "tarkov": {
+      "name": "Escape from Tarkov",
+      "hip": {
+        "degPerCountAtSens1": 0.125,
+        "formula": "deg/count = sens * 0.125; cm/360 = 914.4 / (DPI * sens * 0.125)",
+        "settingName": "Settings > Controls > Mouse Sensitivity",
+        "min": 0.1,
+        "max": 5,
+        "step": 0.01,
+        "verticalSetting": null,
+        "pitchNote": "No source opened states pitch separately; pitch = yaw is unconfirmed."
+      },
+      "fov": {
+        "convention": "Vertical degrees",
+        "min": 50,
+        "max": 75,
+        "default": 50
+      },
+      "ads": [
+        {
+          "mode": "Aiming",
+          "setting": "Aiming sensitivity (Mouse sensitivity while aiming)",
+          "default": null,
+          "min": null,
+          "max": null,
+          "step": null,
+          "scaling": "Community (2019 post): sets its own 360 rate regardless of optic",
+          "zoomFov": "1x reflex/holo about 55 vertical (user report)"
+        },
+        {
+          "mode": "Variable scope",
+          "setting": "Scope zoom adjustment sensitivity",
+          "default": null,
+          "min": null,
+          "max": null,
+          "step": null,
+          "scaling": "Not established",
+          "zoomFov": null
+        }
+      ],
+      "references": [],
+      "evidence": [
+        {
+          "url": "https://steamdb.com/en/tools/sens-converter/escape-from-tarkov",
+          "kind": "community",
+          "claim": "0.125; step 0.01; 0.2 @ 800 = 45.7 cm, 0.23 @ 800 = 39.8 cm (calculator output, NOT an independent measurement)",
+          "accessed": "2026-12-30"
+        },
+        {
+          "url": "https://sensswap.com/guides/game-yaw-values/",
+          "kind": "community",
+          "claim": "0.125, community-measured",
+          "accessed": "2026-12-30"
+        },
+        {
+          "url": "https://keymap.io/sensitivity-converter/",
+          "kind": "community",
+          "claim": "0.125, two datasets within about 1%",
+          "accessed": "2026-12-30"
+        },
+        {
+          "url": "https://senscalc.org/games/",
+          "kind": "community",
+          "claim": "0.125",
+          "accessed": "2026-12-30"
+        },
+        {
+          "url": "https://csdb.gg/sensitivity-converter/?dpi=400&sens=2.9",
+          "kind": "community",
+          "claim": "0.125",
+          "accessed": "2026-12-30"
+        },
+        {
+          "url": "https://www.mouse-sensitivity.com/n/escape-from-tarkov/",
+          "kind": "community",
+          "claim": "Sens 0.1-5 default 0.7; FOV vertical 50-75 in game; armor turn-speed penalty input 0-99% (search-result snippet; page refuses automated fetch)",
+          "accessed": "2026-12-30"
+        }
+      ],
+      "conflicts": [
+        "0.113636 and 0.0066 on two low-quality sites.",
+        "senscalc.org says aiming sensitivity is scaled by optic magnification; forum users say it is not."
+      ],
+      "missing": [
+        "No physically measured (sens, DPI, cm/360) pair found from a source independent of the formula; published cm/360 figures seen are calculator outputs and are listed under evidence only.",
+        "Gear turn-speed penalties change real cm/360; test unarmored.",
+        "Aiming sensitivity range/default."
+      ],
+      "confidence": "moderate",
+      "build": null
+    },
+    "arenabreakout": {
+      "name": "Arena Breakout: Infinite",
+      "hip": {
+        "degPerCountAtSens1": 0.102375,
+        "formula": "deg/count = sens * 0.102375; cm/360 = 914.4 / (DPI * sens * 0.102375)",
+        "settingName": "Settings > Control > Mouse Sensitivity",
+        "min": 0.1,
+        "max": 4,
+        "step": null,
+        "verticalSetting": null,
+        "pitchNote": "No source opened states pitch separately; pitch = yaw is unconfirmed."
+      },
+      "fov": {
+        "convention": "Horizontal degrees at 16:9",
+        "min": 75,
+        "max": 110,
+        "default": 90
+      },
+      "ads": [
+        {
+          "mode": "ADS/scopes",
+          "setting": "Not found",
+          "default": null,
+          "min": null,
+          "max": null,
+          "step": null,
+          "scaling": "Not found",
+          "zoomFov": null
+        }
+      ],
+      "references": [],
+      "evidence": [
+        {
+          "url": "https://keymap.io/sensitivity-converter/",
+          "kind": "community",
+          "claim": "0.102375, listed as two community datasets within about 1% (datasets not named)",
+          "accessed": "2026-12-30"
+        },
+        {
+          "url": "https://www.mouse-sensitivity.com/n/arena-breakout-infinite/",
+          "kind": "community",
+          "claim": "Sens 0.1-4 default 1; FOV 75-110 default 90; Windows pointer speed affects it (search-result snippet; page refuses automated fetch)",
+          "accessed": "2026-12-30"
+        }
+      ],
+      "conflicts": [
+        "No second source opened gives a value; steamdb and sensswap omit the game."
+      ],
+      "missing": [
+        "No physically measured (sens, DPI, cm/360) pair found from a source independent of the formula; published cm/360 figures seen are calculator outputs and are listed under evidence only.",
+        "Slider step; ADS model."
+      ],
+      "confidence": "weak",
+      "build": null
+    },
+    "hunt": {
+      "name": "Hunt: Showdown 1896",
+      "hip": {
+        "degPerCountAtSens1": 0.0429718,
+        "formula": "deg/count = sens * 0.0429718; cm/360 = 914.4 / (DPI * sens * 0.0429718) (= 0.00075 rad)",
+        "settingName": "Mouse Sensitivity",
+        "min": 0.1,
+        "max": 3,
+        "step": 0.01,
+        "verticalSetting": null,
+        "pitchNote": "No source opened states pitch separately; pitch = yaw is unconfirmed."
+      },
+      "fov": {
+        "convention": "UI horizontal degrees at 16:9; config vertical",
+        "min": 85,
+        "max": 110,
+        "default": 85
+      },
+      "ads": [
+        {
+          "mode": "Shoulder aim",
+          "setting": "Separate sensitivity slider per aim type",
+          "default": null,
+          "min": null,
+          "max": null,
+          "step": null,
+          "scaling": "Focal-length style equaliser from one community thread: 112.3%",
+          "zoomFov": null
+        },
+        {
+          "mode": "Iron sights",
+          "setting": "Separate sensitivity slider per aim type",
+          "default": null,
+          "min": null,
+          "max": null,
+          "step": null,
+          "scaling": "Focal-length style equaliser from one community thread: 90.769%",
+          "zoomFov": null
+        },
+        {
+          "mode": "Aperture",
+          "setting": "Separate sensitivity slider per aim type",
+          "default": null,
+          "min": null,
+          "max": null,
+          "step": null,
+          "scaling": "Focal-length style equaliser from one community thread: 86.154%",
+          "zoomFov": null
+        },
+        {
+          "mode": "Deadeye",
+          "setting": "Separate sensitivity slider per aim type",
+          "default": null,
+          "min": null,
+          "max": null,
+          "step": null,
+          "scaling": "Focal-length style equaliser from one community thread: 72.308%",
+          "zoomFov": null
+        },
+        {
+          "mode": "Marksman",
+          "setting": "Separate sensitivity slider per aim type",
+          "default": null,
+          "min": null,
+          "max": null,
+          "step": null,
+          "scaling": "Focal-length style equaliser from one community thread: 63.077%",
+          "zoomFov": null
+        },
+        {
+          "mode": "Sniper",
+          "setting": "Separate sensitivity slider per aim type",
+          "default": null,
+          "min": null,
+          "max": null,
+          "step": null,
+          "scaling": "Focal-length style equaliser from one community thread: 32.308%",
+          "zoomFov": null
+        }
+      ],
+      "references": [],
+      "evidence": [
+        {
+          "url": "https://steamdb.com/en/tools/sens-converter/hunt-showdown",
+          "kind": "community",
+          "claim": "0.0429718; 0.65 @ 800 = 40.9 cm (calculator output, NOT an independent measurement)",
+          "accessed": "2026-12-30"
+        },
+        {
+          "url": "https://sensswap.com/guides/game-yaw-values/",
+          "kind": "community",
+          "claim": "0.0429718, community-measured",
+          "accessed": "2026-12-30"
+        },
+        {
+          "url": "https://keymap.io/sensitivity-converter/",
+          "kind": "community",
+          "claim": "0.0429718",
+          "accessed": "2026-12-30"
+        },
+        {
+          "url": "https://www.mouse-sensitivity.com/forums/topic/3371-hunt-showdown-1896",
+          "kind": "community",
+          "claim": "Sens 0.1-3 default 1; FOV 85-110 default 85 (search-result snippet; page refuses automated fetch)",
+          "accessed": "2026-12-30"
+        },
+        {
+          "url": "https://steamcommunity.com/app/594650/discussions/8/2143092024483670406",
+          "kind": "community",
+          "claim": "Per-aim-type percentages, user-derived",
+          "accessed": "2026-12-30"
+        }
+      ],
+      "conflicts": [
+        "0.022 (dcprosens) and 0.0065 (one site) conflict; the specific value has three agreeing listings."
+      ],
+      "missing": [
+        "No physically measured (sens, DPI, cm/360) pair found from a source independent of the formula; published cm/360 figures seen are calculator outputs and are listed under evidence only.",
+        "Scope FOVs; the per-aim percentages' target metric is not stated clearly.",
+        "Exact in-game menu label and path of the mouse sensitivity setting not confirmed; settingName is descriptive."
+      ],
+      "confidence": "moderate",
+      "build": null
+    },
+    "rust": {
+      "name": "Rust",
+      "hip": {
+        "degPerCountAtSens1": 0.1125,
+        "formula": "deg/count = sens * 0.1125 (commonly published). FOV-dependent alternative: sens * k * FOV; k = 0.00125 if 0.1125 is defined at FOV 90 (derived, unconfirmed)",
+        "settingName": "Options > Controls > Mouse Sensitivity (console input.sensitivity)",
+        "min": 0.1,
+        "max": 2,
+        "step": 0.1,
+        "verticalSetting": null,
+        "pitchNote": "No source opened states pitch separately; pitch = yaw is unconfirmed."
+      },
+      "fov": {
+        "convention": "Vertical degrees per one guide (90 = 121.3 horizontal at 16:9)",
+        "min": 70,
+        "max": 90,
+        "default": 75
+      },
+      "ads": [
+        {
+          "mode": "ADS",
+          "setting": "Separate ADS sensitivity multiplier",
+          "default": null,
+          "min": null,
+          "max": null,
+          "step": null,
+          "scaling": "Not established; mouse-sensitivity.com describes 100% monitor-distance style scaling from FOV",
+          "zoomFov": null
+        }
+      ],
+      "references": [
+        {
+          "sens": 0.1173,
+          "dpi": 1600,
+          "cm360": 43,
+          "url": "https://clip.dor.gg/en/blog/rust-sensitivity-range"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://clip.dor.gg/en/blog/rust-sensitivity-range",
+          "kind": "measurement",
+          "claim": "Reports one player's measurement: about 43 cm/360 at 1600 DPI, sens 0.1173 (0.1125 predicts 43.3). Second-hand, no link, no FOV given. Also slider 0.1-2 step 0.1, finer via console, FOV 70-90 default 75",
+          "accessed": "2026-12-30"
+        },
+        {
+          "url": "https://sensswap.com/guides/game-yaw-values/",
+          "kind": "community",
+          "claim": "0.1125, community-measured",
+          "accessed": "2026-12-30"
+        },
+        {
+          "url": "https://keymap.io/sensitivity-converter/",
+          "kind": "community",
+          "claim": "0.1125, two datasets within about 1%",
+          "accessed": "2026-12-30"
+        },
+        {
+          "url": "https://senscalc.org/games/",
+          "kind": "community",
+          "claim": "0.1125",
+          "accessed": "2026-12-30"
+        },
+        {
+          "url": "https://csdb.gg/sensitivity-converter/?dpi=400&sens=2.9",
+          "kind": "community",
+          "claim": "0.1125",
+          "accessed": "2026-12-30"
+        },
+        {
+          "url": "https://steamdb.com/en/tools/sens-converter/rust",
+          "kind": "community",
+          "claim": "Turn = sens * vertical FOV; 0.2 @ 800 = 42.3 cm, 0.21 @ 800 = 40.3 cm, implying about 0.135 deg/count (calculator output, NOT an independent measurement)",
+          "accessed": "2026-12-30"
+        },
+        {
+          "url": "https://www.mouse-sensitivity.com/forums/topic/67-rust",
+          "kind": "community",
+          "claim": "Sensitivity is derived from FOV; old-scale default 5 (search-result snippet; page refuses automated fetch)",
+          "accessed": "2026-12-30"
+        }
+      ],
+      "conflicts": [
+        "steamdb.com implies about 0.135 deg/count at FOV 90 versus 0.1125 elsewhere: a 20% disagreement.",
+        "FOV dependence: steamdb and mouse-sensitivity.com say hipfire turn depends on FOV; clip.dor.gg says it does not.",
+        "Outliers 0.0486, 0.072, 0.0066, 0.006, 0.00222.",
+        "Step: 0.1 in the slider per clip.dor.gg, 0.01 per steamdb."
+      ],
+      "missing": [
+        "A second independent measured point, ideally at two FOVs, to settle FOV dependence.",
+        "ADS setting details."
+      ],
+      "confidence": "weak",
+      "build": null
+    },
+    "dayz": {
+      "name": "DayZ",
+      "hip": {
+        "degPerCountAtSens1": 0.178571,
+        "formula": "deg/count = sens * 0.178571; cm/360 = 914.4 / (DPI * sens * 0.178571) at default FOV; FOV reported to affect turn rate",
+        "settingName": "Mouse sensitivity X (config mouseSensitivityX)",
+        "min": 0.001,
+        "max": 2,
+        "step": null,
+        "verticalSetting": "mouseSensitivityY",
+        "pitchNote": "No source opened states pitch separately; pitch = yaw is unconfirmed."
+      },
+      "fov": {
+        "convention": "Config: vertical FOV in radians (0.95993 rad = 55 deg)",
+        "min": null,
+        "max": 55,
+        "default": 55
+      },
+      "ads": [
+        {
+          "mode": "ADS/scopes",
+          "setting": "Not found",
+          "default": null,
+          "min": null,
+          "max": null,
+          "step": null,
+          "scaling": "Not found",
+          "zoomFov": null
+        }
+      ],
+      "references": [],
+      "evidence": [
+        {
+          "url": "https://keymap.io/sensitivity-converter/",
+          "kind": "community",
+          "claim": "0.178571, two community datasets within about 1%",
+          "accessed": "2026-12-30"
+        },
+        {
+          "url": "https://sensconverterpro.com/mouse-sensitivity-converter/dayz/",
+          "kind": "community",
+          "claim": "0.178571, explicitly labelled an estimate with no raw 360 trial located; settings documented in the public manual",
+          "accessed": "2026-12-30"
+        },
+        {
+          "url": "https://www.mouse-sensitivity.com/n/dayz/",
+          "kind": "community",
+          "claim": "Sens 0.001-2 default 1; FOV default and max 0.95993 rad (search-result snippet; page refuses automated fetch)",
+          "accessed": "2026-12-30"
+        },
+        {
+          "url": "https://www.mouse-sensitivity.com/forums/topic/8167-dayz-standalone",
+          "kind": "community",
+          "claim": "FOV affects sensitivity (search-result snippet; page refuses automated fetch)",
+          "accessed": "2026-12-30"
+        }
+      ],
+      "conflicts": [
+        "One converter lists 0.0006 deg/count, an outlier."
+      ],
+      "missing": [
+        "No physically measured (sens, DPI, cm/360) pair found from a source independent of the formula; published cm/360 figures seen are calculator outputs and are listed under evidence only.",
+        "Exact FOV dependence; ADS model; mouse smoothing must be off to test."
+      ],
+      "confidence": "weak",
+      "build": null
+    },
+    "haloinfinite": {
+      "name": "Halo Infinite",
+      "hip": {
+        "degPerCountAtSens1": 0.0225,
+        "formula": "deg/count = sens * 0.0225; cm/360 = 914.4 / (DPI * sens * 0.0225)",
+        "settingName": "Mouse Sensitivity",
+        "min": null,
+        "max": null,
+        "step": 0.1,
+        "verticalSetting": "Vertical sensitivity scale (default 1.0)",
+        "pitchNote": "No source opened states pitch separately; pitch = yaw is unconfirmed."
+      },
+      "fov": {
+        "convention": "Degrees, convention not confirmed (config SpecControlSettings.json spec_control_field_of_view)",
+        "min": null,
+        "max": null,
+        "default": 78
+      },
+      "ads": [
+        {
+          "mode": "1.4x",
+          "setting": "Zoom sensitivity 1.4x",
+          "default": 1.0,
+          "min": null,
+          "max": null,
+          "step": null,
+          "scaling": "Linear per-zoom multiplier; base scaling not established",
+          "zoomFov": "1.4x"
+        },
+        {
+          "mode": "2.5x",
+          "setting": "Zoom sensitivity 2.5x",
+          "default": 1.0,
+          "min": null,
+          "max": null,
+          "step": null,
+          "scaling": "Linear per-zoom multiplier; base scaling not established",
+          "zoomFov": "2.5x"
+        },
+        {
+          "mode": "3.0x",
+          "setting": "Zoom sensitivity 3.0x",
+          "default": 1.0,
+          "min": null,
+          "max": null,
+          "step": null,
+          "scaling": "Linear per-zoom multiplier; base scaling not established",
+          "zoomFov": "3.0x"
+        },
+        {
+          "mode": "5.0x",
+          "setting": "Zoom sensitivity 5.0x",
+          "default": 1.0,
+          "min": null,
+          "max": null,
+          "step": null,
+          "scaling": "Linear per-zoom multiplier; base scaling not established",
+          "zoomFov": "5.0x"
+        }
+      ],
+      "references": [],
+      "evidence": [
+        {
+          "url": "https://support.halowaypoint.com/hc/en-us/articles/4408359189652-How-to-Change-the-Field-of-View-FOV-Setting-in-Halo-Infinite",
+          "kind": "publisher",
+          "claim": "Default FOV 78 (search-result snippet; page refuses automated fetch)",
+          "accessed": "2026-12-30"
+        },
+        {
+          "url": "https://steamdb.com/en/tools/sens-converter/halo-infinite",
+          "kind": "community",
+          "claim": "0.0225; step 0.1; 1.2 @ 800 = 42.3 cm, 1.3 @ 800 = 39.1 cm (calculator output, NOT an independent measurement)",
+          "accessed": "2026-12-30"
+        },
+        {
+          "url": "https://miniwebtool.com/game-sensitivity-converter/",
+          "kind": "community",
+          "claim": "0.0225",
+          "accessed": "2026-12-30"
+        },
+        {
+          "url": "https://keymap.io/sensitivity-converter/",
+          "kind": "community",
+          "claim": "0.0225",
+          "accessed": "2026-12-30"
+        },
+        {
+          "url": "https://sensswap.com/guides/game-yaw-values/",
+          "kind": "community",
+          "claim": "0.022222",
+          "accessed": "2026-12-30"
+        },
+        {
+          "url": "https://www.mouse-sensitivity.com/forums/topic/7840-halo-infinite",
+          "kind": "community",
+          "claim": "Per-zoom multipliers default 1.0 (search-result snippet; page refuses automated fetch)",
+          "accessed": "2026-12-30"
+        }
+      ],
+      "conflicts": [
+        "0.0225 vs 0.022222 (1.2% apart) vs 0.022; 0.135 on one low-quality site is an outlier."
+      ],
+      "missing": [
+        "No physically measured (sens, DPI, cm/360) pair found from a source independent of the formula; published cm/360 figures seen are calculator outputs and are listed under evidence only.",
+        "Slider min/max; FOV min/max.",
+        "Exact in-game menu label and path of the mouse sensitivity setting not confirmed; settingName is descriptive."
+      ],
+      "confidence": "moderate",
+      "build": null
+    },
+    "destiny2": {
+      "name": "Destiny 2",
+      "hip": {
+        "degPerCountAtSens1": 0.0066,
+        "formula": "deg/count = sens * 0.0066; cm/360 = 914.4 / (DPI * sens * 0.0066)",
+        "settingName": "Mouse sensitivity (label not confirmed)",
+        "min": 1,
+        "max": 100,
+        "step": 1,
+        "verticalSetting": null,
+        "pitchNote": "No source opened states pitch separately; pitch = yaw is unconfirmed."
+      },
+      "fov": {
+        "convention": "UI degrees; UI 105 renders about 100.8 per community; convention not confirmed",
+        "min": 55,
+        "max": 105,
+        "default": 85
+      },
+      "ads": [
+        {
+          "mode": "ADS",
+          "setting": "ADS Sensitivity Modifier",
+          "default": 1.0,
+          "min": 0.5,
+          "max": 1.5,
+          "step": null,
+          "scaling": "Community (2018): 100% horizontal monitor-distance match at 1.0",
+          "zoomFov": null
+        }
+      ],
+      "references": [],
+      "evidence": [
+        {
+          "url": "https://steamdb.com/en/tools/sens-converter/destiny-2",
+          "kind": "community",
+          "claim": "0.0066; whole-number step; 4 @ 800 = 43.3 cm, 5 @ 800 = 34.6 cm (calculator output, NOT an independent measurement)",
+          "accessed": "2026-12-30"
+        },
+        {
+          "url": "https://sensswap.com/guides/game-yaw-values/",
+          "kind": "community",
+          "claim": "0.0066",
+          "accessed": "2026-12-30"
+        },
+        {
+          "url": "https://keymap.io/sensitivity-converter/",
+          "kind": "community",
+          "claim": "0.0066, listed as documented",
+          "accessed": "2026-12-30"
+        },
+        {
+          "url": "https://csdb.gg/sensitivity-converter/?dpi=400&sens=2.9",
+          "kind": "community",
+          "claim": "0.0066",
+          "accessed": "2026-12-30"
+        },
+        {
+          "url": "https://www.mouse-sensitivity.com/forums/topic/777-destiny-2",
+          "kind": "community",
+          "claim": "Sens 1-100 default 15; FOV 55-105 default 85; ADS scaling (search-result snippet; page refuses automated fetch)",
+          "accessed": "2026-12-30"
+        }
+      ],
+      "conflicts": [
+        "Sensitivity max: 20 (steamdb) vs 100 (mouse-sensitivity.com).",
+        "ADS modifier scale: 0.5-1.5 vs a later 5-15 display."
+      ],
+      "missing": [
+        "No physically measured (sens, DPI, cm/360) pair found from a source independent of the formula; published cm/360 figures seen are calculator outputs and are listed under evidence only.",
+        "Weapon zoom FOVs; which slider max is current.",
+        "Exact in-game menu label and path of the mouse sensitivity setting not confirmed; settingName is descriptive."
+      ],
+      "confidence": "moderate",
+      "build": null
+    },
+    "titanfall2": {
+      "name": "Titanfall 2",
+      "hip": {
+        "degPerCountAtSens1": 0.022,
+        "formula": "deg/count = sens * 0.022; cm/360 = 914.4 / (DPI * sens * 0.022)",
+        "settingName": "Mouse Sensitivity",
+        "min": null,
+        "max": null,
+        "step": null,
+        "verticalSetting": null,
+        "pitchNote": "No source opened states pitch separately; pitch = yaw is unconfirmed."
+      },
+      "fov": {
+        "convention": "Horizontal degrees on 4:3 base = 70 * cl_fovScale; the menu's 110 gives cl_fovScale about 1.55 (108.5)",
+        "min": 70,
+        "max": 110,
+        "default": 70
+      },
+      "ads": [
+        {
+          "mode": "ADS",
+          "setting": "ADS mouse sensitivity (config mouse_sensitivity_zoomed)",
+          "default": null,
+          "min": null,
+          "max": null,
+          "step": null,
+          "scaling": "Community: focal-length match locked to a 70 deg base regardless of chosen FOV",
+          "zoomFov": "zoom_fov * cl_fovScale on 4:3 base; e.g. Wingman Elite 35; 70 = no zoom"
+        }
+      ],
+      "references": [],
+      "evidence": [
+        {
+          "url": "https://github.com/ValveSoftware/source-sdk-2013/blob/master/src/game/client/in_mouse.cpp",
+          "kind": "engine-docs",
+          "claim": "Stock Source m_yaw 0.022 (modified Source engine; not a Titanfall document)",
+          "accessed": "2026-12-30"
+        },
+        {
+          "url": "https://sensswap.com/guides/game-yaw-values/",
+          "kind": "community",
+          "claim": "0.022",
+          "accessed": "2026-12-30"
+        },
+        {
+          "url": "https://keymap.io/sensitivity-converter/",
+          "kind": "community",
+          "claim": "0.022, community measurement",
+          "accessed": "2026-12-30"
+        },
+        {
+          "url": "https://csdb.gg/sensitivity-converter/?dpi=400&sens=2.9",
+          "kind": "community",
+          "claim": "0.022; 1.5 @ 800 = 34.6 cm (calculator output, NOT an independent measurement)",
+          "accessed": "2026-12-30"
+        },
+        {
+          "url": "https://noskill.gitbook.io/titanfall2/modding/weapon-config-info/weapon-fov",
+          "kind": "community",
+          "claim": "zoom_fov values, cl_fovScale = FOV/70, 4:3 horizontal",
+          "accessed": "2026-12-30"
+        },
+        {
+          "url": "https://www.mouse-sensitivity.com/forums/topic/517-titanfall-2",
+          "kind": "community",
+          "claim": "ADS scaling locked to FOV 70 (search-result snippet; page refuses automated fetch)",
+          "accessed": "2026-12-30"
+        }
+      ],
+      "conflicts": [],
+      "missing": [
+        "No physically measured (sens, DPI, cm/360) pair found from a source independent of the formula; published cm/360 figures seen are calculator outputs and are listed under evidence only.",
+        "Slider min/max/step; per-weapon zoom FOV list.",
+        "Exact in-game menu label and path of the mouse sensitivity setting not confirmed; settingName is descriptive."
+      ],
+      "confidence": "moderate",
+      "build": null
+    },
+    "quakechampions": {
+      "name": "Quake Champions",
+      "hip": {
+        "degPerCountAtSens1": 0.022,
+        "formula": "deg/count = sens * m_yaw (0.022, adjustable in game)",
+        "settingName": "Mouse Sensitivity",
+        "min": null,
+        "max": null,
+        "step": null,
+        "verticalSetting": "m_pitch (adjustable)",
+        "pitchNote": "m_pitch and m_yaw both adjustable; 0.022 default"
+      },
+      "fov": {
+        "convention": "Horizontal degrees; maximum/default disputed",
+        "min": null,
+        "max": 130,
+        "default": null
+      },
+      "ads": [
+        {
+          "mode": "Zoom",
+          "setting": "Zoom Sensitivity with Auto-Scale Zoom Sensitivity (on by default)",
+          "default": 1.0,
+          "min": null,
+          "max": null,
+          "step": null,
+          "scaling": "1.0 = auto-scaled match to hipfire by monitor distance (2021 patch)",
+          "zoomFov": "adjustable 30-100, standard 79 horizontal"
+        }
+      ],
+      "references": [],
+      "evidence": [
+        {
+          "url": "https://github.com/KovaaK/SensitivityMatcher",
+          "kind": "measurement",
+          "claim": "Quake/Source preset 0.022",
+          "accessed": "2026-12-30"
+        },
+        {
+          "url": "https://sensswap.com/guides/game-yaw-values/",
+          "kind": "community",
+          "claim": "0.022",
+          "accessed": "2026-12-30"
+        },
+        {
+          "url": "https://miniwebtool.com/game-sensitivity-converter/",
+          "kind": "community",
+          "claim": "0.022",
+          "accessed": "2026-12-30"
+        },
+        {
+          "url": "https://keymap.io/sensitivity-converter/",
+          "kind": "community",
+          "claim": "0.022, documented",
+          "accessed": "2026-12-30"
+        },
+        {
+          "url": "https://steamcommunity.com/app/611500/discussions/0/2561864094340706630",
+          "kind": "community",
+          "claim": "5.125 @ 800 DPI = about 10 cm; the thread shows this was calculated from 0.022, not measured",
+          "accessed": "2026-12-30"
+        },
+        {
+          "url": "https://www.mouse-sensitivity.com/forums/topic/6240-quake-champions-zoom",
+          "kind": "community",
+          "claim": "Zoom auto-scaling and FOV figures (search-result snippet; page refuses automated fetch)",
+          "accessed": "2026-12-30"
+        }
+      ],
+      "conflicts": [
+        "Default hip FOV given as 130 or 120.",
+        "In the same thread a user claims at most 5 cm at 1000 DPI, sens 5; the formula gives 8.3 cm."
+      ],
+      "missing": [
+        "No physically measured (sens, DPI, cm/360) pair found from a source independent of the formula; published cm/360 figures seen are calculator outputs and are listed under evidence only.",
+        "Slider ranges and step.",
+        "Exact in-game menu label and path of the mouse sensitivity setting not confirmed; settingName is descriptive."
+      ],
+      "confidence": "moderate",
+      "build": null
+    },
+    "tf2": {
+      "name": "Team Fortress 2",
+      "hip": {
+        "degPerCountAtSens1": 0.022,
+        "formula": "deg/count = sensitivity * m_yaw (0.022); cm/360 = 914.4 / (DPI * sensitivity * 0.022)",
+        "settingName": "Mouse sensitivity (convar sensitivity, default 3)",
+        "min": 0.0001,
+        "max": 10000000,
+        "step": 0.001,
+        "verticalSetting": "m_pitch (console)",
+        "pitchNote": "m_pitch default 0.022 in Source SDK."
+      },
+      "fov": {
+        "convention": "Horizontal degrees on a 4:3 base, Hor+ (fov_desired)",
+        "min": 75,
+        "max": 90,
+        "default": 75
+      },
+      "ads": [
+        {
+          "mode": "Sniper scope",
+          "setting": "zoom_sensitivity_ratio",
+          "default": null,
+          "min": null,
+          "max": null,
+          "step": null,
+          "scaling": "deg/count = sensitivity * m_yaw * ratio * zoomFOV/fov_desired; focal-length match ratio = (tan(z/2)*f)/(tan(f/2)*z) = 0.793471 at f=90, z=20",
+          "zoomFov": "20 (4:3 horizontal deg)"
+        }
+      ],
+      "references": [],
+      "evidence": [
+        {
+          "url": "https://github.com/ValveSoftware/source-sdk-2013/blob/master/src/game/client/in_mouse.cpp",
+          "kind": "engine-docs",
+          "claim": "m_yaw 0.022, m_pitch 0.022; sensitivity default 3, min 0.0001, max 10000000 (convar limits, not menu slider)",
+          "accessed": "2026-12-30"
+        },
+        {
+          "url": "https://github.com/ValveSoftware/source-sdk-2013/blob/master/src/game/shared/tf/tf_shareddefs.h",
+          "kind": "engine-docs",
+          "claim": "TF_WEAPON_ZOOM_FOV 20",
+          "accessed": "2026-12-30"
+        },
+        {
+          "url": "https://github.com/ValveSoftware/source-sdk-2013/blob/master/src/game/client/tf/clientmode_tf.cpp",
+          "kind": "engine-docs",
+          "claim": "fov_desired default 90, min 20 in the SDK source; default_fov 75",
+          "accessed": "2026-12-30"
+        },
+        {
+          "url": "https://wiki.teamfortress.com/wiki/Fov",
+          "kind": "community",
+          "claim": "fov_desired 75-90, default 75 (search-result snippet)",
+          "accessed": "2026-12-30"
+        },
+        {
+          "url": "https://www.teamfortress.tv/37632/zoom-sensitivity-ratio-on-4-3",
+          "kind": "community",
+          "claim": "Ratio formula and 0.793471",
+          "accessed": "2026-12-30"
+        },
+        {
+          "url": "https://steamdb.com/en/tools/sens-converter/team-fortress-2",
+          "kind": "community",
+          "claim": "0.022; step 0.001; 1.3 @ 800 = 40 cm (calculator output, NOT an independent measurement)",
+          "accessed": "2026-12-30"
+        },
+        {
+          "url": "https://keymap.io/sensitivity-converter/",
+          "kind": "community",
+          "claim": "0.022",
+          "accessed": "2026-12-30"
+        }
+      ],
+      "conflicts": [
+        "fov_desired default is 90 (min 20) in the public SDK source but 75 (range 75-90) for the live game per the wiki; the wiki values are used."
+      ],
+      "missing": [
+        "No physically measured (sens, DPI, cm/360) pair found from a source independent of the formula; published cm/360 figures seen are calculator outputs and are listed under evidence only.",
+        "Menu slider min/max; zoom_sensitivity_ratio default.",
+        "Exact in-game menu label and path of the mouse sensitivity setting not confirmed; settingName is descriptive."
+      ],
+      "confidence": "strong",
+      "build": null
+    },
+    "doometernal": {
+      "name": "DOOM Eternal",
+      "hip": {
+        "degPerCountAtSens1": 0.022,
+        "formula": "deg/count = sens * 0.022; cm/360 = 914.4 / (DPI * sens * 0.022)",
+        "settingName": "Mouse Sensitivity",
+        "min": 0.1,
+        "max": 30,
+        "step": null,
+        "verticalSetting": null,
+        "pitchNote": "No source opened states pitch separately; pitch = yaw is unconfirmed."
+      },
+      "fov": {
+        "convention": "Degrees, horizontal assumed; convention not confirmed",
+        "min": 90,
+        "max": 120,
+        "default": 90
+      },
+      "ads": [
+        {
+          "mode": "Weapon zoom (e.g. Precision Bolt, Ballista)",
+          "setting": "Not found",
+          "default": null,
+          "min": null,
+          "max": null,
+          "step": null,
+          "scaling": "Not found",
+          "zoomFov": null
+        }
+      ],
+      "references": [],
+      "evidence": [
+        {
+          "url": "https://sensswap.com/guides/game-yaw-values/",
+          "kind": "community",
+          "claim": "0.022",
+          "accessed": "2026-12-30"
+        },
+        {
+          "url": "https://keymap.io/sensitivity-converter/",
+          "kind": "community",
+          "claim": "0.022, two datasets within about 1%",
+          "accessed": "2026-12-30"
+        },
+        {
+          "url": "https://csdb.gg/sensitivity-converter/?dpi=400&sens=2.9",
+          "kind": "community",
+          "claim": "0.022",
+          "accessed": "2026-12-30"
+        },
+        {
+          "url": "https://sens-converter-0422.pages.dev/game/doom-eternal/",
+          "kind": "community",
+          "claim": "0.5=103.91, 0.8=64.94, 1.0=51.95 cm @ 800 (calculator output, NOT an independent measurement)",
+          "accessed": "2026-12-30"
+        },
+        {
+          "url": "https://www.mouse-sensitivity.com/forums/topic/6641-doom-eternal",
+          "kind": "community",
+          "claim": "Sens 0.1-30 default 3; FOV 90-120 default 90 (search-result snippet; page refuses automated fetch)",
+          "accessed": "2026-12-30"
+        }
+      ],
+      "conflicts": [],
+      "missing": [
+        "No physically measured (sens, DPI, cm/360) pair found from a source independent of the formula; published cm/360 figures seen are calculator outputs and are listed under evidence only.",
+        "Slider step; zoom scaling.",
+        "Exact in-game menu label and path of the mouse sensitivity setting not confirmed; settingName is descriptive."
+      ],
+      "confidence": "moderate",
+      "build": null
+    },
+    "deadlock": {
+      "name": "Deadlock",
+      "hip": {
+        "degPerCountAtSens1": 0.044,
+        "formula": "deg/count = sens * 0.044; cm/360 = 914.4 / (DPI * sens * 0.044)",
+        "settingName": "Mouse Sensitivity",
+        "min": 0.05,
+        "max": 8,
+        "step": 0.01,
+        "verticalSetting": null,
+        "pitchNote": "No source opened states pitch separately; pitch = yaw is unconfirmed."
+      },
+      "fov": {
+        "convention": "Horizontal degrees (camera FOV)",
+        "min": 75,
+        "max": 90,
+        "default": 90
+      },
+      "ads": [
+        {
+          "mode": "Zoom",
+          "setting": "Zoom Sensitivity Ratio (config citadel_hero_settings.lst for per-hero)",
+          "default": 1.0,
+          "min": null,
+          "max": null,
+          "step": null,
+          "scaling": "Presumed Source-style ratio; not confirmed",
+          "zoomFov": null
+        }
+      ],
+      "references": [],
+      "evidence": [
+        {
+          "url": "https://steamdb.com/en/tools/sens-converter/deadlock",
+          "kind": "community",
+          "claim": "0.044; step 0.01; 0.65 @ 800 = 40 cm (calculator output, NOT an independent measurement)",
+          "accessed": "2026-12-30"
+        },
+        {
+          "url": "https://sensswap.com/guides/game-yaw-values/",
+          "kind": "community",
+          "claim": "0.044, community-measured",
+          "accessed": "2026-12-30"
+        },
+        {
+          "url": "https://miniwebtool.com/game-sensitivity-converter/",
+          "kind": "community",
+          "claim": "0.044",
+          "accessed": "2026-12-30"
+        },
+        {
+          "url": "https://keymap.io/sensitivity-converter/",
+          "kind": "community",
+          "claim": "0.044",
+          "accessed": "2026-12-30"
+        },
+        {
+          "url": "https://prosettings.net/guides/deadlock-options/",
+          "kind": "community",
+          "claim": "Zoom Sensitivity Ratio 1 recommended",
+          "accessed": "2026-12-30"
+        },
+        {
+          "url": "https://www.mouse-sensitivity.com/forums/topic/9424-deadlock",
+          "kind": "community",
+          "claim": "Sens 0.05-8 default 1.25; scale changed by a patch; camera FOV 75-90 (search-result snippet; page refuses automated fetch)",
+          "accessed": "2026-12-30"
+        }
+      ],
+      "conflicts": [
+        "0.022 on csdb.gg and one other site; probably assumes stock Source m_yaw.",
+        "Default was 0.59 in an older build."
+      ],
+      "missing": [
+        "No physically measured (sens, DPI, cm/360) pair found from a source independent of the formula; published cm/360 figures seen are calculator outputs and are listed under evidence only.",
+        "In-development game: constant already changed once.",
+        "Exact in-game menu label and path of the mouse sensitivity setting not confirmed; settingName is descriptive.",
+        "Zoom FOVs."
+      ],
+      "confidence": "moderate",
+      "build": null
+    },
+    "arcraiders": {
+      "name": "ARC Raiders",
+      "hip": {
+        "degPerCountAtSens1": 0.00136101,
+        "formula": "deg/count = sens * 0.00136101; cm/360 = 914.4 / (DPI * sens * 0.00136101)",
+        "settingName": "Mouse Sensitivity",
+        "min": 5,
+        "max": 100,
+        "step": 0.01,
+        "verticalSetting": null,
+        "pitchNote": "No source opened states pitch separately; pitch = yaw is unconfirmed."
+      },
+      "fov": {
+        "convention": "Degrees, convention not confirmed",
+        "min": 60,
+        "max": 80,
+        "default": 70
+      },
+      "ads": [
+        {
+          "mode": "ADS / scope",
+          "setting": "Zoom sensitivity multiplier and scoped zoom multiplier (percent)",
+          "default": null,
+          "min": null,
+          "max": null,
+          "step": null,
+          "scaling": "Not established",
+          "zoomFov": null
+        }
+      ],
+      "references": [],
+      "evidence": [
+        {
+          "url": "https://steamdb.com/en/tools/sens-converter/arc-raiders",
+          "kind": "community",
+          "claim": "0.001361; step 0.01; 20 @ 800 = 42 cm, 20.57 @ 800 = 40.8 cm (calculator output, NOT an independent measurement)",
+          "accessed": "2026-12-30"
+        },
+        {
+          "url": "https://sensswap.com/guides/game-yaw-values/",
+          "kind": "community",
+          "claim": "0.00136101, community-measured",
+          "accessed": "2026-12-30"
+        },
+        {
+          "url": "https://senscalc.org/games/",
+          "kind": "community",
+          "claim": "No fixed yaw; recommends measuring",
+          "accessed": "2026-12-30"
+        },
+        {
+          "url": "https://www.mouse-sensitivity.com/updates/updates/arc-raiders-r1627/",
+          "kind": "community",
+          "claim": "Sens 5-100 default 50; FOV 60-80 default 70; the site's ARC Raiders listing appeared in search results, exact page for these figures not retained (search-result snippet)",
+          "accessed": "2026-12-30"
+        }
+      ],
+      "conflicts": [
+        "keymap.io and senscalc.org decline to publish a constant."
+      ],
+      "missing": [
+        "No physically measured (sens, DPI, cm/360) pair found from a source independent of the formula; published cm/360 figures seen are calculator outputs and are listed under evidence only.",
+        "FOV dependence (same studio lineage as THE FINALS, where it is reported); multiplier defaults.",
+        "Exact in-game menu label and path of the mouse sensitivity setting not confirmed; settingName is descriptive."
+      ],
+      "confidence": "weak",
+      "build": null
+    },
+    "helldivers2": {
+      "name": "HELLDIVERS 2",
+      "hip": {
+        "degPerCountAtSens1": 0.57292,
+        "formula": "deg/count = sens * 0.57292; cm/360 = 914.4 / (DPI * sens * 0.57292) (about 0.01 rad)",
+        "settingName": "Mouse Sensitivity (config mouse_sensitivity, X and Y list)",
+        "min": 0.01,
+        "max": 10,
+        "step": null,
+        "verticalSetting": "Second element of mouse_sensitivity",
+        "pitchNote": "No source opened states pitch separately; pitch = yaw is unconfirmed."
+      },
+      "fov": {
+        "convention": "Vertical degrees",
+        "min": 45,
+        "max": 90,
+        "default": 55
+      },
+      "ads": [
+        {
+          "mode": "Aim",
+          "setting": "Mouse Aim Sensitivity",
+          "default": null,
+          "min": null,
+          "max": null,
+          "step": null,
+          "scaling": "Multiplier; scaling not established",
+          "zoomFov": null
+        },
+        {
+          "mode": "Scope",
+          "setting": "Mouse Scope Sensitivity (config mouse_scope_sensitivity)",
+          "default": null,
+          "min": null,
+          "max": null,
+          "step": null,
+          "scaling": "Community: 100% monitor-distance scaling, one value for all scopes",
+          "zoomFov": null
+        }
+      ],
+      "references": [],
+      "evidence": [
+        {
+          "url": "https://sensconverters.com/helldivers-2-sens-converter/",
+          "kind": "community",
+          "claim": "0.57292; 0.057 @ 800 = 35 cm, 0.10 @ 800 = 20 cm (calculator output, NOT an independent measurement)",
+          "accessed": "2026-12-30"
+        },
+        {
+          "url": "https://www.xbitlabs.com/sensitivity-converter/helldivers-2/",
+          "kind": "community",
+          "claim": "0.573",
+          "accessed": "2026-12-30"
+        },
+        {
+          "url": "https://dcprosens.com/llms-full.txt",
+          "kind": "community",
+          "claim": "0.0175",
+          "accessed": "2026-12-30"
+        },
+        {
+          "url": "https://www.mouse-sensitivity.com/forums/topic/9278-helldivers-2/",
+          "kind": "community",
+          "claim": "Config mouse_sensitivity = [0.072 0.072]; in-game slider skips steps; scope scaling remark (search-result snippet; page refuses automated fetch)",
+          "accessed": "2026-12-30"
+        },
+        {
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3250912898",
+          "kind": "community",
+          "claim": "Guide uses Mouse Sensitivity 0.05/0.07, vertical FOV 90 (search-result snippet)",
+          "accessed": "2026-12-30"
+        },
+        {
+          "url": "https://www.mouse-sensitivity.com/n/helldivers-2/",
+          "kind": "community",
+          "claim": "Sens 0.01-10 default 0.072; vertical FOV 45-90 default 55 (search-result snippet; page refuses automated fetch)",
+          "accessed": "2026-12-30"
+        }
+      ],
+      "conflicts": [
+        "0.57292 vs 0.0175. At the 0.072 default and 800 DPI these give 27.7 cm and 907 cm, so 0.0175 is implausible (derived check).",
+        "One calculator vendor states the value cannot be verified."
+      ],
+      "missing": [
+        "No physically measured (sens, DPI, cm/360) pair found from a source independent of the formula; published cm/360 figures seen are calculator outputs and are listed under evidence only.",
+        "Aim/scope ranges."
+      ],
+      "confidence": "weak",
+      "build": null
+    },
+    "sandstorm": {
+      "name": "Insurgency: Sandstorm",
+      "hip": {
+        "degPerCountAtSens1": 0.14,
+        "formula": "deg/count = sens * 0.14; cm/360 = 914.4 / (DPI * sens * 0.14)",
+        "settingName": "Mouse Sensitivity",
+        "min": 0.01,
+        "max": 2,
+        "step": null,
+        "verticalSetting": null,
+        "pitchNote": "No source opened states pitch separately; pitch = yaw is unconfirmed."
+      },
+      "fov": {
+        "convention": "UI value * 0.75 = vertical degrees (UI 90 = 67.5 V)",
+        "min": 70,
+        "max": 100,
+        "default": 90
+      },
+      "ads": [
+        {
+          "mode": "ADS",
+          "setting": "ADS Sensitivity slider + per-magnification sensitivity scale",
+          "default": null,
+          "min": null,
+          "max": null,
+          "step": null,
+          "scaling": "Linear multipliers; option 'Scale Sensitivity with FOV' and 'FOV Scaling Prefers Scope FOV' change the base",
+          "zoomFov": null
+        }
+      ],
+      "references": [],
+      "evidence": [
+        {
+          "url": "https://github.com/KovaaK/SensitivityMatcher",
+          "kind": "measurement",
+          "claim": "CustomYawList entry 0.14 (file last changed 2019)",
+          "accessed": "2026-12-30"
+        },
+        {
+          "url": "https://keymap.io/sensitivity-converter/",
+          "kind": "community",
+          "claim": "0.14, two datasets within about 1%",
+          "accessed": "2026-12-30"
+        },
+        {
+          "url": "https://www.mouse-sensitivity.com/forums/topic/4607-insurgency-sandstorm/page/3/",
+          "kind": "community",
+          "claim": "UI FOV times 0.75 gives vertical FOV; scaling options (search-result snippet; page refuses automated fetch)",
+          "accessed": "2026-12-30"
+        },
+        {
+          "url": "https://www.mouse-sensitivity.com/n/insurgency-sandstorm/",
+          "kind": "community",
+          "claim": "Sens 0.01-2 default 1; FOV 70-100 default 90 (search-result snippet; page refuses automated fetch)",
+          "accessed": "2026-12-30"
+        }
+      ],
+      "conflicts": [
+        "0.022 on one low-quality site (Source-game carry-over).",
+        "Users report ADS scaling against a different FOV than the rendered one."
+      ],
+      "missing": [
+        "No physically measured (sens, DPI, cm/360) pair found from a source independent of the formula; published cm/360 figures seen are calculator outputs and are listed under evidence only.",
+        "The two sources may share an origin.",
+        "ADS defaults/ranges.",
+        "Exact in-game menu label and path of the mouse sensitivity setting not confirmed; settingName is descriptive."
+      ],
+      "confidence": "moderate",
+      "build": null
+    },
+    "readyornot": {
+      "name": "Ready or Not",
+      "hip": {
+        "degPerCountAtSens1": 0.175,
+        "formula": "deg/count = sens * 0.175; cm/360 = 914.4 / (DPI * sens * 0.175) at default FOV; turn speed reported to scale with FOV",
+        "settingName": "Mouse Sensitivity (GameUserSettings.ini)",
+        "min": null,
+        "max": null,
+        "step": 0.001,
+        "verticalSetting": null,
+        "pitchNote": "No source opened states pitch separately; pitch = yaw is unconfirmed."
+      },
+      "fov": {
+        "convention": "Horizontal degrees",
+        "min": null,
+        "max": null,
+        "default": 90
+      },
+      "ads": [
+        {
+          "mode": "ADS",
+          "setting": "ADS Sensitivity Multiplier (per senscalc.org); older reports say no separate setting",
+          "default": null,
+          "min": null,
+          "max": null,
+          "step": null,
+          "scaling": "Community: scales with aim FOV; equals hipfire if ADS zoom is off",
+          "zoomFov": null
+        }
+      ],
+      "references": [],
+      "evidence": [
+        {
+          "url": "https://www.exitlag.com/blog/ready-or-not-sens-converter/",
+          "kind": "community",
+          "claim": "0.175; 0.1886 @ 800 = 34.6 cm, 0.15 @ 800 = 43.5 cm (calculator output, NOT an independent measurement) (search-result snippet; page refuses automated fetch)",
+          "accessed": "2026-12-30"
+        },
+        {
+          "url": "https://sensconverters.com/ready-or-not-sens-converter/",
+          "kind": "community",
+          "claim": "0.17181 at default FOV 90, scales with FOV; 0.15 @ 800 = 44.4 cm; 3-decimal menu (calculator output, NOT an independent measurement)",
+          "accessed": "2026-12-30"
+        },
+        {
+          "url": "https://senscalc.org/games/",
+          "kind": "community",
+          "claim": "No fixed constant; recommends measuring",
+          "accessed": "2026-12-30"
+        },
+        {
+          "url": "https://www.mouse-sensitivity.com/n/ready-or-not/",
+          "kind": "community",
+          "claim": "Horizontal FOV; ADS behaviour; config file (search-result snippet; page refuses automated fetch)",
+          "accessed": "2026-12-30"
+        }
+      ],
+      "conflicts": [
+        "0.175 vs 0.17181 (1.9% apart); another site claims 1:1 with CS2.",
+        "Whether an independent ADS setting exists is disputed."
+      ],
+      "missing": [
+        "No physically measured (sens, DPI, cm/360) pair found from a source independent of the formula; published cm/360 figures seen are calculator outputs and are listed under evidence only.",
+        "Slider and FOV ranges; FOV scaling rule.",
+        "Exact in-game menu label and path of the mouse sensitivity setting not confirmed; settingName is descriptive."
+      ],
+      "confidence": "weak",
+      "build": null
+    },
+    "squad": {
+      "name": "Squad",
+      "hip": {
+        "degPerCountAtSens1": 0.174983,
+        "formula": "deg/count = sens * 0.174983; cm/360 = 914.4 / (DPI * sens * 0.174983)",
+        "settingName": "Mouse Sensitivity (GameUserSettings.ini GlobalSensitivity)",
+        "min": null,
+        "max": null,
+        "step": null,
+        "verticalSetting": null,
+        "pitchNote": "No source opened states pitch separately; pitch = yaw is unconfirmed."
+      },
+      "fov": {
+        "convention": "Convention not confirmed",
+        "min": null,
+        "max": null,
+        "default": null
+      },
+      "ads": [
+        {
+          "mode": "Zoom",
+          "setting": "Zoom Sensitivity Scaling (off by default) with a slider per zoom level (SoldierZoomSensitivities)",
+          "default": null,
+          "min": null,
+          "max": null,
+          "step": null,
+          "scaling": "Zoom/multiplier pairs, linearly interpolated; described for the Squad-derived Post Scriptum",
+          "zoomFov": null
+        }
+      ],
+      "references": [],
+      "evidence": [
+        {
+          "url": "https://keymap.io/sensitivity-converter/",
+          "kind": "community",
+          "claim": "0.174983, two community datasets within about 1%",
+          "accessed": "2026-12-30"
+        },
+        {
+          "url": "https://www.mouse-sensitivity.com/forums/topic/370-squad/page/3/",
+          "kind": "community",
+          "claim": "GlobalSensitivity and zoom scaling option (search-result snippet; page refuses automated fetch)",
+          "accessed": "2026-12-30"
+        },
+        {
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2070137778",
+          "kind": "community",
+          "claim": "Post Scriptum/Squad 44 guide on SoldierZoomSensitivities (search-result snippet)",
+          "accessed": "2026-12-30"
+        },
+        {
+          "url": "https://sens-converter-0422.pages.dev/game/squad/",
+          "kind": "community",
+          "claim": "0.022, appears to be a placeholder default",
+          "accessed": "2026-12-30"
+        }
+      ],
+      "conflicts": [
+        "0.022 on one site that uses it as a default for many games."
+      ],
+      "missing": [
+        "No physically measured (sens, DPI, cm/360) pair found from a source independent of the formula; published cm/360 figures seen are calculator outputs and are listed under evidence only.",
+        "Slider and FOV ranges and defaults.",
+        "Exact in-game menu label and path of the mouse sensitivity setting not confirmed; settingName is descriptive."
+      ],
+      "confidence": "weak",
+      "build": null
+    }
+  }
+}

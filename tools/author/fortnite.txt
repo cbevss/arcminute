@@ -1,0 +1,13 @@
+ok   fortnite.jump_twice                    perfect  848  spam  356  idle    0    42s est   65s
+ok   fortnite.open_panel                    perfect  779  spam  215  idle    0    47s est   66s
+ok   fortnite.past_the_floors               perfect  990  spam   21  idle    0    32s est   65s
+FAIL fortnite.right_shoulder                perfect  764  spam  224  idle    0    32s est   60s
+       Advanced/7919: opportunity 1 (wave 0): target never clearly visible (x6)
+       Advanced/23757: opportunity 1 (wave 0): target never clearly visible (x6)
+       Beginner/7919: opportunity 1 (wave 0): target never clearly visible (x6)
+       Beginner/23757: opportunity 1 (wave 0): target never clearly visible (x6)
+       Standard/23757: opportunity 1 (wave 0): target never clearly visible (x6)
+       Standard/7919: opportunity 1 (wave 0): target never clearly visible (x6)
+ok   fortnite.sliding_gaps                  perfect  950  spam   82  idle   39    64s est   67s
+ok   fortnite.turn_and_settle               perfect  971  spam   13  idle    0    22s est   63s
+6 drills, 54 runs, 6 problems

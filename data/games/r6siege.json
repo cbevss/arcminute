@@ -1,0 +1,234 @@
+{
+ "schema": "arcminute.game/1",
+ "id": "r6siege",
+ "name": "Rainbow Six Siege",
+ "build": "Y11S4.1 (2026-12-15)",
+ "checked": "2026-12-30",
+ "hip": {
+  "setting": "Mouse Sensitivity Horizontal",
+  "min": 1,
+  "max": 100,
+  "step": 1,
+  "default": 50,
+  "claim": "practice",
+  "model": "linear",
+  "yaw": 0.00572958,
+  "verticalSetting": "Mouse Sensitivity Vertical"
+ },
+ "fov": {
+  "kind": "Vertical",
+  "min": 60,
+  "max": 90,
+  "default": 60,
+  "claim": "practice",
+  "note": "Vertical degrees. HFOV = 2*atan(tan(VFOV/2)*aspect); if HFOV would exceed 150, VFOV = 2*atan(tan(75deg)/aspect). Weapon FOV = FOV * optic FOV multiplier"
+ },
+ "sights": [
+  {
+   "id": "1.0",
+   "name": "1.0x optics",
+   "setting": "ADS sensitivity 1.0x",
+   "unit": 50,
+   "default": 50,
+   "min": 1,
+   "max": 200,
+   "step": 1,
+   "model": "fovmult",
+   "fovMult": 0.9,
+   "zoom": 1.111,
+   "note": "The view multiplier comes from an August 2020 publisher table. It may have changed."
+  },
+  {
+   "id": "2.5",
+   "name": "2.5x optics",
+   "setting": "ADS sensitivity 2.5x",
+   "unit": 50,
+   "default": 50,
+   "min": 1,
+   "max": 200,
+   "step": 1,
+   "model": "fovmult",
+   "fovMult": 0.42,
+   "zoom": 2.381,
+   "note": "The view multiplier comes from an August 2020 publisher table. It may have changed."
+  },
+  {
+   "id": "3.5",
+   "name": "3.5x optics",
+   "setting": "ADS sensitivity 3.5x",
+   "unit": 50,
+   "default": 50,
+   "min": 1,
+   "max": 200,
+   "step": 1,
+   "model": "unknown",
+   "zoom": 3.5,
+   "note": "No published view multiplier was found for this optic. It is not filled in by guessing from the others."
+  },
+  {
+   "id": "5.0",
+   "name": "5.0x optics",
+   "setting": "ADS sensitivity 5.0x",
+   "unit": 50,
+   "default": 50,
+   "min": 1,
+   "max": 200,
+   "step": 1,
+   "model": "fovmult",
+   "fovMult": 0.22,
+   "zoom": 4.545,
+   "note": "The view multiplier comes from an August 2020 publisher table. It may have changed."
+  },
+  {
+   "id": "12.0",
+   "name": "12.0x optics",
+   "setting": "ADS sensitivity 12.0x",
+   "unit": 50,
+   "default": 50,
+   "min": 1,
+   "max": 200,
+   "step": 1,
+   "model": "fovmult",
+   "fovMult": 0.092,
+   "zoom": 10.87,
+   "note": "The view multiplier comes from an August 2020 publisher table. It may have changed."
+  }
+ ],
+ "options": [
+  {
+   "id": "unit",
+   "name": "MouseSensitivityMultiplierUnit",
+   "default": 0.02,
+   "unit": 0.02,
+   "note": "Found in GameSettings.ini. Leave it at 0.02 unless you changed it yourself."
+  }
+ ],
+ "skills": {
+  "flick": 1,
+  "tracking": 0.6,
+  "precision": 1.2
+ },
+ "testDrills": {
+  "flick": "r6siege.two_heights",
+  "precision": "r6siege.slit_hold",
+  "tracking": "shared.crossing_rail"
+ },
+ "references": [],
+ "evidence": [
+  {
+   "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/6kY6b5JByBY3P6vQWWinla/fov-and-input-sensitivity",
+   "kind": "publisher",
+   "claim": "Hipfire input yaw = input yaw * (MouseSensitivityMultiplierUnit * horizontal slider); same for pitch with vertical slider. Unit default 0.02 in GameSettings.ini; H/V sliders default 50, range 1-100; FOV slider 60-90; XFactorAiming default 0",
+   "accessed": "2026-12-30"
+  },
+  {
+   "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/6kY6b5JByBY3P6vQWWinla/fov-and-input-sensitivity",
+   "kind": "publisher",
+   "claim": "Worked example: unit 0.003872 at slider 50 gives 30 cm/360, mouse DPI not stated. With 0.00572958 this implies 549.6 DPI, i.e. close to a round 550; consistent but not proof",
+   "accessed": "2026-12-30"
+  },
+  {
+   "url": "https://www.ubisoft.com/en-gb/game/rainbow-six/siege/news-updates/3IMlDGlaRFgdvQNq3BOSFv",
+   "kind": "publisher",
+   "claim": "Y5S3 ADS guide: per-zoom FOV and ADS multiplier table (1.0x-12.0x), FOVAdjustment and NewADS formulas, vertical-FOV and aspect-ratio formula, 150 deg horizontal cap, neutral value 50 (or 1/XFactorAiming). Formulas are images, read visually",
+   "accessed": "2026-12-30"
+  },
+  {
+   "url": "https://www.ubisoft.com/en-au/game/rainbow-six/siege/news-updates/3D6v1UHB1uL9bJRhVBshjw/y5s3-shadow-legacy-patch-notes-addendum",
+   "kind": "publisher",
+   "claim": "ADS sensitivity slider goes up to 200",
+   "accessed": "2026-12-30"
+  },
+  {
+   "url": "https://www.ubisoft.com/en-us/help/rainbow-six-siege/gameplay/article/adjusting-aim-down-sight-sensitivity-in-rainbow-six-siege/000101246",
+   "kind": "publisher",
+   "claim": "Menu path Options > Controls; Mouse ADS Sensitivity and Controller ADS Sensitivity",
+   "accessed": "2026-12-30"
+  },
+  {
+   "url": "https://www.ubisoft.com/en-au/game/rainbow-six/siege/news-updates/seasons/deadlyomen",
+   "kind": "publisher",
+   "claim": "Y9S1: former 1.5x becomes Magnified 2.5x; former 2.0x and 3.0x become Telescopic 3.5x",
+   "accessed": "2026-12-30"
+  },
+  {
+   "url": "https://www.ubisoft.com/en-ca/game/rainbow-six/siege/news-updates/1nbdKLg2LMwkBmEtiWcQMr/y11s41-patch-notes",
+   "kind": "publisher",
+   "claim": "Y11S4.1 notes (2026-12-15) mention no sensitivity, FOV or aspect change",
+   "accessed": "2026-12-30"
+  },
+  {
+   "url": "https://github.com/KovaaK/SensitivityMatcher",
+   "kind": "measurement",
+   "claim": "Turn-measuring tool ships a Rainbow6/Reflex preset of 0.0001 rad = 0.00572958 deg/count",
+   "accessed": "2026-12-30"
+  },
+  {
+   "url": "https://sensswap.com/guides/game-yaw-values/",
+   "kind": "community",
+   "claim": "0.00572958 deg/count",
+   "accessed": "2026-12-30"
+  },
+  {
+   "url": "https://miniwebtool.com/game-sensitivity-converter/",
+   "kind": "community",
+   "claim": "0.00572958 deg/count",
+   "accessed": "2026-12-30"
+  },
+  {
+   "url": "https://senscalc.org/games/",
+   "kind": "community",
+   "claim": "0.00572958 at multiplier unit 0.02",
+   "accessed": "2026-12-30"
+  },
+  {
+   "url": "https://keymap.io/sensitivity-converter/",
+   "kind": "community",
+   "claim": "0.00572957, listed as documented from Ubisoft config default",
+   "accessed": "2026-12-30"
+  },
+  {
+   "url": "https://steamdb.com/en/tools/sens-converter/rainbow-six-siege",
+   "kind": "community",
+   "claim": "0.00573; whole-number menu step; 6 @ 800 = 33.2 cm, 5 @ 800 = 39.9 cm (calculator output, NOT an independent measurement)",
+   "accessed": "2026-12-30"
+  },
+  {
+   "url": "https://axeetech.com/best-r6-settings/",
+   "kind": "community",
+   "claim": "@800 DPI: 4=49.9, 5=39.9, 7=28.5, 10=20.0, 15=13.3, 20=10.0 cm (calculator output, NOT an independent measurement)",
+   "accessed": "2026-12-30"
+  },
+  {
+   "url": "https://siegeranks.com/guides/r6-ads-sensitivity/",
+   "kind": "community",
+   "claim": "Dated 2026-12-16: H/V sliders 1-100 default 50; ADS sliders default 50; XFactorAiming default 0.02; lists eight zoom sliders 1.0x-12.0x",
+   "accessed": "2026-12-30"
+  },
+  {
+   "url": "https://www.setup.gg/beaulo-rainbow-six-siege-settings/",
+   "kind": "community",
+   "claim": "Checked 2026-11-29: pro settings list exactly 1.0x, 2.5x, 3.5x, 5.0x, 12.0x ADS sliders; values up to 161",
+   "accessed": "2026-12-30"
+  },
+  {
+   "url": "https://kurtextrem.de/sens2.html",
+   "kind": "community",
+   "claim": "Config key names for per-zoom ADS sliders",
+   "accessed": "2026-12-30"
+  }
+ ],
+ "conflicts": [
+  "The absolute constant (0.00572958 per slider step at unit 0.02) is not published by Ubisoft; only the formula shape and defaults are. The constant is community/measurement-tool sourced, hence not rated strong.",
+  "Hipfire slider maximum: Ubisoft (older) and siegeranks (Dec 2026) say 100; a mouse-sensitivity.com snippet lists 200. Ubisoft's 200 statement is only about the ADS slider.",
+  "Zoom list: setup.gg (Nov 2026) shows five sliders 1.0/2.5/3.5/5.0/12.0; siegeranks (Dec 2026) still lists the eight Y5S3 levels. Y9S1 sight rework supports the shorter list.",
+  "One community source quotes a 0.00223-type value; this looks like a multiplier-unit setting mistaken for yaw.",
+  "FOV: some guides call the slider horizontal; Ubisoft documents vertical."
+ ],
+ "missing": [
+  "No physically measured (sens, DPI, cm/360) pair found from a source independent of the formula; published cm/360 figures seen are calculator outputs and are listed under evidence only.",
+  "FOV multiplier for the 3.5x Telescopic optic.",
+  "Whether the multipliers of 2.5x/5.0x/12.0x changed after Y5S3 (table is from Aug 2020).",
+  "No official statement confirming Siege X left mouse math unchanged; only absence of patch-note mentions."
+ ]
+}

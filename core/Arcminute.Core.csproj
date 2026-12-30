@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <LangVersion>12</LangVersion>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <InvariantGlobalization>true</InvariantGlobalization>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+  </PropertyGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="../data/games/*.json" LogicalName="games/%(Filename).json" />
+    <EmbeddedResource Include="../data/audio/rooms/*.json" LogicalName="rooms/%(Filename).json" />
+    <EmbeddedResource Include="../data/audio/games/*.json" LogicalName="audio-games/%(Filename).json" />
+    <EmbeddedResource Include="../data/pace.json" LogicalName="pace.json" />
+    <EmbeddedResource Include="../data/packs/*.json" LogicalName="packs/%(Filename).json" />
+  </ItemGroup>
+</Project>

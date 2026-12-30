@@ -1,0 +1,7 @@
+ok   thefinals.cable_run                    perfect  986  spam  107  idle    0    61s est   65s
+ok   thefinals.floor_gone                   perfect  827  spam   66  idle    0    36s est   54s
+ok   thefinals.heavy_then_light             perfect  900  spam   60  idle    0    37s est   75s
+ok   thefinals.platform_ride                perfect  992  spam   69  idle    0    19s est   53s
+ok   thefinals.shifting_wall                perfect  974  spam   52  idle   76    65s est   68s
+ok   thefinals.stop_the_carrier             perfect  898  spam   88  idle    0    28s est   59s
+6 drills, 54 runs, 0 problems

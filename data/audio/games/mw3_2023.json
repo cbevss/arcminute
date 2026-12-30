@@ -1,0 +1,114 @@
+{
+ "schema": "arcminute.audio-game/1",
+ "game": "mw3_2023",
+ "about": "Quick lanes with loud boots and frequent reloads.",
+ "presets": [
+  {
+   "id": "boots",
+   "name": "Loud Boots",
+   "about": "Heavy running from one room to the next.",
+   "drill": "partition",
+   "env": "office",
+   "level": "intermediate",
+   "focus": [
+    "environment"
+   ],
+   "tune": {
+    "set": {
+     "length": 2.4,
+     "near": 3,
+     "far": 14,
+     "window": 3
+    },
+    "moves": [
+     "sprint",
+     "heavy"
+    ]
+   },
+   "room": {
+    "floor": "metal"
+   }
+  },
+  {
+   "id": "reload",
+   "name": "Caught Reloading",
+   "about": "A reload, then a moving target.",
+   "drill": "sight",
+   "env": "warehouse",
+   "level": "intermediate",
+   "focus": [
+    "preaim",
+    "reaction"
+   ],
+   "tune": {
+    "set": {
+     "near": 5,
+     "far": 16,
+     "delay0": 0.4,
+     "delay1": 0.9,
+     "window": 1.3,
+     "moving": 1
+    },
+    "sounds": [
+     "eq.reload",
+     "eq.magout"
+    ]
+   }
+  },
+  {
+   "id": "lanes",
+   "name": "Two Lanes",
+   "about": "Two runners in parallel lanes.",
+   "drill": "routes",
+   "env": "yard",
+   "level": "intermediate",
+   "focus": [
+    "multi"
+   ],
+   "tune": {
+    "set": {
+     "sources": 2,
+     "near": 5,
+     "far": 16,
+     "speed": 1.2,
+     "similar": 1
+    },
+    "moves": [
+     "sprint",
+     "run"
+    ]
+   },
+   "room": {
+    "floor": "concrete"
+   }
+  },
+  {
+   "id": "vent",
+   "name": "Under the Vent",
+   "about": "Sort steps from a loud machine room.",
+   "drill": "signal",
+   "env": "warehouse",
+   "level": "intermediate",
+   "focus": [
+    "discrimination"
+   ],
+   "tune": {
+    "set": {
+     "noise": 12,
+     "distract": 3,
+     "near": 4,
+     "far": 14
+    },
+    "sounds": [
+     "step",
+     "eq.reload"
+    ],
+    "distract": [
+     "env.vent",
+     "env.machine",
+     "env.hum"
+    ]
+   }
+  }
+ ]
+}

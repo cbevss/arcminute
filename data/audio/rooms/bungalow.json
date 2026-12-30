@@ -1,0 +1,436 @@
+{
+ "schema": "arcminute.room/1",
+ "id": "bungalow",
+ "name": "Bungalow",
+ "about": "A one-storey home with a hall down the middle and a garden behind.",
+ "ambience": "indoor",
+ "noise": -46,
+ "light": 1.0,
+ "outdoor": false,
+ "rooms": [
+  {
+   "id": "hall",
+   "name": "Hall",
+   "box": [
+    -1,
+    0.0,
+    -5,
+    1,
+    2.7,
+    5
+   ],
+   "wall": "plaster",
+   "floor": "wood",
+   "ceil": "plaster",
+   "open": [],
+   "patches": []
+  },
+  {
+   "id": "living",
+   "name": "Living room",
+   "box": [
+    -7,
+    0.0,
+    -5,
+    -1,
+    2.7,
+    1
+   ],
+   "wall": "plaster",
+   "floor": "wood",
+   "ceil": "plaster",
+   "open": [],
+   "patches": [
+    {
+     "box": [
+      -5.4,
+      -3.6,
+      -2.6,
+      -1
+     ],
+     "mat": "carpet"
+    }
+   ]
+  },
+  {
+   "id": "study",
+   "name": "Study",
+   "box": [
+    -7,
+    0.0,
+    1,
+    -1,
+    2.7,
+    5
+   ],
+   "wall": "plaster",
+   "floor": "carpet",
+   "ceil": "plaster",
+   "open": [],
+   "patches": []
+  },
+  {
+   "id": "kitchen",
+   "name": "Kitchen",
+   "box": [
+    1,
+    0.0,
+    -5,
+    7,
+    2.7,
+    0
+   ],
+   "wall": "tile",
+   "floor": "tile",
+   "ceil": "plaster",
+   "open": [],
+   "patches": []
+  },
+  {
+   "id": "bath",
+   "name": "Bathroom",
+   "box": [
+    1,
+    0.0,
+    0,
+    4,
+    2.7,
+    5
+   ],
+   "wall": "tile",
+   "floor": "tile",
+   "ceil": "plaster",
+   "open": [],
+   "patches": []
+  },
+  {
+   "id": "bedroom",
+   "name": "Bedroom",
+   "box": [
+    4,
+    0.0,
+    0,
+    7,
+    2.7,
+    5
+   ],
+   "wall": "plaster",
+   "floor": "carpet",
+   "ceil": "plaster",
+   "open": [],
+   "patches": []
+  },
+  {
+   "id": "garden",
+   "name": "Garden",
+   "box": [
+    -7,
+    0.0,
+    5,
+    7,
+    8.0,
+    13
+   ],
+   "wall": "brick",
+   "floor": "grass",
+   "ceil": "plaster",
+   "open": [
+    "x0",
+    "x1",
+    "z1",
+    "top"
+   ],
+   "patches": [
+    {
+     "box": [
+      -1.2,
+      5,
+      1.2,
+      13
+     ],
+     "mat": "gravel"
+    }
+   ]
+  }
+ ],
+ "doors": [
+  {
+   "id": "hall_living",
+   "name": "Living room door",
+   "kind": "door",
+   "at": [
+    -1,
+    0.0,
+    -2.5
+   ],
+   "n": "x",
+   "w": 1.0,
+   "h": 2.1,
+   "a": "hall",
+   "b": "living",
+   "open": 1.0,
+   "leaf": "wood",
+   "walk": true
+  },
+  {
+   "id": "living_study",
+   "name": "Study arch",
+   "kind": "door",
+   "at": [
+    -4.5,
+    0.0,
+    1
+   ],
+   "n": "z",
+   "w": 1.4,
+   "h": 2.1,
+   "a": "living",
+   "b": "study",
+   "open": 1.0,
+   "leaf": "wood",
+   "walk": true
+  },
+  {
+   "id": "hall_study",
+   "name": "Study door",
+   "kind": "door",
+   "at": [
+    -1,
+    0.0,
+    3.2
+   ],
+   "n": "x",
+   "w": 1.0,
+   "h": 2.1,
+   "a": "hall",
+   "b": "study",
+   "open": 1.0,
+   "leaf": "wood",
+   "walk": true
+  },
+  {
+   "id": "hall_kitchen",
+   "name": "Kitchen door",
+   "kind": "door",
+   "at": [
+    1,
+    0.0,
+    -2.5
+   ],
+   "n": "x",
+   "w": 1.0,
+   "h": 2.1,
+   "a": "hall",
+   "b": "kitchen",
+   "open": 1.0,
+   "leaf": "wood",
+   "walk": true
+  },
+  {
+   "id": "hall_bath",
+   "name": "Bathroom door",
+   "kind": "door",
+   "at": [
+    1,
+    0.0,
+    2.5
+   ],
+   "n": "x",
+   "w": 0.9,
+   "h": 2.1,
+   "a": "hall",
+   "b": "bath",
+   "open": 1.0,
+   "leaf": "wood",
+   "walk": true
+  },
+  {
+   "id": "kitchen_bedroom",
+   "name": "Bedroom door",
+   "kind": "door",
+   "at": [
+    5.5,
+    0.0,
+    0
+   ],
+   "n": "z",
+   "w": 1.0,
+   "h": 2.1,
+   "a": "kitchen",
+   "b": "bedroom",
+   "open": 1.0,
+   "leaf": "wood",
+   "walk": true
+  },
+  {
+   "id": "back",
+   "name": "Back door",
+   "kind": "door",
+   "at": [
+    0,
+    0.0,
+    5
+   ],
+   "n": "z",
+   "w": 1.0,
+   "h": 2.1,
+   "a": "hall",
+   "b": "garden",
+   "open": 1.0,
+   "leaf": "wood",
+   "walk": true
+  },
+  {
+   "id": "study_window",
+   "name": "Study window",
+   "kind": "window",
+   "at": [
+    -4,
+    0.9,
+    5
+   ],
+   "n": "z",
+   "w": 1.6,
+   "h": 1.2,
+   "a": "study",
+   "b": "garden",
+   "open": 0.5,
+   "leaf": "glass",
+   "walk": false
+  },
+  {
+   "id": "bed_window",
+   "name": "Bedroom window",
+   "kind": "window",
+   "at": [
+    5.5,
+    0.9,
+    5
+   ],
+   "n": "z",
+   "w": 1.4,
+   "h": 1.2,
+   "a": "bedroom",
+   "b": "garden",
+   "open": 0,
+   "leaf": "glass",
+   "walk": false
+  }
+ ],
+ "stairs": [],
+ "props": [
+  {
+   "p": "box",
+   "at": [
+    -6.4,
+    0.0,
+    -2.4
+   ],
+   "s": [
+    0.8,
+    0.8,
+    2
+   ],
+   "mat": "carpet"
+  },
+  {
+   "p": "box",
+   "at": [
+    -4,
+    0.0,
+    -4.6
+   ],
+   "s": [
+    1.8,
+    0.5,
+    0.4
+   ],
+   "mat": "wood"
+  },
+  {
+   "p": "box",
+   "at": [
+    4,
+    0.0,
+    -4.6
+   ],
+   "s": [
+    3,
+    0.9,
+    0.6
+   ],
+   "mat": "plastic"
+  },
+  {
+   "p": "table",
+   "at": [
+    4.2,
+    0.0,
+    -2
+   ],
+   "s": [
+    1.4,
+    0.75,
+    0.8
+   ],
+   "mat": "wood"
+  },
+  {
+   "p": "shelf",
+   "at": [
+    -6.5,
+    0.0,
+    3.4
+   ],
+   "s": [
+    0.5,
+    2,
+    1.6
+   ],
+   "mat": "wood"
+  },
+  {
+   "p": "box",
+   "at": [
+    6.2,
+    0.0,
+    2.6
+   ],
+   "s": [
+    1.4,
+    0.5,
+    2
+   ],
+   "mat": "carpet"
+  }
+ ],
+ "stands": [
+  {
+   "id": "hall",
+   "at": [
+    0,
+    0.0,
+    0.4
+   ],
+   "yaw": 0
+  },
+  {
+   "id": "living",
+   "at": [
+    -3,
+    0.0,
+    -1
+   ],
+   "yaw": 60
+  },
+  {
+   "id": "kitchen",
+   "at": [
+    2.4,
+    0.0,
+    -1.2
+   ],
+   "yaw": -90
+  }
+ ]
+}

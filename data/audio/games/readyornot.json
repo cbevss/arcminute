@@ -1,0 +1,105 @@
+{
+ "schema": "arcminute.audio-game/1",
+ "game": "readyornot",
+ "about": "Slow, careful rooms where a voice, a door or a safety catch matters.",
+ "presets": [
+  {
+   "id": "door",
+   "name": "Behind This Door",
+   "about": "Closed rooms: through the door or round it?",
+   "drill": "blocked",
+   "env": "bungalow",
+   "level": "intermediate",
+   "focus": [
+    "environment"
+   ],
+   "tune": {
+    "set": {
+     "near": 2,
+     "far": 10,
+     "block": 0.9
+    },
+    "sounds": [
+     "eq.click",
+     "eq.interact",
+     "eq.rattle"
+    ]
+   }
+  },
+  {
+   "id": "still",
+   "name": "Someone Is Here",
+   "about": "One very quiet sound in a silent house.",
+   "drill": "partition",
+   "env": "townhouse",
+   "level": "advanced",
+   "focus": [
+    "environment"
+   ],
+   "tune": {
+    "set": {
+     "near": 1.5,
+     "far": 9,
+     "length": 2.5,
+     "window": 9
+    },
+    "moves": [
+     "slow",
+     "crouch"
+    ],
+    "full": 8
+   },
+   "room": {
+    "floor": "carpet",
+    "noise": -60
+   }
+  },
+  {
+   "id": "tell",
+   "name": "Surrender or Draw",
+   "about": "Tell a dropped object from a weapon being readied.",
+   "drill": "signal",
+   "env": "bungalow",
+   "level": "intermediate",
+   "focus": [
+    "discrimination"
+   ],
+   "tune": {
+    "set": {
+     "near": 2,
+     "far": 8,
+     "distract": 2,
+     "similar": 1,
+     "repeats": 2
+    },
+    "sounds": [
+     "env.fall",
+     "eq.swap",
+     "eq.magin",
+     "eq.click"
+    ]
+   }
+  },
+  {
+   "id": "wait",
+   "name": "Do Not Rush",
+   "about": "React only to the right sound. Many rounds are traps.",
+   "drill": "tone",
+   "env": "calibration",
+   "level": "advanced",
+   "focus": [
+    "reaction"
+   ],
+   "tune": {
+    "set": {
+     "silence": 0.3,
+     "distract": 1,
+     "choices": 2,
+     "delay0": 1.5,
+     "delay1": 6,
+     "window": 1.2
+    }
+   }
+  }
+ ]
+}
