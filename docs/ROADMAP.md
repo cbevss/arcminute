@@ -7,7 +7,8 @@ Nothing here is promised. The order is by how much it would improve the training
 1. Play the map exercises. Adjust levels where scripted players and people disagree.
 2. Listen to the maps with headphones: stairs, floors, doors, distance.
 3. Have experienced Siege players read the guides, try the plans in private matches and strike what does not work.
-4. Try the app on a slower computer, in full screen, at 240 Hz and above.
+4. Play with friends over a home network, a private network and the internet, and with a router that opens the port.
+5. Try the app on a slower computer, in full screen, at 240 Hz and above.
 
 ## Then
 
@@ -19,4 +20,4 @@ Nothing here is promised. The order is by how much it would improve the training
 
 ## Not planned
 
-Accounts, adverts, paid parts, reading or changing a running game, copying maps out of games.
+Accounts, a worldwide leaderboard on a server, adverts, paid parts, reading or changing a running game, copying maps out of games.

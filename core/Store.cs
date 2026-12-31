@@ -32,7 +32,7 @@ public sealed class RunRecord
 
 /// <summary>
 /// Local storage. Every document is written to a temporary file, flushed, then swapped in, and the previous good copy is kept
-/// as .bak. Each document carries its schema version and a checksum. Nothing here touches the network.
+/// as .bak. Each document carries its schema version and a checksum. Nothing here touches the network. Only core/friends does, and only after the player opens or joins a room.
 /// </summary>
 public sealed class Store
 {
@@ -106,7 +106,7 @@ public sealed class Store
     public void DeletePack(string id) { away.Remove(id); foreach (var e in new[] { "", ".bak" }) File.Delete(P($"packs/{Safe(id)}.json{e}")); }
 
     // Backup, restore, export, delete
-    static readonly string[] docs = { "settings.json", "profiles.json", "history.jsonl", "notes.json", "audio/settings.json", "audio/history.jsonl", "learn/state.json", "learn/log.jsonl" }, kept = { "sessions", "packs", "runs", "audio/drills", "learn/strategies", "learn/updates", "maps" }; static IEnumerable<string> Files(string d) => Directory.Exists(d) ? Directory.EnumerateFiles(d) : Array.Empty<string>();
+    static readonly string[] docs = { "settings.json", "profiles.json", "history.jsonl", "notes.json", "audio/settings.json", "audio/history.jsonl", "learn/state.json", "learn/log.jsonl" }, kept = { "sessions", "packs", "runs", "audio/drills", "learn/strategies", "learn/updates", "maps", "friends" }; static IEnumerable<string> Files(string d) => Directory.Exists(d) ? Directory.EnumerateFiles(d) : Array.Empty<string>();
     public string Backup(string? to = null, bool replays = false)
     {
         to ??= P($"backups/{DateTime.Now:yyyyMMdd-HHmmss-fff}.zip"); string tmp = to + ".tmp"; using (var z = ZipFile.Open(tmp, File.Exists(tmp) ? ZipArchiveMode.Update : ZipArchiveMode.Create)) { foreach (var d in docs) if (File.Exists(P(d))) z.CreateEntryFromFile(P(d), d); foreach (var dir in replays ? kept.Concat(new[] { "replays", "audio/replays" }) : kept) foreach (var f in Files(P(dir)).Where(f => !f.EndsWith(".bak") && !f.EndsWith(".tmp") && !f.EndsWith(".damaged"))) z.CreateEntryFromFile(f, dir + "/" + Path.GetFileName(f)); } File.Move(tmp, to, true); foreach (var old in new DirectoryInfo(P("backups")).EnumerateFiles("*.zip").OrderByDescending(f => f.Name).Skip(8)) old.Delete(); return to;
@@ -122,7 +122,7 @@ public sealed class Store
     }
     public string ExportJson(string path) { WriteAtomic(path, JsonSerializer.SerializeToUtf8Bytes(new { app = Brand.Name, version = Brand.Version, exported = DateTime.UtcNow.ToString("o"), profiles = Profiles, runs = History, tests = Sessions(), notes = Notes, audio = new Audio.AudioStore(this).History, learning = new Learn.Shelf(this).Log }, new JsonSerializerOptions(Json.Data) { WriteIndented = true })); return path; }
     /// <summary>Removes only files this program creates, then recreates an empty store.</summary>
-    public Store DeleteAll() { foreach (var d in docs) foreach (var e in new[] { "", ".bak", ".tmp", ".damaged", ".bak.damaged" }) if (File.Exists(P(d + e))) File.Delete(P(d + e)); foreach (var d in new[] { "replays", "runs", "sessions", "packs", "backups", "exports", "audio", "learn", "maps" }) if (Directory.Exists(P(d))) Directory.Delete(P(d), true); return new Store(Root); }
+    public Store DeleteAll() { foreach (var d in docs) foreach (var e in new[] { "", ".bak", ".tmp", ".damaged", ".bak.damaged" }) if (File.Exists(P(d + e))) File.Delete(P(d + e)); foreach (var d in new[] { "replays", "runs", "sessions", "packs", "backups", "exports", "audio", "learn", "maps", "friends" }) if (Directory.Exists(P(d))) Directory.Delete(P(d), true); return new Store(Root); }
 }
 
 /// <summary>A challenge one player can send another as a single file. Results inside are always labelled unverified.</summary>

@@ -39,12 +39,13 @@ public sealed class Replay
     static int Zig(int v) => (v << 1) ^ (v >> 31); static int Zag(int v) => (int)((uint)v >> 1) ^ -(v & 1);
     static uint Crc(byte[] d) { uint c = ~0u; foreach (var b in d) { c ^= b; for (int i = 0; i < 8; i++) c = (c >> 1) ^ (0xEDB88320 & (uint)-(int)(c & 1)); } return ~c; }
     /// <summary>Throws InvalidDataException with a readable reason for damaged, truncated or newer files.</summary>
-    public static Replay FromBytes(byte[] file)
+    /// <param name="most">How many inputs and unpacked bytes to accept. Files from other people get a lower limit than the player's own.</param>
+    public static Replay FromBytes(byte[] file, int most = 40_000_000, long raw = 2L << 30, int text = 64 << 20)
     {
         try
         {
             using var r = new BinaryReader(new MemoryStream(file)); if (r.ReadUInt32() != Magic) throw new InvalidDataException("This is not a replay file."); int f = r.ReadInt32(); if (f > Format) throw new InvalidDataException("This replay was made by a newer version."); int eng = r.ReadInt32(), len = r.ReadInt32(); uint crc = r.ReadUInt32(); if (len < 0 || len > 256 << 20 || len != file.Length - 20) throw new InvalidDataException("This replay is incomplete."); var data = r.ReadBytes(len); if (Crc(data) != crc) throw new InvalidDataException("This replay is damaged.");
-            using var b = new BinaryReader(new DeflateStream(new MemoryStream(data), CompressionMode.Decompress), Encoding.UTF8); var o = new Replay { EngineV = eng, Spec = Json.Parse<RunSpec>(b.ReadString()), Aim = Json.Parse<AimSettings>(b.ReadString()), When = b.ReadString(), Score = b.ReadDouble(), Length = b.ReadDouble() }; int n = b.ReadInt32(); if (n is < 0 or > 40_000_000) throw new InvalidDataException("This replay is damaged."); double last = 0; o.Events.Capacity = Math.Min(n, 1 << 20);
+            using var b = new BinaryReader(new Capped(new DeflateStream(new MemoryStream(data), CompressionMode.Decompress), raw), Encoding.UTF8); var o = new Replay { EngineV = eng, Spec = Json.Parse<RunSpec>(Capped.Text(b, text)), Aim = Json.Parse<AimSettings>(Capped.Text(b, text)), When = Capped.Text(b, text), Score = b.ReadDouble(), Length = b.ReadDouble() }; int n = b.ReadInt32(); if (n < 0 || n > most) throw new InvalidDataException("This replay is damaged."); double last = 0; o.Events.Capacity = Math.Min(n, 1 << 20);
             for (int i = 0; i < n; i++) { var k = (InKind)b.ReadByte(); if (k > InKind.Stall) throw new InvalidDataException("This replay is damaged."); last += b.ReadSingle(); o.Events.Add(k == InKind.Move ? new(last, k, Zag(b.Read7BitEncodedInt()), Zag(b.Read7BitEncodedInt())) : k == InKind.Frame ? new(last, k, 0, 0, last - b.ReadSingle()) : new(last, k, b.ReadSingle(), b.ReadSingle())); }
             int m = b.ReadInt32(); if (m is < 0 or > 100000) throw new InvalidDataException("This replay is damaged."); for (int i = 0; i < m; i++) { var s = new double[6]; for (int j = 0; j < 6; j++) s[j] = b.ReadDouble(); o.Snaps.Add(s); } return o;
         }
@@ -95,4 +96,14 @@ public sealed class Playback
     public double[] StartOf(int opp) { foreach (var s in Samples) if (s.Opp == opp && s.Phase == (byte)Phase.Delay) return new[] { s.Yaw, s.Pitch, s.Eye.X, (double)0 }; return new double[] { S.StartYaw, S.Rig.Pitch, S.StartPos.X, S.StartPos.Z }; }
     public RunSpec RetrySpec(int opp) { double[] st; int i = Array.FindIndex(Samples, s => s.Opp == opp && s.Phase == (byte)Phase.Delay); if (i < 0) i = Array.FindIndex(Samples, s => s.Opp == opp); st = i >= 0 && S.Opps[opp].Env != null ? new[] { Samples[i].Yaw, Samples[i].Pitch, Samples[i].Foot.X, Samples[i].Foot.Z, Samples[i].Foot.Y } : i >= 0 ? new[] { Samples[i].Yaw, Samples[i].Pitch, FootAt[i].X, FootAt[i].Z } : new[] { S.StartYaw, S.Rig.Pitch, S.StartPos.X, S.StartPos.Z }; return new() { Drill = R.Spec.Drill, DrillV = R.Spec.DrillV, Level = R.Spec.Level, Seed = R.Spec.Seed, Custom = R.Spec.Custom, Source = R.Spec, SourceOpp = opp, SourceStart = st }; }
     Vec3[] FootAt => foot ??= Samples.Select(s => new Vec3(s.Eye.X, 0, s.Eye.Z)).ToArray(); Vec3[]? foot;
+}
+
+/// <summary>Reads from another stream and stops with an error once more than a set number of bytes has come out, so a small file cannot unpack into a huge one.</summary>
+public sealed class Capped : Stream
+{
+    /// <summary>A text whose length is looked at before it is read, because a short file can unpack into a very long one.</summary>
+    public static string Text(BinaryReader b, int most) { int n = b.Read7BitEncodedInt(); if (n < 0 || n > most) throw new InvalidDataException("This replay is damaged."); var t = b.ReadBytes(n); return t.Length == n ? Encoding.UTF8.GetString(t) : throw new EndOfStreamException(); }
+    readonly Stream s; long left; public Capped(Stream from, long most) { s = from; left = most; }
+    public override int Read(byte[] b, int at, int n) => Read(b.AsSpan(at, n)); public override int Read(Span<byte> b) { int n = s.Read(b); left -= n; return left >= 0 ? n : throw new InvalidDataException("This file unpacks to more than it should."); }
+    public override bool CanRead => true; public override bool CanSeek => false; public override bool CanWrite => false; public override long Length => throw new NotSupportedException(); public override long Position { get => throw new NotSupportedException(); set => throw new NotSupportedException(); } public override void Flush() { } public override long Seek(long o, SeekOrigin w) => throw new NotSupportedException(); public override void SetLength(long v) => throw new NotSupportedException(); public override void Write(byte[] b, int o, int n) => throw new NotSupportedException(); protected override void Dispose(bool d) { if (d) s.Dispose(); base.Dispose(d); }
 }

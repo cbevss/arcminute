@@ -32,6 +32,11 @@ Train, Map Training has 21 buildings to aim, listen and walk in. They are our ow
 - In free roam, Tab opens the map and tools. Place targets and sounds, measure distances, or save the spot as an exercise.
 - Editors, Maps builds your own map or brings in a 3D model that you made or may use.
 
+## Friends and leaderboards
+
+- Friends, Play with Friends: open a room and send the code, or join with a code. [How it works](FRIENDS.md).
+- Friends, Leaderboards has one for every drill, quiz and level. The Leaderboard button on a drill or a result opens the right one.
+
 ## Siege Academy
 
 - Guides for 27 Rainbow Six Siege maps and 103 bomb sites, 78 operators and 625 strategies. Choose attack or defence and a role to read only your part.
@@ -63,4 +68,4 @@ Settings, Comfort has colour-safe targets, a high contrast range, a dim range, n
 
 ## Your data
 
-Everything stays on your PC. Settings, Data shows the folder and has export, backup, restore and delete. Arcminute makes no network connections.
+Everything stays on your PC. Settings, Data shows the folder and has export, backup, restore and delete. The network is used only while you are in a room with friends. [What is sent](FRIENDS.md#what-is-sent).

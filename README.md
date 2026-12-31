@@ -1,6 +1,6 @@
 # Arcminute
 
-A free, offline trainer for Windows: aim, listening, map knowledge and Rainbow Six Siege strategy, with a blind sensitivity test that can tell you to keep the setting you have. No account, no adverts, no network access.
+A free trainer for Windows that works offline: aim, listening, map knowledge and Rainbow Six Siege strategy, with a blind sensitivity test that can tell you to keep the setting you have. No account, no adverts, no server.
 
 **[Download the installer](https://github.com/cbevss/arcminute/releases/latest)**
 
@@ -14,6 +14,8 @@ A free, offline trainer for Windows: aim, listening, map knowledge and Rainbow S
 - **Map training.** 21 original buildings with 287 exercises: aim round real corners, listen through walls, or both in one round. Walk through them freely, build your own or import a model. [Guide](docs/MAP_TRAINING.md).
 - **Siege Academy.** Guides for 27 maps, 103 bomb sites and 78 operators, 625 strategies with a part for each of five players, and 127 rounds from professional matches with sources. [Guide](docs/SIEGE_ACADEMY.md).
 - **Editors** for your own aim and audio drills, a daily drill, challenge files for friends and head to head on one PC.
+- **Play with friends.** One of you opens a room, up to seven others join with its code: race, last one standing, teams, a shared goal, or a walk through a map. [Guide](docs/FRIENDS.md).
+- **Leaderboards** for every drill, quiz and level, with you and the friends you have played with.
 - **Comfort settings:** colour-safe targets, high contrast, no flashes, written sound cues, adjustable interface size, full keyboard and controller menus.
 
 | | |
@@ -25,17 +27,17 @@ A free, offline trainer for Windows: aim, listening, map knowledge and Rainbow S
 
 64-bit Windows with a graphics card that supports Vulkan, and about 190 MB of disk space. Tested on Windows 11 only.
 
-1. Download `Arcminute-1.1.0-setup.exe` from the [latest release](https://github.com/cbevss/arcminute/releases/latest) and open it.
+1. Download `Arcminute-1.2.0-setup.exe` from the [latest release](https://github.com/cbevss/arcminute/releases/latest) and open it.
 2. Windows may say "Windows protected your PC", because the installer is not signed with a paid certificate. Compare the file with `SHA256SUMS.txt` in the release if you want to be sure, then choose More info, Run anyway.
 3. It installs for your account only and does not ask for administrator rights.
 
 To remove it, open Windows Settings, Apps. Your settings and history stay unless you tick the box to delete them.
 
-Prefer not to install? Unpack `Arcminute-1.1.0-portable.zip` and run `Arcminute.exe`. That copy keeps its data in its own folder.
+Prefer not to install? Unpack `Arcminute-1.2.0-portable.zip` and run `Arcminute.exe`. That copy keeps its data in its own folder.
 
 ## Your data
 
-Everything stays on your PC, in `%APPDATA%\Arcminute`. Arcminute opens no network connections. Settings, Data has export, backup, restore and delete.
+Everything stays on your PC, in `%APPDATA%\Arcminute`. Arcminute uses the network only while you are in a room with friends, and then only between your computers. [What is sent](docs/FRIENDS.md#what-is-sent). Settings, Data has export, backup, restore and delete.
 
 ## Known limits
 
@@ -46,6 +48,7 @@ These things are not proven yet:
 - **Nobody has judged the audio by ear yet.** Direction, height and distance were checked by measurement. The 3D sound uses a general head model, so height and front or back are the hardest to hear. [What was tested](docs/AUDIO_TESTING.md).
 - **The training maps are original, not real game maps.** Player speeds and sizes in them are Arcminute's own.
 - **Siege guides were written from public sources and not tried out in the game.** Each guide lists what could not be confirmed. [Sources](docs/STRATEGY_SOURCES.md).
+- **Rooms were tested with copies on one PC.** Playing over a home network or the internet, and opening a port in a router, have not been tried yet.
 - Aiming with a controller, slower PCs and long sessions have not been tested.
 
 [Reports](https://github.com/cbevss/arcminute/issues) about any of these are welcome.

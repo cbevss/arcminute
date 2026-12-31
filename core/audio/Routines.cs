@@ -43,8 +43,11 @@ public static class Routines
     /// <summary>How long a run usually takes: its real rounds, normal answering time, the look back after each round and the short wait before the next.</summary>
     public static double Seconds(AudioSpec s)
     {
-        string key = $"{s.Drill}|{s.D}|{s.Mode}|{s.Preset}|{s.Trials}|{s.Env}|{s.Scene?.Id}|{(s.Tune == null ? "" : Json.Write(s.Tune))}"; if (s.Scene == null && cache.TryGetValue(key, out var v)) return v; int n = s.Trials > 0 ? s.Trials : s.Scene?.Rounds ?? s.Def!.Trials; double sum = 0; int m = Math.Min(n, 10); for (int i = 0; i < m; i++) sum += Round(Gen.Make(s, i, s.D, null), !s.Bench); v = sum / m * n; if (s.Scene == null) cache[key] = v; return v;
+        string key = Key(s); if (s.Scene == null && cache.TryGetValue(key, out var v)) return v; int n = s.Trials > 0 ? s.Trials : s.Scene?.Rounds ?? s.Def!.Trials; double sum = 0; int m = Math.Min(n, 10); for (int i = 0; i < m; i++) sum += Round(Gen.Make(s, i, s.D, null), !s.Bench); v = sum / m * n; if (s.Scene == null) cache[key] = v; return v;
     }
+    static string Key(AudioSpec s) => $"{s.Drill}|{s.D}|{s.Mode}|{s.Preset}|{s.Trials}|{s.Env}|{s.Scene?.Id}|{(s.Tune == null ? "" : Json.Write(s.Tune))}";
+    /// <summary>The same when it was worked out before. Working it out can take seconds inside a large building, so pages ask for this first.</summary>
+    public static double? Known(AudioSpec s) => s.Scene == null && cache.TryGetValue(Key(s), out var v) ? v : null;
     static double Round(Trial t, bool look)
     {
         double at = 0; foreach (var a in t.Asks) { double from = Math.Max(a.Open, at); at = a.K switch { AskKind.Track => from + a.Window, AskKind.React => a.Right < 0 ? from + a.Window : from + .35, AskKind.Shoot => Math.Max(from, (t.Pop?.At ?? from) + Math.Min(.9, t.Pop?.Stay ?? .9)), AskKind.Metres => from + Math.Min(a.Window, 2.6), _ => from + Math.Min(a.Window, Math.Max(1.6, (t.SoundEnd - from) * .58)) }; } var k = t.Asks[0].K; return t.Lead + at + (look ? k == AskKind.React ? .7 : k == AskKind.Track ? 4 : 3.2 : 0) + .35;

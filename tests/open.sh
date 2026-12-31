@@ -8,7 +8,9 @@ run plans links=plan links=callouts links=preset &
 run drills links=drill links=audio &
 run hardaim pilot play=r6siege.two_heights,adv,short,auto until=ResultsScreen has=Full play=map.financial.burst,adv,short,auto until=ResultsScreen has=Full &
 run hardaudio pilot audio=blindturn,expert,3 click=Start until=AudioResultsScreen has=Full audio=map.customs.hear-trail,expert,3 click=Start until=AudioResultsScreen has=Full &
+run boards boards=aim boards=know &
+run boardsear boards=ear boards=map &
 run words "search=Clubhouse CCTV defence" "search=Oregon basement attack" "search=Chalet operator recommendations" "search=Bank five stack" "search=Vertical audio training" "search=Siege hard breach" "search=Flank watch" "search=Ace Clubhouse" "search=Border professional strategies" "search=CS2 footstep training" "search=Valorant crosshair placement" "search=free roam" "search=strategy editor" "search=map editor" "search=benchmarks" &
 wait
-for n in pages plans drills words hardaim hardaudio; do echo "== $n"; grep -E "^(links|search|PASS|FAIL|exit)" "$t/$n.txt" | cut -c1-260; e=$(grep -cE "no page|no result|cannot start|nothing in|SCRIPT ERROR|Exception|ERROR:.*(Null|Invalid)" "$t/$n.txt"); [ "$e" = 0 ] || { grep -E "no page|no result|cannot start|nothing in|SCRIPT ERROR|Exception" "$t/$n.txt" | head -8 | cut -c1-240; bad=1; }; grep -qE "missing [1-9]|^FAIL" "$t/$n.txt" && bad=1; grep -q "^exit 0" "$t/$n.txt" || bad=1; done
+for n in pages plans drills boards boardsear words hardaim hardaudio; do echo "== $n"; grep -E "^(links|search|PASS|FAIL|exit)" "$t/$n.txt" | cut -c1-260; e=$(grep -cE "no page|no result|cannot start|nothing in|SCRIPT ERROR|Exception|ERROR:.*(Null|Invalid)" "$t/$n.txt"); [ "$e" = 0 ] || { grep -E "no page|no result|cannot start|nothing in|SCRIPT ERROR|Exception" "$t/$n.txt" | head -8 | cut -c1-240; bad=1; }; grep -qE "missing [1-9]|^FAIL" "$t/$n.txt" && bad=1; grep -q "^exit 0" "$t/$n.txt" || bad=1; done
 [ $bad = 0 ] && echo "OPEN ACCESS OK" || { echo "OPEN ACCESS FAILED"; exit 1; }

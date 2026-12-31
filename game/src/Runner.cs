@@ -6,7 +6,8 @@ namespace Arcminute.Game;
 
 public sealed class RunRequest
 {
-    public required RunSpec Spec; public required AimSettings Aim; public string Title = "", Note = "", Go = "Click to start"; public bool Blind, Retry; public Replay? Ghost; public required Action<RunResult> Done; public required Action Leave; public string LeaveText = "Leave drill"; public string InputKind = "mouse"; public bool AutoStart;
+    public required RunSpec Spec; public required AimSettings Aim; public string Title = "", Note = "", Go = "Click to start"; public bool Blind, Retry; /// <summary>Played against friends: one attempt, and the others go on while this player pauses.</summary>
+    public bool Match; public Replay? Ghost; public required Action<RunResult> Done; public required Action Leave; public string LeaveText = "Leave drill"; public string InputKind = "mouse"; public bool AutoStart;
 }
 public sealed class RunResult { public required Scenario S; public required List<OppResult> Results; public required RunSummary Summary; public required Replay Replay; public required double Seconds; public required FrameLog Frames; public required RunRequest Request; public long InputSeen, InputLost; public int Late; }
 
@@ -30,7 +31,8 @@ public partial class Runner : Control
     public Runner(RunRequest r) { q = r; SetAnchorsPreset(LayoutPreset.FullRect); MouseFilter = MouseFilterEnum.Ignore; box = new(); box.View.Soon = true; box.SetAnchorsPreset(LayoutPreset.FullRect); hud.SetAnchorsPreset(LayoutPreset.FullRect); hud.Box = box; AddChild(box); AddChild(hud); raw = App.Raw; useRaw = inp.Backend == "raw" && raw != null && q.InputKind == "mouse"; if (q.Ghost != null && !q.Blind) try { ghost = new Playback(q.Ghost); } catch (InvalidDataException) { } }
     /// <summary>A retry can switch to the mirrored building, so every building of the run has to be ready before it starts.</summary>
     List<Core.Audio.EnvInst> places = new(); bool Waiting => box.View.Waiting | places.Any(e => RoomMesh.Soon(e) == null);
-    double Now(long qpc) => (qpc - t0) / F;
+    double Now(long qpc) => (qpc - t0) / F; /// <summary>How far the run is, and the average so far out of 100.</summary>
+    public (int Done, int Of, double Live) Far { get { var l = sim.Results; double sum = 0; for (int i = 0; i < l.Count; i++) if (l[i].Invalid == null) sum += l[i].Score * 100; return (l.Count, s.Opps.Length, l.Count == 0 ? 0 : Math.Round(sum / l.Count, 1)); } }
 
     public override void _Ready() { var p = App.Profile; if (p != null) { box.Aspect = p.Aspect; box.Stretch = p.Stretch; } Build(); if (q.AutoStart) LeadIn(); else Ready_(); }
     void Build() {
@@ -75,9 +77,9 @@ public partial class Runner : Control
     void Later(Action a) => Callable.From(() => { if (IsInsideTree()) a(); }).CallDeferred();
     void Menu(bool lost)
     {
-        var c = Ui.Col(14, Ui.Text("Paused", Ui.T.Title), Ui.Text(lost ? "The window lost focus. The round you were in will not count." : "The round you were in will not count.", Ui.T.Lead, Look.Muted), Ui.Gap(0, 8), Ui.Button("Resume", Begin, "Primary"), Ui.Button("Restart", Restart, "Outline")); if (!q.Blind) c.Add(Ui.Button("Crosshair", () => { var x = new CrosshairEditor(); Sheet(Veil(Ui.Col(16, Ui.Text("Crosshair", Ui.T.Title), x, Ui.Button("Back", () => { st = St.Run; hud.Cross = App.Store.Settings.Crosshair; Pause2(); }, "Primary")))); }, "Outline")); c.Add(Ui.Button(q.LeaveText, Exit, "Outline")); Sheet(Veil(c)); Focus(c); void Pause2() { st = St.Pause; Sheet(Veil(Ui.Col(14, Ui.Text("Paused", Ui.T.Title), Ui.Button("Resume", Begin, "Primary"), Ui.Button("Restart", Restart, "Outline"), Ui.Button(q.LeaveText, Exit, "Outline")))); }
+        var c = Ui.Col(14, Ui.Text("Paused", Ui.T.Title), Ui.Text(lost ? "The window lost focus. The round you were in will not count." : "The round you were in will not count.", Ui.T.Lead, Look.Muted), q.Match ? Ui.Text("The others go on without you.", Ui.T.Lead, Look.Muted) : null, Ui.Gap(0, 8), Ui.Button("Resume", Begin, "Primary"), q.Match ? null : Ui.Button("Restart", Restart, "Outline")); if (!q.Blind) c.Add(Ui.Button("Crosshair", () => { var x = new CrosshairEditor(); Sheet(Veil(Ui.Col(16, Ui.Text("Crosshair", Ui.T.Title), x, Ui.Button("Back", () => { st = St.Run; hud.Cross = App.Store.Settings.Crosshair; Pause2(); }, "Primary")))); }, "Outline")); c.Add(Ui.Button(q.LeaveText, Exit, "Outline")); Sheet(Veil(c)); Focus(c); void Pause2() { st = St.Pause; Sheet(Veil(Ui.Col(14, Ui.Text("Paused", Ui.T.Title), Ui.Button("Resume", Begin, "Primary"), q.Match ? null : Ui.Button("Restart", Restart, "Outline"), Ui.Button(q.LeaveText, Exit, "Outline")))); }
     }
-    void Restart() { if (q.Blind) { App.Toast("Blind blocks keep their place in the order. Leave the test to stop."); if (st == St.Pause) return; return; } Release(); Build(); Begin(); }
+    void Restart() { if (q.Match) { App.Toast("Everybody has one attempt in a match."); return; } if (q.Blind) { App.Toast("Blind blocks keep their place in the order. Leave the test to stop."); if (st == St.Pause) return; return; } Release(); Build(); Begin(); }
     void Exit() { Release(); q.Leave(); }
     public override void _ExitTree() => Release();
     public override void _Notification(int w) { if (w != NotificationApplicationFocusOut && w != NotificationWMWindowFocusOut) return; if (st is St.Lead or St.Load) { st = St.Ready; Input.MouseMode = Input.MouseModeEnum.Visible; Later(Ready_); } else Pause(true); }

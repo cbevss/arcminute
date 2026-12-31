@@ -35,7 +35,19 @@ Rounds cut short by a pause, lost focus or a frame stall are not scored. They st
 
 ## What is compared with what
 
-Personal bests, trends and leaderboards only compare runs with the same drill version, difficulty, length, input type and sight. Tuned runs, test blocks and controller runs are kept apart.
+Personal bests, trends and leaderboards only compare runs with the same drill version, difficulty, length, input type and sight. Tuned runs, test blocks and controller runs are kept apart. Leaderboards with friends show the sight beside a score instead of splitting by it.
+
+## Playing with friends
+
+Every round gives up to 100 points, so different kinds of drills count the same.
+
+| Kind | Points |
+|---|---|
+| Aim | The score divided by 10, times the share of rounds that were played |
+| Listening | The score, times the share of rounds that counted. Two interrupted rounds are free |
+| Questions | The share that was right |
+
+Everybody plays the same layouts. The host plays every aim and listening result again from the recorded mouse movement and uses the score that comes out. Questions cannot be checked. "Not checked" does not mean that somebody cheated. A changed or automated input that was recorded normally would pass, so play with people you trust.
 
 ## How drills are checked
 

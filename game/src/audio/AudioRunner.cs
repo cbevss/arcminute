@@ -11,7 +11,8 @@ namespace Arcminute.Game;
 public sealed class AudioRequest
 {
     public required AudioSpec Spec; public required AimSettings Aim; public required SoundConfig Sound; public string Title = "", Note = "", Go = "Start", LeaveText = "Leave drill", InputKind = "mouse"; public required Action<AudioResult> Done; public required Action Leave; public bool AutoStart; /// <summary>Three guided rounds: one with everything shown, one with a direction ring, one alone.</summary>
-    public bool Tutorial;
+    public bool Tutorial; /// <summary>Played against friends: one attempt only.</summary>
+    public bool Match;
 }
 public sealed class AudioResult { public required ASim Sim; public required AudioRecord Record; public required AudioReplay Replay; public required FrameLog Frames; public required AudioRequest Request; public double WorstLate; public int Underruns; }
 
@@ -59,7 +60,8 @@ public partial class AudioRunner : Control
 {
     enum St { Ready, Load, Run, Pause, Over } St st = St.Ready; readonly AudioRequest q; ASim sim = null!; AudioReplay.Recorder rec = null!; AudioReplay rep = null!; readonly RoomBox box; readonly AudioHud hud = new(); readonly RawMouse? raw; readonly bool useRaw; readonly bool swap = RawMouse.Swapped; readonly FrameLog log = new(); readonly InputSettings inp = App.Store.Settings.Input;
     bool fresh = true; int slip0, slipVoids; long t0; double pausedAt, advanced, overAt, lastSnap; long lastQpc; readonly List<InEvent> pend = new(256); Control? sheet; float lx, ly; Vector2 dial; double metres = double.NaN; int askSeen = -1, roundSeen = -1, next, quiet = -1, under0, open0; double worst, downFor; int underAll; System.Threading.Tasks.Task? fetch; bool adsOn; readonly float[] trig = new float[8]; static readonly double F = Stopwatch.Frequency; const double Horizon = .25;
-    public ASim Sim => sim; public string State => st.ToString();
+    public ASim Sim => sim; /// <summary>How far the run is, and the average so far out of 100.</summary>
+    public (int Done, int Of, double Live) Far => (sim.Done, sim.Want, sim.Score); public string State => st.ToString();
     public AudioRunner(AudioRequest r) { q = r; SetAnchorsPreset(LayoutPreset.FullRect); MouseFilter = MouseFilterEnum.Ignore; box = new(); box.View.Soon = true; box.SetAnchorsPreset(LayoutPreset.FullRect); hud.SetAnchorsPreset(LayoutPreset.FullRect); hud.Box = box; AddChild(box); AddChild(hud); raw = App.Raw; useRaw = inp.Backend == "raw" && raw != null && q.InputKind == "mouse"; }
     double Now(long qpc) => (qpc - t0) / F;
 #if DEBUG
@@ -100,8 +102,8 @@ public partial class AudioRunner : Control
     void Leave_() { raw?.Stop(); Input.MouseMode = Input.MouseModeEnum.Visible; Speaker.E?.StopAll(); Speaker.Bed("none", 0); }
     void Send(InEvent e) => sim.Push(rec.Add(e, sim.T));
     void Pause(string why) { if (st != St.Run) return; double t = Now(Stopwatch.GetTimestamp()); Send(new(t, InKind.Interrupt, why == "" ? 1 : 0, 0)); pausedAt = Math.Max(advanced, t); st = St.Pause; Leave_(); Callable.From(() => { if (IsInsideTree() && st == St.Pause) Menu(why); }).CallDeferred(); }
-    void Menu(string why) { var c = Ui.Col(14, Ui.Text("Paused", Ui.T.Title), Ui.Text((why != "" ? why + " " : "") + "The round you were in will not count." + (q.Spec.Bench ? " Restarting or leaving uses up this layout, so it cannot change your rating afterwards." : ""), Ui.T.Lead, Look.Muted, true, 760), Ui.Gap(0, 8), Ui.Button("Resume", Begin, "Primary"), Ui.Button("Restart", Restart, "Outline"), Ui.Button(q.LeaveText, Exit, "Outline")); Sheet(Veil(c)); Focus(c); }
-    void Restart() { Leave_(); Build(); Begin(); } void Exit() { Leave_(); q.Leave(); } public override void _ExitTree() { raw?.Stop(); Input.MouseMode = Input.MouseModeEnum.Visible; Speaker.Rest(); }
+    void Menu(string why) { var c = Ui.Col(14, Ui.Text("Paused", Ui.T.Title), Ui.Text((why != "" ? why + " " : "") + "The round you were in will not count." + (q.Spec.Bench ? " Restarting or leaving uses up this layout, so it cannot change your rating afterwards." : ""), Ui.T.Lead, Look.Muted, true, 760), Ui.Gap(0, 8), q.Match ? Ui.Text("The others go on without you. Two interrupted rounds are replaced, every further one counts as zero.", Ui.T.Lead, Look.Muted, true, 760) : null, Ui.Button("Resume", Begin, "Primary"), q.Match ? null : Ui.Button("Restart", Restart, "Outline"), Ui.Button(q.LeaveText, Exit, "Outline")); Sheet(Veil(c)); Focus(c); }
+    void Restart() { if (q.Match) return; Leave_(); Build(); Begin(); } void Exit() { Leave_(); q.Leave(); } public override void _ExitTree() { raw?.Stop(); Input.MouseMode = Input.MouseModeEnum.Visible; Speaker.Rest(); }
     /// <summary>Stops waiting for the map or the sound output and shows the page the player came from.</summary>
     void Back() { if (st != St.Load) return; st = pausedAt > 0 ? St.Pause : St.Ready; Callable.From(() => { if (!IsInsideTree()) return; if (st == St.Pause) Menu(""); else if (st == St.Ready) Ready_(); }).CallDeferred(); }
     public override void _Notification(int w) { if (w is not ((int)NotificationApplicationFocusOut or (int)NotificationWMWindowFocusOut)) return; if (st == St.Load) Back(); else Pause("The window lost focus."); }

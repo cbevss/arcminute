@@ -1,7 +1,7 @@
 {
  "schema": "arcminute.checklist/1",
- "about": "State of every requirement of the map training and Siege expansion. Section numbers follow the brief.",
- "version": "1.1.0",
+ "about": "State of every requirement of the map training and Siege expansion, and of what was added after it. Section numbers follow the brief.",
+ "version": "1.2.0",
  "updated": "2026-12-31",
  "season": "Y11S4 Operation Vital Signal",
  "statuses": {
@@ -463,6 +463,36 @@
    "gaps": [
     "Lying down is not supported.",
     "Fidelity to a real map could not be tried, see section 5."
+   ]
+  },
+  {
+   "section": "Friends",
+   "title": "Training with friends",
+   "status": "done",
+   "done": "Rooms for eight players with race, last one standing, teams, a shared goal and walking a map together. Any mix of aim, listening, map and question drills. Results are played again by the host. Tested with two and three copies on one PC.",
+   "where": [
+    "core/friends",
+    "game/src/friends",
+    "tests/FriendTests.cs",
+    "docs/FRIENDS.md"
+   ],
+   "gaps": [
+    "Not tried between two computers, over the internet or with a router that opens the port.",
+    "No duels in which players shoot at each other."
+   ]
+  },
+  {
+   "section": "Leaderboards",
+   "title": "A leaderboard for every drill, quiz and level",
+   "status": "done",
+   "done": "Your own runs, other people on this computer and friends. Scores arrive in a room or with a file.",
+   "where": [
+    "core/friends/Boards.cs",
+    "game/src/friends/BoardScreen.cs",
+    "tests/open.sh"
+   ],
+   "gaps": [
+    "No worldwide leaderboard. It would need a server and accounts."
    ]
   }
  ],

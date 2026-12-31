@@ -8,7 +8,8 @@ public sealed class AudioSpec
     public AudioSpec? Source { get; set; } public int SourceTrial { get; set; } public double SourceD { get; set; } public Dictionary<string, double>? SourceW { get; set; } /// <summary>A player-made drill. Carried whole so a replay never depends on another file.</summary>
     public AudioScene? Scene { get; set; } public bool Mirror { get; set; }
     public bool Bench => Mode == "benchmark"; public AudioDrill? Def => AudioDrills.Find(Drill); public string Title => Scene?.Name ?? Def?.Name ?? Drill;
-    public AudioSpec Copy() => Json.Clone(this);
+    public AudioSpec Copy() => Json.Clone(this); /// <summary>Whether the player chose another number of rounds than the drill normally has. Such runs are not compared on a leaderboard.</summary>
+    public bool Odd => Trials > 0 && (Scene?.Rounds ?? (Preset != "" && AudioGames.Preset(Preset) is { Trials: > 0 } p ? p.Trials : Bench ? Def?.Bench : Def?.Trials)) is { } n && n != Trials;
     public static AudioSpec For(string drill, string level, ulong seed, bool bench = false) { var k = AudioDrills.Find(drill)!; return new() { Drill = drill, V = k.V, Level = level, D = AudioDrills.LevelOf(level), Mode = bench ? "benchmark" : "practice", Seed = seed, Trials = bench ? k.Bench : k.Trials }; }
     /// <summary>The official form of a drill: fixed difficulty, fixed environment, no presets, no help.</summary>
     public static AudioSpec Benchmark(string drill, ulong seed) { var s = For(drill, "advanced", seed, true); s.D = .5; s.Level = "benchmark"; s.Env = s.Def!.Envs[0]; return s; }

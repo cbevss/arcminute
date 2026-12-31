@@ -29,5 +29,5 @@ In order. The first group decides whether the rest is worth doing.
 
 - **Sounds or maps from games.** They belong to others.
 - **Copying a game's audio mix.** Nobody outside can confirm it, so presets change situations only.
-- **Online leaderboards.** Training must not need a server. Files can be shared by hand.
+- **A worldwide leaderboard.** It would need a server and accounts. Friends compare scores in a room or with a file, see [Friends](FRIENDS.md).
 - **Changing the Windows volume.**
