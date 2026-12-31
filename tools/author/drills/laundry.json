@@ -1,0 +1,68 @@
+{
+ "env": "laundry",
+ "game": "tarkov",
+ "aim": [
+  {
+   "skip": [],
+   "id": "slit",
+   "name": "Stairwell Door Gap",
+   "kind": "slit",
+   "at": [
+    -1,
+    0,
+    12,
+    180
+   ],
+   "why": "",
+   "seed": 1,
+   "game": ""
+  },
+  {
+   "skip": [],
+   "id": "lean",
+   "name": "Hanging Sheet Leans",
+   "kind": "lean",
+   "at": [
+    -1.2,
+    0,
+    20.2,
+    225
+   ],
+   "why": "",
+   "seed": 1,
+   "game": ""
+  },
+  {
+   "skip": [],
+   "id": "slice",
+   "name": "Long Corridor Slices",
+   "kind": "slice",
+   "at": [
+    -0.7,
+    0,
+    -0.9,
+    315
+   ],
+   "why": "",
+   "seed": 1,
+   "game": ""
+  },
+  {
+   "skip": [],
+   "id": "low",
+   "name": "Front Yard Low Cover",
+   "kind": "low",
+   "at": [
+    -1.2,
+    0,
+    -26.4,
+    45
+   ],
+   "why": "",
+   "seed": 1,
+   "game": ""
+  }
+ ],
+ "audio": [],
+ "both": []
+}

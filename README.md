@@ -1,6 +1,6 @@
 # Arcminute
 
-A free, offline aim and audio trainer for Windows, with a blind sensitivity test that can tell you to keep the setting you have. No account, no adverts, no network access.
+A free, offline trainer for Windows: aim, listening, map knowledge and Rainbow Six Siege strategy, with a blind sensitivity test that can tell you to keep the setting you have. No account, no adverts, no network access.
 
 **[Download the installer](https://github.com/cbevss/arcminute/releases/latest)**
 
@@ -11,6 +11,8 @@ A free, offline aim and audio trainer for Windows, with a blind sensitivity test
 - **Sensitivity test.** You play short blocks without being told which setting is active. The answer is one of three: try another setting, keep yours, or more data needed. [How it decides](docs/ALGORITHM.md) and its [measured error rates](docs/STUDY.md).
 - **Aim drills.** 192 drills, six for each of 32 games, from Rainbow Six Siege to Team Fortress 2. Replays in slow motion, and a button to practise the exact round you missed.
 - **Audio training.** 12 listening drills and 155 game-specific versions: which side, which floor, through a wall or through a door, near or far. [Guide](docs/AUDIO_TRAINING.md).
+- **Map training.** 21 original buildings with 287 exercises: aim round real corners, listen through walls, or both in one round. Walk through them freely, build your own or import a model. [Guide](docs/MAP_TRAINING.md).
+- **Siege Academy.** Guides for 27 maps, 103 bomb sites and 78 operators, 625 strategies with a part for each of five players, and 127 rounds from professional matches with sources. [Guide](docs/SIEGE_ACADEMY.md).
 - **Editors** for your own aim and audio drills, a daily drill, challenge files for friends and head to head on one PC.
 - **Comfort settings:** colour-safe targets, high contrast, no flashes, written sound cues, adjustable interface size, full keyboard and controller menus.
 
@@ -23,13 +25,13 @@ A free, offline aim and audio trainer for Windows, with a blind sensitivity test
 
 64-bit Windows with a graphics card that supports Vulkan, and about 190 MB of disk space. Tested on Windows 11 only.
 
-1. Download `Arcminute-1.0.0-setup.exe` from the [latest release](https://github.com/cbevss/arcminute/releases/latest) and open it.
+1. Download `Arcminute-1.1.0-setup.exe` from the [latest release](https://github.com/cbevss/arcminute/releases/latest) and open it.
 2. Windows may say "Windows protected your PC", because the installer is not signed with a paid certificate. Compare the file with `SHA256SUMS.txt` in the release if you want to be sure, then choose More info, Run anyway.
 3. It installs for your account only and does not ask for administrator rights.
 
 To remove it, open Windows Settings, Apps. Your settings and history stay unless you tick the box to delete them.
 
-Prefer not to install? Unpack `Arcminute-1.0.0-portable.zip` and run `Arcminute.exe`. That copy keeps its data in its own folder.
+Prefer not to install? Unpack `Arcminute-1.1.0-portable.zip` and run `Arcminute.exe`. That copy keeps its data in its own folder.
 
 ## Your data
 
@@ -37,11 +39,13 @@ Everything stays on your PC, in `%APPDATA%\Arcminute`. Arcminute opens no networ
 
 ## Known limits
 
-This is a first release. These things are not proven yet:
+These things are not proven yet:
 
 - **Turn distances come from published formulas** that nobody has confirmed with a measurement we can trace, so every game is marked "Practice only" for hipfire. A ruler check in the app calibrates it for your PC. [What is confirmed for each game](docs/COVERAGE.md).
 - **Drills were tested with scripted players, not people.** Difficulty levels and rank thresholds are chosen, not measured from real players.
 - **Nobody has judged the audio by ear yet.** Direction, height and distance were checked by measurement. The 3D sound uses a general head model, so height and front or back are the hardest to hear. [What was tested](docs/AUDIO_TESTING.md).
+- **The training maps are original, not real game maps.** Player speeds and sizes in them are Arcminute's own.
+- **Siege guides were written from public sources and not tried out in the game.** Each guide lists what could not be confirmed. [Sources](docs/STRATEGY_SOURCES.md).
 - Aiming with a controller, slower PCs and long sessions have not been tested.
 
 [Reports](https://github.com/cbevss/arcminute/issues) about any of these are welcome.
@@ -63,7 +67,7 @@ For a release, also put `windows_release_x86_64.exe` from the Godot 4.7.2 .NET e
 
 `core` holds the simulation, sound engine, sensitivity maths, scoring and test design, and does not know about Godot. `game` is the Godot app. `data` holds game profiles and drill packs. `installer` is the Windows installer. `cli` and `tests` use only `core`.
 
-More: [scoring](docs/SCORING.md), [mouse input](docs/INPUT.md), [audio engine](docs/AUDIO_ARCHITECTURE.md), [audio benchmarks](docs/AUDIO_BENCHMARKS.md), [sounds and rooms](docs/AUDIO_ASSETS.md), [audio plans](docs/AUDIO_ROADMAP.md).
+More: [map design](docs/MAP_ARCHITECTURE.md), [map files](docs/MAP_FORMAT.md), [measured performance](docs/PERFORMANCE.md), [roadmap](docs/ROADMAP.md), [scoring](docs/SCORING.md), [mouse input](docs/INPUT.md), [audio engine](docs/AUDIO_ARCHITECTURE.md), [audio benchmarks](docs/AUDIO_BENCHMARKS.md), [sounds and rooms](docs/AUDIO_ASSETS.md), [audio plans](docs/AUDIO_ROADMAP.md).
 
 ## Licence
 

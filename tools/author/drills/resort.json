@@ -1,0 +1,121 @@
+{
+ "env": "resort",
+ "game": "r6siege",
+ "aim": [
+  {
+   "id": "head",
+   "name": "Beachfront Heads",
+   "kind": "head",
+   "at": [
+    -14,
+    0,
+    -12.6,
+    45
+   ],
+   "why": "",
+   "seed": 1,
+   "game": ""
+  },
+  {
+   "id": "close",
+   "name": "Guest Corridor Close Up",
+   "kind": "close",
+   "at": [
+    -16.5,
+    3.3,
+    1.6,
+    0
+   ],
+   "why": "",
+   "seed": 1,
+   "game": ""
+  },
+  {
+   "id": "lean",
+   "name": "Beachfront Leans",
+   "kind": "lean",
+   "at": [
+    -30.2,
+    0,
+    -14.4,
+    45
+   ],
+   "why": "",
+   "seed": 1,
+   "game": ""
+  },
+  {
+   "id": "long",
+   "name": "Length of the Beach",
+   "kind": "long",
+   "at": [
+    -21.8,
+    0,
+    -21.2,
+    0
+   ],
+   "why": "",
+   "seed": 1,
+   "game": ""
+  },
+  {
+   "id": "spray",
+   "name": "Lobby Spray Transfer",
+   "kind": "spray",
+   "at": [
+    -0.6,
+    0,
+    -9,
+    0
+   ],
+   "why": "",
+   "seed": 1,
+   "game": ""
+  },
+  {
+   "id": "slice",
+   "skip": [1],
+   "name": "Beachfront Slices",
+   "kind": "slice",
+   "at": [
+    -0.2,
+    0,
+    -17,
+    45
+   ],
+   "why": "",
+   "seed": 1,
+   "game": ""
+  },
+  {
+   "id": "swing",
+   "name": "Beachfront Wide Swings",
+   "kind": "swing",
+   "at": [
+    15.6,
+    0,
+    -20,
+    0
+   ],
+   "why": "",
+   "seed": 1,
+   "game": ""
+  },
+  {
+   "id": "vertical",
+   "name": "Kitchen Stair Levels",
+   "kind": "vertical",
+   "at": [
+    -13.2,
+    0,
+    7,
+    270
+   ],
+   "why": "",
+   "seed": 1,
+   "game": ""
+  }
+ ],
+ "audio": [],
+ "both": []
+}

@@ -18,10 +18,30 @@ Open the setup file and choose Install. It needs no administrator rights. A newe
 
 ## Training
 
-- **Drills** has six drills for each game. Play one, or start a 5, 10 or 20 minute session.
+- **Aim Training** has six drills for each game. Play one, or start a 5, 10 or 20 minute session.
 - After a run, "Worth another try" lists three rounds. Watch the replay in slow motion, or practise that exact round. After a few repeats it changes sides, heights and timing.
-- **Editor** builds your own drills. Packs are plain data files. Files from others cannot run code.
-- **Compete** has a daily drill, challenge files for friends and head to head on one PC. Scores from files are marked as unverified.
+- **Editors** build your own aim drills, audio drills, strategies and maps. Files are plain data and cannot run code, also when they come from others.
+- **Benchmarks** has a daily drill, challenge files for friends and head to head on one PC. Scores from files are marked as unverified.
+
+## Map training
+
+Train, Map Training has 21 buildings to aim, listen and walk in. They are our own designs, not copies of maps from games.
+
+- Pick a building, then an exercise and a level. A combined round lets you hear someone first and then shoot.
+- "Train any room" makes a new exercise from the room you choose.
+- In free roam, Tab opens the map and tools. Place targets and sounds, measure distances, or save the spot as an exercise.
+- Editors, Maps builds your own map or brings in a 3D model that you made or may use.
+
+## Siege Academy
+
+- Guides for 27 Rainbow Six Siege maps and 103 bomb sites, 78 operators and 625 strategies. Choose attack or defence and a role to read only your part.
+- Every strategy says what it rests on. Most are our own plans. None is a professional team's real playbook.
+- Team Training makes a five-stack from the operators your friends play, and prints a sheet for each player.
+- The guides describe the season named at the top of the page. The game changes, so check what matters in a private match.
+
+## Finding things
+
+Ctrl+K searches the whole app: drills, maps, sites, operators and pages. The star keeps something in your favourites.
 
 ## Keys
 

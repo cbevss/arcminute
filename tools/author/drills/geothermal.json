@@ -1,0 +1,92 @@
+{
+ "env": "geothermal",
+ "game": "apex",
+ "aim": [
+  {
+   "id": "track",
+   "name": "Ash Flats Runner",
+   "kind": "track",
+   "at": [
+    -14.6,
+    0,
+    -0.1,
+    180
+   ],
+   "why": "",
+   "seed": 1,
+   "game": ""
+  },
+  {
+   "id": "air",
+   "name": "Ash Flats Launch",
+   "kind": "air",
+   "at": [
+    -12.5,
+    0,
+    -18.2,
+    45
+   ],
+   "why": "",
+   "seed": 1,
+   "game": ""
+  },
+  {
+   "id": "strafe",
+   "name": "Slope Strafes",
+   "kind": "strafe",
+   "at": [
+    -11.6,
+    0.24,
+    8.2,
+    45
+   ],
+   "why": "",
+   "seed": 1,
+   "game": ""
+  },
+  {
+   "id": "lead",
+   "name": "Leading Across the Ash",
+   "kind": "lead",
+   "at": [
+    -20.2,
+    0,
+    -18.4,
+    135
+   ],
+   "why": "",
+   "seed": 1,
+   "game": ""
+  },
+  {
+   "id": "hipads",
+   "name": "Ridge Near and Far",
+   "kind": "hipads",
+   "at": [
+    -0.5,
+    2.4,
+    18.4,
+    90
+   ],
+   "why": "",
+   "seed": 1,
+   "game": ""
+  },
+  {
+   "id": "retreat",
+   "name": "Chase from the Power Station",
+   "kind": "retreat",
+   "at": [
+    20.2,
+    0,
+    -15.2,
+    315
+   ],
+   "why": "",
+   "seed": 1,
+   "game": ""
+  }
+ ],
+ "audio": [],
+ "both": []
+}

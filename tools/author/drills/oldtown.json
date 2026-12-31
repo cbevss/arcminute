@@ -1,0 +1,120 @@
+{
+ "env": "oldtown",
+ "game": "cod",
+ "aim": [
+  {
+   "id": "window",
+   "name": "Olive Yard Windows",
+   "kind": "window",
+   "at": [
+    18.2,
+    0,
+    -28.2,
+    270
+   ],
+   "why": "",
+   "seed": 1,
+   "game": "",
+   "room": {
+    "size": 1,
+    "reverb": 1,
+    "noProps": false,
+    "thick": 1,
+    "tall": 1,
+    "soft": 1,
+    "set": {
+     "house1_street2": 1,
+     "house1_south": 1,
+     "tavern_street2": 1,
+     "tavern_square": 1,
+     "shop_south": 1,
+     "shop_street2": 1,
+     "up1_street": 1,
+     "up1_south": 1,
+     "up1_gardens": 1,
+     "up2_street": 1,
+     "up2_square": 1,
+     "up2_gardens": 1,
+     "up3_street": 1,
+     "up3_south": 1,
+     "up3_east": 1,
+     "chapel_square2": 1,
+     "chapel_square3": 1
+    }
+   }
+  },
+  {
+   "id": "stairs",
+   "name": "Chapel Steps",
+   "kind": "stairs",
+   "at": [
+    -0.4,
+    0.9,
+    8.4,
+    315
+   ],
+   "why": "",
+   "seed": 1,
+   "game": ""
+  },
+  {
+   "id": "switch",
+   "name": "Back Garden Angles",
+   "kind": "switch",
+   "at": [
+    -23,
+    0,
+    5.8,
+    135
+   ],
+   "why": "",
+   "seed": 1,
+   "game": ""
+  },
+  {
+   "id": "entry",
+   "skip": [6],
+   "name": "Shop Street Entry",
+   "kind": "entry",
+   "at": [
+    -0.4,
+    0,
+    -10.8,
+    0
+   ],
+   "why": "",
+   "seed": 1,
+   "game": ""
+  },
+  {
+   "id": "burst",
+   "name": "Garden Wall Bursts",
+   "kind": "burst",
+   "at": [
+    -22.6,
+    0,
+    -14,
+    45
+   ],
+   "why": "",
+   "seed": 1,
+   "game": ""
+  },
+  {
+   "id": "transfer",
+   "name": "Shopfront Transfer",
+   "kind": "transfer",
+   "at": [
+    1,
+    0,
+    -18,
+    0
+   ],
+   "why": "",
+   "seed": 1,
+   "game": ""
+  }
+ ],
+ "audio": [],
+ "both": []
+}

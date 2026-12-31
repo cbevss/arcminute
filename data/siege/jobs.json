@@ -1,0 +1,585 @@
+{
+ "schema": "arcminute.siege-jobs/1",
+ "note": "Our own judgement of each operator's kit in Y11S4, not a statistic.",
+ "jobs": [
+  {
+   "id": "wall",
+   "side": "attack",
+   "name": "Opens reinforced walls",
+   "short": "hard breach"
+  },
+  {
+   "id": "hatch",
+   "side": "attack",
+   "name": "Opens reinforced hatches",
+   "short": "hatch breach"
+  },
+  {
+   "id": "soft",
+   "side": "attack",
+   "name": "Opens soft walls and floors",
+   "short": "soft breach"
+  },
+  {
+   "id": "clear",
+   "side": "attack",
+   "name": "Destroys placed gadgets",
+   "short": "utility removal"
+  },
+  {
+   "id": "emp",
+   "side": "attack",
+   "name": "Switches off electronics",
+   "short": "electronics denial"
+  },
+  {
+   "id": "scout",
+   "side": "attack",
+   "name": "Finds defenders",
+   "short": "intel"
+  },
+  {
+   "id": "flank",
+   "side": "attack",
+   "name": "Watches the way behind",
+   "short": "flank watch"
+  },
+  {
+   "id": "entry",
+   "side": "attack",
+   "name": "Goes in first",
+   "short": "entry"
+  },
+  {
+   "id": "cover",
+   "side": "attack",
+   "name": "Blocks sightlines",
+   "short": "cover"
+  },
+  {
+   "id": "plant",
+   "side": "attack",
+   "name": "Helps the plant",
+   "short": "plant support"
+  },
+  {
+   "id": "hold",
+   "side": "attack",
+   "name": "Holds after the plant",
+   "short": "post-plant"
+  },
+  {
+   "id": "deny",
+   "side": "defence",
+   "name": "Stops hard breaches",
+   "short": "breach denial"
+  },
+  {
+   "id": "drone",
+   "side": "defence",
+   "name": "Stops drones",
+   "short": "drone denial"
+  },
+  {
+   "id": "catch",
+   "side": "defence",
+   "name": "Stops thrown gadgets",
+   "short": "projectile denial"
+  },
+  {
+   "id": "watch",
+   "side": "defence",
+   "name": "Finds attackers",
+   "short": "intel"
+  },
+  {
+   "id": "slow",
+   "side": "defence",
+   "name": "Slows or hurts a push",
+   "short": "area denial"
+  },
+  {
+   "id": "trap",
+   "side": "defence",
+   "name": "Punishes a careless entry",
+   "short": "traps"
+  },
+  {
+   "id": "block",
+   "side": "defence",
+   "name": "Closes doors and sightlines",
+   "short": "barriers"
+  },
+  {
+   "id": "anchor",
+   "side": "defence",
+   "name": "Stays and holds the site",
+   "short": "anchor"
+  },
+  {
+   "id": "roam",
+   "side": "defence",
+   "name": "Wastes time away from site",
+   "short": "roam"
+  },
+  {
+   "id": "stall",
+   "side": "defence",
+   "name": "Stops a late plant",
+   "short": "plant denial"
+  },
+  {
+   "id": "heal",
+   "side": "defence",
+   "name": "Keeps teammates alive",
+   "short": "healing"
+  }
+ ],
+ "operators": {
+  "ace": {
+   "wall": 3,
+   "hatch": 2,
+   "flank": 1,
+   "entry": 1,
+   "clear": 1
+  },
+  "thermite": {
+   "wall": 3,
+   "plant": 2,
+   "hatch": 1,
+   "cover": 1
+  },
+  "hibana": {
+   "wall": 2,
+   "hatch": 3,
+   "entry": 1,
+   "flank": 1
+  },
+  "maverick": {
+   "wall": 2,
+   "hatch": 2,
+   "soft": 1,
+   "flank": 1,
+   "clear": 1
+  },
+  "thatcher": {
+   "emp": 3,
+   "clear": 1,
+   "flank": 1,
+   "soft": 1
+  },
+  "twitch": {
+   "emp": 1,
+   "clear": 3,
+   "scout": 2,
+   "flank": 1
+  },
+  "brava": {
+   "clear": 2,
+   "emp": 2,
+   "scout": 1,
+   "flank": 1
+  },
+  "flores": {
+   "clear": 3,
+   "soft": 1,
+   "scout": 1
+  },
+  "kali": {
+   "clear": 3,
+   "hatch": 1,
+   "soft": 1,
+   "flank": 1
+  },
+  "ram": {
+   "clear": 2,
+   "soft": 3,
+   "cover": 1
+  },
+  "zero": {
+   "scout": 3,
+   "clear": 2,
+   "hold": 2,
+   "flank": 1,
+   "wall": 1
+  },
+  "iq": {
+   "scout": 2,
+   "clear": 2,
+   "flank": 1,
+   "hold": 1
+  },
+  "dokkaebi": {
+   "scout": 3,
+   "clear": 1,
+   "cover": 1,
+   "hold": 1
+  },
+  "jackal": {
+   "scout": 3,
+   "entry": 2,
+   "flank": 1
+  },
+  "lion": {
+   "scout": 3,
+   "plant": 2,
+   "entry": 1,
+   "flank": 1
+  },
+  "deimos": {
+   "scout": 3,
+   "entry": 2,
+   "wall": 1
+  },
+  "solid-snake": {
+   "scout": 3,
+   "entry": 2,
+   "clear": 1,
+   "hold": 1
+  },
+  "iana": {
+   "scout": 3,
+   "entry": 3,
+   "clear": 1
+  },
+  "grim": {
+   "scout": 2,
+   "hold": 2,
+   "plant": 1,
+   "flank": 1,
+   "wall": 1
+  },
+  "nomad": {
+   "flank": 3,
+   "hold": 3,
+   "entry": 1,
+   "soft": 1
+  },
+  "gridlock": {
+   "flank": 3,
+   "hold": 3,
+   "plant": 1,
+   "clear": 1,
+   "cover": 1
+  },
+  "sens": {
+   "cover": 3,
+   "plant": 3,
+   "wall": 1,
+   "flank": 1
+  },
+  "osa": {
+   "cover": 3,
+   "plant": 2,
+   "hold": 2,
+   "flank": 1
+  },
+  "rauora": {
+   "cover": 3,
+   "plant": 2,
+   "flank": 1,
+   "soft": 1
+  },
+  "glaz": {
+   "cover": 2,
+   "scout": 1,
+   "hold": 1,
+   "flank": 1
+  },
+  "montagne": {
+   "plant": 3,
+   "cover": 2,
+   "scout": 2,
+   "wall": 1
+  },
+  "blitz": {
+   "entry": 3,
+   "cover": 1,
+   "scout": 1
+  },
+  "fuze": {
+   "clear": 3,
+   "plant": 1,
+   "cover": 1,
+   "soft": 1,
+   "wall": 1
+  },
+  "ash": {
+   "entry": 3,
+   "soft": 3,
+   "clear": 1,
+   "flank": 1
+  },
+  "buck": {
+   "soft": 3,
+   "clear": 1,
+   "entry": 1,
+   "flank": 1
+  },
+  "sledge": {
+   "soft": 3,
+   "clear": 2,
+   "entry": 1
+  },
+  "zofia": {
+   "soft": 2,
+   "clear": 2,
+   "entry": 2,
+   "wall": 1,
+   "flank": 1
+  },
+  "blackbeard": {
+   "entry": 2,
+   "soft": 2,
+   "hold": 1,
+   "flank": 1
+  },
+  "capitao": {
+   "plant": 3,
+   "hold": 2,
+   "cover": 2,
+   "clear": 1,
+   "wall": 1
+  },
+  "finka": {
+   "entry": 2,
+   "plant": 1,
+   "clear": 2,
+   "cover": 1
+  },
+  "ying": {
+   "entry": 3,
+   "plant": 2,
+   "cover": 1,
+   "wall": 1
+  },
+  "amaru": {
+   "entry": 3,
+   "hatch": 1,
+   "wall": 1
+  },
+  "nokk": {
+   "entry": 2,
+   "flank": 1,
+   "clear": 1,
+   "wall": 1
+  },
+  "striker": {
+   "soft": 1,
+   "clear": 1,
+   "flank": 1,
+   "entry": 1,
+   "hatch": 1,
+   "cover": 1
+  },
+  "bandit": {
+   "deny": 3,
+   "roam": 1,
+   "slow": 1,
+   "stall": 1
+  },
+  "kaid": {
+   "deny": 3,
+   "anchor": 2,
+   "slow": 1,
+   "stall": 1
+  },
+  "mute": {
+   "deny": 2,
+   "drone": 3,
+   "anchor": 1,
+   "stall": 1
+  },
+  "mozzie": {
+   "drone": 3,
+   "watch": 1,
+   "roam": 1,
+   "stall": 1
+  },
+  "solis": {
+   "drone": 1,
+   "watch": 3,
+   "roam": 2
+  },
+  "vigil": {
+   "roam": 3,
+   "drone": 1
+  },
+  "alibi": {
+   "roam": 2,
+   "watch": 1,
+   "trap": 1,
+   "block": 1
+  },
+  "jager": {
+   "catch": 3,
+   "roam": 2
+  },
+  "wamai": {
+   "catch": 3,
+   "anchor": 1,
+   "stall": 1
+  },
+  "aruni": {
+   "catch": 2,
+   "slow": 2,
+   "watch": 1,
+   "anchor": 1
+  },
+  "azami": {
+   "block": 3,
+   "anchor": 2,
+   "slow": 1
+  },
+  "castle": {
+   "block": 3,
+   "anchor": 1
+  },
+  "mira": {
+   "watch": 3,
+   "block": 2,
+   "anchor": 3,
+   "stall": 1
+  },
+  "goyo": {
+   "stall": 3,
+   "slow": 2,
+   "block": 1,
+   "trap": 1
+  },
+  "smoke": {
+   "stall": 3,
+   "slow": 3,
+   "anchor": 2,
+   "block": 1
+  },
+  "tachanka": {
+   "stall": 3,
+   "slow": 2,
+   "anchor": 2
+  },
+  "noor": {
+   "stall": 3,
+   "slow": 3,
+   "anchor": 2,
+   "block": 1
+  },
+  "tubarao": {
+   "stall": 2,
+   "slow": 2,
+   "deny": 2
+  },
+  "echo": {
+   "watch": 3,
+   "stall": 3,
+   "anchor": 2
+  },
+  "maestro": {
+   "watch": 3,
+   "slow": 1,
+   "stall": 2,
+   "anchor": 3
+  },
+  "valkyrie": {
+   "watch": 3,
+   "stall": 2,
+   "roam": 1
+  },
+  "skopos": {
+   "watch": 3,
+   "anchor": 2,
+   "block": 1
+  },
+  "pulse": {
+   "watch": 3,
+   "roam": 2,
+   "stall": 2
+  },
+  "warden": {
+   "anchor": 2,
+   "stall": 1,
+   "watch": 1,
+   "block": 1
+  },
+  "lesion": {
+   "trap": 3,
+   "slow": 2,
+   "watch": 2,
+   "roam": 1
+  },
+  "ela": {
+   "trap": 2,
+   "slow": 2,
+   "roam": 2
+  },
+  "kapkan": {
+   "trap": 3,
+   "watch": 1,
+   "roam": 1
+  },
+  "frost": {
+   "trap": 3,
+   "block": 1,
+   "anchor": 1
+  },
+  "thorn": {
+   "trap": 2,
+   "slow": 3,
+   "watch": 1,
+   "anchor": 1
+  },
+  "fenrir": {
+   "slow": 3,
+   "trap": 2,
+   "anchor": 2,
+   "watch": 1
+  },
+  "denari": {
+   "slow": 3,
+   "trap": 2,
+   "watch": 1,
+   "roam": 1,
+   "block": 1
+  },
+  "melusi": {
+   "slow": 3,
+   "watch": 2,
+   "anchor": 1
+  },
+  "clash": {
+   "slow": 3,
+   "watch": 2,
+   "block": 2,
+   "anchor": 1
+  },
+  "caveira": {
+   "roam": 3,
+   "watch": 1
+  },
+  "oryx": {
+   "roam": 3,
+   "heal": 1
+  },
+  "rook": {
+   "heal": 2,
+   "anchor": 3,
+   "stall": 1
+  },
+  "doc": {
+   "heal": 3,
+   "anchor": 2
+  },
+  "thunderbird": {
+   "heal": 3,
+   "anchor": 1,
+   "watch": 1
+  },
+  "sentry": {
+   "anchor": 1,
+   "slow": 1,
+   "block": 1,
+   "stall": 1,
+   "trap": 1
+  }
+ }
+}

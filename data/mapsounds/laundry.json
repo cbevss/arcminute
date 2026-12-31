@@ -1,0 +1,38 @@
+{
+ "env": "laundry",
+ "game": "tarkov",
+ "audio": [
+  {
+   "id": "hear-gear",
+   "name": "Drying Hall Clatter",
+   "kind": "gear",
+   "stand": "dry"
+  },
+  {
+   "id": "hear-nearfar",
+   "name": "Coal Yard Distance",
+   "kind": "nearfar",
+   "stand": "coalyard"
+  },
+  {
+   "id": "hear-blocked",
+   "name": "Behind Laundry Walls",
+   "kind": "blocked",
+   "stand": "corridor"
+  }
+ ],
+ "both": [
+  {
+   "id": "hear-trail",
+   "name": "Pressing Room Shadow",
+   "kind": "trail",
+   "stand": "press"
+  },
+  {
+   "id": "hear-enter",
+   "name": "Wash Hall Read",
+   "kind": "enter",
+   "stand": "wash"
+  }
+ ]
+}

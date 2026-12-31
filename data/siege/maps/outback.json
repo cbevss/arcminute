@@ -1,0 +1,4671 @@
+{
+ "schema": "arcminute.siege-map/1",
+ "id": "outback",
+ "name": "Outback",
+ "about": "Outback is an Australian roadhouse with a motel, a restaurant and a garage on two floors. There is no basement, and nearly every floor on the upper level is soft, so the sites sit in pairs with one over the other. The motel side and the garage side are far apart, which makes a wrong first choice expensive for both teams.",
+ "version": "Layout from the Y6S4 rework (High Calibre). Modernised in June 2026 with new visuals and breakable objects (Y11S2)",
+ "floors": [
+  {
+   "id": "1F",
+   "name": "First floor",
+   "rooms": [
+    {
+     "name": "Green Bedroom",
+     "alt": [
+      "Native Room",
+      "Nature Room"
+     ],
+     "note": "Bomb room under Piano Room. The Piano Room hatch lands in its closet."
+    },
+    {
+     "name": "Red Bedroom",
+     "alt": [
+      "Cowboy Room",
+      "Bushranger Room"
+     ],
+     "note": "Bomb room under Laundry and Dorms, next to Back Entrance."
+    },
+    {
+     "name": "Closet",
+     "alt": [],
+     "note": "North-east part of Green Bedroom with a soft wall to the motel hallway."
+    },
+    {
+     "name": "Bathroom",
+     "alt": [],
+     "note": "Joins both bedrooms on the north side and has an outside window."
+    },
+    {
+     "name": "Motel Hallway 1F",
+     "alt": [
+      "Reptile Hallway",
+      "Lower Motel Hallway"
+     ],
+     "note": "Runs south of the bedrooms, with outside openings on the south and east."
+    },
+    {
+     "name": "Back Entrance",
+     "alt": [],
+     "note": "West entrance next to Red Bedroom."
+    },
+    {
+     "name": "Back Stairs",
+     "alt": [
+      "Yellow Stairs",
+      "Motel Stairs"
+     ],
+     "note": "Stairs at the west end that lead up to the motel floor."
+    },
+    {
+     "name": "Reception",
+     "alt": [
+      "Motel Reception"
+     ],
+     "note": "Between the motel and the garage, with two outside openings."
+    },
+    {
+     "name": "Kitchen",
+     "alt": [],
+     "note": "Bomb room with a hatch in the ceiling and two doors to Restaurant."
+    },
+    {
+     "name": "Mechanic Shop",
+     "alt": [
+      "Shop"
+     ],
+     "note": "Bomb room south of Kitchen, under Office."
+    },
+    {
+     "name": "Restaurant",
+     "alt": [
+      "Bar"
+     ],
+     "note": "East of Kitchen, under Party Room."
+    },
+    {
+     "name": "Restaurant Lobby",
+     "alt": [
+      "Lobby"
+     ],
+     "note": "East entrance to Restaurant."
+    },
+    {
+     "name": "Shark",
+     "alt": [
+      "Shark Stairs"
+     ],
+     "note": "North area with stairs up to Mezzanine."
+    },
+    {
+     "name": "Waiting Room",
+     "alt": [],
+     "note": "East of Mechanic Shop with an outside opening."
+    },
+    {
+     "name": "Bike Repair",
+     "alt": [
+      "Bike Garage"
+     ],
+     "note": "South of Mechanic Shop, with a window and a door into it."
+    },
+    {
+     "name": "Garage",
+     "alt": [],
+     "note": "South end. Its outer wall is soft."
+    },
+    {
+     "name": "Garage Stairs",
+     "alt": [],
+     "note": "Stairs from the garage side up to Garage Lounge."
+    }
+   ]
+  },
+  {
+   "id": "2F",
+   "name": "Second floor",
+   "rooms": [
+    {
+     "name": "Laundry",
+     "alt": [],
+     "note": "Bomb room. Doors to Dorms and Showers, soft floor over the bedrooms."
+    },
+    {
+     "name": "Piano Room",
+     "alt": [
+      "Piano"
+     ],
+     "note": "Bomb room with a hatch to the closet of Green Bedroom."
+    },
+    {
+     "name": "Dorms",
+     "alt": [
+      "Dormitory",
+      "Bunks"
+     ],
+     "note": "West room with an outside window and the only soft outside wall of the motel side."
+    },
+    {
+     "name": "Showers",
+     "alt": [],
+     "note": "South of Laundry with an outside window."
+    },
+    {
+     "name": "Motel Hallway 2F",
+     "alt": [
+      "Upper Motel Hallway"
+     ],
+     "note": "North hallway from Back Stairs to Piano Room."
+    },
+    {
+     "name": "Connector",
+     "alt": [],
+     "note": "Small link between Piano Room, Showers and Games Room."
+    },
+    {
+     "name": "Games Room",
+     "alt": [
+      "Games"
+     ],
+     "note": "Between Piano Room and Mechanical Bull, with an outside window."
+    },
+    {
+     "name": "Covered Terrace",
+     "alt": [
+      "Terrace",
+      "Picnic"
+     ],
+     "note": "Links Mezzanine and Piano Room and has a wide outside opening."
+    },
+    {
+     "name": "Mezzanine",
+     "alt": [
+      "Mezz"
+     ],
+     "note": "Top of the Shark stairs."
+    },
+    {
+     "name": "Mechanical Bull",
+     "alt": [
+      "Bull"
+     ],
+     "note": "Centre room over Kitchen, with the Kitchen hatch."
+    },
+    {
+     "name": "Party Hall",
+     "alt": [],
+     "note": "Between Mezzanine, Mechanical Bull and Party Room."
+    },
+    {
+     "name": "Party Room",
+     "alt": [
+      "Party"
+     ],
+     "note": "Bomb room over Restaurant."
+    },
+    {
+     "name": "Office",
+     "alt": [],
+     "note": "Bomb room over Mechanic Shop."
+    },
+    {
+     "name": "Office Supplies",
+     "alt": [
+      "Supplies"
+     ],
+     "note": "Beside both bomb rooms. Its outer wall is soft."
+    },
+    {
+     "name": "Garage Lounge",
+     "alt": [
+      "Lounge"
+     ],
+     "note": "South room over the garage with two outside windows."
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": "Green Bedroom",
+   "to": "Piano Room",
+   "kind": "above",
+   "note": "Most of the ceiling is soft, including over the bomb."
+  },
+  {
+   "from": "Closet",
+   "to": "Piano Room",
+   "kind": "hatch",
+   "note": "Piano hatch."
+  },
+  {
+   "from": "Green Bedroom",
+   "to": "Laundry",
+   "kind": "above",
+   "note": "The east side of the Laundry floor opens onto Green Bedroom."
+  },
+  {
+   "from": "Red Bedroom",
+   "to": "Laundry",
+   "kind": "above",
+   "note": "Soft over the east part of the room, but not over the bomb."
+  },
+  {
+   "from": "Red Bedroom",
+   "to": "Dorms",
+   "kind": "above",
+   "note": "Soft over the west part of the room, but not over the bomb."
+  },
+  {
+   "from": "Kitchen",
+   "to": "Mechanical Bull",
+   "kind": "above",
+   "note": "Soft over the bomb."
+  },
+  {
+   "from": "Kitchen",
+   "to": "Mechanical Bull",
+   "kind": "hatch",
+   "note": "Bull hatch."
+  },
+  {
+   "from": "Mechanic Shop",
+   "to": "Office",
+   "kind": "above",
+   "note": "Nearly the whole Office floor is soft, including over the bomb."
+  },
+  {
+   "from": "Restaurant",
+   "to": "Party Room",
+   "kind": "above",
+   "note": "Most of the Party Room floor is soft."
+  },
+  {
+   "from": "Kitchen",
+   "to": "Party Room",
+   "kind": "above",
+   "note": "The west edge of Party Room covers part of Kitchen."
+  },
+  {
+   "from": "Garage",
+   "to": "Garage Lounge",
+   "kind": "stairs",
+   "note": "Garage Stairs."
+  },
+  {
+   "from": "Back Stairs",
+   "to": "Motel Hallway 2F",
+   "kind": "stairs",
+   "note": "Back Stairs."
+  },
+  {
+   "from": "Shark",
+   "to": "Mezzanine",
+   "kind": "stairs",
+   "note": "Shark Stairs."
+  }
+ ],
+ "spawns": [
+  "Camping",
+  "Fuel Pumps",
+  "Storage Yard"
+ ],
+ "sites": [
+  {
+   "id": "outback-green-red",
+   "name": "Green Bedroom / Red Bedroom",
+   "floor": "1F",
+   "rooms": [
+    "Green Bedroom",
+    "Red Bedroom"
+   ],
+   "overview": "The bedrooms are the first floor of the motel. Green Bedroom is wide open to Piano Room above, while the Red Bedroom bomb sits under solid floor beside Back Entrance. Defenders who lose the upper motel can still hold Red Bedroom, and attackers who forget Back Entrance make that easy.",
+   "key": [
+    "Piano Room above. Its floor covers the Green Bedroom bomb, and the hatch drops into Closet.",
+    "Laundry above. Its floor opens onto the middle of both bedrooms, though not onto the Red Bedroom bomb.",
+    "Back Entrance. It has a door and a soft wall into Red Bedroom, right beside the bomb.",
+    "Motel Hallway 1F. Both bedrooms have a soft wall toward it, and it leads to Reception.",
+    "Bathroom. It has a door to each bedroom and is the only link that exists from the start.",
+    "Back Stairs. They join the upper motel and Back Entrance, so both teams use them to change floor."
+   ],
+   "attack": {
+    "mistakes": [
+     "Opening the floor above Red Bedroom's bomb and hoping. The part over that bomb is solid.",
+     "Dropping the Piano hatch into Closet before the hallway is under control.",
+     "Walking along Motel Hallway 1F while nobody watches the Reception end."
+    ],
+    "counter": [
+     {
+      "if": "If Castle has closed the hallway doors",
+      "do": "Do not break panels one by one. Go through the floor or the soft walls."
+     },
+     {
+      "if": "If two defenders hold Piano Room",
+      "do": "Enter from Dorms and Covered Terrace at the same time so they cannot face both."
+     },
+     {
+      "if": "If gas covers Closet",
+      "do": "Wait it out upstairs. The defender has only a few canisters."
+     }
+    ],
+    "plan": "Choose the bomb first. Green Bedroom is won from Piano Room, and Red Bedroom is won from Back Entrance. In both cases take the upper motel with two players so the defence cannot hold you off from above.",
+    "intel": "Drone Laundry, Piano Room and Back Entrance. If the first two are empty, the defence has turtled downstairs and you can open the floor at once.",
+    "entry": "Upstairs use the Dorms window, the Showers window or Covered Terrace. Downstairs use Back Entrance, the south opening of the hallway and Reception.",
+    "utility": "Look for panels on the hallway doors, banshees on Back Stairs and gas around Closet. Most of it can be cleared through the Laundry floor.",
+    "breach": "For Red Bedroom open the Back Entrance wall. For Green Bedroom open the Closet wall from the hallway. The other hallway wall faces Red Bedroom and is good for a crossfire.",
+    "vertical": "Open the Piano Room floor over the bomb and the Laundry floor over the shared wall. This cuts Green Bedroom off from Red Bedroom.",
+    "flank": "Shark Stairs bring defenders back to Covered Terrace and Piano Room. Back Stairs bring them up behind Dorms. Trap both.",
+    "time": "Upper motel by 1:45, floor open by 1:20, breach by 0:55. This side of the map is far from the garage, so roamers there need time to return.",
+    "plant": "Green Bedroom's bomb is near Closet and has cover from Piano Room. Red Bedroom's bomb is near the west wall and has cover from Back Entrance only.",
+    "post": "After a Green plant stay upstairs. After a Red plant go out through Back Entrance and hold the breach line from outside.",
+    "switch": "If Piano Room is lost, do not try it twice. Leave one in Dorms and bring the rest to Back Entrance.",
+    "solo": "Go to Laundry and open small holes along the shared wall. You see every player who changes bedroom and nobody needs to follow you."
+   },
+   "defend": {
+    "walls": [
+     {
+      "what": "Red Bedroom to Back Entrance",
+      "why": "It is beside the bomb and next to an outside door.",
+      "who": "Bandit, Kaid or Mute"
+     },
+     {
+      "what": "Closet to Motel Hallway 1F",
+      "why": "It opens Green Bedroom near its bomb.",
+      "who": "The Green anchor"
+     },
+     {
+      "what": "Red Bedroom to Motel Hallway 1F",
+      "why": "A named guide closes it so the hallway cannot be used for a crossfire.",
+      "who": "The Red anchor"
+     },
+     {
+      "what": "The Dorms outer wall upstairs",
+      "why": "It slows the easiest way into the floor above.",
+      "who": "A player who starts upstairs"
+     }
+    ],
+    "mistakes": [
+     "Holding the Green Bedroom bomb after the first shot through the ceiling.",
+     "Sending roamers to the garage. They come back when the round is over.",
+     "Leaving Back Entrance without a gun or gadget because the noise is upstairs."
+    ],
+    "adapt": [
+     {
+      "if": "If they take Piano Room",
+      "do": "Fall into Red Bedroom and keep only one gun on Closet."
+     },
+     {
+      "if": "If they come from Back Entrance first",
+      "do": "Drop the upstairs pair by Back Stairs behind them."
+     },
+     {
+      "if": "If they open the hallway side",
+      "do": "Hold it from Bathroom. The angle through the door is short and safe."
+     },
+     {
+      "if": "If Buck or Ram is in Laundry",
+      "do": "Move away from the shared wall and use Bathroom for a while."
+     }
+    ],
+    "plan": "Keep the upper motel for about a minute, then fall into Red Bedroom and the hallway. Close the hallway walls early. Use Bathroom and a hole in the shared wall to move between the bombs.",
+    "openings": "Open the wall between the bedrooms at once. Bathroom is a slow way around and has an outside window.",
+    "hatches": "Reinforce the Piano hatch. Without it, attackers land in Closet right by the bomb.",
+    "vertical": "Green Bedroom's ceiling is soft and Red Bedroom's is soft only away from the bomb. That makes Red Bedroom the better place for the last fight.",
+    "intel": "Cameras in Dorms, Covered Terrace and Back Entrance show the first move. One in Reception covers the way from the garage side.",
+    "deny": "Put the first device on the Back Entrance wall. The second fits the Closet wall.",
+    "area": "Slow Back Stairs and Covered Terrace. Downstairs, gas and fire are best near Closet.",
+    "roam": "Laundry, Piano Room and Games Room form the usual loop. Leave by Back Stairs or through a hole you made yourself.",
+    "anchor": "The Red anchor uses the south-east side of Red Bedroom, away from Back Entrance. The Green anchor stays near the shared hole and never under Piano Room for long.",
+    "late": "Hold Red Bedroom and Bathroom with everyone. From there you can hit a Green plant through the shared wall.",
+    "retake": "For Green, go through the shared hole and Closet together. For Red, use Bathroom and the hallway wall.",
+    "solo": "Play Bathroom with the outside window behind a barricade. You help both bedrooms and hear every plant."
+   },
+   "ops": {
+    "attack": [
+     {
+      "op": "buck",
+      "why": "Opens Piano Room and Laundry floors and can follow by the hatch."
+     },
+     {
+      "op": "ram",
+      "why": "One run through Piano Room empties Green Bedroom."
+     },
+     {
+      "op": "thermite",
+      "why": "Opens the Back Entrance wall beside the Red bomb."
+     },
+     {
+      "op": "nomad",
+      "why": "Covers Back Stairs and Covered Terrace for the upstairs group."
+     },
+     {
+      "op": "capitao",
+      "why": "Fire through the floor reaches the Green bomb corner."
+     },
+     {
+      "op": "jackal",
+      "why": "Tracks roamers through the long motel rooms."
+     }
+    ],
+    "defend": [
+     {
+      "op": "castle",
+      "why": "A named guide uses his panels on the bedroom doors."
+     },
+     {
+      "op": "pulse",
+      "why": "Reads the feet above Green Bedroom and throws nitro."
+     },
+     {
+      "op": "bandit",
+      "why": "The Back Entrance wall is short and easy to trick."
+     },
+     {
+      "op": "smoke",
+      "why": "Holds Closet and the Green bomb."
+     },
+     {
+      "op": "melusi",
+      "why": "Banshees on the stairs and in the hallway give early warning."
+     },
+     {
+      "op": "frost",
+      "why": "Mats under the Bathroom and Dorms windows fit the motel."
+     }
+    ]
+   },
+   "audio": [
+    {
+     "hear": "Wood breaking over Closet",
+     "means": "Someone is in Piano Room at the hatch or the floor",
+     "do": "Leave the Green bomb and hold from the shared hole."
+    },
+    {
+     "hear": "Steps on Back Stairs at the west end",
+     "means": "A player changes floor next to Red Bedroom",
+     "do": "Ask your roamer, then watch the Back Entrance door."
+    },
+    {
+     "hear": "Glass breaking on the north side",
+     "means": "The Bathroom window is open",
+     "do": "Close the angle from Red Bedroom before you cross."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Which bomb can be shot straight from above?",
+     "options": [
+      "Green Bedroom",
+      "Red Bedroom",
+      "Both",
+      "Neither"
+     ],
+     "right": 0,
+     "why": "Green Bedroom is soft over its bomb. The floor over the Red Bedroom bomb is solid."
+    },
+    {
+     "q": "Where does the Piano hatch land?",
+     "options": [
+      "Bathroom",
+      "Back Entrance",
+      "Closet",
+      "Reception"
+     ],
+     "right": 2,
+     "why": "It drops into Closet, part of Green Bedroom."
+    },
+    {
+     "q": "Which room links the bedrooms before anyone breaks a wall?",
+     "options": [
+      "Closet",
+      "Back Entrance",
+      "Laundry",
+      "Bathroom"
+     ],
+     "right": 3,
+     "why": "Bathroom has a door to each bedroom."
+    },
+    {
+     "q": "You attack Red Bedroom. Which wall is closest to the bomb?",
+     "options": [
+      "The Closet wall",
+      "The Back Entrance wall",
+      "The Reception wall",
+      "The shared bedroom wall"
+     ],
+     "right": 1,
+     "why": "The Red bomb sits near the wall it shares with Back Entrance."
+    }
+   ],
+   "sense": [
+    {
+     "side": "attack",
+     "state": "1:10 left, 4v4. You own Piano Room and Laundry. The Green Bedroom floor is open and nobody is under it. A drone hears two in Red Bedroom.",
+     "ask": "How do you finish?",
+     "options": [
+      {
+       "do": "Drop two and plant in Green with two above",
+       "good": "You keep your strong position",
+       "bad": "The shared hole looks at the planter",
+       "mark": 3
+      },
+      {
+       "do": "Send two down Back Stairs to open Red Bedroom",
+       "good": "You hit them where they wait",
+       "bad": "You leave the floor you won",
+       "mark": 2
+      },
+      {
+       "do": "Open the Laundry floor near the shared wall first",
+       "good": "It pushes them from the hole",
+       "bad": "It costs fifteen seconds",
+       "mark": 2
+      },
+      {
+       "do": "Stay above and wait for them to move",
+       "good": "You risk nothing",
+       "bad": "They want the clock to run",
+       "mark": 1
+      }
+     ],
+     "more": "They left Green Bedroom because you own the floor above it. They can still shoot through the shared wall.",
+     "flip": "If one attacker was already at Back Entrance, hitting Red Bedroom would be faster."
+    },
+    {
+     "side": "defend",
+     "state": "1:30 left, 5v5. You hold Laundry with a teammate. Attackers open Dorms and also enter Covered Terrace.",
+     "ask": "What do the two of you do?",
+     "options": [
+      {
+       "do": "Drop to Red Bedroom through your own hole or Back Stairs",
+       "good": "Five players are on site",
+       "bad": "The floor is theirs with time to use it",
+       "mark": 2
+      },
+      {
+       "do": "Fight the Dorms group together for ten seconds",
+       "good": "You may win a two for one",
+       "bad": "Piano Room is free meanwhile",
+       "mark": 3
+      },
+      {
+       "do": "Split and hold one room each",
+       "good": "Both groups are slowed",
+       "bad": "Nobody can trade you",
+       "mark": 1
+      },
+      {
+       "do": "Go to Games Room and return behind them",
+       "good": "They have to clear another room",
+       "bad": "You may be cut off from the site",
+       "mark": 2
+      }
+     ],
+     "more": "Two attackers' groups cannot trade with each other, but you are the ones between them.",
+     "flip": "With your own hole in the Laundry floor, staying longer costs little."
+    }
+   ],
+   "strategies": [
+    {
+     "id": "outback-green-red-a-piano-lesson",
+     "name": "Piano Lesson",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "beginner",
+     "level": 1,
+     "evidence": "original",
+     "refs": [
+      "rr-outback",
+      "fandom-outback"
+     ],
+     "turns": [
+      {
+       "if": "If Piano Room is empty",
+       "do": "Still drone Games Room. The return comes from there."
+      },
+      {
+       "if": "If Green Bedroom is full of gas",
+       "do": "Wait. You are safe above and have the time."
+      }
+     ],
+     "say": [
+      "Piano is clear, floor is opening.",
+      "Dropping with smoke, watch the hole to Red."
+     ],
+     "mistakes": [
+      "Dropping one by one through the same hole.",
+      "Leaving Dorms without anything on Back Stairs."
+     ],
+     "bans": [
+      {
+       "op": "sledge",
+       "swap": "buck",
+       "change": "He opens the floor from a distance and can shoot through it at once."
+      },
+      {
+       "op": "nomad",
+       "swap": "gridlock",
+       "change": "Trax on Back Stairs and at the terrace door slow a return."
+      }
+     ],
+     "team": [
+      {
+       "op": "sledge",
+       "role": "vertical",
+       "also": "Piano Room floor",
+       "gear": "Stun Grenade",
+       "job": "Open the floor over the Green bomb.",
+       "prep": "Look for wire or gadgets in Piano Room.",
+       "early": "Enter Dorms second.",
+       "mid": "Hammer three holes along the bomb side.",
+       "late": "Hold the shared hole from above.",
+       "say": "Three holes over Green.",
+       "alt": "ram",
+       "swap": "He opens the same floor in one run, so clear people out first."
+      },
+      {
+       "op": "finka",
+       "role": "support",
+       "also": "Boost and smoke",
+       "gear": "Smoke Grenade",
+       "job": "Keep the group strong in the first fight.",
+       "prep": "Drone Dorms.",
+       "early": "Boost when the Dorms window breaks.",
+       "mid": "Boost for Piano Room.",
+       "late": "Smoke the drop.",
+       "say": "Boost now, taking Laundry.",
+       "alt": "lion",
+       "swap": "Use the scan before Laundry in place of the boost."
+      },
+      {
+       "op": "ash",
+       "role": "entry",
+       "also": "First through Laundry",
+       "gear": "Breach Charge",
+       "job": "Clear Laundry and Piano Room.",
+       "prep": "Leave a drone in Laundry.",
+       "early": "Enter the Dorms window first.",
+       "mid": "Shoot open the wall to Piano Room.",
+       "late": "Drop second and watch Bathroom.",
+       "say": "Laundry clear, opening Piano.",
+       "alt": "blackbeard",
+       "swap": "He breaks the same wall with his shield and holds the hole."
+      },
+      {
+       "op": "nomad",
+       "role": "flank",
+       "also": "Back Stairs and terrace",
+       "gear": "Stun Grenade",
+       "job": "Stop players from returning.",
+       "prep": "Drone Shark Stairs.",
+       "early": "Airjab at Covered Terrace.",
+       "mid": "Airjab at Back Stairs.",
+       "late": "Stay in Piano Room.",
+       "say": "Terrace and stairs are covered.",
+       "alt": "jackal",
+       "swap": "Prints in the hallway tell you which way the roamer left."
+      },
+      {
+       "op": "iana",
+       "role": "intel",
+       "also": "Copy ahead of the drop",
+       "gear": "Smoke Grenade",
+       "job": "Check rooms before people do.",
+       "prep": "Drone Covered Terrace.",
+       "early": "Send a copy into Piano Room.",
+       "mid": "Drop a copy into Green Bedroom.",
+       "late": "Drop for real and plant.",
+       "say": "Copy sees one behind the shared wall.",
+       "alt": "zero",
+       "swap": "A camera in the floor watches Green for the whole push."
+      }
+     ],
+     "basis": "Written from the floor plan, which shows Piano Room soft over the Green bomb. The wiki confirms the hatch into the closet. The team is ours.",
+     "summary": "Take the upper motel as a group, open the floor of Piano Room and plant in Green Bedroom under your own guns.",
+     "needs": "One player to stay at Covered Terrace so nobody returns from the restaurant side.",
+     "prep": "Drones in Dorms, Laundry and Piano Room. One waits in Green Bedroom.",
+     "early": "Three enter Dorms and two enter Covered Terrace. Meet at Laundry.",
+     "mid": "Clear Piano Room and open its floor over the bomb. Keep one gun on Back Stairs.",
+     "late": "Two drop with smoke and plant. The rest hold the shared wall from above.",
+     "beat": "Two defenders fight for Laundry with a hole to escape through.",
+     "planb": "Go down Back Stairs and use Back Entrance for Red Bedroom.",
+     "why": "Half of the site has no cover from above, so the plan needs only one good fight.",
+     "weak": "The plant can be shot from Red Bedroom through the shared hole.",
+     "good": "Teams that defend from inside the bedrooms."
+    },
+    {
+     "id": "outback-green-red-a-back-door-red",
+     "name": "Back Door to Red",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "ranked",
+     "level": 2,
+     "evidence": "original",
+     "refs": [
+      "rr-outback"
+     ],
+     "turns": [
+      {
+       "if": "If the wall is tricked",
+       "do": "Use the Red Bedroom door from Back Entrance with flashes and leave the wall."
+      },
+      {
+       "if": "If defenders drop from above",
+       "do": "The Dorms pair follows them down the stairs."
+      }
+     ],
+     "say": [
+      "Back Entrance clear, stairs covered.",
+      "Wall open, bomb is left of the hole."
+     ],
+     "mistakes": [
+      "The Dorms pair stopping their noise too early.",
+      "All three standing at the foot of Back Stairs."
+     ],
+     "bans": [
+      {
+       "op": "ace",
+       "swap": "thermite",
+       "change": "He opens it in one blast and needs a teammate looking at the stairs."
+      },
+      {
+       "op": "ying",
+       "swap": "blitz",
+       "change": "He blinds one player at a time but can walk in front of the planter."
+      }
+     ],
+     "team": [
+      {
+       "op": "ace",
+       "role": "breach",
+       "also": "Back Entrance wall",
+       "gear": "Claymore",
+       "job": "Open Red Bedroom beside the bomb.",
+       "prep": "Drone the wall.",
+       "early": "Wait outside.",
+       "mid": "Throw from the door side.",
+       "late": "Claymore at Back Stairs.",
+       "say": "Red wall in three.",
+       "alt": "hibana",
+       "swap": "Shoot from outside through the entrance and step in when it opens."
+      },
+      {
+       "op": "thatcher",
+       "role": "support",
+       "also": "Removes denial",
+       "gear": "Breach Charge",
+       "job": "Clear the wall for Ace.",
+       "prep": "Find a battery or claw.",
+       "early": "Enter Back Entrance first.",
+       "mid": "Pulse as Ace throws.",
+       "late": "Hold the Red Bedroom door.",
+       "say": "Wall is quiet, go.",
+       "alt": "twitch",
+       "swap": "A shock drone from the outside door clears the battery without a fight."
+      },
+      {
+       "op": "ying",
+       "role": "entry",
+       "also": "Flash and plant",
+       "gear": "Smoke Grenade",
+       "job": "Enter with candelas and plant.",
+       "prep": "Note where the anchor sits.",
+       "early": "Stay with Ace.",
+       "mid": "Roll candelas through the hole.",
+       "late": "Smoke Bathroom's door and plant.",
+       "say": "Candelas in, going now.",
+       "alt": "zofia",
+       "swap": "Two concussions first, then she enters while someone else plants."
+      },
+      {
+       "op": "deimos",
+       "role": "flex",
+       "also": "Noise in Dorms",
+       "gear": "Frag Grenade",
+       "job": "Hunt whoever defends upstairs.",
+       "prep": "Drone Laundry.",
+       "early": "Enter Dorms loudly.",
+       "mid": "Mark the roamer and push him.",
+       "late": "Hold Laundry.",
+       "say": "He is marked in Laundry.",
+       "alt": "dokkaebi",
+       "swap": "Payloads make the same defenders move and make noise."
+      },
+      {
+       "op": "grim",
+       "role": "intel",
+       "also": "Bees under Dorms and Laundry",
+       "gear": "Hard Breach Charge",
+       "job": "Show the anchors and support Deimos.",
+       "prep": "Drone Showers.",
+       "early": "Enter Showers window.",
+       "mid": "Shoot a hive through the Laundry floor.",
+       "late": "Hive on the shared wall.",
+       "say": "Two marked by the shared wall.",
+       "alt": "iq",
+       "swap": "She finds gadgets through the floor but does not show players."
+      }
+     ],
+     "basis": "Written from the floor plan. The Red bomb is safe from above but sits against the Back Entrance wall. The team and timing are ours.",
+     "summary": "Pretend to want the top floor, then breach Red Bedroom from Back Entrance and plant close to the outside.",
+     "needs": "Noise in Dorms that keeps two defenders upstairs.",
+     "prep": "Drones in Back Entrance, Red Bedroom and Laundry.",
+     "early": "Two go loudly into Dorms. Three wait outside Back Entrance.",
+     "mid": "Clear Back Entrance, cover Back Stairs and remove denial. Open the wall beside the bomb.",
+     "late": "Flash, enter, plant and leave by the same door.",
+     "beat": "The defence keeps its best denial here and never goes upstairs.",
+     "planb": "The Dorms pair opens the Laundry floor over the shared wall and the three breach the hallway side.",
+     "why": "The bomb is only a few steps from the outside, so the plant and the exit are short.",
+     "weak": "Back Stairs end beside the breacher.",
+     "good": "Teams that send two or three to Piano Room."
+    },
+    {
+     "id": "outback-green-red-a-closet-monster",
+     "name": "Closet Monster",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "coordinated",
+     "level": 3,
+     "evidence": "original",
+     "refs": [
+      "fandom-outback",
+      "rr-outback"
+     ],
+     "turns": [
+      {
+       "if": "If Closet is trapped",
+       "do": "Burn it first and give the fire time to end."
+      },
+      {
+       "if": "If Reception is contested",
+       "do": "Maverick leaves and the entry happens from above."
+      }
+     ],
+     "say": [
+      "Closet line is cut, waiting for fire.",
+      "Shield on the shared hole, plant now."
+     ],
+     "mistakes": [
+      "Capitão firing after the first teammate has dropped.",
+      "Hibana using her last pellets on a wall and not on the hatch."
+     ],
+     "bans": [
+      {
+       "op": "maverick",
+       "swap": "kali",
+       "change": "She lances and shoots through but cannot open the wall, so use only the hatch."
+      },
+      {
+       "op": "osa",
+       "swap": "montagne",
+       "change": "He walks to the shared hole and stays there while others plant."
+      }
+     ],
+     "team": [
+      {
+       "op": "hibana",
+       "role": "breach",
+       "also": "Piano hatch",
+       "gear": "Stun Grenade",
+       "job": "Open the hatch into Closet.",
+       "prep": "Drone Closet.",
+       "early": "Enter Covered Terrace.",
+       "mid": "Pellets on the hatch on the call.",
+       "late": "Hold Laundry's door.",
+       "say": "Hatch goes on two.",
+       "alt": "amaru",
+       "swap": "Her charge opens the hatch and she can also use it to climb back."
+      },
+      {
+       "op": "capitao",
+       "role": "clear",
+       "also": "Fire and smoke through the floor",
+       "gear": "Claymore",
+       "job": "Empty the bomb corner.",
+       "prep": "Learn the corner by drone.",
+       "early": "Follow Hibana.",
+       "mid": "Fire through a small hole.",
+       "late": "Smoke the shared wall.",
+       "say": "Fire on the bomb, wait five.",
+       "alt": "fuze",
+       "swap": "A cluster through the floor clears the corner and any shield."
+      },
+      {
+       "op": "maverick",
+       "role": "breach",
+       "also": "Closet wall",
+       "gear": "Claymore",
+       "job": "Cut the wall from the hallway.",
+       "prep": "Drone Reception.",
+       "early": "Enter Reception quietly.",
+       "mid": "Cut a low hole, then a wide one.",
+       "late": "Watch Reception behind you.",
+       "say": "Low cut, nobody at the bomb.",
+       "alt": "thermite",
+       "swap": "One loud blast works if it comes at the same time as the hatch."
+      },
+      {
+       "op": "osa",
+       "role": "second",
+       "also": "Closes the shared hole",
+       "gear": "Impact EMP Grenade",
+       "job": "Protect the planter from Red Bedroom.",
+       "prep": "Find where the hole is.",
+       "early": "Clear Piano Room with Hibana.",
+       "mid": "Drop after the fire.",
+       "late": "Place the shield on the hole.",
+       "say": "Hole is covered, plant.",
+       "alt": "rauora",
+       "swap": "A panel in the Bathroom door helps too, but the hole needs a gun."
+      },
+      {
+       "op": "solid-snake",
+       "role": "flex",
+       "also": "Hallway partner and planter",
+       "gear": "Smoke Grenade",
+       "job": "Keep Maverick alive, then plant.",
+       "prep": "Listen toward Restaurant.",
+       "early": "Radar in Reception.",
+       "mid": "Clear Motel Hallway 1F.",
+       "late": "Enter Closet and plant.",
+       "say": "One moving in Restaurant.",
+       "alt": "nokk",
+       "swap": "She covers the hallway without being seen on cameras."
+      }
+     ],
+     "basis": "The hatch into Closet is confirmed by two sources, and Closet has a soft wall to the hallway. We built a joint entry around that.",
+     "summary": "Open Closet from the hallway and from the hatch at the same moment and cut Green Bedroom from Red.",
+     "needs": "A quiet hallway group and a Piano Room group that is ready first.",
+     "prep": "Drones in Piano Room, Reception and Closet.",
+     "early": "Three clear Covered Terrace and Piano Room. Two enter Reception and hold the hallway.",
+     "mid": "Capitão burns the bomb corner through the floor. Hibana opens the hatch.",
+     "late": "Maverick has already cut the Closet wall. Osa closes the shared hole and the planter kneels.",
+     "beat": "The defenders wait in Reception and Restaurant and hit the hallway pair from behind.",
+     "planb": "Bring the hallway pair up through Shark Stairs and plant with a drop only.",
+     "why": "Closet touches the bomb, the hallway and Piano Room. If you own it, the anchor has to come to you.",
+     "weak": "Many parts must work at once, and Red Bedroom is never attacked.",
+     "good": "Teams that hide one anchor beside the Green bomb."
+    },
+    {
+     "id": "outback-green-red-d-castle-in-the-motel",
+     "name": "Castle in the Motel",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "ranked",
+     "level": 2,
+     "evidence": "ranked",
+     "refs": [
+      "ss-turtle",
+      "rr-outback"
+     ],
+     "turns": [
+      {
+       "if": "If the hallway group is large",
+       "do": "Leave them outside. They have nothing to do there."
+      },
+      {
+       "if": "If Pulse dies early",
+       "do": "Stop standing in Green Bedroom at all."
+      }
+     ],
+     "say": [
+      "Two above Closet, nitro ready.",
+      "Back Entrance wall, I am tricking it."
+     ],
+     "mistakes": [
+      "Castle closing Bathroom.",
+      "Smoke using gas on the hallway instead of saving it for Closet."
+     ],
+     "bans": [
+      {
+       "op": "castle",
+       "swap": "goyo",
+       "change": "Fire at the hallway doors delays them, but the doors stay open for both sides."
+      },
+      {
+       "op": "bandit",
+       "swap": "kaid",
+       "change": "He protects the Back Entrance wall from a distance and stays alive longer."
+      }
+     ],
+     "team": [
+      {
+       "op": "castle",
+       "role": "support",
+       "also": "Panels on the hallway",
+       "gear": "Bulletproof Camera",
+       "job": "Close the south side.",
+       "prep": "Panel the hallway doors of Green Bedroom and Back Entrance.",
+       "early": "Hold Red Bedroom.",
+       "mid": "Keep a panel for a broken door.",
+       "late": "Hold Bathroom.",
+       "say": "South side is closed.",
+       "alt": "azami",
+       "swap": "Her barriers close the same doors but break to one explosive."
+      },
+      {
+       "op": "pulse",
+       "role": "intel",
+       "also": "Reads Piano Room",
+       "gear": "Nitro Cell",
+       "job": "Punish players on the floor above.",
+       "prep": "Pick a scanning spot in Green Bedroom away from the hatch.",
+       "early": "Hold Piano Room for a short time.",
+       "mid": "Scan up from Green Bedroom.",
+       "late": "Nitro on the ceiling or in Closet.",
+       "say": "One on the hatch now.",
+       "alt": "valkyrie",
+       "swap": "A camera in Piano Room and nitro do the job if she looks at the feed."
+      },
+      {
+       "op": "bandit",
+       "role": "deny",
+       "also": "Back Entrance wall",
+       "gear": "Barbed Wire",
+       "job": "Keep Red Bedroom closed.",
+       "prep": "Batteries on the wall, one in hand.",
+       "early": "Wait in Red Bedroom.",
+       "mid": "Trick the first attempt.",
+       "late": "Hold the shared hole.",
+       "say": "They need another charge.",
+       "alt": "mute",
+       "swap": "Jam the wall and use another on Back Stairs to stop drones."
+      },
+      {
+       "op": "smoke",
+       "role": "anchor",
+       "also": "Closet and the Green bomb",
+       "gear": "Deployable Shield",
+       "job": "Stop the drop and the plant.",
+       "prep": "Shield near Closet.",
+       "early": "Hold the shared hole.",
+       "mid": "Gas under the hatch.",
+       "late": "Gas the plant.",
+       "say": "Closet is gassed.",
+       "alt": "tachanka",
+       "swap": "Fire in Closet works the same, but watch the smoke of a planter."
+      },
+      {
+       "op": "melusi",
+       "role": "shallow",
+       "also": "Banshees above",
+       "gear": "Impact Grenade",
+       "job": "Slow the upper motel.",
+       "prep": "Banshees in Laundry, on Back Stairs and at Covered Terrace.",
+       "early": "Hold Laundry with Pulse.",
+       "mid": "Drop home by the stairs.",
+       "late": "Hold Bathroom.",
+       "say": "Terrace banshee, two coming.",
+       "alt": "ela",
+       "swap": "Her mines stop one player hard, so stay close enough to use it."
+      }
+     ],
+     "basis": "A named creator holds the bedrooms with Castle, Pulse, Bandit, Smoke and Melusi. It reinforces the Closet and Red Bedroom hallway walls and plays above. We use the same team with our own jobs and timings.",
+     "summary": "Close the hallway side with walls and panels. That leaves the ceiling and Back Entrance, and both are watched.",
+     "needs": "Panels placed so the team can still use Bathroom, and Pulse alive for the ceiling.",
+     "prep": "Reinforce the Closet wall, the Red Bedroom hallway wall and the hatch. Panels go on the hallway doors.",
+     "early": "Melusi and Pulse play Piano Room and Laundry. Bandit and Smoke stay below.",
+     "mid": "Upstairs players come down after one fight. Bandit tricks Back Entrance.",
+     "late": "Everyone around Red Bedroom and Bathroom. Gas for Closet.",
+     "beat": "Attackers open the Laundry floor by the shared wall and stop all movement.",
+     "planb": "Leave Green Bedroom and protect Red Bedroom with four.",
+     "why": "The attack loses its middle route and has to pick one of two ends.",
+     "weak": "Panels also stop your own team when a retake is needed.",
+     "good": "Teams that walk into the hallway from Reception."
+    },
+    {
+     "id": "outback-green-red-d-red-is-home",
+     "name": "Red Is Home",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "beginner",
+     "level": 1,
+     "evidence": "original",
+     "refs": [
+      "rr-outback"
+     ],
+     "turns": [
+      {
+       "if": "If both sides are attacked",
+       "do": "Keep three on Back Entrance and two on the shared holes."
+      },
+      {
+       "if": "If Bathroom's window breaks",
+       "do": "One player holds it from the Red Bedroom door."
+      }
+     ],
+     "say": [
+      "Piano is open, leave Green.",
+      "Planting in Green, shoot the holes."
+     ],
+     "mistakes": [
+      "Standing in line behind a hole that attackers can see from above.",
+      "The listener staying in Laundry after Dorms and Piano are both lost."
+     ],
+     "bans": [
+      {
+       "op": "kaid",
+       "swap": "mute",
+       "change": "Two jammers for Back Entrance and Closet. Drones have a harder time too."
+      },
+      {
+       "op": "maestro",
+       "swap": "echo",
+       "change": "A drone over the Green bomb stops the plant but must be flown."
+      }
+     ],
+     "team": [
+      {
+       "op": "kaid",
+       "role": "deny",
+       "also": "Back Entrance and Closet",
+       "gear": "Barbed Wire",
+       "job": "Keep two walls shut.",
+       "prep": "A claw at Back Entrance and one at Closet.",
+       "early": "Hold Red Bedroom's south-east side.",
+       "mid": "Wire the Back Entrance door.",
+       "late": "Watch that door.",
+       "say": "Both walls have claws.",
+       "alt": "bandit",
+       "swap": "Put him on Back Entrance and leave Closet to gadgets."
+      },
+      {
+       "op": "maestro",
+       "role": "intel",
+       "also": "Camera on the Green bomb",
+       "gear": "Impact Grenade",
+       "job": "See Green Bedroom after you leave it.",
+       "prep": "Evil Eyes in Green Bedroom and Back Entrance.",
+       "early": "Open the shared holes.",
+       "mid": "Shoot gadgets through the camera.",
+       "late": "Burn the planter.",
+       "say": "Planting by Closet.",
+       "alt": "mira",
+       "swap": "A mirror in the shared wall gives the view and a safe shot."
+      },
+      {
+       "op": "rook",
+       "role": "anchor",
+       "also": "Armor and Red anchor",
+       "gear": "Proximity Alarm",
+       "job": "Hold Red Bedroom.",
+       "prep": "Armor in the middle of Red Bedroom.",
+       "early": "Alarm at Back Stairs.",
+       "mid": "Hold the hallway wall side.",
+       "late": "Hold the bomb.",
+       "say": "Armor in Red.",
+       "alt": "doc",
+       "swap": "He gives health later and only to one person at a time."
+      },
+      {
+       "op": "frost",
+       "role": "area",
+       "also": "Mats at windows",
+       "gear": "Deployable Shield",
+       "job": "Slow quick entries.",
+       "prep": "Mats under the Bathroom window, in Closet below the hatch and at Back Entrance.",
+       "early": "Shield in Bathroom.",
+       "mid": "Shoot trapped players.",
+       "late": "Hold Bathroom.",
+       "say": "Mat in Closet hit.",
+       "alt": "kapkan",
+       "swap": "Traps on the Bathroom window and the Back Entrance door are easy to hear."
+      },
+      {
+       "op": "vigil",
+       "role": "roam",
+       "also": "Listener in Laundry",
+       "gear": "Impact Grenade",
+       "job": "Tell the team when the floor is lost.",
+       "prep": "Make a hole in the Laundry floor to drop through.",
+       "early": "Listen in Laundry.",
+       "mid": "One fight, then drop.",
+       "late": "Hold the shared holes.",
+       "say": "Dorms and terrace, dropping.",
+       "alt": "alibi",
+       "swap": "Fakes in Laundry slow them but she must leave earlier."
+      }
+     ],
+     "basis": "Written from the floor plan. The Red bomb has solid floor above it, so new teams can treat Red Bedroom as the safe room. The team is ours.",
+     "summary": "Set up both rooms but plan to finish in Red Bedroom. Gadgets guard Green Bedroom.",
+     "needs": "The Back Entrance wall closed and an open hole between the bedrooms.",
+     "prep": "Reinforce the Back Entrance wall, the Closet wall, the Red Bedroom hallway wall and the hatch. Make two holes in the shared wall.",
+     "early": "One in Laundry to listen. The other four are downstairs.",
+     "mid": "When Piano Room breaks open, everyone leaves Green Bedroom.",
+     "late": "Shoot a Green plant from the shared holes. Hold the Back Entrance door.",
+     "beat": "Attackers breach Back Entrance with everyone already packed in Red Bedroom.",
+     "planb": "Go through Bathroom to Green Bedroom and hold it from Closet if nobody is above.",
+     "why": "It gives simple rules. Listen above, leave Green, hold Red.",
+     "weak": "The enemy can plant in Green Bedroom with help from above if your shots miss.",
+     "good": "Vertical attacks through Piano Room."
+    },
+    {
+     "id": "outback-green-red-d-upstairs-neighbours",
+     "name": "Upstairs Neighbours",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "coordinated",
+     "level": 3,
+     "evidence": "original",
+     "refs": [
+      "rr-outback",
+      "st-frost-stairs"
+     ],
+     "turns": [
+      {
+       "if": "If Covered Terrace opens first",
+       "do": "Turn all three to Piano Room. Dorms is closed for a while."
+      },
+      {
+       "if": "If they shoot your floor holes",
+       "do": "Use Back Stairs early."
+      }
+     ],
+     "say": [
+      "Drop in three, Laundry hole.",
+      "Azami, close Piano door."
+     ],
+     "mistakes": [
+      "Making holes over the Green bomb for your own exit.",
+      "Staying upstairs with one player to be brave."
+     ],
+     "bans": [
+      {
+       "op": "azami",
+       "swap": "castle",
+       "change": "Panels on the Dorms doors last longer but cannot be placed in a fight."
+      },
+      {
+       "op": "oryx",
+       "swap": "caveira",
+       "change": "She takes the solo fights in Games Room, but leaves by stairs only."
+      }
+     ],
+     "team": [
+      {
+       "op": "azami",
+       "role": "flex",
+       "also": "Closes Dorms and lines",
+       "gear": "Impact Grenade",
+       "job": "Give the upper hold strong cover.",
+       "prep": "Open Laundry to Piano Room.",
+       "early": "Barrier at the Dorms door.",
+       "mid": "Barrier at Covered Terrace.",
+       "late": "Block the shared hole if needed.",
+       "say": "Dorms is blocked.",
+       "alt": "sentry",
+       "swap": "He can bring a shield and impacts, which gives part of the same cover."
+      },
+      {
+       "op": "oryx",
+       "role": "roam",
+       "also": "Games Room and Showers",
+       "gear": "Proximity Alarm",
+       "job": "Hit the side of any entry.",
+       "prep": "Alarm in Showers.",
+       "early": "Play Games Room.",
+       "mid": "Dash into Piano Room.",
+       "late": "Drop and hold the hallway wall.",
+       "say": "Dashing into Piano.",
+       "alt": "warden",
+       "swap": "He wins the smoke fights at the terrace but cannot break walls to escape."
+      },
+      {
+       "op": "thunderbird",
+       "role": "support",
+       "also": "Healing upstairs",
+       "gear": "Bulletproof Camera",
+       "job": "Keep the three above fighting.",
+       "prep": "Station in Laundry and one in Red Bedroom.",
+       "early": "Hold Laundry.",
+       "mid": "Drop first to cover.",
+       "late": "Hold Red Bedroom.",
+       "say": "Station by the Laundry hole.",
+       "alt": "doc",
+       "swap": "His monitor reaches a teammate in the same room, so stay close."
+      },
+      {
+       "op": "wamai",
+       "role": "projectile",
+       "also": "Discs in Laundry",
+       "gear": "Nitro Cell",
+       "job": "Stop grenades and flashes.",
+       "prep": "Discs in Laundry and Red Bedroom.",
+       "early": "Anchor below at Back Entrance.",
+       "mid": "Throw a disc up at the hole.",
+       "late": "Nitro in Closet.",
+       "say": "Disc by the hole.",
+       "alt": "jager",
+       "swap": "His systems must be set in prep, so choose Laundry and Piano Room."
+      },
+      {
+       "op": "denari",
+       "role": "anchor",
+       "also": "Connectors below",
+       "gear": "Deployable Shield",
+       "job": "Slow Back Entrance and Closet.",
+       "prep": "Connectors in Back Entrance and across Closet.",
+       "early": "Hold Red Bedroom.",
+       "mid": "Shoot whoever is slowed.",
+       "late": "Hold Bathroom.",
+       "say": "Laser broken at Back Entrance.",
+       "alt": "lesion",
+       "swap": "His mines arrive over time and also cover the hallway."
+      }
+     ],
+     "basis": "Written from the floor plan. A community tactic also places mats in the motel hallway and on Back Stairs. Here the upper motel is defended as if it was the site.",
+     "summary": "Three hold Laundry and Piano Room with holes to escape through. Two keep the bedrooms ready below.",
+     "needs": "Holes in the Laundry floor and one caller for the drop.",
+     "prep": "Reinforce the Dorms outer wall and Back Entrance. Open the wall between Laundry and Piano Room and two floor holes.",
+     "early": "Azami closes Dorms. Oryx plays Showers and Games Room. Thunderbird keeps them alive.",
+     "mid": "Trade as three. When one is lost, the others drop.",
+     "late": "Hold Red Bedroom and shoot up at anyone who follows.",
+     "beat": "Attackers enter Back Entrance with four and never go upstairs.",
+     "planb": "Drop two at once into Red Bedroom and leave the last player to come down Back Stairs behind them.",
+     "why": "The attack needs the upper floor for Green Bedroom. Three defenders make it cost more than it gives.",
+     "weak": "The bedrooms have few gadgets.",
+     "good": "Slow vertical teams."
+    }
+   ]
+  },
+  {
+   "id": "outback-shop-kitchen",
+   "name": "Mechanic Shop / Kitchen",
+   "floor": "1F",
+   "rooms": [
+    "Mechanic Shop",
+    "Kitchen"
+   ],
+   "overview": "Kitchen and Mechanic Shop sit in the centre of the first floor with Mechanical Bull and Office on top. Both bombs can be shot through the ceiling, and Kitchen has a hatch as well. The doors lead in four directions, so defenders cannot guard every way in and must choose a floor to fight for.",
+   "key": [
+    "Office above. Its floor is soft over nearly all of Mechanic Shop, including the bomb.",
+    "Mechanical Bull above. It has the hatch and soft floor over the Kitchen bomb.",
+    "Bike Repair. It has a window and a door into Mechanic Shop, close to the bomb.",
+    "Waiting Room. It has a door and a soft wall into Mechanic Shop and an outside opening of its own.",
+    "The shared wall. There is no door between the bomb rooms, only a soft wall at the Reception end.",
+    "Restaurant. Both doors of Kitchen lead toward it, so it is the way in and the way to rotate."
+   ],
+   "attack": {
+    "mistakes": [
+     "Attacking Kitchen and Mechanic Shop at the same time with too few players in each.",
+     "Planting in the middle of Kitchen with both Restaurant doors open.",
+     "Climbing through the Bike Repair window while Garage Stairs are free."
+    ],
+    "counter": [
+     {
+      "if": "If fire blocks Bike Repair",
+      "do": "Switch to Waiting Room. Both cannot be covered by the same canisters."
+     },
+     {
+      "if": "If two defenders hold Office",
+      "do": "Enter Garage Lounge and Mechanical Bull together so they are caught between two doors."
+     },
+     {
+      "if": "If the shared wall is open wide",
+      "do": "Aim through it from Reception or above. All rotations go through that hole."
+     }
+    ],
+    "plan": "Take Office or Mechanical Bull first and open the floor. Then enter Mechanic Shop from Bike Repair or Kitchen from Restaurant. Attack only one bomb room and use the ceiling to hold the other.",
+    "intel": "Drone Office, Mechanical Bull and Bike Repair. A guide for this site tells defenders to keep two players above, so expect them there.",
+    "entry": "Garage, Waiting Room, Reception and Restaurant Lobby each have outside openings. Upstairs, Garage Lounge has two windows and Office Supplies has a soft outer wall.",
+    "utility": "Clear fire canisters and mines in Bike Repair and Waiting Room. Shields behind the shop bomb are best removed through the Office floor.",
+    "breach": "The Waiting Room wall is the direct breach into Mechanic Shop. The Reception wall opens Kitchen from the west. The Garage outer wall gives a wide way into Bike Repair.",
+    "vertical": "Office covers the shop bomb and Mechanical Bull covers the Kitchen bomb. One player in the doorway between them can support both.",
+    "flank": "Defenders come back by Garage Stairs, Shark Stairs and through Restaurant. The first one is the most dangerous for a shop plant.",
+    "time": "Upper floor by 1:45 and holes open by 1:20. Entry through Bike Repair takes only seconds, so you can wait until 0:50.",
+    "plant": "In Mechanic Shop the bomb is at the corner by the Bike Repair window. In Kitchen it is in the middle, so you need smoke or full control of the hatch.",
+    "post": "Stay in Office after a shop plant. After a Kitchen plant hold from Mechanical Bull and Restaurant.",
+    "switch": "If Office is lost, enter by Waiting Room and Restaurant Lobby. The defenders who won Office have to come down two sets of stairs.",
+    "solo": "Hold the Bike Repair window from Garage. The shop bomb is beside it, and the anchor will not dare to move."
+   },
+   "defend": {
+    "walls": [
+     {
+      "what": "Mechanic Shop to Waiting Room, both panels",
+      "why": "It is the straight breach to the shop from a room with an outside opening.",
+      "who": "Kaid or Mute"
+     },
+     {
+      "what": "The outer wall of Garage, both panels",
+      "why": "Named guides close it to slow the way into Bike Repair.",
+      "who": "A roamer near Garage"
+     },
+     {
+      "what": "The outer wall of Office Supplies",
+      "why": "It is the fast way into the rooms above the site.",
+      "who": "One of the upstairs pair"
+     },
+     {
+      "what": "Kitchen to Reception",
+      "why": "It opens the side of Kitchen next to the shared wall.",
+      "who": "The Kitchen anchor"
+     }
+    ],
+    "mistakes": [
+     "Anchoring on the shop bomb while Office is being cleared.",
+     "Using all reinforcements on the first floor and none on Office Supplies.",
+     "Both upstairs players leaving by Garage Stairs when attackers already hold Garage."
+    ],
+    "adapt": [
+     {
+      "if": "If they breach Office Supplies early",
+      "do": "Hold Office from Mechanical Bull and do not fight at the breach."
+     },
+     {
+      "if": "If they stay in Garage",
+      "do": "Bring one player down Garage Stairs behind them and keep the shop door closed."
+     },
+     {
+      "if": "If they open the Bull floor",
+      "do": "Leave Kitchen and hold its doors from Restaurant."
+     },
+     {
+      "if": "If they enter Waiting Room",
+      "do": "Move the anchor to Kitchen through the shared hole and shoot back along it."
+     }
+    ],
+    "plan": "Two players hold Office and Mechanical Bull while three prepare the shop and Kitchen. When the floor above is lost, move to Bike Repair, Waiting Room and Restaurant and hold the bombs from outside.",
+    "openings": "Open the shared wall first. Reinforce only its middle if you want cover, and leave a low hole on one side.",
+    "hatches": "Reinforce the Bull hatch. The drop lands inside the bomb room.",
+    "vertical": "The ceiling cannot be saved, so buy time in Office. After that treat the bomb rooms as places to shoot into and not to stand in.",
+    "intel": "Place cameras in Garage Lounge, Mechanical Bull and Waiting Room. They cover the first room of every push.",
+    "deny": "Waiting Room comes first. A second device belongs on the Garage outer wall if you hold Bike Repair.",
+    "area": "Fire or mines in Bike Repair and Waiting Room stop most late entries. Restaurant is too large to fill.",
+    "roam": "Office, Garage Lounge and Mechanical Bull make a loop with Garage Stairs on one side and Shark Stairs on the other.",
+    "anchor": "The shop anchor plays from Bike Repair or the east side of the room. The Kitchen anchor uses the north door, which leads out toward Shark.",
+    "late": "Leave the rooms and hold Bike Repair and Restaurant. The planter has to come out of cover for a bomb in either room.",
+    "retake": "From Bike Repair and Waiting Room into the shop, or from both Restaurant doors into Kitchen.",
+    "solo": "Watch Garage from Bike Repair. You protect the bomb window and can warn the players in Office about the stairs."
+   },
+   "ops": {
+    "attack": [
+     {
+      "op": "buck",
+      "why": "Works the Office floor and the doorway to Mechanical Bull."
+     },
+     {
+      "op": "thermite",
+      "why": "Opens the Waiting Room or Garage wall."
+     },
+     {
+      "op": "gridlock",
+      "why": "Shuts Garage Stairs behind a shop plant."
+     },
+     {
+      "op": "fuze",
+      "why": "Clusters from Office reach the corner bomb."
+     },
+     {
+      "op": "amaru",
+      "why": "Drops or hooks through the Bull hatch once it is open."
+     },
+     {
+      "op": "jackal",
+      "why": "Follows the upstairs pair when they leave Office."
+     }
+    ],
+    "defend": [
+     {
+      "op": "goyo",
+      "why": "Fire in Bike Repair is part of a named guide's plan for this site."
+     },
+     {
+      "op": "kaid",
+      "why": "Covers the Waiting Room wall, and a second claw fits the hatch."
+     },
+     {
+      "op": "pulse",
+      "why": "Counts the players above both bombs."
+     },
+     {
+      "op": "noor",
+      "why": "Shoots through the shared wall and the Waiting Room wall when they stay soft."
+     },
+     {
+      "op": "jager",
+      "why": "Keeps grenades out of Office and the shop."
+     },
+     {
+      "op": "lesion",
+      "why": "Mines in Garage and Waiting Room warn early."
+     }
+    ]
+   },
+   "audio": [
+    {
+     "hear": "Wood breaking above the tool benches",
+     "means": "Office is lost and the shop floor is next",
+     "do": "Leave the bomb corner and hold from Bike Repair or Waiting Room."
+    },
+    {
+     "hear": "Steps on Garage Stairs",
+     "means": "Someone changes floor behind Bike Repair",
+     "do": "Turn one gun to Garage before you look at the bomb again."
+    },
+    {
+     "hear": "A barricade at the east side",
+     "means": "Restaurant Lobby or Waiting Room is open",
+     "do": "Check which one, since they lead to different bomb rooms."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Which rooms are directly above the two bombs?",
+     "options": [
+      "Laundry and Piano Room",
+      "Office and Mechanical Bull",
+      "Garage Lounge and Mezzanine",
+      "Showers and Games Room"
+     ],
+     "right": 1,
+     "why": "Office covers Mechanic Shop and Mechanical Bull covers Kitchen."
+    },
+    {
+     "q": "How do defenders move between Kitchen and Mechanic Shop without going around?",
+     "options": [
+      "By a door near the bomb",
+      "Through the Bull hatch",
+      "Through Bike Repair",
+      "Through a hole in the shared soft wall"
+     ],
+     "right": 3,
+     "why": "There is only a soft wall between the rooms, so they need to open it."
+    },
+    {
+     "q": "Which room has a window that looks at the shop bomb?",
+     "options": [
+      "Bike Repair",
+      "Reception",
+      "Waiting Room",
+      "Restaurant"
+     ],
+     "right": 0,
+     "why": "Bike Repair has a window and a door into Mechanic Shop, and the bomb is in that corner."
+    },
+    {
+     "q": "The Bull hatch opens. Where will attackers land?",
+     "options": [
+      "Mechanic Shop",
+      "Restaurant Lobby",
+      "Kitchen",
+      "Garage"
+     ],
+     "right": 2,
+     "why": "The hatch from Mechanical Bull drops into Kitchen."
+    }
+   ],
+   "sense": [
+    {
+     "side": "attack",
+     "state": "1:00 left, 4v3. You hold Office with two and Garage with two. One defender is in Bike Repair, one in Kitchen and one is unknown.",
+     "ask": "How do you reach the shop bomb?",
+     "options": [
+      {
+       "do": "Attack Bike Repair from Garage while Office covers the shop",
+       "good": "You clear the last guard of the bomb",
+       "bad": "You may be hit from Garage Stairs",
+       "mark": 3
+      },
+      {
+       "do": "Send one more to Waiting Room",
+       "good": "You find the unknown player",
+       "bad": "You wait another fifteen seconds",
+       "mark": 2
+      },
+      {
+       "do": "Drop from Office and plant",
+       "good": "It is quick",
+       "bad": "You land with an enemy behind the window",
+       "mark": 1
+      },
+      {
+       "do": "Hold Bike Repair and plant from the Waiting Room door with smoke",
+       "good": "It avoids his line",
+       "bad": "It is a long way across the room",
+       "mark": 2
+      }
+     ],
+     "more": "The Bike Repair player is caught between your two groups. The unknown one may be in Waiting Room.",
+     "flip": "If the Garage pair had no flashes or grenades, the ceiling should do the work first."
+    },
+    {
+     "side": "defend",
+     "state": "1:40 left, 5v5. You and a teammate hold Office. Office Supplies has been breached and Garage Lounge is quiet.",
+     "ask": "What is your next step?",
+     "options": [
+      {
+       "do": "Step back to Mechanical Bull and hold the Office door",
+       "good": "You still guard the floor over Kitchen",
+       "bad": "The shop ceiling will open",
+       "mark": 3
+      },
+      {
+       "do": "Fight from Office behind a shield",
+       "good": "You protect both ceilings",
+       "bad": "You can be hit from two doors",
+       "mark": 2
+      },
+      {
+       "do": "Go down Garage Stairs now",
+       "good": "You are with the team quickly",
+       "bad": "Attackers may wait in Garage",
+       "mark": 1
+      },
+      {
+       "do": "Push the breach",
+       "good": "You may catch the first player",
+       "bad": "Others outside can see the hole",
+       "mark": 1
+      }
+     ],
+     "more": "Garage Lounge may be quiet because they want you to use Garage Stairs. The other exit is through Mechanical Bull.",
+     "flip": "If a camera showed Garage empty, leaving by the stairs would be fine."
+    }
+   ],
+   "strategies": [
+    {
+     "id": "outback-shop-kitchen-a-garage-to-the-window",
+     "name": "Garage to the Window",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "beginner",
+     "level": 1,
+     "evidence": "original",
+     "refs": [
+      "rr-outback"
+     ],
+     "turns": [
+      {
+       "if": "If Garage is trapped or burning",
+       "do": "Use Waiting Room for the first entry and meet in Bike Repair later."
+      },
+      {
+       "if": "If you hear Office steps during the plant",
+       "do": "Fire up through the ceiling and move the planter one step."
+      }
+     ],
+     "say": [
+      "Bike Repair clear, window is ours.",
+      "Planting in the corner, watch the stairs."
+     ],
+     "mistakes": [
+      "Climbing through the window when the door is free.",
+      "Both Reception players joining the group and leaving that side open."
+     ],
+     "bans": [
+      {
+       "op": "thermite",
+       "swap": "ace",
+       "change": "He opens the Garage wall in two throws and keeps one for Waiting Room."
+      },
+      {
+       "op": "jackal",
+       "swap": "nomad",
+       "change": "An airjab on Garage Stairs protects the group without a scan."
+      }
+     ],
+     "team": [
+      {
+       "op": "thermite",
+       "role": "breach",
+       "also": "Garage wall and planter",
+       "gear": "Smoke Grenade",
+       "job": "Open Garage if it is closed, then plant.",
+       "prep": "Look at the Garage wall from outside.",
+       "early": "Open the outer wall.",
+       "mid": "Stay third into Bike Repair.",
+       "late": "Smoke the shop and plant.",
+       "say": "Garage is open.",
+       "alt": "hibana",
+       "swap": "She opens it from a distance and keeps pellets for Waiting Room."
+      },
+      {
+       "op": "blackbeard",
+       "role": "entry",
+       "also": "Shield into Bike Repair",
+       "gear": "Claymore",
+       "job": "Lead through Garage.",
+       "prep": "Keep a drone in Bike Repair.",
+       "early": "Enter behind the shield.",
+       "mid": "Hold the shop window.",
+       "late": "Enter by the door first.",
+       "say": "Window is mine, use the door.",
+       "alt": "montagne",
+       "swap": "He is safer in the doorway but cannot shoot well through the window."
+      },
+      {
+       "op": "jackal",
+       "role": "flank",
+       "also": "Garage Stairs",
+       "gear": "Smoke Grenade",
+       "job": "Track the upstairs pair.",
+       "prep": "Drone Garage Lounge.",
+       "early": "Scan prints at the stairs.",
+       "mid": "Hold the stairs.",
+       "late": "Smoke the Waiting Room side.",
+       "say": "Prints go up, two players.",
+       "alt": "gridlock",
+       "swap": "Trax on the stairs do the same without needing prints."
+      },
+      {
+       "op": "twitch",
+       "role": "clear",
+       "also": "Gadgets in Bike Repair",
+       "gear": "Claymore",
+       "job": "Remove fire, mines and cameras.",
+       "prep": "Drive the shock drone into Bike Repair.",
+       "early": "Shock canisters before the entry.",
+       "mid": "Find gadgets near the bomb.",
+       "late": "Claymore at Reception's door.",
+       "say": "Fire canister gone.",
+       "alt": "iq",
+       "swap": "She sees every electronic gadget, but canisters without electronics need another look."
+      },
+      {
+       "op": "zofia",
+       "role": "second",
+       "also": "Reception side",
+       "gear": "Claymore",
+       "job": "Hold the west door of Bike Repair.",
+       "prep": "Drone Reception.",
+       "early": "Clear Reception.",
+       "mid": "Concuss Bike Repair as Blackbeard enters.",
+       "late": "Watch Kitchen's wall.",
+       "say": "Bike Repair stunned.",
+       "alt": "lion",
+       "swap": "A scan during the entry shows who runs into the shop."
+      }
+     ],
+     "basis": "Written from the floor plan. Garage leads into Bike Repair, and its window is beside the shop bomb. The team is ours.",
+     "summary": "Take Garage and Bike Repair in a group, clear the shop through its window and door, then plant in the corner.",
+     "needs": "Someone on Garage Stairs at all times.",
+     "prep": "Drones in Garage, Bike Repair and Garage Lounge.",
+     "early": "Three enter Garage. Two enter Reception and look at Bike Repair from the other side.",
+     "mid": "Clear Bike Repair from both ends. Hold the shop window and its door.",
+     "late": "Smoke the shop, plant in the corner and go back to Garage.",
+     "beat": "The upstairs pair comes down Garage Stairs and hits the last player.",
+     "planb": "Move through Reception and open the Kitchen wall.",
+     "why": "The bomb is next to the room you own, so the plant needs only a few steps inside.",
+     "weak": "Office is not cleared. Defenders above can shoot down at the planter through the floor.",
+     "good": "Teams that hold the shop from inside."
+    },
+    {
+     "id": "outback-shop-kitchen-a-remove-the-lid",
+     "name": "Remove the Lid",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "ranked",
+     "level": 2,
+     "evidence": "ranked",
+     "refs": [
+      "ss-lid",
+      "rr-outback"
+     ],
+     "turns": [
+      {
+       "if": "If they leave Office at once",
+       "do": "Do not chase. Open the floor and count who is still upstairs."
+      },
+      {
+       "if": "If Mechanical Bull is still theirs",
+       "do": "Close the Office door on that side before you look down."
+      }
+     ],
+     "say": [
+      "Office is ours, holes in the corner.",
+      "Going down to Waiting, keep them pinned."
+     ],
+     "mistakes": [
+      "Everyone aiming at the shop and nobody at Mechanical Bull.",
+      "Using all clusters before the anchor is found."
+     ],
+     "bans": [
+      {
+       "op": "buck",
+       "swap": "sledge",
+       "change": "The hammer opens the floor, but step back to shoot because you cannot aim from the edge."
+      },
+      {
+       "op": "fuze",
+       "swap": "capitao",
+       "change": "One bolt through the hole keeps the corner empty for longer than a cluster."
+      }
+     ],
+     "team": [
+      {
+       "op": "striker",
+       "role": "breach",
+       "also": "Office Supplies wall",
+       "gear": "Hard Breach Charge",
+       "job": "Open the way upstairs.",
+       "prep": "Drone Office Supplies.",
+       "early": "Place the charge from a rope.",
+       "mid": "Clear Garage Lounge.",
+       "late": "Open Waiting Room if a tool is left.",
+       "say": "Supplies wall in five.",
+       "alt": "thermite",
+       "swap": "He keeps a second charge, so Waiting Room can be a real breach."
+      },
+      {
+       "op": "buck",
+       "role": "vertical",
+       "also": "Office floor",
+       "gear": "Stun Grenade",
+       "job": "Open the floor over the shop.",
+       "prep": "Mark the bomb corner.",
+       "early": "Enter Office behind Striker.",
+       "mid": "Shoot holes along the south side.",
+       "late": "Hold the Bike Repair window from above.",
+       "say": "I see the bomb and the window.",
+       "alt": "ash",
+       "swap": "Two rounds, two holes, so aim for the bomb and the door."
+      },
+      {
+       "op": "fuze",
+       "role": "clear",
+       "also": "Clusters on the bomb corner",
+       "gear": "Smoke Grenade",
+       "job": "Clear the shop without a drop.",
+       "prep": "Look for a shield by the bomb.",
+       "early": "Enter Garage Lounge.",
+       "mid": "Set the charge in Office.",
+       "late": "Smoke the plant from above.",
+       "say": "Cluster on the shop.",
+       "alt": "flores",
+       "swap": "Two drones through the holes remove a shield and a camera."
+      },
+      {
+       "op": "gridlock",
+       "role": "flank",
+       "also": "Garage Stairs",
+       "gear": "Impact EMP Grenade",
+       "job": "Stop players from going up or down.",
+       "prep": "Drone Garage.",
+       "early": "Trax on Garage Stairs.",
+       "mid": "Hold Garage Lounge.",
+       "late": "Go down with the planter by Garage.",
+       "say": "Garage Stairs are closed.",
+       "alt": "nomad",
+       "swap": "One airjab at the stairs and one at Mechanical Bull."
+      },
+      {
+       "op": "dokkaebi",
+       "role": "intel",
+       "also": "Payloads and planter",
+       "gear": "Smoke Grenade",
+       "job": "Move the anchor, then plant.",
+       "prep": "Watch Mechanical Bull.",
+       "early": "Payload at the upstairs pair.",
+       "mid": "Payload at the shop anchor.",
+       "late": "Enter by Waiting Room and plant.",
+       "say": "Payload out, listen for the shop.",
+       "alt": "deimos",
+       "swap": "He tracks one of the pair as they leave Office."
+      }
+     ],
+     "basis": "A named guide for the defence keeps two players in the rooms above this site, which shows what the attack must take away. The attacking team, order and jobs are ours.",
+     "summary": "Win Office first, open its floor and use the holes to clear the shop before anyone touches the first floor.",
+     "needs": "Two ways into the upper rooms and somebody on both staircases.",
+     "prep": "Drones in Office, Garage Lounge and Mechanical Bull.",
+     "early": "Striker opens Office Supplies. Two enter there and two take the Garage Lounge windows.",
+     "mid": "Clear Office. Fuze and Buck open the floor while Gridlock closes Garage Stairs.",
+     "late": "Two go down to Waiting Room, breach or use the door, and plant under cover.",
+     "beat": "The upper pair holds long enough to leave you with forty seconds.",
+     "planb": "Drop straight through the Office floor and plant with three above.",
+     "why": "Once Office is yours, the shop bomb has no safe side.",
+     "weak": "The team starts upstairs and must go down late.",
+     "good": "Defences with fire and walls on the first floor."
+    },
+    {
+     "id": "outback-shop-kitchen-a-ride-the-bull",
+     "name": "Ride the Bull",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "coordinated",
+     "level": 3,
+     "evidence": "original",
+     "refs": [
+      "rr-outback"
+     ],
+     "turns": [
+      {
+       "if": "If they leave Kitchen",
+       "do": "Plant fast and hold the shared hole. They are in the shop."
+      },
+      {
+       "if": "If the Reception wall is powered",
+       "do": "Amaru drops with Ram and Montagne walks around to the Restaurant side."
+      }
+     ],
+     "say": [
+      "Bull floor is open, Kitchen is empty.",
+      "Restaurant door closed, plant middle."
+     ],
+     "mistakes": [
+      "Fighting Office and Kitchen at the same time.",
+      "Rauora placing her panel on the door that Montagne needs."
+     ],
+     "bans": [
+      {
+       "op": "ram",
+       "swap": "sledge",
+       "change": "Hammer the floor in three spots and use grenades for the rest."
+      },
+      {
+       "op": "rauora",
+       "swap": "osa",
+       "change": "A clear shield fits the door as well and lets you see the runner."
+      }
+     ],
+     "team": [
+      {
+       "op": "ram",
+       "role": "vertical",
+       "also": "Bull floor",
+       "gear": "Smoke Grenade",
+       "job": "Open the ceiling of Kitchen.",
+       "prep": "Check for barbed wire upstairs.",
+       "early": "Enter the Bull window.",
+       "mid": "Send the robot along the west side.",
+       "late": "Smoke the plant through the hole.",
+       "say": "Bull floor is gone.",
+       "alt": "buck",
+       "swap": "He opens smaller lines and has to stay in the room to use them."
+      },
+      {
+       "op": "amaru",
+       "role": "entry",
+       "also": "Hatch and first drop",
+       "gear": "Hard Breach Charge",
+       "job": "Open the hatch and enter first.",
+       "prep": "Drone the hatch.",
+       "early": "Hook into Games Room's window.",
+       "mid": "Place the charge on the hatch.",
+       "late": "Drop and look at the shared hole.",
+       "say": "Hatch in three, I go first.",
+       "alt": "iana",
+       "swap": "A copy drops first and shows who shoots."
+      },
+      {
+       "op": "sens",
+       "role": "support",
+       "also": "Hides the Office side and opens Reception",
+       "gear": "Hard Breach Charge",
+       "job": "Stop shots from Office and open Kitchen.",
+       "prep": "Find a line across the Office door.",
+       "early": "Light across Mechanical Bull.",
+       "mid": "Go down and open the Reception wall.",
+       "late": "Light across Kitchen.",
+       "say": "Office cannot see us.",
+       "alt": "glaz",
+       "swap": "Smoke at the Office door and a sniper behind it holds the same line."
+      },
+      {
+       "op": "rauora",
+       "role": "flex",
+       "also": "Closes Restaurant",
+       "gear": "Breach Charge",
+       "job": "Cut Kitchen from Restaurant.",
+       "prep": "Drone Restaurant.",
+       "early": "Clear Reception.",
+       "mid": "Panel in the east door of Kitchen.",
+       "late": "Panel in the north door.",
+       "say": "East door shut.",
+       "alt": "gridlock",
+       "swap": "Trax in the doorway slow them but do not block shots."
+      },
+      {
+       "op": "montagne",
+       "role": "second",
+       "also": "Shield for the planter and plant",
+       "gear": "Smoke Grenade",
+       "job": "Cross Kitchen first and block the hole.",
+       "prep": "Watch the shared wall by drone.",
+       "early": "Hold Reception with the shield.",
+       "mid": "Enter behind the breach.",
+       "late": "Stand at the shared hole.",
+       "say": "I block the shop side, plant.",
+       "alt": "blitz",
+       "swap": "He can flash the room but gives less cover when he does."
+      }
+     ],
+     "basis": "Written from the floor plan. Mechanical Bull has a hatch and soft floor over Kitchen, and Reception shares a soft wall with it. The team is ours.",
+     "summary": "Take Mechanical Bull, tear up its floor and enter Kitchen from the hatch and Reception while Restaurant is closed off.",
+     "needs": "Control of Mezzanine or Games Room as a way out and a count for both entries.",
+     "prep": "Drones in Mechanical Bull, Restaurant and Kitchen.",
+     "early": "Three enter by the Mechanical Bull window and Games Room. Two clear Reception.",
+     "mid": "Ram opens the floor. Amaru opens the hatch if it is closed. Sens hides the Office door.",
+     "late": "Montagne enters from Reception. Rauora closes the Restaurant door. Plant in the middle.",
+     "beat": "The defence holds Office and shoots into Mechanical Bull all round.",
+     "planb": "Go down Shark Stairs with three and use the north door of Kitchen.",
+     "why": "The Kitchen bomb has no corner to hide in, so the first team to own the ceiling owns the room.",
+     "weak": "The plant spot is open to four directions if one part fails.",
+     "good": "Teams that put their gadgets in Mechanic Shop and Bike Repair."
+    },
+    {
+     "id": "outback-shop-kitchen-d-two-up-three-down",
+     "name": "Two Up, Three Down",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "ranked",
+     "level": 2,
+     "evidence": "ranked",
+     "refs": [
+      "ss-lid",
+      "rr-outback"
+     ],
+     "turns": [
+      {
+       "if": "If Office Supplies is opened",
+       "do": "Pulse moves under it and throws nitro at the first stop."
+      },
+      {
+       "if": "If Garage is taken",
+       "do": "Goyo burns Bike Repair and the pair returns by Shark Stairs."
+      }
+     ],
+     "say": [
+      "One over the bomb, one at Supplies.",
+      "Leaving Office for Bull."
+     ],
+     "mistakes": [
+      "Pulse shooting without telling the upper pair.",
+      "Noor and Jäger watching the same window."
+     ],
+     "bans": [
+      {
+       "op": "pulse",
+       "swap": "valkyrie",
+       "change": "A camera in Office gives the same call and she also brings nitro."
+      },
+      {
+       "op": "noor",
+       "swap": "azami",
+       "change": "Barriers help the pair to stay, but do not hurt anyone behind a wall."
+      }
+     ],
+     "team": [
+      {
+       "op": "pulse",
+       "role": "intel",
+       "also": "Reads Office from the shop",
+       "gear": "Nitro Cell",
+       "job": "Call and attack the floor above.",
+       "prep": "Prepare a spot under Office.",
+       "early": "Scan up all the time.",
+       "mid": "Nitro under a player who stops.",
+       "late": "Hold the shop from Waiting Room's side.",
+       "say": "Two over the benches.",
+       "alt": "solis",
+       "swap": "She sees their gadgets through the ceiling and calls the breacher."
+      },
+      {
+       "op": "noor",
+       "role": "shallow",
+       "also": "Office with a shield",
+       "gear": "Deployable Shield",
+       "job": "Hold Office.",
+       "prep": "Shield facing Garage Lounge.",
+       "early": "Hold the shield.",
+       "mid": "Fire through the wall to Garage Lounge.",
+       "late": "Burn the shop bomb from Kitchen.",
+       "say": "Shooting through to Lounge.",
+       "alt": "warden",
+       "swap": "He holds the same door and can see through their smoke."
+      },
+      {
+       "op": "kaid",
+       "role": "deny",
+       "also": "Waiting Room and the hatch",
+       "gear": "Nitro Cell",
+       "job": "Keep two entries closed.",
+       "prep": "One claw at Waiting Room and one at the hatch.",
+       "early": "Hold the shop's east side.",
+       "mid": "Move to Kitchen when Office is lost.",
+       "late": "Nitro in the shop.",
+       "say": "Waiting wall is powered.",
+       "alt": "mute",
+       "swap": "Two jammers for Waiting Room and one for Garage are enough."
+      },
+      {
+       "op": "jager",
+       "role": "projectile",
+       "also": "Systems in Office",
+       "gear": "Observation Blocker",
+       "job": "Stop grenades upstairs.",
+       "prep": "Two systems in Office and one in the shop.",
+       "early": "Hold Mechanical Bull's door.",
+       "mid": "Cover Noor's way out.",
+       "late": "Hold Restaurant.",
+       "say": "Office system is still up.",
+       "alt": "wamai",
+       "swap": "He should place discs in Office first and Mechanical Bull later."
+      },
+      {
+       "op": "goyo",
+       "role": "area",
+       "also": "Fire in Bike Repair",
+       "gear": "Proximity Alarm",
+       "job": "Delay the first floor.",
+       "prep": "Canisters in Bike Repair and Waiting Room.",
+       "early": "Hold the shop.",
+       "mid": "Burn Bike Repair on contact.",
+       "late": "Burn the bomb corner.",
+       "say": "Bike Repair is on fire.",
+       "alt": "smoke",
+       "swap": "He throws gas through the shop window and must stay close."
+      }
+     ],
+     "basis": "A named creator defends this site with two players on the floor above and three below, using Pulse, Noor, Kaid, Jäger and Goyo. We keep the five and the idea. The jobs, timings and fallback are ours.",
+     "summary": "Two hold Office and Mechanical Bull. Three keep the first floor quiet and shoot up only with a clear call.",
+     "needs": "The upper pair within reach of each other and a clear line for Pulse under Office.",
+     "prep": "Reinforce Waiting Room, Garage, Office Supplies and the Bull hatch. Open the shared wall.",
+     "early": "Noor and Jäger hold Office. Pulse stands below them.",
+     "mid": "The pair steps back to Mechanical Bull when Garage Lounge is open. Goyo burns Bike Repair.",
+     "late": "Hold Bike Repair and Restaurant with everyone who is alive.",
+     "beat": "Attackers come through Garage and Waiting Room with five and leave the upper pair alone.",
+     "planb": "The pair comes down both staircases and hits the group from two sides.",
+     "why": "The attack must clear a room where a third defender can see their heartbeats from below.",
+     "weak": "If the pair dies fast, three anchors stand under an open ceiling.",
+     "good": "Teams with Buck, Ram or Fuze."
+    },
+    {
+     "id": "outback-shop-kitchen-d-roadhouse-closed",
+     "name": "Roadhouse Closed",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "beginner",
+     "level": 1,
+     "evidence": "original",
+     "refs": [
+      "rr-outback"
+     ],
+     "turns": [
+      {
+       "if": "If one door is hit",
+       "do": "The two nearest players answer. The others keep their places."
+      },
+      {
+       "if": "If Office is open",
+       "do": "Tell everyone to use the edges of the shop."
+      }
+     ],
+     "say": [
+      "Trap in Waiting Room.",
+      "Ceiling is open over Kitchen, get out."
+     ],
+     "mistakes": [
+      "Chasing into Garage after one kill.",
+      "Reloading in the middle of Kitchen under the hatch."
+     ],
+     "bans": [
+      {
+       "op": "aruni",
+       "swap": "castle",
+       "change": "Panels close the Restaurant doors, but then your team must go through the shop."
+      },
+      {
+       "op": "mute",
+       "swap": "bandit",
+       "change": "He tricks the Waiting Room wall and needs someone to watch Office's floor."
+      }
+     ],
+     "team": [
+      {
+       "op": "mute",
+       "role": "deny",
+       "also": "Waiting Room wall",
+       "gear": "Nitro Cell",
+       "job": "Protect the main breach.",
+       "prep": "Jam both panels and the Waiting Room door.",
+       "early": "Stand off the wall.",
+       "mid": "Shoot drones in the shop.",
+       "late": "Nitro at the shop bomb.",
+       "say": "Waiting Room is jammed.",
+       "alt": "kaid",
+       "swap": "A single claw covers both panels and leaves one for the hatch."
+      },
+      {
+       "op": "aruni",
+       "role": "support",
+       "also": "Gates on inner doors",
+       "gear": "Barbed Wire",
+       "job": "Make each door warn you.",
+       "prep": "Gates at the Bike Repair door and both Restaurant doors.",
+       "early": "Hold Restaurant.",
+       "mid": "Shoot gates to turn them on again.",
+       "late": "Hold the north door of Kitchen.",
+       "say": "East gate is down.",
+       "alt": "thorn",
+       "swap": "Shells at the doors kill slow players but let quick ones pass."
+      },
+      {
+       "op": "kapkan",
+       "role": "area",
+       "also": "Traps outside the site",
+       "gear": "Bulletproof Camera",
+       "job": "Hurt the first entry.",
+       "prep": "Traps at Waiting Room, Garage and Reception.",
+       "early": "Listen in Bike Repair.",
+       "mid": "Move new traps to the open side.",
+       "late": "Hold the shop window.",
+       "say": "Garage trap hit.",
+       "alt": "frost",
+       "swap": "Mats under windows and by doors catch players who hurry."
+      },
+      {
+       "op": "lesion",
+       "role": "area",
+       "also": "Mines in the centre",
+       "gear": "Observation Blocker",
+       "job": "Watch Restaurant and Reception.",
+       "prep": "Mines at both Restaurant doors.",
+       "early": "Hold Kitchen by the shared hole.",
+       "mid": "Add mines in Bike Repair.",
+       "late": "Mine the bomb that is open.",
+       "say": "Mine in Reception.",
+       "alt": "melusi",
+       "swap": "A banshee in Restaurant slows everyone who crosses."
+      },
+      {
+       "op": "doc",
+       "role": "anchor",
+       "also": "Healing and Kitchen",
+       "gear": "Bulletproof Camera",
+       "job": "Hold Kitchen and heal.",
+       "prep": "Camera in Mechanical Bull.",
+       "early": "Stand near the north door.",
+       "mid": "Heal who was hit by the first push.",
+       "late": "Hold the shared hole.",
+       "say": "Camera shows two in Bull.",
+       "alt": "rook",
+       "swap": "Armor for all is easier than healing under fire."
+      }
+     ],
+     "basis": "Written from the floor plan. The site has five normal entrances, so this beginner plan gives each player one place and one gadget.",
+     "summary": "Every door on the first floor gets a gadget. The team stays between the shop, Kitchen and Restaurant and moves toward noise.",
+     "needs": "The hole in the shared wall and a promise not to stand on the bombs.",
+     "prep": "Reinforce Waiting Room, the hatch and the Reception wall. Gate Bike Repair and the Restaurant doors.",
+     "early": "One per entrance. Nobody goes upstairs.",
+     "mid": "When the ceiling opens, leave that bomb room.",
+     "late": "Two in Bike Repair, two in Restaurant and one at the shared hole.",
+     "beat": "Attackers take Office without a fight and open everything.",
+     "planb": "Doc and Aruni go up Garage Stairs together to surprise the players who look down.",
+     "why": "New players know where to stand and what sound to listen for.",
+     "weak": "It never delays the upper floor.",
+     "good": "First floor rushes through Garage and the lobby."
+    },
+    {
+     "id": "outback-shop-kitchen-d-bull-pen",
+     "name": "Bull Pen",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "coordinated",
+     "level": 3,
+     "evidence": "original",
+     "refs": [
+      "rr-outback",
+      "siegeiq-outback"
+     ],
+     "turns": [
+      {
+       "if": "If they smoke Mechanical Bull",
+       "do": "Do not swing. Mines and nitro can answer first."
+      },
+      {
+       "if": "If the shop is under attack",
+       "do": "Skopós switches shells and the others take ten seconds before they move."
+      }
+     ],
+     "say": [
+      "One in Bull, wait for two.",
+      "Swing on my shot."
+     ],
+     "mistakes": [
+      "Swinging one by one.",
+      "Clash leaving Waiting Room to help upstairs."
+     ],
+     "bans": [
+      {
+       "op": "mira",
+       "swap": "maestro",
+       "change": "An Evil Eye in Mechanical Bull shows the room and can shoot, but it can be broken."
+      },
+      {
+       "op": "skopos",
+       "swap": "vigil",
+       "change": "He takes the stairs, so he must leave earlier to reach the shop."
+      }
+     ],
+     "team": [
+      {
+       "op": "mira",
+       "role": "anchor",
+       "also": "Mirror in Party Room",
+       "gear": "Nitro Cell",
+       "job": "Watch Mechanical Bull and call the swing.",
+       "prep": "Mirror in the Party Room wall toward Mechanical Bull.",
+       "early": "Hold Party Room.",
+       "mid": "Nitro when two are inside.",
+       "late": "Go down Shark Stairs to Restaurant.",
+       "say": "Two in Bull by the ride.",
+       "alt": "echo",
+       "swap": "His drone sees the room from the ceiling but he cannot shoot at once."
+      },
+      {
+       "op": "ela",
+       "role": "shallow",
+       "also": "Office side",
+       "gear": "Deployable Shield",
+       "job": "Second gun of the crossfire.",
+       "prep": "Mines in Garage Lounge and at Mezzanine.",
+       "early": "Shield at the Office door.",
+       "mid": "Swing on Mira's call.",
+       "late": "Go down Garage Stairs.",
+       "say": "Stunned in Garage Lounge.",
+       "alt": "alibi",
+       "swap": "Prismas in Office make them look at the wrong door."
+      },
+      {
+       "op": "skopos",
+       "role": "roam",
+       "also": "One shell in the shop",
+       "gear": "Impact Grenade",
+       "job": "Join either floor in a moment.",
+       "prep": "One shell in the shop by the shared hole.",
+       "early": "Play Games Room.",
+       "mid": "Switch when the shop is hit.",
+       "late": "Hold the shop.",
+       "say": "Switching to the shop.",
+       "alt": "oryx",
+       "swap": "He runs and dashes down Shark Stairs but needs a few seconds."
+      },
+      {
+       "op": "clash",
+       "role": "support",
+       "also": "Waiting Room door",
+       "gear": "Barbed Wire",
+       "job": "Delay the east side alone.",
+       "prep": "Wire Waiting Room.",
+       "early": "Hold the door with the shield.",
+       "mid": "Anchor it when more arrive.",
+       "late": "Hold Bike Repair's door.",
+       "say": "Three at Waiting, I hold.",
+       "alt": "tachanka",
+       "swap": "Fire at the same door gives twenty seconds but he can be shot."
+      },
+      {
+       "op": "valkyrie",
+       "role": "intel",
+       "also": "Cameras for the crossfire",
+       "gear": "Nitro Cell",
+       "job": "Show both sides of the trap.",
+       "prep": "Cameras in Mechanical Bull, Garage Lounge and Garage.",
+       "early": "Hold Kitchen.",
+       "mid": "Nitro through the hatch side of the ceiling.",
+       "late": "Nitro the Kitchen plant.",
+       "say": "Garage Lounge has one.",
+       "alt": "fenrir",
+       "swap": "Mines in Mechanical Bull blind them just before the swing."
+      }
+     ],
+     "basis": "Written from the floor plan and replay data that shows many attackers dying in Mechanical Bull to players in Office and Party Hall. Party Room also shares a soft wall with it. This plan builds that crossfire on purpose.",
+     "summary": "Turn Mechanical Bull into a trap with guns in Office and Party Room, and keep the first floor thin.",
+     "needs": "Two players who wait and do not peek alone, and a mirror in the Party Room wall.",
+     "prep": "Mirror in the Party Room wall toward Mechanical Bull. Reinforce the hatch, Office Supplies and Waiting Room.",
+     "early": "Mira in Party Room, Ela at the Office door and Skopós with one shell on each floor.",
+     "mid": "Let the first attacker enter Mechanical Bull. Swing from both sides.",
+     "late": "Skopós returns to the shop. The others go down by Shark Stairs and Garage Stairs.",
+     "beat": "Attackers go to Office from Garage Lounge and hit Ela from behind.",
+     "planb": "Ela falls back through Office Supplies to Party Room and holds it with Mira.",
+     "why": "Mechanical Bull is the natural path to Kitchen's ceiling, and it can be seen from both ends.",
+     "weak": "Garage and Waiting Room have one real defender.",
+     "good": "Attacks that want the Bull hatch."
+    }
+   ]
+  },
+  {
+   "id": "outback-laundry-piano",
+   "name": "Laundry / Piano Room",
+   "floor": "2F",
+   "rooms": [
+    "Laundry",
+    "Piano Room"
+   ],
+   "overview": "The upper motel site has no floor above it, but both bomb rooms have soft floors over the bedrooms. Attackers can come by ropes at Dorms and Showers, by Covered Terrace from the restaurant side, or by Back Stairs. Replay data shows Piano Room losing defenders to shots from Covered Terrace and Motel Hallway 2F as the deadliest hallway.",
+   "key": [
+    "Dorms. It has a door to Laundry, an outside window and the only soft outside wall on this side of the map.",
+    "Covered Terrace. Its door looks into Piano Room from the restaurant side, and it has a wide outside opening.",
+    "Motel Hallway 2F. It joins Back Stairs, Dorms and the open north side of Piano Room.",
+    "Showers. It has a door and a soft wall to Laundry, an outside window and a link toward Games Room.",
+    "Games Room. It shares a soft wall with Piano Room and connects to Mechanical Bull.",
+    "The bedrooms below. Their ceilings open under both bombs."
+   ],
+   "attack": {
+    "mistakes": [
+     "Stacking Dorms with four and walking into Laundry through one door.",
+     "Entering Covered Terrace while a player in Mezzanine or Party Hall can see your back.",
+     "Forgetting that defenders can drop the Piano hatch and return by Back Stairs."
+    ],
+    "counter": [
+     {
+      "if": "If Back Stairs are trapped",
+      "do": "Do not use them. Rope to the north window or the Showers window."
+     },
+     {
+      "if": "If Dorms is gassed or burning",
+      "do": "Wait outside and open the outer wall. The gas runs out and the hole stays."
+     },
+     {
+      "if": "If the defence holds Mezzanine",
+      "do": "Go to Dorms with everybody. Most of their guns are on the other side of the map."
+     }
+    ],
+    "plan": "Start with Dorms or Covered Terrace and add the other side when the defence turns. Open the wall between Laundry and Motel Hallway 2F or the wall from Games Room to Piano Room to remove the last corner. Plant in the room that is closest to your exit.",
+    "intel": "Drone Dorms, Showers and Games Room. You want to know if someone waits on the first floor under the bombs, since that player will come up behind you by Back Stairs.",
+    "entry": "Dorms and Showers have windows on the west and south side. Motel Hallway 2F has a north window. Covered Terrace is wide enough for two players at once.",
+    "utility": "Look for shells and mines on Back Stairs and mats under the windows. Barriers and panels often close Covered Terrace.",
+    "breach": "The Dorms outer wall gives a safe way in and out. The Games Room wall opens Piano Room by the bomb. Laundry has soft walls to the hallway and to Showers.",
+    "vertical": "From Green Bedroom you can reach the Piano Room bomb, and Laundry's bomb opens from the bedrooms too. One player there keeps both anchors on their feet.",
+    "flank": "Mechanical Bull and Mezzanine are the ways back from the garage side. Back Stairs are the way up from the bedrooms. Cover one of each.",
+    "time": "Dorms or Covered Terrace by 2:00, both by 1:30. Open the last wall near 1:00.",
+    "plant": "Plant in Laundry on the Dorms side if you own Dorms. Plant in Piano Room near Covered Terrace if you came from there.",
+    "post": "Leave the room and hold from where you entered. A player in the bedrooms can shoot at a defuse through the floor.",
+    "switch": "If Dorms costs a player, change to Covered Terrace and Games Room. The rooms are far apart, so the anchor cannot follow in time.",
+    "solo": "Take Red Bedroom and open the Laundry floor from below. You have two exits and the defence has to send somebody."
+   },
+   "defend": {
+    "walls": [
+     {
+      "what": "The Dorms outer wall, both panels",
+      "why": "It is the only outside breach here and the first thing most teams open.",
+      "who": "Kaid, Mute or the first player ready"
+     },
+     {
+      "what": "Laundry to Motel Hallway 2F",
+      "why": "It exposes the Laundry bomb from the hallway.",
+      "who": "The Laundry anchor"
+     },
+     {
+      "what": "Piano Room to Games Room",
+      "why": "It opens Piano Room from the side of Mechanical Bull.",
+      "who": "The Piano anchor"
+     },
+     {
+      "what": "Games Room to Covered Terrace",
+      "why": "A named guide closes walls there so the terrace cannot shoot through the room.",
+      "who": "A roamer on the way out"
+     }
+    ],
+    "mistakes": [
+     "Peeking Covered Terrace again and again from Piano Room.",
+     "Trapping the windows and leaving Motel Hallway 2F to nobody.",
+     "Holding both bombs with players who cannot see each other because the shared wall is closed."
+    ],
+    "adapt": [
+     {
+      "if": "If they open Dorms fast",
+      "do": "Leave it and hold the Laundry door from Showers and the shared hole."
+     },
+     {
+      "if": "If they come from Mezzanine",
+      "do": "Use Games Room to hit the terrace group from the side."
+     },
+     {
+      "if": "If shots come from below",
+      "do": "One player drops through the hatch, and the others change rooms."
+     },
+     {
+      "if": "If they wait outside until late",
+      "do": "Watch the clock, not the windows. Keep your traps alive for the last forty seconds."
+     }
+    ],
+    "plan": "Close the Dorms outer wall and trap Back Stairs. Then decide if you hold Covered Terrace or give it up at once. Keep a rotate between the bomb rooms and an escape through the floor.",
+    "openings": "Open the wall between Laundry and Piano Room but keep it small. A named guide keeps a small rotate there for the same reason.",
+    "hatches": "Leave the Piano hatch usable for your own drop, or reinforce it if nobody plays the bedrooms.",
+    "vertical": "Both floors can be opened from below. Put a camera or a trap in Green Bedroom so you hear when someone starts.",
+    "intel": "Useful spots are Mezzanine, outside Dorms and Reception. The last one shows who goes to the bedrooms.",
+    "deny": "The Dorms outer wall gets the first device. A second fits the Games Room wall.",
+    "area": "Back Stairs, Motel Hallway 2F and Showers are narrow. Traps there protect your back while you hold the terrace.",
+    "roam": "Games Room, Mechanical Bull and Mezzanine are the natural loop. Come home through the link by Showers or down and up by Back Stairs.",
+    "anchor": "The Laundry anchor stays off the line from the Dorms door. The Piano anchor avoids the terrace door and uses the corner by the shared wall.",
+    "late": "Hold the shared hole and one hallway. If it is lost, drop to Green Bedroom and shoot at the planter from below.",
+    "retake": "From Games Room into Piano Room or by Back Stairs into Motel Hallway 2F. Both are short.",
+    "solo": "Hold Showers. You can help Laundry, see part of the link to Piano Room and leave through Games Room."
+   },
+   "ops": {
+    "attack": [
+     {
+      "op": "rauora",
+      "why": "A community tactic uses her through the Dorms window to close Laundry's door."
+     },
+     {
+      "op": "thermite",
+      "why": "Opens the Dorms outer wall in one blast."
+     },
+     {
+      "op": "buck",
+      "why": "Shoots both bombs from the bedrooms."
+     },
+     {
+      "op": "zofia",
+      "why": "Clears Showers and the link to Piano Room with concussion rounds."
+     },
+     {
+      "op": "flores",
+      "why": "Drives explosives down Motel Hallway 2F."
+     },
+     {
+      "op": "jackal",
+      "why": "Follows roamers toward Mechanical Bull."
+     }
+    ],
+    "defend": [
+     {
+      "op": "frost",
+      "why": "Mats in the hallway and on Back Stairs are a known trick on this site."
+     },
+     {
+      "op": "tubarao",
+      "why": "Freezes the Dorms breach and slows the entry."
+     },
+     {
+      "op": "thorn",
+      "why": "Shells at Back Stairs and Showers punish slow players."
+     },
+     {
+      "op": "fenrir",
+      "why": "Mines in Dorms and Covered Terrace cover both main sides."
+     },
+     {
+      "op": "aruni",
+      "why": "Gates fit the Dorms and terrace doors."
+     },
+     {
+      "op": "vigil",
+      "why": "Uses the long loop to the garage side without being droned."
+     }
+    ]
+   },
+   "audio": [
+    {
+     "hear": "Metal steps at the west end below you",
+     "means": "Back Stairs are used",
+     "do": "Turn to Motel Hallway 2F and ask if it is a teammate."
+    },
+    {
+     "hear": "A wide barricade breaking to the east",
+     "means": "Covered Terrace is open from outside",
+     "do": "Leave the line of the terrace door."
+    },
+    {
+     "hear": "Wood breaking under Laundry",
+     "means": "Someone is in the bedrooms",
+     "do": "Move, then decide who drops the hatch."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Which room on this side can be breached from outside?",
+     "options": [
+      "Showers",
+      "Piano Room",
+      "Dorms",
+      "Motel Hallway 2F"
+     ],
+     "right": 2,
+     "why": "Dorms has the only soft outer wall of the upper motel."
+    },
+    {
+     "q": "Replay data shows many Piano Room deaths from one place. Which one?",
+     "options": [
+      "Covered Terrace",
+      "Dorms",
+      "Back Entrance",
+      "Garage Lounge"
+     ],
+     "right": 0,
+     "why": "Covered Terrace looks straight into Piano Room through its door."
+    },
+    {
+     "q": "What can an attacker in Green Bedroom do to this site?",
+     "options": [
+      "Nothing, the floor is solid",
+      "Only open the hatch",
+      "Only shoot Laundry",
+      "Shoot up at the Piano Room bomb"
+     ],
+     "right": 3,
+     "why": "The Piano Room floor is soft over Green Bedroom, so shots reach the bomb."
+    },
+    {
+     "q": "You leave Piano Room to the south. Where does the small link take you?",
+     "options": [
+      "Dorms and Back Stairs",
+      "Showers and Games Room",
+      "Party Room and Office",
+      "Mezzanine and Shark"
+     ],
+     "right": 1,
+     "why": "It touches Showers and Games Room."
+    }
+   ],
+   "sense": [
+    {
+     "side": "attack",
+     "state": "1:20 left, 5v4. You hold Dorms with three and Covered Terrace with two. One defender is in Showers and the others are around the shared wall.",
+     "ask": "Which side moves first?",
+     "options": [
+      {
+       "do": "Dorms group clears Showers, terrace holds",
+       "good": "You remove the crossfire",
+       "bad": "It gives them time to prepare",
+       "mark": 3
+      },
+      {
+       "do": "Terrace enters Piano Room with a flash",
+       "good": "They have to turn to the east",
+       "bad": "It is the line they expect",
+       "mark": 2
+      },
+      {
+       "do": "Both sides enter at once",
+       "good": "They are surrounded",
+       "bad": "You may shoot each other through soft walls",
+       "mark": 2
+      },
+      {
+       "do": "Rotate the terrace pair to Dorms",
+       "good": "You are five together",
+       "bad": "You give away the second side",
+       "mark": 0
+      }
+     ],
+     "more": "The Showers player sees the side of anyone who enters Laundry. The terrace pair can make him turn.",
+     "flip": "If the terrace pair was only one player, Dorms should clear Showers alone and slowly."
+    },
+    {
+     "side": "defend",
+     "state": "1:50 left, 5v5. The Dorms wall is open and you hear nothing at Covered Terrace. Your roamer is in Games Room.",
+     "ask": "What does the roamer do?",
+     "options": [
+      {
+       "do": "Stay in Games Room and guard the link and the terrace",
+       "good": "Nobody can surprise Piano Room",
+       "bad": "He does not help at Dorms",
+       "mark": 3
+      },
+      {
+       "do": "Come to Showers and hold Laundry with the anchor",
+       "good": "You have more guns at the breach",
+       "bad": "The east is empty",
+       "mark": 2
+      },
+      {
+       "do": "Go down and come up Back Stairs behind them",
+       "good": "They look at Laundry",
+       "bad": "It takes fifteen seconds and may meet a trap",
+       "mark": 2
+      },
+      {
+       "do": "Rope players hunt outside through the terrace",
+       "good": "It surprises them",
+       "bad": "You leave the building against five",
+       "mark": 0
+      }
+     ],
+     "more": "A quiet terrace can be a trap for the roamer or a free way behind them. His position is valuable because they do not know it.",
+     "flip": "If a camera showed the terrace empty, going around would be a strong choice."
+    }
+   ],
+   "strategies": [
+    {
+     "id": "outback-laundry-piano-a-bunk-bed-breach",
+     "name": "Bunk Bed Breach",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "ranked",
+     "level": 2,
+     "evidence": "original",
+     "refs": [
+      "st-dorms-rauora",
+      "rr-outback"
+     ],
+     "turns": [
+      {
+       "if": "If Dorms is burning",
+       "do": "Use the time to open the outer wall. You do not need to be inside for that."
+      },
+      {
+       "if": "If the hallway is loud",
+       "do": "One gun turns to it before the panel opens."
+      }
+     ],
+     "say": [
+      "Laundry door is shut, take Dorms.",
+      "Panel opens in three, two in Laundry."
+     ],
+     "mistakes": [
+      "Closing the door while the entry player is on the wrong side.",
+      "Forgetting the second door from Dorms to Showers."
+     ],
+     "bans": [
+      {
+       "op": "rauora",
+       "swap": "osa",
+       "change": "A clear shield in the doorway does the job and lets you watch Laundry."
+      },
+      {
+       "op": "thermite",
+       "swap": "hibana",
+       "change": "She opens the outer wall from the rope without touching it."
+      }
+     ],
+     "team": [
+      {
+       "op": "rauora",
+       "role": "support",
+       "also": "Closes the Laundry door",
+       "gear": "Breach Charge",
+       "job": "Cut Dorms from Laundry.",
+       "prep": "Find the angle from the Dorms window.",
+       "early": "Fire the panel into the Laundry door.",
+       "mid": "Keep one for the Showers door.",
+       "late": "Close Motel Hallway 2F's door.",
+       "say": "Laundry door shut.",
+       "alt": "capitao",
+       "swap": "Smoke bolts block the view, but defenders can still shoot through."
+      },
+      {
+       "op": "thermite",
+       "role": "breach",
+       "also": "Dorms outer wall and planter",
+       "gear": "Smoke Grenade",
+       "job": "Open the outer wall.",
+       "prep": "Drone the wall from inside.",
+       "early": "Wait on the rope.",
+       "mid": "Place the charge after Kali.",
+       "late": "Smoke Laundry and plant.",
+       "say": "Outer wall is gone.",
+       "alt": "ace",
+       "swap": "He throws from the rope and needs the panel up for longer."
+      },
+      {
+       "op": "kali",
+       "role": "support",
+       "also": "Denial and the hallway line",
+       "gear": "Claymore",
+       "job": "Break the device on the wall.",
+       "prep": "Look from a distance at the window.",
+       "early": "Lance the wall.",
+       "mid": "Hold the hallway from Dorms.",
+       "late": "Claymore at Back Stairs.",
+       "say": "Device broken.",
+       "alt": "twitch",
+       "swap": "Her drone finds the device from inside while the others wait."
+      },
+      {
+       "op": "zero",
+       "role": "intel",
+       "also": "Camera in Laundry",
+       "gear": "Hard Breach Charge",
+       "job": "See Laundry before the panel opens.",
+       "prep": "Pick a spot in the wall.",
+       "early": "Shoot a camera into Showers.",
+       "mid": "Shoot another toward Laundry.",
+       "late": "Fire the laser at a gadget.",
+       "say": "One behind the washers.",
+       "alt": "iana",
+       "swap": "A copy walks in first and shows who shoots."
+      },
+      {
+       "op": "lion",
+       "role": "entry",
+       "also": "Scan and first in",
+       "gear": "Stun Grenade",
+       "job": "Enter Laundry first.",
+       "prep": "Count defenders.",
+       "early": "Clear Dorms by the window.",
+       "mid": "Scan before the panel opens.",
+       "late": "Go in on the scan and clear the shared hole.",
+       "say": "Scan now, two still.",
+       "alt": "blackbeard",
+       "swap": "He takes the door with his shield and does not need a scan."
+      }
+     ],
+     "basis": "A community tactic uses Rauora through the Dorms window to close the way into Laundry. We added the outer wall, the other operators and the timing.",
+     "summary": "Close the inner door of Dorms with a panel, open the outer wall in peace and then take Laundry through a hole of your choice.",
+     "needs": "A clear Dorms before the panel goes up.",
+     "prep": "Drones in Dorms, Laundry and Showers. Look for a claw on the outer wall.",
+     "early": "Rauora works from the window. Kali breaks denial and Thermite opens the outer wall.",
+     "mid": "Enter Dorms. Lion scans. Zero looks into Laundry with a camera.",
+     "late": "Open the panel, smoke and plant in Laundry on the Dorms side.",
+     "beat": "The defence ignores Dorms and comes around by Back Stairs and the hallway.",
+     "planb": "Leave the panel closed as a wall and enter by Showers.",
+     "why": "The team gets a room with a large exit next to the bomb.",
+     "weak": "Everyone is on the west side.",
+     "good": "Teams that fight for Dorms from the Laundry door."
+    },
+    {
+     "id": "outback-laundry-piano-a-picnic-first",
+     "name": "Picnic First",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "beginner",
+     "level": 1,
+     "evidence": "original",
+     "refs": [
+      "siegeiq-outback",
+      "rr-outback"
+     ],
+     "turns": [
+      {
+       "if": "If the terrace is barricaded with gadgets",
+       "do": "IQ calls them and Flores clears before anybody enters."
+      },
+      {
+       "if": "If Piano Room is empty",
+       "do": "They are in Laundry. Close the shared hole with a gun and plant."
+      }
+     ],
+     "say": [
+      "Terrace clear, two on Mezz.",
+      "Games is ours, flash Piano."
+     ],
+     "mistakes": [
+      "Everyone looking at Piano Room and nobody at Mezzanine.",
+      "Standing in the terrace door in a line."
+     ],
+     "bans": [
+      {
+       "op": "blitz",
+       "swap": "ash",
+       "change": "She breaks the soft wall from Covered Terrace to Games Room and enters fast."
+      },
+      {
+       "op": "jackal",
+       "swap": "nomad",
+       "change": "Airjabs at Mezzanine and Party Hall keep roamers away."
+      }
+     ],
+     "team": [
+      {
+       "op": "blitz",
+       "role": "entry",
+       "also": "First into Piano Room",
+       "gear": "Smoke Grenade",
+       "job": "Enter with the shield.",
+       "prep": "Drone Piano Room.",
+       "early": "Lead into Covered Terrace.",
+       "mid": "Flash the player at the shared hole.",
+       "late": "Smoke Motel Hallway 2F.",
+       "say": "Flash, going right.",
+       "alt": "montagne",
+       "swap": "He walks in slowly, and the others shoot who looks at him."
+      },
+      {
+       "op": "jackal",
+       "role": "flank",
+       "also": "Mezzanine",
+       "gear": "Claymore",
+       "job": "Stop roamers.",
+       "prep": "Drone Party Hall.",
+       "early": "Scan prints on Mezzanine.",
+       "mid": "Claymore at the Mezzanine door.",
+       "late": "Hold Covered Terrace.",
+       "say": "One went to Bull.",
+       "alt": "gridlock",
+       "swap": "Trax at both terrace doors let you turn to the site sooner."
+      },
+      {
+       "op": "iq",
+       "role": "intel",
+       "also": "Finds traps and helps the entry",
+       "gear": "Frag Grenade",
+       "job": "Find gadgets in the terrace.",
+       "prep": "Scan from outside.",
+       "early": "Break the first two gadgets.",
+       "mid": "Scan Piano Room through the wall.",
+       "late": "Frag the corner by the shared wall.",
+       "say": "Trap left of the door.",
+       "alt": "thatcher",
+       "swap": "He switches them off through the wall and the group must enter quickly."
+      },
+      {
+       "op": "flores",
+       "role": "clear",
+       "also": "Clears doors with drones",
+       "gear": "Stun Grenade",
+       "job": "Remove shields and barriers.",
+       "prep": "Mark a barrier in the terrace.",
+       "early": "Send a drone to the Piano Room door.",
+       "mid": "Send one through Games Room.",
+       "late": "Plant in Piano Room.",
+       "say": "Barrier gone, door is free.",
+       "alt": "sledge",
+       "swap": "Hammer and grenades do the same from closer."
+      },
+      {
+       "op": "zofia",
+       "role": "second",
+       "also": "Games Room wall",
+       "gear": "Hard Breach Charge",
+       "job": "Open Piano Room from Games Room.",
+       "prep": "Check if the wall is reinforced.",
+       "early": "Enter Games Room through its soft wall.",
+       "mid": "Shoot or breach the wall into Piano Room.",
+       "late": "Stun and hold the link.",
+       "say": "Games wall is open.",
+       "alt": "ash",
+       "swap": "If the wall is reinforced she must use the door instead."
+      }
+     ],
+     "basis": "Written from the floor plan and replay data that shows how strong Covered Terrace is against Piano Room. The team is ours.",
+     "summary": "Enter Covered Terrace together, clear Games Room and win Piano Room from two doors.",
+     "needs": "One player looking at Mezzanine and Party Hall all the time.",
+     "prep": "Drones in Covered Terrace, Mezzanine and Games Room.",
+     "early": "All five enter by the wide opening. Two turn to Mezzanine.",
+     "mid": "Two take Games Room from Mechanical Bull or through its soft wall. The others hold the Piano Room door.",
+     "late": "Flash from both sides, plant in Piano Room and hold from Covered Terrace.",
+     "beat": "Roamers from Office and Party Hall hit the group from behind.",
+     "planb": "Open the Games Room wall into Piano Room and stay out of the door.",
+     "why": "It is one wide entrance, and two doors to the site are close to it.",
+     "weak": "The west side is free, so defenders can leave by the hallway and return.",
+     "good": "Teams that stack Dorms and Back Stairs."
+    },
+    {
+     "id": "outback-laundry-piano-a-knock-from-downstairs",
+     "name": "Knock from Downstairs",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "coordinated",
+     "level": 3,
+     "evidence": "original",
+     "refs": [
+      "rr-outback"
+     ],
+     "turns": [
+      {
+       "if": "If they drop the hatch",
+       "do": "Good. Hold Closet and tell the window pair to go in."
+      },
+      {
+       "if": "If Back Stairs are full of traps",
+       "do": "Use the Dorms breach for all five."
+      }
+     ],
+     "say": [
+      "Under the piano, shooting now.",
+      "They moved to Showers, window pair go."
+     ],
+     "mistakes": [
+      "Buck and Ash shooting under the same room.",
+      "Climbing Back Stairs one at a time."
+     ],
+     "bans": [
+      {
+       "op": "buck",
+       "swap": "ram",
+       "change": "Ram's robots work on floors and not on ceilings, so send him upstairs and let Ash work below."
+      },
+      {
+       "op": "striker",
+       "swap": "ace",
+       "change": "He opens the Dorms wall from a rope and enters after it."
+      }
+     ],
+     "team": [
+      {
+       "op": "buck",
+       "role": "vertical",
+       "also": "Ceiling under Laundry",
+       "gear": "Claymore",
+       "job": "Move the Laundry anchor.",
+       "prep": "Mark the bomb from below.",
+       "early": "Clear Red Bedroom.",
+       "mid": "Open the ceiling under Laundry's east side.",
+       "late": "Shoot at the shared hole.",
+       "say": "Laundry bomb is open from below.",
+       "alt": "maverick",
+       "swap": "He cannot reach the ceiling, so he takes the Dorms wall and Ash works alone below."
+      },
+      {
+       "op": "ash",
+       "role": "second",
+       "also": "Ceiling under Piano Room",
+       "gear": "Breach Charge",
+       "job": "Move the Piano anchor.",
+       "prep": "Drone Green Bedroom.",
+       "early": "Clear Bathroom and Green Bedroom.",
+       "mid": "One round under the bomb.",
+       "late": "Hold Closet against a drop.",
+       "say": "Piano floor is open.",
+       "alt": "fuze",
+       "swap": "He goes above and uses the wall from Games Room for a cluster."
+      },
+      {
+       "op": "nokk",
+       "role": "flank",
+       "also": "Reception and Back Stairs",
+       "gear": "Impact EMP Grenade",
+       "job": "Protect the lower pair.",
+       "prep": "Drone Reception.",
+       "early": "Hold Motel Hallway 1F in silence.",
+       "mid": "Clear Back Stairs.",
+       "late": "Enter Motel Hallway 2F.",
+       "say": "Stairs clear, nobody saw me.",
+       "alt": "nomad",
+       "swap": "Airjabs at Reception and Back Stairs, then she joins the climb."
+      },
+      {
+       "op": "striker",
+       "role": "breach",
+       "also": "Dorms wall and planter",
+       "gear": "Hard Breach Charge",
+       "job": "Open Dorms and plant.",
+       "prep": "Drone Dorms.",
+       "early": "Show yourself at the window.",
+       "mid": "Breach the outer wall.",
+       "late": "Plant in Laundry.",
+       "say": "Dorms open, going in.",
+       "alt": "thermite",
+       "swap": "He opens the wall faster and has a second charge for the hallway wall."
+      },
+      {
+       "op": "brava",
+       "role": "intel",
+       "also": "North window and gadgets",
+       "gear": "Smoke Grenade",
+       "job": "Take or break a gadget in the hallway.",
+       "prep": "Pick a gadget near the window.",
+       "early": "Send a drone in by the north window.",
+       "mid": "Use the stolen gadget.",
+       "late": "Smoke the hallway for the climb.",
+       "say": "Their mine works for us.",
+       "alt": "twitch",
+       "swap": "She only breaks it, so hit the one on Back Stairs."
+      }
+     ],
+     "basis": "Written from the floor plan. Laundry and Piano Room have soft floors over the bedrooms, including under both bombs. The team is ours.",
+     "summary": "Take the bedrooms, open the ceiling under both bombs and climb Back Stairs only when the anchors have moved.",
+     "needs": "Reception closed off and a pair above that keeps the windows busy.",
+     "prep": "Drones in Red Bedroom, Green Bedroom and Laundry.",
+     "early": "Three enter Back Entrance and Bathroom. Two show themselves at Dorms and the north window.",
+     "mid": "Buck opens the ceiling under Laundry. Ash opens it under Piano Room.",
+     "late": "Striker breaches Dorms or the stairs group enters the hallway. Plant where nobody stands.",
+     "beat": "Two defenders drop the hatch into Closet and fight on the first floor.",
+     "planb": "If the bedrooms are lost, the window pair starts the attack from Dorms at once.",
+     "why": "Anchors here prepare for doors and ropes. Shots through the floor break that setup without a risk.",
+     "weak": "Back Stairs are the only inside way up from there.",
+     "good": "Teams with shields, barriers and mirrors on the site."
+    },
+    {
+     "id": "outback-laundry-piano-d-yellow-stairs-toll",
+     "name": "Yellow Stairs Toll",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "ranked",
+     "level": 2,
+     "evidence": "ranked",
+     "refs": [
+      "ss-yellow",
+      "rr-outback"
+     ],
+     "turns": [
+      {
+       "if": "If Dorms opens",
+       "do": "Tubarão freezes the entry and Thorn's shells become the second line."
+      },
+      {
+       "if": "If the terrace opens",
+       "do": "Vigil comes from Mechanical Bull behind them."
+      }
+     ],
+     "say": [
+      "Back Stairs shell, one player.",
+      "Hatch is my exit, do not block it."
+     ],
+     "mistakes": [
+      "Putting every trap at the top of Back Stairs.",
+      "Vigil fighting in Garage while the site is under attack."
+     ],
+     "bans": [
+      {
+       "op": "tubarao",
+       "swap": "mute",
+       "change": "Jammers hold the Dorms wall but do not slow the players."
+      },
+      {
+       "op": "fenrir",
+       "swap": "lesion",
+       "change": "His mines hurt and warn, but the player can still see."
+      }
+     ],
+     "team": [
+      {
+       "op": "tubarao",
+       "role": "deny",
+       "also": "Dorms wall",
+       "gear": "Nitro Cell",
+       "job": "Delay the outer wall.",
+       "prep": "Reinforce the Dorms wall and learn the throw.",
+       "early": "Hold Laundry from the Showers side.",
+       "mid": "Freeze the charge on the wall.",
+       "late": "Freeze the plant.",
+       "say": "Wall is frozen.",
+       "alt": "bandit",
+       "swap": "He tricks the Dorms wall and has to leave before they enter by the window."
+      },
+      {
+       "op": "thorn",
+       "role": "area",
+       "also": "Back Stairs and Showers",
+       "gear": "Observation Blocker",
+       "job": "Punish players who stop.",
+       "prep": "Cut the small shared hole, then place shells on Back Stairs and in Showers.",
+       "early": "Hold Piano Room.",
+       "mid": "Add the last shell at the shared hole.",
+       "late": "Hold the link.",
+       "say": "Shell in Showers.",
+       "alt": "kapkan",
+       "swap": "Traps on the frames work once each and need no timing."
+      },
+      {
+       "op": "fenrir",
+       "role": "area",
+       "also": "Dorms and terrace mines",
+       "gear": "Bulletproof Camera",
+       "job": "Blind the first player in.",
+       "prep": "Mines in Dorms, Covered Terrace and the hallway.",
+       "early": "Switch on the mine at the loud side.",
+       "mid": "Change it when they rotate.",
+       "late": "Hold the hatch.",
+       "say": "Terrace mine on.",
+       "alt": "ela",
+       "swap": "Stuns replace the blind effect, but they go off without your control."
+      },
+      {
+       "op": "aruni",
+       "role": "anchor",
+       "also": "Gates on the doors",
+       "gear": "Barbed Wire",
+       "job": "Protect Piano Room.",
+       "prep": "Gates at the terrace door, the Dorms door and Showers.",
+       "early": "Hold the corner by the shared wall.",
+       "mid": "Restore gates.",
+       "late": "Hold the terrace door.",
+       "say": "Terrace gate hit.",
+       "alt": "castle",
+       "swap": "Panels make the doors solid and leave Motel Hallway 2F as the only open way."
+      },
+      {
+       "op": "vigil",
+       "role": "roam",
+       "also": "Bull and Mezzanine",
+       "gear": "Impact Grenade",
+       "job": "Come from behind the terrace group.",
+       "prep": "Open Games Room to Mechanical Bull.",
+       "early": "Wait in Mechanical Bull.",
+       "mid": "Hit Covered Terrace.",
+       "late": "Return through Games Room.",
+       "say": "Two at the terrace, I am behind.",
+       "alt": "caveira",
+       "swap": "She wins alone against one player but must avoid a group."
+      }
+     ],
+     "basis": "A named creator traps Back Stairs, closes the Dorms outer wall and keeps a small rotate and the Piano hatch, with Tubarão, Thorn, Fenrir, Aruni and Vigil. We use that five and wrote our own jobs and timings.",
+     "summary": "Every quiet way into the motel costs time. The team fights only when a trap has gone off.",
+     "needs": "The hatch kept open and traps placed where drones do not look first.",
+     "prep": "Reinforce Dorms, the Games Room walls and the bomb side of Laundry. Leave a small shared hole.",
+     "early": "Vigil roams Mechanical Bull. The others hold the site and listen.",
+     "mid": "Aruni and Fenrir answer the side that opens. Tubarão saves a freeze for the wall.",
+     "late": "Two hold the shared hole and one drops the hatch to shoot from below.",
+     "beat": "Attackers clear the traps from ropes and enter with everything at 1:00.",
+     "planb": "Give up Laundry and hold Piano Room from Games Room and the hatch.",
+     "why": "The stairs and the hallway are long and narrow, so slow and blind work better than guns.",
+     "weak": "A team with drones and patience removes most of it.",
+     "good": "Fast groups that use Back Stairs and the north window."
+    },
+    {
+     "id": "outback-laundry-piano-d-motel-night-shift",
+     "name": "Motel Night Shift",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "beginner",
+     "level": 1,
+     "evidence": "original",
+     "refs": [
+      "st-frost-stairs",
+      "rr-outback"
+     ],
+     "turns": [
+      {
+       "if": "If a mat holds someone in the hallway",
+       "do": "The nearest player shoots and the others keep their side."
+      },
+      {
+       "if": "If the terrace is smoked",
+       "do": "Warden looks through it and calls."
+      }
+     ],
+     "say": [
+      "Mat on Back Stairs.",
+      "Dorms is open, hold the door from Showers."
+     ],
+     "mistakes": [
+      "Standing in the line of the terrace door.",
+      "Two players running down for one attacker in the bedrooms."
+     ],
+     "bans": [
+      {
+       "op": "frost",
+       "swap": "kapkan",
+       "change": "Traps go on the Showers window, the north window and the Dorms door."
+      },
+      {
+       "op": "warden",
+       "swap": "maestro",
+       "change": "An Evil Eye in Covered Terrace also sees through smoke, but it can be broken."
+      }
+     ],
+     "team": [
+      {
+       "op": "frost",
+       "role": "area",
+       "also": "Hallway and stairs mats",
+       "gear": "Deployable Shield",
+       "job": "Slow the west entries.",
+       "prep": "Mats on Back Stairs, under the north window and under the Showers window.",
+       "early": "Hold the hallway from Piano Room.",
+       "mid": "Shoot trapped players.",
+       "late": "Shield at the shared hole.",
+       "say": "Mat under the north window.",
+       "alt": "lesion",
+       "swap": "Mines on the same spots hurt but do not hold."
+      },
+      {
+       "op": "mute",
+       "role": "deny",
+       "also": "Dorms wall and drones",
+       "gear": "Nitro Cell",
+       "job": "Keep Dorms closed.",
+       "prep": "Jam both outer panels and Back Stairs.",
+       "early": "Shoot drones in Laundry.",
+       "mid": "Leave Dorms when it opens.",
+       "late": "Nitro on the Laundry bomb.",
+       "say": "Dorms is jammed.",
+       "alt": "kaid",
+       "swap": "One claw covers the Dorms wall and another the Games Room wall."
+      },
+      {
+       "op": "warden",
+       "role": "shallow",
+       "also": "Covered Terrace",
+       "gear": "Observation Blocker",
+       "job": "Win the smoke fight.",
+       "prep": "Block drones at the terrace door.",
+       "early": "Hold Games Room.",
+       "mid": "Turn on the glasses when smoke lands.",
+       "late": "Hold the link.",
+       "say": "Two behind the smoke.",
+       "alt": "smoke",
+       "swap": "Gas in Covered Terrace stops the push for a while without a fight."
+      },
+      {
+       "op": "sentry",
+       "role": "flex",
+       "also": "Fills the gap",
+       "gear": "Deployable Shield",
+       "job": "Hold Piano Room and help.",
+       "prep": "Shield near the shared wall.",
+       "early": "Watch the terrace from the side.",
+       "mid": "Go where a trap sounds.",
+       "late": "Drop the hatch if needed.",
+       "say": "Piano is quiet, moving to you.",
+       "alt": "rook",
+       "swap": "Armor gives every player more time and he can hold Piano Room."
+      },
+      {
+       "op": "jager",
+       "role": "projectile",
+       "also": "Protects traps and corners",
+       "gear": "Bulletproof Camera",
+       "job": "Stop grenades.",
+       "prep": "Systems in Piano Room, Laundry and Games Room.",
+       "early": "Hold Showers.",
+       "mid": "Trade with Mute.",
+       "late": "Hold Laundry.",
+       "say": "Two grenades stopped in Laundry.",
+       "alt": "wamai",
+       "swap": "Discs move grenades to one spot, so do not stand under them."
+      }
+     ],
+     "basis": "A community tactic places Frost mats in the motel hallway and on Back Stairs. The rest of the team and the simple rules are ours.",
+     "summary": "Mats, wire and jammers protect the west. Two players watch the terrace from safe corners.",
+     "needs": "Everyone staying west of Mechanical Bull.",
+     "prep": "Reinforce the Dorms outer wall, the hallway wall of Laundry and the Games Room wall. Open the shared wall.",
+     "early": "Frost and Mute look west. Warden and Sentry look east. Jäger floats.",
+     "mid": "Give up Dorms when it opens. Do not give up Showers.",
+     "late": "Hold Piano Room and Laundry through the shared hole.",
+     "beat": "Attackers open the floor from the bedrooms.",
+     "planb": "Sentry drops by the hatch and clears Green Bedroom while the rest change rooms.",
+     "why": "Jobs are fixed, so nobody has to guess where to look.",
+     "weak": "Nobody watches the first floor.",
+     "good": "Rope entries by the windows."
+    },
+    {
+     "id": "outback-laundry-piano-d-mezzanine-reception",
+     "name": "Mezzanine Welcome",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "coordinated",
+     "level": 3,
+     "evidence": "original",
+     "refs": [
+      "rr-outback",
+      "siegeiq-outback"
+     ],
+     "turns": [
+      {
+       "if": "If ropes appear on the west",
+       "do": "Alibi returns at once and Caveira goes around."
+      },
+      {
+       "if": "If the terrace is ignored for forty seconds",
+       "do": "Both come home."
+      }
+     ],
+     "say": [
+      "Three in terrace, wait for my shot.",
+      "West is real, come back."
+     ],
+     "mistakes": [
+      "Shooting at the first player and showing the trap.",
+      "Caveira interrogating while others are still close."
+     ],
+     "bans": [
+      {
+       "op": "caveira",
+       "swap": "oryx",
+       "change": "He reaches the terrace through a wall and does not have to be silent."
+      },
+      {
+       "op": "echo",
+       "swap": "maestro",
+       "change": "Cameras burn the planter instead of stopping the plant."
+      }
+     ],
+     "team": [
+      {
+       "op": "caveira",
+       "role": "roam",
+       "also": "Mezzanine",
+       "gear": "Impact Grenade",
+       "job": "Close the trap from behind.",
+       "prep": "Hide near Shark Stairs.",
+       "early": "Stay silent on Mezzanine.",
+       "mid": "Shoot when Alibi does.",
+       "late": "Go around by Back Stairs.",
+       "say": "They passed me, all looking west.",
+       "alt": "ela",
+       "swap": "A mine at Mezzanine closes the way out for them."
+      },
+      {
+       "op": "alibi",
+       "role": "shallow",
+       "also": "Games Room",
+       "gear": "Proximity Alarm",
+       "job": "Shoot the side of the terrace.",
+       "prep": "Prisma in Covered Terrace and one in Dorms.",
+       "early": "Hold the hole from Games Room.",
+       "mid": "Fire when they shoot the prisma.",
+       "late": "Hold the link.",
+       "say": "They shot the fake.",
+       "alt": "pulse",
+       "swap": "He reads heartbeats in the terrace and brings nitro for the group."
+      },
+      {
+       "op": "solis",
+       "role": "intel",
+       "also": "Ropes and gadgets",
+       "gear": "Impact Grenade",
+       "job": "Tell the team which side is real.",
+       "prep": "Open Games Room to the terrace.",
+       "early": "Scan the west wall from Laundry.",
+       "mid": "Call the breacher.",
+       "late": "Hold Showers.",
+       "say": "Charge ready outside Dorms.",
+       "alt": "valkyrie",
+       "swap": "Cameras outside Dorms and in Reception give the same warning."
+      },
+      {
+       "op": "echo",
+       "role": "support",
+       "also": "Drone on the bombs",
+       "gear": "Deployable Shield",
+       "job": "Stop the plant.",
+       "prep": "Shield in Laundry facing Dorms.",
+       "early": "Drone in Motel Hallway 2F.",
+       "mid": "Bring it to the bomb.",
+       "late": "Burst the planter.",
+       "say": "I can stop one more plant.",
+       "alt": "tubarao",
+       "swap": "A freeze in the bomb area delays it and slows the cover."
+      },
+      {
+       "op": "smoke",
+       "role": "anchor",
+       "also": "Dorms door and plant",
+       "gear": "Barbed Wire",
+       "job": "Hold the west alone.",
+       "prep": "Wire the Dorms door.",
+       "early": "Hold Laundry's door from inside.",
+       "mid": "Gas Dorms when it is full.",
+       "late": "Gas the bomb.",
+       "say": "Dorms is gassed.",
+       "alt": "goyo",
+       "swap": "Fire in Dorms has to be set before the round, with one canister kept for the bomb."
+      }
+     ],
+     "basis": "Written from the floor plan and replay data that shows attackers dying in Covered Terrace to shots from Mezzanine and Piano Room. This plan sets up both ends.",
+     "summary": "Leave the terrace door open and shoot it from two sides. The west side is held by drones and gas.",
+     "needs": "Two patient players east of the terrace and a clear rule for coming home.",
+     "prep": "Reinforce Dorms and the hallway wall. Open Games Room to Covered Terrace and the shared wall.",
+     "early": "Caveira and Alibi play Mezzanine and Games Room. Solis scans for ropes. Echo and Smoke stay.",
+     "mid": "If the terrace is attacked, both sides fire at once. If Dorms is attacked, the east pair goes around by Back Stairs.",
+     "late": "Smoke holds the plant and Echo stops the defuser from being set.",
+     "beat": "Attackers enter by Dorms and leave one player at Mezzanine to hold your pair.",
+     "planb": "Call the pair home through Games Room and defend Piano Room only.",
+     "why": "The terrace is wide and comfortable for attackers, so many teams choose it without looking back.",
+     "weak": "Two players are far from Dorms.",
+     "good": "Groups that take Covered Terrace with three or more."
+    }
+   ]
+  },
+  {
+   "id": "outback-party-office",
+   "name": "Party Room / Office",
+   "floor": "2F",
+   "rooms": [
+    "Party Room",
+    "Office"
+   ],
+   "overview": "The garage side site lies on the top floor over Mechanic Shop and Restaurant. Its weak side is Office Supplies, a small room with a soft outside wall and a door to each bomb room. Both bomb rooms can also be shot from below, so defenders have to share their attention between the outside, Mechanical Bull and the floor.",
+   "key": [
+    "Office Supplies. It has the outside breach and a door to each bomb room.",
+    "Garage Lounge. It has two outside windows, the top of Garage Stairs and a door into Office next to the bomb.",
+    "Mechanical Bull. It has a door to Office and a soft wall into Party Room.",
+    "Party Hall. It leads to Party Room from the north and joins Mezzanine and Mechanical Bull.",
+    "The shared wall. It is soft on the Mechanical Bull side and is the short way between the bombs.",
+    "Mechanic Shop and Restaurant below. Office can be opened everywhere, and most of Party Room too."
+   ],
+   "attack": {
+    "mistakes": [
+     "Opening Office Supplies and running in while both inner doors are held.",
+     "Taking Mechanical Bull without a look at Office. Many attackers die there from that door.",
+     "Leaving Garage Stairs free during an Office plant."
+    ],
+    "counter": [
+     {
+      "if": "If the outer wall has power",
+      "do": "Use Garage Lounge and clear the device from Office Supplies' south door."
+     },
+     {
+      "if": "If Mechanical Bull is peeked through soft walls",
+      "do": "Stay out and grenade the holes from the window."
+     },
+     {
+      "if": "If the defence plays below",
+      "do": "Hold both staircases for a moment. They have to come up to stop the plant."
+     }
+    ],
+    "plan": "Take Garage Lounge or Mechanical Bull first, then open Office Supplies while a second side holds the defenders. Plant in Office close to Garage Lounge, or in Party Room if the defence has moved south.",
+    "intel": "Drone Garage, Garage Lounge and Mechanical Bull. A guide for this site tells defenders to close the garage and peek into Mechanical Bull, so check both early.",
+    "entry": "Garage Lounge and Mechanical Bull have windows. Garage leads up by Garage Stairs. Shark Stairs lead to Mezzanine and Party Hall.",
+    "utility": "Look for a claw or jammer in Office Supplies and mats under the Garage Lounge windows. Drones can also find holes into Office from the roof side, as a community clip shows.",
+    "breach": "The outer wall of Office Supplies is the main breach. The wall from Mechanical Bull to Party Room is the second. The wall from Garage Lounge to Office helps when the door is blocked.",
+    "vertical": "From Mechanic Shop you can shoot the Office bomb, and from Restaurant the Party Room bomb. This is also a good way to cover the defuser.",
+    "flank": "Garage Stairs and Shark Stairs lead behind you. If you attack from Garage Lounge, the first is right at your back.",
+    "time": "Garage or Mechanical Bull by 1:50. Office Supplies should open by 1:15, because the room must be cleared after the breach.",
+    "plant": "The Office bomb is near the Garage Lounge door. The Party Room bomb is in the middle of the room, so it needs smoke.",
+    "post": "For Office hold from Garage Lounge and below. For Party Room hold from Office Supplies and Party Hall.",
+    "switch": "If Garage is locked, stop working on it. Take the Mechanical Bull window and come from the other side.",
+    "solo": "Go to Mechanic Shop and open the Office floor. You stop the anchor from playing by the bomb, and Bike Repair gives you a way out."
+   },
+   "defend": {
+    "walls": [
+     {
+      "what": "The outer wall of Office Supplies, both panels",
+      "why": "It is the main breach and opens a room that touches both bombs.",
+      "who": "Kaid, Mute or Bandit"
+     },
+     {
+      "what": "The outer wall of Garage, both panels",
+      "why": "A named guide closes it, so the stairs below Garage Lounge stay quiet for longer.",
+      "who": "A roamer in Garage"
+     },
+     {
+      "what": "Party Room to Mechanical Bull",
+      "why": "Close the middle and leave a low gap if you want to peek.",
+      "who": "The Party Room anchor"
+     },
+     {
+      "what": "Office Supplies to Garage Lounge",
+      "why": "It stops shots through the small room.",
+      "who": "The Office anchor"
+     }
+    ],
+    "mistakes": [
+     "Fighting in Garage until the only way back is watched.",
+     "Standing in Mechanical Bull instead of shooting into it.",
+     "Both anchors in Office while Party Room is open from the north."
+    ],
+    "adapt": [
+     {
+      "if": "If they take Garage first",
+      "do": "Close Garage Stairs with gadgets and wait in Office, not in Garage Lounge."
+     },
+     {
+      "if": "If they open Office Supplies",
+      "do": "Hold its two inner doors. The attackers have to choose one."
+     },
+     {
+      "if": "If they come by Mezzanine",
+      "do": "Move the Office player to the Mechanical Bull door for a crossfire."
+     },
+     {
+      "if": "If shots come from below",
+      "do": "Change bomb rooms and send one player down to stop them."
+     }
+    ],
+    "plan": "Close Office Supplies and slow Garage. Hold Mechanical Bull with angles from Office and Party Room without standing in it. Fall back into the bomb room that the attack did not choose.",
+    "openings": "Open the shared wall near Mechanical Bull or keep the way through Office Supplies safe. You need one of them all round.",
+    "hatches": "There is no hatch in the bomb rooms. The Bull hatch leads down to Kitchen and is a quick exit for a roamer.",
+    "vertical": "Office is soft everywhere. If attackers are in Mechanic Shop, leave the bomb corner and shoot down only after a call.",
+    "intel": "Cameras in Garage, outside Office Supplies and on Mezzanine show the three usual starts.",
+    "deny": "Put the best denial on Office Supplies. The Garage wall gets the second device.",
+    "area": "Garage Stairs and Office Supplies are narrow and fit traps, fire or gas.",
+    "roam": "Garage, Mechanic Shop and Restaurant are the loop below. Return by Garage Stairs or Shark Stairs, whichever the attack does not use.",
+    "anchor": "The Office anchor stays off the Garage Lounge door. The Party Room anchor uses the south-east side near Office Supplies.",
+    "late": "Keep a gun in Office Supplies if it still belongs to you. It reaches both bombs and nobody can pass it unseen.",
+    "retake": "Use Office Supplies and Mechanical Bull at once. A player in Mechanic Shop can shoot at an Office defuse.",
+    "solo": "Hold Party Hall. You protect Party Room, hear Mezzanine and can look into Mechanical Bull."
+   },
+   "ops": {
+    "attack": [
+     {
+      "op": "buck",
+      "why": "He is in a known Garage take for this site and also opens the floor from below."
+     },
+     {
+      "op": "montagne",
+      "why": "Walks up Garage Stairs in front of the group."
+     },
+     {
+      "op": "zero",
+      "why": "A November 2026 clip shows his cameras in Party Room and Office."
+     },
+     {
+      "op": "twitch",
+      "why": "Small drones find holes into Office."
+     },
+     {
+      "op": "hibana",
+      "why": "Opens Office Supplies from outside at a distance."
+     },
+     {
+      "op": "capitao",
+      "why": "Fire at the Garage Lounge door moves the Office anchor."
+     }
+    ],
+    "defend": [
+     {
+      "op": "kaid",
+      "why": "One claw covers Office Supplies and another the Garage wall."
+     },
+     {
+      "op": "valkyrie",
+      "why": "Cameras in Garage and outside, plus nitro for Mechanical Bull."
+     },
+     {
+      "op": "mute",
+      "why": "A named guide uses him on the walls of this site."
+     },
+     {
+      "op": "frost",
+      "why": "Mats under the Garage Lounge windows punish ropes."
+     },
+     {
+      "op": "aruni",
+      "why": "A community tip has her play an off-angle in Party Room."
+     },
+     {
+      "op": "skopos",
+      "why": "One shell below and one on site shorten the way home."
+     }
+    ]
+   },
+   "audio": [
+    {
+     "hear": "Heavy steps under Office",
+     "means": "Someone is in Mechanic Shop",
+     "do": "Leave the bomb corner by the Garage Lounge door."
+    },
+    {
+     "hear": "Rope sounds on the east side",
+     "means": "A player is at the Office Supplies wall",
+     "do": "Check denial and hold the inner doors."
+    },
+    {
+     "hear": "Steps on Garage Stairs",
+     "means": "The push from Garage has started, or a teammate returns",
+     "do": "Ask first, then hold the Office door from inside."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Which small room touches both bomb rooms and has a soft outside wall?",
+     "options": [
+      "Garage Lounge",
+      "Office Supplies",
+      "Party Hall",
+      "Mechanical Bull"
+     ],
+     "right": 1,
+     "why": "Office Supplies has the outside wall and a door to each bomb room."
+    },
+    {
+     "q": "Where is the Office bomb?",
+     "options": [
+      "By the Mechanical Bull door",
+      "In the north-east corner",
+      "In Office Supplies",
+      "Near the Garage Lounge door"
+     ],
+     "right": 3,
+     "why": "It sits on the south side beside the Garage Lounge door."
+    },
+    {
+     "q": "From which room do you shoot at the Party Room bomb from below?",
+     "options": [
+      "Restaurant",
+      "Garage",
+      "Bike Repair",
+      "Reception"
+     ],
+     "right": 0,
+     "why": "Restaurant lies under Party Room."
+    },
+    {
+     "q": "Many attackers die in Mechanical Bull. From where are they shot?",
+     "options": [
+      "From the roof",
+      "From Kitchen through the hatch",
+      "From Office and Party Hall",
+      "From Dorms"
+     ],
+     "right": 2,
+     "why": "Replay data points to Office and Party Hall, which look in from two sides."
+    }
+   ],
+   "sense": [
+    {
+     "side": "attack",
+     "state": "1:15 left, 4v4. You own Garage and Garage Lounge. Office Supplies is reinforced and quiet. Two defenders are in Office.",
+     "ask": "How do you take Office?",
+     "options": [
+      {
+       "do": "Send one to Mechanic Shop to open the floor, then enter",
+       "good": "The bomb corner becomes unsafe",
+       "bad": "You wait fifteen seconds",
+       "mark": 3
+      },
+      {
+       "do": "Smoke the door and plant fast",
+       "good": "The bomb is two steps inside",
+       "bad": "Two guns shoot into the smoke",
+       "mark": 1
+      },
+      {
+       "do": "Open the soft wall beside the door for a second line",
+       "good": "They must watch two holes",
+       "bad": "The noise tells them where",
+       "mark": 2
+      },
+      {
+       "do": "Send two around to Mechanical Bull",
+       "good": "They are attacked from both doors",
+       "bad": "It leaves two in the Lounge",
+       "mark": 2
+      }
+     ],
+     "more": "The door from Garage Lounge is close to the bomb but both defenders look at it. Another angle is worth ten seconds.",
+     "flip": "If the shop below was already yours, opening the floor would be the best start."
+    },
+    {
+     "side": "defend",
+     "state": "0:55 left, 3v4. Office Supplies has been opened. You hold Party Room, one teammate is in Office and one is in Mechanic Shop.",
+     "ask": "Where does the fight happen?",
+     "options": [
+      {
+       "do": "Pull the Office player to Party Room and keep the shop player below Office",
+       "good": "You have two guns on Supplies and one under the other bomb",
+       "bad": "Office is free to enter",
+       "mark": 3
+      },
+      {
+       "do": "Both stay and hold their own door of Supplies",
+       "good": "They face a crossfire",
+       "bad": "One lost fight opens everything",
+       "mark": 2
+      },
+      {
+       "do": "Bring the shop player up Garage Stairs",
+       "good": "You are three on site",
+       "bad": "He may meet them in Garage Lounge",
+       "mark": 1
+      },
+      {
+       "do": "Attack Office Supplies together",
+       "good": "You can win before they settle",
+       "bad": "The breach line from outside is open",
+       "mark": 1
+      }
+     ],
+     "more": "Office Supplies lets them choose. The player below is your surprise, but only for one of the two bombs.",
+     "flip": "At even numbers it would be fair to hold both rooms."
+    }
+   ],
+   "strategies": [
+    {
+     "id": "outback-party-office-a-rent-the-garage",
+     "name": "Rent the Garage",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "coordinated",
+     "level": 3,
+     "evidence": "original",
+     "refs": [
+      "st-garage-take",
+      "rr-outback"
+     ],
+     "turns": [
+      {
+       "if": "If Garage has power",
+       "do": "Enter through Waiting Room and Bike Repair and come to the stairs from there."
+      },
+      {
+       "if": "If Garage Lounge is empty",
+       "do": "Do not rush. Look at Office through Buck's holes first."
+      }
+     ],
+     "say": [
+      "Garage is ours, Bike Repair closed.",
+      "Going up behind Monty, Buck keep shooting."
+     ],
+     "mistakes": [
+      "Splitting between Garage and Mechanical Bull.",
+      "Leaving Bike Repair open while everyone climbs."
+     ],
+     "bans": [
+      {
+       "op": "montagne",
+       "swap": "blackbeard",
+       "change": "He leads up the stairs with less cover, so flash the top first."
+      },
+      {
+       "op": "capitao",
+       "swap": "fuze",
+       "change": "One cluster through the Garage Lounge wall clears the bomb corner."
+      }
+     ],
+     "team": [
+      {
+       "op": "montagne",
+       "role": "entry",
+       "also": "Leads into Garage and up the stairs",
+       "gear": "Smoke Grenade",
+       "job": "Take the first shots.",
+       "prep": "Watch the stairs on a drone.",
+       "early": "Walk into Garage.",
+       "mid": "Climb Garage Stairs first.",
+       "late": "Stand in the Office door.",
+       "say": "Shield on the stairs, follow.",
+       "alt": "blitz",
+       "swap": "He can blind the top of the stairs but should not stay in the door."
+      },
+      {
+       "op": "thermite",
+       "role": "breach",
+       "also": "Garage wall and plant",
+       "gear": "Stun Grenade",
+       "job": "Open Garage and plant in Office.",
+       "prep": "Look for power on the wall.",
+       "early": "Open the outer wall.",
+       "mid": "Climb third.",
+       "late": "Plant by the Garage Lounge door.",
+       "say": "Garage open.",
+       "alt": "hibana",
+       "swap": "She opens it farther away and joins after the smoke."
+      },
+      {
+       "op": "buck",
+       "role": "vertical",
+       "also": "Office floor",
+       "gear": "Stun Grenade",
+       "job": "Open the bomb corner from below.",
+       "prep": "Listen in Mechanic Shop.",
+       "early": "Clear Bike Repair.",
+       "mid": "Shoot the ceiling by the south wall.",
+       "late": "Hold the defuser from below.",
+       "say": "Office corner is open.",
+       "alt": "ash",
+       "swap": "Two rounds open the corner, then she guards the shop."
+      },
+      {
+       "op": "nomad",
+       "role": "flank",
+       "also": "Bike Repair and stairs",
+       "gear": "Breach Charge",
+       "job": "Protect the way behind you.",
+       "prep": "Drone Reception.",
+       "early": "Airjab in Bike Repair.",
+       "mid": "Airjab at Garage Lounge's west side.",
+       "late": "Stay with Buck.",
+       "say": "Nobody comes through Bike Repair.",
+       "alt": "gridlock",
+       "swap": "Trax fill Bike Repair and leave her free to climb."
+      },
+      {
+       "op": "capitao",
+       "role": "support",
+       "also": "Fire and smoke in Office",
+       "gear": "Claymore",
+       "job": "Move the anchor and hide the plant.",
+       "prep": "Find his corner.",
+       "early": "Follow Montagne.",
+       "mid": "Fire at the bomb corner.",
+       "late": "Smoke the Office Supplies door.",
+       "say": "Fire first, then smoke.",
+       "alt": "sens",
+       "swap": "Light hides the plant but will not move the anchor."
+      }
+     ],
+     "basis": "A community tactic for five players takes Garage first and plants in Office with Buck, Nomad, Montagne, Capitão and Thermite. We keep that five. Jobs, order and fallbacks are written by us.",
+     "summary": "Win Garage and the stairs as one group, then use the floor and Garage Lounge to plant in Office.",
+     "needs": "All five in Garage at the start and nobody chasing toward Kitchen.",
+     "prep": "Drones in Garage, Garage Lounge and Mechanic Shop.",
+     "early": "Open the Garage wall. Montagne goes in first and Nomad closes Bike Repair.",
+     "mid": "Buck opens the Office floor from Mechanic Shop. Montagne leads up Garage Stairs.",
+     "late": "Fire on the anchor, smoke on Office Supplies' door and a plant beside Garage Lounge.",
+     "beat": "The defence closes Garage with claws and waits above the stairs.",
+     "planb": "Use the Garage Lounge windows for three and leave Buck below with Nomad.",
+     "why": "The Office bomb is close to the stairs, and the shop under it belongs to the same group.",
+     "weak": "Party Room is never attacked, so its defenders can come to help.",
+     "good": "Teams that put their numbers in Mechanical Bull and Party Hall."
+    },
+    {
+     "id": "outback-party-office-a-supply-run",
+     "name": "Supply Run",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "beginner",
+     "level": 1,
+     "evidence": "original",
+     "refs": [
+      "rr-outback"
+     ],
+     "turns": [
+      {
+       "if": "If both doors are held",
+       "do": "Do not enter. Make them stay there and let the Lounge pair work."
+      },
+      {
+       "if": "If Party Room is empty",
+       "do": "Go in at once and look at Party Hall."
+      }
+     ],
+     "say": [
+      "Supplies open, holding both doors.",
+      "Party is empty, planting there."
+     ],
+     "mistakes": [
+      "The Lounge pair joining the breach too early.",
+      "Entering Office Supplies one at a time."
+     ],
+     "bans": [
+      {
+       "op": "hibana",
+       "swap": "ace",
+       "change": "He throws from a rope beside the wall and needs two devices."
+      },
+      {
+       "op": "finka",
+       "swap": "lion",
+       "change": "A scan at the breach shows if somebody waits behind a door."
+      }
+     ],
+     "team": [
+      {
+       "op": "hibana",
+       "role": "breach",
+       "also": "Office Supplies wall",
+       "gear": "Stun Grenade",
+       "job": "Open the outer wall.",
+       "prep": "Drone the wall.",
+       "early": "Wait on a rope to the side.",
+       "mid": "Pellets when it is clean.",
+       "late": "Hold the Party Room door from the hole.",
+       "say": "Supplies wall is open.",
+       "alt": "maverick",
+       "swap": "Cut it line by line while the Lounge pair keeps them busy."
+      },
+      {
+       "op": "thatcher",
+       "role": "clear",
+       "also": "Removes denial",
+       "gear": "Claymore",
+       "job": "Switch off the wall and the room.",
+       "prep": "Look for a claw near the wall.",
+       "early": "Hang next to Hibana.",
+       "mid": "Pulse when she is ready.",
+       "late": "Claymore at the Garage Lounge side.",
+       "say": "No power, shoot.",
+       "alt": "kali",
+       "swap": "The lance destroys it and she can hold the hole after."
+      },
+      {
+       "op": "finka",
+       "role": "entry",
+       "also": "Boosted entry and smoke",
+       "gear": "Smoke Grenade",
+       "job": "Enter first through the hole.",
+       "prep": "Find the player nearest to the door.",
+       "early": "Stay on the rope.",
+       "mid": "Boost as the wall opens.",
+       "late": "Smoke the bomb and go in.",
+       "say": "Boost, going to Party.",
+       "alt": "iana",
+       "swap": "A copy enters first and tells you which door is held."
+      },
+      {
+       "op": "gridlock",
+       "role": "flank",
+       "also": "Garage Stairs and Lounge",
+       "gear": "Smoke Grenade",
+       "job": "Hold Garage Lounge.",
+       "prep": "Drone Garage.",
+       "early": "Enter the east window.",
+       "mid": "Trax on Garage Stairs.",
+       "late": "Plant in Office if it is free.",
+       "say": "Stairs closed, Office looks at me.",
+       "alt": "jackal",
+       "swap": "He checks prints at the stairs and follows only when the wall is open."
+      },
+      {
+       "op": "twitch",
+       "role": "intel",
+       "also": "Drones into Office",
+       "gear": "Claymore",
+       "job": "Clear gadgets and pull eyes south.",
+       "prep": "Find a hole or vent for the drone.",
+       "early": "Enter the Lounge with Gridlock.",
+       "mid": "Shock mats or cameras.",
+       "late": "Hold the Office door.",
+       "say": "Two in Office, mat is gone.",
+       "alt": "brava",
+       "swap": "She takes one gadget over and uses it against Office."
+      }
+     ],
+     "basis": "Written from the floor plan. Office Supplies has the only outside breach of this site and doors to both bomb rooms. The team is ours.",
+     "summary": "Open Office Supplies, hold its two inner doors and go through the one that is weaker.",
+     "needs": "Two players in Garage Lounge so Office has to look south.",
+     "prep": "Drones in Office Supplies, Party Room and Garage Lounge.",
+     "early": "Three on ropes at the outer wall. Two enter the Garage Lounge windows.",
+     "mid": "Clear denial, open the wall and watch both inner doors from the hole.",
+     "late": "Smoke, enter and plant in Party Room near the door or in Office by the Lounge pair.",
+     "beat": "The defenders leave the wall alone and hold both inner doors with patience.",
+     "planb": "Leave one at the hole and take Office from Garage Lounge.",
+     "why": "The breach gives a choice between two bombs and the exit is outside.",
+     "weak": "The small room is a crossfire when both doors are held.",
+     "good": "Teams that defend in Mechanical Bull and Garage."
+    },
+    {
+     "id": "outback-party-office-a-eight-seconds",
+     "name": "Eight Seconds",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "ranked",
+     "level": 2,
+     "evidence": "original",
+     "refs": [
+      "st-zero-party",
+      "siegeiq-outback"
+     ],
+     "turns": [
+      {
+       "if": "If Office comes through the light",
+       "do": "Good. They walk into a room you already hold."
+      },
+      {
+       "if": "If Party Hall is trapped",
+       "do": "Use only the cut in the wall and leave the Mezzanine pair as a threat."
+      }
+     ],
+     "say": [
+      "Office door is lit, cut the wall.",
+      "Two in Party, one by Supplies."
+     ],
+     "mistakes": [
+      "Standing between the Office door and Party Hall while the first gadget is thrown.",
+      "Cutting the wall at head height first."
+     ],
+     "bans": [
+      {
+       "op": "zero",
+       "swap": "iq",
+       "change": "She finds their gadgets around Mechanical Bull but does not see the players."
+      },
+      {
+       "op": "sens",
+       "swap": "capitao",
+       "change": "Smoke at the Office door lasts less time, so cut faster."
+      }
+     ],
+     "team": [
+      {
+       "op": "zero",
+       "role": "intel",
+       "also": "Cameras around the Bull",
+       "gear": "Claymore",
+       "job": "Watch Office and Party Hall.",
+       "prep": "Plan one camera for each side.",
+       "early": "Enter the window second.",
+       "mid": "Camera through the Party Room wall.",
+       "late": "Laser a gadget and call the plant.",
+       "say": "One in Supplies, one in the middle.",
+       "alt": "grim",
+       "swap": "Bees at the Office door show who waits there for a few seconds."
+      },
+      {
+       "op": "sens",
+       "role": "support",
+       "also": "Light at the Office door",
+       "gear": "Hard Breach Charge",
+       "job": "Hide the room from Office.",
+       "prep": "Find the line at the window.",
+       "early": "Roll the first light across the door.",
+       "mid": "Move to the wall with Maverick.",
+       "late": "Light along the Office Supplies door.",
+       "say": "Office cannot see.",
+       "alt": "glaz",
+       "swap": "Smoke the door and shoot whoever steps through it."
+      },
+      {
+       "op": "maverick",
+       "role": "breach",
+       "also": "Party Room wall",
+       "gear": "Stun Grenade",
+       "job": "Open the wall without a loud blast.",
+       "prep": "Check if the wall is reinforced.",
+       "early": "Enter behind Sens.",
+       "mid": "Cut a low hole, then a door.",
+       "late": "Stun and hold the shared wall.",
+       "say": "Low hole is open.",
+       "alt": "thermite",
+       "swap": "The blast is loud but clears the wall in one go."
+      },
+      {
+       "op": "blackbeard",
+       "role": "entry",
+       "also": "Party Hall and first entry",
+       "gear": "Frag Grenade",
+       "job": "Take Party Hall with the shield.",
+       "prep": "Drone Mezzanine.",
+       "early": "Climb Shark Stairs.",
+       "mid": "Hold the Party Room door.",
+       "late": "Enter and look at Office Supplies.",
+       "say": "Party Hall is ours.",
+       "alt": "ash",
+       "swap": "She is faster but should wait for the camera call."
+      },
+      {
+       "op": "dokkaebi",
+       "role": "flex",
+       "also": "Payload, smoke and plant",
+       "gear": "Smoke Grenade",
+       "job": "Move an anchor and plant.",
+       "prep": "Drone Party Hall and leave the drone there.",
+       "early": "Climb with Blackbeard.",
+       "mid": "Payload before the entry.",
+       "late": "Smoke and plant in the middle.",
+       "say": "Payload on the Supplies player.",
+       "alt": "deimos",
+       "swap": "He marks one anchor and pushes him while someone else plants."
+      }
+     ],
+     "basis": "A November 2026 clip shows Zero cameras for Party Room and Office. Replay data warns that Mechanical Bull is deadly from Office and Party Hall. We built a careful entry around both.",
+     "summary": "Use cameras and light to make Mechanical Bull safe, then open Party Room's west wall and plant in Party Room.",
+     "needs": "A camera or drone on both the Office door and Party Hall before anyone stands in the middle.",
+     "prep": "Drones in Mechanical Bull, Party Hall and Office.",
+     "early": "Three take the Mechanical Bull window. Blackbeard and Dokkaebi climb Shark Stairs to Mezzanine.",
+     "mid": "Light closes the Office door. Maverick cuts the Party Room wall low.",
+     "late": "Enter by Party Hall and the cut at the same time and plant in the middle with smoke.",
+     "beat": "The defence gives up Mechanical Bull and holds Party Room from Office Supplies.",
+     "planb": "Sens goes back outside and opens Office Supplies with the hard breach charge.",
+     "why": "The room that kills most attackers becomes the way in once its two angles are gone.",
+     "weak": "It needs several gadgets for one room.",
+     "good": "Teams that rely on peeks into Mechanical Bull."
+    },
+    {
+     "id": "outback-party-office-d-ten-walls",
+     "name": "Ten Walls",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "ranked",
+     "level": 2,
+     "evidence": "ranked",
+     "refs": [
+      "ss-tenwall",
+      "rr-outback"
+     ],
+     "turns": [
+      {
+       "if": "If Kaid's claw is lost",
+       "do": "Mute moves a jammer to Office Supplies and Kaid watches the inner door."
+      },
+      {
+       "if": "If Garage falls anyway",
+       "do": "Vigil comes up Shark Stairs, not Garage Stairs."
+      }
+     ],
+     "say": [
+      "Two in Bull, shoot low.",
+      "Supplies has no power, hold both doors."
+     ],
+     "mistakes": [
+      "Opening large peek holes that attackers can use for entry.",
+      "Vigil defending the Garage wall with his life."
+     ],
+     "bans": [
+      {
+       "op": "kaid",
+       "swap": "bandit",
+       "change": "He can keep only one of the two outside walls, so choose Office Supplies."
+      },
+      {
+       "op": "frost",
+       "swap": "kapkan",
+       "change": "Traps on the Garage Lounge windows hurt but let them continue."
+      }
+     ],
+     "team": [
+      {
+       "op": "kaid",
+       "role": "deny",
+       "also": "Office Supplies and Garage",
+       "gear": "Nitro Cell",
+       "job": "Keep both outside walls closed.",
+       "prep": "A claw in Office Supplies and one in Garage.",
+       "early": "Hold Office Supplies.",
+       "mid": "Protect the claw from the inner door.",
+       "late": "Nitro in Office Supplies.",
+       "say": "Both walls have power.",
+       "alt": "tubarao",
+       "swap": "He freezes one breach at a time and must see it."
+      },
+      {
+       "op": "mute",
+       "role": "support",
+       "also": "Jammers inside",
+       "gear": "Bulletproof Camera",
+       "job": "Stop drones and the second breach.",
+       "prep": "Jam the Mechanical Bull wall and the doors to Office.",
+       "early": "Hold Office.",
+       "mid": "Replace what is lost at Supplies.",
+       "late": "Hold the shared wall.",
+       "say": "Drones are blocked in Office.",
+       "alt": "mozzie",
+       "swap": "Pests take the drones, and the wall must be watched by a gun."
+      },
+      {
+       "op": "valkyrie",
+       "role": "intel",
+       "also": "Outside and Bull",
+       "gear": "Nitro Cell",
+       "job": "Call which side is real.",
+       "prep": "Cameras in Mechanical Bull, Garage and outside Office Supplies.",
+       "early": "Hold Party Room.",
+       "mid": "Nitro into Mechanical Bull.",
+       "late": "Nitro at the bomb.",
+       "say": "Three on ropes at Supplies.",
+       "alt": "maestro",
+       "swap": "An Evil Eye in Mechanical Bull does damage but shows where it is."
+      },
+      {
+       "op": "frost",
+       "role": "area",
+       "also": "Garage Lounge windows",
+       "gear": "Deployable Shield",
+       "job": "Cover the south alone.",
+       "prep": "Mats under both Garage Lounge windows and one on Garage Stairs.",
+       "early": "Shield at the Office door.",
+       "mid": "Shoot trapped players.",
+       "late": "Hold Office.",
+       "say": "Mat at the east window.",
+       "alt": "thorn",
+       "swap": "Shells near the windows start when they land and make them jump back."
+      },
+      {
+       "op": "vigil",
+       "role": "roam",
+       "also": "Garage and the shop",
+       "gear": "Impact Grenade",
+       "job": "Delay Garage and protect the floor.",
+       "prep": "Barricade the way from Garage to Bike Repair.",
+       "early": "Hold Bike Repair.",
+       "mid": "Move to Mechanic Shop.",
+       "late": "Return by Shark Stairs.",
+       "say": "Garage is open, leaving.",
+       "alt": "pulse",
+       "swap": "He stays under Office and calls who stands above."
+      }
+     ],
+     "basis": "A named creator holds this site with Mute, Valkyrie, Kaid, Frost and Vigil. It closes Garage and Office Supplies and peeks into Mechanical Bull through soft walls. We use that five with our own jobs and timings.",
+     "summary": "Spend the reinforcements on Garage and Office Supplies so attackers must cross Mechanical Bull in front of prepared angles.",
+     "needs": "All reinforcements used in prep and nobody standing in Mechanical Bull.",
+     "prep": "Reinforce both outer Garage panels, both outer Office Supplies panels, the wall from Supplies to Garage Lounge and the middle of the Mechanical Bull wall.",
+     "early": "Vigil plays Garage and Mechanic Shop. The others hold their angles.",
+     "mid": "Shoot into Mechanical Bull from low gaps. Leave Garage Lounge to the mats.",
+     "late": "Two in Party Room, two in Office and one in Office Supplies.",
+     "beat": "Attackers go under the site and open the Office floor.",
+     "planb": "Vigil fights in Mechanic Shop while Office moves to Party Room.",
+     "why": "Outside breaches are slow and the inside way is a room with two crossfires.",
+     "weak": "Ropes at the Garage Lounge windows meet only mats.",
+     "good": "Teams with one hard breacher."
+    },
+    {
+     "id": "outback-party-office-d-staff-only",
+     "name": "Staff Only",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "beginner",
+     "level": 1,
+     "evidence": "original",
+     "refs": [
+      "rr-outback"
+     ],
+     "turns": [
+      {
+       "if": "If the panel on Garage Lounge is broken",
+       "do": "Castle calls it and Rook turns."
+      },
+      {
+       "if": "If the floor opens under Office",
+       "do": "Everyone in Office goes through the shared wall."
+      }
+     ],
+     "say": [
+      "Panel at the Lounge is taking damage.",
+      "Office floor is open, move to Party."
+     ],
+     "mistakes": [
+      "Bandit staying in Office Supplies after the wall is open.",
+      "Opening the door barricade to Mechanical Bull to look outside."
+     ],
+     "bans": [
+      {
+       "op": "bandit",
+       "swap": "mute",
+       "change": "Jammers do the job without a player at the wall, so he can hold a door."
+      },
+      {
+       "op": "castle",
+       "swap": "azami",
+       "change": "She closes the Lounge door later in the round and keeps a barrier for the floor holes."
+      }
+     ],
+     "team": [
+      {
+       "op": "bandit",
+       "role": "deny",
+       "also": "Office Supplies wall",
+       "gear": "Nitro Cell",
+       "job": "Stop the outside breach.",
+       "prep": "Batteries near the wall.",
+       "early": "Wait in Office Supplies.",
+       "mid": "Trick one attempt.",
+       "late": "Hold the door from Party Room.",
+       "say": "One charge stopped.",
+       "alt": "kaid",
+       "swap": "He leaves a claw there and helps in Party Room."
+      },
+      {
+       "op": "castle",
+       "role": "support",
+       "also": "Garage Lounge door",
+       "gear": "Proximity Alarm",
+       "job": "Close the south door.",
+       "prep": "Panels at the Garage Lounge door and the south door of Supplies.",
+       "early": "Alarm in Garage Lounge.",
+       "mid": "Watch the panel.",
+       "late": "Hold Office from the shared wall.",
+       "say": "Lounge door is closed.",
+       "alt": "aruni",
+       "swap": "A gate leaves the door open for you and hurts attackers."
+      },
+      {
+       "op": "rook",
+       "role": "anchor",
+       "also": "Armor and Office",
+       "gear": "Nitro Cell",
+       "job": "Hold Office.",
+       "prep": "Armor beside the shared wall.",
+       "early": "Stay off the south door.",
+       "mid": "Answer the panel.",
+       "late": "Nitro at the Office bomb.",
+       "say": "Armor by the shared wall.",
+       "alt": "doc",
+       "swap": "His monitor helps the player who was hit, so stay close to Office."
+      },
+      {
+       "op": "lesion",
+       "role": "area",
+       "also": "Mines in the approach",
+       "gear": "Bulletproof Camera",
+       "job": "Warn about Party Hall.",
+       "prep": "Mines in Party Hall and Mechanical Bull.",
+       "early": "Hold Party Room.",
+       "mid": "Add one at Garage Stairs.",
+       "late": "Mine the bomb.",
+       "say": "Mine in Party Hall.",
+       "alt": "melusi",
+       "swap": "A banshee in Mechanical Bull slows both ways to the site."
+      },
+      {
+       "op": "maestro",
+       "role": "intel",
+       "also": "Cameras inside",
+       "gear": "Impact Grenade",
+       "job": "See the rooms you do not enter.",
+       "prep": "Evil Eyes in Mechanical Bull and Office Supplies.",
+       "early": "Open the shared wall.",
+       "mid": "Shoot the breacher's tools.",
+       "late": "Burn the planter.",
+       "say": "Two in Bull, one at the wall.",
+       "alt": "echo",
+       "swap": "His drones see the same rooms and stop one plant each time."
+      }
+     ],
+     "basis": "Written from the floor plan. Office Supplies, Garage Lounge and Mechanical Bull each have a door to the site, and this plan closes or watches each one.",
+     "summary": "Close Office Supplies, put a panel on Garage Lounge's door and watch Mechanical Bull with two players.",
+     "needs": "Everybody inside the four rooms of the site by the first minute.",
+     "prep": "Reinforce Office Supplies and the Mechanical Bull wall. Open the shared wall for a rotate.",
+     "early": "Bandit in Office Supplies, Rook and Castle in Office, Lesion and Maestro in Party Room.",
+     "mid": "Wait for the first breach or panel sound and turn two guns to it.",
+     "late": "Group in the bomb room that is not attacked and shoot through the shared wall.",
+     "beat": "Attackers shoot from Mechanic Shop and nobody goes down.",
+     "planb": "Leave Office and hold Party Room with four.",
+     "why": "The site is small. If it is closed well, five players can see all of it.",
+     "weak": "The attack owns the rest of the map.",
+     "good": "Teams without a second hard breacher."
+    },
+    {
+     "id": "outback-party-office-d-kitchen-staff",
+     "name": "Kitchen Staff",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "coordinated",
+     "level": 3,
+     "evidence": "original",
+     "refs": [
+      "rr-outback"
+     ],
+     "turns": [
+      {
+       "if": "If Garage is quiet until 1:50",
+       "do": "Mozzie goes up. The stolen drone can watch it."
+      },
+      {
+       "if": "If an upstairs player dies",
+       "do": "Skopós switches at once."
+      }
+     ],
+     "say": [
+      "Planter is over the workbench, shooting.",
+      "Switching to the top shell."
+     ],
+     "mistakes": [
+      "Shooting through the floor when your teammate is still in Office.",
+      "Three players coming up the same stairs."
+     ],
+     "bans": [
+      {
+       "op": "skopos",
+       "swap": "oryx",
+       "change": "He can climb the open Bull hatch, so it must be open before he needs it."
+      },
+      {
+       "op": "goyo",
+       "swap": "smoke",
+       "change": "He throws gas in Office Supplies, which takes a player who is close."
+      }
+     ],
+     "team": [
+      {
+       "op": "pulse",
+       "role": "intel",
+       "also": "Under Office",
+       "gear": "Nitro Cell",
+       "job": "Call and kill through the floor.",
+       "prep": "Open small lines in the shop ceiling.",
+       "early": "Scan Office and Garage Lounge.",
+       "mid": "Nitro on the ceiling under a player.",
+       "late": "Stay under the bomb.",
+       "say": "He stopped over the bomb.",
+       "alt": "solis",
+       "swap": "She finds the breacher's tools above but not a planter with empty hands."
+      },
+      {
+       "op": "mozzie",
+       "role": "roam",
+       "also": "Garage",
+       "gear": "Barbed Wire",
+       "job": "Hold Garage and take drones.",
+       "prep": "Pests at Garage and Bike Repair.",
+       "early": "Hold Garage from Bike Repair.",
+       "mid": "Go up if it is quiet.",
+       "late": "Hold Garage Stairs.",
+       "say": "I have a drone in Office.",
+       "alt": "valkyrie",
+       "swap": "Cameras in Garage stay hidden longer, and her nitro protects the stairs."
+      },
+      {
+       "op": "skopos",
+       "role": "flex",
+       "also": "One shell on each floor",
+       "gear": "Proximity Alarm",
+       "job": "Link the two groups.",
+       "prep": "Top shell in Party Room, low shell in Restaurant.",
+       "early": "Play Restaurant.",
+       "mid": "Switch on the call.",
+       "late": "Hold Party Room.",
+       "say": "I am on the top now.",
+       "alt": "caveira",
+       "swap": "She stays below and attacks whoever follows the group up."
+      },
+      {
+       "op": "goyo",
+       "role": "area",
+       "also": "Fire at the top",
+       "gear": "Bulletproof Camera",
+       "job": "Delay Office Supplies and Garage Lounge.",
+       "prep": "Canisters in Office Supplies and by the Lounge door.",
+       "early": "Hold Office.",
+       "mid": "Burn the room that is entered.",
+       "late": "Go to Party Room.",
+       "say": "Supplies is burning.",
+       "alt": "tachanka",
+       "swap": "He fires when he wants but has to survive until then."
+      },
+      {
+       "op": "clash",
+       "role": "anchor",
+       "also": "Shield at the Bull door",
+       "gear": "Impact Grenade",
+       "job": "Hold the north side alone.",
+       "prep": "Open the shared wall.",
+       "early": "Stand at the Office door to Mechanical Bull.",
+       "mid": "Anchor the shield and step back.",
+       "late": "Slow the plant.",
+       "say": "Two in Bull, slowing them.",
+       "alt": "melusi",
+       "swap": "Banshees slow the same room and let her stand farther away."
+      }
+     ],
+     "basis": "Written from the floor plan. The rooms under the site can reach both bombs, and the attack often wants them. The team is ours.",
+     "summary": "Three start under the site in Mechanic Shop, Restaurant and Garage. Two hold the top with delay gadgets.",
+     "needs": "The two upstairs players must stay alive for a minute without help.",
+     "prep": "Reinforce Office Supplies and the Garage wall. Open lines in the shop ceiling for your own use.",
+     "early": "Mozzie holds Garage, Pulse the shop and Skopós has one shell on each floor.",
+     "mid": "When attackers stand in Office Supplies or Garage Lounge, shoot up or come up behind them.",
+     "late": "Skopós switches to the top shell. The last two stay under the bombs.",
+     "beat": "Attackers use Mechanical Bull and Party Hall, where the lower group has no angle.",
+     "planb": "Come up Shark Stairs with two and hit Party Hall from Mezzanine.",
+     "why": "The attack cannot open the floor from below, and every plant can be shot through it.",
+     "weak": "The top is thin in the first minute.",
+     "good": "Garage takes and vertical teams."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "ubi-outback",
+   "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/maps/outback",
+   "kind": "official",
+   "claim": "Outback is in Ranked, came out in March 2019 and was last reworked in June 2026.",
+   "accessed": "2026-12-31"
+  },
+  {
+   "id": "ubi-highcalibre",
+   "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/seasons/highcalibre",
+   "kind": "official",
+   "claim": "The Y6S4 rework that set the layout: Bike Repair and Mechanic Shop, a larger Office Supplies with a soft outer wall, Restaurant and Shark split, Covered Terrace indoors, and the Laundry and Piano Room site.",
+   "accessed": "2026-12-31"
+  },
+  {
+   "id": "ubi-override",
+   "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/seasons/systemoverride",
+   "kind": "official",
+   "claim": "Y11S2 modernised Outback with new visuals, lighting and breakable objects. No layout change is listed.",
+   "accessed": "2026-12-31"
+  },
+  {
+   "id": "rr-outback",
+   "url": "https://rainbowreplays.com/maps/outback/",
+   "kind": "community",
+   "claim": "Floor plans built from game data: rooms, doors, soft walls, hatches and which floors can be opened.",
+   "accessed": "2026-12-31"
+  },
+  {
+   "id": "siegeiq-outback",
+   "url": "https://www.siegeiq.gg/maps/outback",
+   "kind": "community",
+   "claim": "The four bomb sites and in-game room names, updated 18 December 2026, with the rooms where players die most in uploaded replays.",
+   "accessed": "2026-12-31"
+  },
+  {
+   "id": "stratbook-outback",
+   "url": "https://stratbook.gg/maps/outback",
+   "kind": "community",
+   "claim": "The same four bomb sites, listed for Y11S4.",
+   "accessed": "2026-12-31"
+  },
+  {
+   "id": "fandom-outback",
+   "url": "https://rainbowsix.fandom.com/wiki/Outback",
+   "kind": "community",
+   "claim": "The Piano hatch drops into the closet of Green Bedroom, and the wall between the two bedrooms can be opened.",
+   "accessed": "2026-12-31"
+  },
+  {
+   "id": "st-garage-take",
+   "url": "https://siegetactics.io/c/77b5ea4b-f719-48e0-afe2-984da7de3ebf",
+   "kind": "community",
+   "claim": "A five player attack that takes Garage first and plants in Office with Buck, Nomad, Montagne, Capitão and Thermite.",
+   "accessed": "2026-12-31"
+  },
+  {
+   "id": "st-zero-party",
+   "url": "https://siegetactics.io/c/f450270a-c38f-45e9-93fb-001dbf335078",
+   "kind": "community",
+   "claim": "Zero cameras for Party Room and Office, posted in November 2026.",
+   "accessed": "2026-12-31"
+  },
+  {
+   "id": "st-drone-holes",
+   "url": "https://siegetactics.io/c/025b5f9b-3e2a-496e-b3f8-22c787f49740",
+   "kind": "community",
+   "claim": "Drone routes into Office for Brava and Twitch.",
+   "accessed": "2026-12-31"
+  },
+  {
+   "id": "st-dorms-rauora",
+   "url": "https://siegetactics.io/c/f40627de-6060-48de-a373-7fb04a2d4327",
+   "kind": "community",
+   "claim": "Rauora through the Dorms window into Laundry.",
+   "accessed": "2026-12-31"
+  },
+  {
+   "id": "st-frost-stairs",
+   "url": "https://siegetactics.io/c/deada4bf-ac3f-47e7-a972-52c6360dd74e",
+   "kind": "community",
+   "claim": "Frost mats for the motel hallway and Back Stairs.",
+   "accessed": "2026-12-31"
+  },
+  {
+   "id": "st-tubarao",
+   "url": "https://siegetactics.io/c/fdefb8d3-1193-4c31-a918-c9b4fba764e8",
+   "kind": "community",
+   "claim": "A Tubarão play on Outback.",
+   "accessed": "2026-12-31"
+  },
+  {
+   "id": "ss-turtle",
+   "url": "https://siegestrats.com/strats/outback-castle-turtle-above-the-bedrooms",
+   "kind": "guide",
+   "claim": "A named creator's hold for the bedrooms with Castle, Pulse, Bandit, Smoke and Melusi. It closes the hallway walls and keeps the floor above.",
+   "accessed": "2026-12-31"
+  },
+  {
+   "id": "ss-lid",
+   "url": "https://siegestrats.com/strats/outback-office-lid-two-hold-the-floor-above-three",
+   "kind": "guide",
+   "claim": "A named creator's Mechanic Shop and Kitchen hold with two players above and three below.",
+   "accessed": "2026-12-31"
+  },
+  {
+   "id": "ss-tenwall",
+   "url": "https://siegestrats.com/strats/outback-ten-wall-garage-lock-with-soft-bull-peeks",
+   "kind": "guide",
+   "claim": "A named creator's Party Room and Office hold that closes the garage and Office Supplies walls and peeks into Mechanical Bull.",
+   "accessed": "2026-12-31"
+  },
+  {
+   "id": "ss-yellow",
+   "url": "https://siegestrats.com/strats/outback-yellow-lock-trap-the-stairs-rotate-through-the",
+   "kind": "guide",
+   "claim": "A named creator's Laundry and Piano Room hold that traps Back Stairs and closes the Dorms outer wall.",
+   "accessed": "2026-12-31"
+  }
+ ],
+ "unsure": [
+  "Ubisoft lists the June 2026 update as new visuals, lighting and breakable objects, and names no layout change. Walls, doors and floors here come from replay-based plans read in December 2026.",
+  "Guides count three hatches. The Piano hatch and the Bull hatch are confirmed. We could not confirm the third, so no plan uses it.",
+  "The game names a small room Connector. The plans show an unnamed link between Piano Room, Showers and Games Room, and we believe that is the one, but no guide states it.",
+  "The bedrooms have three generations of names. Green Bedroom was Nature Room and Red Bedroom was Bushranger Room. We follow the names shown in game.",
+  "Older pages still list sites such as Nature Room and Bushranger Room upstairs or Compressor and Gear. Those are from before the Y6S4 rework and are not in the current pool of sites.",
+  "The top and bottom steps of Back Stairs and Garage Stairs are read from the plans and not from a written guide."
+ ],
+ "checked": "2026-12-31"
+}

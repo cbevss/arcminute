@@ -1,0 +1,92 @@
+{
+ "env": "observatory",
+ "game": "valorant",
+ "aim": [
+  {
+   "id": "vertical",
+   "name": "Up the Cliffside",
+   "kind": "vertical",
+   "at": [
+    -1.1,
+    0,
+    -36,
+    0
+   ],
+   "why": "",
+   "seed": 1,
+   "game": ""
+  },
+  {
+   "id": "sweep",
+   "name": "Dome Hall Clear",
+   "kind": "sweep",
+   "at": [
+    -1.1,
+    1.5,
+    -8.2,
+    0
+   ],
+   "why": "",
+   "seed": 1,
+   "game": ""
+  },
+  {
+   "id": "stance",
+   "name": "Terrace Heights",
+   "kind": "stance",
+   "at": [
+    -1.1,
+    1.8,
+    13.8,
+    135
+   ],
+   "why": "",
+   "seed": 1,
+   "game": ""
+  },
+  {
+   "id": "swing",
+   "name": "Cave Mouth Swings",
+   "kind": "swing",
+   "at": [
+    -19.2,
+    0,
+    -34.6,
+    45
+   ],
+   "why": "",
+   "seed": 1,
+   "game": ""
+  },
+  {
+   "id": "hold",
+   "name": "Middle Stairs Patience",
+   "kind": "hold",
+   "at": [
+    -0.6,
+    0,
+    -19,
+    180
+   ],
+   "why": "",
+   "seed": 1,
+   "game": ""
+  },
+  {
+   "id": "spray",
+   "name": "B Site Spray Transfer",
+   "kind": "spray",
+   "at": [
+    -13,
+    1.2,
+    5,
+    90
+   ],
+   "why": "",
+   "seed": 1,
+   "game": ""
+  }
+ ],
+ "audio": [],
+ "both": []
+}

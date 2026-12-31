@@ -1,0 +1,4756 @@
+{
+ "schema": "arcminute.siege-map/1",
+ "id": "fortress",
+ "name": "Fortress",
+ "about": "A two floor desert fort that was rebuilt in December 2025. The rework removed hallways, changed the bomb pairs and turned the courtyard into an outside area. The west side turns around Museum, the east side around Old Tower, and Central Stairs joins the middle of both floors.",
+ "version": "December 2025 rework (Y10S4), checked in Y11S4",
+ "floors": [
+  {
+   "id": "1F",
+   "name": "First floor",
+   "rooms": [
+    {
+     "name": "Lobby",
+     "alt": [],
+     "note": "North entrance hall, reached from the Front Entrance."
+    },
+    {
+     "name": "Reception Office",
+     "alt": [
+      "Office"
+     ],
+     "note": "Small room east of the Lobby."
+    },
+    {
+     "name": "1F Tower Renovation",
+     "alt": [
+      "Bottom Tower"
+     ],
+     "note": "Foot of the north tower."
+    },
+    {
+     "name": "Lobby Stairs",
+     "alt": [
+      "Eagle Stairs",
+      "Museum Stairs"
+     ],
+     "note": "Northwest stairs up to Tower Hallway."
+    },
+    {
+     "name": "Music Room",
+     "alt": [
+      "Music"
+     ],
+     "note": "West room with an outside window, north of Sitting Room."
+    },
+    {
+     "name": "Sitting Room",
+     "alt": [
+      "Sitting"
+     ],
+     "note": "Bomb room with a soft outside wall in the west."
+    },
+    {
+     "name": "Gun Room",
+     "alt": [],
+     "note": "Community name for the small space beside Sitting Room. Part of the link between the bombs."
+    },
+    {
+     "name": "Changing",
+     "alt": [],
+     "note": "Community name for the space north of Hammam. Part of the link between the bombs."
+    },
+    {
+     "name": "Hammam",
+     "alt": [
+      "Fountain"
+     ],
+     "note": "Bomb room. Large and open, with raised steps and no floor above."
+    },
+    {
+     "name": "Showers",
+     "alt": [],
+     "note": "South room next to Hammam with an outside door."
+    },
+    {
+     "name": "Dining Room",
+     "alt": [
+      "Private Dining"
+     ],
+     "note": "Soft walls to the Lobby and a three panel wall to Kitchen."
+    },
+    {
+     "name": "Kitchen",
+     "alt": [
+      "Oven"
+     ],
+     "note": "Between Dining Room, Waiting Room and Cafeteria."
+    },
+    {
+     "name": "Waiting Room",
+     "alt": [
+      "Waiting"
+     ],
+     "note": "Bomb room. Soft walls to Kitchen and Infirmary, hatch above from Briefing Room."
+    },
+    {
+     "name": "Cafeteria",
+     "alt": [
+      "Cafe"
+     ],
+     "note": "Bomb room. The bomb is in the southeast corner."
+    },
+    {
+     "name": "Infirmary",
+     "alt": [
+      "Med"
+     ],
+     "note": "East room with an outside door and soft walls to both bomb rooms."
+    },
+    {
+     "name": "1F Courtyard Corridor",
+     "alt": [],
+     "note": "Northeast hall that joins Dining Room and Infirmary."
+    },
+    {
+     "name": "Main Hallway",
+     "alt": [
+      "Main Hall"
+     ],
+     "note": "Joins Hammam, Showers, Cafeteria and Laundry."
+    },
+    {
+     "name": "Central Stairs",
+     "alt": [
+      "Main Stairs",
+      "White Stairs"
+     ],
+     "note": "Middle stairs up to Central Stairs Hall."
+    },
+    {
+     "name": "Old Tower Stairs",
+     "alt": [
+      "Old Stairs"
+     ],
+     "note": "Southeast stairs up to Old Tower."
+    },
+    {
+     "name": "Laundry",
+     "alt": [],
+     "note": "Southeast room with an outside door."
+    }
+   ]
+  },
+  {
+   "id": "2F",
+   "name": "Second floor",
+   "rooms": [
+    {
+     "name": "Commander's Office",
+     "alt": [
+      "Command",
+      "Office"
+     ],
+     "note": "Bomb room with a soft wall to Tower Hallway."
+    },
+    {
+     "name": "Bathroom",
+     "alt": [
+      "Tub"
+     ],
+     "note": "Bomb room with a long soft wall to Briefing Room."
+    },
+    {
+     "name": "Bedroom",
+     "alt": [
+      "Master Bedroom"
+     ],
+     "note": "Behind both bomb rooms, with a door to the corridor."
+    },
+    {
+     "name": "Museum",
+     "alt": [
+      "Horse"
+     ],
+     "note": "West room with doors into Commander's Office and Bathroom, and an outside window."
+    },
+    {
+     "name": "Tower Hallway",
+     "alt": [
+      "Books"
+     ],
+     "note": "North hall at the top of the Lobby Stairs."
+    },
+    {
+     "name": "Tower Renovation",
+     "alt": [
+      "Top Tower"
+     ],
+     "note": "Upper room of the north tower, with a soft wall to Bedroom."
+    },
+    {
+     "name": "Courtyard Corridor",
+     "alt": [],
+     "note": "Northeast hall with outside openings and doors to Bathroom, Bedroom and Briefing Room."
+    },
+    {
+     "name": "Briefing Room",
+     "alt": [
+      "Meeting",
+      "Briefing"
+     ],
+     "note": "Between Bathroom and the Dormitory side. Hatch down to Waiting Room."
+    },
+    {
+     "name": "Dormitory",
+     "alt": [
+      "Dorms"
+     ],
+     "note": "Bomb room with a soft outside wall in the south."
+    },
+    {
+     "name": "Games Room",
+     "alt": [
+      "Games"
+     ],
+     "note": "Bomb room. The bomb is beside the Old Tower wall."
+    },
+    {
+     "name": "Vending hallway",
+     "alt": [
+      "Vending"
+     ],
+     "note": "Strip south of Games Room with a window at its south end."
+    },
+    {
+     "name": "Old Tower",
+     "alt": [],
+     "note": "Southeast room with two outside openings."
+    },
+    {
+     "name": "Central Stairs Hall",
+     "alt": [
+      "Top White"
+     ],
+     "note": "Top of Central Stairs, west of Dormitory."
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": "Waiting Room",
+   "to": "Briefing Room",
+   "kind": "hatch",
+   "note": "Drops into Waiting Room."
+  },
+  {
+   "from": "Waiting Room",
+   "to": "Briefing Room",
+   "kind": "above",
+   "note": "Defenders above can cover this bomb room."
+  },
+  {
+   "from": "Cafeteria",
+   "to": "Dormitory",
+   "kind": "above",
+   "note": "Part of Cafeteria. Guides say it does not reach the deep corner."
+  },
+  {
+   "from": "Cafeteria",
+   "to": "Games Room",
+   "kind": "above",
+   "note": "Part of Cafeteria, on the side near Infirmary."
+  },
+  {
+   "from": "Kitchen",
+   "to": "Bathroom",
+   "kind": "above",
+   "note": "Guides say there is no useful vertical angle here."
+  },
+  {
+   "from": "Music Room",
+   "to": "Museum",
+   "kind": "above",
+   "note": "Guides open holes over Music Room."
+  },
+  {
+   "from": "Sitting Room",
+   "to": "Museum",
+   "kind": "above",
+   "note": "Museum covers the west side of the floor below."
+  },
+  {
+   "from": "Changing",
+   "to": "Museum",
+   "kind": "hatch",
+   "note": "A hatch on the Museum side. The exact landing spot is not confirmed."
+  },
+  {
+   "from": "Lobby Stairs",
+   "to": "Tower Hallway",
+   "kind": "stairs",
+   "note": "Northwest route between the floors."
+  },
+  {
+   "from": "Central Stairs",
+   "to": "Central Stairs Hall",
+   "kind": "stairs",
+   "note": "Middle route between the floors."
+  },
+  {
+   "from": "Old Tower Stairs",
+   "to": "Old Tower",
+   "kind": "stairs",
+   "note": "Southeast route between the floors."
+  },
+  {
+   "from": "Laundry",
+   "to": "Old Tower",
+   "kind": "hatch",
+   "note": "A hatch on this side drops toward Laundry."
+  }
+ ],
+ "spawns": [
+  "Garden",
+  "Main Gate",
+  "Parking",
+  "Stable"
+ ],
+ "sites": [
+  {
+   "id": "fortress-commanders-bathroom",
+   "name": "Commander's Office / Bathroom",
+   "floor": "2F",
+   "rooms": [
+    "Commander's Office",
+    "Bathroom"
+   ],
+   "overview": "The west side of the top floor. The bombs sit close together, one at the south tip of Commander's Office and one in the southwest of Bathroom. Museum touches both rooms, so it is the most contested space here. Attackers either breach from Tower Hallway or cross Briefing Room and open the long Bathroom wall.",
+   "key": [
+    "Museum: doors into both bomb rooms and an outside window. More players die here than anywhere else on the map.",
+    "Tower Hallway wall: the main hard breach into Commander's Office from the north.",
+    "Bathroom to Briefing Room wall: long and soft, and it decides whether the east side push reaches the bomb.",
+    "The diagonal wall between the bombs: open it and both anchors can help each other without using Museum.",
+    "Bedroom: the quiet room behind both bombs, with a door into Commander's Office."
+   ],
+   "attack": {
+    "plan": "Take Museum or take Briefing Room, then open one large wall. Trying to do both with small groups usually fails. The bombs are close together, so one good plant angle can be covered from two sides.",
+    "intel": "Drone Museum and Tower Hallway before you climb. Then look at the Bathroom wall from Briefing Room. If both upper panels are reinforced, the east side will need a hard breacher.",
+    "entry": "Come from the Courtyard side into the 2F Courtyard Corridor, from Laundry up the Old Tower Stairs, or by the Museum window. Lobby Stairs lead to Tower Hallway but defenders often hold the top.",
+    "utility": "Look for mines at the Commander's doors, a camera in Museum and projectile catchers around the two bombs. Shields are often placed on the Museum side.",
+    "breach": "Open the Tower Hallway wall if Museum is yours. Open the Bathroom wall if Briefing Room is yours. The second breach should be on the other side, even if it is only noise.",
+    "vertical": "Only the roof is above this site. Our sources do not confirm a soft floor under either bomb, so plan a flat fight and test the floor in a custom game.",
+    "flank": "Central Stairs Hall and the Lobby Stairs are the two ways behind you. If you go through Briefing Room, also leave something at the door from Games Room.",
+    "time": "Own your side room by 1:50. Have a wall open by 1:10. If Museum is still a duel at 0:55, leave one player there and hit Bathroom.",
+    "plant": "In Bathroom, plant tight on the side that Museum cannot see. In Commander's Office, plant at the south tip only when the Museum door is watched.",
+    "post": "One player in Museum and one through the Bathroom wall make a crossfire. Tell each other who watches Bedroom, because the retake often starts there.",
+    "switch": "If Briefing Room costs a player early, move back through the Courtyard Corridor to Bedroom's door. It reaches Commander's Office without any breach.",
+    "solo": "Lurk near the Museum window with a claymore behind you. You do not need a kill. If two defenders look at you, the Briefing Room push is a 4v3.",
+    "mistakes": [
+     "Standing in Museum with both bomb room doors open and nobody trading you.",
+     "Opening the Tower Hallway wall while the Lobby Stairs behind you are not watched.",
+     "Planting in Bathroom before anyone has looked into Bedroom."
+    ],
+    "counter": [
+     {
+      "if": "Aruni or Castle closes the Commander's doors",
+      "do": "Shoot the gate or panel early from Museum, then hit from Bedroom."
+     },
+     {
+      "if": "Defenders hold far forward in Old Tower and Museum",
+      "do": "Trade slowly, because each player who dies there leaves the site almost empty."
+     },
+     {
+      "if": "The Tower Hallway breach is denied",
+      "do": "Keep the charge there as a threat and move the real push to the Bathroom wall."
+     }
+    ]
+   },
+   "defend": {
+    "plan": "Start wide, finish tight. Contest Museum and the Briefing side for the first minute, then fold into the two bomb rooms and Bedroom. Keep the diagonal wall open between the bombs.",
+    "walls": [
+     {
+      "what": "Commander's Office to Tower Hallway",
+      "why": "The widest breach into the bomb room",
+      "who": "Bandit, Kaid or the Bedroom player"
+     },
+     {
+      "what": "Bathroom to Briefing Room, lower panels",
+      "why": "It stops the walk in from the east while an upper gap can stay open",
+      "who": "Two players share it"
+     },
+     {
+      "what": "Bedroom to Tower Renovation",
+      "why": "A late flank wall that makes Bedroom unsafe",
+      "who": "The Bedroom anchor"
+     },
+     {
+      "what": "Commander's Office to Museum",
+      "why": "Leaves one door to watch instead of a wall and a door",
+      "who": "The Museum player"
+     },
+     {
+      "what": "Briefing Room to Dormitory",
+      "why": "Only if your team plans to hold Briefing Room",
+      "who": "The early Briefing Room player"
+     }
+    ],
+    "openings": "Open the diagonal between Commander's Office and Bathroom. Low holes toward Tower Hallway show feet before the charge goes on. Keep the top part of the Bathroom wall free if you have a player who likes that sightline.",
+    "hatches": "There is no confirmed hatch into these rooms. Hatches on the east side and near Museum matter only for your own way up and down.",
+    "vertical": "Nobody attacks this site from above. If you roam below, use the Lobby to hear who is climbing. Do not plan on shots through the floor.",
+    "intel": "Put a camera in Museum and one in the Courtyard Corridor. Those two tell you whether the push is west or east.",
+    "deny": "Use denial on the Tower Hallway wall first. The Bathroom wall is easier to defend with guns, because you can see its whole length from inside.",
+    "area": "Slow the Museum doors. An attacker needs at least one of them for a comfortable plant.",
+    "roam": "Good early positions are the top of the Lobby Stairs, Museum and Old Tower. Leave when a second attacker appears, not when you are already low.",
+    "anchor": "Bedroom is the best anchor room because it sees the back of both bombs. The Bathroom anchor should stay off the line from the Briefing Room wall.",
+    "late": "Keep one player in Bedroom and one close to the diagonal gap. The last push normally comes through Museum and one breach together.",
+    "retake": "Go through Bedroom into Commander's Office and from the Courtyard Corridor door into Bathroom. Avoid Museum unless a teammate is already there.",
+    "solo": "Anchor Bedroom with a trap at its corridor door. Reinforce the Tower Renovation wall yourself and call which bomb you can see.",
+    "mistakes": [
+     "Losing two players in Museum in the first forty seconds.",
+     "Reinforcing the diagonal wall, which splits your own anchors.",
+     "All players watching Tower Hallway while Briefing Room is quietly taken."
+    ],
+    "adapt": [
+     {
+      "if": "Museum is lost",
+      "do": "Close up around Bedroom and Bathroom and make them use a door."
+     },
+     {
+      "if": "Briefing Room fills up with attackers",
+      "do": "Move the second Commander's player into Bathroom through the diagonal gap."
+     },
+     {
+      "if": "The Tower Hallway wall opens",
+      "do": "Hold it from Bedroom's door, not from inside the room."
+     },
+     {
+      "if": "They leave one lurker in Museum",
+      "do": "Ignore him until the wall opens, then trade him with two."
+     }
+    ]
+   },
+   "ops": {
+    "attack": [
+     {
+      "op": "blackbeard",
+      "why": "His shield lets him stand in Museum and still shoot into both rooms."
+     },
+     {
+      "op": "twitch",
+      "why": "The shock drone clears mines and cameras on the Commander's doors."
+     },
+     {
+      "op": "thermite",
+      "why": "The Tower Hallway wall is long enough to need a wide opening."
+     },
+     {
+      "op": "flores",
+      "why": "Ratero drones reach the Museum corners without risking a peek."
+     },
+     {
+      "op": "grim",
+      "why": "Bees in Bathroom or Bedroom show who moves between the bombs."
+     },
+     {
+      "op": "jackal",
+      "why": "Tracks in Tower Hallway and Old Tower expose the players who started wide."
+     }
+    ],
+    "defend": [
+     {
+      "op": "aruni",
+      "why": "Gates on the Museum doors tax every walk into the two bombs."
+     },
+     {
+      "op": "fenrir",
+      "why": "Fear mines in Commander's Office punish anyone who follows the breach."
+     },
+     {
+      "op": "jager",
+      "why": "Three devices protect a small site where most grenades land in two rooms."
+     },
+     {
+      "op": "thorn",
+      "why": "Shells close to Bedroom punish the last rotation."
+     },
+     {
+      "op": "warden",
+      "why": "Sees through the smoke that covers the Bathroom plant."
+     },
+     {
+      "op": "kaid",
+      "why": "Claws on the Tower Hallway wall let him anchor away from it."
+     }
+    ]
+   },
+   "audio": [
+    {
+     "hear": "The Museum window barricade breaking",
+     "means": "A lurker or a full west push has started",
+     "do": "Hold the Museum doors from inside, do not swing the window."
+    },
+    {
+     "hear": "Steps coming up the Lobby Stairs",
+     "means": "Attackers are heading for Tower Hallway",
+     "do": "Get ready to protect the north wall and warn Bedroom."
+    },
+    {
+     "hear": "A device being placed on the Briefing Room side",
+     "means": "The long Bathroom wall is about to open",
+     "do": "Leave the line of the wall and ask for a second gun in Bathroom."
+    },
+    {
+     "hear": "The barricade between the Courtyard Corridor and Bedroom breaking",
+     "means": "Someone wants the back door",
+     "do": "Turn the Bedroom anchor and use the diagonal gap to help."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Which room has a door into both bomb rooms?",
+     "options": [
+      "Briefing Room",
+      "Museum",
+      "Tower Hallway",
+      "Dormitory"
+     ],
+     "right": 1,
+     "why": "Museum opens into Commander's Office and into Bathroom, which is why both teams die there so often."
+    },
+    {
+     "q": "Attackers own Briefing Room. Which wall do they want?",
+     "options": [
+      "Commander's Office to Tower Hallway",
+      "Bedroom to Tower Renovation",
+      "Briefing Room to Dormitory",
+      "Bathroom to Briefing Room"
+     ],
+     "right": 3,
+     "why": "The long soft wall between Briefing Room and Bathroom leads straight to one bomb."
+    },
+    {
+     "q": "Why is Bedroom a strong late position for defenders?",
+     "options": [
+      "It reaches the back of both bomb rooms",
+      "It has a hatch to Kitchen",
+      "It sees the Museum window",
+      "It is the only room with two outside windows"
+     ],
+     "right": 0,
+     "why": "It has a door to Commander's Office, a door to the Courtyard Corridor and a soft wall to Bathroom."
+    },
+    {
+     "q": "What does opening the diagonal wall between the bombs do?",
+     "options": [
+      "Gives the attack a free plant",
+      "Lets you see Tower Hallway",
+      "Lets anchors cross without Museum",
+      "Opens a view of Old Tower"
+     ],
+     "right": 2,
+     "why": "It links the anchors without sending them through Museum."
+    },
+    {
+     "q": "A defender dies in Old Tower at 2:20 while the bombs are here. What was the likely mistake?",
+     "options": [
+      "He was too close to site",
+      "He stayed too long in a far forward position",
+      "He should have used the hatch above Bathroom",
+      "He was holding the wrong bomb"
+     ],
+     "right": 1,
+     "why": "Old Tower is far away from these bombs. A player there must leave before he is outnumbered."
+    }
+   ],
+   "sense": [
+    {
+     "side": "attack",
+     "state": "4v4 with 1:00 left. You hold Museum with two. The other two are in Briefing Room and the Bathroom wall is reinforced. You have one hard breach left.",
+     "ask": "Where does the last breach go?",
+     "options": [
+      {
+       "do": "Open the Bathroom wall with Museum ready to swing",
+       "good": "Both bomb rooms are attacked together",
+       "bad": "You must hit at the same second",
+       "mark": 3
+      },
+      {
+       "do": "Bring the breach to Tower Hallway",
+       "good": "It opens Commander's wide",
+       "bad": "It takes time and leaves Briefing Room empty",
+       "mark": 1
+      },
+      {
+       "do": "Skip the breach and enter by the Museum doors",
+       "good": "It is fast and simple",
+       "bad": "Doors are what they have prepared for",
+       "mark": 1
+      },
+      {
+       "do": "Send one through the Courtyard Corridor to Bedroom and keep the charge as a threat",
+       "good": "Bedroom may be thin",
+       "bad": "Your Briefing Room partner is alone",
+       "mark": 2
+      }
+     ],
+     "more": "A drone in Bedroom shows if they can swing both choices.",
+     "flip": "If Bathroom's upper panel is already open, use that and keep the charge."
+    },
+    {
+     "side": "defend",
+     "state": "5v5 with 2:15 left. Two attackers are fighting you for Museum. Your teammate in Old Tower hears nothing.",
+     "ask": "What do you change?",
+     "options": [
+      {
+       "do": "Bring the Old Tower player to Briefing Room",
+       "good": "He is closer and still covers the east",
+       "bad": "Old Tower becomes free",
+       "mark": 3
+      },
+      {
+       "do": "Give up Museum now",
+       "good": "You keep five alive",
+       "bad": "You hand over the best room early",
+       "mark": 2
+      },
+      {
+       "do": "Send the Bedroom anchor into Museum too",
+       "good": "You outnumber them there",
+       "bad": "Bedroom and the corridor door are open",
+       "mark": 1
+      },
+      {
+       "do": "Keep everything as it is",
+       "good": "Everyone knows his job",
+       "bad": "You play a 2v2 in the most dangerous room with one player far away",
+       "mark": 1
+      }
+     ],
+     "more": "The Old Tower player's view of the Courtyard side would tell you where the other three are.",
+     "flip": "If a defender dies in Museum, everybody folds back at once."
+    }
+   ],
+   "strategies": [
+    {
+     "id": "fortress-commanders-bathroom-a-horse-power",
+     "name": "Museum Together",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "beginner",
+     "level": 1,
+     "evidence": "original",
+     "refs": [],
+     "basis": "An Arcminute plan built from the room plan and the death data that marks Museum as the key room. No professional round is copied.",
+     "summary": "Take Museum with four players who trade each other, then enter both bombs from its two doors.",
+     "needs": "Everyone on the west side. No solo flank.",
+     "prep": "Drone Museum, Tower Hallway and the two doors. Count who is outside the site.",
+     "early": "Two enter through the Museum window. Two climb the Lobby Stairs to Tower Hallway.",
+     "mid": "Meet in Museum. Clear the mines and close the way back.",
+     "late": "Smoke between the bombs and plant in Bathroom from the Museum door.",
+     "beat": "Hold Museum with two and swing from Bathroom. The attack is stacked in one room.",
+     "planb": "If Museum is too strong, use Bedroom from the Courtyard Corridor.",
+     "why": "Ash is fast, Finka keeps the stack alive, Twitch clears, Hibana threatens the north wall and Gridlock covers the back.",
+     "weak": "Loud and easy to read.",
+     "good": "Good against teams who leave Museum to one player.",
+     "turns": [
+      {
+       "if": "Museum is empty",
+       "do": "They folded early. Take time for drones before opening a door."
+      },
+      {
+       "if": "Both doors are blocked",
+       "do": "Hibana opens the north wall and the stack turns there."
+      }
+     ],
+     "say": [
+      "Two through the window, two on the stairs.",
+      "Museum is ours, which door is trapped?"
+     ],
+     "mistakes": [
+      "One player running into Museum before the stairs pair is ready.",
+      "Everybody using the same door into Bathroom."
+     ],
+     "bans": [
+      {
+       "op": "finka",
+       "swap": "lion",
+       "change": "You lose the health boost and gain a freeze for the final door push."
+      },
+      {
+       "op": "hibana",
+       "swap": "ace",
+       "change": "Ace opens the north wall faster but has to stand closer to the stairs."
+      }
+     ],
+     "team": [
+      {
+       "op": "ash",
+       "role": "entry",
+       "also": "Clears shields in Museum",
+       "gear": "Claymore",
+       "job": "Win the first corner of Museum and stay for the trade.",
+       "prep": "Drone the window and the corner next to it.",
+       "early": "Enter by the Museum window with Finka behind you.",
+       "mid": "Shoot out the shield or gate at the Commander's door.",
+       "late": "Hold the Commander's door while the plant goes down in Bathroom.",
+       "say": "First corner is clear, one ran to Bathroom.",
+       "alt": "blackbeard",
+       "swap": "Blackbeard holds the window first and enters after the stairs pair arrives."
+      },
+      {
+       "op": "finka",
+       "role": "second",
+       "also": "Plants the defuser",
+       "gear": "Smoke Grenade",
+       "job": "Trade Ash and carry the defuser into Bathroom.",
+       "prep": "Drone the south end of Museum.",
+       "early": "Follow Ash and stand on the opposite side.",
+       "mid": "Boost before the team touches the doors.",
+       "late": "Smoke the diagonal gap and plant tight in Bathroom.",
+       "say": "Boost ready, tell me when.",
+       "alt": "zofia",
+       "swap": "Zofia can stun both rooms but the team gets no extra health."
+      },
+      {
+       "op": "twitch",
+       "role": "support",
+       "also": "Second smoke for the plant",
+       "gear": "Smoke Grenade",
+       "job": "Remove mines and cameras around the two doors.",
+       "prep": "Send the shock drone under the Commander's door.",
+       "early": "Climb the Lobby Stairs behind Hibana.",
+       "mid": "Shock what is left on the Bathroom door.",
+       "late": "Smoke the Bedroom side of Bathroom for Finka.",
+       "say": "Two mines gone on the Commander's door.",
+       "alt": "brava",
+       "swap": "Brava can turn one gadget around, so use her on the Bathroom side."
+      },
+      {
+       "op": "hibana",
+       "role": "breach",
+       "also": "Watches Tower Hallway",
+       "gear": "Claymore",
+       "job": "Threaten the north wall so somebody must watch it.",
+       "prep": "Drone Tower Hallway from the stairs.",
+       "early": "Take the top of the Lobby Stairs with Twitch.",
+       "mid": "Put pellets on the north wall when Museum is clear.",
+       "late": "Enter Commander's Office through the new hole.",
+       "say": "North wall opens in four seconds.",
+       "alt": "ace",
+       "swap": "Ace throws from the same spot but uses more of the hallway."
+      },
+      {
+       "op": "gridlock",
+       "role": "flank",
+       "also": "Fourth gun in Museum",
+       "gear": "Smoke Grenade",
+       "job": "Close the south side of Museum and the stairs.",
+       "prep": "Drone Central Stairs Hall for a late roamer.",
+       "early": "Follow the stairs pair and turn around.",
+       "mid": "Throw Trax at the south end of Museum.",
+       "late": "Hold the way back while the others plant.",
+       "say": "Trax are down, nobody from the south.",
+       "alt": "nomad",
+       "swap": "Nomad puts airjabs on the Lobby Stairs and at the south end."
+      }
+     ]
+    },
+    {
+     "id": "fortress-commanders-bathroom-a-laundry-long",
+     "name": "The Long Way Round",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "ranked",
+     "level": 2,
+     "evidence": "ranked",
+     "refs": [
+      "ss-oldtower-clear",
+      "rr"
+     ],
+     "basis": "The named plan enters through Laundry, clears the Old Tower side, opens the Bathroom wall and plants tucked in Bathroom. The operators, timings and backup are our own.",
+     "summary": "Clear the east side from Laundry to Briefing Room, open the Bathroom wall and plant in the corner Museum cannot see.",
+     "needs": "Three players who clear together and a lurker who stays alive in the west.",
+     "prep": "Drone Laundry, Old Tower and Games Room. Note who plays early.",
+     "early": "Three go up the Old Tower Stairs. One enters the Courtyard Corridor. One lurks at the Museum window.",
+     "mid": "Take Briefing Room, shut the Games Room door and prepare the Bathroom wall.",
+     "late": "Open the wall, smoke the Bedroom side and plant tucked in Bathroom.",
+     "beat": "Trade one in Old Tower and leave. The attack loses time and must still cross Briefing Room.",
+     "planb": "If Briefing Room is held hard, join the corridor player and enter Bedroom.",
+     "why": "Thermite opens, Thatcher prepares, Iana clears, Nomad shuts doors and Jackal lurks and tracks.",
+     "weak": "A slow plan with a long walk.",
+     "good": "Best against teams who stack Museum and Tower Hallway.",
+     "turns": [
+      {
+       "if": "Old Tower is empty",
+       "do": "Go faster. Briefing Room will be held by fewer players."
+      },
+      {
+       "if": "Two defenders chase the lurker",
+       "do": "Do not wait for him. Open the wall now."
+      }
+     ],
+     "say": [
+      "Old Tower clear, crossing Games Room.",
+      "Wall is open, plant left side."
+     ],
+     "mistakes": [
+      "Leaving the door from Games Room open behind you.",
+      "The lurker fighting instead of only being seen."
+     ],
+     "bans": [
+      {
+       "op": "thatcher",
+       "swap": "kali",
+       "change": "Kali destroys the device but needs a line to it, so check from the corridor."
+      },
+      {
+       "op": "iana",
+       "swap": "ying",
+       "change": "Candelas clear Briefing Room at once but give no information first."
+      }
+     ],
+     "team": [
+      {
+       "op": "thermite",
+       "role": "breach",
+       "also": "Second smoke for the plant",
+       "gear": "Smoke Grenade",
+       "job": "Open the Bathroom wall from Briefing Room.",
+       "prep": "Drone the inside of Bathroom for a player near the wall.",
+       "early": "Stay third in line up the Old Tower Stairs.",
+       "mid": "Place the charge when the Games Room door is closed.",
+       "late": "Smoke the Bedroom side and hold the hole.",
+       "say": "Charge on Bathroom, step back.",
+       "alt": "hibana",
+       "swap": "Hibana can open the upper part alone and keep a gun line."
+      },
+      {
+       "op": "thatcher",
+       "role": "support",
+       "also": "Claymore at Games Room",
+       "gear": "Claymore",
+       "job": "Switch off denial on the Bathroom wall just in time.",
+       "prep": "Scan Commander's side for batteries and claws.",
+       "early": "Enter the Courtyard Corridor and hold the Bathroom door.",
+       "mid": "Fire the disruptor when Thermite starts his count.",
+       "late": "Hold the corridor door of Bathroom.",
+       "say": "Battery off, you have a few seconds.",
+       "alt": "kali",
+       "swap": "Kali has more time after the shot, but needs a view first."
+      },
+      {
+       "op": "iana",
+       "role": "entry",
+       "also": "Carries the defuser",
+       "gear": "Smoke Grenade",
+       "job": "Lead the clear and plant in Bathroom.",
+       "prep": "Drone the top of the Old Tower Stairs.",
+       "early": "Send the hologram up from Laundry.",
+       "mid": "Check the Briefing Room corners with it.",
+       "late": "Plant tight against the Bathroom corner.",
+       "say": "Hologram drew one in Briefing Room.",
+       "alt": "ying",
+       "swap": "Ying flashes the room, so wait half a second before following."
+      },
+      {
+       "op": "nomad",
+       "role": "flank",
+       "also": "Trades Iana",
+       "gear": "Stun Grenade",
+       "job": "Shut the east side behind the group.",
+       "prep": "Drone the Vending hallway and Games Room.",
+       "early": "Put an airjab at the Old Tower Stairs.",
+       "mid": "Put another at the Games Room door to Briefing Room.",
+       "late": "Hold Central Stairs Hall side for the planter.",
+       "say": "Games Room door is closed.",
+       "alt": "gridlock",
+       "swap": "Gridlock needs one more second at each door for the Trax."
+      },
+      {
+       "op": "jackal",
+       "role": "flex",
+       "also": "Pressure in the west",
+       "gear": "Claymore",
+       "job": "Keep eyes on Museum and find roamers.",
+       "prep": "Drone Museum for the first track.",
+       "early": "Open the window and show a gun for ten seconds.",
+       "mid": "Track who leaves Museum when the east is hit.",
+       "late": "Enter Museum late and cut the retake.",
+       "say": "Tracks go from Museum to Bedroom.",
+       "alt": "deimos",
+       "swap": "Deimos marks one player, so use him when they run back."
+      }
+     ]
+    },
+    {
+     "id": "fortress-commanders-bathroom-a-shield-hinge",
+     "name": "Hinge on Museum",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "coordinated",
+     "level": 3,
+     "evidence": "adaptation",
+     "refs": [
+      "m6155-3-7",
+      "rr"
+     ],
+     "basis": "In the listed semi-final round Blackbeard planted with 23 seconds left and Ace had three kills. The log does not name rooms. Using Museum as the hinge between two breaches is our plan.",
+     "summary": "Blackbeard holds Museum so nobody can cross it. The others open the north wall and the Bathroom wall together.",
+     "needs": "One player who can live in Museum and two breaches at the same time.",
+     "prep": "Drone both walls and find the denial.",
+     "early": "Blackbeard takes the Museum window. Ace goes to Tower Hallway. Two clear Briefing Room.",
+     "mid": "Set both breaches. Rauora closes the Bedroom door with a panel.",
+     "late": "Open both walls and plant from the Museum door behind the shield.",
+     "beat": "Attack the shield from Bathroom with fire or a nitro cell before the second breach is ready.",
+     "planb": "If one breach fails, everybody uses the other and Museum becomes the exit.",
+     "why": "Blackbeard and Ace carry the west, Maverick opens the east, Rauora blocks the retake and Zero feeds information.",
+     "weak": "No flank gadget apart from claymores.",
+     "good": "Strong against teams who fold early into the bombs.",
+     "turns": [
+      {
+       "if": "The shield draws two defenders",
+       "do": "Open the walls at once, even if one is not perfect."
+      },
+      {
+       "if": "Someone retakes the Lobby Stairs",
+       "do": "Ace turns and Blackbeard covers the north hole for him."
+      }
+     ],
+     "say": [
+      "I am holding both doors in Museum.",
+      "North and east open on three."
+     ],
+     "mistakes": [
+      "Blackbeard pushing into the bomb room before the breaches.",
+      "Opening one wall ten seconds before the other."
+     ],
+     "bans": [
+      {
+       "op": "blackbeard",
+       "swap": "montagne",
+       "change": "He holds the hinge better, but he will not get the kills, so Zero must come closer."
+      },
+      {
+       "op": "rauora",
+       "swap": "osa",
+       "change": "Her shield blocks the door but defenders can hack at it sooner."
+      }
+     ],
+     "team": [
+      {
+       "op": "blackbeard",
+       "role": "entry",
+       "also": "Plants the defuser",
+       "gear": "Claymore",
+       "job": "Hold Museum and stop every crossing.",
+       "prep": "Drone both Museum doors for mines.",
+       "early": "Open the window and take a stable corner.",
+       "mid": "Stay on the line between the two doors.",
+       "late": "Plant at the Commander's tip once the north wall opens.",
+       "say": "Nobody crossed since I am here.",
+       "alt": "montagne",
+       "swap": "Montagne can hold the same space without shooting, so let someone else plant."
+      },
+      {
+       "op": "ace",
+       "role": "breach",
+       "also": "Clears Commander's",
+       "gear": "Stun Grenade",
+       "job": "Open the Tower Hallway wall on the shared count.",
+       "prep": "Find the denial on the north wall with a drone.",
+       "early": "Climb the Lobby Stairs with Zero covering.",
+       "mid": "Throw the device on the count.",
+       "late": "Stun Commander's Office and swing the wide hole.",
+       "say": "North wall in three.",
+       "alt": "thermite",
+       "swap": "Thermite makes one big hole and needs Zero to cover longer."
+      },
+      {
+       "op": "maverick",
+       "role": "second",
+       "also": "Cuts through denial",
+       "gear": "Claymore",
+       "job": "Open the Bathroom wall without noise.",
+       "prep": "Check if the lower panels are reinforced.",
+       "early": "Cross Briefing Room behind Rauora and check Games Room.",
+       "mid": "Burn a tall gap and stay off its line.",
+       "late": "Shoot across Bathroom when the north opens.",
+       "say": "Bathroom gap is ready.",
+       "alt": "hibana",
+       "swap": "Hibana is louder, so fire together with Ace."
+      },
+      {
+       "op": "rauora",
+       "role": "support",
+       "also": "Trades Maverick",
+       "gear": "Breach Charge",
+       "job": "Block Bedroom so the bombs are cut off.",
+       "prep": "Drone Bedroom and its corridor door.",
+       "early": "Enter Briefing Room from the Courtyard Corridor.",
+       "mid": "Panel the door between Bedroom and the corridor.",
+       "late": "Panel the Bathroom door to the corridor for the plant.",
+       "say": "Bedroom door is blocked.",
+       "alt": "osa",
+       "swap": "Osa's shield is see through, so she can also watch the door."
+      },
+      {
+       "op": "zero",
+       "role": "intel",
+       "also": "Spare hard breach",
+       "gear": "Hard Breach Charge",
+       "job": "Watch the inside of both rooms.",
+       "prep": "Place no camera early, only drone.",
+       "early": "Fire one camera into Commander's Office from Tower Hallway.",
+       "mid": "Laser one gadget near the south tip.",
+       "late": "Call the retake that starts from Bedroom.",
+       "say": "Two in Bedroom, one on the tip.",
+       "alt": "iq",
+       "swap": "IQ sees gadgets through walls but cannot leave eyes behind."
+      }
+     ]
+    },
+    {
+     "id": "fortress-commanders-bathroom-d-bedroom-back",
+     "name": "Back to Bedroom",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "beginner",
+     "level": 1,
+     "evidence": "original",
+     "refs": [],
+     "basis": "An Arcminute plan from the room layout. It keeps new players in rooms with two exits and gives Museum away slowly.",
+     "summary": "Hold Museum for a short time, then defend the bombs from Bedroom and Bathroom.",
+     "needs": "Everyone must know that Museum is not worth a death.",
+     "prep": "Shut the north wall, the lower Bathroom wall and the Bedroom outside wall. Open the diagonal.",
+     "early": "Two watch Museum. One watches Briefing Room. Two stay in Bedroom.",
+     "mid": "Fall back at the first breach noise. Traps hold the doors.",
+     "late": "Trade from Bedroom and the diagonal gap when the defuser starts.",
+     "beat": "Take Bedroom first through the corridor. The whole plan turns around it.",
+     "planb": "If Bedroom falls, all players hold Bathroom and swing Museum late.",
+     "why": "Rook and Thunderbird keep people up, Frost and Kapkan trap, Kaid shuts the wall.",
+     "weak": "Little information and few ways to retake.",
+     "good": "Good against fast Museum pushes.",
+     "turns": [
+      {
+       "if": "Nobody attacks Museum by 2:00",
+       "do": "Send one player to Briefing Room, the push is in the east."
+      },
+      {
+       "if": "A trap goes off",
+       "do": "Two guns go to that door at once."
+      }
+     ],
+     "say": [
+      "Leaving Museum, I am in Bedroom.",
+      "Corridor door is trapped, watch Bathroom."
+     ],
+     "mistakes": [
+      "Both Museum players leaving through the same door under fire.",
+      "Closing the diagonal wall by mistake."
+     ],
+     "bans": [
+      {
+       "op": "frost",
+       "swap": "lesion",
+       "change": "Mines cover more doors but do not stop a player for good."
+      },
+      {
+       "op": "thunderbird",
+       "swap": "doc",
+       "change": "Doc sees the health of the team and must live to use it."
+      }
+     ],
+     "team": [
+      {
+       "op": "kaid",
+       "role": "deny",
+       "also": "Holds the diagonal",
+       "gear": "Barbed Wire",
+       "job": "Protect the Tower Hallway wall from Bedroom's side.",
+       "prep": "Reinforce the north wall and put a claw above it.",
+       "early": "Stand in Bedroom's doorway, not in the middle.",
+       "mid": "Move a claw to the Bathroom wall if they switch.",
+       "late": "Hold Commander's Office from the diagonal gap.",
+       "say": "North wall is still closed.",
+       "alt": "bandit",
+       "swap": "Bandit must run to the wall for each charge, so give him cover."
+      },
+      {
+       "op": "rook",
+       "role": "anchor",
+       "also": "Opens the diagonal",
+       "gear": "Impact Grenade",
+       "job": "Anchor Bathroom and keep it linked.",
+       "prep": "Drop the armour and open the diagonal wall.",
+       "early": "Hold the lower Bathroom wall from the side.",
+       "mid": "Watch the corridor door when Briefing Room is lost.",
+       "late": "Swing with Kaid when they plant.",
+       "say": "Briefing Room has two attackers.",
+       "alt": "doc",
+       "swap": "Doc can stay in Bathroom alone longer, but there is no armour."
+      },
+      {
+       "op": "frost",
+       "role": "anchor2",
+       "also": "Museum window trap",
+       "gear": "Bulletproof Camera",
+       "job": "Protect Bedroom from the corridor side.",
+       "prep": "Mat under the Museum window, another behind the Bedroom corridor door.",
+       "early": "Sit in Bedroom and watch the camera in Museum.",
+       "mid": "Turn to the corridor when the camera is lost.",
+       "late": "Stay in Bedroom until the last fight.",
+       "say": "Mat hit under the window.",
+       "alt": "lesion",
+       "swap": "Lesion can cover both doors but nobody is caught for a free kill."
+      },
+      {
+       "op": "thunderbird",
+       "role": "support",
+       "also": "Early Museum player",
+       "gear": "Barbed Wire",
+       "job": "Keep the Museum pair healthy, then fall back.",
+       "prep": "Station in Bedroom, wire at the Museum door.",
+       "early": "Hold the south end of Museum together with Kapkan.",
+       "mid": "Leave through Bathroom when they enter in pairs.",
+       "late": "Trade Rook from the back of Bathroom.",
+       "say": "Healing is in Bedroom, come here.",
+       "alt": "doc",
+       "swap": "Doc shares health through his monitor, so nobody has to walk to Bedroom."
+      },
+      {
+       "op": "kapkan",
+       "role": "area",
+       "also": "Second Museum player",
+       "gear": "Barbed Wire",
+       "job": "Trap the doors attackers use after Museum.",
+       "prep": "Devices on both Museum doors and the corridor door.",
+       "early": "Hold Museum from the Commander's door.",
+       "mid": "Fall back once and call which traps are left.",
+       "late": "Watch the untouched door and call the push.",
+       "say": "Trap worked on the Commander's door.",
+       "alt": "lesion",
+       "swap": "Lesion hides mines on the floor, so attackers cannot shoot them from a doorway."
+      }
+     ]
+    },
+    {
+     "id": "fortress-commanders-bathroom-d-two-towers",
+     "name": "Both Ends Out",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "ranked",
+     "level": 2,
+     "evidence": "ranked",
+     "refs": [
+      "ss-towers",
+      "siterep-cb"
+     ],
+     "basis": "The named setup contests the stairs, Museum and Old Tower before folding back into the bombs. We picked a different five, set leaving points and wrote the calls.",
+     "summary": "Three players start wide, slow both possible pushes and come back one room at a time.",
+     "needs": "Clear rooms to leave from and players who do it without being asked twice.",
+     "prep": "Leave one panel of the north wall and of the Bathroom wall for the fold. Shut the Briefing to Dormitory wall.",
+     "early": "Oryx holds Tower Hallway, Vigil Museum and Mozzie Old Tower.",
+     "mid": "The side that is attacked folds. The other side stays ten seconds longer.",
+     "late": "Shut the last panels and defend with five around Bedroom and Bathroom.",
+     "beat": "Trade one of the wide players and rush the empty bomb rooms before they fold.",
+     "planb": "If two wide players die, the rest leave Commander's and hold Bathroom only.",
+     "why": "Oryx and Vigil move well, Mozzie takes drones, Wamai protects the bombs and Castle closes the fold.",
+     "weak": "The bombs are thin in the first forty seconds.",
+     "good": "Punishes slow attackers who clear every room.",
+     "turns": [
+      {
+       "if": "The attack skips both ends",
+       "do": "The wide players come back behind them. Do not run through Museum."
+      },
+      {
+       "if": "Old Tower is hit first",
+       "do": "Mozzie goes to Briefing Room, then into Bathroom."
+      }
+     ],
+     "say": [
+      "Old Tower is hot, folding to Briefing Room.",
+      "Last panel is up, everyone home."
+     ],
+     "mistakes": [
+      "Folding on both sides at the same time.",
+      "Castle closing a panel with a teammate outside."
+     ],
+     "bans": [
+      {
+       "op": "castle",
+       "swap": "goyo",
+       "change": "Fire closes the fold for a shorter time but lets teammates through before it burns."
+      },
+      {
+       "op": "vigil",
+       "swap": "caveira",
+       "change": "She needs a lonely target, so start her near the Lobby Stairs."
+      }
+     ],
+     "team": [
+      {
+       "op": "oryx",
+       "role": "shallow",
+       "also": "North wall helper",
+       "gear": "Proximity Alarm",
+       "job": "Delay Tower Hallway and the Lobby Stairs.",
+       "prep": "Put an alarm on the Lobby Stairs.",
+       "early": "Hold the hallway and dash away after contact.",
+       "mid": "Come back through Museum into Commander's Office.",
+       "late": "Break in through a soft wall if the retake needs surprise.",
+       "say": "Two on the Lobby Stairs.",
+       "alt": "alibi",
+       "swap": "Alibi confuses the stairs but cannot escape as fast."
+      },
+      {
+       "op": "vigil",
+       "role": "roam",
+       "also": "Opens the diagonal",
+       "gear": "Impact Grenade",
+       "job": "Make Museum unsafe without being seen by drones.",
+       "prep": "Impact the diagonal between the bombs.",
+       "early": "Play the south end of Museum.",
+       "mid": "Leave by the Bathroom door when two enter.",
+       "late": "Flank through Central Stairs Hall if the push is in the north.",
+       "say": "One dropped at the window, moving out.",
+       "alt": "caveira",
+       "swap": "Caveira must hide longer and should not hold the window."
+      },
+      {
+       "op": "mozzie",
+       "role": "intel",
+       "also": "Old Tower player",
+       "gear": "Barbed Wire",
+       "job": "Take their drones and delay the east side.",
+       "prep": "Pests in the Courtyard Corridor and at the Old Tower Stairs.",
+       "early": "Hold Old Tower and do not peek its outside openings.",
+       "mid": "Fall back to Briefing Room, then Bathroom.",
+       "late": "Use the stolen drones to call the breach side.",
+       "say": "I have their drone in Laundry.",
+       "alt": "solis",
+       "swap": "Solis reads drones and charges but keeps nothing for later."
+      },
+      {
+       "op": "wamai",
+       "role": "projectile",
+       "also": "Bathroom anchor",
+       "gear": "Nitro Cell",
+       "job": "Keep both bomb rooms safe from thrown gadgets.",
+       "prep": "Magnet near each bomb, away from your corner.",
+       "early": "Hold Bathroom and listen for Briefing Room.",
+       "mid": "Move a magnet to the side that opens.",
+       "late": "Throw the nitro cell at the Bathroom wall hole.",
+       "say": "Stun pulled, still in Bathroom.",
+       "alt": "jager",
+       "swap": "Jäger protects against more throws but has no nitro cell."
+      },
+      {
+       "op": "castle",
+       "role": "anchor",
+       "also": "Commander's anchor",
+       "gear": "Bulletproof Camera",
+       "job": "Close the doors behind the players who fold.",
+       "prep": "Camera in Museum, no panel until the first fight.",
+       "early": "Hold Commander's Office from the Bedroom door.",
+       "mid": "Panel the Museum doors when Vigil and Oryx are back.",
+       "late": "Hold Bedroom and make them break a panel.",
+       "say": "Panels go up in five seconds, come in.",
+       "alt": "azami",
+       "swap": "Azami can close the same doors later and faster, but her barriers can be punched out."
+      }
+     ]
+    },
+    {
+     "id": "fortress-commanders-bathroom-d-burn-the-tip",
+     "name": "The Tip Burns",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "coordinated",
+     "level": 3,
+     "evidence": "adaptation",
+     "refs": [
+      "m6157-3-11",
+      "rr"
+     ],
+     "basis": "In the listed final round the defence held this site with three kills for Smoke. The log does not name rooms. Saving all area denial for the bombs is our plan.",
+     "summary": "Lose space on purpose, keep every canister and fight only when somebody must stand on the bomb.",
+     "needs": "Players who do not spend gadgets early and a clear count of what is left.",
+     "prep": "Shut the north wall and both Bathroom panels. Put the mirror where it sees the Museum doors.",
+     "early": "Nobody plays outside Museum. Lesion and Mira collect information.",
+     "mid": "Let them take Museum, but never both bomb rooms.",
+     "late": "Gas and fire on the south tip and the Bathroom corner. Swing after the gas ends.",
+     "beat": "Wait them out with drones and force the canisters before 0:40.",
+     "planb": "If gas is gone, Tubarão freezes the last charge and the team swings together.",
+     "why": "Smoke, Tachanka and Tubarão stop plants, Mira sees the doors and Lesion counts the attackers.",
+     "weak": "No early kills, so it often goes to a 5v5 with thirty seconds.",
+     "good": "Good against teams who take a long time to clear Museum.",
+     "turns": [
+      {
+       "if": "They throw smoke at 0:30",
+       "do": "Gas the tip first. Bathroom gets the fire."
+      },
+      {
+       "if": "They breach early at 1:30",
+       "do": "Use one gadget only. The rest is for the plant."
+      }
+     ],
+     "say": [
+      "Three canisters and three fires left.",
+      "Do not swing before the gas is out."
+     ],
+     "mistakes": [
+      "Using fire on a drone or a fake breach.",
+      "Mira staying behind the mirror after the north wall is open."
+     ],
+     "bans": [
+      {
+       "op": "smoke",
+       "swap": "goyo",
+       "change": "Place the fire in prep near the tip and shoot it at 0:30."
+      },
+      {
+       "op": "mira",
+       "swap": "maestro",
+       "change": "His camera sees through smoke near the bombs, but it can be flashed or shot when open."
+      }
+     ],
+     "team": [
+      {
+       "op": "smoke",
+       "role": "area",
+       "also": "Bathroom anchor",
+       "gear": "Deployable Shield",
+       "job": "Stop the plant at the south tip.",
+       "prep": "Put the shield near the Bathroom corner.",
+       "early": "Stay near the diagonal gap and do nothing loud.",
+       "mid": "Throw one canister only if both doors open.",
+       "late": "Gas the tip or the corner, whichever has the defuser.",
+       "say": "Two canisters left, gas on the tip.",
+       "alt": "goyo",
+       "swap": "Goyo's fire is fixed in place, so protect it from the Museum doors."
+      },
+      {
+       "op": "tachanka",
+       "role": "anchor",
+       "also": "Holds Bedroom",
+       "gear": "Barbed Wire",
+       "job": "Burn the Bathroom corner from Bedroom.",
+       "prep": "Wire the Museum door of Bathroom.",
+       "early": "Hold the corridor door of Bedroom.",
+       "mid": "Move the aim to the side with the open wall.",
+       "late": "Fire through the soft wall gap at the planter.",
+       "say": "Fire in the Bathroom corner now.",
+       "alt": "noor",
+       "swap": "Noor's shots go through the soft wall itself, so no gap is needed."
+      },
+      {
+       "op": "mira",
+       "role": "support",
+       "also": "Watches Museum",
+       "gear": "Nitro Cell",
+       "job": "See the doors before they are used.",
+       "prep": "Mirror on the wall between Commander's Office and Museum.",
+       "early": "Call who crosses Museum and with what gear.",
+       "mid": "Leave when the north wall opens behind you.",
+       "late": "Throw the nitro cell at the south tip.",
+       "say": "Shield and two more in Museum.",
+       "alt": "maestro",
+       "swap": "Maestro places cameras near the bombs and keeps the doors for others."
+      },
+      {
+       "op": "tubarao",
+       "role": "deny",
+       "also": "Slows the last charge",
+       "gear": "Nitro Cell",
+       "job": "Freeze the north wall charge and later the defuser.",
+       "prep": "Reinforce the north wall and stay near it.",
+       "early": "Hold Tower Hallway sounds from inside.",
+       "mid": "Freeze the first charge and fall back to Bedroom.",
+       "late": "Freeze the planter if gas is gone.",
+       "say": "Charge is frozen on the north wall.",
+       "alt": "kaid",
+       "swap": "Kaid stops the wall longer but does nothing for the plant."
+      },
+      {
+       "op": "lesion",
+       "role": "intel",
+       "also": "Free player in Bathroom",
+       "gear": "Bulletproof Camera",
+       "job": "Count the attackers with mines and call each room.",
+       "prep": "Mines at both Museum doors and the corridor.",
+       "early": "Watch Briefing Room through the camera.",
+       "mid": "Place new mines where the old ones were used.",
+       "late": "Swing the player who pulls out a needle.",
+       "say": "Three needles so far, all in Museum.",
+       "alt": "ela",
+       "swap": "Ela's mines stun for a trade but give fewer calls."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fortress-dormitory-games",
+   "name": "Dormitory / Games Room",
+   "floor": "2F",
+   "rooms": [
+    "Dormitory",
+    "Games Room"
+   ],
+   "overview": "The southeast corner of the top floor. Dormitory has a wide soft outside wall on the south side, and Games Room touches Old Tower, the Vending hallway and Briefing Room. The Games bomb sits by the Old Tower wall, which makes Old Tower the room both teams want first. Old Tower is close enough that defenders can fight for it and still get home.",
+   "key": [
+    "Dormitory outside wall: the south breach, two panels wide, straight into the bomb room.",
+    "Old Tower: a soft wall and a barricaded opening lead from here to the Games bomb.",
+    "Vending hallway: the strip south of Games Room, with a door and a soft wall into it and a window at its south end.",
+    "Briefing Room: a door into Games Room and a soft wall into Dormitory from the north.",
+    "Central Stairs Hall: the west door of Dormitory and the usual way in for late defenders."
+   ],
+   "attack": {
+    "plan": "Win Old Tower and the Vending hallway together, then open the south wall of Dormitory. The defence cannot watch the east side of Games Room and the south breach with the same players.",
+    "intel": "Drone Old Tower and the Vending hallway first. One or two defenders often start there. Then look for a claw or batteries on the Dormitory wall.",
+    "entry": "Old Tower can be entered from two outside openings or from Laundry by the Old Tower Stairs. The window at the south end of the Vending hallway makes a second angle on the same defenders.",
+    "utility": "Expect fire or barriers near the Games to Old Tower opening, wire in the Vending hallway and cameras above the Dormitory wall. Clear them before you put a planter in the east corner.",
+    "breach": "The south Dormitory wall is the hard breach. The Games to Vending wall can be opened next, once Old Tower is clear. Opening both gives you a crossfire over Games Room.",
+    "vertical": "Nothing sits above except the roof. Cafeteria is underneath, so a defender below may hear you. Do not count on floor shots at this site.",
+    "flank": "Watch Central Stairs Hall and Briefing Room. Defenders who held Museum come back through one of them, usually late and at speed.",
+    "time": "Finish the Old Tower fight by 1:55. Have the south wall ready at 1:15. Plant between 0:45 and 0:25 so the outside player has time to move to a hold.",
+    "plant": "The deep corner of Games Room, near Old Tower, is the safest plant when Old Tower is yours. In Dormitory, plant close to the breach only if Games Room is empty.",
+    "post": "Hold from Old Tower and from outside the south wall. The two positions see different doors, so say which door you are not watching.",
+    "switch": "If Old Tower is still held at 1:20, bring the group to Briefing Room. It opens Dormitory from the north and draws the Old Tower defender home.",
+    "solo": "Climb from Laundry with the drone in front and hold the Old Tower Stairs. You protect the east group from the easiest flank.",
+    "mistakes": [
+     "Everyone waiting outside the south wall while Old Tower is still full of defenders.",
+     "Clearing Old Tower and never checking the Vending hallway beside it.",
+     "Planting in Dormitory with the Briefing Room wall soft and unwatched."
+    ],
+    "counter": [
+     {
+      "if": "A claw protects the south wall",
+      "do": "Pressure Old Tower until the breach denial player has to help, or burn a line with Maverick."
+     },
+     {
+      "if": "Defenders hold the Vending hallway",
+      "do": "Use the south window and Old Tower at the same time, because the hallway has almost no cover from both."
+     },
+     {
+      "if": "They fall back to Briefing Room",
+      "do": "Put a flank gadget on its door and take the Games plant with the space you were given."
+     }
+    ]
+   },
+   "defend": {
+    "plan": "Contest Old Tower or the Vending hallway early, keep the south wall shut as long as possible and use Briefing Room as your spare room. Leave one player close to both bombs at all times.",
+    "walls": [
+     {
+      "what": "Dormitory outside wall, both panels",
+      "why": "The shortest breach on this site",
+      "who": "Kaid, Tubarão or Bandit"
+     },
+     {
+      "what": "Games Room to the Vending hallway",
+      "why": "Closes a long view of the Games bomb",
+      "who": "The Games anchor"
+     },
+     {
+      "what": "Games Room to Old Tower",
+      "why": "Stops shots along the bomb once Old Tower is lost",
+      "who": "The first Old Tower player"
+     },
+     {
+      "what": "Briefing Room to Dormitory",
+      "why": "One panel shut, one panel for a rotation",
+      "who": "The Briefing Room player"
+     },
+     {
+      "what": "Bathroom to Briefing Room",
+      "why": "Protects your spare room from the west",
+      "who": "Whoever holds Museum early"
+     }
+    ],
+    "openings": "Open Dormitory to Games Room beside the door, so both bombs can be defended from one position. Low holes from Games Room toward the Vending hallway catch players who cross to Old Tower.",
+    "hatches": "A hatch on the Old Tower side leads down toward Laundry. Shut it, or the attack gets one more way into the hallway behind Games Room.",
+    "vertical": "There is only roof above. The floor over Cafeteria can be opened by defenders in some plans for other sites, but it does not help you here.",
+    "intel": "One camera in Old Tower and one looking at the south wall from outside give you the two calls you need. Add a sound cue on the Old Tower Stairs.",
+    "deny": "Keep the wall denial player alive. Stand in Dormitory away from the line between the breach and the Games door.",
+    "area": "Put the strongest slow gadget between Old Tower and the Games bomb. That is where most plants happen after the east side falls.",
+    "roam": "Museum and Central Stairs Hall are good second positions. They let you come back through Briefing Room after the attack has chosen the south.",
+    "anchor": "Games Room is the harder room to hold, so give it to the calmer player. The Dormitory anchor should be ready to swing the shared gap and not stare at the breach.",
+    "late": "At thirty seconds, one player near the shared gap and one in Briefing Room can reach both plants. Do not leave both in Dormitory.",
+    "retake": "Enter from Briefing Room and Central Stairs Hall together. Old Tower is normally held, so do not try to come back through it.",
+    "solo": "Play the Vending hallway with an escape into Games Room. Stay alive, call the first two attackers you see and move home before the window opens.",
+    "mistakes": [
+     "Fighting for Old Tower with one player and no trade.",
+     "Protecting the south wall so hard that nobody is left in Games Room.",
+     "Shutting every wall toward Briefing Room and losing your only quiet rotation."
+    ],
+    "adapt": [
+     {
+      "if": "Old Tower falls early",
+      "do": "Shut or hold the Games wall and move the second player to the Vending door."
+     },
+     {
+      "if": "The south wall opens",
+      "do": "Leave the open line, hold the shared gap and the Central Stairs Hall door."
+     },
+     {
+      "if": "They enter Briefing Room",
+      "do": "Turn the Dormitory anchor north and let the wall denial player watch the breach."
+     },
+     {
+      "if": "No sound outside at 1:30",
+      "do": "Someone is climbing from Laundry. Check the stairs before the rush."
+     }
+    ]
+   },
+   "ops": {
+    "attack": [
+     {
+      "op": "maverick",
+      "why": "Cuts the south wall slowly even with a claw or batteries on it."
+     },
+     {
+      "op": "osa",
+      "why": "A clear shield protects the deep Games plant from the Dormitory side."
+     },
+     {
+      "op": "capitao",
+      "why": "Fire empties the Vending hallway, where there is little room to stand."
+     },
+     {
+      "op": "nomad",
+      "why": "Airjabs on the Old Tower Stairs and Central Stairs Hall protect the east group."
+     },
+     {
+      "op": "flores",
+      "why": "Drives charges into Old Tower and the corner by the Games opening."
+     },
+     {
+      "op": "sens",
+      "why": "A long screen hides the walk from Old Tower to the bomb."
+     }
+    ],
+    "defend": [
+     {
+      "op": "tubarao",
+      "why": "Freezes the south wall charge and later the planter in Games Room."
+     },
+     {
+      "op": "warden",
+      "why": "Holds the Games bomb through the smoke that usually covers the deep corner."
+     },
+     {
+      "op": "ela",
+      "why": "Mines at the Old Tower openings turn a fast entry into a trade."
+     },
+     {
+      "op": "azami",
+      "why": "Barriers close the line from Old Tower after the wall is opened."
+     },
+     {
+      "op": "goyo",
+      "why": "One canister near the Games opening stops the east side for a long time."
+     },
+     {
+      "op": "valkyrie",
+      "why": "A camera outside the south wall and one in Old Tower show both pushes."
+     }
+    ]
+   },
+   "audio": [
+    {
+     "hear": "A barricade breaking in Old Tower",
+     "means": "The east push has started",
+     "do": "Leave the opening line and count the steps before you swing."
+    },
+    {
+     "hear": "Glass or a barricade breaking at the south end of the Vending hallway",
+     "means": "Someone wants a crossfire on that hallway",
+     "do": "Go back into Games Room now."
+    },
+    {
+     "hear": "A heavy charge or a drill on the south side",
+     "means": "The Dormitory breach is close",
+     "do": "Move to the shared gap and hold it from the side."
+    },
+    {
+     "hear": "Footsteps on the stairs up from Laundry",
+     "means": "The attack comes from below, not only from outside",
+     "do": "Tell the Old Tower player to turn around."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Which room gives the shortest path to the Games Room bomb?",
+     "options": [
+      "Old Tower",
+      "Central Stairs Hall",
+      "Museum",
+      "Bathroom"
+     ],
+     "right": 0,
+     "why": "The bomb is beside the Old Tower wall, with an opening and a soft wall between them."
+    },
+    {
+     "q": "What lies on the other side of the Dormitory south wall?",
+     "options": [
+      "The Vending hallway",
+      "Games Room",
+      "The outside of the building",
+      "Central Stairs Hall"
+     ],
+     "right": 2,
+     "why": "The wall faces outside, which is why it is the main hard breach."
+    },
+    {
+     "q": "You defend Games Room and lose Old Tower. What helps first?",
+     "options": [
+      "Run to Museum",
+      "Break the south wall yourself",
+      "Go down to Laundry",
+      "Close the Old Tower side and watch the Vending hallway"
+     ],
+     "right": 3,
+     "why": "The hallway next to it has a door and a soft wall into Games Room, so it is the next step for attackers."
+    },
+    {
+     "q": "Why keep one rotation toward Briefing Room?",
+     "options": [
+      "It leads to a hatch in the bomb room",
+      "It is the quiet way to help either bomb",
+      "It protects against shots from above",
+      "It gives a view of Old Tower"
+     ],
+     "right": 1,
+     "why": "It joins Dormitory and Games Room from the north and avoids the breach and Old Tower."
+    },
+    {
+     "q": "Where should a retake after a deep Games plant come from?",
+     "options": [
+      "Old Tower and the Vending window",
+      "The south breach",
+      "Briefing Room and Dormitory",
+      "The Old Tower Stairs"
+     ],
+     "right": 2,
+     "why": "Old Tower is where the attackers hold from after that plant."
+    }
+   ],
+   "sense": [
+    {
+     "side": "attack",
+     "state": "4v4 with 1:05 left. You own Old Tower. The south wall is protected by a claw. Two defenders are in Games Room, one in Dormitory, one is missing.",
+     "ask": "Push or keep working on the wall?",
+     "options": [
+      {
+       "do": "Open the Games wall from Old Tower and plant deep with smoke",
+       "good": "You use the room you won",
+       "bad": "Two defenders are close to the bomb",
+       "mark": 3
+      },
+      {
+       "do": "Give Maverick twenty seconds at the south wall",
+       "good": "You get the crossfire you wanted",
+       "bad": "The clock drops under 0:45",
+       "mark": 2
+      },
+      {
+       "do": "Move everybody outside to the south",
+       "good": "The wall gets full support",
+       "bad": "Old Tower is lost for free",
+       "mark": 0
+      },
+      {
+       "do": "Send one to Briefing Room from the Courtyard side",
+       "good": "You find the missing player",
+       "bad": "You split four players over three places",
+       "mark": 2
+      }
+     ],
+     "more": "A drone in Briefing Room, because the missing defender probably waits there.",
+     "flip": "If the claw player is one of the two in Games Room, a push may win both."
+    },
+    {
+     "side": "defend",
+     "state": "4v5 with 1:45 left. Your Old Tower player died. The Vending hallway is still yours and the south wall is shut.",
+     "ask": "Do you keep the hallway?",
+     "options": [
+      {
+       "do": "Leave it and hold the door from Games Room",
+       "good": "You remove a second bad fight",
+       "bad": "They can open the Games wall in peace",
+       "mark": 3
+      },
+      {
+       "do": "Stay for one trade with a teammate behind you",
+       "good": "A trade makes it 3v4 with less time for them",
+       "bad": "You can lose both players",
+       "mark": 2
+      },
+      {
+       "do": "Move all four into Dormitory",
+       "good": "The wall is safe",
+       "bad": "The Games bomb is free",
+       "mark": 0
+      },
+      {
+       "do": "Go through Briefing Room and hit Old Tower from the Courtyard side",
+       "good": "They do not expect it",
+       "bad": "Fifteen seconds with only three on site",
+       "mark": 1
+      }
+     ],
+     "more": "If a camera shows only two in Old Tower, you still have time for a trade.",
+     "flip": "If the south window opens, the hallway is finished."
+    }
+   ],
+   "strategies": [
+    {
+     "id": "fortress-dormitory-games-a-tower-first",
+     "name": "Tower, Then Table",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "beginner",
+     "level": 1,
+     "evidence": "ranked",
+     "refs": [
+      "ss-dorm-pinch",
+      "rr"
+     ],
+     "basis": "The named attack takes the Old Tower side, works the outside breach and plants deep in Games Room. This version removes the split breach and uses simpler jobs.",
+     "summary": "Clear Old Tower as a group, close the stairs and plant in the near corner of Games Room.",
+     "needs": "Four players in Old Tower and one honest flank player.",
+     "prep": "Drone Old Tower, the Vending hallway and Games Room.",
+     "early": "Two enter Old Tower from outside. Two climb from Laundry.",
+     "mid": "Check the Vending hallway, then open the wall to Games Room.",
+     "late": "Smoke toward Dormitory and plant in the corner beside Old Tower.",
+     "beat": "Hold the Vending hallway and Dormitory together. The plan has no second front.",
+     "planb": "If Games Room is stacked, walk through the Vending hallway and use its door instead.",
+     "why": "Sledge and Zofia clear and open, Montagne covers the plant, Gridlock closes the hall and Lion stops the swing.",
+     "weak": "No hard breach for the south wall.",
+     "good": "Good when nobody has contested the climb from Laundry.",
+     "turns": [
+      {
+       "if": "Old Tower is held by two",
+       "do": "Wait for the Laundry pair, then enter together."
+      },
+      {
+       "if": "The Games wall is reinforced",
+       "do": "Use the barricaded opening beside it with Montagne in front."
+      }
+     ],
+     "say": [
+      "Old Tower clear, checking the hallway.",
+      "Montagne in the opening, I plant behind."
+     ],
+     "mistakes": [
+      "Entering Old Tower from outside before the stairs pair is ready.",
+      "Leaving the Vending hallway unchecked."
+     ],
+     "bans": [
+      {
+       "op": "montagne",
+       "swap": "blackbeard",
+       "change": "He covers less but can kill the first player who swings."
+      },
+      {
+       "op": "sledge",
+       "swap": "ram",
+       "change": "Ram opens it from further back, but the noise warns the Games anchor."
+      }
+     ],
+     "team": [
+      {
+       "op": "sledge",
+       "role": "breach",
+       "also": "Entry from outside",
+       "gear": "Frag Grenade",
+       "job": "Open the soft wall between Old Tower and Games Room.",
+       "prep": "Drone the outside opening of Old Tower.",
+       "early": "Enter Old Tower with Zofia and take the near corner.",
+       "mid": "Break the wall low first, then at head height.",
+       "late": "Hold the hole toward Dormitory while Lion plants.",
+       "say": "Wall is open, one behind the bomb.",
+       "alt": "ram",
+       "swap": "Ram can open it from further back, but everyone hears him coming."
+      },
+      {
+       "op": "zofia",
+       "role": "entry",
+       "also": "Clears the hallway",
+       "gear": "Claymore",
+       "job": "Win the first fight in Old Tower.",
+       "prep": "Drone the corner next to the Vending hallway.",
+       "early": "Enter first and stun the far side.",
+       "mid": "Send an impact at the shield by the opening.",
+       "late": "Watch the Vending door during the plant.",
+       "say": "Old Tower corner is stunned, go.",
+       "alt": "ash",
+       "swap": "Ash is quicker but her partner has to bring the stun."
+      },
+      {
+       "op": "montagne",
+       "role": "support",
+       "also": "Second drone player",
+       "gear": "Smoke Grenade",
+       "job": "Cover the planter in Games Room.",
+       "prep": "Leave a drone in Dormitory for the last push.",
+       "early": "Climb from Laundry in front of Lion.",
+       "mid": "Stand in the barricaded opening with the shield out.",
+       "late": "Extend toward Dormitory while Lion plants.",
+       "say": "They are shooting me, plant now.",
+       "alt": "osa",
+       "swap": "Osa sets the shield down and keeps her rifle, so place it before entering."
+      },
+      {
+       "op": "lion",
+       "role": "flex",
+       "also": "Plants the defuser",
+       "gear": "Frag Grenade",
+       "job": "Carry the defuser and time the last push.",
+       "prep": "Drone Laundry before you enter it.",
+       "early": "Climb behind Montagne and watch the stairs below.",
+       "mid": "Scan when the wall is open.",
+       "late": "Plant in the corner beside Old Tower.",
+       "say": "Scan now, then I plant.",
+       "alt": "finka",
+       "swap": "Finka gives the group more health for the same moment."
+      },
+      {
+       "op": "gridlock",
+       "role": "flank",
+       "also": "Watches the south window",
+       "gear": "Impact EMP Grenade",
+       "job": "Close the routes behind Old Tower.",
+       "prep": "Drone the 1F Main Hallway near the stairs.",
+       "early": "Throw Trax at the foot of the Old Tower Stairs.",
+       "mid": "Throw another set in the Vending hallway.",
+       "late": "Hold the stairs until the plant is done.",
+       "say": "Stairs are covered, hallway too.",
+       "alt": "nomad",
+       "swap": "Nomad puts airjabs in the same two places but you must listen for them."
+      }
+     ]
+    },
+    {
+     "id": "fortress-dormitory-games-a-south-and-east",
+     "name": "South Wall, East Gun",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "ranked",
+     "level": 2,
+     "evidence": "ranked",
+     "refs": [
+      "ss-dorm-pinch",
+      "siterep-dg"
+     ],
+     "basis": "The same guide describes the pinch of Old Tower with the south breach. We use another five, add a Briefing Room threat and write our own timing.",
+     "summary": "Hold Old Tower with two while two open the south wall. The defence must choose which side of Games Room to watch.",
+     "needs": "The Old Tower pair must stay alive, not advance.",
+     "prep": "Find the claw or batteries on the Dormitory wall.",
+     "early": "Two take Old Tower. Two set up outside the south wall. One goes to the Briefing Room side.",
+     "mid": "Open the south wall and shoot across Dormitory. Do not walk in.",
+     "late": "Enter Games Room from Old Tower while the south gun holds the shared gap.",
+     "beat": "Rush the Old Tower pair before the wall opens. The rest of the attack is outside.",
+     "planb": "If the wall never opens, the south pair climbs into the Vending window.",
+     "why": "Thermite and Kali open the south, Capitão and Iana hold Old Tower, Jackal finds the late roamer.",
+     "weak": "Weak if the outside players stay outside for too long.",
+     "good": "Best when one player protects the wall and plays near it.",
+     "turns": [
+      {
+       "if": "The wall player leaves",
+       "do": "Open it at once, even without the full setup."
+      },
+      {
+       "if": "Briefing Room is full",
+       "do": "Jackal only holds. The plant goes in Games Room."
+      }
+     ],
+     "say": [
+      "South wall is open, I see the shared gap.",
+      "Everyone look north, I plant deep."
+     ],
+     "mistakes": [
+      "Entering through the south hole one by one.",
+      "Jackal fighting alone in Briefing Room."
+     ],
+     "bans": [
+      {
+       "op": "kali",
+       "swap": "thatcher",
+       "change": "He turns the claw off for a short time, so Thermite must be ready."
+      },
+      {
+       "op": "capitao",
+       "swap": "ying",
+       "change": "Candelas clear the hallway once. Bring Ying's smoke grenades for the plant, because the Candelas do not cover it."
+      }
+     ],
+     "team": [
+      {
+       "op": "thermite",
+       "role": "breach",
+       "also": "South gun",
+       "gear": "Stun Grenade",
+       "job": "Open the Dormitory outside wall wide enough to see Games Room.",
+       "prep": "Drone Dormitory for denial and the wall player.",
+       "early": "Set up outside with Kali, away from the wall.",
+       "mid": "Charge on when the denial is gone.",
+       "late": "Hold the shared gap from outside.",
+       "say": "South wall opening now.",
+       "alt": "ace",
+       "swap": "Ace throws from range but the top may stay closed, so check for feet."
+      },
+      {
+       "op": "kali",
+       "role": "support",
+       "also": "Watches the outside flank",
+       "gear": "Claymore",
+       "job": "Destroy what protects the south wall.",
+       "prep": "Find the claw through a drone.",
+       "early": "Cover Thermite from the outside corner.",
+       "mid": "Fire the lance, then look into Dormitory.",
+       "late": "Hold Central Stairs Hall through the breach.",
+       "say": "Claw is broken, plant the charge.",
+       "alt": "thatcher",
+       "swap": "Thatcher works closer to the wall, so Thermite stands next to him."
+      },
+      {
+       "op": "capitao",
+       "role": "clear",
+       "also": "Smoke for the plant",
+       "gear": "Hard Breach Charge",
+       "job": "Empty the Vending hallway and block views.",
+       "prep": "Drone the Vending hallway and its south window.",
+       "early": "Enter Old Tower with Iana and stay behind her.",
+       "mid": "Burn the hallway side of the Games Room door.",
+       "late": "Smoke the line from the shared gap.",
+       "say": "Hallway is burning, nobody can stay there.",
+       "alt": "gridlock",
+       "swap": "Gridlock covers the hallway floor and still has a smoke grenade."
+      },
+      {
+       "op": "iana",
+       "role": "entry",
+       "also": "Plants the defuser",
+       "gear": "Impact EMP Grenade",
+       "job": "Take Old Tower and later the bomb.",
+       "prep": "Send a drone up from Laundry.",
+       "early": "Lead with the hologram through the outside opening.",
+       "mid": "Check Games Room with a hologram from the opening.",
+       "late": "Plant deep in the corner by Old Tower.",
+       "say": "Two in Games Room, one is close.",
+       "alt": "ash",
+       "swap": "Ash can win the first fight faster but must drone Games Room herself."
+      },
+      {
+       "op": "jackal",
+       "role": "flank",
+       "also": "North threat",
+       "gear": "Claymore",
+       "job": "Make them look at Briefing Room.",
+       "prep": "Drone Museum and Briefing Room for the late roamer.",
+       "early": "Enter the Courtyard Corridor and look for prints.",
+       "mid": "Follow tracks toward Central Stairs Hall.",
+       "late": "Hold the Briefing Room door and stop the retake.",
+       "say": "Tracks go to Central Stairs Hall.",
+       "alt": "solid-snake",
+       "swap": "Snake reads the room with radar and can add his own smoke."
+      }
+     ]
+    },
+    {
+     "id": "fortress-dormitory-games-a-quiet-corner",
+     "name": "Quiet Corner",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "coordinated",
+     "level": 3,
+     "evidence": "adaptation",
+     "refs": [
+      "m6150-2-9",
+      "rr"
+     ],
+     "basis": "In the listed quarter-final round Blackbeard planted with 51 seconds left while Twitch and Ace had two kills each. The rooms are not in the log. The Briefing Room feint is ours.",
+     "summary": "Start the fight in Briefing Room, pull the Old Tower defender north and plant early in the corner he left.",
+     "needs": "A loud north pair and a silent east pair.",
+     "prep": "Drone Old Tower and count the seconds until the player there moves.",
+     "early": "Three attack Briefing Room from the Courtyard Corridor. Two wait outside Old Tower.",
+     "mid": "When the defence turns, enter Old Tower without shooting.",
+     "late": "Plant with fifty seconds left and hold from three directions.",
+     "beat": "Do not rotate for noise. One player in Old Tower ends the idea.",
+     "planb": "If nobody moves, the north group opens Dormitory and wins it as a normal push.",
+     "why": "Blackbeard plants, Ace opens Dormitory, Fuze makes the noise, Zero watches Old Tower and Rauora blocks the door.",
+     "weak": "The silent pair is alone if it is found.",
+     "good": "Good against teams who talk well and rotate fast.",
+     "turns": [
+      {
+       "if": "Old Tower stays held",
+       "do": "The pair keeps him there and the north push gets a 3v4."
+      },
+      {
+       "if": "The rotation is seen on camera",
+       "do": "Wait five seconds, then enter. The next one may come too."
+      }
+     ],
+     "say": [
+      "Two went north, Old Tower is empty.",
+      "Planting early, stay loud."
+     ],
+     "mistakes": [
+      "The quiet pair breaking a barricade too soon.",
+      "The north group running out of utility before the plant."
+     ],
+     "bans": [
+      {
+       "op": "fuze",
+       "swap": "sledge",
+       "change": "Grenades and a hammer on the Dormitory wall make similar noise."
+      },
+      {
+       "op": "zero",
+       "swap": "flores",
+       "change": "Drones can check Old Tower, but they are loud before they explode."
+      }
+     ],
+     "team": [
+      {
+       "op": "blackbeard",
+       "role": "entry",
+       "also": "Plants the defuser",
+       "gear": "Frag Grenade",
+       "job": "Walk into Old Tower quietly and plant.",
+       "prep": "Keep a drone still in Old Tower.",
+       "early": "Wait at the outside opening without touching it.",
+       "mid": "Enter when Zero calls it empty.",
+       "late": "Plant in the near corner, then hold the hole.",
+       "say": "In Old Tower, nobody heard me.",
+       "alt": "deimos",
+       "swap": "Deimos can mark the Old Tower player first, but the ping warns him."
+      },
+      {
+       "op": "zero",
+       "role": "intel",
+       "also": "Second in Old Tower",
+       "gear": "Claymore",
+       "job": "Watch the Old Tower player and give the call.",
+       "prep": "Drone the Old Tower Stairs and leave it.",
+       "early": "Fire a camera through the outside opening line.",
+       "mid": "Count how many defenders turn north.",
+       "late": "Hold the Vending door with a claymore behind you.",
+       "say": "He left, he is in Games Room.",
+       "alt": "twitch",
+       "swap": "Twitch has only drones, so keep one hidden for the whole round."
+      },
+      {
+       "op": "ace",
+       "role": "breach",
+       "also": "Leads the north",
+       "gear": "Stun Grenade",
+       "job": "Attack the Dormitory wall from Briefing Room.",
+       "prep": "Check which panel to Dormitory is reinforced.",
+       "early": "Enter Briefing Room with Fuze and make noise.",
+       "mid": "Throw the device on the shut panel.",
+       "late": "Swing Dormitory when the plant starts.",
+       "say": "North wall opening, they are here.",
+       "alt": "hibana",
+       "swap": "Hibana needs more time but can hold the wall from the corridor."
+      },
+      {
+       "op": "fuze",
+       "role": "clear",
+       "also": "Noise maker",
+       "gear": "Smoke Grenade",
+       "job": "Clear Briefing Room and sound like the whole team.",
+       "prep": "Drone the corners of Briefing Room and the corridor.",
+       "early": "Enter from the Courtyard Corridor behind Ace.",
+       "mid": "Place charges on the Dormitory wall.",
+       "late": "Smoke the door from Games Room to Briefing Room.",
+       "say": "Charges down, keep shooting.",
+       "alt": "sledge",
+       "swap": "Sledge must stand at the wall, so Rauora covers him."
+      },
+      {
+       "op": "rauora",
+       "role": "support",
+       "also": "North anchor",
+       "gear": "Breach Charge",
+       "job": "Block the way back into Games Room.",
+       "prep": "Drone Central Stairs Hall for a defender coming back.",
+       "early": "Follow Ace and cover the corridor.",
+       "mid": "Panel the door between Briefing Room and Games Room.",
+       "late": "Hold Briefing Room until the end.",
+       "say": "Games Room door is blocked from the north.",
+       "alt": "osa",
+       "swap": "Osa's shield does the same, but place it after the door is clear."
+      }
+     ]
+    },
+    {
+     "id": "fortress-dormitory-games-d-keep-the-south-shut",
+     "name": "South Stays Shut",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "beginner",
+     "level": 1,
+     "evidence": "ranked",
+     "refs": [
+      "siterep-dg",
+      "ss-vending"
+     ],
+     "basis": "Both named pages reinforce the south wall and the walls around Games Room. The simple fall back and the five are written for newer teams.",
+     "summary": "Close the south wall, trap Old Tower and hold the two bomb rooms through one shared gap.",
+     "needs": "One wall denial player who survives and a Games anchor who does not chase.",
+     "prep": "Shut both south panels, the Games to Old Tower wall and the hatch by the hallway. Open the shared gap.",
+     "early": "One player shows in Old Tower and leaves. The others stay home.",
+     "mid": "Hold the Vending door and the opening beside Old Tower.",
+     "late": "Fire on the near corner and swing from Dormitory.",
+     "beat": "Take your time in Old Tower and shoot the traps. Nobody comes to stop you.",
+     "planb": "If the south opens, everybody plays the shared gap and Briefing Room.",
+     "why": "Kaid shuts, Goyo burns, Doc and Rook last, Kapkan warns.",
+     "weak": "Slow players and no real roam.",
+     "good": "Good against groups that only want the south breach.",
+     "turns": [
+      {
+       "if": "Traps stay quiet and the south is loud",
+       "do": "The Games anchor moves to the shared gap."
+      },
+      {
+       "if": "Kaid dies",
+       "do": "Expect the breach within twenty seconds."
+      }
+     ],
+     "say": [
+      "South wall is live.",
+      "Old Tower opening is broken, fire ready."
+     ],
+     "mistakes": [
+      "Doc and Rook both playing in Dormitory.",
+      "Using the fire on the first drone in Games Room."
+     ],
+     "bans": [
+      {
+       "op": "kaid",
+       "swap": "tubarao",
+       "change": "He freezes the charge for a time but cannot stop it forever."
+      },
+      {
+       "op": "goyo",
+       "swap": "smoke",
+       "change": "Gas can choose the corner late, so keep Smoke alive."
+      }
+     ],
+     "team": [
+      {
+       "op": "kaid",
+       "role": "deny",
+       "also": "Dormitory anchor",
+       "gear": "Observation Blocker",
+       "job": "Protect the south wall and stay alive doing it.",
+       "prep": "Reinforce both panels and place the claw between them.",
+       "early": "Stand near Central Stairs Hall door, away from the wall.",
+       "mid": "Put the second claw on the Games side if needed.",
+       "late": "Hold the shared gap from Dormitory.",
+       "say": "Claw is alive, south is shut.",
+       "alt": "tubarao",
+       "swap": "Tubarão has to throw again and again, so stay close to him."
+      },
+      {
+       "op": "goyo",
+       "role": "area",
+       "also": "Second Games player",
+       "gear": "Proximity Alarm",
+       "job": "Burn the corner between Old Tower and the bomb.",
+       "prep": "One canister in the corner, one at the Vending door.",
+       "early": "Play the north side of Games Room.",
+       "mid": "Burn the Vending door on the first push.",
+       "late": "Save the corner canister for the plant.",
+       "say": "Corner is burning, he cannot plant.",
+       "alt": "smoke",
+       "swap": "Smoke throws from the shared gap and must keep two canisters."
+      },
+      {
+       "op": "doc",
+       "role": "anchor",
+       "also": "Holds Games Room",
+       "gear": "Barbed Wire",
+       "job": "Stay in Games Room and keep health up.",
+       "prep": "Wire the opening beside Old Tower.",
+       "early": "Hold the opening from the Briefing Room side.",
+       "mid": "Step back when the hallway is lost.",
+       "late": "Trade the planter from the door to Briefing Room.",
+       "say": "Games Room is still ours.",
+       "alt": "thunderbird",
+       "swap": "Thunderbird heals without a player, so use the time to hold an angle."
+      },
+      {
+       "op": "rook",
+       "role": "support",
+       "also": "Opens the gap",
+       "gear": "Impact Grenade",
+       "job": "Give armour and link the bomb rooms.",
+       "prep": "Impact the wall between Dormitory and Games Room.",
+       "early": "Watch Briefing Room from the Games Room door.",
+       "mid": "Help the side that opens first.",
+       "late": "Swing the shared gap after Goyo's fire.",
+       "say": "Briefing Room is clear.",
+       "alt": "castle",
+       "swap": "Castle blocks the Briefing Room door but then nobody can rotate there."
+      },
+      {
+       "op": "kapkan",
+       "role": "shallow",
+       "also": "Early Old Tower player",
+       "gear": "Bulletproof Camera",
+       "job": "Trap the two outside openings of Old Tower.",
+       "prep": "Devices on both openings and on the stairs door.",
+       "early": "Show yourself in Old Tower for a few seconds.",
+       "mid": "Go home through the Vending hallway.",
+       "late": "Watch Central Stairs Hall for the late flank.",
+       "say": "Trap worked in Old Tower.",
+       "alt": "ela",
+       "swap": "Ela's mines stun and give you time to leave."
+      }
+     ]
+    },
+    {
+     "id": "fortress-dormitory-games-d-vending-tax",
+     "name": "Hallway Toll",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "ranked",
+     "level": 2,
+     "evidence": "ranked",
+     "refs": [
+      "ss-vending",
+      "siterep-dg"
+     ],
+     "basis": "The named defence contests the Vending hallway and Museum early and falls back to Briefing Room. Our version moves the second player to Old Tower and changes every operator job.",
+     "summary": "Two players own Old Tower and the Vending hallway for a minute. The rest build a bunker around Briefing Room.",
+     "needs": "The pair must fight together and leave together.",
+     "prep": "Shut the south wall and the Bathroom to Briefing wall. Open Games Room to the hallway for the return.",
+     "early": "Ela and Fenrir hold the east. Azami watches Games Room behind them.",
+     "mid": "Leave the hallway when the south window opens. Barriers close the Old Tower side.",
+     "late": "Keep one in Briefing Room and swing with the south wall player.",
+     "beat": "Use the south window at once and shoot the pair from both ends.",
+     "planb": "If the pair dies early, give up Games Room and defend Dormitory from Briefing Room.",
+     "why": "Ela and Fenrir make a bad hallway, Azami closes it, Tubarão protects the wall and Maestro sees the end.",
+     "weak": "A lost early fight costs two players.",
+     "good": "Good against teams that send only two to Old Tower.",
+     "turns": [
+      {
+       "if": "They skip Old Tower",
+       "do": "The pair can look out of the hallway window at the south group."
+      },
+      {
+       "if": "Smoke fills the hallway",
+       "do": "Leave. Fenrir uses the mine when they walk through it."
+      }
+     ],
+     "say": [
+      "Hallway is ours, two outside Old Tower.",
+      "South window is broken, coming home."
+     ],
+     "mistakes": [
+      "One of the pair staying for a last peek.",
+      "Closing the return door with a barrier too early."
+     ],
+     "bans": [
+      {
+       "op": "ela",
+       "swap": "thorn",
+       "change": "Shells need time to go off, so place them before the pair moves up."
+      },
+      {
+       "op": "maestro",
+       "swap": "echo",
+       "change": "His drone can stop a plant but must not be spotted under the ceiling."
+      }
+     ],
+     "team": [
+      {
+       "op": "ela",
+       "role": "roam",
+       "also": "Return through Games Room",
+       "gear": "Impact Grenade",
+       "job": "Fight for Old Tower and leave alive.",
+       "prep": "Mines on the outside opening and the stairs door.",
+       "early": "Hold Old Tower from the hallway side.",
+       "mid": "Use a mine to cover the way back.",
+       "late": "Flank from Briefing Room if they plant deep.",
+       "say": "One stunned at the outside opening.",
+       "alt": "thorn",
+       "swap": "Thorn cannot throw a shell to escape, so leave earlier."
+      },
+      {
+       "op": "fenrir",
+       "role": "area",
+       "also": "Second in the hallway",
+       "gear": "Bulletproof Camera",
+       "job": "Fill the hallway with fear mines and a camera.",
+       "prep": "Mines at the south window and Old Tower side.",
+       "early": "Stay behind Ela and watch the window.",
+       "mid": "Trigger the window mine when the glass breaks.",
+       "late": "Hold the Games door to Briefing Room.",
+       "say": "Window mine used, one blind.",
+       "alt": "lesion",
+       "swap": "Lesion's mines go off alone, so you can watch Old Tower."
+      },
+      {
+       "op": "azami",
+       "role": "anchor",
+       "also": "Games anchor",
+       "gear": "Barbed Wire",
+       "job": "Close Old Tower after the pair is back.",
+       "prep": "Wire the door between Games Room and the hallway.",
+       "early": "Hold Games Room without looking into Old Tower.",
+       "mid": "Barrier the opening and the broken wall.",
+       "late": "Barrier between the corner and the south line.",
+       "say": "Old Tower side is closed.",
+       "alt": "castle",
+       "swap": "Castle needs an intact door frame and cannot fix a broken wall."
+      },
+      {
+       "op": "tubarao",
+       "role": "deny",
+       "also": "Dormitory anchor",
+       "gear": "Proximity Alarm",
+       "job": "Freeze the charges on the south wall.",
+       "prep": "Reinforce both south panels, alarm at Central Stairs Hall.",
+       "early": "Stay in Dormitory and listen to the wall.",
+       "mid": "Freeze each charge and call how many they used.",
+       "late": "Keep one canister for the Games plant.",
+       "say": "Charge frozen, they have one left.",
+       "alt": "kaid",
+       "swap": "Kaid gives better protection but nothing for the plant."
+      },
+      {
+       "op": "maestro",
+       "role": "intel",
+       "also": "Holds Briefing Room",
+       "gear": "Barbed Wire",
+       "job": "Watch both bomb rooms from Briefing Room.",
+       "prep": "Cameras in Games Room and Dormitory.",
+       "early": "Hold Briefing Room and the corridor.",
+       "mid": "Shoot drones, keep one camera closed.",
+       "late": "Use the camera to damage the planter.",
+       "say": "Camera sees two in the corner.",
+       "alt": "valkyrie",
+       "swap": "Valkyrie's cameras are harder to find but cannot shoot."
+      }
+     ]
+    },
+    {
+     "id": "fortress-dormitory-games-d-give-and-take",
+     "name": "Lend Them Old Tower",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "coordinated",
+     "level": 3,
+     "evidence": "adaptation",
+     "refs": [
+      "m6141-2-2",
+      "rr"
+     ],
+     "basis": "In the listed group stage round the attack planted with 29 seconds left and the defence still disabled the defuser, with Fenrir on it. How we set up that retake is our own plan.",
+     "summary": "Do not fight for Old Tower. Keep five players around Briefing Room and Central Stairs Hall and retake the deep Games plant.",
+     "needs": "Five alive at 0:45 and gadgets saved for the retake.",
+     "prep": "Shut the south wall. Leave Games Room lightly trapped and Old Tower empty.",
+     "early": "Caveira hunts in the west. The others stay out of sight.",
+     "mid": "Slow the entry to Games Room but do not stand in it.",
+     "late": "When they plant deep, use burning shots, vision and two doors to win the bomb back.",
+     "beat": "Do not go deep. Plant near the south wall and keep players in both rooms.",
+     "planb": "If they choose Dormitory, the retake comes from Games Room and Central Stairs Hall instead.",
+     "why": "Warden sees through smoke, Noor hits the corner through the soft wall, Clash leads, Solis gives the timing and Caveira takes a lurker.",
+     "weak": "The plant will go down most rounds.",
+     "good": "Beats teams who relax after planting.",
+     "turns": [
+      {
+       "if": "They keep three in Old Tower",
+       "do": "Go early while one is still planting."
+      },
+      {
+       "if": "They plant with less than twenty seconds",
+       "do": "Skip the setup and go on Solis's call."
+      }
+     ],
+     "say": [
+      "Defuser is down, corner of Games.",
+      "Clash first, then Warden, go."
+     ],
+     "mistakes": [
+      "Entering through two doors at different times.",
+      "Noor shooting before Clash is in the room."
+     ],
+     "bans": [
+      {
+       "op": "clash",
+       "swap": "oryx",
+       "change": "He enters faster, so the others must be at the doors before he goes."
+      },
+      {
+       "op": "noor",
+       "swap": "goyo",
+       "change": "One canister in the corner can block the hold for the retake."
+      }
+     ],
+     "team": [
+      {
+       "op": "warden",
+       "role": "anchor",
+       "also": "Disables the defuser",
+       "gear": "Nitro Cell",
+       "job": "See through their smoke and win the corner.",
+       "prep": "Open the gap between Dormitory and Games Room.",
+       "early": "Stay in Dormitory by the shared gap.",
+       "mid": "Use the glasses only for a few seconds.",
+       "late": "Follow Clash and disable while she blocks.",
+       "say": "I see two behind the smoke.",
+       "alt": "pulse",
+       "swap": "Pulse counts players through the wall but smoke still blinds him."
+      },
+      {
+       "op": "noor",
+       "role": "area",
+       "also": "Holds Dormitory",
+       "gear": "Deployable Shield",
+       "job": "Hit the hold position through the wall.",
+       "prep": "Learn the soft part between Games Room and Old Tower.",
+       "early": "Stay near Central Stairs Hall and keep quiet.",
+       "mid": "Fire one shot if they rush early.",
+       "late": "Send the rest through the Games to Old Tower wall.",
+       "say": "Burning Old Tower through the wall.",
+       "alt": "goyo",
+       "swap": "Goyo prepares the fire before the round, so guard the canister."
+      },
+      {
+       "op": "clash",
+       "role": "flex",
+       "also": "Slows the first push",
+       "gear": "Impact Grenade",
+       "job": "Lead the retake from Briefing Room.",
+       "prep": "Open one Briefing Room to Dormitory panel.",
+       "early": "Hold the Games door from Briefing Room.",
+       "mid": "Step back once and keep them slow.",
+       "late": "Walk in first and slow the closest player.",
+       "say": "Stay behind me, walking in now.",
+       "alt": "oryx",
+       "swap": "Oryx breaks in faster, but nobody stands behind a shield."
+      },
+      {
+       "op": "solis",
+       "role": "intel",
+       "also": "Trades Warden",
+       "gear": "Proximity Alarm",
+       "job": "Read devices and call the plant.",
+       "prep": "Alarm at the Old Tower opening to Games Room.",
+       "early": "Scan the east from Games Room, then leave.",
+       "mid": "Count drones and gadgets in Old Tower.",
+       "late": "Say go when the defuser starts.",
+       "say": "Defuser started, two devices outside.",
+       "alt": "mozzie",
+       "swap": "Mozzie can steal a drone and keep watching Old Tower."
+      },
+      {
+       "op": "caveira",
+       "role": "roam",
+       "also": "Cuts the lurker",
+       "gear": "Observation Blocker",
+       "job": "Find the lonely player in the west.",
+       "prep": "Put the observation blockers near Museum.",
+       "early": "Hide by Central Stairs Hall and listen west.",
+       "mid": "Attack only a player without a partner.",
+       "late": "Join from Central Stairs Hall for the retake.",
+       "say": "Their west player is gone.",
+       "alt": "vigil",
+       "swap": "Vigil is safer against drones but gives no information from a kill."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fortress-waiting-cafeteria",
+   "name": "Waiting Room / Cafeteria",
+   "floor": "1F",
+   "rooms": [
+    "Waiting Room",
+    "Cafeteria"
+   ],
+   "overview": "The central ground floor site. Kitchen, Infirmary and Main Hallway surround the two bomb rooms, so attackers can choose from three sides. The three panel wall between Dining Room and Kitchen is the big breach. Briefing Room sits above Waiting Room with a hatch, and Games Room and Dormitory sit above Cafeteria.",
+   "key": [
+    "Kitchen to Dining Room wall: three soft panels. Shut them all or the north side is open.",
+    "Infirmary: soft walls into Waiting Room and Cafeteria, and its own outside door.",
+    "Briefing Room hatch: it drops into Waiting Room and gives defenders above a view of that bomb.",
+    "Main Hallway: joins Hammam, Showers, Central Stairs and the south wall of Cafeteria.",
+    "The deep southeast corner of Cafeteria: the bomb is here and the wall to Infirmary is right beside it."
+   ],
+   "attack": {
+    "plan": "Pick north, east or west as your main side and use a second one to hold attention. North means the Dining wall. East means Infirmary. West means Hammam, Showers and Main Hallway.",
+    "intel": "Find out if Infirmary is contested and who is in Briefing Room. Those two answers tell you which side is weak. A drone in Main Hallway also shows the anchor who watches the south door.",
+    "entry": "Infirmary has an outside door in the east. Showers has one in the southwest. Lobby and the Front Entrance lead to Dining Room. All three are on the ground floor, so the approach is quick.",
+    "utility": "Expect wall denial on the three Kitchen panels, traps at the Infirmary doors and wire near Central Stairs. Clear those in this order if you go north.",
+    "breach": "Open the Kitchen panels from Dining Room. From Infirmary, open Cafeteria for the deep corner or Waiting Room for the north bomb. The south wall to Main Hallway is a good second opening.",
+    "vertical": "The Briefing Room hatch is worth taking when you choose Waiting Room. Above Cafeteria the floor helps defenders and attackers alike, but community guides say it does not reach the deep corner or Kitchen.",
+    "flank": "Central Stairs is the first flank to close. Defenders drop from 2F there and land beside Main Hallway. Old Tower Stairs is the second, next to Infirmary.",
+    "time": "Take your side room by 2:00. Open the main wall by 1:15. Be inside Kitchen or at the Cafeteria corner by 0:45.",
+    "plant": "Deep Cafeteria is good when Infirmary or Main Hallway is yours. Plant in Waiting Room only when somebody controls Briefing Room above it.",
+    "post": "Hold the deep Cafeteria plant from Infirmary and Main Hallway. For Waiting Room, hold from Kitchen and keep a player looking up at the hatch.",
+    "switch": "If the Dining wall is dead at 1:00, send three through Infirmary. If Infirmary is full of traps, use the noise there and hit Main Hallway.",
+    "solo": "Watch Central Stairs with a claymore or an airjab. Four players can then face the site, and you get the player who drops late.",
+    "mistakes": [
+     "Opening Kitchen and walking in while Main Hallway can shoot along its west door.",
+     "Planting in Waiting Room under a hatch that defenders still own.",
+     "Taking Hammam with four players and arriving at Cafeteria with twenty seconds."
+    ],
+    "counter": [
+     {
+      "if": "Three defenders lock 2F",
+      "do": "Go through Infirmary at once. The ground floor has only two players."
+     },
+     {
+      "if": "All three Kitchen panels are denied",
+      "do": "Use Kitchen's west door and the soft wall from Infirmary together."
+     },
+     {
+      "if": "A shield or barriers fill Infirmary",
+      "do": "Hold it with one player and move the breach to Main Hallway."
+     }
+    ]
+   },
+   "defend": {
+    "plan": "Shut the Kitchen panels, contest Infirmary for a short time and keep somebody above in Briefing Room. Link Kitchen with Waiting Room so the north anchor can leave.",
+    "walls": [
+     {
+      "what": "Kitchen to Dining Room, all three panels",
+      "why": "The biggest opening on the site",
+      "who": "Kaid or Bandit first, others help"
+     },
+     {
+      "what": "Cafeteria to Infirmary",
+      "why": "It is right beside the deep bomb",
+      "who": "The Infirmary player before he moves out"
+     },
+     {
+      "what": "Waiting Room to Infirmary",
+      "why": "Shut it if nobody holds the hatch above",
+      "who": "The Waiting Room anchor"
+     },
+     {
+      "what": "Cafeteria to Main Hallway",
+      "why": "Stops shots from the south into the corner",
+      "who": "The Cafeteria anchor"
+     },
+     {
+      "what": "Briefing Room to Bathroom on 2F",
+      "why": "Helps the upstairs player keep the hatch",
+      "who": "The upstairs player"
+     }
+    ],
+    "openings": "Open a crouch gap from Kitchen to Waiting Room. Open the short inner wall on the west side of Cafeteria for a second line. Low holes toward Main Hallway show feet.",
+    "hatches": "The Briefing Room hatch drops into Waiting Room. Open it if you plan to defend from above. Shut it if nobody will stay upstairs.",
+    "vertical": "Briefing Room, Games Room and Dormitory are above. A defender there can cover Waiting Room and part of Cafeteria, and drop fast by Central Stairs or Old Tower Stairs.",
+    "intel": "Cameras in Dining Room and Main Hallway cover north and west. Infirmary is best covered by a player or a trap, because the fight there starts very early.",
+    "deny": "The Kitchen panels are the job. If one player protects them all, he needs a safe place inside Kitchen that cannot be seen from the west door.",
+    "area": "Fire or gas in Kitchen after the breach buys the most time. Next best is the Infirmary door to Cafeteria.",
+    "roam": "Infirmary, Hammam and Briefing Room are the three useful early rooms. Take two of them, never all three.",
+    "anchor": "The Cafeteria anchor belongs near the bomb corner but not in a line with the south door. The Waiting Room anchor must know who owns the hatch above him.",
+    "late": "In the last seconds, watch the deep Cafeteria corner from Waiting Room's door and from above. That is the plant most teams want.",
+    "retake": "Come from Waiting Room and Main Hallway together. If your upstairs player lives, let him drop through the hatch or shoot first.",
+    "solo": "Take Infirmary with a trap on the outside door. Spend thirty seconds there and go home through the Cafeteria wall or Old Tower Stairs.",
+    "mistakes": [
+     "Leaving one of the three Kitchen panels soft.",
+     "The Infirmary player staying until attackers come from both of its doors.",
+     "Three players in Kitchen while the deep Cafeteria corner is taken from the south."
+    ],
+    "adapt": [
+     {
+      "if": "Hammam and Showers fall",
+      "do": "Turn the Cafeteria anchor to the south door and wire Main Hallway."
+     },
+     {
+      "if": "Dining Room is loud",
+      "do": "Let the wall player work and send one gun to the west door of Kitchen."
+     },
+     {
+      "if": "Infirmary is lost",
+      "do": "Hold both soft walls from inside and stop using the door between Waiting Room and Infirmary."
+     },
+     {
+      "if": "Briefing Room is attacked",
+      "do": "Bring that player down unless the plant is about to happen in Waiting Room."
+     }
+    ]
+   },
+   "ops": {
+    "attack": [
+     {
+      "op": "hibana",
+      "why": "Pellets open the Kitchen panels from far inside Dining Room."
+     },
+     {
+      "op": "dokkaebi",
+      "why": "Payloads and calls locate the upstairs players who guard the hatch."
+     },
+     {
+      "op": "ram",
+      "why": "Breaks the soft walls from Infirmary into both bomb rooms and the shields behind them."
+     },
+     {
+      "op": "nomad",
+      "why": "One airjab on Central Stairs removes the fastest drop from 2F."
+     },
+     {
+      "op": "sledge",
+      "why": "Opens Infirmary walls quickly and brings grenades for the deep corner."
+     },
+     {
+      "op": "capitao",
+      "why": "Fire takes the Kitchen or Infirmary anchor off his spot."
+     }
+    ],
+    "defend": [
+     {
+      "op": "goyo",
+      "why": "Fire inside Kitchen holds the whole north side after the wall is gone."
+     },
+     {
+      "op": "kaid",
+      "why": "A claw on the Kitchen panels is the first gadget most setups want."
+     },
+     {
+      "op": "warden",
+      "why": "Holds the deep Cafeteria corner through plant smoke."
+     },
+     {
+      "op": "mira",
+      "why": "A mirror toward Main Hallway sees the south push early."
+     },
+     {
+      "op": "frost",
+      "why": "Attackers rush the Infirmary doors, so mats there are often hit early."
+     },
+     {
+      "op": "alibi",
+      "why": "Prismas in Main Hallway and Kitchen waste time and give tracks."
+     }
+    ]
+   },
+   "audio": [
+    {
+     "hear": "Hard breach noise from Dining Room",
+     "means": "The north side is the main push or a good fake",
+     "do": "Protect the panels and check who is in Infirmary."
+    },
+    {
+     "hear": "Steps on Central Stairs",
+     "means": "Someone is dropping from 2F or climbing to your upstairs player",
+     "do": "Hold Main Hallway until you get a name."
+    },
+    {
+     "hear": "The Infirmary outside door breaking",
+     "means": "The east side is one wall from both bombs",
+     "do": "Trade there once, then hold from inside."
+    },
+    {
+     "hear": "The hatch above Waiting Room breaking",
+     "means": "Someone owns Briefing Room",
+     "do": "Leave the center of Waiting Room and look up from the door."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "How many panels does the wall between Kitchen and Dining Room have?",
+     "options": [
+      "One",
+      "Two",
+      "Three",
+      "Four"
+     ],
+     "right": 2,
+     "why": "It is a three panel wall. One open panel is enough for the attack, so all three matter."
+    },
+    {
+     "q": "Which 2F room has the hatch into Waiting Room?",
+     "options": [
+      "Briefing Room",
+      "Bathroom",
+      "Museum",
+      "Old Tower"
+     ],
+     "right": 0,
+     "why": "Briefing Room is directly above Waiting Room."
+    },
+    {
+     "q": "You attack from Infirmary. What makes it special?",
+     "options": [
+      "It has the only hatch on 1F",
+      "It is above Laundry",
+      "It cannot be reached by defenders from 2F",
+      "It touches both bomb rooms with soft walls"
+     ],
+     "right": 3,
+     "why": "Infirmary has soft walls to both bomb rooms and an outside door."
+    },
+    {
+     "q": "Where does a defender on 2F come down closest to Main Hallway?",
+     "options": [
+      "Lobby Stairs",
+      "Central Stairs",
+      "Laundry",
+      "The Museum window"
+     ],
+     "right": 1,
+     "why": "Central Stairs lands beside Main Hallway in the middle of the map."
+    },
+    {
+     "q": "Attackers plant deep in Cafeteria. Which anchor position is usually too late?",
+     "options": [
+      "Waiting Room's door",
+      "Main Hallway",
+      "Dining Room",
+      "Infirmary"
+     ],
+     "right": 2,
+     "why": "Dining Room is on the far side of Kitchen. By the time you cross both rooms the plant is done."
+    }
+   ],
+   "sense": [
+    {
+     "side": "attack",
+     "state": "4v3 with 0:50 left. Kitchen is open and yours. Infirmary is quiet. You heard someone in Briefing Room.",
+     "ask": "Which bomb do you choose?",
+     "options": [
+      {
+       "do": "Go through Kitchen's south door and plant deep in Cafeteria",
+       "good": "You avoid the hatch",
+       "bad": "Main Hallway can see you cross",
+       "mark": 3
+      },
+      {
+       "do": "Plant in Waiting Room with one gun aimed at the hatch",
+       "good": "It is close to your wall",
+       "bad": "The upstairs player gets the first shot",
+       "mark": 2
+      },
+      {
+       "do": "Send two upstairs to kill the last player",
+       "good": "The site is empty later",
+       "bad": "You will not get back in time",
+       "mark": 0
+      },
+      {
+       "do": "Send one to Infirmary and open the Cafeteria wall during the plant",
+       "good": "The hold will be strong",
+       "bad": "You split four while three are alive",
+       "mark": 2
+      }
+     ],
+     "more": "A drone in Main Hallway will tell you if the deep corner can be swung.",
+     "flip": "If the player above has already dropped, Waiting Room becomes easy."
+    },
+    {
+     "side": "defend",
+     "state": "4v4 with 1:30 left. You are in Infirmary. The outside door just broke and there is noise in Dining Room.",
+     "ask": "How long do you stay?",
+     "options": [
+      {
+       "do": "Take one shot at the door and fall back into Cafeteria",
+       "good": "You confirm the push and stay alive",
+       "bad": "Infirmary is lost with 1:20 left",
+       "mark": 3
+      },
+      {
+       "do": "Leave at once and hold the soft wall from Waiting Room",
+       "good": "You arrive early at a good angle",
+       "bad": "You do not know how many are there",
+       "mark": 2
+      },
+      {
+       "do": "Hold the room to the end",
+       "good": "You block two bombs with one body",
+       "bad": "They can enter from the Courtyard side too",
+       "mark": 1
+      },
+      {
+       "do": "Run to Kitchen to help",
+       "good": "The north gets another gun",
+       "bad": "The east side has nobody",
+       "mark": 0
+      }
+     ],
+     "more": "Whether the hatch player can see Waiting Room if you leave.",
+     "flip": "If your trap already got one of them, stay for the trade."
+    }
+   ],
+   "strategies": [
+    {
+     "id": "fortress-waiting-cafeteria-a-infirmary-line",
+     "name": "Take the Infirmary",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "beginner",
+     "level": 1,
+     "evidence": "original",
+     "refs": [],
+     "basis": "An Arcminute plan from the room plan. Infirmary touches both bombs, so new teams can attack two rooms from one safe place.",
+     "summary": "Four players take Infirmary, open one wall into each bomb room and plant deep in Cafeteria.",
+     "needs": "A clean Infirmary and one player on Old Tower Stairs.",
+     "prep": "Drone Infirmary, Waiting Room and the hatch above it.",
+     "early": "Enter by the outside door and from the 1F Courtyard Corridor at the same time.",
+     "mid": "Open the Cafeteria wall first, then a small hole into Waiting Room.",
+     "late": "Smoke the Kitchen door and plant in the corner beside your wall.",
+     "beat": "Burn Infirmary once four players are inside it.",
+     "planb": "If Infirmary cannot be held, move to Main Hallway by the south door.",
+     "why": "Sledge and Buck open, Ying clears, Blitz takes the corner and Nomad holds the stairs.",
+     "weak": "No hard breach, so reinforced panels stop you.",
+     "good": "Good against teams who put everything into the Kitchen wall.",
+     "turns": [
+      {
+       "if": "The Cafeteria wall is reinforced",
+       "do": "Use the Waiting Room wall and turn south from there."
+      },
+      {
+       "if": "The hatch player shoots down",
+       "do": "Stay on the Cafeteria side until Buck answers."
+      }
+     ],
+     "say": [
+      "Infirmary is ours, opening Cafeteria.",
+      "Hole to Waiting Room is only for watching."
+     ],
+     "mistakes": [
+      "All four bunching at the outside door.",
+      "Opening both walls fully before anyone holds them."
+     ],
+     "bans": [
+      {
+       "op": "ying",
+       "swap": "finka",
+       "change": "You lose the blind but gain health and stuns for the same rush."
+      },
+      {
+       "op": "nomad",
+       "swap": "lion",
+       "change": "Lion scans the stairs late, so someone must also watch them."
+      }
+     ],
+     "team": [
+      {
+       "op": "sledge",
+       "role": "breach",
+       "also": "First hole into Cafeteria",
+       "gear": "Stun Grenade",
+       "job": "Open the Cafeteria wall from Infirmary.",
+       "prep": "Drone the bomb corner next to the wall.",
+       "early": "Enter Infirmary by the outside door.",
+       "mid": "Break the wall low and look for feet.",
+       "late": "Open it fully when Blitz is ready.",
+       "say": "Cafeteria wall is open, corner is empty.",
+       "alt": "ram",
+       "swap": "Ram opens more at once and also breaks a shield behind the wall."
+      },
+      {
+       "op": "buck",
+       "role": "vertical",
+       "also": "Watches the hatch",
+       "gear": "Claymore",
+       "job": "Hold Waiting Room and the hatch above it.",
+       "prep": "Drone Briefing Room for the upstairs player.",
+       "early": "Enter from the 1F Courtyard Corridor with Ying.",
+       "mid": "Cut a narrow line into Waiting Room.",
+       "late": "Shoot at the hatch if somebody looks down.",
+       "say": "One above the hatch, stay south.",
+       "alt": "ash",
+       "swap": "Ash makes a door size hole, so somebody must hold it."
+      },
+      {
+       "op": "ying",
+       "role": "second",
+       "also": "Plants the defuser",
+       "gear": "Smoke Grenade",
+       "job": "Blind Cafeteria for the entry and plant.",
+       "prep": "Drone the Kitchen to Cafeteria door.",
+       "early": "Clear the Courtyard Corridor door of Infirmary.",
+       "mid": "Roll one candela through Sledge's hole.",
+       "late": "Smoke the Kitchen door and plant in the corner.",
+       "say": "Candela out, wait, now go.",
+       "alt": "zofia",
+       "swap": "Zofia stuns instead, which is shorter but does not blind friends."
+      },
+      {
+       "op": "blitz",
+       "role": "entry",
+       "also": "Holds the corner",
+       "gear": "Breach Charge",
+       "job": "Take the bomb corner and hold it for Ying.",
+       "prep": "Drone Infirmary for traps on both doors.",
+       "early": "Enter Infirmary first with the shield.",
+       "mid": "Stand at the new hole while it opens.",
+       "late": "Walk in after the blind and turn to the south door.",
+       "say": "Corner is mine, plant behind me.",
+       "alt": "montagne",
+       "swap": "Montagne is slower and safer, so start the push five seconds earlier."
+      },
+      {
+       "op": "nomad",
+       "role": "flank",
+       "also": "Reads the south",
+       "gear": "Stun Grenade",
+       "job": "Shut Old Tower Stairs and Main Hallway.",
+       "prep": "Drone Laundry and the stairs next to Infirmary.",
+       "early": "Put an airjab at the Old Tower Stairs.",
+       "mid": "Put another at the south door of Infirmary.",
+       "late": "Stay in Infirmary as the last player.",
+       "say": "Stairs are closed, nothing from Laundry.",
+       "alt": "gridlock",
+       "swap": "Gridlock has a smoke grenade as well, which helps if Ying falls."
+      }
+     ]
+    },
+    {
+     "id": "fortress-waiting-cafeteria-a-west-then-oven",
+     "name": "Fountain Before Oven",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "ranked",
+     "level": 2,
+     "evidence": "ranked",
+     "refs": [
+      "ss-fountain",
+      "rr"
+     ],
+     "basis": "The named plan takes Hammam from Showers, opens the Kitchen wall from the Lobby side and plants deep in Cafeteria. We changed operators, roles, timing and the way to finish.",
+     "summary": "Take the west rooms first, then pinch Kitchen from Dining Room and Main Hallway.",
+     "needs": "Hammam by 2:00 and a clean Central Stairs before the breach.",
+     "prep": "Drone Hammam, Showers and Dining Room. Check the three panels for denial.",
+     "early": "Three take Showers and Hammam. Two clear Lobby and Dining Room.",
+     "mid": "Open the Kitchen panels while the west group holds Main Hallway.",
+     "late": "Hit Kitchen and the south door together and plant deep in Cafeteria.",
+     "beat": "Hold Hammam longer than expected with one trap and one player. The plan needs every second.",
+     "planb": "If the panels are lost, use Kitchen's west door with the group from Main Hallway.",
+     "why": "Hibana and Twitch solve the wall, Gridlock closes the stairs, Deimos and Ash win the west.",
+     "weak": "Needs good timing between two separate groups.",
+     "good": "Good against teams who put three players in Infirmary and upstairs.",
+     "turns": [
+      {
+       "if": "Hammam is empty",
+       "do": "Go to Main Hallway at once and call the south door early."
+      },
+      {
+       "if": "The hatch player drops",
+       "do": "Plant in Waiting Room instead, it is now unwatched."
+      }
+     ],
+     "say": [
+      "Hammam clear, holding Central Stairs.",
+      "Kitchen open, south door in three."
+     ],
+     "mistakes": [
+      "Both groups waiting for the other one to start.",
+      "Leaving Showers without watching Main Hallway."
+     ],
+     "bans": [
+      {
+       "op": "twitch",
+       "swap": "thatcher",
+       "change": "He turns the denial off for a short time, so Hibana fires on his call."
+      },
+      {
+       "op": "deimos",
+       "swap": "jackal",
+       "change": "Tracks lead you to the Hammam player but give no mark through walls."
+      }
+     ],
+     "team": [
+      {
+       "op": "hibana",
+       "role": "breach",
+       "also": "North entry",
+       "gear": "Stun Grenade",
+       "job": "Open the Kitchen panels from Dining Room.",
+       "prep": "Drone Kitchen for the wall player.",
+       "early": "Clear Lobby with Twitch and stop at Dining Room.",
+       "mid": "Fire on the panels when denial is gone.",
+       "late": "Stun Kitchen and enter as Ash hits the south door.",
+       "say": "Two panels open in Kitchen.",
+       "alt": "thermite",
+       "swap": "Thermite opens one huge hole and must be covered at the wall."
+      },
+      {
+       "op": "twitch",
+       "role": "support",
+       "also": "Covers Dining Room",
+       "gear": "Claymore",
+       "job": "Destroy what protects the Kitchen panels.",
+       "prep": "Drive the shock drone into Kitchen in prep.",
+       "early": "Hold the Courtyard Corridor door of Dining Room.",
+       "mid": "Shock the battery or claw behind the wall.",
+       "late": "Watch Kitchen's west door during the push.",
+       "say": "Wall is safe to open.",
+       "alt": "thatcher",
+       "swap": "Thatcher can do it through the wall, so keep his shot for the count."
+      },
+      {
+       "op": "gridlock",
+       "role": "flank",
+       "also": "Plants the defuser",
+       "gear": "Smoke Grenade",
+       "job": "Close Central Stairs and carry the plant.",
+       "prep": "Drone Central Stairs and the landing above.",
+       "early": "Follow Ash into Showers and trade her.",
+       "mid": "Throw Trax at the foot of Central Stairs.",
+       "late": "Smoke the Waiting Room door and plant deep.",
+       "say": "Nobody comes down these stairs.",
+       "alt": "nomad",
+       "swap": "Nomad's airjab works on the stairs, but she has no smoke."
+      },
+      {
+       "op": "deimos",
+       "role": "entry",
+       "also": "Trades Ash",
+       "gear": "Hard Breach Charge",
+       "job": "Win Hammam and Main Hallway with Ash.",
+       "prep": "Mark the Hammam player with a drone.",
+       "early": "Enter Showers from outside right behind Ash.",
+       "mid": "Hold the corner of Main Hallway by Central Stairs.",
+       "late": "Swing Cafeteria's south door as the second player.",
+       "say": "Marked one, he moves to Main Hallway.",
+       "alt": "jackal",
+       "swap": "Jackal needs a second to scan, so Ash leads the room."
+      },
+      {
+       "op": "ash",
+       "role": "second",
+       "also": "First through the south door",
+       "gear": "Breach Charge",
+       "job": "Break shields and lead the south push.",
+       "prep": "Drone the south wall of Cafeteria.",
+       "early": "Lead through Showers and clear the edge of Hammam.",
+       "mid": "Break the soft wall beside the south door.",
+       "late": "Go in first and clear the deep corner.",
+       "say": "South wall is open, deep corner next.",
+       "alt": "sledge",
+       "swap": "Sledge has to walk to the wall, so Deimos holds the hallway for him."
+      }
+     ]
+    },
+    {
+     "id": "fortress-waiting-cafeteria-a-borrow-the-hatch",
+     "name": "Borrow the Hatch",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "coordinated",
+     "level": 3,
+     "evidence": "adaptation",
+     "refs": [
+      "m6150-2-14",
+      "rr"
+     ],
+     "basis": "In the listed quarter-final round Dokkaebi planted with 16 seconds left and Ram had two kills. The log does not say which room. Taking the hatch above Waiting Room is our idea.",
+     "summary": "Clear the players above, take their hatch and attack Waiting Room from three heights and sides.",
+     "needs": "A fast top floor clear, not a long hunt.",
+     "prep": "Drone Briefing Room, Games Room and Central Stairs.",
+     "early": "Three clear 2F from the Courtyard side. Two take Infirmary slowly.",
+     "mid": "Open the hatch and hold Waiting Room from above. Ram opens the Infirmary wall.",
+     "late": "Plant in Waiting Room under your own hatch.",
+     "beat": "Leave the top floor early and hold Cafeteria with five. The hatch does not see it.",
+     "planb": "If they stack Cafeteria, plant Waiting Room early and hold from above.",
+     "why": "Dokkaebi finds, Ram opens, Finka and Buck clear, Grim shows who leaves.",
+     "weak": "No hard breach on the Kitchen side.",
+     "good": "Strong against setups with one player in Briefing Room.",
+     "turns": [
+      {
+       "if": "The upstairs player drops at once",
+       "do": "Do not chase. Take the hatch and hold it."
+      },
+      {
+       "if": "Two defenders fight above",
+       "do": "The Infirmary pair opens the wall now, they are outnumbered below."
+      }
+     ],
+     "say": [
+      "Hatch is ours, Waiting Room is empty.",
+      "Planting under you, keep looking down."
+     ],
+     "mistakes": [
+      "The whole top group jumping down.",
+      "Forgetting Central Stairs when holding the hatch."
+     ],
+     "bans": [
+      {
+       "op": "dokkaebi",
+       "swap": "solid-snake",
+       "change": "Radar finds the upstairs player nearby and he has smoke for the plant."
+      },
+      {
+       "op": "ram",
+       "swap": "sledge",
+       "change": "He opens the wall by hand and must be covered from the Cafeteria side."
+      }
+     ],
+     "team": [
+      {
+       "op": "dokkaebi",
+       "role": "intel",
+       "also": "Plants the defuser",
+       "gear": "Smoke Grenade",
+       "job": "Find the upstairs players and later plant.",
+       "prep": "Leave a drone in Briefing Room.",
+       "early": "Enter Infirmary with Ram and hold its north door.",
+       "mid": "Call the phones when Buck reaches Briefing Room.",
+       "late": "Plant in Waiting Room under the hatch.",
+       "say": "Phone rings by the hatch.",
+       "alt": "solid-snake",
+       "swap": "Snake can scan while moving but must be close to Briefing Room."
+      },
+      {
+       "op": "ram",
+       "role": "breach",
+       "also": "East wall",
+       "gear": "Smoke Grenade",
+       "job": "Open the Infirmary to Waiting Room wall.",
+       "prep": "Drone the wall for a player leaning on it.",
+       "early": "Clear Infirmary slowly behind a drone.",
+       "mid": "Send a breacher through the soft wall.",
+       "late": "Hold the Kitchen door of Waiting Room.",
+       "say": "Wall is open, shield is gone.",
+       "alt": "fuze",
+       "swap": "Fuze can clear the room but the wall stays closed, so use the door."
+      },
+      {
+       "op": "buck",
+       "role": "entry",
+       "also": "Holds the hatch",
+       "gear": "Stun Grenade",
+       "job": "Win Briefing Room and look down.",
+       "prep": "Drone the 2F Courtyard Corridor and Bathroom's door.",
+       "early": "Enter 2F from the Courtyard side.",
+       "mid": "Stun Briefing Room and take the hatch corner.",
+       "late": "Hold the south side of Waiting Room from above.",
+       "say": "I can see most of Waiting Room.",
+       "alt": "ash",
+       "swap": "Ash is faster into the room but has no gun line through the floor."
+      },
+      {
+       "op": "finka",
+       "role": "second",
+       "also": "Trades Buck",
+       "gear": "Frag Grenade",
+       "job": "Keep the top group healthy and break the hatch.",
+       "prep": "Drone Games Room for the second roamer.",
+       "early": "Follow Buck into Briefing Room and trade him.",
+       "mid": "Boost, then grenade down through the hatch.",
+       "late": "Hold the door to Games Room.",
+       "say": "Grenade through the hatch now.",
+       "alt": "zofia",
+       "swap": "Zofia can stun through the hatch but the team has less health."
+      },
+      {
+       "op": "grim",
+       "role": "flank",
+       "also": "Opens the hatch if reinforced",
+       "gear": "Hard Breach Charge",
+       "job": "Track the players who run from the top floor.",
+       "prep": "Drone Central Stairs Hall and leave the drone there.",
+       "early": "Enter 2F last and watch the corridor.",
+       "mid": "Use the breach charge if the hatch is reinforced.",
+       "late": "Shoot bees at Cafeteria's north door.",
+       "say": "Bees show one running to Cafeteria.",
+       "alt": "zero",
+       "swap": "Zero sees the same exit with a camera, but only one spot at a time."
+      }
+     ]
+    },
+    {
+     "id": "fortress-waiting-cafeteria-d-kitchen-block",
+     "name": "Three Panels Up",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "beginner",
+     "level": 1,
+     "evidence": "ranked",
+     "refs": [
+      "siterep-wc",
+      "ss-infirmary"
+     ],
+     "basis": "Both named setups shut the three Kitchen panels and link Kitchen with Waiting Room. We removed the upstairs player and chose operators that are easy to learn.",
+     "summary": "Close the north side completely and keep all five on the ground floor.",
+     "needs": "The three Kitchen panels and the hatch must be done in prep.",
+     "prep": "Shut Kitchen, the hatch, the Cafeteria to Infirmary wall and the south wall. Open Kitchen to Waiting Room.",
+     "early": "One in Infirmary, one in Main Hallway, three on site.",
+     "mid": "Both outside players come home by 1:30.",
+     "late": "Hold the deep corner from Waiting Room and the inner Cafeteria wall.",
+     "beat": "Break the hatch and shoot down. Nobody is upstairs to answer.",
+     "planb": "If Kitchen opens, shut the fight down at the two south doors of Kitchen and Waiting Room.",
+     "why": "Bandit protects, Smoke delays, Jäger protects the gadgets, Rook helps all, Melusi warns.",
+     "weak": "No control of the top floor.",
+     "good": "Good against single breaches from Dining Room.",
+     "turns": [
+      {
+       "if": "The hatch breaks",
+       "do": "The Waiting Room player moves to Kitchen or Cafeteria."
+      },
+      {
+       "if": "The hallway is quiet at 1:15",
+       "do": "The push is coming from Infirmary."
+      }
+     ],
+     "say": [
+      "Kitchen is live, all three panels.",
+      "Hatch is open, leave Waiting Room."
+     ],
+     "mistakes": [
+      "Bandit leaving Kitchen to look at Infirmary.",
+      "Melusi and Rook both watching the same door."
+     ],
+     "bans": [
+      {
+       "op": "bandit",
+       "swap": "kaid",
+       "change": "Claws reach more panels, so he can stand further away."
+      },
+      {
+       "op": "smoke",
+       "swap": "tachanka",
+       "change": "Fire covers the corner but does not go through the shield."
+      }
+     ],
+     "team": [
+      {
+       "op": "bandit",
+       "role": "deny",
+       "also": "Holds the west door of Kitchen",
+       "gear": "Barbed Wire",
+       "job": "Protect the three Kitchen panels until they run dry.",
+       "prep": "Reinforce two panels and hide one battery for later.",
+       "early": "Stand between the wall and the west door.",
+       "mid": "Change batteries when you hear a charge.",
+       "late": "Leave through the gap into Waiting Room.",
+       "say": "Panels are live, one battery left.",
+       "alt": "kaid",
+       "swap": "Kaid does it from Waiting Room and never has to touch the wall."
+      },
+      {
+       "op": "smoke",
+       "role": "area",
+       "also": "Watches the deep corner",
+       "gear": "Proximity Alarm",
+       "job": "Keep gas for Kitchen and the Cafeteria corner.",
+       "prep": "Alarm in Dining Room, close to the wall.",
+       "early": "Play behind the inner Cafeteria wall.",
+       "mid": "Gas Kitchen if a panel opens.",
+       "late": "Gas the corner beside the Infirmary wall.",
+       "say": "Gas in Kitchen, they wait.",
+       "alt": "goyo",
+       "swap": "Goyo needs his canister in Kitchen before the round starts."
+      },
+      {
+       "op": "jager",
+       "role": "projectile",
+       "also": "Infirmary early",
+       "gear": "Observation Blocker",
+       "job": "Protect the panels and the corner from throws.",
+       "prep": "One device in Kitchen, one in the corner, one in Waiting Room.",
+       "early": "Delay the outside door of Infirmary.",
+       "mid": "Go home through the south door.",
+       "late": "Hold the soft wall to Infirmary from inside.",
+       "say": "Leaving Infirmary, two are there.",
+       "alt": "wamai",
+       "swap": "Wamai can hide his magnets better but they need time to recharge."
+      },
+      {
+       "op": "rook",
+       "role": "anchor",
+       "also": "Links the rooms",
+       "gear": "Impact Grenade",
+       "job": "Anchor Waiting Room and open the gap.",
+       "prep": "Armour first, then impact Kitchen to Waiting Room.",
+       "early": "Hold the Infirmary door from the west side.",
+       "mid": "Move to Cafeteria if the hatch breaks.",
+       "late": "Trade Smoke at the deep corner.",
+       "say": "Hatch is open, moving south.",
+       "alt": "doc",
+       "swap": "Doc can help everyone from there but must stay out of sight."
+      },
+      {
+       "op": "melusi",
+       "role": "shallow",
+       "also": "Main Hallway early",
+       "gear": "Bulletproof Camera",
+       "job": "Slow and announce the south and west pushes.",
+       "prep": "Devices near Central Stairs and the south door.",
+       "early": "Hold Main Hallway and look toward Showers.",
+       "mid": "Come in through the south door and close it.",
+       "late": "Hold the inner Cafeteria wall line.",
+       "say": "Device sounds by the stairs.",
+       "alt": "lesion",
+       "swap": "Lesion's mines hurt more but attackers do not announce themselves."
+      }
+     ]
+    },
+    {
+     "id": "fortress-waiting-cafeteria-d-hatch-keeper",
+     "name": "The Hatch Keeper",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "ranked",
+     "level": 2,
+     "evidence": "ranked",
+     "refs": [
+      "ss-infirmary",
+      "siterep-wc"
+     ],
+     "basis": "The named guide contests Infirmary, seals Kitchen, holds Hammam and covers Waiting Room from the Briefing Room hatch. We skip Hammam and give the hatch two players.",
+     "summary": "One player owns the hatch, one helps him and three make Kitchen and Cafeteria hard.",
+     "needs": "The hatch pair must be able to leave by Central Stairs or the hatch itself.",
+     "prep": "Shut Kitchen, the south wall and the Bathroom to Briefing wall. Open the hatch.",
+     "early": "Valkyrie and Alibi hold Briefing Room. Kaid and Frost play the ground floor.",
+     "mid": "Infirmary is only trapped, not held.",
+     "late": "If they plant in Waiting Room, shoot down. If they go to Cafeteria, drop and pinch.",
+     "beat": "Plant deep in Cafeteria and hold Central Stairs. The hatch pair is then late.",
+     "planb": "If Briefing Room falls, drop through the hatch and close Waiting Room.",
+     "why": "Valkyrie sees, Alibi deceives, Kaid protects, Frost traps and Warden holds the corner.",
+     "weak": "Cafeteria has one real anchor.",
+     "good": "Punishes teams who like the short plant in Waiting Room.",
+     "turns": [
+      {
+       "if": "The attack is loud above",
+       "do": "One drops now, one waits for thirty more seconds."
+      },
+      {
+       "if": "Nothing happens above by 1:20",
+       "do": "Both go down by Central Stairs."
+      }
+     ],
+     "say": [
+      "Hatch open, Waiting Room is covered.",
+      "Dropping, Briefing Room is gone."
+     ],
+     "mistakes": [
+      "Both hatch players looking down when the corridor door breaks.",
+      "Warden standing under the hatch."
+     ],
+     "bans": [
+      {
+       "op": "valkyrie",
+       "swap": "echo",
+       "change": "His drones can stop the plant from the same rooms, but he should stay on 1F."
+      },
+      {
+       "op": "frost",
+       "swap": "kapkan",
+       "change": "Traps on the Infirmary doors do damage but attackers walk on."
+      }
+     ],
+     "team": [
+      {
+       "op": "valkyrie",
+       "role": "intel",
+       "also": "Hatch player",
+       "gear": "Nitro Cell",
+       "job": "Own the hatch and call the sides.",
+       "prep": "Cameras in Dining Room, Infirmary and Main Hallway.",
+       "early": "Stay in Briefing Room away from the corridor door.",
+       "mid": "Tell the ground floor which side is empty.",
+       "late": "Drop the nitro cell on the Waiting Room plant.",
+       "say": "Two in Infirmary, one in Dining Room.",
+       "alt": "echo",
+       "swap": "Echo watches with drones and stays below, so Alibi covers the hatch alone."
+      },
+      {
+       "op": "alibi",
+       "role": "roam",
+       "also": "Second in Briefing Room",
+       "gear": "Observation Blocker",
+       "job": "Protect the hatch player and waste time.",
+       "prep": "Prismas in Games Room and the Courtyard Corridor.",
+       "early": "Hold the door between Games Room and Briefing Room.",
+       "mid": "Leave by Central Stairs when two enter.",
+       "late": "Pinch Cafeteria from the Main Hallway side.",
+       "say": "Prisma shot in the corridor.",
+       "alt": "oryx",
+       "swap": "Oryx can climb back through the hatch if he drops too early."
+      },
+      {
+       "op": "kaid",
+       "role": "deny",
+       "also": "Kitchen anchor",
+       "gear": "Nitro Cell",
+       "job": "Keep the three Kitchen panels closed.",
+       "prep": "Reinforce and put one claw over the panels.",
+       "early": "Hold Kitchen from the Waiting Room gap.",
+       "mid": "Second claw goes to the south wall.",
+       "late": "Hold the north door of Cafeteria.",
+       "say": "All three panels are live.",
+       "alt": "bandit",
+       "swap": "Bandit must be next to the wall and needs help at the west door."
+      },
+      {
+       "op": "frost",
+       "role": "anchor2",
+       "also": "Waiting Room anchor",
+       "gear": "Deployable Shield",
+       "job": "Trap Infirmary and hold Waiting Room.",
+       "prep": "Mats behind the outside door and the corridor door of Infirmary.",
+       "early": "Stay in the northwest part of Waiting Room.",
+       "mid": "Finish the player caught in a mat only if it is safe.",
+       "late": "Hold the Infirmary wall while others shoot down.",
+       "say": "Mat hit at the outside door.",
+       "alt": "kapkan",
+       "swap": "Kapkan's devices should go on the same two doors."
+      },
+      {
+       "op": "warden",
+       "role": "anchor",
+       "also": "Deep corner",
+       "gear": "Observation Blocker",
+       "job": "Hold the Cafeteria bomb through smoke.",
+       "prep": "Shut the south wall and block drones near the corner.",
+       "early": "Hold the south door from the inner wall.",
+       "mid": "Move to the corner when Kitchen opens.",
+       "late": "Use the glasses when smoke lands.",
+       "say": "He is planting in the corner, I see him.",
+       "alt": "mira",
+       "swap": "Mira can put a mirror on the south wall and leave it as a warning."
+      }
+     ]
+    },
+    {
+     "id": "fortress-waiting-cafeteria-d-second-kitchen",
+     "name": "Kitchen Is Bait",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "coordinated",
+     "level": 3,
+     "evidence": "adaptation",
+     "refs": [
+      "m6157-3-7",
+      "rr"
+     ],
+     "basis": "In the listed final round Goyo had three kills and won a 1v1 as the defence held. The log does not show where the fire was. Building the round around fire in Kitchen is our plan.",
+     "summary": "Let the Kitchen wall open, burn the room and hit the players who wait in Dining Room and Main Hallway.",
+     "needs": "One clear call for the fire and two players ready to swing.",
+     "prep": "Shut two Kitchen panels and leave the third for them. Put canisters behind it.",
+     "early": "Skopós and Denari play the west. Goyo and Thorn stay near Kitchen.",
+     "mid": "When the panel opens, burn it and swing Main Hallway.",
+     "late": "Fall back to the deep corner with a shell and one last fire.",
+     "beat": "Shoot the canister through the first hole and wait. The bait is then an open wall.",
+     "planb": "If they choose Infirmary, the west pair comes in behind them through the south door.",
+     "why": "Goyo and Thorn own Kitchen, Denari slows the west, Skopós changes sides and Castle locks Infirmary.",
+     "weak": "If the fire is wasted, the north side is open.",
+     "good": "Good against careful teams with one strong hard breacher.",
+     "turns": [
+      {
+       "if": "The canister is found early",
+       "do": "Castle moves to Kitchen and the third panel is held with guns."
+      },
+      {
+       "if": "The breach comes late, after 0:50",
+       "do": "Skip the swing and hold the corner."
+      }
+     ],
+     "say": [
+      "Third panel is theirs, wait for my shot.",
+      "Burning now, swing the hallway."
+     ],
+     "mistakes": [
+      "Swinging before the fire is out of your path.",
+      "Leaving Castle's side without telling him."
+     ],
+     "bans": [
+      {
+       "op": "goyo",
+       "swap": "tachanka",
+       "change": "He can fire many times but must be in Cafeteria with a line into Kitchen."
+      },
+      {
+       "op": "skopos",
+       "swap": "solis",
+       "change": "He gives information on the west but cannot hold two places."
+      }
+     ],
+     "team": [
+      {
+       "op": "goyo",
+       "role": "area",
+       "also": "Shot caller",
+       "gear": "Bulletproof Camera",
+       "job": "Burn Kitchen at the moment they commit.",
+       "prep": "Canisters behind the third panel, near the west door and in the corner.",
+       "early": "Watch Kitchen with a camera from Cafeteria.",
+       "mid": "Shoot the first canister when two are inside.",
+       "late": "Keep the corner canister for the plant.",
+       "say": "Kitchen is burning, two are trapped.",
+       "alt": "tachanka",
+       "swap": "Tachanka shoots through the north door of Cafeteria and moves after each shot."
+      },
+      {
+       "op": "thorn",
+       "role": "anchor",
+       "also": "Kitchen south door",
+       "gear": "Deployable Shield",
+       "job": "Finish players who run from the fire.",
+       "prep": "Shell beside the south door of Kitchen.",
+       "early": "Stay in Cafeteria by the inner wall.",
+       "mid": "Swing the south door after the fire.",
+       "late": "Last shell goes to the deep corner.",
+       "say": "Shell is armed at the south door.",
+       "alt": "ela",
+       "swap": "Ela can throw a mine into Kitchen for the same moment."
+      },
+      {
+       "op": "denari",
+       "role": "shallow",
+       "also": "Main Hallway",
+       "gear": "Deployable Shield",
+       "job": "Slow the west side so the north feels easier.",
+       "prep": "Lasers across Main Hallway near Central Stairs.",
+       "early": "Hold the hallway from Cafeteria's south door.",
+       "mid": "Swing the hallway on Goyo's call.",
+       "late": "Close the south door with the last link.",
+       "say": "Laser broken by the stairs.",
+       "alt": "melusi",
+       "swap": "Melusi's devices slow a wider area but do no damage."
+      },
+      {
+       "op": "skopos",
+       "role": "flex",
+       "also": "Two places at once",
+       "gear": "Impact Grenade",
+       "job": "Keep one shell in Hammam and one in Waiting Room.",
+       "prep": "Impact the gap from Kitchen to Waiting Room.",
+       "early": "Use the Hammam shell first and watch Showers.",
+       "mid": "Swap to Waiting Room when Kitchen burns.",
+       "late": "Hold the hatch side of Waiting Room.",
+       "say": "Hammam shell sees three.",
+       "alt": "solis",
+       "swap": "Solis scans for gadgets but must walk home."
+      },
+      {
+       "op": "castle",
+       "role": "support",
+       "also": "Infirmary side",
+       "gear": "Bulletproof Camera",
+       "job": "Make Infirmary the slow way in.",
+       "prep": "Panels on the door to Waiting Room and on the south door of Infirmary.",
+       "early": "Stay in Waiting Room and watch the camera.",
+       "mid": "Move a new panel to the south door if it is open.",
+       "late": "Hold the Infirmary wall with Thorn.",
+       "say": "Infirmary needs a long time to open.",
+       "alt": "aruni",
+       "swap": "Aruni can turn her gates back on, but bullets pass through."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fortress-hammam-sitting",
+   "name": "Hammam / Sitting Room",
+   "floor": "1F",
+   "rooms": [
+    "Hammam",
+    "Sitting Room"
+   ],
+   "overview": "The west ground floor site and the one teams pick least. The two bombs are far apart. Sitting Room has a wide soft outside wall, and Hammam is a large open room with raised steps, two doors to Main Hallway and only roof above it. The small rooms between them, called Gun Room and Changing, are what hold the site together.",
+   "key": [
+    "Sitting Room outside wall: the west breach, straight into a small bomb room.",
+    "Gun Room and Changing: the link between the bombs. Lose it and each anchor is alone.",
+    "Showers: an outside door in the south and the quickest way toward Hammam.",
+    "Main Hallway: two doors and a soft wall into Hammam, and the way defenders return from Central Stairs.",
+    "Museum on 2F: it sits over the Music Room and Sitting Room side, with a hatch that guides place above the link rooms."
+   ],
+   "attack": {
+    "plan": "Decide before the round which bomb you want, because crossing between them is slow. Sitting Room is a wall breach. Hammam is an open room fight from Showers and Main Hallway.",
+    "intel": "Drone the link rooms and Showers. If Showers is empty, the defence is probably close to Sitting Room. Also check whether anybody holds Museum above.",
+    "entry": "Music Room has an outside window in the west. Showers has an outside door in the south. Both are short walks from outside, so arrive early and do the droning from there.",
+    "utility": "Look for a claw or frozen charges on the outside wall, a shield in Gun Room and traps at Showers. The big room hides gadgets behind the steps, so look twice.",
+    "breach": "Open the Sitting Room outside wall. The soft walls between Main Hallway and Hammam are the second choice. One guide also opens the wall between Showers and Hammam.",
+    "vertical": "Hammam has no floor above it. Museum gives you angles over the Sitting Room side and a hatch near the link rooms, so go upstairs only if you want Sitting Room.",
+    "flank": "Central Stairs comes down next to Main Hallway. Lobby Stairs comes down near Music Room. Pick the one behind your group and close it.",
+    "time": "Have Showers or Music Room by 2:15. Open the outside wall by 1:20. Do not start a move from one bomb to the other after 0:55.",
+    "plant": "In Sitting Room, plant close to your open wall. In Hammam, plant up on the steps with smoke toward Main Hallway.",
+    "post": "Hold Sitting Room from outside through the wall. Hold Hammam from Showers and from Main Hallway, because the room is too open to stay in.",
+    "switch": "If the outside wall is frozen or electrified at 1:00, keep one player there and send the rest through Showers. The link rooms then have two problems.",
+    "solo": "Enter Music Room by the window with a claymore. From there you hear Gun Room, watch the Lobby side and help the outside breach.",
+    "mistakes": [
+     "Splitting two and three with no way to help each other.",
+     "Crossing the open part of Hammam without smoke while Main Hallway is held.",
+     "Leaving Gun Room uncleared and planting in Sitting Room."
+    ],
+    "counter": [
+     {
+      "if": "The outside wall is protected by freezing canisters",
+      "do": "Bait them with a cheap charge and count to two before you spend the real ones."
+     },
+     {
+      "if": "A shield sits in Gun Room",
+      "do": "Use Music Room and the outside wall together, so the shield faces only one of you."
+     },
+     {
+      "if": "They defend from Museum",
+      "do": "Take the Lobby Stairs with two. The two bombs below will be thin."
+     }
+    ]
+   },
+   "defend": {
+    "plan": "Shut the outside wall, own the link rooms and keep the fight on one side at a time. Hammam can be held from its edges, but the small rooms in the middle must never be empty.",
+    "walls": [
+     {
+      "what": "Sitting Room outside wall, both panels",
+      "why": "The shortest breach into a bomb room",
+      "who": "Tubarão, Kaid or Bandit"
+     },
+     {
+      "what": "Hammam to Main Hallway",
+      "why": "Removes a long line across the big room",
+      "who": "The Hammam anchor"
+     },
+     {
+      "what": "Hammam to Showers side",
+      "why": "Guides reinforce here to slow the south push",
+      "who": "The Showers player"
+     },
+     {
+      "what": "Museum hatch above the link rooms",
+      "why": "Keeps attackers from landing between the bombs",
+      "who": "The roamer, before going out"
+     }
+    ],
+    "openings": "Keep the rotation through Gun Room and Changing open. Make low or head height holes that look at the steps in Hammam, because most tucked plants there are close to the wall.",
+    "hatches": "Guides place one hatch on the Museum side above the link rooms. Shut it in prep. Hammam has none.",
+    "vertical": "Above Sitting Room and Music Room is Museum. A defender there can listen to the west entries and drop by the Lobby Stairs. Over Hammam there is only roof.",
+    "intel": "A camera in Music Room and one in Main Hallway tell you which bomb they want. Showers is easy to hear, so it needs a trap more than a camera.",
+    "deny": "All breach denial goes to the outside wall. If it holds, the attack must walk through Music Room or Hammam.",
+    "area": "Put gas or fire on the Hammam steps. Everyone who plants there has to climb and stop in the same small place.",
+    "roam": "Museum and Music Room are useful for a minute. Do not roam in the east. It is too far from these bombs.",
+    "anchor": "The Sitting Room anchor plays from Gun Room, not from inside the bomb room. The Hammam anchor stays close to Changing and out of the line from Showers.",
+    "late": "At thirty seconds, put one player in the link and one at Main Hallway. The link player decides which bomb gets the last gadget.",
+    "retake": "Hammam is retaken from Changing and Main Hallway together. Sitting Room is retaken from Gun Room and Music Room.",
+    "solo": "Hold Gun Room with a shield or a trap, and say which side is loud. It is the one spot where a single player can help both bombs.",
+    "mistakes": [
+     "Leaving Gun Room to help in Hammam while the outside wall is still loud.",
+     "Standing in the middle of Hammam, where Showers and Main Hallway both see you.",
+     "Sending two players upstairs on a site that already has two distant bombs."
+    ],
+    "adapt": [
+     {
+      "if": "The outside wall opens",
+      "do": "Hold Gun Room and do not look out through the hole."
+     },
+     {
+      "if": "Showers is taken",
+      "do": "The Hammam anchor moves to Changing and keeps the steps in view."
+     },
+     {
+      "if": "Attackers enter Museum",
+      "do": "Leave one gun on the hatch and keep the others where they are."
+     },
+     {
+      "if": "They stay split for a long time",
+      "do": "Hit the smaller group with three through the link rooms."
+     }
+    ]
+   },
+   "ops": {
+    "attack": [
+     {
+      "op": "ying",
+      "why": "Hammam is a big room with few walls, so one good flash covers most of it."
+     },
+     {
+      "op": "capitao",
+      "why": "Burns the Showers player and then smokes the crossing to the steps."
+     },
+     {
+      "op": "glaz",
+      "why": "Long lines through smoke in Hammam and through the outside wall suit him."
+     },
+     {
+      "op": "ace",
+      "why": "Opens the outside wall from a distance and trades from there."
+     },
+     {
+      "op": "fuze",
+      "why": "Clears the shield and gadgets in the link rooms from Music Room or above."
+     },
+     {
+      "op": "osa",
+      "why": "Her shield protects the open side of the Hammam steps."
+     }
+    ],
+    "defend": [
+     {
+      "op": "tubarao",
+      "why": "Freezes charges on the outside wall, which most plans here need."
+     },
+     {
+      "op": "frost",
+      "why": "A mat at the Music Room window or Showers catches the first rush."
+     },
+     {
+      "op": "smoke",
+      "why": "Two bombs and one small plant spot each make gas very strong."
+     },
+     {
+      "op": "mozzie",
+      "why": "Drones need long walks here and are easy to steal."
+     },
+     {
+      "op": "warden",
+      "why": "Can leave the link rooms and still fight in the smoke on the steps."
+     },
+     {
+      "op": "lesion",
+      "why": "Mines in Showers and Music Room call the side for you."
+     }
+    ]
+   },
+   "audio": [
+    {
+     "hear": "The Music Room window breaking",
+     "means": "Pressure on Sitting Room from the north side",
+     "do": "Hold Gun Room and wait for the outside wall to follow."
+    },
+    {
+     "hear": "Footsteps with echo in Showers",
+     "means": "The south group is lining up on Hammam",
+     "do": "Leave the open floor and hold from Changing."
+    },
+    {
+     "hear": "A charge on the west wall of Sitting Room",
+     "means": "The breach is about to test your denial",
+     "do": "Use the denial once and tell the team how many charges are left."
+    },
+    {
+     "hear": "Movement in Museum above you",
+     "means": "They want the hatch or shots from above on the Sitting Room side",
+     "do": "Step out from under the hatch and keep Gun Room."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What makes Gun Room and Changing so important here?",
+     "options": [
+      "They have the only outside windows",
+      "They link the two bomb rooms",
+      "They are under Hammam Roof",
+      "They hold the Central Stairs"
+     ],
+     "right": 1,
+     "why": "The bombs are far apart, and this is the short way between them."
+    },
+    {
+     "q": "Which statement about vertical play is right?",
+     "options": [
+      "Hammam can be opened from Dormitory",
+      "Both bombs can be shot from Museum",
+      "Sitting Room has only roof above",
+      "Hammam has no usable floor above"
+     ],
+     "right": 3,
+     "why": "Hammam has only roof above it. The Museum side covers Sitting Room and the rooms next to it."
+    },
+    {
+     "q": "Attackers hold Showers. Which bomb are they closest to?",
+     "options": [
+      "Hammam",
+      "Sitting Room",
+      "Cafeteria",
+      "Both are the same distance"
+     ],
+     "right": 0,
+     "why": "Showers is next to Hammam and joins Main Hallway right beside its doors."
+    },
+    {
+     "q": "Your team froze two charges on the outside wall. What should the rest expect?",
+     "options": [
+      "A drop into Infirmary",
+      "A plant in Music Room",
+      "A switch to Showers and Hammam",
+      "A plant in Museum"
+     ],
+     "right": 2,
+     "why": "With the breach slowed, the usual change is a push through Showers toward Hammam."
+    },
+    {
+     "q": "Why is planting on the Hammam steps risky without smoke?",
+     "options": [
+      "The bomb area ends before the steps",
+      "Main Hallway looks across the room from two doors",
+      "A hatch is right above",
+      "The steps can be opened from below"
+     ],
+     "right": 1,
+     "why": "Main Hallway has two doors into the room and long lines across it."
+    }
+   ],
+   "sense": [
+    {
+     "side": "attack",
+     "state": "4v4 with 1:00 left. The Sitting Room wall opened and one defender is in Gun Room. Two teammates have just taken Showers.",
+     "ask": "Finish which side?",
+     "options": [
+      {
+       "do": "Plant in Sitting Room with the Showers pair making noise",
+       "good": "You use the wall that is already open",
+       "bad": "Gun Room is one step from the bomb",
+       "mark": 3
+      },
+      {
+       "do": "Clear Gun Room from Music Room first, then plant",
+       "good": "It cuts the link",
+       "bad": "It costs fifteen seconds",
+       "mark": 2
+      },
+      {
+       "do": "Bring the outside players to Showers",
+       "good": "Four players in Hammam",
+       "bad": "You leave the open wall and lose time",
+       "mark": 1
+      },
+      {
+       "do": "Plant on the Hammam steps with the Showers pair only",
+       "good": "The defence may be on the other side",
+       "bad": "Two players in an open room without the main group",
+       "mark": 1
+      }
+     ],
+     "more": "Count how many defenders were heard in Hammam. Two or more means the west is thin.",
+     "flip": "If Gun Room gets a shield or gas, go for Hammam."
+    },
+    {
+     "side": "defend",
+     "state": "5v4 with 0:55 left. You are in Gun Room. The outside wall is open but quiet. Smoke lands in Hammam.",
+     "ask": "What is your job now?",
+     "options": [
+      {
+       "do": "Stay and send the free teammate to Changing",
+       "good": "You keep the link and add a gun",
+       "bad": "Hammam is still under pressure",
+       "mark": 3
+      },
+      {
+       "do": "Move to Changing and look at the steps yourself",
+       "good": "You can stop a plant",
+       "bad": "Sitting Room may be entered behind you",
+       "mark": 2
+      },
+      {
+       "do": "Push out through the outside wall",
+       "good": "You could surprise a lonely player",
+       "bad": "You leave the most important room",
+       "mark": 0
+      },
+      {
+       "do": "Hold Sitting Room from inside",
+       "good": "You guard the open wall",
+       "bad": "You cannot help Hammam from there",
+       "mark": 1
+      }
+     ],
+     "more": "A drone sound or a step outside the wall shows if anyone stayed west.",
+     "flip": "If your Hammam anchor is dead, leave now."
+    }
+   ],
+   "strategies": [
+    {
+     "id": "fortress-hammam-sitting-a-wall-and-window",
+     "name": "Wall and Window",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "beginner",
+     "level": 1,
+     "evidence": "ranked",
+     "refs": [
+      "ss-sitting-attack",
+      "siterep-hs"
+     ],
+     "basis": "The named guide opens the Sitting Room outside wall and uses the window next to the link rooms. It is marked low confidence by its writer because the site is rarely played. Our jobs and times are new.",
+     "summary": "Open the Sitting Room wall, enter Music Room by its window and plant beside the breach.",
+     "needs": "Four players in the west and one who stops the Lobby side.",
+     "prep": "Drone Sitting Room, Gun Room and Music Room.",
+     "early": "Two enter Music Room. Two wait at the outside wall. One closes the Lobby Stairs.",
+     "mid": "Open the wall when Gun Room is under pressure from Music Room.",
+     "late": "Plant near the hole with smoke toward Gun Room.",
+     "beat": "Freeze or trick the first charge, then swing Gun Room when they plant.",
+     "planb": "If the wall never opens, plant through Music Room with the outside pair as cover.",
+     "why": "Hibana opens, Rauora blocks the link, Blackbeard holds the wall, Finka supports and Nomad closes the stairs.",
+     "weak": "Everything happens in one corner of the building.",
+     "good": "Good against teams who worry about Hammam.",
+     "turns": [
+      {
+       "if": "Gun Room is empty",
+       "do": "Rauora blocks it from inside and the plant is safe."
+      },
+      {
+       "if": "Museum is held above",
+       "do": "Stay off the middle of Music Room and plant near the outside wall."
+      }
+     ],
+     "say": [
+      "Wall opening, look at Gun Room.",
+      "Planting at the hole, smoke is up."
+     ],
+     "mistakes": [
+      "Everyone waiting outside while nobody is in Music Room.",
+      "Walking through Sitting Room into Gun Room before planting."
+     ],
+     "bans": [
+      {
+       "op": "hibana",
+       "swap": "thermite",
+       "change": "He opens a wider hole with more smoke, but has to stand at the wall."
+      },
+      {
+       "op": "rauora",
+       "swap": "osa",
+       "change": "Her shield also blocks Gun Room but can be hacked from close range."
+      }
+     ],
+     "team": [
+      {
+       "op": "hibana",
+       "role": "breach",
+       "also": "Second gun outside",
+       "gear": "Stun Grenade",
+       "job": "Open the Sitting Room outside wall.",
+       "prep": "Drone the wall for canisters or a claw.",
+       "early": "Set up outside with Blackbeard and wait for Music Room.",
+       "mid": "Fire one bait first, then the real set.",
+       "late": "Hold the hole during the plant.",
+       "say": "Real pellets now, wall opens.",
+       "alt": "ace",
+       "swap": "Ace has fewer tries, so bait the denial with something else."
+      },
+      {
+       "op": "blackbeard",
+       "role": "entry",
+       "also": "Wall holder",
+       "gear": "Frag Grenade",
+       "job": "Stand in the hole and control Sitting Room.",
+       "prep": "Drone the corners of Sitting Room.",
+       "early": "Watch the outside wall and the yard behind.",
+       "mid": "Look through the hole behind the shield.",
+       "late": "Step in and cover Gun Room.",
+       "say": "Room is empty, one in Gun Room.",
+       "alt": "ash",
+       "swap": "Ash can go in faster but someone else must cover the plant."
+      },
+      {
+       "op": "rauora",
+       "role": "support",
+       "also": "Clears Music Room",
+       "gear": "Smoke Grenade",
+       "job": "Block the way from Gun Room to the bomb.",
+       "prep": "Leave a drone in Gun Room.",
+       "early": "Enter Music Room by the window with Finka.",
+       "mid": "Hold the hall door of Music Room.",
+       "late": "Panel the way into Sitting Room, then smoke.",
+       "say": "Gun Room is blocked, plant now.",
+       "alt": "osa",
+       "swap": "Osa places a clear shield and can shoot around it."
+      },
+      {
+       "op": "finka",
+       "role": "second",
+       "also": "Plants the defuser",
+       "gear": "Smoke Grenade",
+       "job": "Trade Rauora and carry the defuser.",
+       "prep": "Drone the hall beside Music Room.",
+       "early": "Follow Rauora through the Music Room window.",
+       "mid": "Boost everyone when the wall opens.",
+       "late": "Plant near the outside hole, not near Gun Room.",
+       "say": "Boost out, planting left.",
+       "alt": "zofia",
+       "swap": "Zofia can stun Gun Room twice, but bring your own smoke."
+      },
+      {
+       "op": "nomad",
+       "role": "flank",
+       "also": "Lobby watcher",
+       "gear": "Breach Charge",
+       "job": "Close the Lobby Stairs and the hall.",
+       "prep": "Drone the bottom of the Lobby Stairs.",
+       "early": "Enter Music Room third and turn to the Lobby.",
+       "mid": "Put the airjab on the Lobby Stairs side.",
+       "late": "Stay there until the defuser is down.",
+       "say": "Someone is on the Lobby Stairs.",
+       "alt": "gridlock",
+       "swap": "Gridlock's Trax fill the hall outside Music Room."
+      }
+     ]
+    },
+    {
+     "id": "fortress-hammam-sitting-a-steam-room",
+     "name": "Steam Room",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "ranked",
+     "level": 2,
+     "evidence": "ranked",
+     "refs": [
+      "ss-sitting-attack",
+      "rr"
+     ],
+     "basis": "The same guide describes burning the Showers player, flashing Hammam and planting on the steps under smoke. Our five, the Main Hallway group and the backup are different.",
+     "summary": "Burn Showers, fill Hammam with smoke and plant on the steps while a second group holds Main Hallway.",
+     "needs": "Plenty of smoke and a clear plant place.",
+     "prep": "Drone Showers, Hammam and Changing.",
+     "early": "Three attack Showers. Two enter Main Hallway from the Laundry side.",
+     "mid": "Take both Hammam doors in Main Hallway. Burn Changing.",
+     "late": "Flash, smoke and plant on the steps, facing away from Showers.",
+     "beat": "Hold Changing and shoot low into the smoke. The plant spot is always the same.",
+     "planb": "If Main Hallway is lost, plant close to Showers and hold from outside.",
+     "why": "Capitão and Ying open the room, Glaz sees through the smoke, Striker carries what is missing and Jackal reads the hallway.",
+     "weak": "Weak when the defence has Warden.",
+     "good": "Good against setups that spent everything on the outside wall.",
+     "turns": [
+      {
+       "if": "Changing is full",
+       "do": "Burn it first, then flash the room."
+      },
+      {
+       "if": "They throw gas on the steps",
+       "do": "Wait outside and plant on the other side of the bomb."
+      }
+     ],
+     "say": [
+      "Fire in Changing, Ying next.",
+      "Smoke is thick, on the steps."
+     ],
+     "mistakes": [
+      "Glaz walking into the smoke he should shoot through.",
+      "Using the last smoke before Main Hallway is held."
+     ],
+     "bans": [
+      {
+       "op": "capitao",
+       "swap": "sens",
+       "change": "The screen covers the crossing longer but cannot clear Showers."
+      },
+      {
+       "op": "ying",
+       "swap": "zofia",
+       "change": "She can stun Changing twice and is safer near teammates."
+      }
+     ],
+     "team": [
+      {
+       "op": "capitao",
+       "role": "clear",
+       "also": "Smoke for the crossing",
+       "gear": "Hard Breach Charge",
+       "job": "Burn Showers, then the Changing side.",
+       "prep": "Drone Showers for the first defender.",
+       "early": "Stand at the outside door of Showers.",
+       "mid": "Fire into the corner, then move in.",
+       "late": "Send smoke bolts toward the Main Hallway doors.",
+       "say": "Showers is burning, go in after it.",
+       "alt": "gridlock",
+       "swap": "Gridlock clears nobody but shuts Main Hallway behind you."
+      },
+      {
+       "op": "ying",
+       "role": "entry",
+       "also": "Plants the defuser",
+       "gear": "Smoke Grenade",
+       "job": "Blind Hammam and plant on the steps.",
+       "prep": "Drone the steps and the wall behind them.",
+       "early": "Follow Capitão into Showers after the fire.",
+       "mid": "Hold the Hammam door of Main Hallway.",
+       "late": "Two candelas, then climb the steps.",
+       "say": "Candelas in two seconds.",
+       "alt": "ash",
+       "swap": "Ash enters faster, but another player must bring the smoke."
+      },
+      {
+       "op": "glaz",
+       "role": "support",
+       "also": "Third smoke",
+       "gear": "Smoke Grenade",
+       "job": "Hold the far end of Hammam through smoke.",
+       "prep": "Drone Changing from the Hammam side.",
+       "early": "Watch the inner door of Showers for a swing.",
+       "mid": "Take a long line toward Changing.",
+       "late": "Shoot anyone who comes to the steps.",
+       "say": "One moving in the smoke, down.",
+       "alt": "kali",
+       "swap": "Kali needs clear sight, so leave a gap in the smoke for her."
+      },
+      {
+       "op": "striker",
+       "role": "breach",
+       "also": "Brings what is missing",
+       "gear": "Hard Breach Charge",
+       "job": "Open the wall between Main Hallway and Hammam.",
+       "prep": "Pick a smoke grenade as your second gadget.",
+       "early": "Enter through Laundry with Jackal and walk west.",
+       "mid": "Use the hard breach charge on the hallway wall.",
+       "late": "Cover the planter from the new hole.",
+       "say": "Hallway wall is open.",
+       "alt": "thermite",
+       "swap": "Thermite opens it wider but cannot bring other tools."
+      },
+      {
+       "op": "jackal",
+       "role": "flank",
+       "also": "Holds Central Stairs",
+       "gear": "Frag Grenade",
+       "job": "Protect Main Hallway from late drops.",
+       "prep": "Drone Central Stairs and the hall below them.",
+       "early": "Track the first defender you find in Main Hallway.",
+       "mid": "Hold the bottom of the stairs.",
+       "late": "Watch Main Hallway on the Cafeteria side.",
+       "say": "Tracks go up Central Stairs.",
+       "alt": "deimos",
+       "swap": "Deimos needs to be hunted back, so stay with Striker."
+      }
+     ]
+    },
+    {
+     "id": "fortress-hammam-sitting-a-museum-lid",
+     "name": "Museum Lid",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "coordinated",
+     "level": 3,
+     "evidence": "original",
+     "refs": [],
+     "basis": "An Arcminute plan. A guide mentions going upstairs and using the hatch above the site. The jobs, the order and the outside threat are our own.",
+     "summary": "Own Museum, open the hatch above the link rooms and cut the site in two.",
+     "needs": "Museum for the whole round and patience before the drop.",
+     "prep": "Drone Museum and the top of the Lobby Stairs.",
+     "early": "Three enter Museum by its window and Tower Hallway. Two stay at the west wall.",
+     "mid": "Open the hatch and hold the link rooms from above. Keep the wall threat alive.",
+     "late": "Hit the bomb with fewer defenders, usually Sitting Room.",
+     "beat": "Shut the hatch and hold Museum with one trap player. The plan needs both.",
+     "planb": "If the hatch cannot be opened, use holes above Music Room and enter there.",
+     "why": "Grim and Amaru work from above, Thatcher and Thermite threaten the wall, Fuze clears the link.",
+     "weak": "Slow, and the top group may be cut off from the plant. Look at the hatch in a custom game first, because its landing spot is not confirmed.",
+     "good": "Good against teams with four players on the ground floor.",
+     "turns": [
+      {
+       "if": "The link rooms go quiet",
+       "do": "They moved to one bomb. Listen, then attack the other one."
+      },
+      {
+       "if": "Museum is retaken",
+       "do": "The wall pair breaches at once, the defence is upstairs."
+      }
+     ],
+     "say": [
+      "Hatch is open, nobody can cross.",
+      "Two in Hammam, hit Sitting Room."
+     ],
+     "mistakes": [
+      "Dropping through the hatch as the first idea.",
+      "The wall pair breaching before the link is held."
+     ],
+     "bans": [
+      {
+       "op": "amaru",
+       "swap": "ash",
+       "change": "Ash enters by the window too, but somebody else must open the hatch."
+      },
+      {
+       "op": "fuze",
+       "swap": "sledge",
+       "change": "Grenades through the hatch clear the link, one at a time."
+      }
+     ],
+     "team": [
+      {
+       "op": "grim",
+       "role": "intel",
+       "also": "Opens the hatch",
+       "gear": "Hard Breach Charge",
+       "job": "Watch the link rooms from above.",
+       "prep": "Drone Museum for traps near the window.",
+       "early": "Climb the Lobby Stairs behind Amaru.",
+       "mid": "Use the breach charge on the hatch if needed.",
+       "late": "Bees between the bombs when the push starts.",
+       "say": "Bees in the link, one is tagged.",
+       "alt": "zero",
+       "swap": "Zero leaves a camera on the link and can turn away."
+      },
+      {
+       "op": "amaru",
+       "role": "entry",
+       "also": "Second hatch charge",
+       "gear": "Hard Breach Charge",
+       "job": "Enter Museum fast and take its south end.",
+       "prep": "Drone the inside of the window.",
+       "early": "Pull up to the Museum window on the call.",
+       "mid": "Hold the Commander's doors behind you.",
+       "late": "Drop only when the link is empty.",
+       "say": "In Museum, south side is mine.",
+       "alt": "ash",
+       "swap": "Ash climbs in more slowly, so Grim has to be close."
+      },
+      {
+       "op": "fuze",
+       "role": "clear",
+       "also": "Trades Amaru",
+       "gear": "Smoke Grenade",
+       "job": "Empty the link rooms from above.",
+       "prep": "Drone Gun Room and Changing from below.",
+       "early": "Follow Amaru into Museum and trade her.",
+       "mid": "Place charges on the floor by the hatch.",
+       "late": "Hold the hatch line with your rifle and watch the stairs.",
+       "say": "Charges going into the link.",
+       "alt": "ram",
+       "swap": "Ram opens a longer line in the floor but does not hurt them directly."
+      },
+      {
+       "op": "thatcher",
+       "role": "support",
+       "also": "Holds the west yard",
+       "gear": "Breach Charge",
+       "job": "Keep the threat on the west wall real.",
+       "prep": "Scan the outside wall for claws and batteries.",
+       "early": "Stand outside Sitting Room with Thermite.",
+       "mid": "Fire the disruptor when Grim says go.",
+       "late": "Cover the planter from the hole.",
+       "say": "Denial is off, burn it.",
+       "alt": "kali",
+       "swap": "Kali destroys it, so there is no rush after the shot."
+      },
+      {
+       "op": "thermite",
+       "role": "breach",
+       "also": "Plants the defuser",
+       "gear": "Smoke Grenade",
+       "job": "Open the Sitting Room wall and plant.",
+       "prep": "Drone Sitting Room for a shield.",
+       "early": "Wait outside until the link is cut.",
+       "mid": "Place the charge on Thatcher's shot.",
+       "late": "Smoke Gun Room and plant close to the wall.",
+       "say": "Wall is open, I go to plant.",
+       "alt": "hibana",
+       "swap": "Hibana needs less time at the wall but no smoke comes with her."
+      }
+     ]
+    },
+    {
+     "id": "fortress-hammam-sitting-d-link-first",
+     "name": "Mind the Middle",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "beginner",
+     "level": 1,
+     "evidence": "ranked",
+     "refs": [
+      "ss-gunroom",
+      "siterep-hs"
+     ],
+     "basis": "The named defence shuts the outside wall and says the link through Gun Room must never fall. We simplified it into five clear jobs with our own operators.",
+     "summary": "Two players own the link rooms, one player each side warns early and one protects the outside wall.",
+     "needs": "The link pair must stay, even when it is quiet.",
+     "prep": "Shut both outside panels, the hatch and the Main Hallway wall of Hammam.",
+     "early": "One sits near Music Room, one near Showers. Three stay in the middle.",
+     "mid": "Early players come back into the link, not into the bomb rooms.",
+     "late": "Whoever hears the plant swings with the link pair.",
+     "beat": "Attack both sides at the same second. The middle can only help one.",
+     "planb": "If the link breaks, all go to Hammam and fight from Main Hallway.",
+     "why": "Kaid shuts the wall, Doc and Thunderbird stay healthy, Lesion and Kapkan warn both sides.",
+     "weak": "Few kills early and little damage at range.",
+     "good": "Good against slow teams who test one side.",
+     "turns": [
+      {
+       "if": "Mines go off in Showers",
+       "do": "The Hammam side gets the first help."
+      },
+      {
+       "if": "The outside wall opens",
+       "do": "Doc holds Gun Room and nobody walks into Sitting Room."
+      }
+     ],
+     "say": [
+      "Middle is safe, wall is live.",
+      "Needle in Showers, one player."
+     ],
+     "mistakes": [
+      "One of the link pair leaving to look for a kill.",
+      "Sitting inside Sitting Room under the breach."
+     ],
+     "bans": [
+      {
+       "op": "kaid",
+       "swap": "bandit",
+       "change": "He must stay near the outside wall, so Doc covers the link alone for a time."
+      },
+      {
+       "op": "thunderbird",
+       "swap": "rook",
+       "change": "Armour helps all five before the round, wherever they stand."
+      }
+     ],
+     "team": [
+      {
+       "op": "kaid",
+       "role": "deny",
+       "also": "Third player in the link",
+       "gear": "Barbed Wire",
+       "job": "Keep the Sitting Room wall shut.",
+       "prep": "Reinforce both panels and claw them from inside.",
+       "early": "Stand in Gun Room, away from the wall.",
+       "mid": "Shoot drones that look for the claw.",
+       "late": "Hold Sitting Room from Gun Room.",
+       "say": "Claw is up, west wall is safe.",
+       "alt": "tubarao",
+       "swap": "Tubarão must throw at each charge, so he has to hear them."
+      },
+      {
+       "op": "doc",
+       "role": "anchor",
+       "also": "Watches the hatch",
+       "gear": "Bulletproof Camera",
+       "job": "Anchor Gun Room for the whole round.",
+       "prep": "Camera in Music Room, looking at the window.",
+       "early": "Hold the way from Sitting Room.",
+       "mid": "Heal the players who come home.",
+       "late": "Swing the plant together with Thunderbird.",
+       "say": "Music Room window is open.",
+       "alt": "rook",
+       "swap": "Rook gives the armour once and then does the same job."
+      },
+      {
+       "op": "thunderbird",
+       "role": "anchor2",
+       "also": "Hammam help",
+       "gear": "Deployable Shield",
+       "job": "Anchor Changing and look at the steps.",
+       "prep": "Station in Changing, shield facing Hammam.",
+       "early": "Watch the steps from behind the shield.",
+       "mid": "Turn to Main Hallway if they come from there.",
+       "late": "Hold the steps until the end.",
+       "say": "Healing is ready in Changing.",
+       "alt": "melusi",
+       "swap": "Melusi hears the big room better but cannot heal."
+      },
+      {
+       "op": "lesion",
+       "role": "shallow",
+       "also": "Showers player",
+       "gear": "Observation Blocker",
+       "job": "Slow the south side and report it.",
+       "prep": "Mines at both ends of Showers.",
+       "early": "Hold Showers' inner door for a short time.",
+       "mid": "Go back through Hammam to Changing.",
+       "late": "Throw a new mine near the Hammam steps.",
+       "say": "One needle at the outside door.",
+       "alt": "ela",
+       "swap": "Ela can stun the first rush, then she must leave."
+      },
+      {
+       "op": "kapkan",
+       "role": "area",
+       "also": "Music Room player",
+       "gear": "Barbed Wire",
+       "job": "Trap Music Room and the hall outside.",
+       "prep": "Devices on the window and both doors.",
+       "early": "Listen from the hall, not from inside.",
+       "mid": "Return through the hall into Gun Room.",
+       "late": "Watch the Lobby side for a flank.",
+       "say": "Trap worked at the window.",
+       "alt": "frost",
+       "swap": "Frost puts one mat under the window and keeps two for Showers."
+      }
+     ]
+    },
+    {
+     "id": "fortress-hammam-sitting-d-cold-wall",
+     "name": "Cold Wall",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "ranked",
+     "level": 2,
+     "evidence": "ranked",
+     "refs": [
+      "ss-gunroom",
+      "siterep-hs"
+     ],
+     "basis": "The named guide calls freezing the outside wall the way to win here and uses shields and throws at the tucked plants. We keep the wall idea and change the rest of the five.",
+     "summary": "Freeze every charge on the outside wall until the attack gives up, then meet it on the Hammam steps.",
+     "needs": "One player who counts charges and a team that moves on his call.",
+     "prep": "Shut the outside wall. Open small holes from Changing toward the steps.",
+     "early": "Vigil delays Museum. Echo and Tubarão stay west. Smoke stays near Hammam.",
+     "mid": "When the charges are gone, shift two players to Hammam.",
+     "late": "Gas the steps, stun the planter and swing from Main Hallway.",
+     "beat": "Carry more than one hard breach and send a real group to Showers from the start.",
+     "planb": "If the wall opens anyway, Mira's room is lost and all defend from Changing.",
+     "why": "Tubarão freezes, Mira sees, Echo and Smoke stop the plant, Vigil returns late.",
+     "weak": "Thin at Showers in the first minute.",
+     "good": "Strong against a team with one hard breacher.",
+     "turns": [
+      {
+       "if": "Three charges are gone",
+       "do": "Tell everyone. The next push is in Hammam."
+      },
+      {
+       "if": "They never touch the wall",
+       "do": "Tubarão keeps his canisters for the steps."
+      }
+     ],
+     "say": [
+      "Two frozen, one charge left.",
+      "Shift to Hammam, wall is done."
+     ],
+     "mistakes": [
+      "Freezing a drone or a bait and having nothing left.",
+      "Mira watching the outside wall instead of the link."
+     ],
+     "bans": [
+      {
+       "op": "tubarao",
+       "swap": "kaid",
+       "change": "The wall stays shut without timing, but nothing freezes the late plant."
+      },
+      {
+       "op": "echo",
+       "swap": "maestro",
+       "change": "He can hurt the planter through the smoke but not stun him."
+      }
+     ],
+     "team": [
+      {
+       "op": "tubarao",
+       "role": "deny",
+       "also": "Calls the switch",
+       "gear": "Nitro Cell",
+       "job": "Freeze charges on the west wall and count them.",
+       "prep": "Reinforce the wall and mark where charges are heard.",
+       "early": "Play Sitting Room's inner side near Gun Room.",
+       "mid": "Throw canisters only at real charges.",
+       "late": "Take the last canister to the steps.",
+       "say": "Second charge is frozen.",
+       "alt": "bandit",
+       "swap": "Bandit destroys the charge but must touch the wall each time."
+      },
+      {
+       "op": "mira",
+       "role": "anchor",
+       "also": "Link anchor",
+       "gear": "Proximity Alarm",
+       "job": "See Sitting Room from the link.",
+       "prep": "Mirror facing Sitting Room, alarm in Music Room.",
+       "early": "Stay behind the mirror and call.",
+       "mid": "Leave if the wall opens wide.",
+       "late": "Hold Changing for the late push.",
+       "say": "Nobody in Sitting Room yet.",
+       "alt": "maestro",
+       "swap": "Maestro watches both bombs with cameras but cannot hide behind them."
+      },
+      {
+       "op": "echo",
+       "role": "intel",
+       "also": "Stops plants",
+       "gear": "Impact Grenade",
+       "job": "Watch the steps and Sitting Room.",
+       "prep": "One drone in each bomb room, high and hidden.",
+       "early": "Stay in Changing and keep both drones hidden.",
+       "mid": "Move the Sitting Room drone after the switch.",
+       "late": "Stun the planter on the steps.",
+       "say": "Planter stunned on the steps.",
+       "alt": "solis",
+       "swap": "Solis can call the defuser but not interrupt it."
+      },
+      {
+       "op": "smoke",
+       "role": "area",
+       "also": "Hammam anchor",
+       "gear": "Barbed Wire",
+       "job": "Hold the Hammam steps with gas.",
+       "prep": "Wire the doors from Main Hallway.",
+       "early": "Stay near Main Hallway, out of the Showers line.",
+       "mid": "One canister at Showers' inner door if they rush.",
+       "late": "Keep two canisters for the Hammam steps.",
+       "say": "Gas on the steps, ten seconds.",
+       "alt": "tachanka",
+       "swap": "Tachanka fires from further away but the fire goes out sooner."
+      },
+      {
+       "op": "vigil",
+       "role": "roam",
+       "also": "Late help",
+       "gear": "Impact Grenade",
+       "job": "Waste time in Museum without being found.",
+       "prep": "Make the holes toward the steps, then go up.",
+       "early": "Hold the south end of Museum.",
+       "mid": "Return by Central Stairs when two are above.",
+       "late": "Swing Main Hallway when gas lands.",
+       "say": "Two in Museum, leaving now.",
+       "alt": "oryx",
+       "swap": "Oryx can come back through a wall if the stairs are closed."
+      }
+     ]
+    },
+    {
+     "id": "fortress-hammam-sitting-d-two-houses",
+     "name": "Two Houses",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "coordinated",
+     "level": 3,
+     "evidence": "original",
+     "refs": [],
+     "basis": "An Arcminute plan. No professional round for this site was found, so it is built only from the room layout and the distance between the bombs.",
+     "summary": "Defend each bomb as a separate small site and use quick players in the link to hit whichever group is smaller.",
+     "needs": "Fast calls and two flexible players.",
+     "prep": "Shut the outside wall and Hammam's hallway wall. Leave both ways into the link open.",
+     "early": "Castle and Azami make Sitting Room small. Wamai and Jäger protect Hammam.",
+     "mid": "Find the side with fewer attackers and collapse on it with three.",
+     "late": "Turn back to the other bomb with the extra player.",
+     "beat": "Keep both groups even and never let one be isolated.",
+     "planb": "If the collapse fails, hold the link and play for time.",
+     "why": "Azami and Castle close, Wamai protects, Skopós moves and Pulse chooses the target.",
+     "weak": "Hard to play without good communication.",
+     "good": "Good against teams who split two and three.",
+     "turns": [
+      {
+       "if": "The groups are equal",
+       "do": "Do not collapse. Hold the link and wait."
+      },
+      {
+       "if": "They all go to Hammam",
+       "do": "Leave Sitting Room to a panel and one listener."
+      }
+     ],
+     "say": [
+      "Two in Music Room, collapse now.",
+      "West is clear, everyone to Hammam."
+     ],
+     "mistakes": [
+      "Collapsing on the larger group.",
+      "Chasing outside after a good collapse."
+     ],
+     "bans": [
+      {
+       "op": "pulse",
+       "swap": "valkyrie",
+       "change": "Cameras show both sides without a player looking up a scanner."
+      },
+      {
+       "op": "castle",
+       "swap": "aruni",
+       "change": "Gates slow Music Room and let your own team pass."
+      }
+     ],
+     "team": [
+      {
+       "op": "castle",
+       "role": "anchor",
+       "also": "Alone in the west",
+       "gear": "Proximity Alarm",
+       "job": "Make Sitting Room slow to enter.",
+       "prep": "Panel the Music Room door, alarm by the window.",
+       "early": "Stay in Gun Room and listen to both panels.",
+       "mid": "Call when a panel is hit.",
+       "late": "Hold Sitting Room until the others return.",
+       "say": "Panel hit in Music Room.",
+       "alt": "goyo",
+       "swap": "Goyo burns the same door once and leaves it open for friends."
+      },
+      {
+       "op": "azami",
+       "role": "support",
+       "also": "Repairs both houses",
+       "gear": "Barbed Wire",
+       "job": "Repair whichever house they open first.",
+       "prep": "Wire the inner door of Showers.",
+       "early": "Play Changing and watch the Hammam steps.",
+       "mid": "Fill the outside hole if the wall opens.",
+       "late": "Barrier on the steps to block the plant.",
+       "say": "Hole in the west is closed.",
+       "alt": "mira",
+       "swap": "Mira cannot repair a wall, so put her mirror in the link."
+      },
+      {
+       "op": "wamai",
+       "role": "projectile",
+       "also": "Hammam anchor",
+       "gear": "Deployable Shield",
+       "job": "Keep the steps free of enemy smoke and stuns.",
+       "prep": "Magnets near the steps and in Changing.",
+       "early": "Shield at the hallway side of Hammam.",
+       "mid": "Join the collapse if it is near Hammam.",
+       "late": "Hold the steps with the shield.",
+       "say": "Smoke pulled away from the steps.",
+       "alt": "jager",
+       "swap": "Jäger does not pull throws to a place, he destroys them."
+      },
+      {
+       "op": "skopos",
+       "role": "flex",
+       "also": "Moves between the bombs",
+       "gear": "Impact Grenade",
+       "job": "Be in the right half of the site at the right time.",
+       "prep": "One shell in Gun Room, one near Main Hallway.",
+       "early": "Use the hallway shell first and watch Showers.",
+       "mid": "Swap when Pulse calls the smaller group.",
+       "late": "Swap again for the last bomb.",
+       "say": "Swapping to Gun Room.",
+       "alt": "denari",
+       "swap": "Denari's lasers slow one side while she fights on the other."
+      },
+      {
+       "op": "pulse",
+       "role": "intel",
+       "also": "Leads the collapse",
+       "gear": "Nitro Cell",
+       "job": "Count both groups and choose the target.",
+       "prep": "Listen to where drones come from.",
+       "early": "Scan Music Room from Gun Room.",
+       "mid": "Say the smaller side and go first.",
+       "late": "Throw the nitro cell at the plant from Changing.",
+       "say": "Two west, three south, go west.",
+       "alt": "valkyrie",
+       "swap": "Valkyrie must place cameras well in prep, then she can move freely."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "ubi-map",
+   "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/maps/fortress",
+   "kind": "official",
+   "claim": "Map page. Lists the map as reworked in December 2025.",
+   "accessed": "2026-12-31"
+  },
+  {
+   "id": "ubi-y10s4",
+   "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/seasons/tenfoldpursuit",
+   "kind": "official",
+   "claim": "Season page. Describes the Fortress rework with fewer hallways, balanced bomb sites and the courtyard as an outside zone.",
+   "accessed": "2026-12-31"
+  },
+  {
+   "id": "ubi-notes",
+   "url": "https://store.steampowered.com/news/posts/?feed=steam_community_announcements&appids=359550&enddate=1768928432",
+   "kind": "official",
+   "claim": "Patch notes on Steam that name current rooms such as Commander's Office and the 2F Courtyard Corridor.",
+   "accessed": "2026-12-31"
+  },
+  {
+   "id": "lq-patch",
+   "url": "https://liquipedia.net/rainbowsix/10.4.0_Patch",
+   "kind": "community",
+   "claim": "Dates the season with the rework to 2 December 2025.",
+   "accessed": "2026-12-31"
+  },
+  {
+   "id": "rr",
+   "url": "https://rainbowreplays.com/maps/fortress/",
+   "kind": "guide",
+   "claim": "Room plan, soft walls, bomb positions and how often each site is picked in professional rounds.",
+   "accessed": "2026-12-31"
+  },
+  {
+   "id": "siegeiq",
+   "url": "https://www.siegeiq.gg/maps/fortress",
+   "kind": "community",
+   "claim": "Lists the four current sites with in-game room names and shows where players die. Updated 18 December 2026.",
+   "accessed": "2026-12-31"
+  },
+  {
+   "id": "siterep-cb",
+   "url": "https://siterep.gg/defense/fortress/bathroom-commander-s-office/",
+   "kind": "guide",
+   "claim": "Wall list for the Commander's Office and Bathroom defence.",
+   "accessed": "2026-12-31"
+  },
+  {
+   "id": "siterep-dg",
+   "url": "https://siterep.gg/defense/fortress/dormitory-games-room/",
+   "kind": "guide",
+   "claim": "Wall list for the Dormitory and Games Room defence.",
+   "accessed": "2026-12-31"
+  },
+  {
+   "id": "siterep-wc",
+   "url": "https://siterep.gg/defense/fortress/waiting-room-cafeteria/",
+   "kind": "guide",
+   "claim": "Wall list for the Waiting Room and Cafeteria defence, including the three Kitchen panels and the hatch.",
+   "accessed": "2026-12-31"
+  },
+  {
+   "id": "siterep-hs",
+   "url": "https://siterep.gg/defense/fortress/hammam-sitting-room/",
+   "kind": "guide",
+   "claim": "Wall list for the Hammam and Sitting Room defence.",
+   "accessed": "2026-12-31"
+  },
+  {
+   "id": "ss-oldtower-clear",
+   "url": "https://siegestrats.com/strats/fortress-old-tower-clear-through-briefing-tuck-plant-in",
+   "kind": "guide",
+   "claim": "Write-up of an R6Mint attack from Laundry through Briefing Room to a Bathroom plant.",
+   "accessed": "2026-12-31"
+  },
+  {
+   "id": "ss-towers",
+   "url": "https://siegestrats.com/strats/fortress-extend-both-towers-then-fold-back-into",
+   "kind": "guide",
+   "claim": "Write-up of an alyttleton defence that starts wide and folds back into Commander's Office.",
+   "accessed": "2026-12-31"
+  },
+  {
+   "id": "ss-dorm-pinch",
+   "url": "https://siegestrats.com/strats/fortress-pinch-old-tower-burn-dorms-deep-games-plant",
+   "kind": "guide",
+   "claim": "Write-up of a Garfieldisdoc and R6Mint attack that pinches Old Tower and opens the Dormitory wall.",
+   "accessed": "2026-12-31"
+  },
+  {
+   "id": "ss-vending",
+   "url": "https://siegestrats.com/strats/fortress-hold-vending-early-keep-the-dorms-breach-shut",
+   "kind": "guide",
+   "claim": "Write-up of an alyttleton defence that holds the Vending hallway and Museum early.",
+   "accessed": "2026-12-31"
+  },
+  {
+   "id": "ss-fountain",
+   "url": "https://siegestrats.com/strats/fortress-fountain-first-burn-the-oven-deep-cafeteria",
+   "kind": "guide",
+   "claim": "Write-up of an R6Mint attack that takes Hammam first and then opens the Kitchen wall.",
+   "accessed": "2026-12-31"
+  },
+  {
+   "id": "ss-infirmary",
+   "url": "https://siegestrats.com/strats/fortress-contest-infirmary-seal-oven-hold-the-briefing",
+   "kind": "guide",
+   "claim": "Write-up of an R6Mint defence that contests Infirmary and covers Waiting Room from the hatch.",
+   "accessed": "2026-12-31"
+  },
+  {
+   "id": "ss-sitting-attack",
+   "url": "https://siegestrats.com/strats/fortress-burn-showers-open-the-sitting-wall-smoked-step",
+   "kind": "guide",
+   "claim": "Write-up of Garfieldisdoc and R6Mint attacks on Hammam. The writer marks it as low confidence.",
+   "accessed": "2026-12-31"
+  },
+  {
+   "id": "ss-gunroom",
+   "url": "https://siegestrats.com/strats/fortress-keep-the-sitting-wall-shut-own-gun-room",
+   "kind": "guide",
+   "claim": "Write-up of a Garfieldisdoc defence that freezes the outside wall and holds Gun Room. Also marked low confidence.",
+   "accessed": "2026-12-31"
+  }
+ ],
+ "unsure": [
+  "Gun Room and Changing are community names. Guides agree that they link Hammam and Sitting Room, but the exact doors could not be confirmed.",
+  "The Museum side hatch and the hatch near the Vending hallway are named by guides. Their exact landing spots are not confirmed.",
+  "One guide mentions a hatch in the Bathroom floor and one mentions a way from the roof into Briefing Room. No plan here uses either.",
+  "Guides treat the wall between Showers and Hammam as soft. The map data does not mark it, so check it in a custom game.",
+  "Which floors above Cafeteria and below Commander's Office are soft was not confirmed panel by panel.",
+  "Hammam and Sitting Room is almost never played by professional teams. Its plans rest on a few creator guides and on our own reading.",
+  "Pro round logs name kills and planters but not rooms. Where a plan uses one, the route is our own."
+ ],
+ "checked": "2026-12-31"
+}

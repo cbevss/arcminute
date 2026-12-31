@@ -1,0 +1,92 @@
+{
+ "env": "scrapyard",
+ "game": "cod",
+ "aim": [
+  {
+   "id": "close",
+   "name": "Crane Yard Close Up",
+   "kind": "close",
+   "at": [
+    5.9,
+    0,
+    13.2,
+    135
+   ],
+   "why": "",
+   "seed": 1,
+   "game": ""
+  },
+  {
+   "id": "hipads",
+   "name": "North Yard Near and Far",
+   "kind": "hipads",
+   "at": [
+    -1.2,
+    0,
+    29,
+    180
+   ],
+   "why": "",
+   "seed": 1,
+   "game": ""
+  },
+  {
+   "id": "strafe",
+   "name": "Car Lane Strafes",
+   "kind": "strafe",
+   "at": [
+    -15,
+    0,
+    -10.2,
+    135
+   ],
+   "why": "",
+   "seed": 1,
+   "game": ""
+  },
+  {
+   "id": "track",
+   "name": "Crane Yard Runner",
+   "kind": "track",
+   "at": [
+    -0.4,
+    0,
+    16.8,
+    135
+   ],
+   "why": "",
+   "seed": 1,
+   "game": ""
+  },
+  {
+   "id": "swing",
+   "name": "Scrap Pile Swings",
+   "kind": "swing",
+   "at": [
+    -0.4,
+    0,
+    -17.2,
+    0
+   ],
+   "why": "",
+   "seed": 1,
+   "game": ""
+  },
+  {
+   "id": "spray",
+   "name": "Crane Yard Spray",
+   "kind": "spray",
+   "at": [
+    -1.6,
+    0,
+    -3.7,
+    0
+   ],
+   "why": "",
+   "seed": 1,
+   "game": ""
+  }
+ ],
+ "audio": [],
+ "both": []
+}

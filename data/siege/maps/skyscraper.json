@@ -1,0 +1,4399 @@
+{
+ "schema": "arcminute.siege-map/1",
+ "id": "skyscraper",
+ "name": "Skyscraper",
+ "about": "Skyscraper is a two-floor mansion split into a restaurant half and a house half. Upstairs only Dragon and Terrace join the two, so a late rotation is long and easy to watch. Every site touches an outside wall, and since the 2020 rework attackers can also rappel from the roof.",
+ "version": "December 2025 modernization. Ubisoft lists visual changes and destructible ingredients, not layout changes. The layout is the one from the December 2020 rework.",
+ "floors": [
+  {
+   "id": "1F",
+   "name": "First floor",
+   "rooms": [
+    {
+     "name": "Kitchen",
+     "alt": []
+    },
+    {
+     "name": "BBQ",
+     "alt": [
+      "Barbecue"
+     ]
+    },
+    {
+     "name": "Restaurant",
+     "alt": [
+      "Sushi Bar"
+     ]
+    },
+    {
+     "name": "Pantry",
+     "alt": []
+    },
+    {
+     "name": "Delivery",
+     "alt": [
+      "Delivery Room"
+     ]
+    },
+    {
+     "name": "Reception",
+     "alt": []
+    },
+    {
+     "name": "Main Entrance",
+     "alt": []
+    },
+    {
+     "name": "Back Hallway",
+     "alt": []
+    },
+    {
+     "name": "Toilet",
+     "alt": [],
+     "note": "Near the Black Stairs, not the bomb site bathroom."
+    },
+    {
+     "name": "Bedroom",
+     "alt": []
+    },
+    {
+     "name": "Bathroom",
+     "alt": []
+    },
+    {
+     "name": "Closet",
+     "alt": []
+    },
+    {
+     "name": "House Lobby",
+     "alt": [
+      "Lobby"
+     ]
+    },
+    {
+     "name": "House Entrance",
+     "alt": []
+    }
+   ]
+  },
+  {
+   "id": "2F",
+   "name": "Second floor",
+   "rooms": [
+    {
+     "name": "Tea Room",
+     "alt": [
+      "Tea"
+     ]
+    },
+    {
+     "name": "Karaoke",
+     "alt": []
+    },
+    {
+     "name": "Geisha Room",
+     "alt": [
+      "Geisha"
+     ]
+    },
+    {
+     "name": "Upper Hallway",
+     "alt": [
+      "Hallway"
+     ]
+    },
+    {
+     "name": "Drum",
+     "alt": [
+      "Taiko"
+     ]
+    },
+    {
+     "name": "Shrine",
+     "alt": [],
+     "note": "Added in the 2020 rework."
+    },
+    {
+     "name": "Dragon",
+     "alt": [
+      "Bridge"
+     ],
+     "note": "An inside room since the 2020 rework. Joins the restaurant and the house."
+    },
+    {
+     "name": "Terrace",
+     "alt": []
+    },
+    {
+     "name": "VIP",
+     "alt": [
+      "Clearance",
+      "VIP Clearance"
+     ]
+    },
+    {
+     "name": "Lounge",
+     "alt": []
+    },
+    {
+     "name": "Exhibition",
+     "alt": [
+      "Exhibition Room",
+      "Samurai"
+     ]
+    },
+    {
+     "name": "Work Office",
+     "alt": [
+      "Office"
+     ]
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": "Kitchen",
+   "to": "Geisha Room",
+   "kind": "hatch",
+   "note": "The hatch opens into the Kitchen side of the site."
+  },
+  {
+   "from": "Kitchen",
+   "to": "Geisha Room",
+   "kind": "above",
+   "note": "Defenders can open the Geisha floor to watch the Kitchen."
+  },
+  {
+   "from": "Bedroom",
+   "to": "Work Office",
+   "kind": "hatch",
+   "note": "The hatch opens into the Bedroom side of the site."
+  },
+  {
+   "from": "Back Hallway",
+   "to": "Karaoke",
+   "kind": "stairs",
+   "note": "Black Stairs"
+  },
+  {
+   "from": "House Lobby",
+   "to": "VIP",
+   "kind": "stairs",
+   "note": "House Stairs"
+  },
+  {
+   "from": "Reception",
+   "to": "Drum",
+   "kind": "stairs",
+   "note": "Main Stairs"
+  }
+ ],
+ "spawns": [
+  "Helipad",
+  "Tower",
+  "Ventilation Units"
+ ],
+ "sites": [
+  {
+   "id": "skyscraper-tea-karaoke",
+   "name": "Tea Room and Karaoke",
+   "floor": "2F",
+   "rooms": [
+    "Tea Room",
+    "Karaoke"
+   ],
+   "overview": "Both bombs stand upstairs in the restaurant half, close to the Black Stairs and the Helipad side. The defenders can use Geisha Room, Shrine and the upper hallway as outer rooms. Help for either team from the house half has to pass Dragon or Terrace, so this site is often decided by the players who are already on the restaurant side.",
+   "key": [
+    "The Black Stairs. They bring attackers from Back Hallway straight up beside Karaoke.",
+    "Geisha Room. Its outside walls and window lead to Upper Hallway, which touches Tea Room.",
+    "Shrine. It has a long view toward Karaoke and defenders use it to hit the plant from far away.",
+    "Dragon. It is the inside bridge between the two halves, so it shows every late rotation.",
+    "The rotation between Tea Room and Karaoke. If it is closed, each bomb has to be held alone."
+   ],
+   "attack": {
+    "mistakes": [
+     "Going up the Black Stairs while Upper Hallway is still full of defenders.",
+     "Planting without a plan for the long view from Shrine.",
+     "Splitting two players off to the house side with no goal there."
+    ],
+    "counter": [
+     {
+      "if": "Shrine is held through the whole round",
+      "do": "Make smoke between Shrine and the bomb, or send one player to attack Shrine at the plant."
+     },
+     {
+      "if": "Traps fill the top of the Black Stairs",
+      "do": "Use a shock drone or an EMP and enter through Geisha Room in the meantime."
+     },
+     {
+      "if": "They close the rotation between the bombs",
+      "do": "Take Tea Room first, because Karaoke then loses its help."
+     }
+    ],
+    "plan": "Choose the restaurant side and commit to it. Hold the Black Stairs and one of Geisha Room or Upper Hallway, then enter Karaoke with two angles.",
+    "intel": "Your first drone goes to Shrine and the second to Upper Hallway. Those are the places from which the plant is stopped.",
+    "entry": "Come up the Black Stairs as a pair and clear the top before anyone touches Karaoke. A single player on the stairs is easy to hold.",
+    "utility": "Destroy shields and traps at the top of the stairs with grenades. Keep smoke for the line from Shrine.",
+    "breach": "The outside walls of Geisha Room are the useful breach here. They open a second way to Tea Room, away from the stairs.",
+    "vertical": "Do not plan on shooting from the ground floor. We could not confirm which parts of these floors are soft, so test one spot first.",
+    "flank": "Main Stairs and Dragon are the two ways behind you. One trap on each keeps the house half out of the round.",
+    "time": "Be at the top of the Black Stairs with 1:45 left. The walk through the restaurant is short, so spend the time on drones.",
+    "plant": "Plant in Karaoke behind the wall next to the rotation to Tea Room. It hides you from most of Upper Hallway.",
+    "post": "Leave one player on the Black Stairs and one in Upper Hallway. Smoke or close the view from Shrine before you hide.",
+    "switch": "If the top of the stairs is locked, leave one player there and take Geisha Room with the rest from outside.",
+    "solo": "Watch Dragon from Terrace. You will stop the roamers who try to come home, and your team can ignore its back."
+   },
+   "defend": {
+    "walls": [
+     {
+      "what": "The outside walls of Geisha Room",
+      "why": "They keep the second entry closed",
+      "who": "Kaid or Mute with one helper"
+     },
+     {
+      "what": "The wall of Karaoke that faces the stairs side",
+      "why": "It stops attackers from shooting into the bomb before they arrive",
+      "who": "The Karaoke anchor"
+     },
+     {
+      "what": "One wall of Tea Room toward the hallway",
+      "why": "It lets the Tea Room player survive when Geisha Room is lost",
+      "who": "The Tea Room player"
+     }
+    ],
+    "mistakes": [
+     "Roaming in the house half and coming home through Dragon while it is watched.",
+     "Putting everybody in Karaoke, where grenades from the stairs hit them all.",
+     "Using the Shrine angle early and losing it before the plant."
+    ],
+    "adapt": [
+     {
+      "if": "They gather at Helipad",
+      "do": "Move the roamer to Upper Hallway and prepare the stairs."
+     },
+     {
+      "if": "They rappel to the Geisha Room window",
+      "do": "Hold the door of the room, not the window line."
+     },
+     {
+      "if": "The Black Stairs are smoked",
+      "do": "Fall back through the rotation and shoot into the smoke from Tea Room."
+     },
+     {
+      "if": "They come through Dragon",
+      "do": "Leave Shrine if you can be cut off, and hold Tea Room together."
+     }
+    ],
+    "plan": "Hold the top of the Black Stairs and Geisha Room, and keep one gun in Shrine for the plant. Nobody needs to be in the house half after the first minute.",
+    "openings": "Open a rotation between Tea Room and Karaoke. Make it wide enough to walk through quickly.",
+    "hatches": "The Geisha Room hatch drops into Kitchen. It is an escape for you and an entry for attackers, so give it an owner.",
+    "vertical": "Watch the hatch and the stairs more than the floor. Attackers below cannot be sure where the floor opens either.",
+    "intel": "One camera on the Helipad side and one at Reception show which half of the building they chose.",
+    "deny": "Protect the outside walls of Geisha Room first. A hole there gives attackers the whole hallway.",
+    "area": "Slow the last steps of the Black Stairs. Attackers have to come up in a line and cannot walk around the trap.",
+    "roam": "The roamer may stand in Drum or on Terrace. He must be back across the hallway before Geisha Room falls.",
+    "anchor": "Anchor in Karaoke with a view of the stairs door, and step through the rotation when flashes come in.",
+    "late": "The player in Shrine should stay silent until the defuser starts. One clear shot is worth more than an early fight.",
+    "retake": "Push from Tea Room and Shrine together. The Black Stairs are the wrong way in, because attackers watch them.",
+    "solo": "Play Upper Hallway near Tea Room. You see people from Geisha Room, Main Stairs and Dragon and can warn everyone."
+   },
+   "ops": {
+    "attack": [
+     {
+      "op": "jackal",
+      "why": "The roamers have only Dragon and Terrace to cross, so tracks there tell you a lot."
+     },
+     {
+      "op": "twitch",
+      "why": "A shock drone clears the traps at the top of the Black Stairs before you climb."
+     },
+     {
+      "op": "capitao",
+      "why": "A smoke bolt covers the long line from Shrine during the plant."
+     },
+     {
+      "op": "ying",
+      "why": "Candelas over the last stairs help the first pair into Karaoke."
+     },
+     {
+      "op": "nomad",
+      "why": "Airjabs on Main Stairs and Dragon keep the house half away."
+     }
+    ],
+    "defend": [
+     {
+      "op": "maestro",
+      "why": "An Evil Eye sees through smoke on the Karaoke plant while he stands in Tea Room."
+     },
+     {
+      "op": "ela",
+      "why": "Grzmot mines at the top of the Black Stairs stop the first pair."
+     },
+     {
+      "op": "azami",
+      "why": "Her barriers can narrow the hallway outside Tea Room."
+     },
+     {
+      "op": "frost",
+      "why": "A mat under the Geisha Room window catches the player who enters alone."
+     },
+     {
+      "op": "valkyrie",
+      "why": "Cameras at Helipad and Main Stairs tell you which side they take."
+     }
+    ]
+   },
+   "audio": [
+    {
+     "hear": "Many steps in Back Hallway",
+     "means": "The Black Stairs push is about to start",
+     "do": "Get off the first line of sight and ready your trap or grenade."
+    },
+    {
+     "hear": "A rope or glass on the outside of Geisha Room",
+     "means": "The second entry is being used",
+     "do": "Tell Upper Hallway and close the Geisha Room door."
+    },
+    {
+     "hear": "Steps on the Dragon bridge",
+     "means": "Someone crosses between the halves",
+     "do": "Check if your roamer is moving before you shoot."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Which stairs lead from the ground floor up beside Karaoke?",
+     "options": [
+      "House Stairs",
+      "Black Stairs",
+      "Main Stairs",
+      "There are no stairs near Karaoke"
+     ],
+     "right": 1,
+     "why": "The Black Stairs start in Back Hallway on the restaurant side and end beside Karaoke."
+    },
+    {
+     "q": "Why do attackers worry about Shrine when they plant in Karaoke?",
+     "options": [
+      "It has a hatch above the bomb",
+      "It is the only way to the roof",
+      "It gives defenders a long view toward the plant",
+      "It joins the Black Stairs to Geisha Room"
+     ],
+     "right": 2,
+     "why": "A defender in Shrine can shoot at the Karaoke plant from far away."
+    },
+    {
+     "q": "What does Dragon do on the current map?",
+     "options": [
+      "It joins the house half and the restaurant half indoors",
+      "It leads from Kitchen to the roof",
+      "It is a balcony outside Tea Room",
+      "It holds one of the bombs"
+     ],
+     "right": 0,
+     "why": "Since the 2020 rework Dragon is an inside bridge between the two halves."
+    },
+    {
+     "q": "The top of the Black Stairs is locked by gadgets. Which second entry stays on the restaurant side?",
+     "options": [
+      "The Bedroom window",
+      "The outside wall of Work Office",
+      "The door of House Entrance",
+      "The outside wall or window of Geisha Room"
+     ],
+     "right": 3,
+     "why": "Geisha Room leads into Upper Hallway and reaches Tea Room without the stairs."
+    }
+   ],
+   "sense": [
+    {
+     "side": "attack",
+     "state": "Two of you stand at the top of the Black Stairs. Karaoke looks empty on the drone. Shrine has not been checked. 4 against 4, 40 seconds left.",
+     "ask": "How do you start the plant?",
+     "options": [
+      {
+       "do": "Smoke the Shrine line and plant behind the rotation wall",
+       "good": "It removes the one angle you know is dangerous",
+       "bad": "A defender may still come through Tea Room",
+       "mark": 3
+      },
+      {
+       "do": "Drone Shrine first, then plant",
+       "good": "You learn if the angle is real",
+       "bad": "It costs up to ten seconds you may need later",
+       "mark": 2
+      },
+      {
+       "do": "Clear Tea Room before planting",
+       "good": "It makes the area safer",
+       "bad": "It moves both of you away from the stairs and uses up the clock",
+       "mark": 1
+      }
+     ],
+     "more": "The smoke works whether Shrine is held or not. That makes it better than spending time to find out.",
+     "flip": "If you have no smoke left, the drone is the right choice."
+    },
+    {
+     "side": "defend",
+     "state": "You are alone in Shrine. Your team lost the top of the Black Stairs. Two teammates are in Tea Room. 50 seconds left, 3 against 4.",
+     "ask": "What do you do with your position?",
+     "options": [
+      {
+       "do": "Stay hidden and wait for the defuser sound",
+       "good": "The planter is easy to hit and does not expect you",
+       "bad": "Your two teammates must survive without you",
+       "mark": 3
+      },
+      {
+       "do": "Shoot at the first attacker who enters Karaoke",
+       "good": "You even the numbers early",
+       "bad": "They will smoke your angle afterwards",
+       "mark": 2
+      },
+      {
+       "do": "Walk back to Tea Room",
+       "good": "You make three guns together",
+       "bad": "You leave the angle that stops the plant",
+       "mark": 1
+      }
+     ],
+     "more": "A shot during the plant stops the attackers when they have the least time to react.",
+     "flip": "If your team has gas or a turret for the plant, take the early shot instead."
+    }
+   ],
+   "strategies": [
+    {
+     "id": "skyscraper-tea-karaoke-a-stairs-behind-the-sushi",
+     "name": "Stairs Behind the Sushi",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "ranked",
+     "level": 2,
+     "evidence": "ranked",
+     "refs": [
+      "ss-karaoke"
+     ],
+     "turns": [
+      {
+       "if": "Somebody fights you in Restaurant",
+       "do": "Take the time to win it. A roamer behind the stairs ruins the climb."
+      },
+      {
+       "if": "Karaoke is empty when you arrive",
+       "do": "Expect Shrine and Tea Room, and use the smoke at once."
+      }
+     ],
+     "say": [
+      "Back Hallway is clear, stairs next.",
+      "Smoke on Shrine, planting."
+     ],
+     "mistakes": [
+      "Leaving Main Stairs unwatched on the way.",
+      "Four players on the stairs at the same time."
+     ],
+     "bans": [
+      {
+       "op": "twitch",
+       "swap": "thatcher",
+       "change": "Thatcher finds the devices through the floor and switches them off, but does not destroy the plain traps."
+      },
+      {
+       "op": "ying",
+       "swap": "ash",
+       "change": "Ash clears the first corner with speed and a breaching round instead of light."
+      }
+     ],
+     "team": [
+      {
+       "op": "twitch",
+       "role": "support",
+       "gear": "Smoke Grenade",
+       "also": "Look for cameras in Restaurant while the team walks.",
+       "job": "Remove traps and turrets at the top of the Black Stairs.",
+       "prep": "Send a shock drone up the Black Stairs.",
+       "early": "Follow the group through BBQ with your drone.",
+       "mid": "Clear the top step and the Karaoke door.",
+       "late": "Smoke the long line from Shrine.",
+       "say": "Top step is clean.",
+       "alt": "thatcher",
+       "swap": "Scan from Back Hallway and use the EMP before the climb."
+      },
+      {
+       "op": "ying",
+       "role": "entry",
+       "gear": "Smoke Grenade",
+       "also": "Save one Candela for a retake from Tea Room.",
+       "job": "Take the top of the stairs with light.",
+       "prep": "Drone the first corner beyond the stairs.",
+       "early": "Clear Restaurant and BBQ first in line.",
+       "mid": "Throw a Candela up the stairs and climb behind it.",
+       "late": "Hold the rotation to Tea Room.",
+       "say": "Candela on the stairs.",
+       "alt": "ash",
+       "swap": "Climb right after a teammate's grenade."
+      },
+      {
+       "op": "blackbeard",
+       "role": "second",
+       "gear": "Claymore",
+       "also": "Leave the claymore at the bottom of the Black Stairs.",
+       "job": "Trade Ying and hold the hallway door.",
+       "prep": "Drone Upper Hallway from the stairs side.",
+       "early": "Clear Back Hallway side by side with Ying.",
+       "mid": "Hold the hallway line with the shield up.",
+       "late": "Cover the planter from Upper Hallway.",
+       "say": "Hallway is held.",
+       "alt": "osa",
+       "swap": "Place a clear shield at the hallway door."
+      },
+      {
+       "op": "nomad",
+       "role": "flank",
+       "gear": "Breach Charge",
+       "also": "Call out each Airjab that fires.",
+       "job": "Keep Main Stairs and Reception closed.",
+       "prep": "Drone Reception and Drum for roamers.",
+       "early": "Shoot an Airjab at the foot of Main Stairs.",
+       "mid": "Stay in Restaurant until the climb is done.",
+       "late": "Move to the Black Stairs and look down.",
+       "say": "Main Stairs are blocked.",
+       "alt": "gridlock",
+       "swap": "Throw Trax on the lower steps."
+      },
+      {
+       "op": "maverick",
+       "role": "flex",
+       "gear": "Frag Grenade",
+       "also": "Throw the frag into the Karaoke corner before the climb.",
+       "job": "Carry the defuser and open a small line into Karaoke.",
+       "prep": "Drone the Karaoke wall by the stairs.",
+       "early": "Walk last through BBQ with the defuser.",
+       "mid": "Burn a line in the wall to look at the anchor.",
+       "late": "Plant behind the wall next to the rotation.",
+       "say": "I see the anchor through the wall.",
+       "alt": "striker",
+       "swap": "Bring smoke and a breach charge for the same wall."
+      }
+     ],
+     "basis": "The Siege Strats plan starts at Helipad, crosses Restaurant and BBQ, climbs the Black Stairs and plants in Karaoke. We keep the route and use our own five.",
+     "summary": "Take the ground floor of the restaurant half, climb the Black Stairs as four, and plant in Karaoke behind the rotation wall.",
+     "needs": "One player who clears traps from the stairs and one who watches Main Stairs.",
+     "prep": "Start at Helipad. Drones go to Back Hallway, the top of the Black Stairs and Shrine.",
+     "early": "Clear Restaurant, BBQ and Back Hallway. Leave a trap at Main Stairs.",
+     "mid": "Clear the stairs with gadgets, then two climb and two cover from below.",
+     "late": "Smoke the Shrine line, plant, and hold from the stairs and Upper Hallway.",
+     "beat": "Defenders who stand deep in Karaoke and Tea Room.",
+     "planb": "If the stairs cost the first player, two go outside to the Geisha Room window.",
+     "why": "The route is short and leaves only a few places behind you to watch.",
+     "weak": "The stairs are narrow. Gas or a shield at the top stops everybody.",
+     "good": "A strong default from Helipad when nobody defends the ground floor."
+    },
+    {
+     "id": "skyscraper-tea-karaoke-a-both-ends-of-dragon",
+     "name": "Both Ends of Dragon",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "coordinated",
+     "level": 3,
+     "evidence": "original",
+     "refs": [
+      "ubi-y5s4",
+      "gamerant"
+     ],
+     "turns": [
+      {
+       "if": "The house half is empty",
+       "do": "Do not search. Go to Dragon at once and save the time."
+      },
+      {
+       "if": "The pair on the stairs is attacked",
+       "do": "Dragon pushes immediately to relieve them."
+      }
+     ],
+     "say": [
+      "We stand at Dragon, waiting.",
+      "Hallway in three, two, one."
+     ],
+     "mistakes": [
+      "The pair climbing before the hallway fight starts.",
+      "Leaving the defuser with the pair without telling anyone."
+     ],
+     "bans": [
+      {
+       "op": "grim",
+       "swap": "lion",
+       "change": "A scan shows movement in the whole hallway but only for a moment."
+      },
+      {
+       "op": "iana",
+       "swap": "nokk",
+       "change": "Nokk crosses the bridge silently but has to risk her own body."
+      }
+     ],
+     "team": [
+      {
+       "op": "iana",
+       "role": "intel",
+       "gear": "Smoke Grenade",
+       "also": "Use the hologram to draw fire on the bridge.",
+       "job": "Look across Dragon before anyone crosses.",
+       "prep": "Drone Dragon and the door behind it.",
+       "early": "Enter the house half and clear Lounge.",
+       "mid": "Send the hologram over the bridge.",
+       "late": "Smoke the hallway side of Tea Room.",
+       "say": "Hologram died at the far door.",
+       "alt": "nokk",
+       "swap": "Cross alone and quietly while others make noise."
+      },
+      {
+       "op": "grim",
+       "role": "flex",
+       "gear": "Claymore",
+       "also": "Leave the claymore at the Terrace door.",
+       "job": "Mark defenders in Upper Hallway and Drum.",
+       "prep": "Drone Drum and the top of Main Stairs.",
+       "early": "Follow Iana through the house half.",
+       "mid": "Fire a hive past Dragon into the hallway.",
+       "late": "Mark anyone who uses the Tea Room rotation.",
+       "say": "One marked in Drum.",
+       "alt": "lion",
+       "swap": "Scan at the moment Iana's hologram crosses."
+      },
+      {
+       "op": "sledge",
+       "role": "entry",
+       "gear": "Stun Grenade",
+       "also": "Open soft walls in the hallway for a second angle.",
+       "job": "Lead the push from Dragon to Upper Hallway.",
+       "prep": "Drone the hallway outside Tea Room.",
+       "early": "Clear VIP and Lounge with Grim.",
+       "mid": "Cross after the hive and break into the hallway.",
+       "late": "Enter Tea Room when Karaoke is attacked.",
+       "say": "Hammer on the Tea Room wall.",
+       "alt": "buck",
+       "swap": "Open the walls from further back."
+      },
+      {
+       "op": "kali",
+       "role": "flank",
+       "gear": "Breach Charge",
+       "also": "Shoot devices at the stair top with the lance.",
+       "job": "Hold Back Hallway and the bottom of the Black Stairs.",
+       "prep": "Drone Back Hallway and the Toilet corner.",
+       "early": "Walk to the stairs with Osa and stay quiet.",
+       "mid": "Hold the long line in Back Hallway.",
+       "late": "Climb last and cover the stairs behind the planter.",
+       "say": "Nobody behind us.",
+       "alt": "glaz",
+       "swap": "Hold the same line with a faster rifle."
+      },
+      {
+       "op": "osa",
+       "role": "second",
+       "gear": "Impact EMP Grenade",
+       "also": "Throw the EMP at the top step before you climb.",
+       "job": "Take the stair top behind a clear shield.",
+       "prep": "Drone the last corner of the stairs.",
+       "early": "Wait halfway up without making noise.",
+       "mid": "Place the shield at the top when the hallway fight starts.",
+       "late": "Plant in Karaoke behind the shield.",
+       "say": "Shield is at the top.",
+       "alt": "montagne",
+       "swap": "Climb with the full shield and stop there."
+      }
+     ],
+     "basis": "Our own plan. Ubisoft describes Dragon as the inside bridge between house and restaurant, which makes a push from both halves possible.",
+     "summary": "Three players cross from the house through Dragon and Terrace while two hold the Black Stairs. The site is attacked from east and west at once.",
+     "needs": "Two groups that can talk about timing.",
+     "prep": "Drones go to Dragon, Drum and Shrine. One stays at the Black Stairs.",
+     "early": "Three enter the house half upstairs and clear toward Dragon. Two walk quietly to Back Hallway.",
+     "mid": "Stop at both ends until the roamers are gone, then take Upper Hallway.",
+     "late": "The stairs pair enters Karaoke when the hallway group shoots.",
+     "beat": "Teams that look only at the Black Stairs and Geisha Room.",
+     "planb": "If Dragon is held too long, the three go down Main Stairs and join the pair.",
+     "why": "The hallway defenders have enemies on two sides and only Tea Room to run to.",
+     "weak": "The groups cannot help each other during the first 90 seconds.",
+     "good": "Good when the enemy sends roamers to the house half."
+    },
+    {
+     "id": "skyscraper-tea-karaoke-a-geisha-window-club",
+     "name": "Geisha Window Club",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "beginner",
+     "level": 1,
+     "evidence": "original",
+     "refs": [
+      "gamerant"
+     ],
+     "turns": [
+      {
+       "if": "The window has a mat",
+       "do": "Enter through a breached wall or have someone shoot the mat first."
+      },
+      {
+       "if": "The hallway is full",
+       "do": "Hold Geisha Room and let them come to you."
+      }
+     ],
+     "say": [
+      "Mat under the window.",
+      "Hallway next, behind the shield."
+     ],
+     "mistakes": [
+      "Jumping in before a drone has seen the floor below the window.",
+      "Leaving the Kitchen hatch in the room unwatched."
+     ],
+     "bans": [
+      {
+       "op": "blitz",
+       "swap": "montagne",
+       "change": "Montagne holds the hallway longer but does not help the first entry."
+      },
+      {
+       "op": "thatcher",
+       "swap": "iq",
+       "change": "IQ shows where the devices are and shoots them instead."
+      }
+     ],
+     "team": [
+      {
+       "op": "thatcher",
+       "role": "support",
+       "gear": "Breach Charge",
+       "also": "Keep a breach charge for the Tea Room wall.",
+       "job": "Switch off cameras and traps with electronics in Geisha Room.",
+       "prep": "Drone the window and the walls beside it.",
+       "early": "Scan the room from the rope.",
+       "mid": "Fire the EMP, then follow Blitz inside.",
+       "late": "Watch the hatch that leads to Kitchen.",
+       "say": "Electronics are off.",
+       "alt": "iq",
+       "swap": "Point at each device and shoot it from the window."
+      },
+      {
+       "op": "blitz",
+       "role": "entry",
+       "gear": "Smoke Grenade",
+       "also": "Block the hallway door while others climb in.",
+       "job": "Enter first and take the hallway door.",
+       "prep": "Drone the corner next to the Geisha Room door.",
+       "early": "Wait beside the window until it is clear.",
+       "mid": "Climb in, raise the shield and flash the door.",
+       "late": "Walk into Tea Room and flash the bomb corner.",
+       "say": "Flash, walk now.",
+       "alt": "montagne",
+       "swap": "Extend the shield in the doorway and stay."
+      },
+      {
+       "op": "hibana",
+       "role": "breach",
+       "gear": "Claymore",
+       "also": "Watch the outside for runouts with the claymore.",
+       "job": "Open an outside wall of Geisha Room as a second entry.",
+       "prep": "Drone the wall from the inside.",
+       "early": "Stand on the ground and look at the reinforced panel.",
+       "mid": "Shoot the pellets when Thatcher has finished.",
+       "late": "Hold Upper Hallway toward Main Stairs.",
+       "say": "Second hole is open.",
+       "alt": "ace",
+       "swap": "Throw a S.E.L.M.A. on the same wall."
+      },
+      {
+       "op": "lion",
+       "role": "intel",
+       "gear": "Stun Grenade",
+       "also": "Use the stun on the hallway corner.",
+       "job": "Scan when the group moves into the hallway.",
+       "prep": "Drone Upper Hallway and leave the drone alive.",
+       "early": "Climb in third and listen at the door.",
+       "mid": "Scan and call how many people move.",
+       "late": "Scan again when the plant starts.",
+       "say": "Scan, two in Tea Room.",
+       "alt": "dokkaebi",
+       "swap": "Call the phones and listen through the wall."
+      },
+      {
+       "op": "gridlock",
+       "role": "flank",
+       "gear": "Smoke Grenade",
+       "also": "Carry the defuser and stay behind the group.",
+       "job": "Close the hallway toward Dragon and Main Stairs.",
+       "prep": "Drone the way from Main Stairs.",
+       "early": "Enter last and look back outside.",
+       "mid": "Throw Trax across the whole hallway.",
+       "late": "Plant in Tea Room and stay low.",
+       "say": "Hallway is closed behind us.",
+       "alt": "nomad",
+       "swap": "Use two Airjabs and plant the same way."
+      }
+     ],
+     "basis": "GameRant tells defenders to reinforce and trap Geisha Room because attackers want it. We turn that into a simple group entry.",
+     "summary": "Enter Geisha Room together from outside, hold Upper Hallway, and walk into Tea Room behind a shield.",
+     "needs": "A shield and someone who checks the window for traps.",
+     "prep": "Two drones in Geisha Room, one in Upper Hallway, one in Tea Room.",
+     "early": "Rappel or climb to the Geisha side and clear the window with drones.",
+     "mid": "Enter one after the other and close the door side of the hallway.",
+     "late": "Smoke the hallway and plant in Tea Room.",
+     "beat": "Defenders who watch only the Black Stairs.",
+     "planb": "If the room is trapped too well, walk to the Black Stairs together.",
+     "why": "You stay in one group, and the first room is small enough to clear.",
+     "weak": "A defender at the Geisha Room door can hold the group for a long time.",
+     "good": "Use it with friends who do not know the inside of the map yet."
+    },
+    {
+     "id": "skyscraper-tea-karaoke-d-quiet-shrine",
+     "name": "Quiet Shrine",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "ranked",
+     "level": 2,
+     "evidence": "ranked",
+     "refs": [
+      "ss-karaoke"
+     ],
+     "turns": [
+      {
+       "if": "They take Geisha Room first",
+       "do": "The Tea Room player holds the hallway door and Shrine watches Dragon."
+      },
+      {
+       "if": "They smoke Shrine early",
+       "do": "Move up while the smoke stands and wait at its edge."
+      }
+     ],
+     "say": [
+      "Shrine says nothing until the plant.",
+      "Defuser is down in Karaoke."
+     ],
+     "mistakes": [
+      "Shooting from Shrine at someone on the stairs.",
+      "All three others dying at the stairs."
+     ],
+     "bans": [
+      {
+       "op": "maestro",
+       "swap": "echo",
+       "change": "Yokai stops the planter by sound and needs someone who looks at the camera."
+      },
+      {
+       "op": "vigil",
+       "swap": "caveira",
+       "change": "Caveira hides well in Shrine too, but her pistol is weaker at that distance."
+      }
+     ],
+     "team": [
+      {
+       "op": "vigil",
+       "role": "flex",
+       "gear": "Impact Grenade",
+       "also": "Use an impact to open a small line if you need one.",
+       "job": "Hold the long angle from Shrine and stay hidden.",
+       "prep": "Check from Shrine what you see of Karaoke.",
+       "early": "Sit still and hide from drones.",
+       "mid": "Stay quiet when the stairs are lost.",
+       "late": "Shoot the planter and step back.",
+       "say": "I have the planter.",
+       "alt": "caveira",
+       "swap": "Keep the same silence, but move closer for the shot."
+      },
+      {
+       "op": "ela",
+       "role": "area",
+       "gear": "Impact Grenade",
+       "also": "Make the rotation between the bombs with an impact.",
+       "job": "Stop the first climb of the Black Stairs.",
+       "prep": "Stick mines around the top of the stairs.",
+       "early": "Stand in Karaoke near the rotation.",
+       "mid": "Swing right after a mine explodes.",
+       "late": "Fall back to Tea Room and hold the rotation.",
+       "say": "Mine at the top went off.",
+       "alt": "lesion",
+       "swap": "Throw mines on the upper steps."
+      },
+      {
+       "op": "maestro",
+       "role": "anchor",
+       "gear": "Barbed Wire",
+       "also": "Wire the upper steps of the Black Stairs.",
+       "job": "Hold Karaoke with a turret and go to Tea Room when needed.",
+       "prep": "Put Evil Eyes in Karaoke and Upper Hallway.",
+       "early": "Watch the stairs door from the Karaoke corner.",
+       "mid": "Shoot drones and gadgets with the laser.",
+       "late": "Stop the plant until Shrine can shoot.",
+       "say": "Turret has the planter.",
+       "alt": "echo",
+       "swap": "Use a Yokai above the bomb instead."
+      },
+      {
+       "op": "frost",
+       "role": "shallow",
+       "gear": "Bulletproof Camera",
+       "also": "Place the camera so it sees Helipad.",
+       "job": "Slow the entry through Geisha Room.",
+       "prep": "Put mats under the window and by the hatch.",
+       "early": "Hold the Geisha Room door from the hallway.",
+       "mid": "Leave when the outside wall opens.",
+       "late": "Cover Tea Room from its hallway door.",
+       "say": "Mat in Geisha Room.",
+       "alt": "kapkan",
+       "swap": "Trap the window frame and the door."
+      },
+      {
+       "op": "mute",
+       "role": "deny",
+       "gear": "Nitro Cell",
+       "also": "Throw the Nitro Cell on the stairs when they gather.",
+       "job": "Protect the outside walls of Geisha Room.",
+       "prep": "Reinforce both walls and set jammers there.",
+       "early": "Stay in Tea Room near the hallway.",
+       "mid": "Move a jammer to the Black Stairs.",
+       "late": "Push from Tea Room when Shrine shoots.",
+       "say": "Jammers in Geisha Room are gone.",
+       "alt": "kaid",
+       "swap": "Put a claw over the walls and keep one for the hatch."
+      }
+     ],
+     "basis": "Siege Strats describes a long defensive angle from Shrine into Karaoke. Our plan builds the round around keeping that player hidden.",
+     "summary": "Fight at the stairs and in Geisha Room for time, then let the hidden player in Shrine stop the plant.",
+     "needs": "One patient player with a good rifle and a team that does not call him out.",
+     "prep": "Reinforce Geisha Room's outside walls. Open the rotation between the bombs.",
+     "early": "Two play the stairs, one Geisha Room, one Tea Room. Shrine stays silent.",
+     "mid": "Give ground slowly toward Tea Room and use the traps.",
+     "late": "Shrine shoots at the planter and Tea Room pushes at the same time.",
+     "beat": "Attackers who climb the Black Stairs and plant quickly.",
+     "planb": "If Shrine is found, that player moves to Dragon and comes back through the hallway.",
+     "why": "Attackers rarely check a room they do not have to pass.",
+     "weak": "Good smoke on the line removes the angle.",
+     "good": "Play it when the attackers liked Karaoke in earlier rounds."
+    },
+    {
+     "id": "skyscraper-tea-karaoke-d-geisha-outpost",
+     "name": "Geisha Outpost",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "coordinated",
+     "level": 3,
+     "evidence": "original",
+     "refs": [
+      "gamerant"
+     ],
+     "turns": [
+      {
+       "if": "Nobody comes to the outside walls",
+       "do": "Send one player from the outpost to the stairs early."
+      },
+      {
+       "if": "Attackers hold Kitchen below",
+       "do": "Do not use the hatch. Walk back by the hallway."
+      }
+     ],
+     "say": [
+      "They are on the stairs, turn around.",
+      "Dropping to Kitchen now."
+     ],
+     "mistakes": [
+      "Staying in Geisha Room after the last teammate at the stairs has died.",
+      "Dropping without telling the others."
+     ],
+     "bans": [
+      {
+       "op": "oryx",
+       "swap": "solis",
+       "change": "Solis can drop but cannot climb back through the hatch."
+      },
+      {
+       "op": "azami",
+       "swap": "castle",
+       "change": "Castle closes the Tea Room door. Open one more rotation before that."
+      }
+     ],
+     "team": [
+      {
+       "op": "oryx",
+       "role": "roam",
+       "gear": "Proximity Alarm",
+       "also": "Leave the alarm at the bottom of the Black Stairs.",
+       "job": "Use the hatch to come behind the stairs group.",
+       "prep": "Open the hatch and look at Kitchen below.",
+       "early": "Stand in Geisha Room near the hatch.",
+       "mid": "Drop when most attackers have climbed.",
+       "late": "Attack the Black Stairs from Back Hallway.",
+       "say": "I am behind them.",
+       "alt": "solis",
+       "swap": "Drop once and take the stairs back."
+      },
+      {
+       "op": "azami",
+       "role": "flex",
+       "gear": "Barbed Wire",
+       "also": "Wire the doorway you do not close.",
+       "job": "Narrow Upper Hallway in front of Tea Room.",
+       "prep": "Place two barriers at the hallway corner.",
+       "early": "Hold the hallway toward Main Stairs.",
+       "mid": "Close the Geisha Room door when it falls.",
+       "late": "Seal the rotation behind you if needed.",
+       "say": "Barrier at the hallway door.",
+       "alt": "castle",
+       "swap": "Put panels at the Tea Room and Geisha Room doors."
+      },
+      {
+       "op": "aruni",
+       "role": "support",
+       "gear": "Bulletproof Camera",
+       "also": "Aim the camera at the outside of Geisha Room.",
+       "job": "Put gates on the entries to Geisha Room and the stairs.",
+       "prep": "Gates on the window, the outside wall and the stairs door.",
+       "early": "Hold Geisha Room together with Oryx.",
+       "mid": "Punch a new hole from Geisha Room to the hallway.",
+       "late": "Stay in Tea Room for the plant.",
+       "say": "Window gate went off.",
+       "alt": "melusi",
+       "swap": "Place Banshees near the same entries."
+      },
+      {
+       "op": "smoke",
+       "role": "area",
+       "gear": "Deployable Shield",
+       "also": "Block the top of the stairs with the shield.",
+       "job": "Keep the Black Stairs closed until the outpost turns.",
+       "prep": "Set the shield where it covers the last step.",
+       "early": "Hold Karaoke with a view of the shield.",
+       "mid": "Throw gas behind the shield when they climb.",
+       "late": "Gas the bomb corner in Karaoke.",
+       "say": "Gas on the stairs.",
+       "alt": "tachanka",
+       "swap": "Bounce fire down the same steps."
+      },
+      {
+       "op": "doc",
+       "role": "anchor",
+       "gear": "Barbed Wire",
+       "also": "Wire the entrance to Karaoke from the stairs.",
+       "job": "Stay beside Smoke and keep both alive.",
+       "prep": "Open the rotation toward Tea Room.",
+       "early": "Watch the hallway side of Karaoke.",
+       "mid": "Heal Smoke from the bomb corner.",
+       "late": "Hold Tea Room when Karaoke falls.",
+       "say": "Healing you, stay down.",
+       "alt": "thunderbird",
+       "swap": "Set a healing station by the rotation."
+      }
+     ],
+     "basis": "Our own plan. GameRant explains how to make Geisha Room hard to enter and that its hatch leads to Kitchen.",
+     "summary": "Hold Geisha Room and Upper Hallway with three players so attackers have only the Black Stairs.",
+     "needs": "Players who trade in the hallway and one who guards the hatch.",
+     "prep": "Close the outside walls and window of Geisha Room. Leave the hatch soft if your player is good at dropping.",
+     "early": "Three in the outpost, two near the stairs. Look outside only through cameras.",
+     "mid": "When they commit to the stairs, the outpost turns and hits Karaoke from the hallway.",
+     "late": "One player drops through the hatch and comes up the Black Stairs behind them.",
+     "beat": "Teams that attack Geisha Room and the stairs with separate groups.",
+     "planb": "If Geisha Room is breached, all fall back to Tea Room and use Azami's barriers.",
+     "why": "The outpost guards both the second entry and the main rotation.",
+     "weak": "If the stairs fall quickly, only two players stand near the bombs.",
+     "good": "Good on a team where everyone keeps talking."
+    },
+    {
+     "id": "skyscraper-tea-karaoke-d-closed-karaoke-bar",
+     "name": "Closed Karaoke Bar",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "beginner",
+     "level": 1,
+     "evidence": "original",
+     "refs": [
+      "wiki"
+     ],
+     "turns": [
+      {
+       "if": "They come only by the stairs",
+       "do": "The hallway player goes to Karaoke's other door."
+      },
+      {
+       "if": "They come only by Geisha Room",
+       "do": "One Karaoke player moves to Tea Room."
+      }
+     ],
+     "say": [
+      "Two on the stairs.",
+      "Karaoke is lost, stay in Tea Room."
+     ],
+     "mistakes": [
+      "Running to Shrine or Dragon to look for a fight.",
+      "Standing in the open rotation."
+     ],
+     "bans": [
+      {
+       "op": "clash",
+       "swap": "goyo",
+       "change": "Goyo's shield closes the same place without a player behind it."
+      },
+      {
+       "op": "wamai",
+       "swap": "jager",
+       "change": "Jager's ADS come back after a while, so place them near both doors."
+      }
+     ],
+     "team": [
+      {
+       "op": "clash",
+       "role": "shallow",
+       "gear": "Impact Grenade",
+       "also": "Make the rotation with your impact grenade.",
+       "job": "Stand at the top of the Black Stairs and slow the climb.",
+       "prep": "Look for a spot where the shield covers the last steps.",
+       "early": "Hold the stair top and call what you see.",
+       "mid": "Shock people on the stairs and walk back slowly.",
+       "late": "Anchor the shield at the Karaoke door.",
+       "say": "Three on the stairs.",
+       "alt": "goyo",
+       "swap": "Set a Volcán at the stair top and shoot it later."
+      },
+      {
+       "op": "wamai",
+       "role": "support",
+       "gear": "Proximity Alarm",
+       "also": "Put the alarm at the hallway corner.",
+       "job": "Catch grenades thrown from the stairs.",
+       "prep": "Set a Mag-NET over each bomb.",
+       "early": "Stand behind Clash on the Karaoke side.",
+       "mid": "Replace nets after the first throws.",
+       "late": "Keep one net for the smoke.",
+       "say": "Net caught a grenade.",
+       "alt": "jager",
+       "swap": "Place ADS near the stairs door and the hallway door."
+      },
+      {
+       "op": "rook",
+       "role": "anchor",
+       "gear": "Nitro Cell",
+       "also": "Throw the Nitro Cell down the stairs if Clash steps back.",
+       "job": "Hold Tea Room and hand out armor.",
+       "prep": "Drop the armor between the bombs.",
+       "early": "Watch the hallway door of Tea Room.",
+       "mid": "Cover the hallway player when he returns.",
+       "late": "Shoot through the rotation into Karaoke.",
+       "say": "Armor by the rotation.",
+       "alt": "doc",
+       "swap": "Heal the others through the rotation instead."
+      },
+      {
+       "op": "thorn",
+       "role": "area",
+       "gear": "Observation Blocker",
+       "also": "Hide the rotation from drones with a blocker.",
+       "job": "Protect the doors of Tea Room.",
+       "prep": "Put shells above the hallway door and beside the rotation.",
+       "early": "Hold Tea Room on Rook's other side.",
+       "mid": "Peek when a shell spins up.",
+       "late": "Put the last shell near the bomb.",
+       "say": "Shell is spinning.",
+       "alt": "kapkan",
+       "swap": "Trap the doors and listen for the blast."
+      },
+      {
+       "op": "sentry",
+       "role": "intel",
+       "gear": "Proximity Alarm",
+       "also": "Put a second gadget at the Geisha Room door.",
+       "job": "Listen in Upper Hallway and come back in time.",
+       "prep": "Set the alarm at Main Stairs.",
+       "early": "Stand near the Tea Room door in the hallway.",
+       "mid": "Return when the first alarm sounds.",
+       "late": "Help the room with fewer players.",
+       "say": "Steps on Main Stairs, coming back.",
+       "alt": "pulse",
+       "swap": "Use the scanner on Geisha Room and the stairs."
+      }
+     ],
+     "basis": "Our own simple setup from the room list and the way up from the ground floor.",
+     "summary": "Stay in the two bomb rooms, block the stairs side and fight every entry with two guns.",
+     "needs": "Five players who keep together.",
+     "prep": "Reinforce the Geisha Room outside walls if there is time, then the walls near the bombs. Open the rotation.",
+     "early": "Two in Karaoke, two in Tea Room, one in Upper Hallway.",
+     "mid": "The hallway player steps back into Tea Room when he hears two or more enemies.",
+     "late": "One room gets smoked. The other room shoots into it.",
+     "beat": "Attackers who enter alone or in pairs.",
+     "planb": "If Karaoke falls, all play Tea Room and the hallway door.",
+     "why": "Everyone can reach each other in seconds and there is no long way home.",
+     "weak": "Attackers get Geisha Room, Shrine and the stairs for free.",
+     "good": "Good for learning where the attackers come from."
+    }
+   ]
+  },
+  {
+   "id": "skyscraper-exhibition-office",
+   "name": "Exhibition and Work Office",
+   "floor": "2F",
+   "rooms": [
+    "Exhibition",
+    "Work Office"
+   ],
+   "overview": "The site lies upstairs in the house half. Work Office has an outside wall that attackers can open from outside the building, and the inside routes come through Lounge, VIP and Terrace. Defenders like to spread toward the restaurant half, but every step in that direction makes the way home longer.",
+   "key": [
+    "The outside wall of Work Office. It is the most common hard breach on this site and leads straight to a bomb.",
+    "VIP. One of its walls can be opened toward the site and gives attackers a second line after the outside breach.",
+    "The Lounge doorway. When the other walls are closed, attackers have to pass here.",
+    "Terrace and Dragon. These are the only upstairs ways between this site and the restaurant half.",
+    "The hatch in Work Office. It drops into the Bedroom side below and works for both teams."
+   ],
+   "attack": {
+    "mistakes": [
+     "All five on the outside wall with nobody in the house.",
+     "Pushing through Lounge while Terrace is still open.",
+     "Planting in Exhibition first because it looks empty."
+    ],
+    "counter": [
+     {
+      "if": "The defenders hold Geisha Room and Terrace",
+      "do": "Ignore them and plant fast. Their way home through Dragon is long."
+     },
+     {
+      "if": "A mirror faces the Terrace side",
+      "do": "Attack from VIP, where the mirror does not help them."
+     },
+     {
+      "if": "The outside wall is tricked again and again",
+      "do": "Fake one charge, wait for the trick, and place the second."
+     }
+    ],
+    "plan": "Open the outside wall of Work Office and VIP's soft wall, so the defenders in the office have to watch two sides. Keep one player at Terrace to stop help from the restaurant half.",
+    "intel": "Put a drone in Exhibition and one at Dragon. The second one tells you if the defenders have spread out or stay home.",
+    "entry": "House Stairs are the quickest way inside. Clear House Lobby first, then VIP, and only then look at Lounge.",
+    "utility": "Remove the device behind the office wall and the mirror beside it. Keep flashes for the desk cover in Work Office.",
+    "breach": "The south wall of Work Office can be opened from outside. VIP's wall needs no hard breach unless they reinforced it.",
+    "vertical": "Use the hatch from below only as a threat. A loud shot at it from Bedroom makes the office player move.",
+    "flank": "Dragon and Terrace are the ways home for the restaurant roamers. Place one trap there and one at House Stairs.",
+    "time": "Have the outside wall ready by the halfway point. If it is denied, you still need a full minute for the inside route.",
+    "plant": "Plant in Work Office behind the desk cover near the breach, so the player outside can shoot at anyone who touches the defuser.",
+    "post": "Hold from the outside wall and from VIP. Do not stay in Exhibition, where Lounge and Terrace both see you.",
+    "switch": "Go inside through House Stairs if two charges fail. Leave the breacher outside to keep a defender on the wall.",
+    "solo": "Take VIP and open the soft wall yourself. It works with any team that is already shooting at the outside wall."
+   },
+   "defend": {
+    "walls": [
+     {
+      "what": "The outside wall of Work Office",
+      "why": "It is the most direct entry to a bomb",
+      "who": "Bandit, Kaid or Mute, first of all"
+     },
+     {
+      "what": "The wall toward Terrace",
+      "why": "It covers the back of players in Exhibition",
+      "who": "The two players who start there"
+     },
+     {
+      "what": "The wall between VIP and the site",
+      "why": "It removes the second line that attackers want after the breach",
+      "who": "One player from Exhibition"
+     }
+    ],
+    "mistakes": [
+     "Four defenders in the restaurant half when the office wall opens.",
+     "Looking out of the breach to find the attacker on the ground.",
+     "Forgetting VIP because the outside wall is loud."
+    ],
+    "adapt": [
+     {
+      "if": "They work on the outside wall",
+      "do": "Bring the Terrace player back through Exhibition at once."
+     },
+     {
+      "if": "They come up House Stairs with three",
+      "do": "Give up VIP and hold the Lounge doorway from two sides."
+     },
+     {
+      "if": "They spread to Drum and Terrace",
+      "do": "Close the doors and fight them from Exhibition, one door at a time."
+     },
+     {
+      "if": "They shoot at the hatch from below",
+      "do": "Step off the hatch and send the house roamer down."
+     }
+    ],
+    "plan": "Keep the outside wall closed and make Lounge the only door. Then place your guns so that nobody in the office has to look at two entries.",
+    "openings": "Open a wide path between Exhibition and Work Office. A mirror in that wall lets each room watch the other.",
+    "hatches": "Reinforce the hatch in Work Office unless your plan uses Bedroom below. Someone in the house must be able to hear it.",
+    "vertical": "From Bedroom you can shoot at the hatch when attackers plant close to it. Do not rely on any other spot in the floor.",
+    "intel": "Put cameras at House Lobby and at the balcony outside the office. They show if the push is inside or outside.",
+    "deny": "Use the wall denial on the south wall of Work Office. It gives you more time than any other gadget on this site.",
+    "area": "Slow the House Stairs or the VIP side. Attackers there are close together and have little room.",
+    "roam": "Use Terrace and Dragon, but keep the doors shut on the far side. A broken door then tells you that someone crosses.",
+    "anchor": "Anchor in Exhibition near the rotation. You watch Lounge and can still turn to the office breach.",
+    "late": "The planter will be near the outside hole. Throw explosives and fire there and do not look out of the hole.",
+    "retake": "Enter through Exhibition and Lounge together. The hatch from below is only good if attackers forgot it.",
+    "solo": "Hold VIP or House Stairs. Most attackers of the inside route pass you, and you have a way back through Lounge."
+   },
+   "ops": {
+    "attack": [
+     {
+      "op": "thermite",
+      "why": "The office wall is wide enough that one charge opens a real entry."
+     },
+     {
+      "op": "buck",
+      "why": "He opens VIP's soft wall and can threaten the hatch from below."
+     },
+     {
+      "op": "zero",
+      "why": "His cameras go through the office wall and show who plays behind the desk."
+     },
+     {
+      "op": "osa",
+      "why": "A clear shield in VIP lets her hold the opened wall for a long time."
+     },
+     {
+      "op": "gridlock",
+      "why": "Trax at Terrace keep the restaurant roamers from coming home."
+     }
+    ],
+    "defend": [
+     {
+      "op": "mira",
+      "why": "A mirror between Exhibition and Work Office covers both bombs from one player."
+     },
+     {
+      "op": "bandit",
+      "why": "He can stand close to the south wall and answer every charge by hand."
+     },
+     {
+      "op": "alibi",
+      "why": "Holograms in Lounge draw fire from people who come through the only open door."
+     },
+     {
+      "op": "kapkan",
+      "why": "Traps at VIP and the House Stairs door hurt the inside group early."
+     },
+     {
+      "op": "thunderbird",
+      "why": "A healing station in Exhibition helps the long fights at Lounge."
+     }
+    ]
+   },
+   "audio": [
+    {
+     "hear": "A heavy device on the south side of the office",
+     "means": "The outside breach is coming",
+     "do": "Call it and get your denial ready."
+    },
+    {
+     "hear": "Steps on House Stairs",
+     "means": "Attackers come to VIP",
+     "do": "Turn one gun to Lounge and close the office path a little."
+    },
+    {
+     "hear": "A door breaking near Dragon",
+     "means": "Someone crosses between the halves",
+     "do": "Check your teammates' places before you fire."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Where is the outside wall that attackers most often open at this site?",
+     "options": [
+      "On the Terrace side of Exhibition",
+      "In Lounge",
+      "On the south side of Work Office",
+      "At House Entrance"
+     ],
+     "right": 2,
+     "why": "The south wall of Work Office leads from outside straight to a bomb."
+    },
+    {
+     "q": "What does the hatch in Work Office connect to?",
+     "options": [
+      "The Bedroom side on the ground floor",
+      "The Kitchen side on the ground floor",
+      "Reception",
+      "The roof"
+     ],
+     "right": 0,
+     "why": "The Work Office hatch opens into the Bedroom side. The Kitchen hatch is in Geisha Room."
+    },
+    {
+     "q": "Why should an attacker hold Terrace during the plant?",
+     "options": [
+      "It has a view of House Entrance",
+      "The defuser can be thrown from there",
+      "It is the only way to the roof",
+      "Defenders from the restaurant half come home through it"
+     ],
+     "right": 3,
+     "why": "Terrace and Dragon are the upstairs links between the two halves."
+    },
+    {
+     "q": "Which room gives attackers a second line into the site after the office breach?",
+     "options": [
+      "Drum",
+      "VIP",
+      "Shrine",
+      "Karaoke"
+     ],
+     "right": 1,
+     "why": "VIP has a wall that can be opened toward the site from the house side."
+    }
+   ],
+   "sense": [
+    {
+     "side": "attack",
+     "state": "The office wall is open. A defender in Exhibition has shot your first entry. You have two players outside and two in VIP. 4 against 4, 55 seconds.",
+     "ask": "Who moves first?",
+     "options": [
+      {
+       "do": "VIP opens its wall and shoots, then the outside pair enters",
+       "good": "The Exhibition player must turn away from the breach",
+       "bad": "Both groups need to be ready",
+       "mark": 3
+      },
+      {
+       "do": "The outside pair throws all grenades and enters",
+       "good": "It keeps the pressure on one spot",
+       "bad": "VIP cannot trade if the entry fails",
+       "mark": 2
+      },
+      {
+       "do": "VIP goes through Lounge",
+       "good": "It reaches Exhibition directly",
+       "bad": "Lounge is the door that defenders expect",
+       "mark": 1
+      }
+     ],
+     "more": "You already own two lines. Use the one that defenders have not seen yet to open the other.",
+     "flip": "If VIP's wall is reinforced, use the grenades first."
+    },
+    {
+     "side": "defend",
+     "state": "You hold Terrace. The office wall was just opened. Two teammates are at the site, one is downstairs. You do not know where the fifth attacker is. 1:10 left.",
+     "ask": "Where do you go?",
+     "options": [
+      {
+       "do": "Back to Exhibition through the near door now",
+       "good": "You are the third gun before the plant starts",
+       "bad": "Terrace is open behind you",
+       "mark": 3
+      },
+      {
+       "do": "Stay for ten seconds and listen for the fifth attacker",
+       "good": "You may stop a flank",
+       "bad": "The site stays short during the first push",
+       "mark": 2
+      },
+      {
+       "do": "Go to the roof side and look for the breacher",
+       "good": "You could take out the planter's cover",
+       "bad": "You leave the building alone",
+       "mark": 1
+      }
+     ],
+     "more": "The breach is real and known. The fifth attacker is only a guess.",
+     "flip": "If your camera shows only two players at the breach, stay and listen."
+    }
+   ],
+   "strategies": [
+    {
+     "id": "skyscraper-exhibition-office-a-south-wall-press",
+     "name": "South Wall Press",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "ranked",
+     "level": 2,
+     "evidence": "ranked",
+     "refs": [
+      "recon6",
+      "gamerant",
+      "ss-office"
+     ],
+     "turns": [
+      {
+       "if": "VIP's wall is reinforced",
+       "do": "Use the breach charge on the Lounge side and hold the doorway."
+      },
+      {
+       "if": "Exhibition is empty",
+       "do": "The house pair takes it at once and closes Terrace."
+      }
+     ],
+     "say": [
+      "Wall opens in five, VIP get ready.",
+      "Planter is behind the desk."
+     ],
+     "mistakes": [
+      "Blowing the wall while the house pair is still on the stairs.",
+      "Planting without anyone looking at Terrace."
+     ],
+     "bans": [
+      {
+       "op": "thermite",
+       "swap": "maverick",
+       "change": "Maverick burns a gap close to the floor, so the first player has to crouch in."
+      },
+      {
+       "op": "iq",
+       "swap": "thatcher",
+       "change": "Thatcher has to stand near the wall and gives up the view on the balcony."
+      }
+     ],
+     "team": [
+      {
+       "op": "thermite",
+       "role": "second",
+       "gear": "Smoke Grenade",
+       "also": "Smoke the Exhibition side when the plant starts.",
+       "job": "Open the south wall of Work Office.",
+       "prep": "Drone the desk and the wall from inside.",
+       "early": "Climb to the outside of the office and stay at the edge.",
+       "mid": "Place the charge when IQ calls it safe.",
+       "late": "Enter and plant behind the desk.",
+       "say": "South wall in five.",
+       "alt": "maverick",
+       "swap": "Burn a low gap and widen it after the first shot."
+      },
+      {
+       "op": "iq",
+       "role": "support",
+       "gear": "Frag Grenade",
+       "also": "Throw frags at the player behind the desk.",
+       "job": "Find the denial and shoot it.",
+       "prep": "Look for the wall device with a drone.",
+       "early": "Scan the wall from outside and call the side.",
+       "mid": "Destroy the device through a hole or by asking Zero.",
+       "late": "Look for cameras and turrets that see the desk.",
+       "say": "Battery on the right half.",
+       "alt": "thatcher",
+       "swap": "Switch it off with the EMP and call the time."
+      },
+      {
+       "op": "zero",
+       "role": "intel",
+       "gear": "Claymore",
+       "also": "Leave the claymore under the balcony.",
+       "job": "Watch the office through the wall.",
+       "prep": "Drone Exhibition and the rotation beside it.",
+       "early": "Fire a camera into the south wall.",
+       "mid": "Call who stands behind the desk and use the laser.",
+       "late": "Keep a camera on the defuser.",
+       "say": "Two in the office, one left.",
+       "alt": "flores",
+       "swap": "Drive a Ratero to the desk through VIP and blow it there."
+      },
+      {
+       "op": "buck",
+       "role": "flex",
+       "gear": "Stun Grenade",
+       "also": "Trade Osa if she falls on House Stairs.",
+       "job": "Open VIP's wall toward the site.",
+       "prep": "Drone VIP and the top of House Stairs.",
+       "early": "Clear House Lobby together with Osa.",
+       "mid": "Shoot a long gap in the VIP wall at the breach call.",
+       "late": "Hold the rotation between the bombs through the gap.",
+       "say": "VIP wall is open.",
+       "alt": "sledge",
+       "swap": "Break the wall by hammer and stand to the side."
+      },
+      {
+       "op": "osa",
+       "role": "flank",
+       "gear": "Impact EMP Grenade",
+       "also": "Use the EMP on a jammer or turret in VIP.",
+       "job": "Lead into VIP and hold it against Terrace.",
+       "prep": "Drone House Lobby and the stairs.",
+       "early": "Climb House Stairs with the shield raised.",
+       "mid": "Place a clear shield toward Lounge.",
+       "late": "Watch Lounge and Terrace during the plant.",
+       "say": "Lounge is quiet.",
+       "alt": "blackbeard",
+       "swap": "Hold the same door with your own shield."
+      }
+     ],
+     "basis": "Three guides name the outside wall of Work Office as the main breach, and Siege Strats adds the soft VIP wall as the second line. The five and the timing are ours.",
+     "summary": "Open the south wall from outside, open VIP's wall from the house, and plant behind the office desk.",
+     "needs": "A hard breacher, a way to remove the denial, and one confident player inside the house.",
+     "prep": "Drones look at the wall inside the office, at VIP and at Terrace.",
+     "early": "Two players clear House Lobby and House Stairs. Three stay outside below the office.",
+     "mid": "Clear the device, blow the wall, and open VIP within the same ten seconds.",
+     "late": "Plant next to the hole and cover it from outside and from VIP.",
+     "beat": "A defender who tricks the wall and a mirror in the rotation.",
+     "planb": "If the wall is still closed with a minute left, all go to VIP and enter through the soft wall.",
+     "why": "Two lines from different sides leave the desk as the only cover, and the plant is there.",
+     "weak": "Roamers on Terrace can hit VIP from behind.",
+     "good": "Your first choice if you spawn on the south side and see no roamers outside."
+    },
+    {
+     "id": "skyscraper-exhibition-office-a-terrace-cutoff",
+     "name": "Terrace Cutoff",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "coordinated",
+     "level": 3,
+     "evidence": "original",
+     "refs": [
+      "ss-office",
+      "gamerant"
+     ],
+     "turns": [
+      {
+       "if": "Nobody roams",
+       "do": "Skip Dragon and go into Exhibition with all three."
+      },
+      {
+       "if": "A defender hides behind you in Drum",
+       "do": "One player stays with him, the others go on."
+      }
+     ],
+     "say": [
+      "Terrace is closed, two locked out.",
+      "Shooting into Exhibition now."
+     ],
+     "mistakes": [
+      "Chasing the locked out players into Geisha Room.",
+      "Opening the office wall before Terrace is safe."
+     ],
+     "bans": [
+      {
+       "op": "amaru",
+       "swap": "ash",
+       "change": "Ash climbs slower, so the noise at the office must start earlier."
+      },
+      {
+       "op": "hibana",
+       "swap": "ace",
+       "change": "Ace needs a line to throw at the wall and works well from the same distance."
+      }
+     ],
+     "team": [
+      {
+       "op": "amaru",
+       "role": "entry",
+       "gear": "Stun Grenade",
+       "also": "Hook back to the roof if Terrace is too hot.",
+       "job": "Reach Terrace before the roamers settle.",
+       "prep": "Drone the Terrace door and the corners.",
+       "early": "Hook up to the Terrace side after a stun.",
+       "mid": "Hold the door that leads to Exhibition.",
+       "late": "Enter Exhibition low behind Sens' screen.",
+       "say": "On Terrace, door is mine.",
+       "alt": "ash",
+       "swap": "Climb by rope and shoot the door open."
+      },
+      {
+       "op": "sens",
+       "role": "clear",
+       "gear": "Claymore",
+       "also": "Leave the claymore at the Drum door.",
+       "job": "Hide the group from Lounge and Exhibition.",
+       "prep": "Drone Exhibition from the Terrace door.",
+       "early": "Follow Amaru and look at Dragon.",
+       "mid": "Roll a screen across the Exhibition door.",
+       "late": "Screen the rotation so the office cannot see the entry.",
+       "say": "Screen across Exhibition.",
+       "alt": "capitao",
+       "swap": "Use a smoke bolt on the same line."
+      },
+      {
+       "op": "nomad",
+       "role": "flank",
+       "gear": "Stun Grenade",
+       "also": "Tell the team when a roamer is pushed back.",
+       "job": "Lock Dragon and Drum behind the group.",
+       "prep": "Drone Dragon from the Terrace side.",
+       "early": "Climb last and look back at Drum.",
+       "mid": "Put Airjabs on the Dragon door and the Drum door.",
+       "late": "Stay on Terrace until the plant is finished.",
+       "say": "Dragon is locked.",
+       "alt": "gridlock",
+       "swap": "Throw Trax into both of those doors."
+      },
+      {
+       "op": "hibana",
+       "role": "second",
+       "gear": "Stun Grenade",
+       "also": "Watch the ground below for runouts.",
+       "job": "Open the office wall from a safe distance.",
+       "prep": "Drone the office wall for denial.",
+       "early": "Stand outside with Kali and shoot at the balcony.",
+       "mid": "Fire at the wall when the Terrace group is ready.",
+       "late": "Hold the hole and shoot at the desk.",
+       "say": "Office wall is open.",
+       "alt": "ace",
+       "swap": "Throw the devices when Kali has cleared the wall."
+      },
+      {
+       "op": "kali",
+       "role": "support",
+       "gear": "Claymore",
+       "also": "Cover Hibana with the long scope.",
+       "job": "Break the wall device and watch the hole.",
+       "prep": "Drone the desk and the space behind it.",
+       "early": "Aim at the windows beside the office.",
+       "mid": "Lance the denial through the wall.",
+       "late": "Shoot anyone who runs from Exhibition to the office.",
+       "say": "Device is gone, shoot.",
+       "alt": "thatcher",
+       "swap": "Walk to the wall and use the EMP."
+      }
+     ],
+     "basis": "Siege Strats uses a late entry from the far side while others attack the office wall. We changed it into a full split that takes Terrace first.",
+     "summary": "Three players take the restaurant side of Terrace and lock the roamers out, then all enter Exhibition while two open the office.",
+     "needs": "A fast group for Terrace and a pair that can wait outside.",
+     "prep": "Drones go to Terrace, Dragon and Drum. One stays under the office wall.",
+     "early": "Climb on the Terrace side and clear it. The pair outside only makes noise.",
+     "mid": "Block Dragon with traps and take the door to Exhibition.",
+     "late": "The outside pair opens the wall when the Terrace group shoots into Exhibition.",
+     "beat": "Teams that spread to Geisha Room, Drum and Terrace.",
+     "planb": "If Terrace costs two players, the rest join the outside pair and play the wall only.",
+     "why": "Defenders in the restaurant half are out of the round without a fight.",
+     "weak": "The Terrace group stands between two enemy groups for a short time.",
+     "good": "Best when your drones see two or more defenders away from the bombs."
+    },
+    {
+     "id": "skyscraper-exhibition-office-a-up-the-house-stairs",
+     "name": "Up the House Stairs",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "beginner",
+     "level": 1,
+     "evidence": "original",
+     "refs": [
+      "gamerant"
+     ],
+     "turns": [
+      {
+       "if": "A trap goes off on the stairs",
+       "do": "Stop, heal, and let Finka boost before you go on."
+      },
+      {
+       "if": "Exhibition is empty",
+       "do": "Check the rotation to Work Office with a drone before you plant."
+      }
+     ],
+     "say": [
+      "Lobby clear, stairs now.",
+      "Lounge door, wait for the scan."
+     ],
+     "mistakes": [
+      "Stopping on the stairs in a line.",
+      "Forgetting Terrace when you enter Exhibition."
+     ],
+     "bans": [
+      {
+       "op": "lion",
+       "swap": "dokkaebi",
+       "change": "Phone calls show positions by sound, so be quiet when they ring."
+      },
+      {
+       "op": "montagne",
+       "swap": "blitz",
+       "change": "Blitz is faster on the stairs but opens more of his body."
+      }
+     ],
+     "team": [
+      {
+       "op": "montagne",
+       "role": "entry",
+       "gear": "Smoke Grenade",
+       "also": "Block Lounge when the plant begins.",
+       "job": "Lead up the stairs and into VIP.",
+       "prep": "Drone House Stairs and look for traps.",
+       "early": "Go up House Stairs with the shield extended.",
+       "mid": "Stand in the Lounge doorway and hold it.",
+       "late": "Block the line of sight from Terrace.",
+       "say": "Shield is in Lounge.",
+       "alt": "blitz",
+       "swap": "Run the last steps and flash VIP."
+      },
+      {
+       "op": "finka",
+       "role": "support",
+       "gear": "Stun Grenade",
+       "also": "Pick up someone who is down with the boost.",
+       "job": "Keep the group healthy after traps.",
+       "prep": "Drone House Lobby. Leave it at the stairs.",
+       "early": "Walk third and carry the defuser.",
+       "mid": "Boost everyone just before the Lounge fight.",
+       "late": "Plant behind the first cover in Exhibition.",
+       "say": "Boost now, then go.",
+       "alt": "thatcher",
+       "swap": "Clear electronics at the doors and carry the defuser."
+      },
+      {
+       "op": "lion",
+       "role": "intel",
+       "gear": "Claymore",
+       "also": "Leave the claymore at the bottom of the stairs.",
+       "job": "Stop defenders from moving when the group enters.",
+       "prep": "Drone Lounge and keep the drone safe.",
+       "early": "Watch the balcony side of House Lobby.",
+       "mid": "Scan before Lounge and call the count.",
+       "late": "Scan again when the plant starts.",
+       "say": "Scan before Lounge.",
+       "alt": "grim",
+       "swap": "Fire a hive into Lounge before the push."
+      },
+      {
+       "op": "striker",
+       "role": "breach",
+       "gear": "Breach Charge",
+       "also": "Be ready to trade Montagne at every door.",
+       "job": "Open VIP's wall if the door is blocked.",
+       "prep": "Drone VIP and look at its walls.",
+       "early": "Follow Montagne closely. Watch his side.",
+       "mid": "Place the charge on the VIP wall.",
+       "late": "Hold the rotation to Work Office.",
+       "say": "VIP wall is ready.",
+       "alt": "ram",
+       "swap": "Send a BU-GI through the same wall."
+      },
+      {
+       "op": "glaz",
+       "role": "flex",
+       "gear": "Smoke Grenade",
+       "also": "Keep the second smoke for the escape.",
+       "job": "Cover the plant by seeing through smoke.",
+       "prep": "Drone the long side of Exhibition.",
+       "early": "Hold House Entrance until the stairs are clear.",
+       "mid": "Aim past the shield into Exhibition.",
+       "late": "Smoke Lounge and Terrace and watch them.",
+       "say": "Nobody is in the smoke.",
+       "alt": "jackal",
+       "swap": "Look for tracks in VIP and cover Lounge."
+      }
+     ],
+     "basis": "Our own beginner plan. GameRant says that closed walls push attackers to the Lounge doorway, so we prepare for that door.",
+     "summary": "Stay together through House Lobby, climb House Stairs, take VIP and Lounge, then plant in Exhibition or Work Office.",
+     "needs": "Patience at each door and one player who looks back.",
+     "prep": "One drone per room: House Lobby, VIP, Lounge and Exhibition.",
+     "early": "Enter through House Entrance and clear House Lobby.",
+     "mid": "Climb, clear VIP, and use the scan before you touch Lounge.",
+     "late": "Enter Exhibition with smoke, plant, and hold Lounge.",
+     "beat": "Defenders who fight one by one on the stairs.",
+     "planb": "If Lounge is locked, open VIP's soft wall with a breach charge.",
+     "why": "All five use the same route, so every fight is a trade.",
+     "weak": "It is easy to hear and leaves the outside wall unused.",
+     "good": "Use it when nobody wants to rappel or carry a hard breacher."
+    },
+    {
+     "id": "skyscraper-exhibition-office-d-desk-mirror",
+     "name": "Desk Mirror",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "ranked",
+     "level": 2,
+     "evidence": "ranked",
+     "refs": [
+      "recon6",
+      "gamerant"
+     ],
+     "turns": [
+      {
+       "if": "They open VIP first",
+       "do": "Mira turns and Kapkan holds Lounge."
+      },
+      {
+       "if": "They bring a shield through the breach",
+       "do": "Do not shoot at it. Use the Nitro Cell and step back."
+      }
+     ],
+     "say": [
+      "Charge on the south wall.",
+      "Mirror sees the desk, he is planting."
+     ],
+     "mistakes": [
+      "Tricking the wall with your body in the VIP line.",
+      "Opening the mirror while two attackers are outside."
+     ],
+     "bans": [
+      {
+       "op": "bandit",
+       "swap": "kaid",
+       "change": "Kaid's claw can work from the next room, so he may stay in Exhibition."
+      },
+      {
+       "op": "mira",
+       "swap": "castle",
+       "change": "Castle closes the Lounge doorway instead, and you lose the view of the desk."
+      }
+     ],
+     "team": [
+      {
+       "op": "bandit",
+       "role": "deny",
+       "gear": "Nitro Cell",
+       "also": "Throw the Nitro Cell at the hole when it opens.",
+       "job": "Trick the south wall and win time.",
+       "prep": "Reinforce the wall and put a battery on each half.",
+       "early": "Stay beside the wall and listen.",
+       "mid": "Add the last battery when a charge beeps.",
+       "late": "Leave to Exhibition and watch the rotation.",
+       "say": "Left half is tricked.",
+       "alt": "kaid",
+       "swap": "Put a claw above the wall and listen from Exhibition."
+      },
+      {
+       "op": "mira",
+       "role": "anchor",
+       "gear": "Proximity Alarm",
+       "also": "Put the alarm at the Lounge doorway.",
+       "job": "Watch the desk and the breach from Exhibition.",
+       "prep": "Place the mirror in the wall between the bombs.",
+       "early": "Stay behind it and count attackers.",
+       "mid": "Call the first player who enters.",
+       "late": "Open the mirror only to stop the plant.",
+       "say": "One behind the desk.",
+       "alt": "maestro",
+       "swap": "Set an Evil Eye above the desk."
+      },
+      {
+       "op": "kapkan",
+       "role": "area",
+       "gear": "Barbed Wire",
+       "also": "Wire the top of House Stairs.",
+       "job": "Trap the ways through VIP and Lounge.",
+       "prep": "Put traps on the VIP door, the Lounge door and a window.",
+       "early": "Wait in VIP and listen to the stairs.",
+       "mid": "Fall back to Lounge after the first blast.",
+       "late": "Hold the Lounge doorway from Exhibition.",
+       "say": "Trap in VIP went off.",
+       "alt": "lesion",
+       "swap": "Throw mines in the same doors."
+      },
+      {
+       "op": "pulse",
+       "role": "intel",
+       "gear": "Deployable Shield",
+       "also": "Set the shield in Exhibition facing Lounge.",
+       "job": "Find attackers behind walls before they enter.",
+       "prep": "Reinforce the hatch in the office.",
+       "early": "Stand near VIP and scan the stairs.",
+       "mid": "Scan the outside wall and call how many wait.",
+       "late": "Look for the planter through the rotation wall.",
+       "say": "Three outside the wall.",
+       "alt": "solis",
+       "swap": "Look for their electronics at the same walls."
+      },
+      {
+       "op": "melusi",
+       "role": "flex",
+       "gear": "Impact Grenade",
+       "also": "Make a rotation between the bombs.",
+       "job": "Slow the way in through Terrace.",
+       "prep": "Put Banshees at Terrace and in Lounge.",
+       "early": "Hold the Terrace door from Exhibition.",
+       "mid": "Fight when you hear a Banshee.",
+       "late": "Join Mira on her side of the rotation.",
+       "say": "Banshee on Terrace.",
+       "alt": "ela",
+       "swap": "Stick Grzmot mines at the same doors."
+      }
+     ],
+     "basis": "Aaron Henry's guide suggests a mirror between Exhibition and Work Office. GameRant asks for covered windows and walls that leave only Lounge. The five is ours.",
+     "summary": "Deny the south wall, watch both bombs through a mirror, and punish everyone who enters by Lounge.",
+     "needs": "One wall player who stays, and a mirror that is placed before the round starts.",
+     "prep": "Reinforce the office wall and the hatch. Put the mirror next to the rotation.",
+     "early": "Two at the office, one in Exhibition, one in VIP and one at Terrace.",
+     "mid": "Pull VIP and Terrace back when the first charge is heard.",
+     "late": "Use explosives at the desk and peek from Exhibition.",
+     "beat": "Attackers who only bring one hard breacher.",
+     "planb": "If the wall opens early, leave the office empty and hold it from the rotation.",
+     "why": "The mirror covers the desk, where most teams want to plant.",
+     "weak": "VIP's wall gives attackers a line to the side of the mirror.",
+     "good": "Good for teams with a calm anchor."
+    },
+    {
+     "id": "skyscraper-exhibition-office-d-long-way-home",
+     "name": "Long Way Home",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "coordinated",
+     "level": 3,
+     "evidence": "ranked",
+     "refs": [
+      "ss-office"
+     ],
+     "turns": [
+      {
+       "if": "The wall is attacked in the first minute",
+       "do": "Both roamers come home at once."
+      },
+      {
+       "if": "They follow into Drum",
+       "do": "Let one roamer pull them there and send the other home."
+      }
+     ],
+     "say": [
+      "Dragon door just broke.",
+      "Coming home through Terrace."
+     ],
+     "mistakes": [
+      "Opening your own doors and losing the warning.",
+      "Two roamers returning by the same door at the same time."
+     ],
+     "bans": [
+      {
+       "op": "vigil",
+       "swap": "oryx",
+       "change": "Oryx crosses quickly, and he can also climb the office hatch from below."
+      },
+      {
+       "op": "mute",
+       "swap": "kaid",
+       "change": "Kaid needs only one claw for the wall and has another for the hatch."
+      }
+     ],
+     "team": [
+      {
+       "op": "vigil",
+       "role": "roam",
+       "gear": "Bulletproof Camera",
+       "also": "Put the camera at Main Stairs.",
+       "job": "Pull attackers into Drum and leave unseen.",
+       "prep": "Barricade the door between Drum and Dragon.",
+       "early": "Wait in Drum and stay off drones.",
+       "mid": "Go home through Dragon when they enter.",
+       "late": "Hold the Terrace door from inside Exhibition.",
+       "say": "They follow me in Drum.",
+       "alt": "oryx",
+       "swap": "Show yourself and dash away instead of hiding."
+      },
+      {
+       "op": "caveira",
+       "role": "flex",
+       "gear": "Impact Grenade",
+       "also": "Use an impact to open VIP for your return.",
+       "job": "Catch the last attacker on Terrace or House Stairs.",
+       "prep": "Barricade the Terrace door on the far side.",
+       "early": "Hide near Terrace while Vigil is seen.",
+       "mid": "Attack the player who guards the rest.",
+       "late": "Return to Exhibition through the Lounge doorway.",
+       "say": "One alone on Terrace.",
+       "alt": "lesion",
+       "swap": "Leave mines at Terrace and House Stairs and fight when one is triggered."
+      },
+      {
+       "op": "mute",
+       "role": "deny",
+       "gear": "Bulletproof Camera",
+       "also": "Watch the outside of the office by camera.",
+       "job": "Keep the south office wall closed.",
+       "prep": "Reinforce the wall and set two jammers.",
+       "early": "Hold the office from the far corner.",
+       "mid": "Put a jammer at VIP if it is attacked.",
+       "late": "Defend the desk from the Exhibition side.",
+       "say": "Jammer at the wall is out.",
+       "alt": "kaid",
+       "swap": "Place a claw on the wall and stay mobile."
+      },
+      {
+       "op": "skopos",
+       "role": "anchor",
+       "gear": "Proximity Alarm",
+       "also": "Put the alarm at the hatch below.",
+       "job": "Hold the office and the ground floor with two shells.",
+       "prep": "Park one shell in Bedroom and one in Exhibition.",
+       "early": "Start in Exhibition and watch Lounge.",
+       "mid": "Swap to Bedroom when they plant near the hatch.",
+       "late": "Shoot at the hatch or return upstairs.",
+       "say": "Swapping to Bedroom.",
+       "alt": "valkyrie",
+       "swap": "Leave a camera in Bedroom and hold Exhibition."
+      },
+      {
+       "op": "thunderbird",
+       "role": "anchor2",
+       "gear": "Barbed Wire",
+       "also": "Wire the floor in the Lounge doorway.",
+       "job": "Hold Lounge and heal the returning roamers.",
+       "prep": "Set a Kóna Station in Exhibition's safe corner.",
+       "early": "Stand close to the Lounge doorway.",
+       "mid": "Keep the way to Terrace open for friends.",
+       "late": "Trade the player in the office.",
+       "say": "Station is by the rotation.",
+       "alt": "doc",
+       "swap": "Heal the roamers by hand when they are back."
+      }
+     ],
+     "basis": "The Siege Strats notes describe a defence that reaches from the office to Geisha Room with closed doors on the far side. Our version uses fewer players far away.",
+     "summary": "Two players fight on Terrace and in Drum, and return through closed doors that warn them of anyone who follows.",
+     "needs": "Two roamers who know the way through Dragon.",
+     "prep": "Barricade the doors around Dragon. Reinforce the office wall and the Terrace wall.",
+     "early": "The roamers show themselves in Drum and leave again.",
+     "mid": "Return at 1:20 at the latest, or attack the climbers from behind.",
+     "late": "All meet in Exhibition. One stays below at the hatch.",
+     "beat": "Slow attackers who clear the whole upper floor.",
+     "planb": "If a roamer is cut off, he goes down Main Stairs and through House Lobby to the hatch side.",
+     "why": "Every closed door that breaks tells you where the attackers are.",
+     "weak": "A quick breach of the office wall finds only three defenders.",
+     "good": "Use it when they drone for a long time at the start."
+    },
+    {
+     "id": "skyscraper-exhibition-office-d-gallery-of-traps",
+     "name": "Gallery of Traps",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "beginner",
+     "level": 1,
+     "evidence": "original",
+     "refs": [
+      "gamerant"
+     ],
+     "turns": [
+      {
+       "if": "They open VIP's wall",
+       "do": "Move the shield and two players to face it."
+      },
+      {
+       "if": "They do nothing for a minute",
+       "do": "Check the hatch and the outside wall by sound."
+      }
+     ],
+     "say": [
+      "Lounge, two of them.",
+      "Office is open, all to Exhibition."
+     ],
+     "mistakes": [
+      "Standing in Lounge yourself.",
+      "Using the fire before anyone is there."
+     ],
+     "bans": [
+      {
+       "op": "alibi",
+       "swap": "denari",
+       "change": "Denari's beams block the way through Lounge but do not fool anyone."
+      },
+      {
+       "op": "goyo",
+       "swap": "tachanka",
+       "change": "Tachanka can burn the same places but must be there to shoot."
+      }
+     ],
+     "team": [
+      {
+       "op": "alibi",
+       "role": "shallow",
+       "gear": "Observation Blocker",
+       "also": "Hide your place from drones with a blocker.",
+       "job": "Make Lounge confusing for the first attacker.",
+       "prep": "Put holograms in Lounge and at the VIP door.",
+       "early": "Hold Lounge from the Exhibition corner.",
+       "mid": "Shoot at people who look at a hologram.",
+       "late": "Put a hologram beside the bomb.",
+       "say": "They shot my hologram.",
+       "alt": "denari",
+       "swap": "Stretch lasers across Lounge at knee height."
+      },
+      {
+       "op": "frost",
+       "role": "area",
+       "gear": "Deployable Shield",
+       "also": "Set the shield so they jump over it.",
+       "job": "Catch players in Lounge and at the windows.",
+       "prep": "Put mats behind the shield and under an Exhibition window.",
+       "early": "Watch the shield from inside Exhibition.",
+       "mid": "Finish the caught player when it is safe.",
+       "late": "Defend the rotation beside the bomb.",
+       "say": "Mat behind the shield.",
+       "alt": "ela",
+       "swap": "Put mines on the shield instead."
+      },
+      {
+       "op": "goyo",
+       "role": "projectile",
+       "gear": "Proximity Alarm",
+       "also": "Put the alarm at the Terrace door.",
+       "job": "Burn Lounge and later the desk.",
+       "prep": "Set one Volcán in Lounge and one by the desk.",
+       "early": "Hold the office beside the desk.",
+       "mid": "Shoot the Lounge shield when they gather.",
+       "late": "Burn the plant at the desk.",
+       "say": "Lounge burns now.",
+       "alt": "tachanka",
+       "swap": "Fire at the same two places."
+      },
+      {
+       "op": "rook",
+       "role": "anchor",
+       "gear": "Impact Grenade",
+       "also": "Open the rotation with your impact grenade.",
+       "job": "Hold the office and give armor.",
+       "prep": "Drop armor and reinforce the south wall.",
+       "early": "Watch the wall from the far corner.",
+       "mid": "Leave the office when the wall opens.",
+       "late": "Shoot through the rotation at the planter.",
+       "say": "Armor in Exhibition.",
+       "alt": "doc",
+       "swap": "Hold the same corner and heal instead."
+      },
+      {
+       "op": "warden",
+       "role": "support",
+       "gear": "Nitro Cell",
+       "also": "Throw the Nitro Cell at the office hole.",
+       "job": "Hold Exhibition when they use smoke and flashes.",
+       "prep": "Reinforce the wall that faces Terrace.",
+       "early": "Look at Terrace and Lounge in turn.",
+       "mid": "Turn on the glasses when a flash lands.",
+       "late": "Find the planter in smoke from Exhibition.",
+       "say": "I see him in the smoke.",
+       "alt": "wamai",
+       "swap": "Catch the smoke and flashes with nets."
+      }
+     ],
+     "basis": "Our own simple plan around the closed walls and the single Lounge door that GameRant recommends.",
+     "summary": "Close the office, leave Lounge as the only easy way, and fill it with holograms, mats and fire.",
+     "needs": "Everyone stays in the two bomb rooms.",
+     "prep": "Reinforce the south wall, the Terrace wall and the VIP side. Open the rotation.",
+     "early": "Nobody goes past Lounge. Listen for the first door.",
+     "mid": "Fight at Lounge with two guns and keep one at the office wall.",
+     "late": "Throw fire at the bomb that is planted and wait in the other room.",
+     "beat": "Teams that like doors more than walls.",
+     "planb": "If the office wall opens, all play Exhibition and shoot through the rotation.",
+     "why": "You choose where the fight happens, and the attackers walk into it.",
+     "weak": "Two hard breachers can open the office and VIP together.",
+     "good": "Good for new players and for short rounds."
+    }
+   ]
+  },
+  {
+   "id": "skyscraper-kitchen-bbq",
+   "name": "Kitchen and BBQ",
+   "floor": "1F",
+   "rooms": [
+    "Kitchen",
+    "BBQ"
+   ],
+   "overview": "Two connected rooms on the ground floor of the restaurant half, close to the Helipad side. Attackers can breach the outside Kitchen wall, walk in through Restaurant, or open the ceiling from Geisha Room. Kitchen is easy to hurt from above, while BBQ is easier to reach from the restaurant side.",
+   "key": [
+    "Geisha Room, one floor up. Its hatch and floor open into Kitchen, so it is almost part of the site.",
+    "The outside Kitchen wall. It is the hard breach that attackers want when they spawn at Helipad.",
+    "Restaurant. The way from Reception to BBQ goes through it, and Drum looks down on that area.",
+    "Back Hallway and the Black Stairs. They bring defenders down from Geisha Room and attackers up behind them.",
+    "The doorway between Kitchen and BBQ. It decides whether one player can help on both bombs."
+   ],
+   "attack": {
+    "mistakes": [
+     "Breaching the Kitchen wall while defenders stand above you in Geisha Room.",
+     "Crossing Restaurant without a look at Drum's balcony.",
+     "Dropping through the hatch as the first player."
+    ],
+    "counter": [
+     {
+      "if": "The Kitchen wall is tricked or clawed",
+      "do": "Drop an EMP or a grenade through the hatch beside the wall, then breach."
+     },
+     {
+      "if": "Geisha Room is full of wire and shields",
+      "do": "Go to Restaurant with four and leave one player to keep them upstairs."
+     },
+     {
+      "if": "Defenders stand in Drum and shoot into Restaurant",
+      "do": "Clear Main Stairs first, or smoke the balcony and cross."
+     }
+    ],
+    "plan": "Win Geisha Room, then choose. With the hatch open you can take Kitchen through its outside wall, or keep the defenders there while others walk into BBQ.",
+    "intel": "Put one drone in Geisha Room and one in Restaurant. If both are empty, all five defenders sit in the two bomb rooms.",
+    "entry": "Restaurant to BBQ is the way without breaching. Go through Reception and check Drum's balcony above you first.",
+    "utility": "Send explosives through the hatch before you spend them at the wall. Keep the smokes for the Restaurant side of BBQ.",
+    "breach": "The outside wall of Kitchen is the main breach. Open it only when somebody above already makes the defenders look up.",
+    "vertical": "From Geisha Room, open the hatch and the floor around it. That covers the Kitchen counters and the doorway to BBQ.",
+    "flank": "Main Stairs and the Black Stairs both end near your back. Block the one your team did not use.",
+    "time": "Give yourself until the halfway point for Geisha Room. After that, start on the Kitchen wall even if upstairs is not perfect.",
+    "plant": "Plant in Kitchen close to the outside breach. You can then leave the building and still see the bomb.",
+    "post": "One player looks down from Geisha Room and one looks in from outside. A defender in BBQ then has no safe way to the defuser.",
+    "switch": "If two defenders hold Geisha Room, move to Restaurant and attack BBQ. They need time to come down the Black Stairs.",
+    "solo": "Take Geisha Room and hold it. You remove the best defending position and your team gets information every few seconds."
+   },
+   "defend": {
+    "walls": [
+     {
+      "what": "The outside Kitchen wall",
+      "why": "It closes the shortest way to a bomb",
+      "who": "Kaid or Bandit with one helper"
+     },
+     {
+      "what": "The outside walls of Geisha Room",
+      "why": "They protect the two players above the site",
+      "who": "The upstairs pair"
+     },
+     {
+      "what": "The Geisha Room hatch, when nobody lives there",
+      "why": "It stops easy grenades into Kitchen",
+      "who": "The last player to leave the room"
+     }
+    ],
+    "mistakes": [
+     "Five players downstairs and nobody in Geisha Room.",
+     "Hiding behind the Kitchen counters under the hatch.",
+     "Roaming in the house half, from where both ways home are long."
+    ],
+    "adapt": [
+     {
+      "if": "They take Geisha Room",
+      "do": "Everyone leaves Kitchen and plays BBQ and Back Hallway."
+     },
+     {
+      "if": "They come through Restaurant",
+      "do": "Hold BBQ from two sides and call the upstairs pair down."
+     },
+     {
+      "if": "The outside wall opens",
+      "do": "Shoot from above and from BBQ. Do not stand in line with the hole."
+     },
+     {
+      "if": "Drum is lost",
+      "do": "Close the Restaurant doorway and bring the roamer to Geisha Room."
+     }
+    ],
+    "plan": "Defend Geisha Room as if it were a bomb room. Two players there protect Kitchen's ceiling and can fall back by the Black Stairs.",
+    "openings": "Open the way between Kitchen and BBQ wide enough for two. Keep one wall in BBQ closed so you have a corner to hold.",
+    "hatches": "Reinforce the Geisha Room hatch if nobody stays there. With a player upstairs it can stay soft and serve as a fast way down.",
+    "vertical": "Open the Geisha floor yourself to look down at the Kitchen breach. Attackers who enter from outside do not expect that angle.",
+    "intel": "The first camera belongs at Helipad, the second in Restaurant or Reception. You then know if the wall or the doors come first.",
+    "deny": "Protect the outside Kitchen wall. A denied wall here sends the attackers on a long walk around the building.",
+    "area": "Block the Restaurant doorway with fire, wire or a shield. Attackers cannot go around it quickly.",
+    "roam": "One roamer in Drum sees Reception and Restaurant below. He falls back across Upper Hallway into Geisha Room.",
+    "anchor": "Anchor in BBQ, not in Kitchen. BBQ is away from the hatch and still covers the doorway.",
+    "late": "If they plant at the wall, shoot from Geisha Room above or throw a Nitro Cell from BBQ.",
+    "retake": "Drop from Geisha Room and push from BBQ together. Back Hallway is the third way for a late player.",
+    "solo": "Play Geisha Room. Your team will thank you even if you only call what you hear and leave alive."
+   },
+   "ops": {
+    "attack": [
+     {
+      "op": "thermite",
+      "why": "The outside Kitchen wall is wide and he can open it in one go."
+     },
+     {
+      "op": "ash",
+      "why": "From Geisha Room her rounds open the floor above Kitchen in seconds."
+     },
+     {
+      "op": "fuze",
+      "why": "A cluster charge on the Geisha floor empties the Kitchen counters."
+     },
+     {
+      "op": "hibana",
+      "why": "She opens the hatch from the hallway door without stepping on it."
+     },
+     {
+      "op": "gridlock",
+      "why": "Trax on Main Stairs and Back Hallway keep the roamers out of your way."
+     }
+    ],
+    "defend": [
+     {
+      "op": "kaid",
+      "why": "One claw for the Kitchen wall and one for the hatch cover both weak points."
+     },
+     {
+      "op": "goyo",
+      "why": "A Volcán in the Restaurant doorway stops the only entry without a breach."
+     },
+     {
+      "op": "castle",
+      "why": "Panels on the Geisha Room doors make the outpost last longer."
+     },
+     {
+      "op": "wamai",
+      "why": "Mag-NETs in Geisha Room catch the grenades meant for the hatch."
+     },
+     {
+      "op": "solis",
+      "why": "She sees drones and charges at the Kitchen wall and tells the denier when to act."
+     }
+    ]
+   },
+   "audio": [
+    {
+     "hear": "Shots or a hammer on the floor above Kitchen",
+     "means": "Geisha Room belongs to the attackers",
+     "do": "Leave Kitchen and call it."
+    },
+    {
+     "hear": "Glass on the Helipad side",
+     "means": "They look into Kitchen or BBQ from outside",
+     "do": "Stay off the window line and expect the wall next."
+    },
+    {
+     "hear": "Steps in Reception",
+     "means": "The Restaurant push begins",
+     "do": "Tell the player in Drum and prepare the doorway."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Which upper room has a hatch into the Kitchen side?",
+     "options": [
+      "Tea Room",
+      "Work Office",
+      "Drum",
+      "Geisha Room"
+     ],
+     "right": 3,
+     "why": "The Geisha Room hatch opens into Kitchen, so both teams fight for that room."
+    },
+    {
+     "q": "From where can a defender look down at Reception and Restaurant?",
+     "options": [
+      "Drum",
+      "Shrine",
+      "VIP",
+      "Exhibition"
+     ],
+     "right": 0,
+     "why": "The balcony in Drum looks down on Reception and the restaurant area."
+    },
+    {
+     "q": "Attackers own Geisha Room. Which bomb room is safer to stand in?",
+     "options": [
+      "Kitchen, behind the counters",
+      "BBQ",
+      "Kitchen, next to the outside wall",
+      "Both are the same"
+     ],
+     "right": 1,
+     "why": "The hatch and the soft floor of Geisha Room open into Kitchen and not into BBQ, as far as the guides describe."
+    },
+    {
+     "q": "You attack from Helipad and the wall is denied. What is a real second entry?",
+     "options": [
+      "The Work Office hatch",
+      "The Bedroom wall",
+      "Restaurant, by way of Reception",
+      "House Stairs"
+     ],
+     "right": 2,
+     "why": "Restaurant leads into BBQ and needs no hard breach."
+    }
+   ],
+   "sense": [
+    {
+     "side": "attack",
+     "state": "You hold Geisha Room with two players. The hatch is open. Three teammates wait outside the Kitchen wall, which is still electrified. 1:05 left, 5 against 4.",
+     "ask": "What do you do about the wall?",
+     "options": [
+      {
+       "do": "Drop an EMP or a grenade next to the wall and breach at once",
+       "good": "You use the room you already own",
+       "bad": "The defender may be ready to replace the device",
+       "mark": 3
+      },
+      {
+       "do": "Send the three to Restaurant and keep looking down",
+       "good": "Kitchen is locked from above and BBQ gets attacked",
+       "bad": "The walk takes about 25 seconds",
+       "mark": 2
+      },
+      {
+       "do": "Jump down with both players",
+       "good": "It may surprise them",
+       "bad": "You lose the best position on the map for two risky drops",
+       "mark": 1
+      }
+     ],
+     "more": "The hatch lies on the Kitchen side, so the wall device is within reach. That is quicker than a walk around the house.",
+     "flip": "If you have no EMP and no explosives left, go through Restaurant."
+    },
+    {
+     "side": "defend",
+     "state": "You and one teammate hold Geisha Room. The outside wall of the room was just breached, and steps are heard on the Black Stairs. 1:30 left, 5 against 5.",
+     "ask": "How do you answer?",
+     "options": [
+      {
+       "do": "Leave through the hatch and reinforce the ground floor",
+       "good": "You keep both players and arrive at once",
+       "bad": "Attackers get the room above Kitchen",
+       "mark": 3
+      },
+      {
+       "do": "Hold the door to Upper Hallway together",
+       "good": "They still cannot use the floor",
+       "bad": "You are between two groups",
+       "mark": 2
+      },
+      {
+       "do": "One stays, one goes",
+       "good": "It delays them a little",
+       "bad": "Two single fights are easy for the attackers",
+       "mark": 1
+      }
+     ],
+     "more": "Two groups are coming and you have a fast exit. Two living defenders in BBQ are worth more than a few seconds upstairs.",
+     "flip": "If the steps belong to your own roamer, stay and hold the breach together."
+    }
+   ],
+   "strategies": [
+    {
+     "id": "skyscraper-kitchen-bbq-a-helipad-kitchen-door",
+     "name": "Helipad Kitchen Door",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "ranked",
+     "level": 2,
+     "evidence": "ranked",
+     "refs": [
+      "recon6",
+      "gamerant"
+     ],
+     "turns": [
+      {
+       "if": "Geisha Room is empty",
+       "do": "Open the floor at once and start the wall early."
+      },
+      {
+       "if": "BBQ is full",
+       "do": "Send one player from outside to Restaurant to make them turn."
+      }
+     ],
+     "say": [
+      "Hatch open, two behind the counters.",
+      "Wall goes in three."
+     ],
+     "mistakes": [
+      "Waiting outside in one line, where a Nitro Cell can hit everyone.",
+      "Both upstairs players looking down and nobody at the door."
+     ],
+     "bans": [
+      {
+       "op": "thermite",
+       "swap": "ace",
+       "change": "Ace works from further away but needs the EMP earlier."
+      },
+      {
+       "op": "thatcher",
+       "swap": "twitch",
+       "change": "Twitch must drive a shock drone inside to reach the wall device."
+      }
+     ],
+     "team": [
+      {
+       "op": "thermite",
+       "role": "second",
+       "gear": "Stun Grenade",
+       "also": "Throw a stun through the hole before entry.",
+       "job": "Open the outside Kitchen wall for everyone.",
+       "prep": "Drone the inside of the wall and find the device.",
+       "early": "Wait next to the wall at the Helipad side.",
+       "mid": "Place the charge when the EMP has fired.",
+       "late": "Hold the hole during the plant.",
+       "say": "Charge in, three seconds.",
+       "alt": "ace",
+       "swap": "Throw a S.E.L.M.A. and stay back."
+      },
+      {
+       "op": "thatcher",
+       "role": "support",
+       "gear": "Claymore",
+       "also": "Leave the claymore toward the restaurant entrance.",
+       "job": "Switch off the denial on the Kitchen wall.",
+       "prep": "Leave a drone near the counters.",
+       "early": "Scan the wall while the pair climbs.",
+       "mid": "Fire the EMP at Thermite's call.",
+       "late": "Watch the outside of Kitchen for runouts.",
+       "say": "EMP out, go.",
+       "alt": "twitch",
+       "swap": "Shoot the device from the inside by drone."
+      },
+      {
+       "op": "ash",
+       "role": "vertical",
+       "gear": "Breach Charge",
+       "also": "Put the breach charge on the Geisha floor by the hatch.",
+       "job": "Open the Geisha floor above Kitchen.",
+       "prep": "Drone Geisha Room and its door.",
+       "early": "Enter Geisha Room right behind Deimos.",
+       "mid": "Shoot rounds into the floor above the counters.",
+       "late": "Shoot at anyone who comes from BBQ.",
+       "say": "Floor is open, counters clear.",
+       "alt": "buck",
+       "swap": "Use the shotgun for longer gaps."
+      },
+      {
+       "op": "deimos",
+       "role": "clear",
+       "gear": "Hard Breach Charge",
+       "also": "Open the hatch if it is reinforced.",
+       "job": "Clear Geisha Room and hold its door.",
+       "prep": "Drone Upper Hallway outside the room.",
+       "early": "Go in first and take the door.",
+       "mid": "Hunt the player who left by the hallway.",
+       "late": "Stay at the door until the round ends.",
+       "say": "Door is mine, look down.",
+       "alt": "jackal",
+       "swap": "Follow the footprints of whoever left Geisha Room."
+      },
+      {
+       "op": "finka",
+       "role": "flex",
+       "gear": "Frag Grenade",
+       "also": "Throw the frag into BBQ before you plant.",
+       "job": "Carry the defuser and plant in Kitchen.",
+       "prep": "Drone the doorway between Kitchen and BBQ.",
+       "early": "Wait outside with Thermite and keep the defuser.",
+       "mid": "Boost the whole team when the wall opens.",
+       "late": "Plant next to the hole and step out.",
+       "say": "Boost, then I plant.",
+       "alt": "lion",
+       "swap": "Scan at the breach and plant."
+      }
+     ],
+     "basis": "Aaron Henry's guide opens the outside Kitchen wall with a hard breacher and an EMP. GameRant explains the hatch and floor of Geisha Room. We combine both with our own five.",
+     "summary": "Take Geisha Room with two players, then open the Kitchen wall while they look down on the defenders.",
+     "needs": "A hard breacher outside and a pair that can hold a small room.",
+     "prep": "Start at Helipad. Drones go to Geisha Room, Kitchen and Back Hallway.",
+     "early": "Two players enter Geisha Room from outside. Three wait below at the Kitchen wall.",
+     "mid": "Open the hatch and floor, remove the denial, and blow the wall.",
+     "late": "Plant next to the hole and watch it from outside and above.",
+     "beat": "Defenders who only hold the ground floor.",
+     "planb": "If Geisha Room is too strong, breach the wall anyway and plant with smoke.",
+     "why": "Defenders in Kitchen cannot look up and out at once.",
+     "weak": "A player in BBQ can throw a Nitro Cell at the plant.",
+     "good": "The default when you want to use Helipad."
+    },
+    {
+     "id": "skyscraper-kitchen-bbq-a-raining-sake",
+     "name": "Raining Sake",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "coordinated",
+     "level": 3,
+     "evidence": "original",
+     "refs": [
+      "gamerant"
+     ],
+     "turns": [
+      {
+       "if": "Defenders run up the Black Stairs",
+       "do": "Hold the top and let them come."
+      },
+      {
+       "if": "They all move to BBQ",
+       "do": "Plant in Kitchen under the hatch, covered from above."
+      }
+     ],
+     "say": [
+      "Kitchen is empty, stay out of the middle.",
+      "Black Stairs in ten seconds."
+     ],
+     "mistakes": [
+      "Using every explosive before you know where they stand.",
+      "Walking into Kitchen while your team is still shooting down."
+     ],
+     "bans": [
+      {
+       "op": "fuze",
+       "swap": "sledge",
+       "change": "Sledge opens the floor and throws frags, which is slower but more exact."
+      },
+      {
+       "op": "capitao",
+       "swap": "gridlock",
+       "change": "Gridlock closes Main Stairs instead of burning the counter."
+      }
+     ],
+     "team": [
+      {
+       "op": "fuze",
+       "role": "vertical",
+       "gear": "Hard Breach Charge",
+       "also": "Open the hatch if they reinforced it.",
+       "job": "Empty Kitchen with cluster charges from Geisha Room.",
+       "prep": "Drone Kitchen and count the players inside.",
+       "early": "Enter Geisha Room as the third player.",
+       "mid": "Place charges on the floor over the counters.",
+       "late": "Keep one for the doorway to BBQ.",
+       "say": "Cluster over the counters.",
+       "alt": "sledge",
+       "swap": "Open holes by hammer and drop frags through them."
+      },
+      {
+       "op": "capitao",
+       "role": "support",
+       "gear": "Claymore",
+       "also": "Leave the claymore at Main Stairs.",
+       "job": "Burn the places Fuze does not reach.",
+       "prep": "Drone Drum and its balcony over Restaurant.",
+       "early": "Follow Nokk through Upper Hallway at a distance.",
+       "mid": "Shoot fire through the hatch at the wall corner.",
+       "late": "Smoke the Restaurant side of BBQ.",
+       "say": "Fire in the corner.",
+       "alt": "gridlock",
+       "swap": "Throw Trax down the hatch corner."
+      },
+      {
+       "op": "nokk",
+       "role": "entry",
+       "gear": "Frag Grenade",
+       "also": "Throw the frag into Drum when it is held.",
+       "job": "Clear Upper Hallway and Drum quietly.",
+       "prep": "Drone the hallway from Geisha Room.",
+       "early": "Enter first and stay away from cameras.",
+       "mid": "Go down the Black Stairs with Blackbeard.",
+       "late": "Enter BBQ from the Back Hallway side.",
+       "say": "Drum is clear.",
+       "alt": "iana",
+       "swap": "Send the hologram ahead into Upper Hallway and Drum."
+      },
+      {
+       "op": "blackbeard",
+       "role": "second",
+       "gear": "Claymore",
+       "also": "Close the stairs behind you with the claymore.",
+       "job": "Lead the final walk into BBQ.",
+       "prep": "Drone Back Hallway. Keep it for the end.",
+       "early": "Hold the top of the Black Stairs.",
+       "mid": "Walk down when Kitchen is empty.",
+       "late": "Hold the BBQ door with the shield.",
+       "say": "Entering from the stairs.",
+       "alt": "montagne",
+       "swap": "Lead with the full shield and let Nokk shoot."
+      },
+      {
+       "op": "dokkaebi",
+       "role": "intel",
+       "gear": "Smoke Grenade",
+       "also": "Smoke the last meters to the bomb.",
+       "job": "Find the last defenders and plant.",
+       "prep": "Drone Restaurant and leave the drone there.",
+       "early": "Stay behind Capitao with the defuser.",
+       "mid": "Call the phones when Kitchen is burning.",
+       "late": "Plant in BBQ while Blackbeard covers you.",
+       "say": "Phones ring in BBQ.",
+       "alt": "grim",
+       "swap": "Fire a hive into BBQ from the stairs."
+      }
+     ],
+     "basis": "GameRant describes the hatch and the soft Geisha floor for defenders. We use the same floor for a slow attacking plan.",
+     "summary": "Take all outer rooms upstairs, empty Kitchen from above, then walk into BBQ from Restaurant and Back Hallway.",
+     "needs": "A team with time discipline and good floor damage.",
+     "prep": "Drones go to Geisha Room, Drum and Upper Hallway.",
+     "early": "Enter upstairs from the outside of Geisha Room and clear toward Drum.",
+     "mid": "Fire down into Kitchen. One player moves to the Black Stairs.",
+     "late": "Two enter BBQ from below while the floor team keeps Kitchen empty.",
+     "beat": "Defenders with a strong Kitchen wall and little upstairs.",
+     "planb": "If the clear takes more than 80 seconds, drop the plan for BBQ and plant in Kitchen under your own floor team.",
+     "why": "One bomb room becomes useless for the defenders, and the other has two doors.",
+     "weak": "The guides place only Kitchen under Geisha Room, so expect no help from above in BBQ.",
+     "good": "Good if the enemy placed all denial at the outside wall."
+    },
+    {
+     "id": "skyscraper-kitchen-bbq-a-table-for-five",
+     "name": "Table for Five",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "beginner",
+     "level": 1,
+     "evidence": "original",
+     "refs": [
+      "wiki",
+      "gamerant"
+     ],
+     "turns": [
+      {
+       "if": "Somebody shoots from Drum",
+       "do": "Two players go up Main Stairs, three wait in Reception."
+      },
+      {
+       "if": "The doorway burns",
+       "do": "Wait in Restaurant and use the time for a drone."
+      }
+     ],
+     "say": [
+      "Drum is clear, cross now.",
+      "Smoke in BBQ, walk in."
+     ],
+     "mistakes": [
+      "Everyone crossing Restaurant at the same time.",
+      "Leaving the player at Main Stairs without a call."
+     ],
+     "bans": [
+      {
+       "op": "osa",
+       "swap": "rauora",
+       "change": "Rauora's panel closes the Kitchen doorway but cannot be moved after it is placed."
+      },
+      {
+       "op": "solid-snake",
+       "swap": "jackal",
+       "change": "Jackal needs tracks, so he starts at Main Stairs."
+      }
+     ],
+     "team": [
+      {
+       "op": "osa",
+       "role": "entry",
+       "gear": "Claymore",
+       "also": "Leave the claymore at Main Entrance.",
+       "job": "Lead through Restaurant and close the Kitchen doorway.",
+       "prep": "Drone the BBQ doorway. Look for traps.",
+       "early": "Walk into Reception with the shield up.",
+       "mid": "Cross to the BBQ doorway first.",
+       "late": "Put a clear shield in the Kitchen doorway.",
+       "say": "Shield in the Kitchen door.",
+       "alt": "rauora",
+       "swap": "Fire a panel into the same doorway."
+      },
+      {
+       "op": "solid-snake",
+       "role": "intel",
+       "gear": "Smoke Grenade",
+       "also": "Pick up the gadgets that fallen players leave.",
+       "job": "Read the radar at every doorway.",
+       "prep": "Drone Drum before anyone goes in.",
+       "early": "Look at the radar in Reception.",
+       "mid": "Call contacts in BBQ and Kitchen.",
+       "late": "Throw smoke and hold Back Hallway.",
+       "say": "One in BBQ, one behind him.",
+       "alt": "jackal",
+       "swap": "Follow tracks that lead away from Main Stairs."
+      },
+      {
+       "op": "brava",
+       "role": "support",
+       "gear": "Smoke Grenade",
+       "also": "Use a captured gadget to protect the plant.",
+       "job": "Take over traps in the BBQ doorway.",
+       "prep": "Leave a drone at the Restaurant tables.",
+       "early": "Stay in the middle of the group.",
+       "mid": "Send a Kludge drone into the doorway.",
+       "late": "Plant in BBQ away from the Kitchen door.",
+       "say": "Their trap works for us now.",
+       "alt": "twitch",
+       "swap": "Shoot the traps with the shock drone."
+      },
+      {
+       "op": "ram",
+       "role": "breach",
+       "gear": "Smoke Grenade",
+       "also": "Keep one BU-GI for the plant.",
+       "job": "Open another way from Restaurant into BBQ.",
+       "prep": "Drone the walls between Restaurant and BBQ.",
+       "early": "Watch Main Stairs until Zofia is in place.",
+       "mid": "Send a BU-GI into the first soft wall you found.",
+       "late": "Hold the new opening. Do not walk through it.",
+       "say": "Second opening is there.",
+       "alt": "striker",
+       "swap": "Use a breach charge on the wall."
+      },
+      {
+       "op": "zofia",
+       "role": "flank",
+       "gear": "Claymore",
+       "also": "Put the claymore on the last stair.",
+       "job": "Hold Main Stairs and look after Drum.",
+       "prep": "Drone Main Stairs from the Reception side.",
+       "early": "Go halfway up and hold Drum.",
+       "mid": "Stun the balcony when the group crosses.",
+       "late": "Come down last and guard Reception.",
+       "say": "Nobody on the stairs.",
+       "alt": "nomad",
+       "swap": "Use Airjabs on the stairs and stay in Reception."
+      }
+     ],
+     "basis": "Our own beginner plan through the main rooms of the restaurant half.",
+     "summary": "Walk through Reception and Restaurant as a group, close Main Stairs, and take BBQ with smoke and a shield.",
+     "needs": "One player who watches Drum the whole time.",
+     "prep": "Drones go to Reception, Drum and Restaurant.",
+     "early": "Enter through Main Entrance and clear Reception. Look up at Drum's balcony.",
+     "mid": "Cross Restaurant one by one and stop at the BBQ doorway.",
+     "late": "Enter BBQ, look at the Kitchen doorway, and plant.",
+     "beat": "Defenders who protect only the outside wall.",
+     "planb": "If the doorway is blocked, go through Back Hallway and use the other door.",
+     "why": "No breaching is needed, and the group can always go back the same way.",
+     "weak": "Drum and Main Stairs are above and behind the group.",
+     "good": "Use it with new players who start near the main entrance."
+    },
+    {
+     "id": "skyscraper-kitchen-bbq-d-roof-over-kitchen",
+     "name": "Roof Over Kitchen",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "ranked",
+     "level": 2,
+     "evidence": "ranked",
+     "refs": [
+      "gamerant",
+      "recon6"
+     ],
+     "turns": [
+      {
+       "if": "They only use Restaurant",
+       "do": "One upstairs player goes to Drum and shoots down."
+      },
+      {
+       "if": "They open Geisha's walls first",
+       "do": "Hold the room door and call the wall player to stay alert."
+      }
+     ],
+     "say": [
+      "Shooting at the breach from above.",
+      "Geisha Room lost, leave Kitchen."
+     ],
+     "mistakes": [
+      "Making the gap so big that you can fall or be seen.",
+      "Keeping the BBQ door closed for your own team."
+     ],
+     "bans": [
+      {
+       "op": "kaid",
+       "swap": "bandit",
+       "change": "Bandit has to stay in Kitchen under the hatch, so keep Geisha Room longer."
+      },
+      {
+       "op": "jager",
+       "swap": "wamai",
+       "change": "Nets are used up one by one. Put them close to the hatch."
+      }
+     ],
+     "team": [
+      {
+       "op": "kaid",
+       "role": "deny",
+       "gear": "Observation Blocker",
+       "also": "Hide the claws from drones with a blocker.",
+       "job": "Protect the Kitchen wall and the hatch.",
+       "prep": "Reinforce the wall and place a claw above it.",
+       "early": "Stand in BBQ and listen for the wall.",
+       "mid": "Leave the Kitchen side when the claw is gone.",
+       "late": "Hold the doorway from BBQ to Kitchen.",
+       "say": "Kitchen claw is down.",
+       "alt": "bandit",
+       "swap": "Put batteries on the wall and trick once."
+      },
+      {
+       "op": "valkyrie",
+       "role": "flex",
+       "gear": "Nitro Cell",
+       "also": "Drop the Nitro Cell through the gap at the plant.",
+       "job": "Watch the breach from Geisha Room.",
+       "prep": "Put cameras at Helipad, Restaurant and Upper Hallway.",
+       "early": "Stay in Geisha Room and read the cameras.",
+       "mid": "Shoot through the gap at the first attacker.",
+       "late": "Go down the Black Stairs to BBQ.",
+       "say": "Three at the wall.",
+       "alt": "pulse",
+       "swap": "Scan down through the floor and call each heartbeat."
+      },
+      {
+       "op": "jager",
+       "role": "support",
+       "gear": "Bulletproof Camera",
+       "also": "Put the camera outside Geisha Room.",
+       "job": "Protect the upstairs pair from grenades.",
+       "prep": "Place ADS in Geisha Room and beside the hatch.",
+       "early": "Hold the Geisha Room door toward Upper Hallway.",
+       "mid": "Cover Valkyrie on the way to the stairs.",
+       "late": "Hold Back Hallway. Look up the stairs.",
+       "say": "ADS is empty upstairs.",
+       "alt": "wamai",
+       "swap": "Use nets in the same room."
+      },
+      {
+       "op": "lesion",
+       "role": "area",
+       "gear": "Observation Blocker",
+       "also": "Block the drone way at Pantry.",
+       "job": "Slow everyone who comes from Restaurant.",
+       "prep": "Throw mines at the BBQ doorway and in Restaurant.",
+       "early": "Stand in BBQ and watch the doorway.",
+       "mid": "Add mines as they come back.",
+       "late": "Shoot at people who stop to remove a needle.",
+       "say": "Mine in Restaurant.",
+       "alt": "melusi",
+       "swap": "Put Banshees at the BBQ doorway instead."
+      },
+      {
+       "op": "rook",
+       "role": "anchor",
+       "gear": "Impact Grenade",
+       "also": "Open the doorway between the bombs.",
+       "job": "Hold BBQ until the end of the round.",
+       "prep": "Drop the armor in BBQ and open the doorway.",
+       "early": "Watch the Kitchen doorway and the armor.",
+       "mid": "Tell the others when Kitchen is empty.",
+       "late": "Trade Kaid if he falls at the doorway.",
+       "say": "Armor in BBQ.",
+       "alt": "doc",
+       "swap": "Stay in BBQ and heal the upstairs pair."
+      }
+     ],
+     "basis": "GameRant tells defenders to use the Geisha floor to watch Kitchen. Aaron Henry's guide asks for wall denial on the outside Kitchen wall. The five is ours.",
+     "summary": "Two defenders own Geisha Room, the wall is denied, and BBQ stays the last safe room.",
+     "needs": "A pair upstairs and a denier who survives the breach.",
+     "prep": "Reinforce the Kitchen wall and the Geisha outside walls. Cut a small gap above the Kitchen breach.",
+     "early": "Two upstairs, one at the wall, two in BBQ and Restaurant.",
+     "mid": "Upstairs shoots at the breach, then falls back by the Black Stairs when both doors are attacked.",
+     "late": "Fight the plant from above or from BBQ.",
+     "beat": "Attackers who start at the outside wall.",
+     "planb": "If Geisha Room is lost, close the hatch side by leaving Kitchen and hold BBQ.",
+     "why": "The plant at the wall is right below your gap.",
+     "weak": "The pair can be trapped by a push through Upper Hallway.",
+     "good": "The best first plan for this site."
+    },
+    {
+     "id": "skyscraper-kitchen-bbq-d-drum-watch",
+     "name": "Drum Watch",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "coordinated",
+     "level": 3,
+     "evidence": "original",
+     "refs": [
+      "gamerant",
+      "pcgamesn"
+     ],
+     "turns": [
+      {
+       "if": "They breach the Kitchen wall",
+       "do": "Drum goes to Geisha Room and shoots through the hatch side."
+      },
+      {
+       "if": "They climb Main Stairs",
+       "do": "Both upper players hold Upper Hallway from two doors."
+      }
+     ],
+     "say": [
+      "Two crossing Restaurant.",
+      "Leaving Drum, going to Geisha."
+     ],
+     "mistakes": [
+      "Fighting on the balcony after they know where you are.",
+      "Going down Main Stairs into Reception to finish a kill."
+     ],
+     "bans": [
+      {
+       "op": "warden",
+       "swap": "oryx",
+       "change": "Oryx has no answer to smoke but moves between the floors faster."
+      },
+      {
+       "op": "echo",
+       "swap": "maestro",
+       "change": "Maestro's turret can be shot when it opens, so place it out of the doorway."
+      }
+     ],
+     "team": [
+      {
+       "op": "warden",
+       "role": "roam",
+       "gear": "Deployable Shield",
+       "also": "Put the shield at the Drum railing side.",
+       "job": "Shoot down from Drum into Restaurant.",
+       "prep": "Look for safe lines from the balcony.",
+       "early": "Hold Drum with your glasses ready.",
+       "mid": "Fire when somebody crosses, then leave.",
+       "late": "Come down the Black Stairs. Use the glasses in smoke.",
+       "say": "One hit in Restaurant.",
+       "alt": "oryx",
+       "swap": "Hit from Drum and leave by a dash."
+      },
+      {
+       "op": "solis",
+       "role": "intel",
+       "gear": "Impact Grenade",
+       "also": "Use the impact to make a line in Upper Hallway.",
+       "job": "Call drones and charges from above.",
+       "prep": "Barricade the door that leads toward Dragon.",
+       "early": "Hold Upper Hallway and scan Reception.",
+       "mid": "Protect Warden's way to Geisha Room.",
+       "late": "Scan the plant for the defuser and smoke launchers.",
+       "say": "Hard breach charge at Kitchen.",
+       "alt": "mozzie",
+       "swap": "Take a drone and follow the group with it."
+      },
+      {
+       "op": "mute",
+       "role": "deny",
+       "gear": "Nitro Cell",
+       "also": "Save the Nitro Cell for the hole.",
+       "job": "Hold the outside Kitchen wall alone.",
+       "prep": "Reinforce the wall and jam both halves.",
+       "early": "Stay in Kitchen near the BBQ doorway.",
+       "mid": "Throw the Nitro Cell when the wall opens.",
+       "late": "Fall back to BBQ and hold it.",
+       "say": "Wall is open, one hit.",
+       "alt": "kaid",
+       "swap": "Claw the wall and keep a Nitro Cell too."
+      },
+      {
+       "op": "echo",
+       "role": "anchor",
+       "gear": "Impact Grenade",
+       "also": "Make a hole between the bombs.",
+       "job": "Stop the plant without leaving BBQ.",
+       "prep": "Hide a Yokai in each bomb room.",
+       "early": "Sit in BBQ and watch the Restaurant door by camera.",
+       "mid": "Keep both Yokai away from the first fights.",
+       "late": "Fire at the planter, then tell Warden to push.",
+       "say": "Planter stopped, push.",
+       "alt": "maestro",
+       "swap": "Use the laser at the defuser."
+      },
+      {
+       "op": "tachanka",
+       "role": "area",
+       "gear": "Barbed Wire",
+       "also": "Wire the doorway between Restaurant and BBQ.",
+       "job": "Keep the BBQ doorway burning during the push.",
+       "prep": "Place the wire in two layers.",
+       "early": "Hold BBQ with a view of the doorway.",
+       "mid": "Fire when Warden calls a crossing.",
+       "late": "Burn the bomb that they plant.",
+       "say": "Doorway burns.",
+       "alt": "goyo",
+       "swap": "Set the Volcán in the doorway and shoot it on the same call."
+      }
+     ],
+     "basis": "GameRant points out that the Drum balcony looks down on Reception and the restaurant area. We made it the centre of an active defence.",
+     "summary": "Two players use Drum and Upper Hallway to hit the Restaurant push from above while three hold the bombs.",
+     "needs": "Players who shoot once and move.",
+     "prep": "Reinforce the Kitchen wall and the Geisha hatch. Barricade the doors toward the house half.",
+     "early": "Drum watches Main Entrance and Reception. Upper Hallway watches Geisha Room.",
+     "mid": "Shoot at people in Restaurant, leave, and return from another door.",
+     "late": "Come down the Black Stairs and hit the plant from Back Hallway.",
+     "beat": "Attackers who enter by Main Entrance.",
+     "planb": "If they enter upstairs, the two become the Geisha Room defence.",
+     "why": "Restaurant has two dangerous sides: in front and above.",
+     "weak": "Kitchen's outside wall is held by only one player.",
+     "good": "Good after the enemy has used Restaurant once."
+    },
+    {
+     "id": "skyscraper-kitchen-bbq-d-sushi-counter-stop",
+     "name": "Sushi Counter Stop",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "beginner",
+     "level": 1,
+     "evidence": "original",
+     "refs": [
+      "gamerant",
+      "wiki"
+     ],
+     "turns": [
+      {
+       "if": "The ceiling breaks",
+       "do": "Do not shoot up. Go to BBQ."
+      },
+      {
+       "if": "They break the shield in the doorway",
+       "do": "Move to the far BBQ corner and use the gas."
+      }
+     ],
+     "say": [
+      "They are above Kitchen.",
+      "Doorway shield is broken."
+     ],
+     "mistakes": [
+      "Fighting for Geisha Room with one player.",
+      "Two people leaving BBQ to look at Kitchen."
+     ],
+     "bans": [
+      {
+       "op": "smoke",
+       "swap": "noor",
+       "change": "Noor shoots fire through the wall into Restaurant but has less for the plant."
+      },
+      {
+       "op": "ela",
+       "swap": "kapkan",
+       "change": "Kapkan's traps do damage but do not slow the second attacker."
+      }
+     ],
+     "team": [
+      {
+       "op": "smoke",
+       "role": "area",
+       "gear": "Barbed Wire",
+       "also": "Put wire behind the doorway shield.",
+       "job": "Keep people out of the Restaurant doorway with gas.",
+       "prep": "Put wire in the doorway and in Back Hallway.",
+       "early": "Hold BBQ from the side of the doorway.",
+       "mid": "Throw one canister when the shield breaks.",
+       "late": "Use the rest at the plant.",
+       "say": "Gas in the doorway.",
+       "alt": "noor",
+       "swap": "Fire through the wall when they stand behind it."
+      },
+      {
+       "op": "ela",
+       "role": "shallow",
+       "gear": "Deployable Shield",
+       "also": "Set the shield in the Restaurant doorway.",
+       "job": "Protect Back Hallway and the stairs.",
+       "prep": "Put mines at the Black Stairs and the hallway door.",
+       "early": "Hold Back Hallway from the BBQ side.",
+       "mid": "Fight right after a mine has gone off.",
+       "late": "Return to BBQ and guard the hallway door.",
+       "say": "Mine at the stairs.",
+       "alt": "kapkan",
+       "swap": "Trap the stairs door and the hallway door."
+      },
+      {
+       "op": "castle",
+       "role": "support",
+       "gear": "Proximity Alarm",
+       "also": "Put the alarm in Geisha Room.",
+       "job": "Close the windows and one inner door.",
+       "prep": "Put panels on the Kitchen and BBQ windows you find.",
+       "early": "Hold Kitchen near the BBQ doorway.",
+       "mid": "Call it when the first panel breaks.",
+       "late": "Move to BBQ. Watch the doorway.",
+       "say": "Kitchen window panel is down.",
+       "alt": "thorn",
+       "swap": "Put shells beside the same windows and listen."
+      },
+      {
+       "op": "mozzie",
+       "role": "intel",
+       "gear": "Nitro Cell",
+       "also": "Throw the Nitro Cell at the Kitchen wall.",
+       "job": "Listen from Geisha Room and take drones.",
+       "prep": "Shoot a pest at each main door.",
+       "early": "Stay in Geisha Room for the first minute.",
+       "mid": "Come down the Black Stairs at the first breach.",
+       "late": "Hold the BBQ doorway together with Smoke.",
+       "say": "Two in the hallway, coming down.",
+       "alt": "valkyrie",
+       "swap": "Leave a camera upstairs and stay below."
+      },
+      {
+       "op": "thunderbird",
+       "role": "anchor",
+       "gear": "Deployable Shield",
+       "also": "Set the shield beside the BBQ bomb.",
+       "job": "Hold BBQ and heal everyone there.",
+       "prep": "Place a station in the BBQ corner.",
+       "early": "Watch the Kitchen doorway. Stay near the station.",
+       "mid": "Send hurt players to the station.",
+       "late": "Hold the BBQ corner until time runs out.",
+       "say": "Station in BBQ.",
+       "alt": "rook",
+       "swap": "Give armor before the round and hold the corner."
+      }
+     ],
+     "basis": "Our own beginner setup. It uses GameRant's note on the Geisha hatch and floor.",
+     "summary": "Close the hatch and the wall, block the Restaurant doorway, and hold BBQ and Kitchen with short distances.",
+     "needs": "One player in Geisha Room who comes down early.",
+     "prep": "Reinforce the Kitchen wall and the hatch. Put a shield in the Restaurant doorway.",
+     "early": "One listens upstairs, two play Kitchen, two play BBQ.",
+     "mid": "When the listener hears the ceiling team, all leave Kitchen.",
+     "late": "Use gas and shells at the bomb and shoot from the doorway.",
+     "beat": "Attackers without floor damage.",
+     "planb": "If BBQ falls, hold Back Hallway and retake together.",
+     "why": "Every way in that you know about has a clear owner.",
+     "weak": "You give up most of the upper floor.",
+     "good": "Good for a first round on this site."
+    }
+   ]
+  },
+  {
+   "id": "skyscraper-bedroom-bathroom",
+   "name": "Bedroom and Bathroom",
+   "floor": "1F",
+   "rooms": [
+    "Bedroom",
+    "Bathroom"
+   ],
+   "overview": "This site is on the ground floor of the house half, below the offices. Attackers can open the outside Bedroom wall, walk in through House Lobby, or use the hatch from Work Office. The two rooms are joined, and both grew in the 2020 rework, so one defender can no longer watch everything.",
+   "key": [
+    "The outside Bedroom wall. It is the hard breach that puts a team right beside a bomb.",
+    "Work Office. Its hatch opens above the Bedroom side and gives the upstairs team a direct angle.",
+    "House Lobby. Every inside route to the site passes it, and House Stairs end there.",
+    "Closet. It is a small side room of the house half, and a quiet player there is often forgotten.",
+    "The bathtub in Bathroom. It is the best cover in the room and the first place attackers check."
+   ],
+   "attack": {
+    "mistakes": [
+     "Entering Bathroom without clearing the bathtub.",
+     "Breaching the Bedroom wall while House Lobby and Work Office are both full of defenders.",
+     "Leaving nobody at House Stairs after you pass them."
+    ],
+    "counter": [
+     {
+      "if": "Work Office is held by two defenders",
+      "do": "Attack from outside the office and House Stairs together, then use the hatch."
+     },
+     {
+      "if": "The Bedroom wall is clawed",
+      "do": "Drop an EMP or grenade through the hatch near the wall."
+     },
+     {
+      "if": "They all sit in Bathroom",
+      "do": "Take Bedroom for free and plant there with smoke on the door between the rooms."
+     }
+    ],
+    "plan": "Control House Lobby or Work Office before you breach. Then use the Bedroom wall as the last step, when the defenders already look inside the house.",
+    "intel": "Drone Work Office first. A defender there can use the hatch and will hear everything above the bombs.",
+    "entry": "House Entrance leads into House Lobby. Clear the stairs above you before you turn toward the site.",
+    "utility": "Send a flash and a grenade toward the bathtub before anyone enters Bathroom. Keep smoke for the open side of Bedroom.",
+    "breach": "Open the outside Bedroom wall from the garden side. If the first try is denied, use the hatch from above to reach the device.",
+    "vertical": "Open the Work Office hatch and shoot at the Bedroom side. Test the floor around it before you promise your team more than that.",
+    "flank": "Roamers from the restaurant half arrive through Delivery or by the upper floor and House Stairs. Cover House Lobby from inside.",
+    "time": "The site is close to the outside, so you have time. Use the first 70 seconds to clear Work Office properly.",
+    "plant": "Plant in Bedroom near the breach. You can defend it from outside, and Bathroom has no direct line to every corner.",
+    "post": "One player stays at the breach, one at the hatch and one in House Lobby. That covers all known ways to the defuser.",
+    "switch": "Go through House Lobby with four if the wall is lost. The fifth stays at the hatch to hold the Bedroom player.",
+    "solo": "Take Work Office by the outside and open the hatch. Your team gets a second angle even if nobody asked for it."
+   },
+   "defend": {
+    "walls": [
+     {
+      "what": "The outside Bedroom wall",
+      "why": "It stops the entry closest to a bomb",
+      "who": "Kaid, Bandit or Mute"
+     },
+     {
+      "what": "The Work Office hatch, if no friend stays above",
+      "why": "It closes the direct angle onto Bedroom",
+      "who": "One player before he goes downstairs"
+     },
+     {
+      "what": "Any soft wall beside the site door on the House Lobby side",
+      "why": "It keeps the attackers at the door you watch",
+      "who": "The Bedroom player"
+     }
+    ],
+    "mistakes": [
+     "Everyone in Bathroom while the attackers plant in Bedroom.",
+     "Lying in the bathtub for the whole round.",
+     "Roaming to the restaurant half, with only long ways home."
+    ],
+    "adapt": [
+     {
+      "if": "They hold Work Office",
+      "do": "Leave the hatch side and play Bathroom and Closet."
+     },
+     {
+      "if": "The Bedroom wall opens",
+      "do": "Do not look out. Throw explosives and hold the door between the rooms."
+     },
+     {
+      "if": "They come through House Lobby",
+      "do": "Let the traps work and bring the office player down House Stairs behind them."
+     },
+     {
+      "if": "They split to all three entries",
+      "do": "Give up Bedroom and defend Bathroom with four."
+     }
+    ],
+    "plan": "Hold one player in Work Office and one near House Lobby, and make the Bedroom wall expensive. Bathroom is the room to fall back to.",
+    "openings": "Open the wall or door between Bedroom and Bathroom so you can pass quickly. Keep Closet connected if you use it.",
+    "hatches": "The Work Office hatch can help you. Opened by a defender, it lets a player from upstairs drop home, but it needs a guard.",
+    "vertical": "Stay out from under the hatch once you hear steps above. The rest of the ceiling is not something our sources confirm.",
+    "intel": "Cameras at House Entrance and at the garden side of Bedroom show the main choices early.",
+    "deny": "Put the denial on the outside Bedroom wall. A second device on the hatch is good when nobody plays upstairs.",
+    "area": "Slow House Lobby with traps. The attackers come from outside and from the stairs into the same small space.",
+    "roam": "The roamer uses VIP and Work Office. He comes back by House Stairs or by the hatch.",
+    "anchor": "Anchor in Bathroom beside the bathtub, not in it all the time. Move after every shot, because grenades will follow.",
+    "late": "The plant is usually in Bedroom. Use explosives from Bathroom or the hatch and make the planter restart.",
+    "retake": "Go in from Bathroom and House Lobby together. A drop from Work Office is a strong third angle if the hatch is open.",
+    "solo": "Stay in Closet with one exit in mind. Attackers often walk past to look at the bathtub."
+   },
+   "ops": {
+    "attack": [
+     {
+      "op": "hibana",
+      "why": "She opens the Bedroom wall or the hatch from a distance."
+     },
+     {
+      "op": "thatcher",
+      "why": "He finds the wall device from the garden and tells the breacher when it is off."
+     },
+     {
+      "op": "zofia",
+      "why": "Concussion and impact grenades both work well against the bathtub."
+     },
+     {
+      "op": "lion",
+      "why": "A scan stops the defender in Bathroom from changing his place."
+     },
+     {
+      "op": "maverick",
+      "why": "He burns a peephole into Bedroom that shows the door between the bombs."
+     }
+    ],
+    "defend": [
+     {
+      "op": "kaid",
+      "why": "He can claw the wall and the hatch and play from Bathroom."
+     },
+     {
+      "op": "smoke",
+      "why": "The space at the Bedroom breach is small, and gas stops the plant there."
+     },
+     {
+      "op": "lesion",
+      "why": "Mines in House Lobby hurt people from the entrance and the stairs."
+     },
+     {
+      "op": "pulse",
+      "why": "He finds attackers above the hatch and behind the Bedroom wall."
+     },
+     {
+      "op": "caveira",
+      "why": "House Lobby and VIP give her short ways to catch the last player in the line."
+     }
+    ]
+   },
+   "audio": [
+    {
+     "hear": "Steps on the floor above",
+     "means": "Work Office is being taken",
+     "do": "Ask if a friend is upstairs. If not, leave the hatch side."
+    },
+    {
+     "hear": "A device on the outside wall of Bedroom",
+     "means": "The breach comes in a few seconds",
+     "do": "Move behind the wall to Bathroom and prepare explosives."
+    },
+    {
+     "hear": "A door breaking at House Entrance",
+     "means": "The inside push has started",
+     "do": "Turn one gun to House Lobby and keep the other on the wall."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Which room above the site has a hatch into the Bedroom side?",
+     "options": [
+      "Work Office",
+      "Geisha Room",
+      "Tea Room",
+      "Shrine"
+     ],
+     "right": 0,
+     "why": "The Work Office hatch opens into this site. The Geisha Room hatch belongs to Kitchen."
+    },
+    {
+     "q": "You breach the Bedroom wall. Which place in the next room should you check first?",
+     "options": [
+      "The stove",
+      "The balcony",
+      "The bathtub",
+      "The reception desk"
+     ],
+     "right": 2,
+     "why": "The bathtub is the strongest cover in Bathroom, so a defender is often there."
+    },
+    {
+     "q": "Where do House Stairs end on the ground floor?",
+     "options": [
+      "Back Hallway",
+      "House Lobby",
+      "Restaurant",
+      "Bathroom"
+     ],
+     "right": 1,
+     "why": "House Stairs join House Lobby to the offices, so defenders can come down behind you there."
+    },
+    {
+     "q": "The roamers are in the restaurant half. Why is that a problem for this site?",
+     "options": [
+      "They cannot hear the bomb timer there",
+      "Every door between the halves locks after the preparation phase",
+      "The hatch in Geisha Room is above Bedroom",
+      "Their ways home are long and easy to watch"
+     ],
+     "right": 3,
+     "why": "The halves are joined by only a few ways, so help from there comes late or not at all."
+    }
+   ],
+   "sense": [
+    {
+     "side": "attack",
+     "state": "You hold Work Office and the hatch is open. Two teammates wait at the Bedroom wall, two in House Lobby. 5 against 3, 50 seconds left. No defender has been seen for a while.",
+     "ask": "How do you begin?",
+     "options": [
+      {
+       "do": "Breach the wall, and let the hatch and House Lobby watch the exits",
+       "good": "Every known way is covered while the planter enters",
+       "bad": "The three defenders may all be in Bathroom",
+       "mark": 3
+      },
+      {
+       "do": "Drone Bathroom and Closet first",
+       "good": "You learn where the last three are",
+       "bad": "Ten to fifteen seconds are gone",
+       "mark": 2
+      },
+      {
+       "do": "Drop through the hatch to look",
+       "good": "It is quick",
+       "bad": "You give away the man advantage",
+       "mark": 1
+      }
+     ],
+     "more": "With five players and three angles, the plant itself forces them to show up.",
+     "flip": "If you have only 30 seconds, skip everything and plant with smoke."
+    },
+    {
+     "side": "defend",
+     "state": "You are the last defender in Work Office. Attackers climb House Stairs. The hatch under you is open. Your three teammates are below. 1:15 left, 4 against 5.",
+     "ask": "What is your move?",
+     "options": [
+      {
+       "do": "Drop through the hatch and join Bathroom",
+       "good": "You arrive alive and make four guns",
+       "bad": "The attackers get the hatch position",
+       "mark": 3
+      },
+      {
+       "do": "Fight the stairs once, then drop",
+       "good": "You may take one with you",
+       "bad": "A bad trade leaves three against five",
+       "mark": 2
+      },
+      {
+       "do": "Hide in Exhibition and wait for the plant",
+       "good": "You can come from behind",
+       "bad": "You are cut off if they leave a trap at the stairs",
+       "mark": 1
+      }
+     ],
+     "more": "The hatch gives you a sure way home. The team needs the fourth gun when the wall opens.",
+     "flip": "If only one attacker is on the stairs, take the fight first."
+    }
+   ],
+   "strategies": [
+    {
+     "id": "skyscraper-bedroom-bathroom-a-garden-wall-visit",
+     "name": "Garden Wall Visit",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "ranked",
+     "level": 2,
+     "evidence": "ranked",
+     "refs": [
+      "recon6",
+      "gamerant"
+     ],
+     "turns": [
+      {
+       "if": "The office is empty",
+       "do": "Hold the hatch with one player and send the other to House Stairs."
+      },
+      {
+       "if": "Gas fills Bedroom",
+       "do": "Wait outside and shoot at the door to Bathroom."
+      }
+     ],
+     "say": [
+      "Hatch is open, nobody under it.",
+      "Planting at the hole, Bathroom is smoked."
+     ],
+     "mistakes": [
+      "Walking through Bedroom into Bathroom before the plant.",
+      "Two players looking down the hatch with nobody on the stairs."
+     ],
+     "bans": [
+      {
+       "op": "hibana",
+       "swap": "thermite",
+       "change": "Thermite needs to touch the wall, so clear the garden windows first."
+      },
+      {
+       "op": "thatcher",
+       "swap": "kali",
+       "change": "Kali shoots the device through the wall and then covers the garden."
+      }
+     ],
+     "team": [
+      {
+       "op": "hibana",
+       "role": "second",
+       "gear": "Breach Charge",
+       "also": "Use the breach charge on the floor beside the hatch from above if asked.",
+       "job": "Open the outside Bedroom wall from the garden.",
+       "prep": "Drone the wall from the Bedroom side.",
+       "early": "Stay in the garden with a view of the wall.",
+       "mid": "Shoot the pellets after the EMP and step to the side.",
+       "late": "Hold the hole and shoot at the Bathroom door.",
+       "say": "Wall opens now.",
+       "alt": "thermite",
+       "swap": "Place the charge by hand after the EMP."
+      },
+      {
+       "op": "thatcher",
+       "role": "support",
+       "gear": "Breach Charge",
+       "also": "Watch the garden while Hibana faces the wall.",
+       "job": "Find and switch off the wall device.",
+       "prep": "Put a drone under the bed or in a corner.",
+       "early": "Scan the wall and call the side.",
+       "mid": "Fire the EMP on Hibana's count.",
+       "late": "Follow the planter and cover Closet.",
+       "say": "Device is off for a moment.",
+       "alt": "kali",
+       "swap": "Break the device with a lance."
+      },
+      {
+       "op": "zofia",
+       "role": "entry",
+       "gear": "Claymore",
+       "also": "Leave the claymore at the garden corner.",
+       "job": "Clear Bedroom and keep Bathroom busy.",
+       "prep": "Drone the bathtub and the door beside it.",
+       "early": "Wait at the wall with one impact ready.",
+       "mid": "Fire a concussion through the hole, then enter.",
+       "late": "Hold the door to Bathroom from the side.",
+       "say": "Bedroom is clear.",
+       "alt": "sledge",
+       "swap": "Throw frags at the bathtub instead."
+      },
+      {
+       "op": "grim",
+       "role": "intel",
+       "gear": "Hard Breach Charge",
+       "also": "Open the hatch with the Hard Breach Charge if needed.",
+       "job": "Use the hatch to mark the defenders.",
+       "prep": "Drone Work Office and its desk.",
+       "early": "Enter Work Office from outside with Ace.",
+       "mid": "Fire a hive down the hatch when the wall opens.",
+       "late": "Keep the last hive for Bathroom.",
+       "say": "Marked by the bathtub.",
+       "alt": "lion",
+       "swap": "Scan at the moment the wall opens."
+      },
+      {
+       "op": "ace",
+       "role": "flank",
+       "gear": "Claymore",
+       "also": "Be the second hard breacher if Hibana falls.",
+       "job": "Hold Work Office and House Stairs.",
+       "prep": "Drone VIP and the top of the stairs.",
+       "early": "Clear the office and close the way from Lounge.",
+       "mid": "Open the hatch with a S.E.L.M.A.",
+       "late": "Stay above and look at the stairs.",
+       "say": "Stairs are quiet.",
+       "alt": "striker",
+       "swap": "Bring a Hard Breach Charge for the hatch."
+      }
+     ],
+     "basis": "Aaron Henry's guide opens the reinforced Bedroom wall with a hard breacher and an EMP. GameRant names the hatch above. The roles and timing are ours.",
+     "summary": "Take Work Office for the hatch, open the Bedroom wall from outside, and plant beside the hole.",
+     "needs": "Two players who can work at the wall and one who holds the office.",
+     "prep": "Drones look at Work Office, the wall device and Bathroom.",
+     "early": "Two players take Work Office from outside. Three wait on the garden side.",
+     "mid": "Remove the denial, open the wall, and watch the hatch side from above.",
+     "late": "Smoke the door to Bathroom and plant in Bedroom.",
+     "beat": "Defenders who stay below and trust one claw.",
+     "planb": "If the wall stays shut, open the hatch wide and send the group through House Lobby.",
+     "why": "The plant spot can be seen from outside and from the hatch.",
+     "weak": "House Lobby stays open, so a roamer can reach the office pair.",
+     "good": "The first plan to try on this site."
+    },
+    {
+     "id": "skyscraper-bedroom-bathroom-a-office-first-floor-second",
+     "name": "Office First, Floor Second",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "coordinated",
+     "level": 3,
+     "evidence": "original",
+     "refs": [
+      "gamerant"
+     ],
+     "turns": [
+      {
+       "if": "A roamer flees over Terrace",
+       "do": "Let him go and put a trap on the door."
+      },
+      {
+       "if": "House Lobby is trapped",
+       "do": "The pair waits for the drone while the office group starts."
+      }
+     ],
+     "say": [
+      "Upstairs is clear, hatch next.",
+      "Forty seconds, everybody in."
+     ],
+     "mistakes": [
+      "Chasing into the restaurant half.",
+      "Opening the hatch before the pair is ready."
+     ],
+     "bans": [
+      {
+       "op": "jackal",
+       "swap": "deimos",
+       "change": "Deimos picks one target from the start and hunts him alone, so keep a partner close."
+      },
+      {
+       "op": "kali",
+       "swap": "fuze",
+       "change": "Fuze puts a cluster charge on the soft hatch if it is not reinforced."
+      }
+     ],
+     "team": [
+      {
+       "op": "jackal",
+       "role": "clear",
+       "gear": "Smoke Grenade",
+       "also": "Smoke the Lounge doorway if it is watched.",
+       "job": "Find the roamers above the site.",
+       "prep": "Drone VIP and Lounge before the climb.",
+       "early": "Scan tracks at Terrace and follow them.",
+       "mid": "Push the last roamer toward House Stairs.",
+       "late": "Go down House Stairs into House Lobby.",
+       "say": "Tracks lead to Lounge.",
+       "alt": "deimos",
+       "swap": "Mark one roamer and stay with your partner."
+      },
+      {
+       "op": "iana",
+       "role": "entry",
+       "gear": "Impact EMP Grenade",
+       "also": "Throw the EMP down the hatch toward the wall device.",
+       "job": "Check every office room before the group enters.",
+       "prep": "Drone Exhibition and leave the drone there.",
+       "early": "Enter Exhibition a few steps behind the hologram.",
+       "mid": "Send the hologram down through the hatch.",
+       "late": "Shoot from the hatch at the Bedroom door.",
+       "say": "Hologram sees one in Bedroom.",
+       "alt": "ying",
+       "swap": "Use Candelas in the rooms and through the hatch."
+      },
+      {
+       "op": "kali",
+       "role": "second",
+       "gear": "Breach Charge",
+       "also": "Hold the long line through Exhibition.",
+       "job": "Open the hatch and break the gadgets below.",
+       "prep": "Drone Work Office and the hatch.",
+       "early": "Stay one room behind the others.",
+       "mid": "Shoot the hatch open and lance what you hear.",
+       "late": "Watch the bathtub side from the hatch.",
+       "say": "Hatch is gone.",
+       "alt": "fuze",
+       "swap": "Put a cluster charge on the hatch."
+      },
+      {
+       "op": "nomad",
+       "role": "flank",
+       "gear": "Stun Grenade",
+       "also": "Throw a stun into Closet before you pass.",
+       "job": "Hold House Entrance and close the stairs behind the team.",
+       "prep": "Drone House Lobby and the Delivery side.",
+       "early": "Wait at House Entrance with Rauora.",
+       "mid": "Put an Airjab at the Delivery side.",
+       "late": "Stay in House Lobby and look at the stairs.",
+       "say": "Airjab at Delivery.",
+       "alt": "gridlock",
+       "swap": "Spread Trax over the floor of House Lobby."
+      },
+      {
+       "op": "rauora",
+       "role": "support",
+       "gear": "Smoke Grenade",
+       "also": "Carry the defuser from the start.",
+       "job": "Shut the door between Bathroom and Bedroom.",
+       "prep": "Drone the door between the bombs.",
+       "early": "Clear House Lobby a step behind Nomad.",
+       "mid": "Fire a panel at the Bathroom door.",
+       "late": "Plant in Bedroom behind the panel.",
+       "say": "Bathroom is closed.",
+       "alt": "capitao",
+       "swap": "Use smoke bolts at the door."
+      }
+     ],
+     "basis": "GameRant says the hatch and Work Office add a vertical side to this site. Our plan makes the whole upper house the first goal.",
+     "summary": "Clear Exhibition, Lounge and Work Office together, then attack from the hatch, House Stairs and the garden in one moment.",
+     "needs": "Three players who clear rooms as a unit and a strict clock.",
+     "prep": "Drones go to Lounge, Exhibition and VIP.",
+     "early": "Three climb from the Terrace side and clear toward the office. Two hold House Entrance.",
+     "mid": "The office group opens the hatch. The entrance pair clears House Lobby.",
+     "late": "At 40 seconds all three groups enter, and the plant goes to Bedroom.",
+     "beat": "A defence with two or three players upstairs.",
+     "planb": "If the upper floor is empty, skip the clear and go to the hatch.",
+     "why": "Roamers have no place left, and defenders below hear steps from every side.",
+     "weak": "The clear can take too long against someone who runs.",
+     "good": "Use it when the enemy likes to fight upstairs."
+    },
+    {
+     "id": "skyscraper-bedroom-bathroom-a-house-party",
+     "name": "House Party",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "beginner",
+     "level": 1,
+     "evidence": "original",
+     "refs": [
+      "wiki"
+     ],
+     "turns": [
+      {
+       "if": "Somebody drops through the hatch",
+       "do": "Shoot the landing place and stay behind the shield."
+      },
+      {
+       "if": "No one is in Bedroom",
+       "do": "Plant right away. Do not look for the fight in Bathroom."
+      }
+     ],
+     "say": [
+      "Lobby is clear, guard the stairs.",
+      "Bedroom is ours, plant."
+     ],
+     "mistakes": [
+      "The guard leaving the stairs to join the fight.",
+      "Three players in the door to Bathroom."
+     ],
+     "bans": [
+      {
+       "op": "blitz",
+       "swap": "blackbeard",
+       "change": "Blackbeard can shoot over the shield but cannot flash the corner."
+      },
+      {
+       "op": "twitch",
+       "swap": "brava",
+       "change": "Brava takes over the traps instead of breaking them."
+      }
+     ],
+     "team": [
+      {
+       "op": "blitz",
+       "role": "entry",
+       "gear": "Breach Charge",
+       "also": "Use the breach charge on a wall if the door is blocked.",
+       "job": "Lead through House Lobby and Bedroom.",
+       "prep": "Drone the entrance and the Bedroom door.",
+       "early": "Enter with the shield up and flash the lobby corner.",
+       "mid": "Flash Bedroom and walk to the far corner.",
+       "late": "Stand in the door to Bathroom.",
+       "say": "Flash in Bedroom.",
+       "alt": "blackbeard",
+       "swap": "Keep the shield up and shoot from it."
+      },
+      {
+       "op": "twitch",
+       "role": "support",
+       "gear": "Claymore",
+       "also": "Leave the claymore at House Entrance.",
+       "job": "Shoot traps in House Lobby and at the bombs.",
+       "prep": "Drive a shock drone through House Lobby.",
+       "early": "Clear the traps before Blitz walks.",
+       "mid": "Send a second drone to the bathtub.",
+       "late": "Watch the Closet door during the plant.",
+       "say": "Lobby traps are gone.",
+       "alt": "brava",
+       "swap": "Capture the traps and leave them on."
+      },
+      {
+       "op": "sens",
+       "role": "flex",
+       "gear": "Frag Grenade",
+       "also": "Throw a frag at the bathtub.",
+       "job": "Hide the plant from anyone in Bathroom.",
+       "prep": "Drone the line from Bathroom to the bomb.",
+       "early": "Walk third and carry the defuser.",
+       "mid": "Roll a screen across the Bathroom door.",
+       "late": "Plant in Bedroom behind the screen.",
+       "say": "Screen up, planting.",
+       "alt": "capitao",
+       "swap": "Shoot a smoke bolt into the door."
+      },
+      {
+       "op": "buck",
+       "role": "second",
+       "gear": "Claymore",
+       "also": "Put the claymore at the Closet door.",
+       "job": "Trade Blitz and open soft walls.",
+       "prep": "Drone Closet. Look at the floor and corners.",
+       "early": "Follow Blitz on his open side.",
+       "mid": "Open the wall beside the Bathroom door.",
+       "late": "Look through the hole at the bathtub.",
+       "say": "I see the bathtub.",
+       "alt": "ash",
+       "swap": "Open the wall by breaching round."
+      },
+      {
+       "op": "lion",
+       "role": "flank",
+       "gear": "Frag Grenade",
+       "also": "Throw the frag up the stairs if someone waits there.",
+       "job": "Guard House Stairs and call every sound.",
+       "prep": "Leave a drone at the top of House Stairs.",
+       "early": "Take a corner in House Lobby.",
+       "mid": "Scan once when Blitz enters Bedroom.",
+       "late": "Stay at the stairs until the round is over.",
+       "say": "Steps above me.",
+       "alt": "gridlock",
+       "swap": "Close the stairs with Trax and stay near them."
+      }
+     ],
+     "basis": "Our own beginner plan through House Entrance, the front door of this half.",
+     "summary": "Enter House Lobby together, leave one player at the stairs, and clear Bedroom before Bathroom.",
+     "needs": "A shield or flashes, and a player who likes to guard.",
+     "prep": "One drone each in House Lobby, Bedroom, Bathroom and on House Stairs.",
+     "early": "Break the entrance door and check for traps. Clear the lobby.",
+     "mid": "The guard stays at the stairs. The others go to Bedroom behind the shield.",
+     "late": "Close or smoke the door to Bathroom and plant.",
+     "beat": "Two or three defenders who stay in the rooms.",
+     "planb": "If the door to Bedroom is held, a pair goes back outside and breaks a wall or a window they can find there.",
+     "why": "Attackers do one room after another and always know where the danger is.",
+     "weak": "The defenders upstairs can use the hatch as a surprise.",
+     "good": "Good for the first attack on this map."
+    },
+    {
+     "id": "skyscraper-bedroom-bathroom-d-claw-and-tub",
+     "name": "Claw and Tub",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "ranked",
+     "level": 2,
+     "evidence": "ranked",
+     "refs": [
+      "recon6",
+      "gamerant"
+     ],
+     "turns": [
+      {
+       "if": "They take House Lobby first",
+       "do": "The upstairs player comes down House Stairs behind them."
+      },
+      {
+       "if": "They take Work Office first",
+       "do": "Drop early and move everybody away from the hatch."
+      }
+     ],
+     "say": [
+      "Coming down the hatch.",
+      "Wall is open, gas next."
+     ],
+     "mistakes": [
+      "The upstairs player fighting to the end.",
+      "Two players at the bathtub."
+     ],
+     "bans": [
+      {
+       "op": "kaid",
+       "swap": "mute",
+       "change": "Mute covers the wall but has to hide his jammers from grenades through the hatch."
+      },
+      {
+       "op": "smoke",
+       "swap": "goyo",
+       "change": "Put a Volcán next to the Bedroom wall and shoot it during the plant."
+      }
+     ],
+     "team": [
+      {
+       "op": "kaid",
+       "role": "deny",
+       "gear": "Nitro Cell",
+       "also": "Throw the Nitro Cell at the plant from Bathroom.",
+       "job": "Protect the outside wall of Bedroom.",
+       "prep": "Reinforce the wall and place a claw over it.",
+       "early": "Stay in Bathroom and listen for the wall.",
+       "mid": "Replace the claw if the first is destroyed.",
+       "late": "Hold the door between the bombs.",
+       "say": "One claw left.",
+       "alt": "mute",
+       "swap": "Jam the wall and watch it from Bathroom."
+      },
+      {
+       "op": "lesion",
+       "role": "area",
+       "gear": "Bulletproof Camera",
+       "also": "Place the camera at House Entrance.",
+       "job": "Slow House Lobby and the stairs.",
+       "prep": "Throw mines behind the entrance door and at the stairs.",
+       "early": "Hold the site door toward House Lobby.",
+       "mid": "Shoot at players slowed by a needle.",
+       "late": "Add a mine at the Bedroom door.",
+       "say": "Needle in House Lobby.",
+       "alt": "frost",
+       "swap": "Put mats behind the door and below the stairs."
+      },
+      {
+       "op": "pulse",
+       "role": "roam",
+       "gear": "Observation Blocker",
+       "also": "Hide the open hatch from drones.",
+       "job": "Hold Work Office and tell the team what is above and below.",
+       "prep": "Open the hatch and reinforce the outside office wall.",
+       "early": "Scan House Stairs from the office.",
+       "mid": "Drop into Bedroom when two attackers are near.",
+       "late": "Scan the garden wall for the breacher.",
+       "say": "Two on House Stairs, dropping.",
+       "alt": "valkyrie",
+       "swap": "Leave a camera in the office and drop earlier."
+      },
+      {
+       "op": "smoke",
+       "role": "anchor2",
+       "gear": "Barbed Wire",
+       "also": "Wire the floor beside the Bedroom wall.",
+       "job": "Deny the plant at the hole.",
+       "prep": "Put wire where the wall will open.",
+       "early": "Stay in Bathroom away from the door.",
+       "mid": "Throw gas when they step inside.",
+       "late": "Use the last canister for the defuser.",
+       "say": "Gas at the hole.",
+       "alt": "goyo",
+       "swap": "Burn the same place with a Volcán."
+      },
+      {
+       "op": "thunderbird",
+       "role": "anchor",
+       "gear": "Deployable Shield",
+       "also": "Place the shield between the bathtub and the door.",
+       "job": "Hold Bathroom and heal the team.",
+       "prep": "Set a station next to the bathtub.",
+       "early": "Watch Closet and the site door.",
+       "mid": "Call friends to the station after each fight.",
+       "late": "Peek the plant after the gas.",
+       "say": "Heal in Bathroom.",
+       "alt": "doc",
+       "swap": "Heal by hand and hold the same place."
+      }
+     ],
+     "basis": "Aaron Henry's guide protects the Bedroom wall and uses mines. GameRant names the bathtub as cover and the hatch as a help. We join them into one plan.",
+     "summary": "Protect the wall, slow House Lobby, and hold Bedroom from Bathroom with one friend above the hatch.",
+     "needs": "An upstairs player who knows when to drop.",
+     "prep": "Reinforce the Bedroom wall. Open the hatch from above and the way between the bombs.",
+     "early": "One above, one in House Lobby, one in Closet, two in Bathroom.",
+     "mid": "The upstairs player drops when the office is attacked from two sides.",
+     "late": "Use gas and a Nitro Cell on the Bedroom plant.",
+     "beat": "Teams that start at the garden wall.",
+     "planb": "If the wall opens early, everyone plays Bathroom, Closet and House Lobby.",
+     "why": "Every plant in Bedroom can be reached from three directions.",
+     "weak": "An open hatch without its owner becomes an attacker's angle.",
+     "good": "Your default for this site."
+    },
+    {
+     "id": "skyscraper-bedroom-bathroom-d-owners-of-the-office",
+     "name": "Owners of the Office",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "coordinated",
+     "level": 3,
+     "evidence": "original",
+     "refs": [
+      "gamerant"
+     ],
+     "turns": [
+      {
+       "if": "They rush the garden wall",
+       "do": "Two upstairs players drop at once, the third takes House Lobby."
+      },
+      {
+       "if": "They come over Terrace",
+       "do": "Hold Exhibition from the office and VIP."
+      }
+     ],
+     "say": [
+      "Office is ours, stairs held.",
+      "Wall below, two of us drop."
+     ],
+     "mistakes": [
+      "All three watching the same doorway.",
+      "Shooting down the hatch while a friend stands in Bedroom."
+     ],
+     "bans": [
+      {
+       "op": "castle",
+       "swap": "azami",
+       "change": "Azami closes most of the Terrace door and can still shoot past it."
+      },
+      {
+       "op": "oryx",
+       "swap": "vigil",
+       "change": "Vigil cannot climb back up the hatch, so he drops only once."
+      }
+     ],
+     "team": [
+      {
+       "op": "castle",
+       "role": "flex",
+       "gear": "Bulletproof Camera",
+       "also": "Watch the garden wall by camera from the office.",
+       "job": "Close Terrace and make the office easier to hold.",
+       "prep": "Put a panel on the Terrace door and one in Lounge.",
+       "early": "Hold Exhibition from beside the panel.",
+       "mid": "Go back to the office when a panel breaks.",
+       "late": "Look down the hatch and shoot at the planter.",
+       "say": "Terrace panel is hit.",
+       "alt": "azami",
+       "swap": "Use barriers at the same doors."
+      },
+      {
+       "op": "oryx",
+       "role": "roam",
+       "gear": "Barbed Wire",
+       "also": "Wire House Stairs before the round.",
+       "job": "Move between Bedroom and Work Office through the hatch.",
+       "prep": "Open the hatch and test the climb.",
+       "early": "Hold the top of House Stairs.",
+       "mid": "Drop when the garden wall is hit.",
+       "late": "Climb back or dash into the planter.",
+       "say": "Going down the hatch.",
+       "alt": "vigil",
+       "swap": "Hold the stairs and drop once."
+      },
+      {
+       "op": "ela",
+       "role": "shallow",
+       "gear": "Barbed Wire",
+       "also": "Wire VIP with your own coil.",
+       "job": "Defend VIP and the top of the stairs.",
+       "prep": "Stick mines in VIP and halfway down the stairs.",
+       "early": "Stand in Lounge and wait for a blast.",
+       "mid": "Push stunned players on the stairs.",
+       "late": "Go down House Stairs behind the attackers.",
+       "say": "Blast on the stairs.",
+       "alt": "kapkan",
+       "swap": "Trap the VIP door and the stairs door."
+      },
+      {
+       "op": "bandit",
+       "role": "deny",
+       "gear": "Nitro Cell",
+       "also": "Throw the Nitro Cell through the hole.",
+       "job": "Keep the Bedroom wall closed for the upstairs team.",
+       "prep": "Reinforce the wall and set the batteries.",
+       "early": "Stay at the wall and listen for charges.",
+       "mid": "Trick once, then go to Closet.",
+       "late": "Come out of Closet when the others drop.",
+       "say": "Wall is still closed.",
+       "alt": "kaid",
+       "swap": "Use a claw and stay in Closet from the start."
+      },
+      {
+       "op": "maestro",
+       "role": "anchor",
+       "gear": "Observation Blocker",
+       "also": "Hide one Evil Eye from drones.",
+       "job": "Hold both bombs with your two turrets.",
+       "prep": "Place one Evil Eye in Bedroom and one in House Lobby.",
+       "early": "Sit in Bathroom and use the turrets.",
+       "mid": "Tell the upstairs team which side is attacked.",
+       "late": "Laser the planter until they arrive.",
+       "say": "Turret sees the wall, two inside.",
+       "alt": "echo",
+       "swap": "Use a Yokai in Bedroom and wait for the plant."
+      }
+     ],
+     "basis": "Our own plan. It starts from GameRant's advice to open the hatch and use Work Office for vertical defence.",
+     "summary": "Three defenders live in Work Office, VIP and House Stairs. Two below only have to stop the wall.",
+     "needs": "Three players who can hold rooms without help from below.",
+     "prep": "Reinforce the office wall and the Bedroom wall. Open the hatch.",
+     "early": "Close Terrace with a panel. Hold the stairs from two sides.",
+     "mid": "When the attackers finally breach below, shoot down the hatch and send one player down House Stairs.",
+     "late": "Two drop, one stays above. The plant is attacked from three heights.",
+     "beat": "Teams that send three players to clear the office.",
+     "planb": "If two upstairs players die, the last one drops at once.",
+     "why": "The attackers must win the upper floor before the garden wall is safe for them.",
+     "weak": "A quick breach with five players meets only two defenders below.",
+     "good": "Good if they needed a long time to clear upstairs in earlier rounds."
+    },
+    {
+     "id": "skyscraper-bedroom-bathroom-d-bathroom-first-aid",
+     "name": "Bathroom First Aid",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "beginner",
+     "level": 1,
+     "evidence": "original",
+     "refs": [
+      "gamerant"
+     ],
+     "turns": [
+      {
+       "if": "They open the hatch",
+       "do": "Stay in Bathroom. The angle does not reach far into it."
+      },
+      {
+       "if": "They enter only by House Lobby",
+       "do": "Move the Closet player to that door."
+      }
+     ],
+     "say": [
+      "Trap in Bedroom, two inside.",
+      "Now, both sides."
+     ],
+     "mistakes": [
+      "Going into Bedroom to finish a hurt attacker.",
+      "The Closet player shooting too early."
+     ],
+     "bans": [
+      {
+       "op": "kapkan",
+       "swap": "thorn",
+       "change": "Shells warn with a sound before they burst, so shoot during that moment."
+      },
+      {
+       "op": "jager",
+       "swap": "wamai",
+       "change": "Nets do not come back, so save one for Bathroom."
+      }
+     ],
+     "team": [
+      {
+       "op": "kapkan",
+       "role": "area",
+       "gear": "Bulletproof Camera",
+       "also": "Watch the garden with the camera.",
+       "job": "Trap every door and window of Bedroom.",
+       "prep": "Put traps on the site door and the Bedroom frames.",
+       "early": "Stay in Bathroom and count the traps by ear.",
+       "mid": "Move a spare trap to the Closet door.",
+       "late": "Tell the team which trap is still there.",
+       "say": "Trap on the site door is gone.",
+       "alt": "thorn",
+       "swap": "Place shells beside the same door frames."
+      },
+      {
+       "op": "jager",
+       "role": "support",
+       "gear": "Observation Blocker",
+       "also": "Block drones at the site door.",
+       "job": "Protect the Bathroom group from grenades.",
+       "prep": "Place ADS beside the bathtub and the door.",
+       "early": "Watch the door between the bombs.",
+       "mid": "Pick up and move an ADS if it is empty.",
+       "late": "Push into Bedroom with the Closet player.",
+       "say": "They are throwing into Bathroom.",
+       "alt": "wamai",
+       "swap": "Use nets around the bathtub instead of ADS."
+      },
+      {
+       "op": "doc",
+       "role": "anchor",
+       "gear": "Barbed Wire",
+       "also": "Wire the way from Bedroom into Bathroom.",
+       "job": "Keep three people healthy in Bathroom.",
+       "prep": "Open the wall between Bathroom and Closet if it is soft.",
+       "early": "Stay beside the bathtub, out of the door line.",
+       "mid": "Heal the site door player first.",
+       "late": "Call the common push into Bedroom.",
+       "say": "Come to the bathtub for healing.",
+       "alt": "rook",
+       "swap": "Give armor and stay at the bathtub."
+      },
+      {
+       "op": "noor",
+       "role": "projectile",
+       "gear": "Barbed Wire",
+       "also": "Wire the floor in front of the Bedroom bomb.",
+       "job": "Burn attackers in Bedroom through the wall.",
+       "prep": "Learn from Bathroom where the bomb is behind the wall.",
+       "early": "Hold Bathroom with a view of the door.",
+       "mid": "Fire through the wall when a trap goes off.",
+       "late": "Fire at the defuser and wait for the flames.",
+       "say": "Fire through the wall.",
+       "alt": "tachanka",
+       "swap": "Bounce fire through the door between the rooms."
+      },
+      {
+       "op": "alibi",
+       "role": "shallow",
+       "gear": "Proximity Alarm",
+       "also": "Put the alarm in House Lobby.",
+       "job": "Hide in Closet and confuse people in Bedroom.",
+       "prep": "Put holograms in Bedroom and at the site door.",
+       "early": "Sit in Closet and do not move.",
+       "mid": "Wait until they shoot a hologram.",
+       "late": "Come out when Doc calls the push.",
+       "say": "They shoot at the hologram.",
+       "alt": "frost",
+       "swap": "Put mats in Bedroom and hide in Closet."
+      }
+     ],
+     "basis": "Our own simple setup. GameRant points out that Bathroom joins Bedroom and has a bathtub for cover.",
+     "summary": "Close the wall and the hatch, leave Bedroom to the traps, and defend from Bathroom and House Lobby's door.",
+     "needs": "Players who let the attackers come.",
+     "prep": "Reinforce the Bedroom wall and the hatch. Fill Bedroom with traps.",
+     "early": "Three in Bathroom, one in Closet, one at the site door.",
+     "mid": "Do not enter Bedroom. Shoot at people who stop at traps.",
+     "late": "Attack the planter from Bathroom and Closet at the same time.",
+     "beat": "Groups without drones.",
+     "planb": "If they flood Bathroom with grenades, leave to Closet and House Lobby.",
+     "why": "The attackers have to cross trapped ground before they see you.",
+     "weak": "Good drone work removes the traps, and then Bedroom is free.",
+     "good": "Good for teams that lose defenders early."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "ubi-map",
+   "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/maps/skyscraper",
+   "kind": "official",
+   "claim": "Lists the map as reworked in December 2025 and playable in Quick Match, Unranked and Team Deathmatch.",
+   "accessed": "2026-12-31"
+  },
+  {
+   "id": "ubi-y10s4",
+   "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/seasons/tenfoldpursuit",
+   "kind": "official",
+   "claim": "The December 2025 modernization brought lighting, shadows, 4K textures and destructible ingredients. No layout change is listed.",
+   "accessed": "2026-12-31"
+  },
+  {
+   "id": "ubi-y5s4",
+   "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/seasons/neondawn",
+   "kind": "official",
+   "claim": "The 2020 rework: roof rappel, Dragon turned into an inside bridge between house and restaurant, some entries blocked and part of the balcony removed.",
+   "accessed": "2026-12-31"
+  },
+  {
+   "id": "wiki",
+   "url": "https://rainbowsix.fandom.com/wiki/Skyscraper_(Siege)",
+   "kind": "community",
+   "claim": "Lists the four site pairs, the spawns and the rooms changed in the 2020 rework. Older than December 2025, which lists no layout change.",
+   "accessed": "2026-12-31"
+  },
+  {
+   "id": "pcgamesn",
+   "url": "https://www.pcgamesn.com/rainbow-six-siege/neon-dawn-update",
+   "kind": "guide",
+   "claim": "2020 hands-on: roof access, fewer balcony runouts, more routes between the floors. Older than December 2025, kept for layout only.",
+   "accessed": "2026-12-31"
+  },
+  {
+   "id": "gamerant",
+   "url": "https://gamerant.com/rainbow-six-siege-skyscraper-map-tips/",
+   "kind": "guide",
+   "claim": "Guide to the reworked map: the hatches to Geisha and Work Office, the south Office wall, the Geisha outside walls, the VIP and Lounge approaches. Older than December 2025, kept for layout only.",
+   "accessed": "2026-12-31"
+  },
+  {
+   "id": "recon6",
+   "url": "https://r6coaching.com/guides/skyscraper.html",
+   "kind": "guide",
+   "claim": "Aaron Henry's October 2026 guide: site pairs, spawns, the outside Kitchen and Office walls, the Bedroom wall from the balcony and Tea Room pressure from the roof.",
+   "accessed": "2026-12-31"
+  },
+  {
+   "id": "ss-office",
+   "url": "https://siegestrats.com/strats/skyscraper-main-wall-pressure-amaru-back-door",
+   "kind": "guide",
+   "claim": "Siege Strats plan from creators' guides: outside Office wall, soft VIP wall and a late entry from the far side. Some videos behind it are older than December 2025, so only layout facts are kept.",
+   "accessed": "2026-12-31"
+  },
+  {
+   "id": "ss-karaoke",
+   "url": "https://siegestrats.com/strats/skyscraper-karaoke-night-vision-five-eyes-on-the-black",
+   "kind": "guide",
+   "claim": "Siege Strats plan based on Alka's 2023 walkthrough: Helipad side, Black Stairs, Karaoke plant with cameras, Shrine's long angle. Older than December 2025, kept for layout only.",
+   "accessed": "2026-12-31"
+  },
+  {
+   "id": "peekaboo",
+   "url": "https://peekaboor6.com/blog/best-spawn-peeks-skyscraper",
+   "kind": "community",
+   "claim": "Player list of outside peeks: Shrine, Closet, Toilet, House Lobby and Kitchen windows and the Black Stairs door.",
+   "accessed": "2026-12-31"
+  }
+ ],
+ "unsure": [
+  "Which room lies above BBQ and Restaurant on the reworked map was not confirmed. Older floor plans put Karaoke over BBQ and Tea Room over Restaurant.",
+  "How many windows the Bedroom and Bathroom have today is described differently in the sources. The 2020 rework removed several.",
+  "Where Shrine connects to Karaoke is only described as a long angle, so plans tell you to check it with a drone.",
+  "The rooms at the top of the House Stairs and Main Stairs are taken from older floor plans that kept most of the map.",
+  "Whether the bomb pair is labelled Work Office or Office depends on the source. Ubisoft match pages use Exhibition Room and Work Office."
+ ],
+ "checked": "2026-12-31"
+}

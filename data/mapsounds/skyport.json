@@ -1,0 +1,50 @@
+{
+ "env": "skyport",
+ "game": "apex",
+ "audio": [
+  {
+   "id": "hear-heading",
+   "name": "Terrace Traffic",
+   "kind": "heading",
+   "stand": "garden"
+  },
+  {
+   "id": "hear-signal",
+   "name": "Apron Bustle",
+   "kind": "signal",
+   "stand": "apron"
+  },
+  {
+   "id": "hear-gear",
+   "name": "Arrivals Clatter",
+   "kind": "gear",
+   "stand": "hall"
+  },
+  {
+   "id": "hear-routes",
+   "name": "Two Squads",
+   "kind": "routes",
+   "stand": "garden"
+  }
+ ],
+ "both": [
+  {
+   "id": "hear-enter",
+   "name": "Arrivals Read",
+   "kind": "enter",
+   "stand": "hall"
+  },
+  {
+   "id": "hear-noise",
+   "name": "Freight Patience",
+   "kind": "noise",
+   "stand": "freight"
+  },
+  {
+   "id": "hear-sight",
+   "name": "Apron Snap",
+   "kind": "sight",
+   "stand": "far"
+  }
+ ]
+}

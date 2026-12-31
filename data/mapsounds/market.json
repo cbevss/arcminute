@@ -1,0 +1,50 @@
+{
+ "env": "market",
+ "game": "valorant",
+ "audio": [
+  {
+   "id": "hear-blocked",
+   "name": "Warehouse Leaks",
+   "kind": "blocked",
+   "stand": "ware"
+  },
+  {
+   "id": "hear-follow",
+   "name": "Warehouse Prowler",
+   "kind": "follow",
+   "stand": "ware"
+  },
+  {
+   "id": "hear-exit",
+   "name": "Fish Hall Entries",
+   "kind": "exit",
+   "stand": "hall"
+  },
+  {
+   "id": "hear-gear",
+   "name": "Market Clatter",
+   "kind": "gear",
+   "stand": "stalls"
+  }
+ ],
+ "both": [
+  {
+   "id": "hear-knock",
+   "name": "Stall Gate Knock",
+   "kind": "knock",
+   "stand": "stalls"
+  },
+  {
+   "id": "hear-sight",
+   "name": "Quay Snap",
+   "kind": "sight",
+   "stand": "quay"
+  },
+  {
+   "id": "hear-trail",
+   "name": "Net Lane Shadow",
+   "kind": "trail",
+   "stand": "nets"
+  }
+ ]
+}

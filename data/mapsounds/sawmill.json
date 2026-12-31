@@ -1,0 +1,38 @@
+{
+ "env": "sawmill",
+ "game": "hunt",
+ "audio": [
+  {
+   "id": "hear-ground",
+   "name": "Marsh Footing",
+   "kind": "ground",
+   "stand": "pen"
+  },
+  {
+   "id": "hear-nearfar",
+   "name": "Timber Yard Distance",
+   "kind": "nearfar",
+   "stand": "timber"
+  },
+  {
+   "id": "hear-locate",
+   "name": "Mill Yard Ear",
+   "kind": "locate",
+   "stand": "millyard"
+  }
+ ],
+ "both": [
+  {
+   "id": "hear-sight",
+   "name": "Back Field Snap",
+   "kind": "sight",
+   "stand": "field"
+  },
+  {
+   "id": "hear-noise",
+   "name": "Cart Track Patience",
+   "kind": "noise",
+   "stand": "track"
+  }
+ ]
+}

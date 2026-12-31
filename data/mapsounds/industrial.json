@@ -1,0 +1,68 @@
+{
+ "env": "industrial",
+ "game": "r6siege",
+ "audio": [
+  {
+   "id": "hear-room",
+   "name": "Rooms off the Spine",
+   "kind": "room",
+   "stand": "spine"
+  },
+  {
+   "id": "hear-stair",
+   "name": "Tunnel Stairs",
+   "kind": "stair",
+   "stand": "tunnel"
+  },
+  {
+   "id": "hear-partition",
+   "name": "Laboratory Walls",
+   "kind": "partition",
+   "stand": "lab"
+  },
+  {
+   "id": "hear-blocked",
+   "name": "Break Room Leaks",
+   "kind": "blocked",
+   "stand": "break"
+  },
+  {
+   "id": "hear-door",
+   "name": "Production Hall Doors",
+   "kind": "door",
+   "stand": "hall"
+  },
+  {
+   "id": "hear-gear",
+   "name": "Loading Bay Clatter",
+   "kind": "gear",
+   "stand": "bay"
+  }
+ ],
+ "both": [
+  {
+   "id": "hear-enter",
+   "name": "Bay Ambush",
+   "kind": "enter",
+   "stand": "bay"
+  },
+  {
+   "id": "hear-above",
+   "name": "Gallery Stack",
+   "kind": "above",
+   "stand": "gallery"
+  },
+  {
+   "id": "hear-knock",
+   "name": "Office Knock",
+   "kind": "knock",
+   "stand": "office"
+  },
+  {
+   "id": "hear-trail",
+   "name": "Spine Shadow",
+   "kind": "trail",
+   "stand": "spine"
+  }
+ ]
+}

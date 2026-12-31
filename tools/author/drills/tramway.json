@@ -1,0 +1,68 @@
+{
+ "env": "tramway",
+ "game": "overwatch2",
+ "aim": [
+  {
+   "skip": [],
+   "id": "track",
+   "name": "Flower Market Runner",
+   "kind": "track",
+   "at": [
+    -11.2,
+    0,
+    4.1,
+    180
+   ],
+   "why": "",
+   "seed": 1,
+   "game": ""
+  },
+  {
+   "skip": [],
+   "id": "air",
+   "name": "Fountain Court Launch",
+   "kind": "air",
+   "at": [
+    0,
+    1,
+    12,
+    0
+   ],
+   "why": "",
+   "seed": 1,
+   "game": ""
+  },
+  {
+   "skip": [],
+   "id": "lead",
+   "name": "Leading Along the Tram Tracks",
+   "kind": "lead",
+   "at": [
+    2,
+    0,
+    -34,
+    0
+   ],
+   "why": "",
+   "seed": 1,
+   "game": ""
+  },
+  {
+   "skip": [],
+   "id": "identify",
+   "name": "Passenger or Threat",
+   "kind": "identify",
+   "at": [
+    -1.9,
+    0,
+    -36.4,
+    0
+   ],
+   "why": "",
+   "seed": 1,
+   "game": ""
+  }
+ ],
+ "audio": [],
+ "both": []
+}

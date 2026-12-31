@@ -1,0 +1,123 @@
+{
+ "schema": "arcminute.siege-map/1",
+ "id": "close-quarter",
+ "name": "Close Quarter",
+ "about": "Close Quarter is a Team Deathmatch map with no bomb sites, built around a circular flow, so use it to warm up your aim and movement before ranked. Pick one skill for each match, such as keeping your crosshair at head height or landing the first shot, and judge the match by that skill and not by the score. Keep moving around the loop, clear one angle at a time, and change your position after every kill because enemies come back into play. Take some fights from below and some from above, then stop after two or three matches while your hands are still fresh.",
+ "version": "June 2022 release (Operation Vector Glare). The Y11S4 patch notes list no change to it.",
+ "floors": [
+  {
+   "id": "1F",
+   "name": "Lower level",
+   "rooms": [
+    {
+     "name": "Lower Center",
+     "alt": [
+      "Lower Centre"
+     ],
+     "note": "Landmark call for the middle of the lower level."
+    },
+    {
+     "name": "Container Lane",
+     "alt": [
+      "Containers"
+     ],
+     "note": "Landmark call for the lane with the containers."
+    },
+    {
+     "name": "Workshop Side",
+     "alt": [
+      "Workshop"
+     ],
+     "note": "Landmark call for the workshop side of the lower level."
+    },
+    {
+     "name": "Tunnel",
+     "alt": [],
+     "note": "Landmark call on the lower level."
+    },
+    {
+     "name": "Stairs",
+     "alt": [],
+     "note": "Call for a player at the stairs on the lower level. Add the nearest colour."
+    }
+   ]
+  },
+  {
+   "id": "2F",
+   "name": "Upper level",
+   "rooms": [
+    {
+     "name": "Upper Catwalk",
+     "alt": [
+      "Catwalk"
+     ],
+     "note": "Call for a player on a catwalk. Add a colour or landmark if two look alike."
+    },
+    {
+     "name": "Bridge",
+     "alt": [],
+     "note": "Landmark call on the upper level."
+    },
+    {
+     "name": "Balcony",
+     "alt": [],
+     "note": "Landmark call on the upper level."
+    },
+    {
+     "name": "Top Stairs",
+     "alt": [
+      "Top of the stairs"
+     ],
+     "note": "Call for a player at the top of the stairs."
+    }
+   ]
+  }
+ ],
+ "links": [],
+ "spawns": [],
+ "sites": [],
+ "sources": [
+  {
+   "id": "ubi-map",
+   "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/maps/close-quarter",
+   "kind": "official",
+   "claim": "Close Quarter was released in June 2022 for Team Deathmatch only. It is a Team Rainbow training facility with a circular flow and a mix of lines of sight.",
+   "accessed": "2026-12-31"
+  },
+  {
+   "id": "ubi-y7s2",
+   "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/seasons/vectorglare",
+   "kind": "official",
+   "claim": "Operation Vector Glare introduced it as the first dedicated Team Deathmatch map, focused on movement and not on defence setups.",
+   "accessed": "2026-12-31"
+  },
+  {
+   "id": "ubi-y11s4",
+   "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/seasons/vitalsignal",
+   "kind": "official",
+   "claim": "The Y11S4 patch notes do not mention Close Quarter.",
+   "accessed": "2026-12-31"
+  },
+  {
+   "id": "playhub",
+   "url": "https://playhub.com/blog/r6/map-callouts-guide-741595",
+   "kind": "guide",
+   "claim": "A 2026 callout guide that splits the map into a lower and an upper level and gives the nine landmark calls used here.",
+   "accessed": "2026-12-31"
+  },
+  {
+   "id": "dexerto-tdm",
+   "url": "https://www.dexerto.com/gaming/rainbow-six-tdm-team-deathmatch-guide-1766365/",
+   "kind": "guide",
+   "claim": "An older Team Deathmatch guide from before this map. Only its general advice is used: practise aim, not winning, and keep moving.",
+   "accessed": "2026-12-31"
+  }
+ ],
+ "unsure": [
+  "The room names. All nine come from one callout guide, which gives them as landmark calls. We found no second source and no list of the names the game shows on screen.",
+  "How the landmarks connect, and how many stairs or catwalks there are. This guide lists no links for that reason.",
+  "Where players come back into play. Ubisoft's pages do not say, so no spawn names are listed.",
+  "The current Team Deathmatch time limit, score limit and allowed gadgets. The guide we found is older than this map."
+ ],
+ "checked": "2026-12-31"
+}

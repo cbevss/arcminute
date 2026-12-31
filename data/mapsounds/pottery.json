@@ -1,0 +1,38 @@
+{
+ "env": "pottery",
+ "game": "fortnite",
+ "audio": [
+  {
+   "id": "hear-whichfloor",
+   "name": "Kiln Tower Floors",
+   "kind": "whichfloor",
+   "stand": "drying"
+  },
+  {
+   "id": "hear-levels",
+   "name": "Over the Painter's House",
+   "kind": "levels",
+   "stand": "studio"
+  },
+  {
+   "id": "hear-count",
+   "name": "Kiln Court Headcount",
+   "kind": "count",
+   "stand": "court"
+  }
+ ],
+ "both": [
+  {
+   "id": "hear-above",
+   "name": "Tower Drop",
+   "kind": "above",
+   "stand": "glaze"
+  },
+  {
+   "id": "hear-sight",
+   "name": "Upper Street Snap",
+   "kind": "sight",
+   "stand": "street"
+  }
+ ]
+}

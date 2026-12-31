@@ -1,0 +1,50 @@
+{
+ "env": "sandstone",
+ "game": "cs2",
+ "audio": [
+  {
+   "id": "hear-heading",
+   "name": "Middle Traffic",
+   "kind": "heading",
+   "stand": "mid"
+  },
+  {
+   "id": "hear-nearfar",
+   "name": "Long Range Ear",
+   "kind": "nearfar",
+   "stand": "long"
+  },
+  {
+   "id": "hear-count",
+   "name": "B Rush Count",
+   "kind": "count",
+   "stand": "siteb"
+  },
+  {
+   "id": "hear-locate",
+   "name": "Rotation Ear",
+   "kind": "locate",
+   "stand": "ct"
+  }
+ ],
+ "both": [
+  {
+   "id": "hear-enter",
+   "name": "A Site Read",
+   "kind": "enter",
+   "stand": "sitea"
+  },
+  {
+   "id": "hear-noise",
+   "name": "Middle Patience",
+   "kind": "noise",
+   "stand": "mid"
+  },
+  {
+   "id": "hear-trail",
+   "name": "Tunnel Shadow",
+   "kind": "trail",
+   "stand": "tunnel"
+  }
+ ]
+}

@@ -1,0 +1,3429 @@
+{
+ "schema": "arcminute.siege-map/1",
+ "id": "presidential-plane",
+ "name": "Presidential Plane",
+ "about": "Presidential Plane is one long tube on a London runway. Almost everything important happens on the passenger floor, which has a single long hallway and small rooms beside it. There are few outside openings, so soft inside walls, hatches and the overhead passage are how attackers avoid the obvious line.",
+ "version": "2015 base game layout",
+ "floors": [
+  {
+   "id": "1F",
+   "name": "Cargo floor",
+   "rooms": [
+    {
+     "name": "Cargo Hold",
+     "alt": [
+      "Military Seating"
+     ],
+     "note": "Rear bomb room with one outside opening and a hatch above."
+    },
+    {
+     "name": "Luggage Hold",
+     "alt": [
+      "Cargo"
+     ],
+     "note": "Front bomb room with a hatch above."
+    },
+    {
+     "name": "Storage",
+     "alt": [
+      "Cargo Room A"
+     ],
+     "note": "Between the two holds, with a soft wall to each and a hatch above."
+    },
+    {
+     "name": "Service Corridor",
+     "alt": [
+      "Side Hall"
+     ],
+     "note": "Narrow passage beside Storage with a door to each hold."
+    },
+    {
+     "name": "First Aid Station",
+     "alt": [
+      "First Aid"
+     ],
+     "note": "In front of Luggage Hold."
+    },
+    {
+     "name": "Technical Seating",
+     "alt": [
+      "Hidden corridor"
+     ],
+     "note": "Closed space beside First Aid Station with soft walls and no door."
+    },
+    {
+     "name": "Cargo Front Entrance",
+     "alt": [
+      "Cargo Entrance"
+     ],
+     "note": "Front end with outside openings on both sides."
+    },
+    {
+     "name": "Front Stairs",
+     "alt": [],
+     "note": "From the front of the cargo floor to the passenger floor."
+    },
+    {
+     "name": "Back Stairs",
+     "alt": [],
+     "note": "At the tail, behind Cargo Hold."
+    }
+   ]
+  },
+  {
+   "id": "2F",
+   "name": "Passenger floor",
+   "rooms": [
+    {
+     "name": "Executive Office",
+     "alt": [
+      "President Office"
+     ],
+     "note": "Bomb room in the nose. Its only door leads to Front Hallway."
+    },
+    {
+     "name": "Front Hallway",
+     "alt": [],
+     "note": "In front of the office, with an outside door and a hatch above."
+    },
+    {
+     "name": "Meeting Room",
+     "alt": [],
+     "note": "Bomb room with soft walls toward Front Hallway and the stairs side."
+    },
+    {
+     "name": "Pantry",
+     "alt": [
+      "Kitchen Prep"
+     ],
+     "note": "Beside Front Stairs, behind Meeting Room."
+    },
+    {
+     "name": "Kitchen",
+     "alt": [],
+     "note": "Behind Pantry."
+    },
+    {
+     "name": "Executive Hallway",
+     "alt": [
+      "Long hallway"
+     ],
+     "note": "Runs along one side of the passenger floor. The rear part has its own outside door."
+    },
+    {
+     "name": "Laundry",
+     "alt": [],
+     "note": "Small room between Kitchen and Change Room."
+    },
+    {
+     "name": "Change Room",
+     "alt": [
+      "Changing Room"
+     ],
+     "note": "In front of Executive Bedroom, above Luggage Hold."
+    },
+    {
+     "name": "Executive Bedroom",
+     "alt": [
+      "Bedroom President"
+     ],
+     "note": "Bomb room next to the long hallway."
+    },
+    {
+     "name": "Staff Section",
+     "alt": [
+      "Seating Staff"
+     ],
+     "note": "Bomb room behind the bedroom, with a hatch above."
+    },
+    {
+     "name": "Ladder Room",
+     "alt": [],
+     "note": "Has a ladder up to the overhead passage."
+    },
+    {
+     "name": "Security Room",
+     "alt": [],
+     "note": "Behind Staff Section, above Cargo Hold."
+    },
+    {
+     "name": "Press Section A",
+     "alt": [
+      "Seating Journalist A",
+      "Press A"
+     ],
+     "note": "Rows of seats behind Security Room."
+    },
+    {
+     "name": "Press Section B",
+     "alt": [
+      "Seating Journalist B",
+      "Press B"
+     ],
+     "note": "Rows of seats near the tail."
+    },
+    {
+     "name": "Press Bathroom",
+     "alt": [],
+     "note": "Has a second ladder up."
+    },
+    {
+     "name": "Back Caterer",
+     "alt": [
+      "Rear jetway"
+     ],
+     "note": "Outside entry at the tail."
+    }
+   ]
+  },
+  {
+   "id": "3F",
+   "name": "Upper floor",
+   "rooms": [
+    {
+     "name": "Cockpit",
+     "alt": [
+      "Cabin"
+     ],
+     "note": "Front of the upper floor, with a hatch to Front Hallway."
+    },
+    {
+     "name": "Radio Cabin",
+     "alt": [],
+     "note": "Behind Cockpit, above Meeting Room."
+    },
+    {
+     "name": "Cabin Staff",
+     "alt": [],
+     "note": "Small room behind Radio Cabin."
+    },
+    {
+     "name": "Front Caterer",
+     "alt": [
+      "Upper jetway"
+     ],
+     "note": "Outside entry to the upper floor."
+    },
+    {
+     "name": "Cockpit Stairs",
+     "alt": [],
+     "note": "Down to the middle of the passenger floor."
+    },
+    {
+     "name": "Server Room A",
+     "alt": [
+      "Overhead passage"
+     ],
+     "note": "Above Kitchen, Change Room and Executive Bedroom."
+    },
+    {
+     "name": "Server Room B",
+     "alt": [],
+     "note": "Above Staff Section and Security Room."
+    },
+    {
+     "name": "Server Room C",
+     "alt": [
+      "Tail"
+     ],
+     "note": "Tail end with an open skylight."
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": "Luggage Hold",
+   "to": "Change Room",
+   "kind": "hatch",
+   "note": "Drops into the front bomb room."
+  },
+  {
+   "from": "Storage",
+   "to": "Staff Section",
+   "kind": "hatch",
+   "note": "Drops between the two holds."
+  },
+  {
+   "from": "Cargo Hold",
+   "to": "Security Room",
+   "kind": "hatch",
+   "note": "Drops into the rear bomb room."
+  },
+  {
+   "from": "Staff Section",
+   "to": "Server Room B",
+   "kind": "hatch",
+   "note": "From the overhead passage into the bomb room."
+  },
+  {
+   "from": "Executive Hallway",
+   "to": "Server Room A",
+   "kind": "hatch",
+   "note": "Opens over the hallway side near Laundry."
+  },
+  {
+   "from": "Kitchen",
+   "to": "Server Room A",
+   "kind": "hatch",
+   "note": "Opens near the wall between Kitchen and Change Room."
+  },
+  {
+   "from": "Front Hallway",
+   "to": "Cockpit",
+   "kind": "hatch",
+   "note": "Drops between Executive Office and Meeting Room."
+  },
+  {
+   "from": "Front Stairs",
+   "to": "Pantry",
+   "kind": "stairs",
+   "note": "Comes up next to Meeting Room."
+  },
+  {
+   "from": "Back Stairs",
+   "to": "Press Section B",
+   "kind": "stairs",
+   "note": "Comes up near the tail."
+  },
+  {
+   "from": "Kitchen",
+   "to": "Cockpit Stairs",
+   "kind": "stairs",
+   "note": "The upper floor stairs end near the middle of the passenger floor."
+  },
+  {
+   "from": "Ladder Room",
+   "to": "Server Room B",
+   "kind": "stairs",
+   "note": "A ladder that leaves the climber exposed."
+  },
+  {
+   "from": "Press Bathroom",
+   "to": "Server Room C",
+   "kind": "stairs",
+   "note": "The second ladder, close to the tail."
+  }
+ ],
+ "spawns": [
+  "Official Entrance",
+  "Reporter Entrance",
+  "Service Entrance"
+ ],
+ "sites": [
+  {
+   "key": [
+    "Front Hallway touches both bomb rooms with soft walls and has an outside door and a hatch above.",
+    "Executive Office has no second exit, so a defender there needs an opened wall or a teammate in the hallway.",
+    "Meeting Room has a door and a soft section to the front part of Executive Hallway and two soft sections toward Front Stairs and Pantry.",
+    "Radio Cabin is above Meeting Room, and Cockpit is above Front Hallway.",
+    "Front Stairs come up right behind Meeting Room, so the cargo floor is a real way back for defenders."
+   ],
+   "attack": {
+    "mistakes": [
+     "Walking through the outside door of Front Hallway first and alone.",
+     "Dropping through the Cockpit hatch while Meeting Room is still full.",
+     "Planting in the office with the hallway open behind you."
+    ],
+    "counter": [
+     {
+      "if": "Three defenders hold Front Hallway",
+      "do": "Shoot from the hatch and the outside door at the same time, then enter by Pantry."
+     },
+     {
+      "if": "They fight upstairs",
+      "do": "Take Cockpit Stairs from below, so they are caught between two groups."
+     },
+     {
+      "if": "They play from the cargo floor",
+      "do": "Close Front Stairs with a gadget and continue."
+     }
+    ],
+    "plan": "Take the upper floor and the Pantry side, then squeeze Front Hallway from the outside door and the hatch. With the hallway lost, the office is cut off and Meeting Room can be opened from two sides.",
+    "intel": "Drone Front Hallway through the outside door and look at both soft walls. A second drone in Pantry shows if someone waits behind Meeting Room.",
+    "entry": "The outside door of Front Hallway is close to both bombs and always watched. Enter by Front Caterer above, or by Cargo Front Entrance and Front Stairs, and use the front door for pressure.",
+    "utility": "The doorway of Meeting Room is narrow and often blocked. Use explosives from Executive Hallway, not from inside Front Hallway.",
+    "breach": "Open the Meeting Room wall from the Pantry side first. It gives a look across the bomb without standing in the long hallway.",
+    "vertical": "The Cockpit hatch drops between the bombs. Use it for shots and gadgets. Dropping through it is only for the last seconds.",
+    "flank": "Front Stairs and Executive Hallway lead behind you. Put one gadget at the stairs and one look down the long hallway.",
+    "time": "The upper floor takes about forty seconds to clear. Be in Pantry and Cockpit by 1:40.",
+    "plant": "In Meeting Room, plant on the side your Pantry hole can see. In the office, plant only after Front Hallway belongs to you completely.",
+    "post": "An office plant is easy to hold because there is one door. A Meeting Room plant needs a gun in Pantry and one in Front Hallway.",
+    "switch": "If the front is stacked, bring everybody up Front Stairs or down Cockpit Stairs to Pantry and take Meeting Room from behind.",
+    "solo": "Clear the overhead rooms and stay in Cockpit. You see the hallway through the hatch and stop anyone who goes up."
+   },
+   "defend": {
+    "walls": [
+     {
+      "what": "Meeting Room toward Pantry and Front Stairs, both sections",
+      "why": "Attackers behind the room can open the whole length of it",
+      "who": "The denial player"
+     },
+     {
+      "what": "Meeting Room toward Front Hallway",
+      "why": "Closed it splits the bombs, open it saves the office player",
+      "who": "Decide together, open is usually better"
+     },
+     {
+      "what": "Meeting Room toward Executive Hallway",
+      "why": "A side view on the bomb from the long hallway",
+      "who": "The Meeting Room anchor"
+     }
+    ],
+    "mistakes": [
+     "Two players inside the office with a closed wall and one door.",
+     "Looking out of the front door at the runway for the first minute.",
+     "Forgetting the hatch over Front Hallway while rotating."
+    ],
+    "adapt": [
+     {
+      "if": "They take Cockpit",
+      "do": "Move rotations to the walls and stop standing under the hatch."
+     },
+     {
+      "if": "They come through Executive Hallway",
+      "do": "Put two guns on the Meeting Room door and bring the roamer up Front Stairs."
+     },
+     {
+      "if": "They open the Pantry side",
+      "do": "Fall back to Front Hallway and fight the hole from the office."
+     },
+     {
+      "if": "They rush the front door",
+      "do": "Burn it once, then hold from both bomb rooms."
+     }
+    ],
+    "plan": "Join Meeting Room and Executive Office across Front Hallway and defend the hallway from both sides. Close the Pantry side and keep one player above or below to break the squeeze.",
+    "openings": "Open the soft wall of Meeting Room and the one of the office toward Front Hallway. The dead end becomes one large room.",
+    "hatches": "Reinforce the Cockpit hatch. The hallway below it is where all your rotations go.",
+    "vertical": "A defender in Radio Cabin or Cockpit delays the upper floor and hears the jetway. He returns by Cockpit Stairs through the Kitchen.",
+    "intel": "Cameras go to Executive Hallway, Pantry and the outside door. The upper floor can be covered by an alarm.",
+    "deny": "Stand in Meeting Room between the Pantry sections. You can leave through the opened wall into Front Hallway.",
+    "area": "The outside door and the Pantry side are the two entries that need fire or gas. Save one use for the office door after a plant.",
+    "roam": "Use Front Stairs down and Cockpit Stairs up. Both bring you back behind attackers in Pantry or Kitchen.",
+    "anchor": "In the office, stay beside the opened wall and not in the nose. In Meeting Room, use the hallway side corner.",
+    "late": "They must cross Front Hallway for the office or stand in Meeting Room for the other bomb. Shoot from the opposite room.",
+    "retake": "Come from Front Stairs into Pantry and through the outside door together. A lone push through the long hallway is too long.",
+    "solo": "Play Pantry with a trap on Front Stairs. You hear the long hallway, the stairs and the wall behind you."
+   },
+   "ops": {
+    "attack": [
+     {
+      "op": "hibana",
+      "why": "Can open the Cockpit hatch or the Pantry side from a safe distance."
+     },
+     {
+      "op": "buck",
+      "why": "Makes holes from Radio Cabin over Meeting Room."
+     },
+     {
+      "op": "rauora",
+      "why": "A panel on the office door protects a plant in the dead end."
+     },
+     {
+      "op": "kali",
+      "why": "Executive Hallway is one of the few long lines on the map."
+     },
+     {
+      "op": "jackal",
+      "why": "Tracks show if someone went up Cockpit Stairs or down Front Stairs."
+     }
+    ],
+    "defend": [
+     {
+      "op": "mira",
+      "why": "A mirror toward Pantry sees the group behind Meeting Room."
+     },
+     {
+      "op": "goyo",
+      "why": "Fire at the outside door buys time without a player there."
+     },
+     {
+      "op": "valkyrie",
+      "why": "Long hallways give every camera a wide view."
+     },
+     {
+      "op": "jager",
+      "why": "Attackers throw explosives into Front Hallway from the door and the hatch."
+     },
+     {
+      "op": "castle",
+      "why": "A panel on the Meeting Room door closes the long hallway side."
+     }
+    ]
+   },
+   "audio": [
+    {
+     "hear": "A door breaking close to the nose",
+     "means": "Someone tests Front Hallway from outside",
+     "do": "Hold from the two bomb rooms and do not step into the hallway"
+    },
+    {
+     "hear": "Steps above Meeting Room",
+     "means": "They are in Radio Cabin and close to the hatch",
+     "do": "Stop using the middle of Front Hallway"
+    },
+    {
+     "hear": "Boots on Front Stairs",
+     "means": "Friend or flank, they arrive behind Meeting Room",
+     "do": "Ask for a name, then turn the Pantry side player"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Why is Executive Office risky for a defender?",
+     "options": [
+      "It has one door and lies at the end of the plane",
+      "It is above the cargo floor",
+      "It has too many windows",
+      "Its hatch cannot be closed"
+     ],
+     "right": 0,
+     "why": "Everything passes Front Hallway, so without an opened wall you cannot leave."
+    },
+    {
+     "q": "Which room lies over Front Hallway?",
+     "options": [
+      "Server Room A",
+      "Cabin Staff",
+      "Cockpit",
+      "Press Section A"
+     ],
+     "right": 2,
+     "why": "The hatch in Cockpit drops between the two bomb rooms."
+    },
+    {
+     "q": "Which side lets attackers open Meeting Room without standing in the long hallway?",
+     "options": [
+      "The office side",
+      "The Pantry side",
+      "The outside door",
+      "The Cockpit"
+     ],
+     "right": 1,
+     "why": "Two soft sections face Front Stairs and Pantry."
+    },
+    {
+     "q": "What should happen to the soft walls toward Front Hallway in most setups?",
+     "options": [
+      "Reinforce both",
+      "Ignore them",
+      "Electrify the office wall",
+      "Open them for a rotation"
+     ],
+     "right": 3,
+     "why": "Open walls turn the dead end into a space with two positions that support each other."
+    }
+   ],
+   "sense": [
+    {
+     "side": "attack",
+     "state": "1:15 left, 4 against 4. You hold Pantry and Cockpit. The hatch is open. Two defenders are in Front Hallway, one in the office.",
+     "ask": "What comes next?",
+     "options": [
+      {
+       "do": "Open the Pantry side and plant in Meeting Room",
+       "good": "The office player is far from the bomb",
+       "bad": "Front Hallway can still shoot in through the soft wall",
+       "mark": 3
+      },
+      {
+       "do": "Fight Front Hallway from the hatch and the outside door",
+       "good": "Cuts the office off completely",
+       "bad": "You risk two players against prepared angles",
+       "mark": 2
+      },
+      {
+       "do": "Drop smoke into the hallway and run to the office",
+       "good": "The bomb there is easy to hold later",
+       "bad": "Two defenders stand in that smoke",
+       "mark": 1
+      }
+     ],
+     "more": "Whether the fourth defender is below you on the cargo floor",
+     "flip": "With only one defender in the hallway, the direct fight is better"
+    },
+    {
+     "side": "defend",
+     "state": "1:00 left, 3 against 4. The Pantry side is open. You are in Meeting Room, one teammate is in the office, one is on the cargo floor.",
+     "ask": "Where do you go?",
+     "options": [
+      {
+       "do": "Front Hallway, and hold the hole from there",
+       "good": "You keep both bombs in reach",
+       "bad": "The hatch may be open above you",
+       "mark": 3
+      },
+      {
+       "do": "Stay at the bomb and fight the hole",
+       "good": "They cannot plant while you live",
+       "bad": "You stand in their best angle",
+       "mark": 1
+      },
+      {
+       "do": "Join the cargo player and come up behind them",
+       "good": "Two of you hit Pantry from the stairs",
+       "bad": "The office player is alone for a while",
+       "mark": 2
+      }
+     ],
+     "more": "If the outside door is covered by an attacker",
+     "flip": "If the cargo player is already on the stairs, stay and hold the hole for five seconds"
+    }
+   ],
+   "strategies": [
+    {
+     "id": "presidential-plane-meeting-office-a-cockpit-lid",
+     "name": "Lid over the Hallway",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "ranked",
+     "level": 2,
+     "evidence": "original",
+     "refs": [],
+     "turns": [
+      {
+       "if": "The hatch is denied",
+       "do": "Open soft floor over Meeting Room and skip the hatch."
+      },
+      {
+       "if": "The upper floor is defended by two",
+       "do": "The Pantry pair goes up Cockpit Stairs behind them."
+      }
+     ],
+     "say": [
+      "Hatch open, hallway is empty",
+      "Pantry wall now, plant right side"
+     ],
+     "mistakes": [
+      "Everybody drops through the hatch.",
+      "Pantry is entered without a check of Front Stairs."
+     ],
+     "bans": [
+      {
+       "op": "hibana",
+       "swap": "ace",
+       "change": "He throws the breacher from inside Cockpit, so clear the upper floor fully first."
+      },
+      {
+       "op": "buck",
+       "swap": "sledge",
+       "change": "His holes are wider but he must stand right over the bomb."
+      }
+     ],
+     "team": [
+      {
+       "op": "hibana",
+       "role": "breach",
+       "gear": "Breach Charge",
+       "also": "Opens a second hole above",
+       "job": "Open the hatch over Front Hallway.",
+       "prep": "Check the hatch from below to see if a claw is near it.",
+       "early": "Enter Front Caterer second and stay behind Buck's corner.",
+       "mid": "Fire pellets on the hatch from Radio Cabin.",
+       "late": "Hold the office door from above.",
+       "say": "Hatch is open over the hallway",
+       "alt": "ram",
+       "swap": "The robot opens soft floor in Radio Cabin if the hatch is closed."
+      },
+      {
+       "op": "buck",
+       "role": "vertical",
+       "gear": "Claymore",
+       "also": "Claymore on Cockpit Stairs",
+       "job": "Clear the upper floor and shoot into Meeting Room.",
+       "prep": "Look for a defender in Radio Cabin.",
+       "early": "Lead through Front Caterer and clear Cockpit before Radio Cabin.",
+       "mid": "Make two holes over the Meeting Room bomb.",
+       "late": "Move the anchor away from the Pantry side.",
+       "say": "Upper floor is clear",
+       "alt": "fuze",
+       "swap": "A cluster through Radio Cabin clears the table once."
+      },
+      {
+       "op": "nomad",
+       "role": "flank",
+       "gear": "Stun Grenade",
+       "also": "Stuns Pantry",
+       "job": "Close Front Stairs and the long hallway.",
+       "prep": "Leave a drone at the Meeting Room door.",
+       "early": "Climb into Cargo Front Entrance and go up Front Stairs first.",
+       "mid": "Airjabs at the stairs and the hallway.",
+       "late": "Guard Pantry during the breach and look back to the long hallway.",
+       "say": "Stairs are jabbed",
+       "alt": "gridlock",
+       "swap": "Trax on the stairs last longer and make noise."
+      },
+      {
+       "op": "thermite",
+       "role": "breach",
+       "gear": "Smoke Grenade",
+       "also": "Smokes the hallway side",
+       "job": "Open the Pantry side of Meeting Room.",
+       "prep": "See which section is reinforced and where a mirror could be.",
+       "early": "Follow Nomad up Front Stairs and hold the Kitchen door.",
+       "mid": "Wait in Pantry until the hatch is open.",
+       "late": "Blow the wall and smoke Front Hallway.",
+       "say": "Charge on the Pantry side",
+       "alt": "maverick",
+       "swap": "He starts earlier and opens only a line."
+      },
+      {
+       "op": "iq",
+       "role": "intel",
+       "gear": "Frag Grenade",
+       "also": "Plants",
+       "job": "Find gadgets around both breaches, above and below.",
+       "prep": "Note who protects the hatch and which side he stands on.",
+       "early": "Enter Front Caterer last and cover the jetway behind the team.",
+       "mid": "Scan down into the hallway before Hibana fires the pellets.",
+       "late": "Come down Cockpit Stairs and plant.",
+       "say": "Battery on the right section",
+       "alt": "twitch",
+       "swap": "Drive a drone through Pantry and shock it."
+      }
+     ],
+     "basis": "Our own plan. The community map marks the hatch between Cockpit and Front Hallway, which touches both bomb rooms.",
+     "summary": "Clear the upper floor, open the hatch over Front Hallway and enter from Pantry when the hallway is empty.",
+     "needs": "Front Stairs must be blocked before the Pantry group works on the wall.",
+     "prep": "Drones in Cockpit, Pantry and Front Hallway.",
+     "early": "Three enter Front Caterer, two climb into Cargo Front Entrance and come up Front Stairs.",
+     "mid": "Open the hatch, block the stairs, clear Pantry.",
+     "late": "Shots from above, wall from Pantry, plant in Meeting Room.",
+     "beat": "A roamer on Cockpit Stairs can separate the two groups.",
+     "planb": "Bring the upper group down Cockpit Stairs and enter Meeting Room as five from the Pantry side.",
+     "why": "A hatch breach, soft floor tools and a stairs block.",
+     "weak": "The outside door is not used, so defenders can escape there.",
+     "good": "Teams that rotate through Front Hallway."
+    },
+    {
+     "id": "presidential-plane-meeting-office-a-front-gate",
+     "name": "First Class Only",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "beginner",
+     "level": 1,
+     "evidence": "original",
+     "refs": [],
+     "turns": [
+      {
+       "if": "The door of Meeting Room is closed by a panel",
+       "do": "Open the soft section beside it with a charge."
+      },
+      {
+       "if": "Someone comes round by Pantry",
+       "do": "Two turn, the shield keeps the door."
+      }
+     ],
+     "say": [
+      "Shield at the door, office is watched",
+      "Stuns in, plant left of the table"
+     ],
+     "mistakes": [
+      "The group walks side by side through the front door.",
+      "Kali pushes in for a kill and nobody watches the office."
+     ],
+     "bans": [
+      {
+       "op": "montagne",
+       "swap": "osa",
+       "change": "Her shield can stand in the hallway while she shoots."
+      },
+      {
+       "op": "zofia",
+       "swap": "flores",
+       "change": "His charges clear the door, and his stun grenades have to do the blinding."
+      }
+     ],
+     "team": [
+      {
+       "op": "montagne",
+       "role": "entry",
+       "gear": "Impact EMP Grenade",
+       "also": "EMP for traps at the door",
+       "job": "Lead the group to the Meeting Room door.",
+       "prep": "Look for wire near the door.",
+       "early": "Enter the front door first and face the office.",
+       "mid": "Stop at the Meeting Room door.",
+       "late": "Block the wall toward Front Hallway.",
+       "say": "At the Meeting door",
+       "alt": "blackbeard",
+       "swap": "He opens the soft section with his shield and can shoot."
+      },
+      {
+       "op": "zofia",
+       "role": "second",
+       "gear": "Hard Breach Charge",
+       "also": "Opens the section by the door",
+       "job": "Clear corners around the shield without stepping in front of it.",
+       "prep": "Drone the front door for a trap on its frame.",
+       "early": "Walk behind the shield and watch the hallway end.",
+       "mid": "Stun Front Hallway before the shield turns to Meeting Room.",
+       "late": "Stun Meeting Room and go in left.",
+       "say": "Hallway stunned, Meeting next",
+       "alt": "ash",
+       "swap": "Her round clears a shield, but she has no stuns for the hallway."
+      },
+      {
+       "op": "kali",
+       "role": "support",
+       "gear": "Claymore",
+       "also": "Claymore at the front door",
+       "job": "Hold Front Hallway from outside so nobody can change bomb rooms safely.",
+       "prep": "Find the line through the front door.",
+       "early": "Break the barricade from far away.",
+       "mid": "Shoot whoever rotates but never enter the door yourself.",
+       "late": "Watch the office door until the plant.",
+       "say": "One crossed to the office",
+       "alt": "glaz",
+       "swap": "Move closer and use smoke in the hallway."
+      },
+      {
+       "op": "finka",
+       "role": "flex",
+       "gear": "Stun Grenade",
+       "also": "Plants",
+       "job": "Give health and plant while the door is blocked.",
+       "prep": "Check the Meeting Room bomb by drone.",
+       "early": "Stay third in the line and keep the defuser out of danger.",
+       "mid": "Surge when the door opens so the first hits do not kill.",
+       "late": "Plant behind the shield on the hallway side of the bomb.",
+       "say": "Surge, going to the bomb",
+       "alt": "lion",
+       "swap": "Scan as the shield reaches the door."
+      },
+      {
+       "op": "jackal",
+       "role": "flank",
+       "gear": "Smoke Grenade",
+       "also": "Smokes the door",
+       "job": "Protect the back of the group.",
+       "prep": "Look for steps near Front Stairs.",
+       "early": "Enter last and look down the long hallway.",
+       "mid": "Hold the hallway end behind the shield.",
+       "late": "Smoke the door and stay there after the plant.",
+       "say": "Fresh tracks go down",
+       "alt": "deimos",
+       "swap": "He marks one roamer at a time."
+      }
+     ],
+     "basis": "Our own plan. On the plans the outside door of Front Hallway is only a few steps from the Meeting Room door.",
+     "summary": "Go in by the front door behind a shield, turn to the Meeting Room door and plant there. A long gun outside keeps the office quiet.",
+     "needs": "Kali shoots from outside first. The shield enters only when the office side is watched.",
+     "prep": "Drones in Front Hallway and at the Meeting Room door.",
+     "early": "Kali breaks the front door from far away. Four wait beside it with the shield in front.",
+     "mid": "Enter behind the shield, stun Front Hallway and stop at the Meeting Room door.",
+     "late": "Stun Meeting Room, block the hallway wall and plant.",
+     "beat": "Fire at the front door and a gun in the office stop the shield.",
+     "planb": "Go down to the cargo floor and come up Front Stairs into Pantry.",
+     "why": "One leader, stuns and an easy job for each player.",
+     "weak": "Four players pass one door that everybody expects.",
+     "good": "Defences with players on the upper floor."
+    },
+    {
+     "id": "presidential-plane-meeting-office-a-cut-the-nose",
+     "name": "Cut Off the Nose",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "coordinated",
+     "level": 3,
+     "evidence": "original",
+     "refs": [],
+     "turns": [
+      {
+       "if": "Meeting Room is empty",
+       "do": "Use it as the second entrance to the hallway."
+      },
+      {
+       "if": "Two defenders are in the office",
+       "do": "Hold the door and let time and fire work."
+      }
+     ],
+     "say": [
+      "Front, top and Pantry ready",
+      "Office is clear, panel the door"
+     ],
+     "mistakes": [
+      "The front pair goes before the hatch player shoots.",
+      "The team follows the planter into the dead end."
+     ],
+     "bans": [
+      {
+       "op": "rauora",
+       "swap": "sens",
+       "change": "The light hides the door, but bullets still pass."
+      },
+      {
+       "op": "ying",
+       "swap": "striker",
+       "change": "Stuns through the door and the hatch replace the Candelas."
+      }
+     ],
+     "team": [
+      {
+       "op": "ying",
+       "role": "entry",
+       "gear": "Smoke Grenade",
+       "also": "Smokes the Meeting Room wall",
+       "job": "Blind Front Hallway and enter first.",
+       "prep": "Count defenders in the hallway before Ying commits her Candelas.",
+       "early": "Break the front door and wait.",
+       "mid": "Throw a Candela on the count.",
+       "late": "Turn to the office door and leave Meeting Room to the panel.",
+       "say": "Hallway is blind, in",
+       "alt": "blitz",
+       "swap": "Flash with the shield and push to the office door."
+      },
+      {
+       "op": "rauora",
+       "role": "support",
+       "gear": "Smoke Grenade",
+       "also": "Smokes the plant",
+       "job": "Close the way from Meeting Room.",
+       "prep": "Mark the office door by drone.",
+       "early": "Stay beside Ying outside with your gun on the doorway.",
+       "mid": "Put a panel into the Meeting Room gap.",
+       "late": "Panel the office door after the plant.",
+       "say": "Meeting side is shut",
+       "alt": "osa",
+       "swap": "A shield covers the gap, and you can see through it."
+      },
+      {
+       "op": "capitao",
+       "role": "clear",
+       "gear": "Hard Breach Charge",
+       "also": "Opens the Cockpit hatch",
+       "job": "Burn the hallway and the office corner.",
+       "prep": "Find where the office player sits.",
+       "early": "Enter Front Caterer alone and move quickly to Cockpit.",
+       "mid": "Open the hatch with the charge.",
+       "late": "Fire into the office doorway to clear the corner behind the desk.",
+       "say": "Fire at the office door",
+       "alt": "fuze",
+       "swap": "A cluster through the hatch clears the same floor."
+      },
+      {
+       "op": "sledge",
+       "role": "second",
+       "gear": "Frag Grenade",
+       "also": "Opens the Pantry side",
+       "job": "Make Meeting Room busy from Pantry.",
+       "prep": "Look for a mirror on the Pantry side.",
+       "early": "Come up Front Stairs from the cargo floor.",
+       "mid": "Break soft wall and leave the line.",
+       "late": "Frag Meeting Room on the count.",
+       "say": "Meeting is looking at me",
+       "alt": "flores",
+       "swap": "Two charges through the Pantry door do the same."
+      },
+      {
+       "op": "iana",
+       "role": "intel",
+       "gear": "Smoke Grenade",
+       "also": "Plants in the office",
+       "job": "Check the nose with a clone.",
+       "prep": "Drone the office before the round.",
+       "early": "Walk behind Sledge into Pantry and cover the stairs for him.",
+       "mid": "Send the clone through Front Hallway.",
+       "late": "Follow Ying and plant on the office side of the desk.",
+       "say": "Clone says the office is empty",
+       "alt": "solid-snake",
+       "swap": "The radar shows who sits in the nose."
+      }
+     ],
+     "basis": "Our own plan. The office has one door on the plans, so whoever owns Front Hallway owns that bomb.",
+     "summary": "Take Front Hallway by force from the outside door, the hatch side and Meeting Room, then plant in the office.",
+     "needs": "All three sides start on the same count.",
+     "prep": "Drones in the office, the hallway and above in Cockpit.",
+     "early": "Two wait outside the front door, one goes above, two climb Front Stairs to Pantry.",
+     "mid": "Remove gadgets from the hallway. Block Meeting Room with a light wall or smoke.",
+     "late": "Clear the hallway, close its door side and plant in the nose.",
+     "beat": "Gas in the hallway and shots through the Meeting Room wall stop the crossing.",
+     "planb": "Fall back to Pantry and open Meeting Room.",
+     "why": "Fast flashes, a door panel and fire for a small room.",
+     "weak": "After the plant only one or two players are needed there, the rest must leave quickly.",
+     "good": "Teams that put three in Meeting Room."
+    },
+    {
+     "id": "presidential-plane-meeting-office-d-open-nose",
+     "name": "One Big Cabin",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "ranked",
+     "level": 2,
+     "evidence": "original",
+     "refs": [],
+     "turns": [
+      {
+       "if": "The hatch opens",
+       "do": "Cross only behind smoke or not at all."
+      },
+      {
+       "if": "The Pantry side opens",
+       "do": "Leave Meeting Room by the opened wall."
+      }
+     ],
+     "say": [
+      "Office covers the door",
+      "Pantry is lost, crossing now"
+     ],
+     "mistakes": [
+      "Both opened walls are watched by nobody.",
+      "The upper player returns through the front door."
+     ],
+     "bans": [
+      {
+       "op": "mute",
+       "swap": "bandit",
+       "change": "Batteries protect the Pantry side but not the hatch."
+      },
+      {
+       "op": "smoke",
+       "swap": "goyo",
+       "change": "A canister at the outside door is ready from the start."
+      }
+     ],
+     "team": [
+      {
+       "op": "mute",
+       "role": "deny",
+       "gear": "Bulletproof Camera",
+       "also": "Watches the long hallway",
+       "job": "Protect the Pantry side while Smoke watches the outside door.",
+       "prep": "Jammers behind both Pantry sections, low and out of sight.",
+       "early": "Hold Meeting Room from the hallway corner.",
+       "mid": "Move a jammer to the door if needed.",
+       "late": "Listen for the defuser near the table.",
+       "say": "Jammers hold the wall",
+       "alt": "kaid",
+       "swap": "A claw covers both sections and stops a torch too."
+      },
+      {
+       "op": "smoke",
+       "role": "area",
+       "gear": "Deployable Shield",
+       "also": "Shield in the office wall",
+       "job": "Deny the front door and the plant.",
+       "prep": "Shield in the opened office wall.",
+       "early": "Watch the outside door from behind the shield in the wall.",
+       "mid": "Gas the door on the first real push.",
+       "late": "Gas the bomb they choose from the opposite room.",
+       "say": "Gas at the front door",
+       "alt": "tachanka",
+       "swap": "Fire at the door from behind the shield."
+      },
+      {
+       "op": "doc",
+       "role": "anchor",
+       "gear": "Bulletproof Camera",
+       "also": "Camera above the front door",
+       "job": "Hold the office and heal so both bombs keep two players.",
+       "prep": "Camera facing the outside door from the far end of the hallway.",
+       "early": "Stay beside the opened wall where Meeting Room can see you.",
+       "mid": "Heal Meeting Room from cover without crossing the hallway.",
+       "late": "Hold the hallway from the office.",
+       "say": "Heal is on you",
+       "alt": "rook",
+       "swap": "Armour helps all five from the first second."
+      },
+      {
+       "op": "oryx",
+       "role": "roam",
+       "gear": "Barbed Wire",
+       "also": "Slows Front Stairs",
+       "job": "Delay Pantry and Kitchen so the walls have time to work.",
+       "prep": "Wire the top of Front Stairs.",
+       "early": "Fight in the Kitchen and leave before both doors open.",
+       "mid": "Dash through a soft wall to Meeting Room.",
+       "late": "Hold the Pantry hole at an angle.",
+       "say": "Dashing in from Pantry",
+       "alt": "vigil",
+       "swap": "He needs an open door to come back."
+      },
+      {
+       "op": "alibi",
+       "role": "shallow",
+       "gear": "Observation Blocker",
+       "also": "Blocks drones in Cockpit",
+       "job": "Slow the upper floor with two holograms and a gun.",
+       "prep": "Holograms in Radio Cabin and at the jetway.",
+       "early": "Shoot who gets marked and move after every kill.",
+       "mid": "Come down Cockpit Stairs when the hatch is being opened.",
+       "late": "Support Oryx in Pantry on the last trip to the site.",
+       "say": "One marked in Cockpit",
+       "alt": "ela",
+       "swap": "Mines at the jetway door stun the first player."
+      }
+     ],
+     "basis": "Our own plan. Both bomb rooms have a soft wall to Front Hallway on the plans.",
+     "summary": "Open both walls to Front Hallway, close hatch and Pantry side and fight as one room.",
+     "needs": "Nobody stands in Front Hallway longer than a crossing takes.",
+     "prep": "Hatch, two Pantry sections and the hallway section are closed.",
+     "early": "Mute and Smoke hold Meeting Room, Doc the office. Two delay above and at Pantry.",
+     "mid": "Return through Pantry before the wall is attacked.",
+     "late": "Shoot each entry from the other bomb room.",
+     "beat": "Attackers hold the hallway from the hatch and the outside door together.",
+     "planb": "Give up the office and play Meeting Room with Pantry.",
+     "why": "Good denial, healing and two players who delay.",
+     "weak": "The outside door is close to every rotation.",
+     "good": "Attacks with one main entry."
+    },
+    {
+     "id": "presidential-plane-meeting-office-d-turbulence",
+     "name": "Turbulence",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "beginner",
+     "level": 1,
+     "evidence": "ranked",
+     "refs": [
+      "steam-tips"
+     ],
+     "turns": [
+      {
+       "if": "Traps at the front door are gone",
+       "do": "Move one player to the office and keep the door shut."
+      },
+      {
+       "if": "They come only by the long hallway",
+       "do": "Leave one at the front door, four look at Meeting Room."
+      }
+     ],
+     "say": [
+      "Trap in Pantry",
+      "Long hallway, two of them"
+     ],
+     "mistakes": [
+      "Traps sit in the open middle of the hallway.",
+      "Everyone runs to the first noise."
+     ],
+     "bans": [
+      {
+       "op": "kapkan",
+       "swap": "frost",
+       "change": "Mats need cover, so place them behind the door frames."
+      },
+      {
+       "op": "denari",
+       "swap": "melusi",
+       "change": "Banshees slow the same hallway without damage."
+      }
+     ],
+     "team": [
+      {
+       "op": "kapkan",
+       "role": "projectile",
+       "gear": "Bulletproof Camera",
+       "also": "Camera in the long hallway",
+       "job": "Trap the doors behind Meeting Room.",
+       "prep": "Charges on the Pantry door and the front door.",
+       "early": "Stay in Meeting Room where you can hear both charges.",
+       "mid": "Trap the Meeting Room door next.",
+       "late": "Hold the door frame from the opened hallway wall.",
+       "say": "Pantry charge went off",
+       "alt": "frost",
+       "swap": "Mats go behind the same two doors."
+      },
+      {
+       "op": "denari",
+       "role": "area",
+       "gear": "Deployable Shield",
+       "also": "Shield in Front Hallway",
+       "job": "Put lasers across the long hallway.",
+       "prep": "Link two devices near the Meeting Room door.",
+       "early": "Watch them from the room and shoot the slowed player.",
+       "mid": "Build a second line in Pantry.",
+       "late": "Link the last pair at the bomb.",
+       "say": "Laser cut in the hallway",
+       "alt": "aruni",
+       "swap": "One gate fills the door itself."
+      },
+      {
+       "op": "goyo",
+       "role": "flex",
+       "gear": "Proximity Alarm",
+       "also": "Alarm on Cockpit Stairs",
+       "job": "Guard the front door with fire.",
+       "prep": "Canister inside the outside door where a peek from the runway misses it.",
+       "early": "Hold the office wall and keep the canister in view.",
+       "mid": "Burn the door when two are there.",
+       "late": "Second canister at the office bomb.",
+       "say": "Front door is burning",
+       "alt": "thorn",
+       "swap": "A shell above the door punishes a slow entry."
+      },
+      {
+       "op": "thunderbird",
+       "role": "support",
+       "gear": "Bulletproof Camera",
+       "also": "Camera on Front Stairs",
+       "job": "Heal the group near the bombs.",
+       "prep": "Stations in Meeting Room and the office.",
+       "early": "Watch the stairs by camera and warn when someone climbs from below.",
+       "mid": "Hold the hallway wall so rotations stay possible.",
+       "late": "Stay in the office near its opened wall at the end.",
+       "say": "Station is by the table",
+       "alt": "doc",
+       "swap": "Use the monitor on the player who holds the door."
+      },
+      {
+       "op": "warden",
+       "role": "anchor",
+       "gear": "Nitro Cell",
+       "also": "Nitro for the Pantry side",
+       "job": "Hold Meeting Room against smoke with a clear view of both doors.",
+       "prep": "Reinforce the Pantry side before you place anything else.",
+       "early": "Look at the door from the corner.",
+       "mid": "Use the glasses for the first smoke.",
+       "late": "Shoot the planter through smoke from the hallway corner.",
+       "say": "I see two in the smoke",
+       "alt": "pulse",
+       "swap": "He reads the long hallway through the wall."
+      }
+     ],
+     "basis": "The 2017 guide says the passenger floor makes it easy to bottleneck attackers with careful traps. The five and their places are ours.",
+     "summary": "Put traps where the long hallway, Pantry and the front door become narrow. Shoot from the bomb rooms only.",
+     "needs": "Players must know where friendly traps are, since rotations use the same doors.",
+     "prep": "Close Pantry side and hatch. Open the wall between Meeting Room and Front Hallway.",
+     "early": "Everyone stays near the site and listens.",
+     "mid": "Each trap gets one player who watches it.",
+     "late": "Fall back into both bomb rooms and hold the hallway.",
+     "beat": "A drone that shoots or an EMP removes traps before the entry.",
+     "planb": "Hold Meeting Room from Front Hallway and forget Pantry.",
+     "why": "Four kinds of delay in a map with few routes.",
+     "weak": "Weak against the upper floor.",
+     "good": "Fast groups without drones."
+    },
+    {
+     "id": "presidential-plane-meeting-office-d-stairs-elevator",
+     "name": "Two Staircases",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "coordinated",
+     "level": 3,
+     "evidence": "original",
+     "refs": [],
+     "turns": [
+      {
+       "if": "The attack stays in the upper floor",
+       "do": "The lower hunter goes to Kitchen and up Cockpit Stairs."
+      },
+      {
+       "if": "The attack comes by the cargo floor",
+       "do": "The lower hunter retreats up and joins Meeting Room."
+      }
+     ],
+     "say": [
+      "Three in Pantry, one on the wall",
+      "Both stairs, go"
+     ],
+     "mistakes": [
+      "A hunter shoots early to help the site.",
+      "The mirror breaks before the stairs are ready."
+     ],
+     "bans": [
+      {
+       "op": "mira",
+       "swap": "maestro",
+       "change": "A turret in Pantry sees the group but will be shot."
+      },
+      {
+       "op": "caveira",
+       "swap": "pulse",
+       "change": "He waits below too and reads who stands in Pantry above him."
+      }
+     ],
+     "team": [
+      {
+       "op": "mira",
+       "role": "anchor",
+       "gear": "Proximity Alarm",
+       "also": "Alarm on the front door",
+       "job": "Watch Pantry from Meeting Room and count the attackers behind it.",
+       "prep": "Mirror in a reinforced Pantry section.",
+       "early": "Stay beside it and count with a teammate covering the door.",
+       "mid": "Say when the wall is prepared.",
+       "late": "Open the glass after the first shot.",
+       "say": "Breacher is at the left section",
+       "alt": "valkyrie",
+       "swap": "A camera in Pantry gives the same count."
+      },
+      {
+       "op": "caveira",
+       "role": "roam",
+       "gear": "Proximity Alarm",
+       "also": "Alarm at the cargo entry",
+       "job": "Wait below Front Stairs for the call from the mirror.",
+       "prep": "Set the alarm in Cargo Front Entrance.",
+       "early": "Hide near First Aid Station, away from the front openings.",
+       "mid": "Walk quietly to the stairs when three attackers are in Pantry.",
+       "late": "Hit the last player in Pantry.",
+       "say": "On the stairs, ready",
+       "alt": "skopos",
+       "swap": "A shell below can wait there without risk."
+      },
+      {
+       "op": "vigil",
+       "role": "flex",
+       "gear": "Impact Grenade",
+       "also": "Opens a way through Laundry",
+       "job": "Hide above the passenger floor while they fight for the jetway.",
+       "prep": "Choose a dark corner in Server Room A.",
+       "early": "Cloak when drones search Cockpit and move only after they pass.",
+       "mid": "Go to Cockpit Stairs on the count.",
+       "late": "Shoot the player who turns to Caveira.",
+       "say": "Above you, ready",
+       "alt": "solis",
+       "swap": "She senses drones and knows when it is safe."
+      },
+      {
+       "op": "echo",
+       "role": "intel",
+       "gear": "Impact Grenade",
+       "also": "Opens the office wall",
+       "job": "Hold the office with a drone in the hallway.",
+       "prep": "Drone above Front Hallway, out of the hatch line.",
+       "early": "Second drone over the Meeting Room bomb.",
+       "mid": "Call who enters by the front door.",
+       "late": "Stop the plant in either room.",
+       "say": "Drone sees the front door open",
+       "alt": "maestro",
+       "swap": "Put turrets at the same spots."
+      },
+      {
+       "op": "wamai",
+       "role": "anchor2",
+       "gear": "Deployable Shield",
+       "also": "Shield in Meeting Room",
+       "job": "Catch explosives in the nose so Mira and Echo keep their view.",
+       "prep": "Magnet at the hallway door where they throw most grenades.",
+       "early": "Hold the opened wall so rotations stay possible for Mira.",
+       "mid": "Magnet near the hatch to catch what drops from Cockpit.",
+       "late": "Trade with Mira at the end.",
+       "say": "Frag got caught at the door",
+       "alt": "jager",
+       "swap": "His systems work without being thrown again."
+      }
+     ],
+     "basis": "Our own plan. Front Stairs and Cockpit Stairs both end near Pantry and the Kitchen.",
+     "summary": "One hunter below and one above meet in Pantry behind the attack. Three hold the nose with a mirror and a drone.",
+     "needs": "Both hunters hit in the same five seconds.",
+     "prep": "Mirror toward Pantry. Hatch closed. Office wall open.",
+     "early": "The upper hunter gives the jetway away and hides in Server Room A.",
+     "mid": "The lower hunter waits on Front Stairs. The mirror counts.",
+     "late": "Pantry is hit from both stairs, the mirror opens last.",
+     "beat": "Gadgets on both stairs hold the hunters out completely.",
+     "planb": "Hunters give up the pinch and join the three in Meeting Room and the office.",
+     "why": "Quiet movement on two floors and strong sight on the Pantry side.",
+     "weak": "Only three in the nose against a fast push.",
+     "good": "Methodical attacks from Pantry."
+    }
+   ],
+   "id": "presidential-plane-meeting-office",
+   "name": "Meeting Room / Executive Office",
+   "floor": "2F",
+   "rooms": [
+    "Meeting Room",
+    "Executive Office"
+   ],
+   "overview": "The nose of the plane is a dead end. Executive Office has one door, and everything that goes in or out passes Front Hallway. Defenders are strong as long as they keep that hallway, and attackers want to take it from the outside door, from the Cockpit hatch above or through the walls of Meeting Room."
+  },
+  {
+   "key": [
+    "The soft wall between Executive Bedroom and Staff Section turns two bomb rooms into one.",
+    "Executive Hallway touches the bedroom opening and ends at the Staff Section side. It is the long line everyone fears.",
+    "A hatch from Server Room B drops into Staff Section, and two more open near Laundry and Kitchen.",
+    "Change Room is the front door of the bedroom. Its floor has a hatch to Luggage Hold.",
+    "Staff Section has a soft rear side toward Press Section A and a small soft section to Ladder Room."
+   ],
+   "attack": {
+    "mistakes": [
+     "Walking the full length of Executive Hallway to reach the bedroom.",
+     "Dropping from the overhead passage into Staff Section without a teammate at another door.",
+     "Treating press seats as cover against bullets."
+    ],
+    "counter": [
+     {
+      "if": "They fight in the overhead passage",
+      "do": "Use the ladder side and the front side at once, since the passage has no room to dodge."
+     },
+     {
+      "if": "They hold Press Section A",
+      "do": "Go through Change Room and open the wall between the bombs."
+     },
+     {
+      "if": "They drop to the cargo floor",
+      "do": "Put a gadget at the closest stairs and plant quickly."
+     }
+    ],
+    "plan": "Take the overhead passage and one end of the long hallway. Open the hatch over Staff Section, then attack from the tail or from Change Room while the hallway is held by a long gun.",
+    "intel": "Send one drone along Executive Hallway and one through Press Section A. If both are empty the defenders sit above or below, and you should look in the overhead passage.",
+    "entry": "Enter the tail by Back Caterer or the middle by the side door of the hallway. The skylight at the tail leads into the overhead passage and is often forgotten.",
+    "utility": "Seats and beds hide gadgets but do not stop bullets. Shoot through them before you walk past.",
+    "breach": "The rear wall of Staff Section toward Press Section A gives a wide view. The wall between the two bombs is the second target from inside.",
+    "vertical": "The overhead passage covers both rooms. Its hatches are the reason defenders spend reinforcements on the ceiling.",
+    "flank": "Close Back Stairs when you come from the tail and Front Stairs when you come from the nose. The cargo floor leads to both.",
+    "time": "The passage above takes time because it is narrow. Start it at once and plan the hit for 0:50.",
+    "plant": "Plant in Staff Section near the rear wall if Press Section A is yours. In the bedroom, plant on the Change Room side.",
+    "post": "One gun in the overhead passage and one in the press seats are enough for Staff Section. For the bedroom hold Change Room and the long hallway.",
+    "switch": "If the tail is blocked, use the hallway side door and come through Change Room to the bedroom. From Kitchen you must open the Laundry wall first.",
+    "solo": "Hold the long hallway from its side door. Nobody can cross between Change Room and Staff Section by the hallway while you look at it."
+   },
+   "defend": {
+    "walls": [
+     {
+      "what": "Staff Section toward Press Section A, both sections",
+      "why": "Attackers from the tail see the whole room if they open it",
+      "who": "The Staff Section anchor"
+     },
+     {
+      "what": "Executive Bedroom toward Staff Section",
+      "why": "Leave it open for rotations and cover it with a shield",
+      "who": "Nobody reinforces it"
+     },
+     {
+      "what": "Staff Section toward Ladder Room",
+      "why": "A small opening right beside the bomb",
+      "who": "Whoever closes the hatch"
+     }
+    ],
+    "mistakes": [
+     "Standing in Executive Hallway in line with its outside door.",
+     "Reinforcing between the bedroom and Staff Section.",
+     "Leaving the skylight and the tail without a camera or an alarm."
+    ],
+    "adapt": [
+     {
+      "if": "They own the overhead passage",
+      "do": "Stop standing below hatches and use the bedroom, which is easier to hide in."
+     },
+     {
+      "if": "They come from the tail",
+      "do": "Move the Change Room player to the hallway corner and hold the rear wall with two."
+     },
+     {
+      "if": "They come from the nose",
+      "do": "Burn Change Room and shoot through the Laundry side."
+     },
+     {
+      "if": "They split to both ends",
+      "do": "Fight one group with four and leave a gadget for the other."
+     }
+    ],
+    "plan": "Open the wall between the bombs, close the ceiling and the rear wall, and give each end of the long hallway one watcher. Use the cargo floor or the overhead passage for a roamer.",
+    "openings": "The bedroom wall must be open for walking. Open the soft wall between Laundry and Kitchen too, so a player from Cockpit Stairs can come home.",
+    "hatches": "Close the hatch in Staff Section first and the one near Laundry second. The Change Room floor hatch is your own exit.",
+    "vertical": "One defender in Server Room A or B delays every ceiling attack. He should leave by Cockpit Stairs before both sides are taken.",
+    "intel": "The best camera spots are the long hallway, Press Section A and the overhead passage. Each sees a full route.",
+    "deny": "Stand in Staff Section near the rear wall. The opening to the bedroom is your way out.",
+    "area": "Change Room is tiny and has to be crossed for the bedroom. Fire or gas there stops the whole front side.",
+    "roam": "Drop through the Change Room hatch, cross the cargo floor and come up Back Stairs behind the tail group.",
+    "anchor": "In the bedroom, use the corner away from the hallway opening. You see Change Room and the hole to Staff Section.",
+    "late": "Attackers need two guns to cover either bomb. Swing from both rooms through the opened wall at the same moment.",
+    "retake": "Come from Back Stairs through the press seats and from the hallway corner through Change Room. The full length of the hallway itself is the worst way.",
+    "solo": "Take the overhead passage with a gadget at the skylight. You hear every ceiling attack and warn both rooms."
+   },
+   "ops": {
+    "attack": [
+     {
+      "op": "thermite",
+      "why": "Opens the full rear wall of Staff Section for a wide view."
+     },
+     {
+      "op": "glaz",
+      "why": "The long hallway and the press seats suit his rifle and his sight."
+     },
+     {
+      "op": "ying",
+      "why": "Candelas roll into rooms that have few corners."
+     },
+     {
+      "op": "nokk",
+      "why": "Moves through the tail while cameras watch the hallway."
+     },
+     {
+      "op": "capitao",
+      "why": "Fire bolts clear Change Room and the seats."
+     }
+    ],
+    "defend": [
+     {
+      "op": "kaid",
+      "why": "A claw can protect the hatch in Staff Section or the rear wall."
+     },
+     {
+      "op": "aruni",
+      "why": "Gates fit the doors at both ends of the site."
+     },
+     {
+      "op": "echo",
+      "why": "A drone in Staff Section also hears the hatch."
+     },
+     {
+      "op": "thorn",
+      "why": "Shells in Change Room punish slow entries."
+     },
+     {
+      "op": "skopos",
+      "why": "One shell near the tail and one in the bedroom cover both ends."
+     }
+    ]
+   },
+   "audio": [
+    {
+     "hear": "Metal steps over your head",
+     "means": "Somebody walks in the overhead passage",
+     "do": "Leave the hatch line and tell the upper player"
+    },
+    {
+     "hear": "Seats or barricades breaking in the tail",
+     "means": "A group is coming through the press sections",
+     "do": "Bring a second gun to the rear wall"
+    },
+    {
+     "hear": "A door opening near the Kitchen",
+     "means": "They come for Change Room",
+     "do": "Hold fire until they stand in the small room"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What makes this site easier to leave than the nose?",
+     "options": [
+      "It has more windows",
+      "It lies in the middle with ways to both ends and to the cargo floor",
+      "Its doors are stronger",
+      "It is above the runway"
+     ],
+     "right": 1,
+     "why": "The nose is a dead end, while this site has routes in every direction."
+    },
+    {
+     "q": "Which hatch leads from the overhead passage into a bomb room?",
+     "options": [
+      "The one near Laundry",
+      "The one over Front Hallway",
+      "The one in Change Room",
+      "The one from Server Room B into Staff Section"
+     ],
+     "right": 3,
+     "why": "The other ceiling hatches open beside the site, not in it."
+    },
+    {
+     "q": "What do rows of press seats give you?",
+     "options": [
+      "Cover from sight, not from bullets",
+      "Full cover",
+      "A way upstairs",
+      "A soft wall"
+     ],
+     "right": 0,
+     "why": "Players behind them are hidden, but shots go through."
+    },
+    {
+     "q": "Which small room must attackers cross to enter the bedroom from the front?",
+     "options": [
+      "Pantry",
+      "Security Room",
+      "Change Room",
+      "Ladder Room"
+     ],
+     "right": 2,
+     "why": "Change Room has the door to the bedroom and is a strong place for area gadgets."
+    }
+   ],
+   "sense": [
+    {
+     "side": "attack",
+     "state": "1:20 left, 5 against 4. The overhead passage is yours. The Staff Section hatch is open. Two defenders wait in the bedroom, one was heard on Back Stairs.",
+     "ask": "How do you finish?",
+     "options": [
+      {
+       "do": "Rear wall of Staff Section, with the hatch as cover",
+       "good": "Two angles on the bomb before anyone enters",
+       "bad": "The player on Back Stairs can come behind the tail group",
+       "mark": 3
+      },
+      {
+       "do": "Change Room into the bedroom",
+       "good": "You meet the two defenders you know about",
+       "bad": "Small room with likely gadgets",
+       "mark": 1
+      },
+      {
+       "do": "Drop three through the hatch at once",
+       "good": "They must turn away from the doors",
+       "bad": "Each landing is a risk",
+       "mark": 2
+      }
+     ],
+     "more": "Whether the opening between the bombs is covered by a shield",
+     "flip": "If the stairs player is already in the tail, clear him first"
+    },
+    {
+     "side": "defend",
+     "state": "1:40 left, 5 against 5. Two attackers are in the overhead passage, three in the tail. You are in Server Room A.",
+     "ask": "What do you do?",
+     "options": [
+      {
+       "do": "Shoot once and leave by Cockpit Stairs",
+       "good": "They stay careful above while you join the site",
+       "bad": "The passage is lost",
+       "mark": 3
+      },
+      {
+       "do": "Hold the passage to the end",
+       "good": "Hatches stay closed longer",
+       "bad": "No space to dodge two guns",
+       "mark": 2
+      },
+      {
+       "do": "Drop through the hatch into the hallway",
+       "good": "Fastest way home",
+       "bad": "You open it for them as well",
+       "mark": 1
+      }
+     ],
+     "more": "If a teammate already holds the hallway near Cockpit Stairs",
+     "flip": "If the skylight group has not passed Server Room B, one more fight is good"
+    }
+   ],
+   "strategies": [
+    {
+     "id": "presidential-plane-bedroom-staff-a-overhead-bins",
+     "name": "Overhead Bins",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "ranked",
+     "level": 2,
+     "evidence": "original",
+     "refs": [],
+     "turns": [
+      {
+       "if": "The hatch is electrified",
+       "do": "Open the wall first and shoot the gadget through it."
+      },
+      {
+       "if": "The passage has two defenders",
+       "do": "The tail group climbs the ladder in Press Bathroom behind them."
+      }
+     ],
+     "say": [
+      "Passage clear, hatch is next",
+      "Wall is open, bomb is behind the seats"
+     ],
+     "mistakes": [
+      "Both upper players look down the same hatch.",
+      "The tail group forgets Back Stairs."
+     ],
+     "bans": [
+      {
+       "op": "thermite",
+       "swap": "hibana",
+       "change": "She opens the wall from the back of the press seats."
+      },
+      {
+       "op": "ace",
+       "swap": "maverick",
+       "change": "A torch opens the hatch without the loud warning."
+      }
+     ],
+     "team": [
+      {
+       "op": "ace",
+       "role": "breach",
+       "gear": "Stun Grenade",
+       "also": "Stuns through the hatch",
+       "job": "Open the hatch over Staff Section.",
+       "prep": "Look at the hatch from below.",
+       "early": "Drop through the tail skylight first.",
+       "mid": "Throw the breacher when the passage is clear.",
+       "late": "Hold the bedroom opening from above.",
+       "say": "Breacher on the staff hatch",
+       "alt": "maverick",
+       "swap": "Burn a line in the hatch and widen it later."
+      },
+      {
+       "op": "thermite",
+       "role": "breach",
+       "gear": "Smoke Grenade",
+       "also": "Smokes the bedroom opening",
+       "job": "Open the rear wall of Staff Section.",
+       "prep": "Check for batteries near the wall.",
+       "early": "Enter Back Caterer second and stay left of Gridlock.",
+       "mid": "Wait in Press Section A behind the back rows.",
+       "late": "Blow the wall and smoke the opening.",
+       "say": "Charge on the rear wall",
+       "alt": "hibana",
+       "swap": "Pellets from the last row keep you out of trouble."
+      },
+      {
+       "op": "capitao",
+       "role": "clear",
+       "gear": "Claymore",
+       "also": "Claymore in Server Room A",
+       "job": "Clear the passage and burn the room below.",
+       "prep": "Find where the anchor sits, left or right of the hatch.",
+       "early": "Follow Ace through the skylight and guard his back in the passage.",
+       "mid": "Push to Server Room A and turn back.",
+       "late": "Fire through the hatch beside the bomb.",
+       "say": "Fire under the hatch",
+       "alt": "flores",
+       "swap": "Send a charge along the passage ahead of you."
+      },
+      {
+       "op": "gridlock",
+       "role": "flank",
+       "gear": "Impact EMP Grenade",
+       "also": "EMP for the wall",
+       "job": "Close Back Stairs behind the tail group.",
+       "prep": "Leave a drone at Back Stairs.",
+       "early": "Enter Back Caterer first and clear the stairs corner.",
+       "mid": "Throw Trax at the stairs as soon as the tail is quiet.",
+       "late": "EMP the wall before the charge.",
+       "say": "Back Stairs are blocked",
+       "alt": "nomad",
+       "swap": "Airjabs for the stairs and the press door."
+      },
+      {
+       "op": "iana",
+       "role": "second",
+       "gear": "Smoke Grenade",
+       "also": "Plants",
+       "job": "Test the rear side with a clone.",
+       "prep": "Drone Security Room and the way to the long hallway.",
+       "early": "Enter Back Caterer third and look under the seats.",
+       "mid": "Send the clone past Ladder Room.",
+       "late": "Plant behind the opened wall while two guns cover from above.",
+       "say": "Nobody in Ladder Room",
+       "alt": "jackal",
+       "swap": "He finds who left by Back Stairs."
+      }
+     ],
+     "basis": "Our own plan. The community map marks hatches from the overhead passage near both bomb rooms.",
+     "summary": "Take the passage from the skylight and from the front, open the Staff Section hatch and enter by the rear wall.",
+     "needs": "The passage must be clear before the tail group touches the wall.",
+     "prep": "Drones in Server Room A and B and in Press Section A.",
+     "early": "Two use the skylight, three enter by Back Caterer.",
+     "mid": "Clear the passage, block Back Stairs, open the hatch.",
+     "late": "Fire from above, wall from the press seats, plant near the wall.",
+     "beat": "A shield and one strong gun in the passage can hold two attackers for a minute.",
+     "planb": "Use the ladder pair as cover and go for the bedroom through Change Room.",
+     "why": "Two breaches, fire, detection and a stairs guard.",
+     "weak": "The front half of the plane is unwatched.",
+     "good": "Teams that anchor three in Staff Section."
+    },
+    {
+     "id": "presidential-plane-bedroom-staff-a-galley-line",
+     "name": "Tail to Nose",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "beginner",
+     "level": 1,
+     "evidence": "original",
+     "refs": [],
+     "turns": [
+      {
+       "if": "The seats are full of traps",
+       "do": "Shoot along the floor and take the wall side."
+      },
+      {
+       "if": "The hallway gun is attacked",
+       "do": "Two players move up on the hallway side to help."
+      }
+     ],
+     "say": [
+      "Press B clear, moving up",
+      "Candela in Staff, go"
+     ],
+     "mistakes": [
+      "The group splits between left and right rows.",
+      "Nobody looks up at the ladder in Press Bathroom."
+     ],
+     "bans": [
+      {
+       "op": "ying",
+       "swap": "zofia",
+       "change": "Stuns are smaller, so aim at the bomb corner."
+      },
+      {
+       "op": "glaz",
+       "swap": "kali",
+       "change": "She holds the same hallway with a heavier rifle."
+      }
+     ],
+     "team": [
+      {
+       "op": "sledge",
+       "role": "clear",
+       "gear": "Frag Grenade",
+       "also": "Opens the rear wall if soft",
+       "job": "Clear seats and corners so the group never walks past one.",
+       "prep": "Check the first rows by drone.",
+       "early": "Lead into Press Section B and stay on the wall side.",
+       "mid": "Frag the front rows of Press Section A.",
+       "late": "Open a hole beside Ladder Room.",
+       "say": "Seats on the left are clear",
+       "alt": "ash",
+       "swap": "Her round opens the wall from far away."
+      },
+      {
+       "op": "ying",
+       "role": "entry",
+       "gear": "Smoke Grenade",
+       "also": "Smokes the opening",
+       "job": "Blind Staff Section and enter while the others hold the seats.",
+       "prep": "Drone Staff Section last, when the group is close enough.",
+       "early": "Stay behind Sledge and look at the opposite row.",
+       "mid": "Flash Security Room if it is held.",
+       "late": "Candela at the bomb, then go right.",
+       "say": "Staff is blind now",
+       "alt": "blitz",
+       "swap": "He flashes one player and protects the group."
+      },
+      {
+       "op": "glaz",
+       "role": "support",
+       "gear": "Smoke Grenade",
+       "also": "Covers the hallway in smoke",
+       "job": "Hold the long hallway from the side door.",
+       "prep": "Find a safe place outside the door.",
+       "early": "Open the barricade and wait for the first defender who crosses.",
+       "mid": "Shoot at the bedroom opening when the group reaches Security Room.",
+       "late": "Smoke the hallway during the plant.",
+       "say": "Hallway is closed",
+       "alt": "kali",
+       "swap": "Use a lance on a panel or shield in the hallway."
+      },
+      {
+       "op": "finka",
+       "role": "second",
+       "gear": "Stun Grenade",
+       "also": "Plants",
+       "job": "Help in every close fight from second place in the line.",
+       "prep": "Mark Back Stairs for the group.",
+       "early": "Enter third and look to Back Stairs.",
+       "mid": "Surge before Press Section A, where the first real fight waits.",
+       "late": "Plant while Ying holds right and Sledge looks at the bedroom.",
+       "say": "Surge, moving into Press A",
+       "alt": "lion",
+       "swap": "Scan the press rows before you walk in."
+      },
+      {
+       "op": "nomad",
+       "role": "flank",
+       "gear": "Breach Charge",
+       "also": "Opens a second hole",
+       "job": "Close Back Stairs and the ladder.",
+       "prep": "Look at Press Bathroom and the ladder inside it.",
+       "early": "Enter last and keep your eyes on the tail door.",
+       "mid": "Airjabs at the stairs and the bathroom.",
+       "late": "Watch the press seats behind the team.",
+       "say": "Back Stairs are jabbed",
+       "alt": "gridlock",
+       "swap": "Trax cover the stairs and leave the bathroom open."
+      }
+     ],
+     "basis": "Our own plan. General guide advice is to use the outside access points, and Back Caterer is the one at the tail.",
+     "summary": "Enter by the tail as a group and move forward room by room to Staff Section. A long gun holds the hallway.",
+     "needs": "Go slowly. The press seats hide people and traps.",
+     "prep": "Drones in Press Section B, Press Section A and the long hallway.",
+     "early": "Four enter Back Caterer, one opens the hallway side door from outside.",
+     "mid": "Clear both press sections with grenades and drones.",
+     "late": "Blind Staff Section, enter by the Ladder Room side and plant.",
+     "beat": "Fall back row by row and strike from Back Stairs when they reach Security Room.",
+     "planb": "Climb the ladder in Press Bathroom and use the hatch.",
+     "why": "Grenades, flashes and a long gun in simple lanes.",
+     "weak": "It takes time, and Back Stairs are a risk.",
+     "good": "Defenders who hide in the seats."
+    },
+    {
+     "id": "presidential-plane-bedroom-staff-a-cabin-pressure",
+     "name": "Cabin Pressure",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "coordinated",
+     "level": 3,
+     "evidence": "original",
+     "refs": [],
+     "turns": [
+      {
+       "if": "Change Room is burning",
+       "do": "Wait for the fire to end while the tail player starts."
+      },
+      {
+       "if": "The tail player is found",
+       "do": "He falls back to the press seats and draws them away."
+      }
+     ],
+     "say": [
+      "Kitchen clear, ready at Change Room",
+      "Behind Staff now, go"
+     ],
+     "mistakes": [
+      "The front group enters without the call.",
+      "The tail player shoots too early."
+     ],
+     "bans": [
+      {
+       "op": "nokk",
+       "swap": "amaru",
+       "change": "She enters faster but everybody hears her."
+      },
+      {
+       "op": "ram",
+       "swap": "fuze",
+       "change": "A cluster through the Laundry wall clears the bedroom corner."
+      }
+     ],
+     "team": [
+      {
+       "op": "solid-snake",
+       "role": "intel",
+       "gear": "Stun Grenade",
+       "also": "Stuns Change Room",
+       "job": "Lead from Kitchen to Change Room.",
+       "prep": "Drone Laundry for a hidden hole.",
+       "early": "Come down Cockpit Stairs first and check the Kitchen side.",
+       "mid": "Radar at the Laundry door to see who waits at the bed.",
+       "late": "Stun Change Room and clear left.",
+       "say": "Two in the bedroom, one near the bed",
+       "alt": "grim",
+       "swap": "Bees through the Change Room door mark movement."
+      },
+      {
+       "op": "ram",
+       "role": "breach",
+       "gear": "Smoke Grenade",
+       "also": "Smokes the hallway opening",
+       "job": "Break into the bedroom from the front.",
+       "prep": "Find a clean path for the robot.",
+       "early": "Follow Snake down the stairs with the launcher ready.",
+       "mid": "Break the Laundry wall for Snake and wait.",
+       "late": "Send the robot through Change Room.",
+       "say": "Robot is in the bedroom",
+       "alt": "flores",
+       "swap": "Two charges break shields behind the door."
+      },
+      {
+       "op": "osa",
+       "role": "support",
+       "gear": "Frag Grenade",
+       "also": "Plants",
+       "job": "Give cover in Change Room while Ram sends the robot.",
+       "prep": "Plan a shield in the bedroom door.",
+       "early": "Enter third from the stairs and watch the long hallway.",
+       "mid": "Shield the hallway end of Laundry.",
+       "late": "Plant behind the shield in the bedroom.",
+       "say": "Shield is in the door",
+       "alt": "rauora",
+       "swap": "A panel in the bedroom opening closes the hallway."
+      },
+      {
+       "op": "nokk",
+       "role": "flank",
+       "gear": "Impact EMP Grenade",
+       "also": "EMP for the rear gadgets",
+       "job": "Reach Staff Section from the tail.",
+       "prep": "Check Press Section A for cameras.",
+       "early": "Enter Back Caterer with the ability on.",
+       "mid": "Move along the wall to Security Room.",
+       "late": "Shoot the anchor from behind when the front group gets loud.",
+       "say": "In Security, waiting",
+       "alt": "iq",
+       "swap": "She sees gadgets in the tail but cameras see her too."
+      },
+      {
+       "op": "blackbeard",
+       "role": "second",
+       "gear": "Claymore",
+       "also": "Claymore at Front Stairs",
+       "job": "Hold the hallway side door so nobody leaves the bombs that way.",
+       "prep": "Look for a line to the bedroom opening.",
+       "early": "Open the door and keep the shield up.",
+       "mid": "Move two steps inside when it is quiet.",
+       "late": "Break a soft wall near the bedroom if needed.",
+       "say": "Hallway is mine",
+       "alt": "montagne",
+       "swap": "He walks up the hallway and draws fire."
+      }
+     ],
+     "basis": "Our own plan. Change Room, the long hallway and the rear wall are three sides of the site on the plans.",
+     "summary": "Lock the hallway, break through Laundry into Change Room and use a quiet player in the tail. The hit comes from front and back together.",
+     "needs": "The front group must be loud when the tail player moves.",
+     "prep": "Drones in Change Room, Kitchen and Security Room.",
+     "early": "Three enter through the Cockpit side, one stays at the hallway door, one goes to the tail.",
+     "mid": "Clear Kitchen, open the soft wall to Laundry and clear it. The tail player reaches Security Room.",
+     "late": "Take Change Room, attack the bedroom and strike Staff Section from behind.",
+     "beat": "A camera in Press Section A ruins the surprise.",
+     "planb": "Move to the overhead passage by Cockpit Stairs and open the hatch near Laundry.",
+     "why": "Radar, robot, quiet movement and long control of the hallway.",
+     "weak": "The tail player cannot be traded.",
+     "good": "Defenders who all look at the front."
+    },
+    {
+     "id": "presidential-plane-bedroom-staff-d-connecting-room",
+     "name": "Connecting Rooms",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "ranked",
+     "level": 2,
+     "evidence": "original",
+     "refs": [],
+     "turns": [
+      {
+       "if": "The tail group is large",
+       "do": "The bedroom player looks at Staff Section through the opening."
+      },
+      {
+       "if": "The hallway falls",
+       "do": "Use the shield in the opening and stay out of its line."
+      }
+     ],
+     "say": [
+      "Ceiling is closed, rear wall is live",
+      "Swing from both rooms now"
+     ],
+     "mistakes": [
+      "The opening between the rooms stays without cover.",
+      "The roamer above dies because he waits for a second fight."
+     ],
+     "bans": [
+      {
+       "op": "kaid",
+       "swap": "bandit",
+       "change": "He plays the rear wall and leaves the hatch only reinforced."
+      },
+      {
+       "op": "lesion",
+       "swap": "ela",
+       "change": "Three mines at Change Room and the hallway end."
+      }
+     ],
+     "team": [
+      {
+       "op": "kaid",
+       "role": "deny",
+       "gear": "Observation Blocker",
+       "also": "Hides the claw from drones",
+       "job": "Protect the hatch and the rear wall.",
+       "prep": "One claw near the hatch, one on the rear wall.",
+       "early": "Stand by the opening to the bedroom.",
+       "mid": "Check the claws after every explosion.",
+       "late": "Hold Staff Section from the bedroom side.",
+       "say": "Rear wall is still live",
+       "alt": "bandit",
+       "swap": "Two batteries for the rear wall and one for later."
+      },
+      {
+       "op": "lesion",
+       "role": "projectile",
+       "gear": "Observation Blocker",
+       "also": "Blocks drones at Laundry",
+       "job": "Slow Change Room and the hallway.",
+       "prep": "Mines in Change Room and at the bedroom opening.",
+       "early": "Watch the hallway corner without stepping into the line.",
+       "mid": "Throw mines toward the press side.",
+       "late": "Mine the bomb that is attacked.",
+       "say": "Mine in Change Room",
+       "alt": "frost",
+       "swap": "A mat behind the Change Room door."
+      },
+      {
+       "op": "jager",
+       "role": "roam",
+       "gear": "Bulletproof Camera",
+       "also": "Camera in the overhead passage",
+       "job": "Delay the passage above until both ends are under attack.",
+       "prep": "Camera at the end of Server Room A.",
+       "early": "Hold Server Room A with one exit behind you.",
+       "mid": "Leave by Cockpit Stairs after a contact.",
+       "late": "Join the bedroom through Change Room.",
+       "say": "Two above, coming down",
+       "alt": "oryx",
+       "swap": "He can leave through a soft wall near Laundry."
+      },
+      {
+       "op": "goyo",
+       "role": "area",
+       "gear": "Bulletproof Camera",
+       "also": "Watches the hallway",
+       "job": "Keep fire ready at the front.",
+       "prep": "Canister in Change Room and one at the opening.",
+       "early": "Hold the bedroom corner where Change Room is in sight.",
+       "mid": "Burn Change Room when it is full.",
+       "late": "Burn the plant near the opening.",
+       "say": "Change Room is burning",
+       "alt": "smoke",
+       "swap": "Throw gas by hand, so stay alive."
+      },
+      {
+       "op": "thunderbird",
+       "role": "anchor",
+       "gear": "Deployable Shield",
+       "also": "Shield in the opening",
+       "job": "Hold the opening between the bombs.",
+       "prep": "Shield in the gap, stations on both sides.",
+       "early": "Watch the bedroom door while Kaid looks at the rear wall.",
+       "mid": "Fall back behind the shield when the hallway is lost.",
+       "late": "Heal before the final swing so everyone starts it at full health.",
+       "say": "Shield is up between rooms",
+       "alt": "rook",
+       "swap": "Armour for a team that expects many short fights."
+      }
+     ],
+     "basis": "Our own plan. A 2017 guide also asks defenders to reinforce the trapdoors under the overhead passage.",
+     "summary": "Close the ceiling, open the bedroom wall and hold both rooms as one. A roamer starts overhead.",
+     "needs": "The rear wall and the hatch must be closed before anything else.",
+     "prep": "Hatch in Staff Section, hatch near Laundry, rear wall.",
+     "early": "Listen to the first drones to learn the side. The roamer delays above.",
+     "mid": "Kaid protects the rear wall, Lesion makes Change Room slow.",
+     "late": "Swing from both rooms through the opened wall.",
+     "beat": "Attackers with two breachers open the hatch and the rear wall at once.",
+     "planb": "Hold only the bedroom and Change Room.",
+     "why": "Denial, mines, a good healer and cover at the opening.",
+     "weak": "The hallway needs constant attention.",
+     "good": "Vertical teams with one hard breach."
+    },
+    {
+     "id": "presidential-plane-bedroom-staff-d-seat-belts",
+     "name": "Seat Belts On",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "beginner",
+     "level": 1,
+     "evidence": "original",
+     "refs": [],
+     "turns": [
+      {
+       "if": "They come from above",
+       "do": "Leave Staff Section and hold it from the bedroom."
+      },
+      {
+       "if": "They break the panels",
+       "do": "Fall back one room, not two."
+      }
+     ],
+     "say": [
+      "Change Room panel is hit",
+      "Gas on Staff, turn left"
+     ],
+     "mistakes": [
+      "Players repair panels while attackers wait behind them.",
+      "All five look at the hallway."
+     ],
+     "bans": [
+      {
+       "op": "smoke",
+       "swap": "tachanka",
+       "change": "Fire in Change Room and the hallway end."
+      },
+      {
+       "op": "castle",
+       "swap": "melusi",
+       "change": "Banshees slow the same doors but do not close them."
+      }
+     ],
+     "team": [
+      {
+       "op": "castle",
+       "role": "support",
+       "gear": "Bulletproof Camera",
+       "also": "Camera in the long hallway",
+       "job": "Close Change Room and the hallway end.",
+       "prep": "Panels on the Change Room door and the hallway door.",
+       "early": "Stay in the bedroom and hold the line to Staff Section.",
+       "mid": "Shoot the first person who breaks one.",
+       "late": "Panel the last open door when only one side is attacked.",
+       "say": "Hallway panel is hit",
+       "alt": "azami",
+       "swap": "Barriers in the same doors stop bullets as well."
+      },
+      {
+       "op": "smoke",
+       "role": "area",
+       "gear": "Barbed Wire",
+       "also": "Wires the hallway",
+       "job": "Deny plants in both rooms from the opening between them.",
+       "prep": "Wire near the bedroom opening to slow the run from the hallway.",
+       "early": "Stay behind the opened wall on the side away from the hatch.",
+       "mid": "Keep two canisters for the end.",
+       "late": "Gas the planter and wait for him to leave the bomb.",
+       "say": "Gas on the bedroom bomb",
+       "alt": "tachanka",
+       "swap": "Shoot fire at the bomb from the other room."
+      },
+      {
+       "op": "rook",
+       "role": "anchor",
+       "gear": "Nitro Cell",
+       "also": "Nitro at the rear wall",
+       "job": "Hold Staff Section next to the closed rear wall.",
+       "prep": "Armour first, then the rear wall.",
+       "early": "Watch the Ladder Room side because no panel fits there.",
+       "mid": "Throw the nitro if the wall is touched.",
+       "late": "Hold the bomb corner until the others have turned.",
+       "say": "Noise at the rear wall",
+       "alt": "doc",
+       "swap": "Heal the player who watches the hatch."
+      },
+      {
+       "op": "mute",
+       "role": "intel",
+       "gear": "Nitro Cell",
+       "also": "Nitro for the hatch",
+       "job": "Keep drones out of the rooms.",
+       "prep": "Jammers at the rear wall and at Change Room.",
+       "early": "Hold the hallway corner behind the bedroom opening.",
+       "mid": "Listen for the first steps above.",
+       "late": "Hold the opening between the two rooms.",
+       "say": "Drone stuck at Change Room",
+       "alt": "mozzie",
+       "swap": "Catch the drone and use it in the tail."
+      },
+      {
+       "op": "frost",
+       "role": "anchor2",
+       "gear": "Deployable Shield",
+       "also": "Shield near the bed",
+       "job": "Hold the bedroom behind the shield at the bed.",
+       "prep": "Mats behind Change Room and under the hatch.",
+       "early": "Look at the door over the shield.",
+       "mid": "Shoot whoever is caught, but do not leave the room.",
+       "late": "Move to the hallway side late.",
+       "say": "Mat under the hatch",
+       "alt": "kapkan",
+       "swap": "Charges on both doors of Change Room."
+      }
+     ],
+     "basis": "Our own setup. It uses the narrow doors around the site and keeps players out of the long hallway.",
+     "summary": "Stay in the two bomb rooms and Change Room. Block the hallway and let panels and gas do the work.",
+     "needs": "Never cross the hallway without a reason.",
+     "prep": "Close hatch and rear wall. Open the bedroom wall.",
+     "early": "Place wire in the hallway and panels at the doors.",
+     "mid": "Each player watches one door and says its name when it moves.",
+     "late": "Gas on the plant, then everybody turns to that room.",
+     "beat": "Attackers walk to the tail, open the rear wall and never touch the doors.",
+     "planb": "Retreat through the Change Room hatch and come back up Front Stairs.",
+     "why": "Simple blockers, armour and two late denial tools.",
+     "weak": "Slow to leave if the site is lost.",
+     "good": "Teams that run in the hallway."
+    },
+    {
+     "id": "presidential-plane-bedroom-staff-d-cargo-lift",
+     "name": "Cargo Lift",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "coordinated",
+     "level": 3,
+     "evidence": "original",
+     "refs": [],
+     "turns": [
+      {
+       "if": "They come from the nose",
+       "do": "The pair returns by Front Stairs instead."
+      },
+      {
+       "if": "They split evenly",
+       "do": "Nobody drops. Fight with five."
+      }
+     ],
+     "say": [
+      "Three in Press A, dropping",
+      "At Back Stairs, tell us when the wall goes"
+     ],
+     "mistakes": [
+      "The pair drops before the direction is clear.",
+      "The rear wall is left without denial."
+     ],
+     "bans": [
+      {
+       "op": "valkyrie",
+       "swap": "alibi",
+       "change": "A hologram in the press seats shows when they arrive."
+      },
+      {
+       "op": "echo",
+       "swap": "maestro",
+       "change": "A turret in Staff Section works alone while others leave."
+      }
+     ],
+     "team": [
+      {
+       "op": "valkyrie",
+       "role": "intel",
+       "gear": "Impact Grenade",
+       "also": "Opens a wall below",
+       "job": "Watch the tail and lead the loop.",
+       "prep": "Cameras in Press Section A and Back Caterer.",
+       "early": "Stay in Change Room at the hatch.",
+       "mid": "Drop when three are in the tail.",
+       "late": "Come up Back Stairs with Vigil.",
+       "say": "Three in Press A, two far back",
+       "alt": "skopos",
+       "swap": "Leave a shell in the cargo floor and switch into it."
+      },
+      {
+       "op": "vigil",
+       "role": "roam",
+       "gear": "Impact Grenade",
+       "also": "Second way through Storage",
+       "job": "Follow the loop without being droned.",
+       "prep": "Check Back Stairs from below for a drone before you go up.",
+       "early": "Wait on the cargo floor until Valkyrie has dropped too.",
+       "mid": "Cloak at the stairs when a drone looks for you.",
+       "late": "Shoot the last row first and walk forward through the seats.",
+       "say": "Behind the last row",
+       "alt": "caveira",
+       "swap": "She walks quietly but drones can show her."
+      },
+      {
+       "op": "echo",
+       "role": "anchor",
+       "gear": "Deployable Shield",
+       "also": "Shield in the opening",
+       "job": "Protect both bombs from the bedroom.",
+       "prep": "Drone in Staff Section, one in Change Room.",
+       "early": "Watch the rear wall by drone.",
+       "mid": "Tell the pair when a tool is placed.",
+       "late": "Stop the plant with both pulses.",
+       "say": "They are placing on the wall",
+       "alt": "maestro",
+       "swap": "Shoot the breach tool with the laser."
+      },
+      {
+       "op": "tubarao",
+       "role": "deny",
+       "gear": "Nitro Cell",
+       "also": "Nitro at the wall",
+       "job": "Freeze the rear wall breach and win the time for the loop.",
+       "prep": "Listen for the first tool on the other side of the wall.",
+       "early": "Hold Staff Section beside the wall.",
+       "mid": "Freeze the tool on the wall.",
+       "late": "Freeze the bomb corner if the wall is already open.",
+       "say": "Tool is frozen, shoot it",
+       "alt": "bandit",
+       "swap": "Batteries work without good timing."
+      },
+      {
+       "op": "ela",
+       "role": "flex",
+       "gear": "Barbed Wire",
+       "also": "Wires Change Room",
+       "job": "Hold the front alone while two teammates are below.",
+       "prep": "Mines in Change Room and the hallway end.",
+       "early": "Stay near the Laundry side where two doors are in reach.",
+       "mid": "Call how many come from the nose.",
+       "late": "Back into the bedroom when the second mine is gone.",
+       "say": "Mine in Change, only one",
+       "alt": "thorn",
+       "swap": "Shells hold Change Room without a player close by."
+      }
+     ],
+     "basis": "Our own plan. The hatch in Change Room, the cargo floor and Back Stairs form a loop around this site.",
+     "summary": "Hold the front with traps and a drone. Two players drop to the cargo floor and come up behind the tail group.",
+     "needs": "Only drop when three attackers are seen in the tail.",
+     "prep": "Open the Change Room floor hatch. Close the ceiling hatches.",
+     "early": "Five are near the site. Cameras watch the tail.",
+     "mid": "The pair drops, crosses Storage and waits at Back Stairs.",
+     "late": "Attack the press seats from behind as they open the wall.",
+     "beat": "A drone or trap at Back Stairs costs the pair its surprise.",
+     "planb": "Use the ladder in Press Bathroom and attack from above.",
+     "why": "A plan with eyes, a loop and a plant stopper.",
+     "weak": "The site has three players for thirty seconds.",
+     "good": "Attackers who trust the tail."
+    }
+   ],
+   "id": "presidential-plane-bedroom-staff",
+   "name": "Executive Bedroom / Staff Section",
+   "floor": "2F",
+   "rooms": [
+    "Executive Bedroom",
+    "Staff Section"
+   ],
+   "overview": "This is the middle of the plane, so attackers can come from the nose side, the tail and the overhead passage. The two rooms share a soft wall, and Executive Hallway passes both of them. Defenders have more ways out than in the nose, but they also have more doors to watch."
+  },
+  {
+   "key": [
+    "Storage touches Luggage Hold and Cargo Hold with soft walls. Service Corridor beside it is the only normal way between the bombs.",
+    "Hatches come down from Change Room, Staff Section and Security Room. They hit Luggage Hold, Storage and Cargo Hold in that order.",
+    "Technical Seating is a closed space beside First Aid Station. Its soft walls make a secret way into Luggage Hold.",
+    "Cargo Hold has its own outside opening on one side and Back Stairs at the tail.",
+    "Outside entries to this floor need a climb on ladders, so attackers arrive one by one."
+   ],
+   "attack": {
+    "mistakes": [
+     "Going in through Cargo Front Entrance with five players and nobody above.",
+     "Opening a hatch and dropping before the corners below are shot or burned.",
+     "Fighting in Service Corridor, where two players cannot stand side by side."
+    ],
+    "counter": [
+     {
+      "if": "They reinforced all hatches",
+      "do": "Choose the one without a gadget and use Technical Seating as the second way."
+     },
+     {
+      "if": "They hold the passenger floor",
+      "do": "Clear it from one end to the other as a group. The lower site cannot help them quickly."
+     },
+     {
+      "if": "They sit in Storage",
+      "do": "Open the Staff Section hatch and throw everything there."
+     }
+    ],
+    "plan": "Own the passenger floor above first and open two hatches. Then enter from the front through First Aid Station or Technical Seating. Take Storage last, because it cuts the bombs apart.",
+    "intel": "Drone Storage and Service Corridor. If Storage is closed on both sides the defenders rely on the corridor, and one gun there can hold them.",
+    "entry": "Cargo Front Entrance is wide but watched. Back Stairs and Front Stairs are safer once the passenger floor is yours.",
+    "utility": "The corridor is so narrow that one grenade reaches both ends. Save it until defenders rotate.",
+    "breach": "Use hard breaches on hatches and soft breaches on Technical Seating. The wall from First Aid Station to Luggage Hold is a good third choice.",
+    "vertical": "Change Room, Staff Section and Security Room each control one room below. Three players above can lock the whole floor.",
+    "flank": "Defenders leave by either staircase. Put a gadget at Back Stairs and watch Front Stairs with a player.",
+    "time": "The passenger floor takes a full minute. Hatches should be open at 1:00 and the plant should start by 0:35.",
+    "plant": "Plant under the hatch you own. In Luggage Hold stay on the First Aid side, in Cargo Hold stay near the tail side of the bomb.",
+    "post": "A gun at the hatch sees the bomb and is hard to reach. Leave the floor by the stairs you control.",
+    "switch": "If the front is trapped, go down Back Stairs into Cargo Hold with the Security Room hatch as cover.",
+    "solo": "Take the Staff Section hatch and hold Storage from above. No defender can use the middle while you live."
+   },
+   "defend": {
+    "walls": [
+     {
+      "what": "Luggage Hold toward First Aid Station",
+      "why": "The main wall attackers use from the front",
+      "who": "The Luggage Hold anchor"
+     },
+     {
+      "what": "Luggage Hold toward Technical Seating",
+      "why": "Many players forget this hidden way",
+      "who": "Whoever finishes first"
+     },
+     {
+      "what": "Storage, one wall of the two",
+      "why": "Leave one side open for your rotation and close the other",
+      "who": "The Storage player"
+     }
+    ],
+    "mistakes": [
+     "Standing under a hatch that was heard cracking.",
+     "Leaving Technical Seating soft and unwatched.",
+     "Rotating through Service Corridor one after another while attackers look into it."
+    ],
+    "adapt": [
+     {
+      "if": "They own the passenger floor",
+      "do": "Give up the centre of the holds and play corners and Storage."
+     },
+     {
+      "if": "They come from the front",
+      "do": "Use Storage and shoot into Luggage Hold from the side."
+     },
+     {
+      "if": "They come down Back Stairs",
+      "do": "Shift one player from the front and hold the tail door with a trap."
+     },
+     {
+      "if": "They open Storage from above",
+      "do": "Close its walls with barriers and use the corridor only on a call."
+     }
+    ],
+    "plan": "Close the three hatches, open one side of Storage and hold the line of rooms from the middle. One or two players delay the passenger floor and come down by the tail.",
+    "openings": "Open the soft walls between Storage and both holds low. Rotations then avoid Service Corridor.",
+    "hatches": "All three hatches matter. Start with the one over the bomb you want to keep, then Storage.",
+    "vertical": "A roamer in Change Room or Staff Section protects two hatches. He leaves by Back Stairs or Front Stairs.",
+    "intel": "Cameras belong in First Aid Station, at Back Stairs and one floor up in the long hallway.",
+    "deny": "Denial works best on a hatch or on the First Aid wall. Stand in Storage, which reaches both.",
+    "area": "Doors to Luggage Hold and the bottom of each staircase are narrow. Gas and fire hold them for a long time.",
+    "roam": "The passenger floor has many small rooms. Stay between Change Room and Staff Section, with Back Stairs as your way down.",
+    "anchor": "In Cargo Hold keep away from the outside opening and the hatch line. In Luggage Hold use the Storage side.",
+    "late": "The planter stands near a hatch, so expect a gun above him. Shoot through the Storage wall and not from under the hatch.",
+    "retake": "Attack from Storage and one staircase together. If the hatches are lost, move only along the walls.",
+    "solo": "Hold Storage with a trap in Service Corridor. You are close to both bombs and cut every run through the middle."
+   },
+   "ops": {
+    "attack": [
+     {
+      "op": "maverick",
+      "why": "Opens a hatch quietly from the passenger floor."
+     },
+     {
+      "op": "thatcher",
+      "why": "Finds and stops gadgets under hatches from above."
+     },
+     {
+      "op": "ash",
+      "why": "Opens Technical Seating or Storage from range."
+     },
+     {
+      "op": "sledge",
+      "why": "The passenger floor can be opened beside the hatches where it is soft."
+     },
+     {
+      "op": "twitch",
+      "why": "A drone runs the whole cargo floor in seconds and clears it."
+     }
+    ],
+    "defend": [
+     {
+      "op": "kaid",
+      "why": "Claws next to the hatches are the strongest answer to the vertical attack."
+     },
+     {
+      "op": "pulse",
+      "why": "Reads the players who stand at a hatch above."
+     },
+     {
+      "op": "smoke",
+      "why": "Stairs and hold doors are the right size for his gas."
+     },
+     {
+      "op": "azami",
+      "why": "Closes holes in Storage and gives cover from above."
+     },
+     {
+      "op": "denari",
+      "why": "Lasers across Service Corridor stop rotations and pushes."
+     }
+    ]
+   },
+   "audio": [
+    {
+     "hear": "Heavy steps above Luggage Hold",
+     "means": "Change Room is theirs and the hatch is next",
+     "do": "Move to the Storage side"
+    },
+    {
+     "hear": "A small explosion near First Aid Station",
+     "means": "Someone opens Technical Seating",
+     "do": "Watch the soft wall, not the door"
+    },
+    {
+     "hear": "Metal ladders outside",
+     "means": "One player climbs toward an opening",
+     "do": "Take the angle early, since he arrives alone"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Which room has soft walls to both holds?",
+     "options": [
+      "First Aid Station",
+      "Storage",
+      "Service Corridor",
+      "Back Stairs"
+     ],
+     "right": 1,
+     "why": "Storage lies between them, so the team that owns it can shoot into each bomb room."
+    },
+    {
+     "q": "Where does the hatch in Security Room lead?",
+     "options": [
+      "Luggage Hold",
+      "First Aid Station",
+      "Storage",
+      "Cargo Hold"
+     ],
+     "right": 3,
+     "why": "Security Room is above the rear bomb room."
+    },
+    {
+     "q": "What is special about Technical Seating?",
+     "options": [
+      "It has no doors, only walls you can break",
+      "It is the only way upstairs",
+      "It is above Luggage Hold",
+      "Defenders cannot enter it"
+     ],
+     "right": 0,
+     "why": "It can become a hidden entrance beside Luggage Hold if attackers open it."
+    },
+    {
+     "q": "Why should attackers clear the passenger floor first?",
+     "options": [
+      "It has the defuser",
+      "It is brighter",
+      "Its hatches lead into the holds and Storage",
+      "The cargo floor has no doors"
+     ],
+     "right": 2,
+     "why": "Three hatches give control over every main room of the site."
+    }
+   ],
+   "sense": [
+    {
+     "side": "attack",
+     "state": "1:10 left, 4 against 4. The hatches over Luggage Hold and Storage are open. Cargo Hold is closed and denied. A defender is in Storage.",
+     "ask": "How do you use the last minute?",
+     "options": [
+      {
+       "do": "Kill or move the Storage player, then plant in Luggage Hold",
+       "good": "The bombs lose their link",
+       "bad": "Takes ten to fifteen seconds",
+       "mark": 3
+      },
+      {
+       "do": "Smoke Luggage Hold and plant at once",
+       "good": "Two guns above protect the planter",
+       "bad": "The Storage wall may be open toward him",
+       "mark": 2
+      },
+      {
+       "do": "Open the third hatch",
+       "good": "Full control of the floor",
+       "bad": "Uses the time you need for the plant",
+       "mark": 1
+      }
+     ],
+     "more": "If Back Stairs are blocked and how much fire or smoke is left",
+     "flip": "If the Storage player leaves, cut the site there and plant in peace"
+    },
+    {
+     "side": "defend",
+     "state": "0:55 left, 3 against 4. They hold Change Room and Staff Section above. You are in Storage, teammates in Cargo Hold.",
+     "ask": "Where should you be?",
+     "options": [
+      {
+       "do": "Cargo Hold with the others",
+       "good": "Three guns around the closed hatch",
+       "bad": "Luggage Hold is free for them",
+       "mark": 3
+      },
+      {
+       "do": "Storage, close to the wall",
+       "good": "You can still shoot into Luggage Hold",
+       "bad": "The hatch above you is open",
+       "mark": 1
+      },
+      {
+       "do": "Go up Back Stairs and hit Staff Section",
+       "good": "Nobody looks behind them",
+       "bad": "Two players hold the site alone",
+       "mark": 2
+      }
+     ],
+     "more": "Which of the two hatches is really open",
+     "flip": "If Storage has a barrier under the hatch, stay longer"
+    }
+   ],
+   "strategies": [
+    {
+     "id": "presidential-plane-cargo-luggage-a-trapdoors",
+     "name": "Three Trapdoors",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "ranked",
+     "level": 2,
+     "evidence": "ranked",
+     "refs": [
+      "steam-tips"
+     ],
+     "turns": [
+      {
+       "if": "Both hatches are denied",
+       "do": "Ask for one EMP blast and open only the nearer one."
+      },
+      {
+       "if": "The passenger floor is empty",
+       "do": "Start the hatches at once and send one player to First Aid Station."
+      }
+     ],
+     "say": [
+      "Staff and Change are clear",
+      "Storage is empty, plant in Luggage"
+     ],
+     "mistakes": [
+      "Three players crowd one hatch.",
+      "The front of the cargo floor is never watched."
+     ],
+     "bans": [
+      {
+       "op": "maverick",
+       "swap": "hibana",
+       "change": "She opens a hatch at once, but the noise tells them which one."
+      },
+      {
+       "op": "thatcher",
+       "swap": "kali",
+       "change": "Her lance needs a teammate who marks the gadget below."
+      }
+     ],
+     "team": [
+      {
+       "op": "maverick",
+       "role": "breach",
+       "gear": "Stun Grenade",
+       "also": "Stuns below",
+       "job": "Open the Staff Section hatch over Storage.",
+       "prep": "Look at the hatch from Storage.",
+       "early": "Enter the hallway side door third.",
+       "mid": "Burn the hatch when the stairs are blocked.",
+       "late": "Hold Storage from above and shoot at every rotation.",
+       "say": "Storage hatch is nearly done",
+       "alt": "hibana",
+       "swap": "Pellets on the hatch, then look down at once."
+      },
+      {
+       "op": "ace",
+       "role": "breach",
+       "gear": "Claymore",
+       "also": "Claymore on Front Stairs",
+       "job": "Open the Change Room hatch for the plant in Luggage Hold.",
+       "prep": "Check which bomb is stacked and which hold looks empty.",
+       "early": "Enter the hallway second right behind Buck.",
+       "mid": "Clear Change Room and wait for Maverick to finish.",
+       "late": "Throw the breacher when Storage is open.",
+       "say": "Breacher on the Luggage hatch",
+       "alt": "thermite",
+       "swap": "One charge opens the full hatch."
+      },
+      {
+       "op": "thatcher",
+       "role": "intel",
+       "gear": "Breach Charge",
+       "also": "Opens a floor spot",
+       "job": "Find gadgets under the floor before both breachers use their tools.",
+       "prep": "Follow the first drone to Storage.",
+       "early": "Enter by the tail with Gridlock.",
+       "mid": "Scan the floor of Staff Section.",
+       "late": "Pulse before each hatch so nothing burns the breachers.",
+       "say": "Claw beside Storage, off now",
+       "alt": "twitch",
+       "swap": "Drive the cargo floor and shock both claws."
+      },
+      {
+       "op": "gridlock",
+       "role": "flank",
+       "gear": "Smoke Grenade",
+       "also": "Smokes the plant",
+       "job": "Block Back Stairs and watch the tail.",
+       "prep": "Drone Press Section B and the top of Back Stairs.",
+       "early": "Enter Back Caterer first and look at the bathroom door.",
+       "mid": "Trax at the top of Back Stairs.",
+       "late": "Smoke Luggage Hold through the hatch.",
+       "say": "Back Stairs are blocked",
+       "alt": "nomad",
+       "swap": "Airjabs on the stairs and in the press seats."
+      },
+      {
+       "op": "buck",
+       "role": "entry",
+       "gear": "Stun Grenade",
+       "also": "Plants",
+       "job": "Clear the hallway rooms and go down last.",
+       "prep": "Drone Kitchen and Laundry for the roamer who protects the hatches.",
+       "early": "Lead through the hallway side door.",
+       "mid": "Shoot holes beside the Change Room hatch.",
+       "late": "Drop through the Change Room hatch and plant under it.",
+       "say": "Laundry clear, Change Room clear",
+       "alt": "zofia",
+       "swap": "She clears the small rooms with her launcher."
+      }
+     ],
+     "basis": "The 2017 guide names the trapdoors from above as extra ways into the cargo floor. Which hatches we open, the five and the timing are ours.",
+     "summary": "Clear the middle of the passenger floor, open the hatches over Storage and Luggage Hold and plant under them.",
+     "needs": "Back Stairs and Front Stairs both need a guard before the first hatch.",
+     "prep": "Drones in Change Room, Staff Section and Storage.",
+     "early": "Three enter by the hallway side door, two by the tail.",
+     "mid": "Clear up to Staff Section, block Back Stairs, find denial.",
+     "late": "Open Storage first, Luggage Hold second. Plant on the First Aid side.",
+     "beat": "Strong roamers between Change Room and Staff Section use up the minute.",
+     "planb": "Go down Front Stairs together and enter by First Aid Station.",
+     "why": "Two ways to open hatches, detection and soft floor.",
+     "weak": "Nobody pressures Cargo Hold.",
+     "good": "Teams that keep three on the cargo floor."
+    },
+    {
+     "id": "presidential-plane-cargo-luggage-a-hidden-row",
+     "name": "The Hidden Row",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "coordinated",
+     "level": 3,
+     "evidence": "ranked",
+     "refs": [
+      "steam-tips"
+     ],
+     "turns": [
+      {
+       "if": "The inner wall is reinforced",
+       "do": "Use the hard breacher there and keep the door side loud."
+      },
+      {
+       "if": "Defenders hold First Aid Station",
+       "do": "Clear it first with the shield, the hidden pair waits outside."
+      }
+     ],
+     "say": [
+      "Inside the hidden row",
+      "They look at the door, open it"
+     ],
+     "mistakes": [
+      "The pair opens both walls at the same time.",
+      "Nobody watches Front Stairs behind the entrance."
+     ],
+     "bans": [
+      {
+       "op": "ash",
+       "swap": "flores",
+       "change": "A charge opens the wall but he needs time to drive it."
+      },
+      {
+       "op": "blitz",
+       "swap": "montagne",
+       "change": "He holds the door longer but kills less."
+      }
+     ],
+     "team": [
+      {
+       "op": "ash",
+       "role": "entry",
+       "gear": "Breach Charge",
+       "also": "Opens the first wall",
+       "job": "Enter Luggage Hold through the hidden row.",
+       "prep": "Check if the inner wall is soft.",
+       "early": "Climb into Cargo Front Entrance second.",
+       "mid": "Open the outer wall quietly with a charge.",
+       "late": "Shoot the inner wall and go in right.",
+       "say": "Inner wall on your call",
+       "alt": "sledge",
+       "swap": "He opens both walls by hand but has to stand there."
+      },
+      {
+       "op": "blitz",
+       "role": "second",
+       "gear": "Smoke Grenade",
+       "also": "Smokes the door",
+       "job": "Keep the defenders at the door busy.",
+       "prep": "Look for a mat in First Aid Station.",
+       "early": "Lead into First Aid Station and check the hidden wall.",
+       "mid": "Flash the door and step back.",
+       "late": "Go through the door when Ash enters.",
+       "say": "They are looking at me",
+       "alt": "montagne",
+       "swap": "Extend in the doorway and wait for the wall."
+      },
+      {
+       "op": "hibana",
+       "role": "breach",
+       "gear": "Claymore",
+       "also": "Claymore at Front Stairs",
+       "job": "Open what is reinforced if Ash finds a closed wall.",
+       "prep": "Look at both inner walls by drone.",
+       "early": "Climb in third and watch the stairs.",
+       "mid": "Stand by for the inner wall.",
+       "late": "Fire through the opened outer wall.",
+       "say": "Inner wall is closed, pellets up",
+       "alt": "thermite",
+       "swap": "He needs to stand in the row, so clear it first."
+      },
+      {
+       "op": "fuze",
+       "role": "vertical",
+       "gear": "Hard Breach Charge",
+       "also": "Opens the hatch",
+       "job": "Make Luggage Hold unsafe from above.",
+       "prep": "Drone Change Room for a mat or a camera.",
+       "early": "Enter the hallway side door and go straight to Change Room.",
+       "mid": "Open the hatch with the charge.",
+       "late": "Cluster beside the hatch on the call.",
+       "say": "Cluster over the bomb",
+       "alt": "ram",
+       "swap": "A robot in Change Room cuts a line in the floor."
+      },
+      {
+       "op": "dokkaebi",
+       "role": "intel",
+       "gear": "Smoke Grenade",
+       "also": "Plants",
+       "job": "Force the anchors to move while they look at the door.",
+       "prep": "Find who sits in Storage so the payload hits the right player.",
+       "early": "Cover Fuze in Change Room and watch the hallway door.",
+       "mid": "Send payloads before the inner wall.",
+       "late": "Drop or run down and plant.",
+       "say": "Payloads are out",
+       "alt": "lion",
+       "swap": "Scan as Ash enters, anyone moving is marked."
+      }
+     ],
+     "basis": "The 2017 guide describes a corridor without doors beside the front hold that attackers can break into. The timing and all roles are ours.",
+     "summary": "Use noise at First Aid Station and above. Two players open Technical Seating and enter Luggage Hold from the side.",
+     "needs": "The hidden pair waits until defenders shoot at the door.",
+     "prep": "Drones in First Aid Station, Luggage Hold and Change Room.",
+     "early": "Three climb into Cargo Front Entrance, two take Change Room.",
+     "mid": "One shield holds the door side. The others open the outer wall of Technical Seating.",
+     "late": "Shots from the hatch, then the inner wall opens.",
+     "beat": "A camera or one reinforced wall in Technical Seating ends the plan.",
+     "planb": "Stay at the door side and use the hatch from Change Room as the main attack.",
+     "why": "A distraction, a quick soft breach and pressure from above.",
+     "weak": "Tight space. One grenade hits both players.",
+     "good": "Defenders who watch only doors."
+    },
+    {
+     "id": "presidential-plane-cargo-luggage-a-both-stairs",
+     "name": "Boarding by the Stairs",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "beginner",
+     "level": 1,
+     "evidence": "original",
+     "refs": [],
+     "turns": [
+      {
+       "if": "Back Stairs are full of gadgets",
+       "do": "Destroy them from above and wait for the second try."
+      },
+      {
+       "if": "Cargo Hold is empty",
+       "do": "Plant at once and hold Storage and the corridor."
+      }
+     ],
+     "say": [
+      "Security is clear, hole is open",
+      "Shield down first, stay right"
+     ],
+     "mistakes": [
+      "The group walks on the stairs without a trade distance.",
+      "Someone runs into Service Corridor after a kill."
+     ],
+     "bans": [
+      {
+       "op": "sledge",
+       "swap": "ash",
+       "change": "Two rounds open the floor in Security Room at a distance."
+      },
+      {
+       "op": "montagne",
+       "swap": "blackbeard",
+       "change": "He shoots while he walks but covers less."
+      }
+     ],
+     "team": [
+      {
+       "op": "montagne",
+       "role": "entry",
+       "gear": "Smoke Grenade",
+       "also": "Smokes the corridor side",
+       "job": "Go first down Back Stairs and set the pace for the group.",
+       "prep": "Look for wire on the last steps.",
+       "early": "Lead through Press Section B with the shield toward the seats.",
+       "mid": "Stop at the bottom and extend.",
+       "late": "Stand between the bomb and Storage.",
+       "say": "At the bottom, corridor side covered",
+       "alt": "blitz",
+       "swap": "Move faster and flash the first corner."
+      },
+      {
+       "op": "sledge",
+       "role": "vertical",
+       "gear": "Stun Grenade",
+       "also": "Stuns through his hole",
+       "job": "Open the floor over Cargo Hold.",
+       "prep": "Drone Security Room and learn where the floor is soft.",
+       "early": "Follow the shield in the tail.",
+       "mid": "Break the floor near the hatch.",
+       "late": "Shoot anyone who moves to the bomb.",
+       "say": "Hole over Cargo is open",
+       "alt": "buck",
+       "swap": "He makes holes without standing over them."
+      },
+      {
+       "op": "iana",
+       "role": "intel",
+       "gear": "Smoke Grenade",
+       "also": "Smokes Storage side",
+       "job": "Test the stairs with a clone.",
+       "prep": "Drone the bottom of Back Stairs.",
+       "early": "Stay third in the group with the clone ready.",
+       "mid": "Send the clone down first to see which corner shoots.",
+       "late": "Trade the shield at the bottom.",
+       "say": "Clone was shot from the left",
+       "alt": "grim",
+       "swap": "Bees at the stairs end show who waits."
+      },
+      {
+       "op": "finka",
+       "role": "second",
+       "gear": "Stun Grenade",
+       "also": "Plants",
+       "job": "Support the stairs fight with a surge and a stun.",
+       "prep": "Check the bomb for a shield.",
+       "early": "Stay behind Sledge and watch the bathroom door.",
+       "mid": "Surge when the shield reaches the bottom.",
+       "late": "Plant behind Montagne on the tail side of the bomb.",
+       "say": "Surge, planting behind you",
+       "alt": "striker",
+       "swap": "Bring two smokes for a safer plant."
+      },
+      {
+       "op": "jackal",
+       "role": "flank",
+       "gear": "Claymore",
+       "also": "Claymore in the long hallway",
+       "job": "Clear roamers on the passenger floor.",
+       "prep": "Look for prints in Staff Section.",
+       "early": "Watch the hallway side so the group is not cut off.",
+       "mid": "Track anyone near Laundry before the stairs push starts.",
+       "late": "Hold the top of the stairs.",
+       "say": "He went to Laundry",
+       "alt": "nomad",
+       "swap": "Airjabs guard the hallway and free his eyes."
+      }
+     ],
+     "basis": "Our own plan. Front Stairs and Back Stairs reach the two ends of the cargo floor on the plans.",
+     "summary": "Take the passenger floor together, then go down Back Stairs into Cargo Hold with a gun at the Security Room hatch.",
+     "needs": "Everyone stays in one group until the stairs.",
+     "prep": "Drones in Cargo Hold and at the bottom of Back Stairs.",
+     "early": "Five enter the tail through Back Caterer.",
+     "mid": "Clear both press sections and Security Room. Open the floor if it is soft.",
+     "late": "Stuns on the stairs, shield first, plant behind it.",
+     "beat": "Gas at the bottom of the stairs and a trap on the way stop a slow group.",
+     "planb": "Use the outside opening of Cargo Hold with the hatch player as cover.",
+     "why": "A shield, stuns, a soft floor tool and one route.",
+     "weak": "The front bomb is never threatened.",
+     "good": "New groups that want one clear path."
+    },
+    {
+     "id": "presidential-plane-cargo-luggage-d-sealed-ceiling",
+     "name": "Sealed Ceiling",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "ranked",
+     "level": 2,
+     "evidence": "ranked",
+     "refs": [
+      "steam-tips"
+     ],
+     "turns": [
+      {
+       "if": "An EMP switches a claw off",
+       "do": "Shoot at the hatch edge and move to Storage."
+      },
+      {
+       "if": "They leave the ceiling",
+       "do": "Upstairs player follows them down the stairs."
+      }
+     ],
+     "say": [
+      "Change Room hatch is hot",
+      "Storage hatch is open, corridor only"
+     ],
+     "mistakes": [
+      "Everybody stays under the same hatch to hear better.",
+      "The First Aid wall is forgotten."
+     ],
+     "bans": [
+      {
+       "op": "kaid",
+       "swap": "mute",
+       "change": "Jammers below stop remote devices but not a torch."
+      },
+      {
+       "op": "azami",
+       "swap": "castle",
+       "change": "Panels close the corridor doors but not the ceiling."
+      }
+     ],
+     "team": [
+      {
+       "op": "kaid",
+       "role": "deny",
+       "gear": "Barbed Wire",
+       "also": "Wires Back Stairs",
+       "job": "Protect the hatches over Storage and one bomb.",
+       "prep": "Claws on the ceiling beside two hatches.",
+       "early": "Stand in Storage near the wall.",
+       "mid": "Replace a claw after an EMP.",
+       "late": "Hold Cargo Hold from Storage through the low opening.",
+       "say": "Both hatches are live",
+       "alt": "bandit",
+       "swap": "He can only help on the First Aid wall."
+      },
+      {
+       "op": "azami",
+       "role": "support",
+       "gear": "Impact Grenade",
+       "also": "Opens Storage walls",
+       "job": "Give cover from above and from the Storage door.",
+       "prep": "Open Storage, then block its hatch line.",
+       "early": "Hold Luggage Hold from Storage without standing at the bomb.",
+       "mid": "Seal a hole near First Aid Station.",
+       "late": "Shield the bomb from the hatch.",
+       "say": "Barrier under the hatch",
+       "alt": "castle",
+       "swap": "Panel the hold doors and stay in Storage."
+      },
+      {
+       "op": "doc",
+       "role": "anchor",
+       "gear": "Barbed Wire",
+       "also": "Wires the front door",
+       "job": "Hold Cargo Hold with health for all.",
+       "prep": "Wire the outside opening beside the rear bomb.",
+       "early": "Watch Back Stairs and the outside opening behind you.",
+       "mid": "Heal who is hit from above.",
+       "late": "Stay near the tail corner where you can reach the stairs.",
+       "say": "Heal on Storage",
+       "alt": "thunderbird",
+       "swap": "Stations in both holds do it without a choice."
+      },
+      {
+       "op": "vigil",
+       "role": "roam",
+       "gear": "Impact Grenade",
+       "also": "Opens a shortcut above",
+       "job": "Delay the passenger floor and tell the others which hatch is next.",
+       "prep": "Break the wall between Laundry and Kitchen for a second way out.",
+       "early": "Hide near Laundry and listen to both ends.",
+       "mid": "Leave before both ends are taken.",
+       "late": "Come down whichever stairs are still quiet.",
+       "say": "They work on Staff Section",
+       "alt": "caveira",
+       "swap": "She attacks one player and learns the rest."
+      },
+      {
+       "op": "smoke",
+       "role": "area",
+       "gear": "Proximity Alarm",
+       "also": "Alarm in Technical Seating",
+       "job": "Hold the front door of Luggage Hold.",
+       "prep": "Alarm behind the soft wall of Technical Seating, near the floor.",
+       "early": "Stay on the Storage side where the hatch cannot see you.",
+       "mid": "Gas the door on the first push.",
+       "late": "Gas the planter under the hatch.",
+       "say": "Alarm in the hidden row",
+       "alt": "goyo",
+       "swap": "Fire at the door and one canister at the bomb."
+      }
+     ],
+     "basis": "The 2017 guide asks defenders to reinforce the hatches over the cargo floor. The denial, the Storage plan and the five are ours.",
+     "summary": "Three hatches closed, the best two electrified. The team moves through Storage and never stands in the open middle.",
+     "needs": "The upstairs player tells you which hatch they work on.",
+     "prep": "All hatches, then the First Aid wall. Storage open to both holds.",
+     "early": "One player delays between Change Room and Staff Section. Four stay below.",
+     "mid": "The denial player listens under each hatch from the side.",
+     "late": "Defend the bomb below the opened hatch from the other room.",
+     "beat": "Soft floor beside a hatch opens the ceiling without a hard breach.",
+     "planb": "Hold Cargo Hold and Storage and leave the front bomb.",
+     "why": "Long denial, barriers and a healer for shots from above.",
+     "weak": "Three reinforcements go to the ceiling, so walls stay weak.",
+     "good": "Vertical teams."
+    },
+    {
+     "id": "presidential-plane-cargo-luggage-d-baggage-claim",
+     "name": "Baggage Claim",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "beginner",
+     "level": 1,
+     "evidence": "original",
+     "refs": [],
+     "turns": [
+      {
+       "if": "Front side falls",
+       "do": "All go to Cargo Hold and hold the corridor and Storage."
+      },
+      {
+       "if": "Tail side falls",
+       "do": "All go to Luggage Hold and hold the same middle."
+      }
+     ],
+     "say": [
+      "Front trap, one hurt",
+      "Moving to the tail side"
+     ],
+     "mistakes": [
+      "Both sides run to each other's help in Service Corridor.",
+      "Nobody closes the hatches because no trap fits them."
+     ],
+     "bans": [
+      {
+       "op": "frost",
+       "swap": "kapkan",
+       "change": "He traps the frames, which are easier to miss."
+      },
+      {
+       "op": "ela",
+       "swap": "thorn",
+       "change": "Shells at the stairs explode after a warning."
+      }
+     ],
+     "team": [
+      {
+       "op": "frost",
+       "role": "projectile",
+       "gear": "Bulletproof Camera",
+       "also": "Camera on First Aid Station",
+       "job": "Trap the front doors so nobody runs into the first hold.",
+       "prep": "Mats behind both doors of Luggage Hold.",
+       "early": "Hold from the Storage side through the opened wall.",
+       "mid": "Finish the trapped player without leaving your cover.",
+       "late": "Hold the soft front wall when the mats are used up.",
+       "say": "Mat in the front hold",
+       "alt": "kapkan",
+       "swap": "Charges on the same two frames."
+      },
+      {
+       "op": "ela",
+       "role": "support",
+       "gear": "Impact Grenade",
+       "also": "Opens Storage",
+       "job": "Trap the tail with mines instead of players.",
+       "prep": "Mines at Back Stairs and the outside opening.",
+       "early": "Hold Cargo Hold close to the Storage wall.",
+       "mid": "Shoot when one is stunned, then change your corner.",
+       "late": "Fall back into Storage and shoot at the rear bomb.",
+       "say": "Stunned at Back Stairs",
+       "alt": "lesion",
+       "swap": "Many small mines cover the open floor."
+      },
+      {
+       "op": "rook",
+       "role": "anchor",
+       "gear": "Impact Grenade",
+       "also": "Second hole for Storage",
+       "job": "Hold Cargo Hold with Ela so she can check her mines.",
+       "prep": "Armour, then the Security Room hatch.",
+       "early": "Watch the corridor between Storage and the outer wall.",
+       "mid": "Listen to the ceiling and call which room it is.",
+       "late": "Stay by the tail corner while Ela covers from Storage.",
+       "say": "Steps above Cargo",
+       "alt": "warden",
+       "swap": "He watches the plant through smoke."
+      },
+      {
+       "op": "melusi",
+       "role": "flex",
+       "gear": "Impact Grenade",
+       "also": "Opens a low line",
+       "job": "Slow the middle so both sides have time to move.",
+       "prep": "Banshee in Service Corridor and one in First Aid.",
+       "early": "Stay in Storage and listen for the Banshees.",
+       "mid": "Go to the side that needs help.",
+       "late": "Shoot through both soft walls at whoever tries to plant.",
+       "say": "Corridor Banshee is loud",
+       "alt": "denari",
+       "swap": "Two linked devices fill the corridor."
+      },
+      {
+       "op": "solis",
+       "role": "intel",
+       "gear": "Proximity Alarm",
+       "also": "Alarm at the front entrance",
+       "job": "Tell the team what comes before they open anything.",
+       "prep": "Alarm in Cargo Front Entrance near the ladder side.",
+       "early": "Look for drones and tools through the front wall.",
+       "mid": "Say which hatch has a tool on it.",
+       "late": "Watch for the defuser through the wall.",
+       "say": "Tool on the Storage hatch",
+       "alt": "pulse",
+       "swap": "He sees people above, not tools."
+      }
+     ],
+     "basis": "Our own setup. The holds have few doors on the plans, so traps can cover each of them.",
+     "summary": "Give each entry one trap and one player. Meet in Storage when a side falls.",
+     "needs": "Everyone learns two names: front side and tail side.",
+     "prep": "Hatches first. Open Storage. Trap doors and stairs.",
+     "early": "Two in Luggage Hold, two in Cargo Hold, one in Storage.",
+     "mid": "Say which trap was used and move one player there.",
+     "late": "Shoot the plant through the opened Storage wall.",
+     "beat": "Attackers stay above and shoot down until traps no longer matter.",
+     "planb": "Go up the free staircase and fight on the passenger floor.",
+     "why": "Clear zones, traps and armour.",
+     "weak": "Little answer to hatches.",
+     "good": "Teams that enter from outside."
+    },
+    {
+     "id": "presidential-plane-cargo-luggage-d-passenger-first",
+     "name": "Upstairs Service",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "coordinated",
+     "level": 3,
+     "evidence": "original",
+     "refs": [],
+     "turns": [
+      {
+       "if": "The attack starts on the cargo floor",
+       "do": "Upper players come down Back Stairs and hit them from behind."
+      },
+      {
+       "if": "Two upstairs players fall",
+       "do": "The third goes down immediately."
+      }
+     ],
+     "say": [
+      "Change Room lost, leaving by the tail",
+      "All five below, one minute"
+     ],
+     "mistakes": [
+      "The upper group holds until nobody can retreat.",
+      "Nobody keeps Back Stairs clear for the way down."
+     ],
+     "bans": [
+      {
+       "op": "mozzie",
+       "swap": "mute",
+       "change": "His jammers stop drones but give no view of the tail."
+      },
+      {
+       "op": "mira",
+       "swap": "noor",
+       "change": "She shoots through soft walls instead of looking through them."
+      }
+     ],
+     "team": [
+      {
+       "op": "mozzie",
+       "role": "roam",
+       "gear": "Barbed Wire",
+       "also": "Wires the long hallway",
+       "job": "Take the first drones and hold Change Room.",
+       "prep": "Pests in the hallway and in Laundry.",
+       "early": "Watch the hallway from Change Room.",
+       "mid": "Leave through the tail with the others.",
+       "late": "Use a stolen drone in First Aid Station.",
+       "say": "Drone sees three at Pantry",
+       "alt": "valkyrie",
+       "swap": "Cameras in the hallway do not need a catch."
+      },
+      {
+       "op": "jager",
+       "role": "shallow",
+       "gear": "Observation Blocker",
+       "also": "Stops drones near Staff Section",
+       "job": "Protect the upper group from explosives.",
+       "prep": "System at the Staff Section door.",
+       "early": "Hold Staff Section with Alibi in the next room.",
+       "mid": "Move back to Security Room when the hallway is lost.",
+       "late": "Come down Back Stairs first and hold the tail door for the rest.",
+       "say": "Leaving Staff Section",
+       "alt": "wamai",
+       "swap": "Magnets are quicker to place on the way back."
+      },
+      {
+       "op": "alibi",
+       "role": "flex",
+       "gear": "Proximity Alarm",
+       "also": "Alarm at the tail entry",
+       "job": "Confuse the group in the press seats.",
+       "prep": "Holograms in Press Section A between the rows of seats.",
+       "early": "Hold Security Room and shoot over the seats.",
+       "mid": "Say when the tail is entered.",
+       "late": "Guard Back Stairs from below while the others take their places.",
+       "say": "Tail hit a hologram",
+       "alt": "oryx",
+       "swap": "He can fall back through soft walls."
+      },
+      {
+       "op": "mira",
+       "role": "anchor",
+       "gear": "Nitro Cell",
+       "also": "Nitro into First Aid Station",
+       "job": "Watch the front from Luggage Hold.",
+       "prep": "Mirror toward First Aid Station in the reinforced front wall.",
+       "early": "Stay on the Storage side of it.",
+       "mid": "Call who climbs in and whether he goes to the hidden wall.",
+       "late": "Break the glass and swing with help.",
+       "say": "One in First Aid",
+       "alt": "maestro",
+       "swap": "A turret at the same wall works alone."
+      },
+      {
+       "op": "skopos",
+       "role": "anchor2",
+       "gear": "Proximity Alarm",
+       "also": "Alarm at the outside opening",
+       "job": "Cover both holds with two shells.",
+       "prep": "One shell in Cargo Hold, one in Storage.",
+       "early": "Watch the tail side from the shell in Cargo Hold.",
+       "mid": "Switch to the side that is attacked.",
+       "late": "Fight from the shell with better cover.",
+       "say": "Switching to Storage",
+       "alt": "aruni",
+       "swap": "Gates at the hold doors slow both sides."
+      }
+     ],
+     "basis": "Our own plan. Change Room, Staff Section and Security Room sit above the three main rooms below.",
+     "summary": "Three players defend the hatches from the passenger floor and two guard the holds. The retreat uses Back Stairs.",
+     "needs": "The three upstairs hold a line between Change Room and Security Room and never chase.",
+     "prep": "Reinforce the hatches from above or below. Close the First Aid wall.",
+     "early": "Fight for the long hallway from Change Room and Staff Section.",
+     "mid": "Lose Change Room first, then Staff Section. Leave by Back Stairs.",
+     "late": "Five below with one minute left.",
+     "beat": "An early entry at the tail closes Back Stairs and cuts the upper group off.",
+     "planb": "The two below play Storage only and the others roam behind the attack.",
+     "why": "Good middle control, drones caught early and strong late eyes.",
+     "weak": "Only two on site if the front is rushed.",
+     "good": "Slow teams that need the hatches."
+    }
+   ],
+   "id": "presidential-plane-cargo-luggage",
+   "name": "Cargo Hold / Luggage Hold",
+   "floor": "1F",
+   "rooms": [
+    "Cargo Hold",
+    "Luggage Hold"
+   ],
+   "overview": "The cargo floor is one line: front entrance, Luggage Hold, Storage with a narrow corridor beside it, then Cargo Hold and the tail stairs. Three hatches open from the passenger floor, one into each main room. Storage has a soft wall to both holds and is the room that decides the site."
+  }
+ ],
+ "sources": [
+  {
+   "id": "ubi-map",
+   "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/maps/presidential-plane",
+   "kind": "official",
+   "claim": "The map is from the 2015 base game, lists no rework and is in Quick Match and Unranked. Ubisoft describes limited breaching and tight sight lines.",
+   "accessed": "2026-12-31"
+  },
+  {
+   "id": "ubi-y11s4",
+   "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/seasons/vitalsignal",
+   "kind": "official",
+   "claim": "The Y11S4 map modernisation covers Yacht, Favela and Tower. Presidential Plane is not mentioned.",
+   "accessed": "2026-12-31"
+  },
+  {
+   "id": "rr-plan",
+   "url": "https://rainbowreplays.com/maps/presidential-plane/",
+   "kind": "community",
+   "claim": "Floor plans drawn from the game's own map data for replays, with rooms, soft walls, outside openings, bomb spots and the three bomb sites.",
+   "accessed": "2026-12-31"
+  },
+  {
+   "id": "r6maps",
+   "url": "https://www.r6maps.com/",
+   "kind": "community",
+   "claim": "Community map of the older layout. Used for room names, hatches, ladders, stairs and spawns, which we compared with the newer plans.",
+   "accessed": "2026-12-31"
+  },
+  {
+   "id": "steam-tips",
+   "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=919005228",
+   "kind": "guide",
+   "claim": "Written in May 2017 for the same layout. Names the closed corridor beside Luggage Hold, asks defenders to reinforce hatches, and explains how traps bottleneck attackers and how soft walls make shortcuts.",
+   "accessed": "2026-12-31"
+  },
+  {
+   "id": "siegetactics",
+   "url": "https://siegetactics.io/map/plane",
+   "kind": "guide",
+   "claim": "Short undated guide. Lists the three bomb sites and says fights are close, attackers should use outside access points and defenders should watch deck access.",
+   "accessed": "2026-12-31"
+  },
+  {
+   "id": "steam-maps",
+   "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1287194216",
+   "kind": "community",
+   "claim": "Older community list with the same three bomb sites.",
+   "accessed": "2026-12-31"
+  }
+ ],
+ "unsure": [
+  "How the front part of Executive Hallway beside Meeting Room joins the long rear part. The plans draw a wall there with no door marked, so the plans in this guide do not need that walk. Check it in a custom game.",
+  "How Kitchen joins the rear half. The plans show a soft wall to Laundry and no open door.",
+  "Which hold carries which label in the game. Ubisoft says Cargo Hold and Luggage Hold, while replay data uses other names. This guide calls the front room Luggage Hold and the rear room Cargo Hold.",
+  "Hatch, ladder and spawn positions come from a community map of the older layout. No later layout change was found, but check them in a custom game.",
+  "How the back of Staff Section joins Ladder Room, Security Room and Press Section A. The plans show soft sections there, but not every door.",
+  "Whether a hatch near Laundry opens over the hallway or over the small room itself. It is close to the line between them.",
+  "Which single wall sections are solid behind furniture. A 2017 guide says some soft walls can be shot through but not walked through."
+ ],
+ "checked": "2026-12-31"
+}

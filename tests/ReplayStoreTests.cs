@@ -45,6 +45,18 @@ public class ReplayStoreTests : IDisposable
     {
         var d = new DrillDef { Id = "user.first", Name = "My first drill", Skill = "flick", Trains = "a", Cue = "b", Success = "c", Fail = "d", Why = "e", Arena = { new() { P = "gapwall", At = new[] { 0, 0, 9.0 }, S = new[] { 6.0, 2.6, 0.2 }, Gaps = new[] { new[] { 1.5, 1.0, 0.4, 2.2 } } } }, Waves = { new() { Window = 2, T = { new() { Path = new() { K = "poly", At = new[] { 0, 1.5, 11 }, Pts = new[] { new[] { 1.8, 1.5, 11 }, new[] { 1.8, 1.1, 11.0 } }, Speed = new(2, 3) } } } } } }; var s = new Store(dir); var p = new PackDoc { Id = "user-pack", Name = "Mine", Drills = { d } }; s.SavePack(p); var q = Assert.Single(new Store(dir).UserPacks()); Assert.Equal(Json.Write(p), Json.Write(q)); var a = Bot.Run(Scenario.Build(d, Level.Standard, 3), Aim, 1); var b = Bot.Run(Scenario.Build(q.Drills[0], Level.Standard, 3), Aim, 1); Assert.True(a.Finished); Assert.Equal(a.Results.Select(r => r.Score), b.Results.Select(r => r.Score));
     }
+    [Fact] public void ExercisesOnADeletedMapWaitForItAndTakeNothingElseWithThem()
+    {
+        var s = new Store(dir);
+        var e = Json.Clone(Arcminute.Core.Audio.EnvLibrary.Maps.First()); e.Id = "own-gone1"; Arcminute.Core.Audio.EnvLibrary.User.Add(e); try
+        {
+            var a = Json.Clone(Catalogue.Packs.SelectMany(q => q.Drills).First(q => q.Env == null)); a.Id = "own.stay"; var b = Json.Clone(a); b.Id = "own.wait"; b.Env = "own-gone1"; s.SavePack(new() { Id = "my-maps", Name = "Mine", Drills = { a, b } }); Assert.Equal(2, Assert.Single(s.UserPacks()).Drills.Count);
+            Arcminute.Core.Audio.EnvLibrary.User.Remove(e); var p = Assert.Single(s.UserPacks()); Assert.Equal("own.stay", Assert.Single(p.Drills).Id); Assert.Equal(1, s.Away); Assert.Empty(s.Warnings);
+            var c = Json.Clone(a); c.Id = "own.new"; p.Drills.Add(c); s.SavePack(p); Assert.Equal(2, Assert.Single(s.UserPacks()).Drills.Count);
+            Arcminute.Core.Audio.EnvLibrary.User.Add(e); Assert.Equal(new[] { "own.new", "own.stay", "own.wait" }, Assert.Single(s.UserPacks()).Drills.Select(q => q.Id).OrderBy(q => q));
+        }
+        finally { Arcminute.Core.Audio.EnvLibrary.User.Remove(e); }
+    }
     [Theory, InlineData("{\"id\":\"a\",\"name\":\"n\",\"script\":\"evil()\",\"drills\":[]}"), InlineData("{\"id\":\"../../x\",\"name\":\"n\",\"drills\":[]}"), InlineData("not json"), InlineData("{\"schema\":\"arcminute.pack/9\",\"id\":\"a\",\"name\":\"n\",\"drills\":[]}"), InlineData("{\"id\":\"a\",\"name\":\"n\",\"drills\":[{\"id\":\"d\",\"name\":\"n\",\"trains\":\"a\",\"cue\":\"a\",\"success\":\"a\",\"fail\":\"a\",\"why\":\"a\",\"waves\":[{\"t\":[{\"path\":{\"k\":\"C:/x.exe\"}}]}]}]}")]
     public void HostilePacksAreRejected(string text) => Assert.Throws<InvalidDataException>(() => Store.ParsePack(text));
     [Fact] public void ChallengesRoundTripAndRejectTampering() { var r = Record("r6siege.two_heights").R; var c = new ChallengeFile { Title = "Beat me", Drill = "r6siege.two_heights", Seed = 5, From = "A", Score = r.Score, Ghost = Convert.ToBase64String(r.ToBytes()) }; var q = ChallengeFile.Parse(Json.Write(c)); Assert.Equal(r.Score, Scoring.Summarise(new Playback(q.GhostReplay()!).Results, q.Spec().Def).Score, 6); c.Score = 5000; Assert.Throws<InvalidDataException>(() => ChallengeFile.Parse(Json.Write(c))); c.Score = 10; c.Seed = 6; Assert.Throws<InvalidDataException>(() => ChallengeFile.Parse(Json.Write(c))); }

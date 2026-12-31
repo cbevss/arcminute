@@ -80,6 +80,8 @@ public static class Ui
     public static T2 Add<T2>(this T2 p, params Node?[] c) where T2 : Node { foreach (var n in c) if (n != null) p.AddChild(n); return p; }
     public static VBoxContainer Col(int gap, params Node?[] c) { var v = new VBoxContainer(); v.AddThemeConstantOverride("separation", gap); return v.Add(c); }
     public static HBoxContainer Row(int gap, params Node?[] c) { var v = new HBoxContainer(); v.AddThemeConstantOverride("separation", gap); return v.Add(c); }
+    /// <summary>Keeps a short line of buttons on one line when it stands inside another line.</summary>
+    public static HFlowContainer OneLine(this HFlowContainer c) { c.Ready += () => c.CustomMinimumSize = new(c.GetChildren().OfType<Control>().Sum(x => x.GetCombinedMinimumSize().X + c.GetThemeConstant("h_separation")), 0); return c; }
     public static HFlowContainer Flow(int gap, params Node?[] c) { var v = new HFlowContainer(); v.AddThemeConstantOverride("h_separation", gap); v.AddThemeConstantOverride("v_separation", gap); return v.Add(c); }
     public static GridContainer Grid(int cols, int h, int v, params Node?[] c) { var g = new GridContainer { Columns = cols }; g.AddThemeConstantOverride("h_separation", h); g.AddThemeConstantOverride("v_separation", v); return g.Add(c); }
     public static MarginContainer Pad(Node c, int l, int t = -1, int r = -1, int b = -1) { var m = new MarginContainer(); m.AddThemeConstantOverride("margin_left", Side(l)); m.AddThemeConstantOverride("margin_top", t < 0 ? l : t); m.AddThemeConstantOverride("margin_right", Side(r < 0 ? l : r)); m.AddThemeConstantOverride("margin_bottom", b < 0 ? (t < 0 ? l : t) : b); return m.Add(c); }

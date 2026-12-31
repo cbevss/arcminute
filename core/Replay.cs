@@ -12,7 +12,7 @@ public sealed class RunSpec
     public DrillDef Def => Custom ?? Catalogue.Find(Drill)?.Drill ?? throw new InvalidDataException($"The drill '{Drill}' is not installed.");
     public Scenario Build()
     {
-        if (Source != null) { var a = SourceStart ?? new double[4]; return Scenario.Retry(Source.Build(), SourceOpp, (a[0], a[1], a[2], a[3])); }
+        if (Source != null) { var a = SourceStart ?? new double[4]; return Scenario.Retry(Source.Build(), SourceOpp, (a[0], a[1], a[2], a[3]), floor: a.Length > 4 ? a[4] : null); }
         var d = Def; if (d.V != DrillV) throw new InvalidDataException($"This run used version {DrillV} of the drill. Version {d.V} is installed."); return Scenario.Build(d, Level, Seed, Variant, Mirror, Tune);
     }
 }
@@ -67,14 +67,14 @@ public sealed class Replay
 /// <summary>A re-simulated replay with everything sampled, so any moment can be shown at once.</summary>
 public sealed class Playback
 {
-    public struct Sample { public float T, Yaw, Pitch, Crouch, Ads; public Vec3 Eye; public short Opp; public byte Phase, Weapon; public double T0; }
+    public struct Sample { public float T, Yaw, Pitch, Crouch, Ads; public Vec3 Eye, Foot; public short Opp; public byte Phase, Weapon; public double T0; }
     public readonly Replay R; public readonly Scenario S; public readonly Sample[] Samples; public readonly List<Shot> Shots; public readonly List<OppResult> Results; public readonly bool Matches; public readonly string? Problem; public readonly List<(double ActiveAt, double DoneAt, double GoneAt)[]> Targets = new(); public readonly double Length; public readonly List<Fx> Events = new(); /// <summary>When each opportunity opened, or NaN.</summary>
     public readonly List<double> StartTimes = new();
     public Playback(Replay r)
     {
         R = r; S = r.Spec.Build(); var l = new List<Sample>(1 << 14); int snap = 0; bool ok = r.EngineV == Replay.Engine; string? why = ok ? null : "This replay was recorded by a different simulation version."; var sim = new Sim(S, r.Aim); int curOpp = -1; TargetState[] tg = sim.Targets;
         void Keep() { if (curOpp >= 0) { while (Targets.Count <= curOpp) Targets.Add(Array.Empty<(double, double, double)>()); Targets[curOpp] = tg.Select(q => (q.ActiveAt, q.DoneAt, q.GoneAt)).ToArray(); } }
-        sim.OnTick = s => { if (s.Opp != curOpp) { Keep(); curOpp = s.Opp; tg = s.Targets; } if (l.Count % 1 == 0) { var v = s.ViewAt(s.T); l.Add(new() { T = (float)s.T, Yaw = (float)v.Yaw, Pitch = (float)v.Pitch, Eye = s.CameraFor(s.T), Opp = (short)s.Opp, Phase = (byte)s.Phase, Ads = (float)s.Ads, Weapon = (byte)s.Weapon, T0 = s.T0, Crouch = (float)s.Crouch }); } };
+        sim.OnTick = s => { if (s.Opp != curOpp) { Keep(); curOpp = s.Opp; tg = s.Targets; } if (l.Count % 1 == 0) { var v = s.ViewAt(s.T); l.Add(new() { T = (float)s.T, Yaw = (float)v.Yaw, Pitch = (float)v.Pitch, Eye = s.CameraFor(s.T), Opp = (short)s.Opp, Phase = (byte)s.Phase, Ads = (float)s.Ads, Weapon = (byte)s.Weapon, T0 = s.T0, Crouch = (float)s.Crouch, Foot = s.Foot }); } };
         int i = 0; while (i < r.Events.Count) { double upto = snap < r.Snaps.Count ? r.Snaps[snap][0] : double.PositiveInfinity; while (i < r.Events.Count && r.Events[i].T <= upto) sim.Push(r.Events[i++]); double to = Math.Min(upto, i < r.Events.Count ? r.Events[i].T : r.Length); if (double.IsInfinity(to)) to = r.Length; sim.Advance(to); Drain(); if (snap < r.Snaps.Count && upto <= to) { var a = r.Snaps[snap]; var b = Replay.Snap(sim, a[0]); if (ok && (Math.Abs(a[1] - b[1]) > 1e-6 || Math.Abs(a[2] - b[2]) > 1e-6 || Math.Abs(a[3] - b[3]) > 1e-6 || Math.Abs(a[4] - b[4]) > 1e-6 || a[5] != b[5])) { ok = false; why = $"Playback stopped matching the recording at {a[0]:0.0} seconds."; } snap++; } else if (i >= r.Events.Count) break; }
         sim.Advance(r.Length); Drain(); Keep(); Samples = l.ToArray(); foreach (var a in l) if (a.Phase == (byte)Phase.Live && a.Opp >= 0) { while (StartTimes.Count <= a.Opp) StartTimes.Add(double.NaN); if (double.IsNaN(StartTimes[a.Opp])) StartTimes[a.Opp] = a.T0; } Shots = sim.Shots; Results = sim.Results; Matches = ok; Problem = why; Length = r.Length;
         void Drain() { Events.AddRange(sim.Fx); sim.Fx.Clear(); }
@@ -87,12 +87,12 @@ public sealed class Playback
     public (bool Alive, Vec3 Pos, Role Role) TargetAt(int opp, int i, double t, double t0)
     {
         var o = S.Opps[opp]; var s = o.Targets[i]; if (opp >= Targets.Count || i >= Targets[opp].Length) return (false, Vec3.Zero, s.Role); var a = Targets[opp][i]; bool alive = t >= a.ActiveAt && t < a.DoneAt && t < a.GoneAt; Vec3 pos;
-        if (s.Parent >= 0) { var pp = TargetAt(opp, s.Parent, t, t0).Pos; double g = s.Spin * (t - t0) * Ang.D2R, c = Math.Cos(g), n = Math.Sin(g); var off = new Vec3(s.Offset.X * c - s.Offset.Y * n, s.Offset.X * n + s.Offset.Y * c, s.Offset.Z); pos = pp + Basis.Euler(Ang.YawOf(pp - S.StartPos)).ToWorld(off); }
+        if (s.Parent >= 0) { var pp = TargetAt(opp, s.Parent, t, t0).Pos; double g = s.Spin * (t - t0) * Ang.D2R, c = Math.Cos(g), n = Math.Sin(g); var off = new Vec3(s.Offset.X * c - s.Offset.Y * n, s.Offset.X * n + s.Offset.Y * c, s.Offset.Z); pos = pp + Basis.Euler(Ang.YawOf(pp - (o.Home ?? S.StartPos))).ToWorld(off); }
         else pos = s.Path.At(Math.Max(0, t - (double.IsFinite(a.ActiveAt) ? a.ActiveAt : t0)));
         return (alive, pos, t - a.ActiveAt >= s.TurnAt ? s.TurnTo : s.Role);
     }
     /// <summary>State needed to restart one opportunity the way the player met it.</summary>
     public double[] StartOf(int opp) { foreach (var s in Samples) if (s.Opp == opp && s.Phase == (byte)Phase.Delay) return new[] { s.Yaw, s.Pitch, s.Eye.X, (double)0 }; return new double[] { S.StartYaw, S.Rig.Pitch, S.StartPos.X, S.StartPos.Z }; }
-    public RunSpec RetrySpec(int opp) { double[] st; int i = Array.FindIndex(Samples, s => s.Opp == opp && s.Phase == (byte)Phase.Delay); if (i < 0) i = Array.FindIndex(Samples, s => s.Opp == opp); st = i >= 0 ? new[] { Samples[i].Yaw, Samples[i].Pitch, FootAt[i].X, FootAt[i].Z } : new[] { S.StartYaw, S.Rig.Pitch, S.StartPos.X, S.StartPos.Z }; return new() { Drill = R.Spec.Drill, DrillV = R.Spec.DrillV, Level = R.Spec.Level, Seed = R.Spec.Seed, Custom = R.Spec.Custom, Source = R.Spec, SourceOpp = opp, SourceStart = st }; }
+    public RunSpec RetrySpec(int opp) { double[] st; int i = Array.FindIndex(Samples, s => s.Opp == opp && s.Phase == (byte)Phase.Delay); if (i < 0) i = Array.FindIndex(Samples, s => s.Opp == opp); st = i >= 0 && S.Opps[opp].Env != null ? new[] { Samples[i].Yaw, Samples[i].Pitch, Samples[i].Foot.X, Samples[i].Foot.Z, Samples[i].Foot.Y } : i >= 0 ? new[] { Samples[i].Yaw, Samples[i].Pitch, FootAt[i].X, FootAt[i].Z } : new[] { S.StartYaw, S.Rig.Pitch, S.StartPos.X, S.StartPos.Z }; return new() { Drill = R.Spec.Drill, DrillV = R.Spec.DrillV, Level = R.Spec.Level, Seed = R.Spec.Seed, Custom = R.Spec.Custom, Source = R.Spec, SourceOpp = opp, SourceStart = st }; }
     Vec3[] FootAt => foot ??= Samples.Select(s => new Vec3(s.Eye.X, 0, s.Eye.Z)).ToArray(); Vec3[]? foot;
 }

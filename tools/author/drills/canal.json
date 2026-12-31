@@ -1,0 +1,92 @@
+{
+ "env": "canal",
+ "game": "cs2",
+ "aim": [
+  {
+   "id": "jiggle",
+   "name": "Start Lane Peeks",
+   "kind": "jiggle",
+   "at": [
+    -2.5,
+    0,
+    -29.2,
+    45
+   ],
+   "why": "",
+   "seed": 1,
+   "game": ""
+  },
+  {
+   "id": "burst",
+   "name": "Lock Gate Bursts",
+   "kind": "burst",
+   "at": [
+    -24.4,
+    0,
+    5.9,
+    90
+   ],
+   "why": "",
+   "seed": 1,
+   "game": ""
+  },
+  {
+   "id": "sweep",
+   "name": "B Site Clear",
+   "kind": "sweep",
+   "at": [
+    -18.6,
+    0,
+    21.2,
+    180
+   ],
+   "why": "",
+   "seed": 1,
+   "game": ""
+  },
+  {
+   "id": "stance",
+   "name": "Middle Street Heights",
+   "kind": "stance",
+   "at": [
+    -1.6,
+    0,
+    -10,
+    0
+   ],
+   "why": "",
+   "seed": 1,
+   "game": ""
+  },
+  {
+   "id": "transfer",
+   "name": "Two Ways Out",
+   "kind": "transfer",
+   "at": [
+    1.4,
+    0,
+    27.8,
+    225
+   ],
+   "why": "",
+   "seed": 1,
+   "game": ""
+  },
+  {
+   "id": "low",
+   "name": "Behind the B Site Crates",
+   "kind": "low",
+   "at": [
+    -28.6,
+    0,
+    25.2,
+    135
+   ],
+   "why": "",
+   "seed": 1,
+   "game": ""
+  }
+ ],
+ "audio": [],
+ "both": []
+}

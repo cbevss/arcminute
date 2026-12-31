@@ -1,0 +1,50 @@
+{
+ "env": "geothermal",
+ "game": "apex",
+ "audio": [
+  {
+   "id": "hear-locate",
+   "name": "Ridge Ear",
+   "kind": "locate",
+   "stand": "ridge"
+  },
+  {
+   "id": "hear-follow",
+   "name": "Power Station Prowler",
+   "kind": "follow",
+   "stand": "station"
+  },
+  {
+   "id": "hear-count",
+   "name": "Squad Count",
+   "kind": "count",
+   "stand": "landing"
+  },
+  {
+   "id": "hear-nearfar",
+   "name": "Slope Distance",
+   "kind": "nearfar",
+   "stand": "slope"
+  }
+ ],
+ "both": [
+  {
+   "id": "hear-sight",
+   "name": "Ash Snap",
+   "kind": "sight",
+   "stand": "flats"
+  },
+  {
+   "id": "hear-trail",
+   "name": "Turbine Shadow",
+   "kind": "trail",
+   "stand": "turbine"
+  },
+  {
+   "id": "hear-compete",
+   "name": "Hangar Clues",
+   "kind": "compete",
+   "stand": "hangar"
+  }
+ ]
+}

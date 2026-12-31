@@ -1,0 +1,50 @@
+{
+ "env": "oldtown",
+ "game": "cod",
+ "audio": [
+  {
+   "id": "hear-whichfloor",
+   "name": "Tavern Levels",
+   "kind": "whichfloor",
+   "stand": "tavern"
+  },
+  {
+   "id": "hear-door",
+   "name": "Village Doors",
+   "kind": "door",
+   "stand": "square"
+  },
+  {
+   "id": "hear-levels",
+   "name": "Under the Boards",
+   "kind": "levels",
+   "stand": "up_shop"
+  },
+  {
+   "id": "hear-heading",
+   "name": "Street Traffic",
+   "kind": "heading",
+   "stand": "street"
+  }
+ ],
+ "both": [
+  {
+   "id": "hear-sight",
+   "name": "Chapel Snap",
+   "kind": "sight",
+   "stand": "square"
+  },
+  {
+   "id": "hear-trail",
+   "name": "Barn Shadow",
+   "kind": "trail",
+   "stand": "barn"
+  },
+  {
+   "id": "hear-above",
+   "name": "Tavern Drop",
+   "kind": "above",
+   "stand": "tavern"
+  }
+ ]
+}

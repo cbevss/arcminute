@@ -1,0 +1,50 @@
+{
+ "env": "freighter",
+ "game": "cod",
+ "audio": [
+  {
+   "id": "hear-gear",
+   "name": "Canteen Clatter",
+   "kind": "gear",
+   "stand": "mess"
+  },
+  {
+   "id": "hear-partition",
+   "name": "Rope Store Walls",
+   "kind": "partition",
+   "stand": "stores"
+  },
+  {
+   "id": "hear-order",
+   "name": "Dock Sequence",
+   "kind": "order",
+   "stand": "deck"
+  },
+  {
+   "id": "hear-count",
+   "name": "Crew Count",
+   "kind": "count",
+   "stand": "control"
+  }
+ ],
+ "both": [
+  {
+   "id": "hear-enter",
+   "name": "Stern Read",
+   "kind": "enter",
+   "stand": "stern"
+  },
+  {
+   "id": "hear-noise",
+   "name": "Bow Patience",
+   "kind": "noise",
+   "stand": "bow"
+  },
+  {
+   "id": "hear-knock",
+   "name": "Planning Office Knock",
+   "kind": "knock",
+   "stand": "plan"
+  }
+ ]
+}

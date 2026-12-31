@@ -115,6 +115,10 @@ public static class Games
 public sealed class PlayerProfile
 {
     public string Id { get; set; } = Guid.NewGuid().ToString("N")[..10]; public string Name { get; set; } = "My setup"; public string GameId { get; set; } = "custom"; public string Mouse { get; set; } = ""; public double Dpi { get; set; } = 800;
+    /// <summary>True for the setup used until the player enters their own: a common turn distance that belongs to no game.</summary>
+    public bool Starter { get; set; }
+    /// <summary>A full turn in 40 cm at 800 DPI, with a 90 degree picture. Nothing in it is claimed to match the player's game.</summary>
+    public static PlayerProfile Start(double aspect) => new() { Name = "Practice setup", GameId = "custom", Dpi = 800, MeasuredGain = 360 * 2.54 / (800 * 40), MeasuredGainV = 360 * 2.54 / (800 * 40), Aspect = aspect, Starter = true };
     /// <summary>Native hipfire values, when the game is known. Null for a measured profile.</summary>
     public double? Value { get; set; } public double? ValueV { get; set; } public Dictionary<string, double> Options { get; set; } = new();
     /// <summary>Measured gain in degrees per count. Takes priority over the native value when set.</summary>

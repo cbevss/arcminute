@@ -1,0 +1,68 @@
+{
+ "env": "rural",
+ "game": "r6siege",
+ "audio": [
+  {
+   "id": "hear-whichfloor",
+   "name": "Four Storeys",
+   "kind": "whichfloor",
+   "stand": "landing"
+  },
+  {
+   "id": "hear-room",
+   "name": "Farmhouse Rooms",
+   "kind": "room",
+   "stand": "hall"
+  },
+  {
+   "id": "hear-levels",
+   "name": "Through the Ceiling",
+   "kind": "levels",
+   "stand": "kitchen"
+  },
+  {
+   "id": "hear-follow",
+   "name": "Cellar Prowler",
+   "kind": "follow",
+   "stand": "cellar"
+  },
+  {
+   "id": "hear-count",
+   "name": "Living Room Headcount",
+   "kind": "count",
+   "stand": "living"
+  },
+  {
+   "id": "hear-door",
+   "name": "Bedroom Break-in",
+   "kind": "door",
+   "stand": "master"
+  }
+ ],
+ "both": [
+  {
+   "id": "hear-sight",
+   "name": "Front Drive Crack",
+   "kind": "sight",
+   "stand": "drive"
+  },
+  {
+   "id": "hear-knock",
+   "name": "Hallway Doors",
+   "kind": "knock",
+   "stand": "hall"
+  },
+  {
+   "id": "hear-noise",
+   "name": "Kitchen Racket",
+   "kind": "noise",
+   "stand": "kitchen"
+  },
+  {
+   "id": "hear-above",
+   "name": "Nursery Drop",
+   "kind": "above",
+   "stand": "nursery"
+  }
+ ]
+}

@@ -1,0 +1,2879 @@
+{
+ "schema": "arcminute.siege-loadouts/1",
+ "season": "Y11S4 Operation Vital Signal",
+ "checked": "2026-12-31",
+ "source": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/operators",
+ "operators": [
+  {
+   "id": "ace",
+   "name": "Ace",
+   "side": "attack",
+   "tags": [
+    "Breach",
+    "Anti-Gadget"
+   ],
+   "health": 3,
+   "speed": 1,
+   "primary": [
+    [
+     "AK-12",
+     "Assault Rifle"
+    ],
+    [
+     "M1014",
+     "Shotgun"
+    ]
+   ],
+   "secondary": [
+    [
+     "P9",
+     "Handgun"
+    ]
+   ],
+   "gadgets": [
+    "Stun Grenade",
+    "Claymore"
+   ],
+   "ability": "S.E.L.M.A. Aqua Breacher"
+  },
+  {
+   "id": "alibi",
+   "name": "Alibi",
+   "side": "defence",
+   "tags": [
+    "Intel",
+    "Trapper"
+   ],
+   "health": 1,
+   "speed": 3,
+   "primary": [
+    [
+     "Mx4 Storm",
+     "Submachine Gun"
+    ],
+    [
+     "ACS12",
+     "Shotgun"
+    ]
+   ],
+   "secondary": [
+    [
+     "Keratos .357",
+     "Handgun"
+    ],
+    [
+     "Bailiff 410",
+     "Handgun"
+    ]
+   ],
+   "gadgets": [
+    "Proximity Alarm",
+    "Observation Blocker"
+   ],
+   "ability": "Prisma"
+  },
+  {
+   "id": "amaru",
+   "name": "Amaru",
+   "side": "attack",
+   "tags": [
+    "Front Line",
+    "Map Control"
+   ],
+   "health": 2,
+   "speed": 2,
+   "primary": [
+    [
+     "G8A1",
+     "Light Machine Gun"
+    ],
+    [
+     "SuperNova",
+     "Shotgun"
+    ]
+   ],
+   "secondary": [
+    [
+     "Gonne-6",
+     "Hand Cannon"
+    ],
+    [
+     "SMG-11",
+     "Machine Pistol"
+    ],
+    [
+     "ITA12S",
+     "Shotgun"
+    ]
+   ],
+   "gadgets": [
+    "Stun Grenade",
+    "Hard Breach Charge"
+   ],
+   "ability": "Garra Hook"
+  },
+  {
+   "id": "aruni",
+   "name": "Aruni",
+   "side": "defence",
+   "tags": [
+    "Anti-Entry",
+    "Anti-Gadget"
+   ],
+   "health": 3,
+   "speed": 1,
+   "primary": [
+    [
+     "P10 RONI",
+     "Submachine Gun"
+    ],
+    [
+     "Mk 14 EBR",
+     "Marksman Rifle"
+    ]
+   ],
+   "secondary": [
+    [
+     "PRB92",
+     "Handgun"
+    ]
+   ],
+   "gadgets": [
+    "Bulletproof Camera",
+    "Barbed Wire"
+   ],
+   "ability": "Surya Gate"
+  },
+  {
+   "id": "ash",
+   "name": "Ash",
+   "side": "attack",
+   "tags": [
+    "Breach",
+    "Front Line"
+   ],
+   "health": 1,
+   "speed": 3,
+   "primary": [
+    [
+     "G36C",
+     "Assault Rifle"
+    ],
+    [
+     "R4-C",
+     "Assault Rifle"
+    ]
+   ],
+   "secondary": [
+    [
+     "5.7 USG",
+     "Handgun"
+    ],
+    [
+     "M45 MEUSOC",
+     "Handgun"
+    ]
+   ],
+   "gadgets": [
+    "Breach Charge",
+    "Claymore"
+   ],
+   "ability": "Breaching Round"
+  },
+  {
+   "id": "azami",
+   "name": "Azami",
+   "side": "defence",
+   "tags": [
+    "Anti-Entry",
+    "Support"
+   ],
+   "health": 2,
+   "speed": 2,
+   "primary": [
+    [
+     "9X19SVN",
+     ""
+    ],
+    [
+     "ACS12",
+     "Shotgun"
+    ]
+   ],
+   "secondary": [
+    [
+     "D-50",
+     "Handgun"
+    ]
+   ],
+   "gadgets": [
+    "Impact Grenade",
+    "Barbed Wire"
+   ],
+   "ability": "Kiba Barrier"
+  },
+  {
+   "id": "bandit",
+   "name": "Bandit",
+   "side": "defence",
+   "tags": [
+    "Anti-Entry",
+    "Anti-Gadget"
+   ],
+   "health": 1,
+   "speed": 3,
+   "primary": [
+    [
+     "MP7",
+     "Submachine Gun"
+    ],
+    [
+     "M870",
+     "Shotgun"
+    ]
+   ],
+   "secondary": [
+    [
+     "P12",
+     "Handgun"
+    ],
+    [
+     "Keratos .357",
+     "Handgun"
+    ]
+   ],
+   "gadgets": [
+    "Barbed Wire",
+    "Nitro Cell"
+   ],
+   "ability": "Shock Wire"
+  },
+  {
+   "id": "blackbeard",
+   "name": "Blackbeard",
+   "side": "attack",
+   "tags": [
+    "Breach",
+    "Front Line"
+   ],
+   "health": 3,
+   "speed": 1,
+   "primary": [
+    [
+     "Mk17 CQB",
+     "Assault Rifle"
+    ],
+    [
+     "SR-25",
+     "Marksman Rifle"
+    ]
+   ],
+   "secondary": [],
+   "gadgets": [
+    "Claymore",
+    "Frag Grenade"
+   ],
+   "ability": "H.U.L.L. Adaptable Shield"
+  },
+  {
+   "id": "blitz",
+   "name": "Blitz",
+   "side": "attack",
+   "tags": [
+    "Front Line",
+    "Map Control"
+   ],
+   "health": 2,
+   "speed": 2,
+   "primary": [
+    [
+     "G52-Tactical Shield",
+     ""
+    ]
+   ],
+   "secondary": [
+    [
+     "P12",
+     "Handgun"
+    ]
+   ],
+   "gadgets": [
+    "Smoke Grenade",
+    "Breach Charge"
+   ],
+   "ability": "G52 Tactical Shield"
+  },
+  {
+   "id": "brava",
+   "name": "Brava",
+   "side": "attack",
+   "tags": [
+    "Intel",
+    "Anti-Gadget"
+   ],
+   "health": 1,
+   "speed": 3,
+   "primary": [
+    [
+     "PARA-308",
+     "Assault Rifle"
+    ],
+    [
+     "CAMRS",
+     "Marksman Rifle"
+    ]
+   ],
+   "secondary": [
+    [
+     "USP40",
+     "Handgun"
+    ],
+    [
+     "Super Shorty",
+     "Shotgun"
+    ]
+   ],
+   "gadgets": [
+    "Smoke Grenade",
+    "Claymore"
+   ],
+   "ability": "Kludge Drone"
+  },
+  {
+   "id": "buck",
+   "name": "Buck",
+   "side": "attack",
+   "tags": [
+    "Breach",
+    "Support"
+   ],
+   "health": 2,
+   "speed": 2,
+   "primary": [
+    [
+     "C8-SFW",
+     "Assault Rifle"
+    ],
+    [
+     "CAMRS",
+     "Marksman Rifle"
+    ]
+   ],
+   "secondary": [
+    [
+     "Mk1 9mm",
+     "Handgun"
+    ]
+   ],
+   "gadgets": [
+    "Stun Grenade",
+    "Claymore"
+   ],
+   "ability": "Skeleton Key"
+  },
+  {
+   "id": "capitao",
+   "name": "Capitão",
+   "side": "attack",
+   "tags": [
+    "Front Line",
+    "Map Control"
+   ],
+   "health": 1,
+   "speed": 3,
+   "primary": [
+    [
+     "M249",
+     "Light Machine Gun"
+    ],
+    [
+     "PARA-308",
+     "Assault Rifle"
+    ],
+    [
+     "PMR90A2",
+     ""
+    ]
+   ],
+   "secondary": [
+    [
+     "Gonne-6",
+     "Hand Cannon"
+    ],
+    [
+     "PRB92",
+     "Handgun"
+    ]
+   ],
+   "gadgets": [
+    "Claymore",
+    "Hard Breach Charge",
+    "Impact EMP Grenade"
+   ],
+   "ability": "Tactical Crossbow"
+  },
+  {
+   "id": "castle",
+   "name": "Castle",
+   "side": "defence",
+   "tags": [
+    "Anti-Entry",
+    "Support"
+   ],
+   "health": 2,
+   "speed": 2,
+   "primary": [
+    [
+     "UMP45",
+     "Submachine Gun"
+    ],
+    [
+     "M1014",
+     "Shotgun"
+    ]
+   ],
+   "secondary": [
+    [
+     "5.7 USG",
+     "Handgun"
+    ],
+    [
+     "Super Shorty",
+     "Shotgun"
+    ],
+    [
+     "M45 MEUSOC",
+     "Handgun"
+    ]
+   ],
+   "gadgets": [
+    "Proximity Alarm",
+    "Bulletproof Camera"
+   ],
+   "ability": "Armor Panel"
+  },
+  {
+   "id": "caveira",
+   "name": "Caveira",
+   "side": "defence",
+   "tags": [
+    "Intel",
+    "Crowd Control"
+   ],
+   "health": 1,
+   "speed": 3,
+   "primary": [
+    [
+     "M12",
+     "Submachine Gun"
+    ],
+    [
+     "SPAS-15",
+     "Shotgun"
+    ]
+   ],
+   "secondary": [
+    [
+     "Luison",
+     ""
+    ]
+   ],
+   "gadgets": [
+    "Proximity Alarm",
+    "Impact Grenade",
+    "Observation Blocker"
+   ],
+   "ability": "Silent Step"
+  },
+  {
+   "id": "clash",
+   "name": "Clash",
+   "side": "defence",
+   "tags": [
+    "Intel",
+    "Crowd Control"
+   ],
+   "health": 3,
+   "speed": 1,
+   "primary": [
+    [
+     "CCE SHIELD MK2",
+     ""
+    ]
+   ],
+   "secondary": [
+    [
+     "P-10C",
+     "Handgun"
+    ],
+    [
+     "SPSMG9",
+     "Machine Pistol"
+    ],
+    [
+     "Super Shorty",
+     "Shotgun"
+    ]
+   ],
+   "gadgets": [
+    "Barbed Wire",
+    "Impact Grenade"
+   ],
+   "ability": "CCE Shield Mk2"
+  },
+  {
+   "id": "deimos",
+   "name": "Deimos",
+   "side": "attack",
+   "tags": [
+    "Intel",
+    "Map Control"
+   ],
+   "health": 2,
+   "speed": 2,
+   "primary": [
+    [
+     "AK-74M",
+     "Assault Rifle"
+    ],
+    [
+     "M590A1",
+     "Shotgun"
+    ]
+   ],
+   "secondary": [
+    [
+     ".44 VENDETTA",
+     "Handgun"
+    ]
+   ],
+   "gadgets": [
+    "Frag Grenade",
+    "Hard Breach Charge"
+   ],
+   "ability": "DeathMARK Tracker"
+  },
+  {
+   "id": "denari",
+   "name": "Denari",
+   "side": "defence",
+   "tags": [
+    "Anti-Entry",
+    "Crowd Control"
+   ],
+   "health": 1,
+   "speed": 3,
+   "primary": [
+    [
+     "Scorpion EVO 3 A1",
+     "Submachine Gun"
+    ],
+    [
+     "FMG-9",
+     "Submachine Gun"
+    ]
+   ],
+   "secondary": [
+    [
+     "Glaive-12",
+     ""
+    ],
+    [
+     "P226 Mk 25",
+     "Handgun"
+    ]
+   ],
+   "gadgets": [
+    "Observation Blocker",
+    "Deployable Shield"
+   ],
+   "ability": "T.R.I.P. Connector"
+  },
+  {
+   "id": "doc",
+   "name": "Doc",
+   "side": "defence",
+   "tags": [
+    "Support"
+   ],
+   "health": 3,
+   "speed": 1,
+   "primary": [
+    [
+     "MP5",
+     "Submachine Gun"
+    ],
+    [
+     "P90",
+     "Submachine Gun"
+    ],
+    [
+     "SG-CQB",
+     "Shotgun"
+    ]
+   ],
+   "secondary": [
+    [
+     "P9",
+     "Handgun"
+    ],
+    [
+     "LFP586",
+     "Handgun"
+    ],
+    [
+     "Bailiff 410",
+     "Handgun"
+    ]
+   ],
+   "gadgets": [
+    "Bulletproof Camera",
+    "Barbed Wire"
+   ],
+   "ability": "E-Heal Monitor"
+  },
+  {
+   "id": "dokkaebi",
+   "name": "Dokkaebi",
+   "side": "attack",
+   "tags": [
+    "Intel",
+    "Front Line"
+   ],
+   "health": 1,
+   "speed": 3,
+   "primary": [
+    [
+     "BOSG.12.2",
+     "Shotgun"
+    ],
+    [
+     "Mk 14 EBR",
+     "Marksman Rifle"
+    ],
+    [
+     "XK23",
+     ""
+    ]
+   ],
+   "secondary": [
+    [
+     "C75 Auto",
+     "Machine Pistol"
+    ],
+    [
+     "Gonne-6",
+     "Hand Cannon"
+    ],
+    [
+     "SMG-12",
+     "Machine Pistol"
+    ]
+   ],
+   "gadgets": [
+    "Smoke Grenade",
+    "Breach Charge"
+   ],
+   "ability": "Jegeo Payload"
+  },
+  {
+   "id": "echo",
+   "name": "Echo",
+   "side": "defence",
+   "tags": [
+    "Intel",
+    "Crowd Control"
+   ],
+   "health": 2,
+   "speed": 2,
+   "primary": [
+    [
+     "MP5SD",
+     "Submachine Gun"
+    ],
+    [
+     "SuperNova",
+     "Shotgun"
+    ]
+   ],
+   "secondary": [
+    [
+     "Bearing 9",
+     "Machine Pistol"
+    ],
+    [
+     "P229",
+     "Handgun"
+    ]
+   ],
+   "gadgets": [
+    "Impact Grenade",
+    "Deployable Shield"
+   ],
+   "ability": "Yokai"
+  },
+  {
+   "id": "ela",
+   "name": "Ela",
+   "side": "defence",
+   "tags": [
+    "Crowd Control",
+    "Trapper"
+   ],
+   "health": 2,
+   "speed": 2,
+   "primary": [
+    [
+     "Scorpion EVO 3 A1",
+     "Submachine Gun"
+    ],
+    [
+     "FO-12",
+     "Shotgun"
+    ]
+   ],
+   "secondary": [
+    [
+     "RG15",
+     "Handgun"
+    ]
+   ],
+   "gadgets": [
+    "Barbed Wire",
+    "Deployable Shield",
+    "Impact Grenade"
+   ],
+   "ability": "Grzmot Mine"
+  },
+  {
+   "id": "fenrir",
+   "name": "Fenrir",
+   "side": "defence",
+   "tags": [
+    "Trapper",
+    "Crowd Control"
+   ],
+   "health": 2,
+   "speed": 2,
+   "primary": [
+    [
+     "MP7",
+     "Submachine Gun"
+    ],
+    [
+     "SASG-12",
+     "Shotgun"
+    ]
+   ],
+   "secondary": [
+    [
+     "5.7 USG",
+     "Handgun"
+    ]
+   ],
+   "gadgets": [
+    "Bulletproof Camera",
+    "Observation Blocker"
+   ],
+   "ability": "F-NATT Dread Mine"
+  },
+  {
+   "id": "finka",
+   "name": "Finka",
+   "side": "attack",
+   "tags": [
+    "Front Line",
+    "Support"
+   ],
+   "health": 2,
+   "speed": 2,
+   "primary": [
+    [
+     "6P41",
+     "Light Machine Gun"
+    ],
+    [
+     "SASG-12",
+     "Shotgun"
+    ],
+    [
+     "Spear .308",
+     "Assault Rifle"
+    ]
+   ],
+   "secondary": [
+    [
+     "GSh-18",
+     "Handgun"
+    ],
+    [
+     "PMM",
+     "Handgun"
+    ]
+   ],
+   "gadgets": [
+    "Frag Grenade",
+    "Smoke Grenade",
+    "Stun Grenade"
+   ],
+   "ability": "Adrenal Surge"
+  },
+  {
+   "id": "flores",
+   "name": "Flores",
+   "side": "attack",
+   "tags": [
+    "Anti-Gadget",
+    "Intel"
+   ],
+   "health": 2,
+   "speed": 2,
+   "primary": [
+    [
+     "AR33",
+     "Assault Rifle"
+    ],
+    [
+     "SR-25",
+     "Marksman Rifle"
+    ],
+    [
+     "T-95 LSW",
+     "Light Machine Gun"
+    ]
+   ],
+   "secondary": [
+    [
+     "GSh-18",
+     "Handgun"
+    ]
+   ],
+   "gadgets": [
+    "Stun Grenade",
+    "Claymore"
+   ],
+   "ability": "RCE-Ratero Charge"
+  },
+  {
+   "id": "frost",
+   "name": "Frost",
+   "side": "defence",
+   "tags": [
+    "Anti-Entry",
+    "Trapper"
+   ],
+   "health": 2,
+   "speed": 2,
+   "primary": [
+    [
+     "Super 90",
+     "Shotgun"
+    ],
+    [
+     "9mm C1",
+     "Submachine Gun"
+    ]
+   ],
+   "secondary": [
+    [
+     "Mk1 9mm",
+     "Handgun"
+    ],
+    [
+     "ITA12S",
+     "Shotgun"
+    ]
+   ],
+   "gadgets": [
+    "Bulletproof Camera",
+    "Deployable Shield"
+   ],
+   "ability": "Welcome Mat"
+  },
+  {
+   "id": "fuze",
+   "name": "Fuze",
+   "side": "attack",
+   "tags": [
+    "Anti-Gadget"
+   ],
+   "health": 3,
+   "speed": 1,
+   "primary": [
+    [
+     "AK-12",
+     "Assault Rifle"
+    ],
+    [
+     "6P41",
+     "Light Machine Gun"
+    ],
+    [
+     "Ballistic Shield",
+     ""
+    ]
+   ],
+   "secondary": [
+    [
+     "PMM",
+     "Handgun"
+    ],
+    [
+     "GSh-18",
+     "Handgun"
+    ]
+   ],
+   "gadgets": [
+    "Breach Charge",
+    "Hard Breach Charge",
+    "Smoke Grenade"
+   ],
+   "ability": "Cluster Charge"
+  },
+  {
+   "id": "glaz",
+   "name": "Glaz",
+   "side": "attack",
+   "tags": [
+    "Intel",
+    "Support"
+   ],
+   "health": 1,
+   "speed": 3,
+   "primary": [
+    [
+     "OTs-03",
+     "Marksman Rifle"
+    ]
+   ],
+   "secondary": [
+    [
+     "PMM",
+     "Handgun"
+    ],
+    [
+     "Gonne-6",
+     "Hand Cannon"
+    ],
+    [
+     "Bearing 9",
+     "Machine Pistol"
+    ]
+   ],
+   "gadgets": [
+    "Smoke Grenade",
+    "Frag Grenade",
+    "Claymore"
+   ],
+   "ability": "Flip Sight"
+  },
+  {
+   "id": "goyo",
+   "name": "Goyo",
+   "side": "defence",
+   "tags": [
+    "Anti-Entry",
+    "Trapper"
+   ],
+   "health": 2,
+   "speed": 2,
+   "primary": [
+    [
+     "Vector .45 ACP",
+     "Submachine Gun"
+    ],
+    [
+     "TCSG12",
+     "Shotgun"
+    ]
+   ],
+   "secondary": [
+    [
+     "P229",
+     "Handgun"
+    ]
+   ],
+   "gadgets": [
+    "Proximity Alarm",
+    "Bulletproof Camera",
+    "Impact Grenade"
+   ],
+   "ability": "Volcán Canister"
+  },
+  {
+   "id": "gridlock",
+   "name": "Gridlock",
+   "side": "attack",
+   "tags": [
+    "Support",
+    "Map Control"
+   ],
+   "health": 3,
+   "speed": 1,
+   "primary": [
+    [
+     "F90",
+     "Assault Rifle"
+    ],
+    [
+     "M249 SAW",
+     "Light Machine Gun"
+    ]
+   ],
+   "secondary": [
+    [
+     "Super Shorty",
+     "Shotgun"
+    ],
+    [
+     "SDP 9mm",
+     "Handgun"
+    ]
+   ],
+   "gadgets": [
+    "Smoke Grenade",
+    "Frag Grenade",
+    "Impact EMP Grenade"
+   ],
+   "ability": "Trax Stingers"
+  },
+  {
+   "id": "grim",
+   "name": "Grim",
+   "side": "attack",
+   "tags": [
+    "Map Control",
+    "Front Line"
+   ],
+   "health": 1,
+   "speed": 3,
+   "primary": [
+    [
+     "552 Commando",
+     "Assault Rifle"
+    ],
+    [
+     "SG-CQB",
+     "Shotgun"
+    ]
+   ],
+   "secondary": [
+    [
+     "Bailiff 410",
+     "Handgun"
+    ],
+    [
+     "P229",
+     "Handgun"
+    ]
+   ],
+   "gadgets": [
+    "Claymore",
+    "Hard Breach Charge",
+    "Impact EMP Grenade"
+   ],
+   "ability": "Kawan Hive Launcher"
+  },
+  {
+   "id": "hibana",
+   "name": "Hibana",
+   "side": "attack",
+   "tags": [
+    "Breach",
+    "Front Line"
+   ],
+   "health": 1,
+   "speed": 3,
+   "primary": [
+    [
+     "SuperNova",
+     "Shotgun"
+    ],
+    [
+     "Type-89",
+     "Assault Rifle"
+    ],
+    [
+     "PMR90A2",
+     ""
+    ]
+   ],
+   "secondary": [
+    [
+     "Bearing 9",
+     "Machine Pistol"
+    ],
+    [
+     "P229",
+     "Handgun"
+    ]
+   ],
+   "gadgets": [
+    "Breach Charge",
+    "Stun Grenade",
+    "Claymore"
+   ],
+   "ability": "X-Kairos"
+  },
+  {
+   "id": "iana",
+   "name": "Iana",
+   "side": "attack",
+   "tags": [
+    "Front Line",
+    "Intel"
+   ],
+   "health": 2,
+   "speed": 2,
+   "primary": [
+    [
+     "ARX200",
+     "Assault Rifle"
+    ],
+    [
+     "G36C",
+     "Assault Rifle"
+    ]
+   ],
+   "secondary": [
+    [
+     "Gonne-6",
+     "Hand Cannon"
+    ],
+    [
+     "Mk1 9mm",
+     "Handgun"
+    ]
+   ],
+   "gadgets": [
+    "Impact EMP Grenade",
+    "Smoke Grenade"
+   ],
+   "ability": "Gemini Replicator"
+  },
+  {
+   "id": "iq",
+   "name": "IQ",
+   "side": "attack",
+   "tags": [
+    "Intel",
+    "Support"
+   ],
+   "health": 1,
+   "speed": 3,
+   "primary": [
+    [
+     "AUG A2",
+     "Assault Rifle"
+    ],
+    [
+     "552 Commando",
+     "Assault Rifle"
+    ],
+    [
+     "G8A1",
+     "Light Machine Gun"
+    ]
+   ],
+   "secondary": [
+    [
+     "P12",
+     "Handgun"
+    ]
+   ],
+   "gadgets": [
+    "Breach Charge",
+    "Frag Grenade",
+    "Claymore"
+   ],
+   "ability": "Electronics Detector"
+  },
+  {
+   "id": "jackal",
+   "name": "Jackal",
+   "side": "attack",
+   "tags": [
+    "Intel",
+    "Map Control"
+   ],
+   "health": 2,
+   "speed": 2,
+   "primary": [
+    [
+     "C7E",
+     "Assault Rifle"
+    ],
+    [
+     "PDW9",
+     "Submachine Gun"
+    ],
+    [
+     "ITA12L",
+     "Shotgun"
+    ]
+   ],
+   "secondary": [
+    [
+     "USP40",
+     "Handgun"
+    ],
+    [
+     "ITA12S",
+     "Shotgun"
+    ]
+   ],
+   "gadgets": [
+    "Claymore",
+    "Smoke Grenade",
+    "Frag Grenade"
+   ],
+   "ability": "Eyenox Model III"
+  },
+  {
+   "id": "jager",
+   "name": "Jäger",
+   "side": "defence",
+   "tags": [
+    "Anti-Gadget",
+    "Support"
+   ],
+   "health": 1,
+   "speed": 3,
+   "primary": [
+    [
+     "M870",
+     "Shotgun"
+    ],
+    [
+     "416-C Carbine",
+     "Assault Rifle"
+    ],
+    [
+     "MBZ-19",
+     ""
+    ]
+   ],
+   "secondary": [
+    [
+     "P12",
+     "Handgun"
+    ],
+    [
+     "P-10C",
+     "Handgun"
+    ]
+   ],
+   "gadgets": [
+    "Bulletproof Camera",
+    "Observation Blocker"
+   ],
+   "ability": "Active Defense System"
+  },
+  {
+   "id": "kaid",
+   "name": "Kaid",
+   "side": "defence",
+   "tags": [
+    "Anti-Entry",
+    "Anti-Gadget"
+   ],
+   "health": 3,
+   "speed": 1,
+   "primary": [
+    [
+     "AUG A3",
+     "Submachine Gun"
+    ],
+    [
+     "TCSG12",
+     "Shotgun"
+    ]
+   ],
+   "secondary": [
+    [
+     ".44 MAG SEMI-AUTO",
+     "Handgun"
+    ],
+    [
+     "LFP586",
+     "Handgun"
+    ]
+   ],
+   "gadgets": [
+    "Barbed Wire",
+    "Nitro Cell",
+    "Observation Blocker"
+   ],
+   "ability": "Rtila Electroclaw"
+  },
+  {
+   "id": "kali",
+   "name": "Kali",
+   "side": "attack",
+   "tags": [
+    "Anti-Gadget",
+    "Support"
+   ],
+   "health": 2,
+   "speed": 2,
+   "primary": [
+    [
+     "CSRX 300",
+     "Marksman Rifle"
+    ]
+   ],
+   "secondary": [
+    [
+     "SPSMG9",
+     "Machine Pistol"
+    ],
+    [
+     "C75 Auto",
+     "Machine Pistol"
+    ],
+    [
+     "P226 Mk 25",
+     "Handgun"
+    ]
+   ],
+   "gadgets": [
+    "Breach Charge",
+    "Claymore",
+    "Smoke Grenade"
+   ],
+   "ability": "LV Explosive Lance"
+  },
+  {
+   "id": "kapkan",
+   "name": "Kapkan",
+   "side": "defence",
+   "tags": [
+    "Anti-Entry",
+    "Trapper"
+   ],
+   "health": 2,
+   "speed": 2,
+   "primary": [
+    [
+     "9x19VSN",
+     "Submachine Gun"
+    ],
+    [
+     "SASG-12",
+     "Shotgun"
+    ]
+   ],
+   "secondary": [
+    [
+     "PMM",
+     "Handgun"
+    ],
+    [
+     "GSh-18",
+     "Handgun"
+    ]
+   ],
+   "gadgets": [
+    "Barbed Wire",
+    "Bulletproof Camera"
+   ],
+   "ability": "Entry Denial Device"
+  },
+  {
+   "id": "lesion",
+   "name": "Lesion",
+   "side": "defence",
+   "tags": [
+    "Anti-Entry",
+    "Trapper"
+   ],
+   "health": 2,
+   "speed": 2,
+   "primary": [
+    [
+     "SIX12 SD",
+     "Shotgun"
+    ],
+    [
+     "T-5 SMG",
+     "Submachine Gun"
+    ]
+   ],
+   "secondary": [
+    [
+     "Q-929",
+     "Handgun"
+    ]
+   ],
+   "gadgets": [
+    "Observation Blocker",
+    "Bulletproof Camera"
+   ],
+   "ability": "Gu Mine"
+  },
+  {
+   "id": "lion",
+   "name": "Lion",
+   "side": "attack",
+   "tags": [
+    "Intel",
+    "Map Control"
+   ],
+   "health": 2,
+   "speed": 2,
+   "primary": [
+    [
+     "417",
+     "Marksman Rifle"
+    ],
+    [
+     "SG-CQB",
+     "Shotgun"
+    ],
+    [
+     "V308",
+     "Assault Rifle"
+    ]
+   ],
+   "secondary": [
+    [
+     "LFP586",
+     "Handgun"
+    ],
+    [
+     "P9",
+     "Handgun"
+    ]
+   ],
+   "gadgets": [
+    "Claymore",
+    "Frag Grenade",
+    "Stun Grenade"
+   ],
+   "ability": "EE-ONE-D"
+  },
+  {
+   "id": "maestro",
+   "name": "Maestro",
+   "side": "defence",
+   "tags": [
+    "Anti-Gadget",
+    "Intel"
+   ],
+   "health": 3,
+   "speed": 1,
+   "primary": [
+    [
+     "ALDA 5.56",
+     "Light Machine Gun"
+    ],
+    [
+     "ACS12",
+     "Shotgun"
+    ]
+   ],
+   "secondary": [
+    [
+     "Keratos .357",
+     "Handgun"
+    ],
+    [
+     "Bailiff 410",
+     "Handgun"
+    ]
+   ],
+   "gadgets": [
+    "Barbed Wire",
+    "Impact Grenade",
+    "Observation Blocker"
+   ],
+   "ability": "Evil Eye"
+  },
+  {
+   "id": "maverick",
+   "name": "Maverick",
+   "side": "attack",
+   "tags": [
+    "Breach",
+    "Front Line"
+   ],
+   "health": 1,
+   "speed": 3,
+   "primary": [
+    [
+     "AR-15.50",
+     "Assault Rifle"
+    ],
+    [
+     "M4",
+     "Assault Rifle"
+    ]
+   ],
+   "secondary": [
+    [
+     "1911 TACOPS",
+     "Handgun"
+    ],
+    [
+     "C75 Auto",
+     "Machine Pistol"
+    ],
+    [
+     "Reaper MK2",
+     ""
+    ]
+   ],
+   "gadgets": [
+    "Claymore",
+    "Stun Grenade",
+    "Frag Grenade"
+   ],
+   "ability": "Breaching Torch"
+  },
+  {
+   "id": "melusi",
+   "name": "Melusi",
+   "side": "defence",
+   "tags": [
+    "Intel",
+    "Crowd Control"
+   ],
+   "health": 3,
+   "speed": 1,
+   "primary": [
+    [
+     "MP5",
+     "Submachine Gun"
+    ],
+    [
+     "Super 90",
+     "Shotgun"
+    ]
+   ],
+   "secondary": [
+    [
+     "ITA12S",
+     "Shotgun"
+    ],
+    [
+     "RG15",
+     "Handgun"
+    ]
+   ],
+   "gadgets": [
+    "Bulletproof Camera",
+    "Impact Grenade"
+   ],
+   "ability": "Banshee Sonic Defense"
+  },
+  {
+   "id": "mira",
+   "name": "Mira",
+   "side": "defence",
+   "tags": [
+    "Intel",
+    "Support"
+   ],
+   "health": 3,
+   "speed": 1,
+   "primary": [
+    [
+     "Vector .45 ACP",
+     "Submachine Gun"
+    ],
+    [
+     "ITA12L",
+     "Shotgun"
+    ]
+   ],
+   "secondary": [
+    [
+     "USP40",
+     "Handgun"
+    ],
+    [
+     "ITA12S",
+     "Shotgun"
+    ]
+   ],
+   "gadgets": [
+    "Proximity Alarm",
+    "Nitro Cell"
+   ],
+   "ability": "Black mirror"
+  },
+  {
+   "id": "montagne",
+   "name": "Montagne",
+   "side": "attack",
+   "tags": [
+    "Intel",
+    "Support"
+   ],
+   "health": 3,
+   "speed": 1,
+   "primary": [
+    [
+     "LE ROC SHIELD",
+     ""
+    ]
+   ],
+   "secondary": [
+    [
+     "P9",
+     "Handgun"
+    ],
+    [
+     "LFP586",
+     "Handgun"
+    ]
+   ],
+   "gadgets": [
+    "Hard Breach Charge",
+    "Smoke Grenade",
+    "Impact EMP Grenade"
+   ],
+   "ability": "Le Roc Shield"
+  },
+  {
+   "id": "mozzie",
+   "name": "Mozzie",
+   "side": "defence",
+   "tags": [
+    "Anti-Gadget",
+    "Intel"
+   ],
+   "health": 2,
+   "speed": 2,
+   "primary": [
+    [
+     "Commando 9",
+     "Assault Rifle"
+    ],
+    [
+     "P10 RONI",
+     "Submachine Gun"
+    ]
+   ],
+   "secondary": [
+    [
+     "SDP 9mm",
+     "Handgun"
+    ],
+    [
+     "Super Shorty",
+     "Shotgun"
+    ]
+   ],
+   "gadgets": [
+    "Barbed Wire",
+    "Nitro Cell",
+    "Impact Grenade"
+   ],
+   "ability": "Pest Launcher"
+  },
+  {
+   "id": "mute",
+   "name": "Mute",
+   "side": "defence",
+   "tags": [
+    "Anti-Gadget",
+    "Crowd Control"
+   ],
+   "health": 2,
+   "speed": 2,
+   "primary": [
+    [
+     "MP5K",
+     "Submachine Gun"
+    ],
+    [
+     "M590A1",
+     "Shotgun"
+    ]
+   ],
+   "secondary": [
+    [
+     "P226 Mk 25",
+     "Handgun"
+    ],
+    [
+     "SMG-11",
+     "Machine Pistol"
+    ]
+   ],
+   "gadgets": [
+    "Bulletproof Camera",
+    "Nitro Cell"
+   ],
+   "ability": "Signal Disruptor"
+  },
+  {
+   "id": "nokk",
+   "name": "Nøkk",
+   "side": "attack",
+   "tags": [
+    "Front Line",
+    "Map Control"
+   ],
+   "health": 2,
+   "speed": 2,
+   "primary": [
+    [
+     "FMG-9",
+     "Submachine Gun"
+    ],
+    [
+     "SIX12 SD",
+     "Shotgun"
+    ],
+    [
+     "PMR90A2",
+     ""
+    ]
+   ],
+   "secondary": [
+    [
+     "5.7 USG",
+     "Handgun"
+    ],
+    [
+     "D-50",
+     "Handgun"
+    ]
+   ],
+   "gadgets": [
+    "Hard Breach Charge",
+    "Frag Grenade",
+    "Impact EMP Grenade"
+   ],
+   "ability": "HEL Presence Reduction"
+  },
+  {
+   "id": "nomad",
+   "name": "Nomad",
+   "side": "attack",
+   "tags": [
+    "Front Line",
+    "Map Control"
+   ],
+   "health": 2,
+   "speed": 2,
+   "primary": [
+    [
+     "AK-74M",
+     "Assault Rifle"
+    ],
+    [
+     "ARX200",
+     "Assault Rifle"
+    ]
+   ],
+   "secondary": [
+    [
+     "PRB92",
+     "Handgun"
+    ],
+    [
+     ".44 MAG SEMI-AUTO",
+     "Handgun"
+    ]
+   ],
+   "gadgets": [
+    "Breach Charge",
+    "Stun Grenade"
+   ],
+   "ability": "Airjab Launcher"
+  },
+  {
+   "id": "noor",
+   "name": "Noor",
+   "side": "defence",
+   "tags": [
+    "Anti-Entry",
+    "Crowd Control"
+   ],
+   "health": 2,
+   "speed": 2,
+   "primary": [
+    [
+     "Commando 9",
+     "Assault Rifle"
+    ],
+    [
+     "ALDA 5.56",
+     "Light Machine Gun"
+    ]
+   ],
+   "secondary": [
+    [
+     "1911 TACOPS",
+     "Handgun"
+    ],
+    [
+     "Bailiff 410",
+     "Handgun"
+    ]
+   ],
+   "gadgets": [
+    "Deployable Shield",
+    "Barbed Wire"
+   ],
+   "ability": "Horus Lance Launcher"
+  },
+  {
+   "id": "oryx",
+   "name": "Oryx",
+   "side": "defence",
+   "tags": [
+    "Support"
+   ],
+   "health": 2,
+   "speed": 2,
+   "primary": [
+    [
+     "SPAS-12",
+     "Shotgun"
+    ],
+    [
+     "T-5 SMG",
+     "Submachine Gun"
+    ]
+   ],
+   "secondary": [
+    [
+     "Bailiff 410",
+     "Handgun"
+    ],
+    [
+     "Reaper MK2",
+     ""
+    ],
+    [
+     "USP40",
+     "Handgun"
+    ]
+   ],
+   "gadgets": [
+    "Barbed Wire",
+    "Proximity Alarm"
+   ],
+   "ability": "Remah Dash"
+  },
+  {
+   "id": "osa",
+   "name": "Osa",
+   "side": "attack",
+   "tags": [
+    "Support",
+    "Intel"
+   ],
+   "health": 3,
+   "speed": 1,
+   "primary": [
+    [
+     "556xi",
+     "Assault Rifle"
+    ],
+    [
+     "PDW9",
+     "Submachine Gun"
+    ]
+   ],
+   "secondary": [
+    [
+     "PMM",
+     "Handgun"
+    ]
+   ],
+   "gadgets": [
+    "Claymore",
+    "Frag Grenade",
+    "Impact EMP Grenade"
+   ],
+   "ability": "Talon-8 Clear Shield"
+  },
+  {
+   "id": "pulse",
+   "name": "Pulse",
+   "side": "defence",
+   "tags": [
+    "Intel",
+    "Support"
+   ],
+   "health": 1,
+   "speed": 3,
+   "primary": [
+    [
+     "UMP45",
+     "Submachine Gun"
+    ],
+    [
+     "M1014",
+     "Shotgun"
+    ]
+   ],
+   "secondary": [
+    [
+     "5.7 USG",
+     "Handgun"
+    ],
+    [
+     "M45 MEUSOC",
+     "Handgun"
+    ],
+    [
+     "Reaper MK2",
+     ""
+    ]
+   ],
+   "gadgets": [
+    "Nitro Cell",
+    "Deployable Shield",
+    "Observation Blocker"
+   ],
+   "ability": "Cardiac Sensor"
+  },
+  {
+   "id": "ram",
+   "name": "Ram",
+   "side": "attack",
+   "tags": [
+    "Anti-Gadget",
+    "Breach"
+   ],
+   "health": 3,
+   "speed": 1,
+   "primary": [
+    [
+     "LMG-E",
+     "Light Machine Gun"
+    ],
+    [
+     "R4-C",
+     "Assault Rifle"
+    ]
+   ],
+   "secondary": [
+    [
+     "Mk1 9mm",
+     "Handgun"
+    ]
+   ],
+   "gadgets": [
+    "Smoke Grenade",
+    "Stun Grenade"
+   ],
+   "ability": "BU-GI Auto Breacher"
+  },
+  {
+   "id": "rauora",
+   "name": "Rauora",
+   "side": "attack",
+   "tags": [
+    "Support",
+    "Map Control"
+   ],
+   "health": 2,
+   "speed": 2,
+   "primary": [
+    [
+     "417",
+     "Marksman Rifle"
+    ],
+    [
+     "M249",
+     "Light Machine Gun"
+    ],
+    [
+     "XK23",
+     ""
+    ]
+   ],
+   "secondary": [
+    [
+     "Reaper MK2",
+     ""
+    ],
+    [
+     "GSh-18",
+     "Handgun"
+    ]
+   ],
+   "gadgets": [
+    "Smoke Grenade",
+    "Breach Charge"
+   ],
+   "ability": "D.O.M. Panel Launcher"
+  },
+  {
+   "id": "rook",
+   "name": "Rook",
+   "side": "defence",
+   "tags": [
+    "Support"
+   ],
+   "health": 3,
+   "speed": 1,
+   "primary": [
+    [
+     "MP5",
+     "Submachine Gun"
+    ],
+    [
+     "P90",
+     "Submachine Gun"
+    ],
+    [
+     "SG-CQB",
+     "Shotgun"
+    ]
+   ],
+   "secondary": [
+    [
+     "Reaper MK2",
+     ""
+    ],
+    [
+     "P9",
+     "Handgun"
+    ],
+    [
+     "LFP586",
+     "Handgun"
+    ]
+   ],
+   "gadgets": [
+    "Proximity Alarm",
+    "Impact Grenade",
+    "Nitro Cell"
+   ],
+   "ability": "Armor Pack"
+  },
+  {
+   "id": "sens",
+   "name": "Sens",
+   "side": "attack",
+   "tags": [
+    "Support",
+    "Map Control"
+   ],
+   "health": 1,
+   "speed": 3,
+   "primary": [
+    [
+     "417",
+     "Marksman Rifle"
+    ],
+    [
+     "POF9",
+     "Assault Rifle"
+    ],
+    [
+     "XK23",
+     ""
+    ]
+   ],
+   "secondary": [
+    [
+     "SDP 9mm",
+     "Handgun"
+    ]
+   ],
+   "gadgets": [
+    "Claymore",
+    "Frag Grenade",
+    "Hard Breach Charge"
+   ],
+   "ability": "R.O.U. Projector System"
+  },
+  {
+   "id": "sentry",
+   "name": "Sentry",
+   "side": "defence",
+   "tags": [
+    "Support"
+   ],
+   "health": 2,
+   "speed": 2,
+   "primary": [
+    [
+     "Commando 9",
+     "Assault Rifle"
+    ],
+    [
+     "M870",
+     "Shotgun"
+    ],
+    [
+     "TCSG12",
+     "Shotgun"
+    ]
+   ],
+   "secondary": [
+    [
+     "C75 Auto",
+     "Machine Pistol"
+    ],
+    [
+     "Super Shorty",
+     "Shotgun"
+    ]
+   ],
+   "gadgets": [
+    "Barbed Wire",
+    "Bulletproof Camera",
+    "Deployable Shield",
+    "Observation Blocker",
+    "Impact Grenade",
+    "Nitro Cell",
+    "Proximity Alarm"
+   ],
+   "ability": "All defender gadgets"
+  },
+  {
+   "id": "skopos",
+   "name": "Skopós",
+   "side": "defence",
+   "tags": [
+    "Intel",
+    "Support"
+   ],
+   "health": 1,
+   "speed": 3,
+   "primary": [
+    [
+     "PCX-33",
+     "Assault Rifle"
+    ]
+   ],
+   "secondary": [
+    [
+     "P229",
+     "Handgun"
+    ]
+   ],
+   "gadgets": [
+    "Impact Grenade",
+    "Proximity Alarm"
+   ],
+   "ability": "V10 Pantheon Shells"
+  },
+  {
+   "id": "sledge",
+   "name": "Sledge",
+   "side": "attack",
+   "tags": [
+    "Breach",
+    "Anti-Gadget"
+   ],
+   "health": 2,
+   "speed": 2,
+   "primary": [
+    [
+     "L85A2",
+     "Assault Rifle"
+    ],
+    [
+     "M590A1",
+     "Shotgun"
+    ]
+   ],
+   "secondary": [
+    [
+     "P226 Mk 25",
+     "Handgun"
+    ],
+    [
+     "Reaper MK2",
+     ""
+    ]
+   ],
+   "gadgets": [
+    "Frag Grenade",
+    "Stun Grenade",
+    "Impact EMP Grenade"
+   ],
+   "ability": "Breaching Hammer"
+  },
+  {
+   "id": "smoke",
+   "name": "Smoke",
+   "side": "defence",
+   "tags": [
+    "Anti-Entry",
+    "Trapper"
+   ],
+   "health": 2,
+   "speed": 2,
+   "primary": [
+    [
+     "M590A1",
+     "Shotgun"
+    ],
+    [
+     "FMG-9",
+     "Submachine Gun"
+    ]
+   ],
+   "secondary": [
+    [
+     "P226 Mk 25",
+     "Handgun"
+    ],
+    [
+     "SMG-11",
+     "Machine Pistol"
+    ]
+   ],
+   "gadgets": [
+    "Barbed Wire",
+    "Proximity Alarm",
+    "Deployable Shield"
+   ],
+   "ability": "Remote Gas Grenade"
+  },
+  {
+   "id": "solid-snake",
+   "name": "Solid Snake",
+   "side": "attack",
+   "tags": [
+    "Intel",
+    "Front Line"
+   ],
+   "health": 1,
+   "speed": 3,
+   "primary": [
+    [
+     "F2",
+     "Assault Rifle"
+    ],
+    [
+     "PMR90A2",
+     ""
+    ]
+   ],
+   "secondary": [
+    [
+     "TACIT .45",
+     ""
+    ]
+   ],
+   "gadgets": [
+    "Frag Grenade",
+    "Stun Grenade",
+    "Impact EMP Grenade",
+    "Smoke Grenade",
+    "Breach Charge"
+   ],
+   "ability": "Soliton Radar Mk III"
+  },
+  {
+   "id": "solis",
+   "name": "Solis",
+   "side": "defence",
+   "tags": [
+    "Support",
+    "Intel"
+   ],
+   "health": 2,
+   "speed": 2,
+   "primary": [
+    [
+     "ITA12L",
+     "Shotgun"
+    ],
+    [
+     "P90",
+     "Submachine Gun"
+    ]
+   ],
+   "secondary": [
+    [
+     "SMG-11",
+     "Machine Pistol"
+    ]
+   ],
+   "gadgets": [
+    "Impact Grenade",
+    "Proximity Alarm"
+   ],
+   "ability": "Spec-IO Electro-Sensor"
+  },
+  {
+   "id": "striker",
+   "name": "Striker",
+   "side": "attack",
+   "tags": [
+    "Support"
+   ],
+   "health": 2,
+   "speed": 2,
+   "primary": [
+    [
+     "M4",
+     "Assault Rifle"
+    ],
+    [
+     "M249",
+     "Light Machine Gun"
+    ],
+    [
+     "SR-25",
+     "Marksman Rifle"
+    ]
+   ],
+   "secondary": [
+    [
+     "5.7 USG",
+     "Handgun"
+    ],
+    [
+     "ITA12S",
+     "Shotgun"
+    ]
+   ],
+   "gadgets": [
+    "Breach Charge",
+    "Claymore",
+    "Frag Grenade",
+    "Hard Breach Charge",
+    "Smoke Grenade",
+    "Stun Grenade",
+    "Impact EMP Grenade"
+   ],
+   "ability": "All attacker gadgets"
+  },
+  {
+   "id": "tachanka",
+   "name": "Tachanka",
+   "side": "defence",
+   "tags": [
+    "Anti-Entry",
+    "Crowd Control"
+   ],
+   "health": 3,
+   "speed": 1,
+   "primary": [
+    [
+     "DP27",
+     "Light Machine Gun"
+    ],
+    [
+     "9x19VSN",
+     "Submachine Gun"
+    ]
+   ],
+   "secondary": [
+    [
+     "PMM",
+     "Handgun"
+    ],
+    [
+     "GSh-18",
+     "Handgun"
+    ],
+    [
+     "Bearing 9",
+     "Machine Pistol"
+    ]
+   ],
+   "gadgets": [
+    "Barbed Wire",
+    "Proximity Alarm",
+    "Deployable Shield"
+   ],
+   "ability": "Shumikha Launcher"
+  },
+  {
+   "id": "thatcher",
+   "name": "Thatcher",
+   "side": "attack",
+   "tags": [
+    "Anti-Gadget",
+    "Support"
+   ],
+   "health": 3,
+   "speed": 1,
+   "primary": [
+    [
+     "AR33",
+     "Assault Rifle"
+    ],
+    [
+     "L85A2",
+     "Assault Rifle"
+    ],
+    [
+     "M590A1",
+     "Shotgun"
+    ],
+    [
+     "PMR90A2",
+     ""
+    ]
+   ],
+   "secondary": [
+    [
+     "P226 Mk 25",
+     "Handgun"
+    ]
+   ],
+   "gadgets": [
+    "Breach Charge",
+    "Claymore"
+   ],
+   "ability": "E.G.S. Disruptor"
+  },
+  {
+   "id": "thermite",
+   "name": "Thermite",
+   "side": "attack",
+   "tags": [
+    "Breach",
+    "Support"
+   ],
+   "health": 2,
+   "speed": 2,
+   "primary": [
+    [
+     "556xi",
+     "Assault Rifle"
+    ],
+    [
+     "M1014",
+     "Shotgun"
+    ]
+   ],
+   "secondary": [
+    [
+     "5.7 USG",
+     "Handgun"
+    ],
+    [
+     "M45 MEUSOC",
+     "Handgun"
+    ],
+    [
+     "ITA12S",
+     "Shotgun"
+    ]
+   ],
+   "gadgets": [
+    "Smoke Grenade",
+    "Stun Grenade"
+   ],
+   "ability": "Exothermic Charge"
+  },
+  {
+   "id": "thorn",
+   "name": "Thorn",
+   "side": "defence",
+   "tags": [
+    "Anti-Entry",
+    "Trapper"
+   ],
+   "health": 2,
+   "speed": 2,
+   "primary": [
+    [
+     "UZK50Gi",
+     ""
+    ],
+    [
+     "M870",
+     "Shotgun"
+    ]
+   ],
+   "secondary": [
+    [
+     "1911 TACOPS",
+     "Handgun"
+    ],
+    [
+     "C75 Auto",
+     "Machine Pistol"
+    ]
+   ],
+   "gadgets": [
+    "Deployable Shield",
+    "Observation Blocker"
+   ],
+   "ability": "Razorbloom Shell"
+  },
+  {
+   "id": "thunderbird",
+   "name": "Thunderbird",
+   "side": "defence",
+   "tags": [
+    "Support"
+   ],
+   "health": 2,
+   "speed": 2,
+   "primary": [
+    [
+     "SPAS-15",
+     "Shotgun"
+    ],
+    [
+     "Spear .308",
+     "Assault Rifle"
+    ],
+    [
+     "MBZ-19",
+     ""
+    ]
+   ],
+   "secondary": [
+    [
+     "Bearing 9",
+     "Machine Pistol"
+    ],
+    [
+     "Q-929",
+     "Handgun"
+    ],
+    [
+     "ITA12S",
+     "Shotgun"
+    ]
+   ],
+   "gadgets": [
+    "Barbed Wire",
+    "Bulletproof Camera",
+    "Deployable Shield"
+   ],
+   "ability": "Kóna Station"
+  },
+  {
+   "id": "tubarao",
+   "name": "Tubarão",
+   "side": "defence",
+   "tags": [
+    "Crowd Control",
+    "Anti-Gadget"
+   ],
+   "health": 2,
+   "speed": 2,
+   "primary": [
+    [
+     "MPX",
+     "Submachine Gun"
+    ],
+    [
+     "AR-15.50",
+     "Assault Rifle"
+    ]
+   ],
+   "secondary": [
+    [
+     "P226 Mk 25",
+     "Handgun"
+    ]
+   ],
+   "gadgets": [
+    "Nitro Cell",
+    "Proximity Alarm"
+   ],
+   "ability": "Zoto Canister"
+  },
+  {
+   "id": "twitch",
+   "name": "Twitch",
+   "side": "attack",
+   "tags": [
+    "Anti-Gadget",
+    "Intel"
+   ],
+   "health": 2,
+   "speed": 2,
+   "primary": [
+    [
+     "F2",
+     "Assault Rifle"
+    ],
+    [
+     "417",
+     "Marksman Rifle"
+    ],
+    [
+     "SG-CQB",
+     "Shotgun"
+    ]
+   ],
+   "secondary": [
+    [
+     "P9",
+     "Handgun"
+    ],
+    [
+     "LFP586",
+     "Handgun"
+    ]
+   ],
+   "gadgets": [
+    "Smoke Grenade",
+    "Claymore"
+   ],
+   "ability": "Shock Drone"
+  },
+  {
+   "id": "valkyrie",
+   "name": "Valkyrie",
+   "side": "defence",
+   "tags": [
+    "Intel",
+    "Support"
+   ],
+   "health": 2,
+   "speed": 2,
+   "primary": [
+    [
+     "MPX",
+     "Submachine Gun"
+    ],
+    [
+     "SPAS-12",
+     "Shotgun"
+    ]
+   ],
+   "secondary": [
+    [
+     "D-50",
+     "Handgun"
+    ],
+    [
+     "Glaive-12",
+     ""
+    ]
+   ],
+   "gadgets": [
+    "Impact Grenade",
+    "Nitro Cell"
+   ],
+   "ability": "Black Eye"
+  },
+  {
+   "id": "vigil",
+   "name": "Vigil",
+   "side": "defence",
+   "tags": [
+    "Anti-Gadget",
+    "Crowd Control"
+   ],
+   "health": 1,
+   "speed": 3,
+   "primary": [
+    [
+     "K1A",
+     "Submachine Gun"
+    ],
+    [
+     "BOSG.12.2",
+     "Shotgun"
+    ]
+   ],
+   "secondary": [
+    [
+     "C75 Auto",
+     "Machine Pistol"
+    ],
+    [
+     "SMG-12",
+     "Machine Pistol"
+    ]
+   ],
+   "gadgets": [
+    "Bulletproof Camera",
+    "Impact Grenade"
+   ],
+   "ability": "Erc-7"
+  },
+  {
+   "id": "wamai",
+   "name": "Wamai",
+   "side": "defence",
+   "tags": [
+    "Anti-Gadget",
+    "Trapper"
+   ],
+   "health": 2,
+   "speed": 2,
+   "primary": [
+    [
+     "AUG A2",
+     "Assault Rifle"
+    ],
+    [
+     "MP5K",
+     "Submachine Gun"
+    ]
+   ],
+   "secondary": [
+    [
+     "Super Shorty",
+     "Shotgun"
+    ],
+    [
+     "P12",
+     "Handgun"
+    ],
+    [
+     "Keratos .357",
+     "Handgun"
+    ]
+   ],
+   "gadgets": [
+    "Deployable Shield",
+    "Proximity Alarm",
+    "Nitro Cell"
+   ],
+   "ability": "Mag-net System"
+  },
+  {
+   "id": "warden",
+   "name": "Warden",
+   "side": "defence",
+   "tags": [
+    "Anti-Gadget",
+    "Intel"
+   ],
+   "health": 3,
+   "speed": 1,
+   "primary": [
+    [
+     "M590A1",
+     "Shotgun"
+    ],
+    [
+     "MPX",
+     "Submachine Gun"
+    ],
+    [
+     "MBZ-19",
+     ""
+    ]
+   ],
+   "secondary": [
+    [
+     "P-10C",
+     "Handgun"
+    ],
+    [
+     "SMG-12",
+     "Machine Pistol"
+    ]
+   ],
+   "gadgets": [
+    "Deployable Shield",
+    "Nitro Cell",
+    "Observation Blocker"
+   ],
+   "ability": "Glance Smart Glasses"
+  },
+  {
+   "id": "ying",
+   "name": "Ying",
+   "side": "attack",
+   "tags": [
+    "Front Line",
+    "Map Control"
+   ],
+   "health": 2,
+   "speed": 2,
+   "primary": [
+    [
+     "T-95 LSW",
+     "Light Machine Gun"
+    ],
+    [
+     "SIX12",
+     "Shotgun"
+    ]
+   ],
+   "secondary": [
+    [
+     "Q-929",
+     "Handgun"
+    ],
+    [
+     "Reaper MK2",
+     ""
+    ]
+   ],
+   "gadgets": [
+    "Hard Breach Charge",
+    "Smoke Grenade"
+   ],
+   "ability": "Candela"
+  },
+  {
+   "id": "zero",
+   "name": "Zero",
+   "side": "attack",
+   "tags": [
+    "Anti-Gadget",
+    "Intel"
+   ],
+   "health": 1,
+   "speed": 3,
+   "primary": [
+    [
+     "MP7",
+     "Submachine Gun"
+    ],
+    [
+     "SC3000K",
+     "Assault Rifle"
+    ]
+   ],
+   "secondary": [
+    [
+     "5.7 USG",
+     "Handgun"
+    ],
+    [
+     "Gonne-6",
+     "Hand Cannon"
+    ]
+   ],
+   "gadgets": [
+    "Hard Breach Charge",
+    "Claymore"
+   ],
+   "ability": "Argus Launcher"
+  },
+  {
+   "id": "zofia",
+   "name": "Zofia",
+   "side": "attack",
+   "tags": [
+    "Breach",
+    "Anti-Gadget"
+   ],
+   "health": 2,
+   "speed": 2,
+   "primary": [
+    [
+     "LMG-E",
+     "Light Machine Gun"
+    ],
+    [
+     "M762",
+     "Assault Rifle"
+    ]
+   ],
+   "secondary": [
+    [
+     "RG15",
+     "Handgun"
+    ]
+   ],
+   "gadgets": [
+    "Claymore",
+    "Hard Breach Charge"
+   ],
+   "ability": "KS79 Lifeline"
+  }
+ ]
+}

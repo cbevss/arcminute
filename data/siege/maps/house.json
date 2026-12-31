@@ -1,0 +1,4490 @@
+{
+ "schema": "arcminute.siege-map/1",
+ "id": "house",
+ "name": "House",
+ "about": "House is a small three-floor home where almost every fight is close. Four staircases and five hatches let both teams change floor in seconds, so sound and simple crossfires beat slow setups. The second floor holds two of the four sites and shares Car between them.",
+ "version": "September 2026 modernized version. Ubisoft describes it as a refresh of the 2020 rework, not a new layout",
+ "floors": [
+  {
+   "id": "B",
+   "name": "Basement",
+   "rooms": [
+    {
+     "name": "Garage",
+     "alt": [
+      "Garage Entrance"
+     ],
+     "note": "Bomb site. Biggest room in the basement, with the outside entrance on its east side."
+    },
+    {
+     "name": "Gym",
+     "alt": [
+      "Training",
+      "Weight Room"
+     ],
+     "note": "Bomb site. Sits under Gaming."
+    },
+    {
+     "name": "Laundry",
+     "alt": [],
+     "note": "Links Garage, Kitchen Stairs and Back Stairs. Sits partly under Kitchen."
+    },
+    {
+     "name": "Depot",
+     "alt": [
+      "Storage"
+     ],
+     "note": "Small room beside Gym with its own steps up to the outside."
+    },
+    {
+     "name": "Kitchen Stairs",
+     "alt": [],
+     "note": "Runs between the basement and Kitchen."
+    }
+   ]
+  },
+  {
+   "id": "1F",
+   "name": "First floor",
+   "rooms": [
+    {
+     "name": "TV",
+     "alt": [
+      "TV Room"
+     ],
+     "note": "Bomb site in the south extension."
+    },
+    {
+     "name": "Music",
+     "alt": [
+      "Music Room"
+     ],
+     "note": "Bomb site beside TV."
+    },
+    {
+     "name": "Kitchen",
+     "alt": [],
+     "note": "Shares walls with TV and Dining. Hatch in the floor to Laundry."
+    },
+    {
+     "name": "Dining",
+     "alt": [
+      "Dining Room"
+     ],
+     "note": "Hatch in the floor to Garage, hatch in the ceiling from Master."
+    },
+    {
+     "name": "Connector",
+     "alt": [],
+     "note": "Short link between Dining and TV."
+    },
+    {
+     "name": "Office",
+     "alt": [],
+     "note": "Small room between Lobby Stairs and Dining."
+    },
+    {
+     "name": "Lobby",
+     "alt": [
+      "Front hall"
+     ],
+     "note": "Foot of Lobby Stairs. The old front door has been closed since 2020."
+    },
+    {
+     "name": "Gaming",
+     "alt": [
+      "Living",
+      "Living Room"
+     ],
+     "note": "Large front room above Gym. Hatch in the floor to Gym."
+    },
+    {
+     "name": "Back Stairs",
+     "alt": [
+      "West stairs"
+     ],
+     "note": "The only staircase that touches all three floors."
+    },
+    {
+     "name": "Red Stairs",
+     "alt": [
+      "South stairs"
+     ],
+     "note": "Runs from TV to Reading in the south extension."
+    },
+    {
+     "name": "TV Entrance",
+     "alt": [],
+     "note": "Outside door area beside TV and Red Stairs."
+    }
+   ]
+  },
+  {
+   "id": "2F",
+   "name": "Second floor",
+   "rooms": [
+    {
+     "name": "Master",
+     "alt": [
+      "Master Bedroom"
+     ],
+     "note": "Bomb site. Hatch in the floor to Dining."
+    },
+    {
+     "name": "Car",
+     "alt": [
+      "Boys' Room",
+      "Kids' Bedroom"
+     ],
+     "note": "Bomb site used by two pairs."
+    },
+    {
+     "name": "Pink",
+     "alt": [
+      "Girls' Room"
+     ],
+     "note": "Bomb site at the front, above Gaming."
+    },
+    {
+     "name": "Pink Dressing",
+     "alt": [
+      "Pink Closet"
+     ],
+     "note": "Walk-in closet beside Pink."
+    },
+    {
+     "name": "Master Dressing",
+     "alt": [
+      "Master Closet"
+     ],
+     "note": "Closet between Master, Car and Reading."
+    },
+    {
+     "name": "Play",
+     "alt": [],
+     "note": "South room beside Car, above Music."
+    },
+    {
+     "name": "Reading",
+     "alt": [],
+     "note": "South room above TV, at the top of Red Stairs."
+    },
+    {
+     "name": "Reading Balcony",
+     "alt": [],
+     "note": "Outside balcony beside Reading and Master."
+    },
+    {
+     "name": "Bathroom",
+     "alt": [],
+     "note": "Beside Master, above Office."
+    },
+    {
+     "name": "Bathroom Hallway",
+     "alt": [
+      "Front hallway"
+     ],
+     "note": "Front hallway added in 2020 between Pink and Bathroom."
+    },
+    {
+     "name": "Top Hallway",
+     "alt": [
+      "Hall"
+     ],
+     "note": "Middle of the floor between Pink, Car and Master."
+    },
+    {
+     "name": "Lobby Stairs",
+     "alt": [
+      "Front stairs"
+     ],
+     "note": "Runs between Lobby and the second floor. Hatch near the top."
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": "Gym",
+   "to": "Gaming",
+   "kind": "above",
+   "note": "R6Calls marks the Gaming floor as one that opens a line of sight."
+  },
+  {
+   "from": "Gym",
+   "to": "Gaming",
+   "kind": "hatch",
+   "note": "Hatch in the Gaming floor drops into Gym."
+  },
+  {
+   "from": "Depot",
+   "to": "Gaming",
+   "kind": "above",
+   "note": "The east side of Depot is also under Gaming."
+  },
+  {
+   "from": "Garage",
+   "to": "Dining",
+   "kind": "hatch",
+   "note": "Hatch in the Dining floor drops into Garage."
+  },
+  {
+   "from": "Garage",
+   "to": "Office",
+   "kind": "above",
+   "note": "Office sits over the north side of Garage."
+  },
+  {
+   "from": "Laundry",
+   "to": "Kitchen",
+   "kind": "hatch",
+   "note": "Hatch in the Kitchen floor drops into Laundry."
+  },
+  {
+   "from": "TV",
+   "to": "Reading",
+   "kind": "above",
+   "note": "R6Calls marks the Reading floor as one that opens a line of sight."
+  },
+  {
+   "from": "Music",
+   "to": "Play",
+   "kind": "above",
+   "note": "Play covers most of Music and Car covers the rest."
+  },
+  {
+   "from": "Dining",
+   "to": "Master",
+   "kind": "hatch",
+   "note": "Hatch in the Master floor drops into Dining."
+  },
+  {
+   "from": "Kitchen",
+   "to": "Top Hallway",
+   "kind": "hatch",
+   "note": "Hatch near the top of Lobby Stairs drops beside Kitchen Stairs."
+  },
+  {
+   "from": "Gaming",
+   "to": "Pink",
+   "kind": "above",
+   "note": "Pink sits over most of Gaming."
+  },
+  {
+   "from": "Kitchen Stairs",
+   "to": "Kitchen",
+   "kind": "stairs",
+   "note": "Basement to first floor."
+  },
+  {
+   "from": "TV",
+   "to": "Red Stairs",
+   "kind": "stairs",
+   "note": "Bottom of the south stairs."
+  },
+  {
+   "from": "Red Stairs",
+   "to": "Reading",
+   "kind": "stairs",
+   "note": "First to second floor in the south."
+  },
+  {
+   "from": "Laundry",
+   "to": "Back Stairs",
+   "kind": "stairs",
+   "note": "Basement to first floor on the west side."
+  },
+  {
+   "from": "Back Stairs",
+   "to": "Car",
+   "kind": "stairs",
+   "note": "First to second floor on the west side."
+  },
+  {
+   "from": "Lobby",
+   "to": "Lobby Stairs",
+   "kind": "stairs",
+   "note": "First to second floor at the front."
+  }
+ ],
+ "spawns": [
+  "Front Street",
+  "APC",
+  "Side Street"
+ ],
+ "sites": [
+  {
+   "id": "house-garage-gym",
+   "name": "Garage and Gym",
+   "floor": "B",
+   "rooms": [
+    "Garage",
+    "Gym"
+   ],
+   "overview": "The basement has few ways in on foot, but it has a hatch over each bomb and a third over Laundry. The round is about who owns Gaming and Dining on the first floor. Attackers who own both can open the hatches, shoot into Gym and pin the site from above while someone plants.",
+   "key": [
+    "Gaming, above Gym. Its floor opens onto the bomb and its hatch drops beside it.",
+    "Dining, above Garage. Its hatch is the quickest way to put a gun over the Garage bomb.",
+    "Laundry. It touches Garage, Kitchen Stairs and Back Stairs, so whoever holds it controls every rotation.",
+    "Kitchen Stairs. They come down between Garage and Laundry and split the defenders if attackers reach the bottom.",
+    "Depot. Its outside steps give a quiet route into the side of Gym.",
+    "The wall between Garage and Gym. Reinforced, it splits the site. Opened, it lets two anchors help each other."
+   ],
+   "attack": {
+    "plan": "Clear Gaming, Kitchen and Dining first, then open at least two of the three hatches. Send the plant only after the hatch guns have pushed defenders off the bomb they are covering.",
+    "intel": "Drone Gaming and Office for roamers, then drop a drone through the Kitchen Stairs to count who is in Laundry. Leave one drone looking up Back Stairs.",
+    "entry": "Go in through the first-floor windows around Gaming and Dining, not through the Garage door. A pair outside Depot can wait until the floor above is yours.",
+    "utility": "Spend your anti-electronics work on the Gaming and Dining hatches. Save smoke for Garage, where the plant is widest open.",
+    "breach": "The Dining hatch comes first, because it looks down on Garage. The Gaming hatch comes second, since the floor around it can be opened with softer tools.",
+    "vertical": "Open long strips in the Gaming floor over Gym with a hammer, shotgun or Ram's robot. Do not plan to shoot through the Dining floor, use its hatch.",
+    "flank": "Back Stairs reaches every floor. A roamer hiding in Pink or Car will use it to come down behind Gaming, so leave a claymore or drone on it.",
+    "time": "Own the first floor by about 1:30 and have a hatch open by 1:00. The basement entry takes longer than it looks because every stair is narrow.",
+    "plant": "Plant in Garage on the Dining side if the Dining hatch is yours. Plant in Gym only when you hold the open floor in Gaming.",
+    "post": "Keep one gun over the hatch above the defuser and one at the bottom of Kitchen Stairs. Defenders have to cross Laundry or the Gym wall to reach you.",
+    "switch": "If the Dining hatch stays electrified, stop feeding it. Open the Gaming floor and push Depot into Gym instead.",
+    "solo": "Hold Gaming and shoot down into Gym through a small hole, then move. One player over that floor can stop an anchor from sitting on the bomb.",
+    "mistakes": [
+     "Rushing the outside Garage entrance with nobody above it.",
+     "Opening the Dining hatch and standing on its edge, where Garage can shoot straight up.",
+     "Leaving Back Stairs unwatched after clearing Gaming."
+    ],
+    "counter": [
+     {
+      "if": "Kaid or Mute covers the Dining hatch",
+      "do": "Use Twitch or Thatcher from Dining, or cut a small hole with Maverick and shoot the device."
+     },
+     {
+      "if": "They leave two roamers on the second floor",
+      "do": "Clear Pink and Car with a pair before opening anything, since both sit beside Back Stairs."
+     },
+     {
+      "if": "They stack Laundry",
+      "do": "Open the Kitchen hatch with a breach and throw a frag before anybody goes down Kitchen Stairs."
+     }
+    ]
+   },
+   "defend": {
+    "plan": "Slow the attackers on the first floor, keep the three hatches closed and fall back to a crossfire between Garage and Laundry. You win by making them open hatches late.",
+    "walls": [
+     {
+      "what": "Garage hatch from Dining",
+      "why": "It looks straight down at the Garage bomb",
+      "who": "First reinforcement, by whoever plays Garage"
+     },
+     {
+      "what": "Gym hatch from Gaming",
+      "why": "It drops beside the Gym bomb",
+      "who": "Gym anchor"
+     },
+     {
+      "what": "Laundry hatch from Kitchen",
+      "why": "It cuts the site in half",
+      "who": "Any flex player"
+     },
+     {
+      "what": "Wall between Laundry and Back Stairs",
+      "why": "It stops a shot from the stairs across Laundry",
+      "who": "Laundry player"
+     }
+    ],
+    "openings": "Open a doorway-size hole between Garage and Gym so an anchor can leave a bomb without walking through Laundry. Make it before you reinforce the rest.",
+    "hatches": "Reinforce all three hatches. Put Kaid claws or Mute jammers on Dining first, then Gaming, because those two cover the bombs.",
+    "vertical": "Attackers above Gym can shoot down through Gaming. Move your Gym anchor under the edge of the room, and shoot back up at footsteps with a nitro cell ready.",
+    "intel": "One camera in Gaming and one that sees the bottom of Kitchen Stairs tell you which side is coming. Listen for floor breaking over Gym.",
+    "deny": "Save one nitro cell or gas canister for Garage and one for Gym. Noor can fire through the wall between them and burn a planter he cannot see.",
+    "area": "Put slowing gadgets on Kitchen Stairs and the Depot steps. Both are narrow enough that one trap covers the way in.",
+    "roam": "Roam in Dining and Office, not upstairs. From there you can drop back to Garage by Kitchen Stairs before the hatch opens.",
+    "anchor": "Hold Garage from the Laundry side and Gym from the Depot side. Do not stand directly under either hatch.",
+    "late": "Under 0:30 the attackers must drop or push stairs. Stay in Laundry, listen, and swing the plant with a second player.",
+    "retake": "Retake Garage through the Gym opening and Laundry together. Retake Gym from Depot if the attackers forgot the outside steps.",
+    "solo": "Play Laundry. You can help either bomb, hear all three staircases and leave by Back Stairs if the hatch above opens.",
+    "mistakes": [
+     "Reinforcing the Garage and Gym wall shut and leaving two anchors who cannot reach each other.",
+     "Fighting for Gaming with four players and losing the site when they die.",
+     "Standing under the Gaming floor after the first hole opens."
+    ],
+    "adapt": [
+     {
+      "if": "They always open Dining first",
+      "do": "Put a second gadget on that hatch and leave a nitro cell on the ceiling next to it."
+     },
+     {
+      "if": "They rush Depot",
+      "do": "Trap the door and hold it from Gym with a shotgun."
+     },
+     {
+      "if": "They play slowly above Gym",
+      "do": "Move both anchors to Garage and Laundry and let Gym be a trap room."
+     },
+     {
+      "if": "They skip roam clear",
+      "do": "Leave one roamer in Pink and call the walk down Back Stairs at 1:00."
+     }
+    ]
+   },
+   "ops": {
+    "attack": [
+     {
+      "op": "hibana",
+      "why": "Opens the Dining or Gaming hatch from a safe distance and still has pellets for the Kitchen one."
+     },
+     {
+      "op": "sledge",
+      "why": "Breaks the Gaming floor over Gym quietly and quickly."
+     },
+     {
+      "op": "twitch",
+      "why": "Drones down Kitchen Stairs to shock the devices that guard the hatches."
+     },
+     {
+      "op": "ram",
+      "why": "Her robot tears a long strip in the Gaming floor above the Gym bomb."
+     },
+     {
+      "op": "nomad",
+      "why": "Airjabs on Back Stairs guard the team while it works in Gaming."
+     },
+     {
+      "op": "capitao",
+      "why": "Fire bolts through an open hatch force anchors out of Garage corners."
+     }
+    ],
+    "defend": [
+     {
+      "op": "kaid",
+      "why": "One claw covers the Dining hatch and another the Gaming hatch from below."
+     },
+     {
+      "op": "pulse",
+      "why": "Reads attackers standing over Gym and answers with a nitro cell on the ceiling."
+     },
+     {
+      "op": "smoke",
+      "why": "Gas stops the plant in Garage when time is short."
+     },
+     {
+      "op": "mute",
+      "why": "A jammer beside each hatch blocks drones and breaching charges."
+     },
+     {
+      "op": "noor",
+      "why": "His shots pass through the Garage and Gym wall and leave fire on the plant."
+     },
+     {
+      "op": "lesion",
+      "why": "Mines on Kitchen Stairs and Depot buy time and give a sound."
+     }
+    ]
+   },
+   "audio": [
+    {
+     "hear": "Wood splintering above Gym",
+     "means": "Someone is opening the Gaming floor",
+     "do": "Leave the middle of Gym, look up from the edge and tell the team that Gaming is lost."
+    },
+    {
+     "hear": "Metal hiss or charges on a hatch over Garage",
+     "means": "Dining is being breached",
+     "do": "Clear the space below it and hold the ring of the hatch from Laundry."
+    },
+    {
+     "hear": "Fast steps on wooden stairs beside Laundry",
+     "means": "A push down Kitchen Stairs or Back Stairs",
+     "do": "Hold the bottom step from Garage and wait for the second pair of feet."
+    },
+    {
+     "hear": "A barricade breaking low on the west side",
+     "means": "Depot has been opened from outside",
+     "do": "Turn one Gym player to the Depot door at once."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Which room must attackers hold to shoot down onto the Gym bomb?",
+     "options": [
+      "Dining",
+      "Gaming",
+      "Kitchen",
+      "Office"
+     ],
+     "right": 1,
+     "why": "Gaming sits over Gym, and its floor can be opened."
+    },
+    {
+     "q": "You reinforce one hatch before anything else to protect the Garage bomb. Which one?",
+     "options": [
+      "The Kitchen floor hatch",
+      "The Gaming floor hatch",
+      "The Master floor hatch",
+      "The Dining floor hatch"
+     ],
+     "right": 3,
+     "why": "The Dining hatch opens straight into Garage. Kitchen opens into Laundry and Gaming into Gym."
+    },
+    {
+     "q": "Which staircase can bring a roamer from the second floor all the way to the basement?",
+     "options": [
+      "Red Stairs",
+      "Lobby Stairs",
+      "Back Stairs",
+      "Kitchen Stairs"
+     ],
+     "right": 2,
+     "why": "Back Stairs is the only one that touches all three floors."
+    },
+    {
+     "q": "Why is Laundry worth holding when it holds no bomb?",
+     "options": [
+      "It has the only camera",
+      "It touches Garage and two staircases",
+      "It is the only room without a hatch",
+      "It opens to the outside"
+     ],
+     "right": 1,
+     "why": "Laundry joins Garage, Kitchen Stairs and Back Stairs, so it decides who can rotate. It does have a hatch, from Kitchen."
+    }
+   ],
+   "sense": [
+    {
+     "side": "attack",
+     "state": "4v3, 0:50 left. You hold Gaming with a hole over Gym. The Dining hatch is still closed and a teammate has the defuser at Kitchen Stairs.",
+     "ask": "Where do you send the plant?",
+     "options": [
+      {
+       "do": "Drop the Gaming hatch and plant in Gym under your own guns",
+       "good": "You already own the room above, so the planter is covered from the first second",
+       "bad": "The drop is loud and Laundry can swing through the Gym side",
+       "mark": 3
+      },
+      {
+       "do": "Push Kitchen Stairs and plant in Garage",
+       "good": "It is close and avoids the hatch drop",
+       "bad": "Nobody covers Garage from above and the stair is narrow",
+       "mark": 1
+      },
+      {
+       "do": "Send two through Depot while the hole pins Gym",
+       "good": "It hits Gym from two sides",
+       "bad": "It costs around fifteen seconds to walk round",
+       "mark": 2
+      }
+     ],
+     "more": "Whether the defender in Laundry is still alive.",
+     "flip": "If the Dining hatch were open, Garage would become the better plant."
+    },
+    {
+     "side": "defend",
+     "state": "3v3, 1:10 left. Attackers hold Gaming and are breaking the floor. Your teammates are in Laundry and Garage. You are in Gym.",
+     "ask": "What do you do?",
+     "options": [
+      {
+       "do": "Leave Gym and hold it from the Garage opening",
+       "good": "You keep a gun on the bomb without standing under the holes",
+       "bad": "They get to drop without a fight",
+       "mark": 3
+      },
+      {
+       "do": "Stay and shoot up through the floor",
+       "good": "You can catch the player who is opening it",
+       "bad": "They have the better angle and more of them can shoot",
+       "mark": 1
+      },
+      {
+       "do": "Go up Back Stairs and hit Gaming from behind",
+       "good": "They are looking down, so a flank can win two kills",
+       "bad": "It leaves the site in a 2v3 if Back Stairs is watched",
+       "mark": 2
+      }
+     ],
+     "more": "How many attackers are still outside Gaming.",
+     "flip": "If they had also opened Dining, staying in Garage would be just as dangerous."
+    }
+   ],
+   "strategies": [
+    {
+     "id": "house-garage-gym-a-two-floors-down",
+     "name": "Two Floors Down",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "ranked",
+     "level": 2,
+     "evidence": "original",
+     "refs": [],
+     "basis": "Our own plan. The R6Calls plans show a floor that opens over Gym and a hatch over Garage, and the plan is built on those two facts.",
+     "summary": "Take Gaming and Dining together, open one bomb from each room and make the defenders choose which ceiling to watch.",
+     "needs": "Two players who are happy to stay upstairs for the whole round.",
+     "prep": "Drones check Gaming, Dining and Office for roamers and leave one drone inside Laundry.",
+     "early": "Three players enter Gaming and two enter Dining, clearing Office on the way.",
+     "mid": "Hibana opens the Dining hatch while Sledge breaks the Gaming floor above the bomb.",
+     "late": "The defuser goes to whichever room loses its anchor first, covered from above.",
+     "turns": [
+      {
+       "if": "The Dining hatch is electrified",
+       "do": "Twitch clears it by drone while everybody else works in Gaming"
+      },
+      {
+       "if": "Gym empties early",
+       "do": "Drop the Gaming hatch and plant there at once"
+      }
+     ],
+     "say": [
+      "Dining hatch open, one Laundry side",
+      "Gym is empty, dropping Gaming hatch"
+     ],
+     "mistakes": [
+      "Opening both ceilings at different times, so the defenders can turn to each one.",
+      "Dropping before the guns above have called the corners."
+     ],
+     "beat": "Defenders who keep a player alive in Dining until 1:15 make the team run out of time.",
+     "planb": "If Dining is too costly, put all five in Gaming and attack Gym only.",
+     "why": "One hard breacher for the hatch, one floor breaker, two guns to hold upstairs and a drone player to keep devices off.",
+     "weak": "Little smoke or cover for the planter once he is in Garage.",
+     "good": "Setups that keep both anchors inside the bomb rooms.",
+     "bans": [
+      {
+       "op": "hibana",
+       "swap": "ace",
+       "change": "Ace must throw onto the hatch from closer, so clear Dining completely first"
+      },
+      {
+       "op": "sledge",
+       "swap": "buck",
+       "change": "Buck uses his under-barrel shells for the same strip"
+      }
+     ],
+     "team": [
+      {
+       "op": "hibana",
+       "role": "breach",
+       "gear": "Breach Charge",
+       "job": "Open the Dining hatch over Garage.",
+       "also": "Keep pellets for the Kitchen hatch.",
+       "prep": "Drone Dining and find a safe corner to shoot from.",
+       "early": "Enter Dining a step behind Finka.",
+       "mid": "Fire pellets at the hatch, then hold its edge.",
+       "late": "Watch Garage from above the hatch.",
+       "say": "Dining hatch going in three.",
+       "alt": "ace",
+       "swap": "Two canisters are needed on a reinforced hatch, so spend them there."
+      },
+      {
+       "op": "sledge",
+       "role": "vertical",
+       "gear": "Frag Grenade",
+       "job": "Break the Gaming floor over the Gym bomb.",
+       "also": "Frag the corner where the anchor hides.",
+       "prep": "Drone Gaming and call any roamer there.",
+       "early": "Enter Gaming and clear toward Lobby.",
+       "mid": "Cut a long strip above Gym and move after each peek.",
+       "late": "Keep Gym empty with shots and a frag.",
+       "say": "Gym is open from above.",
+       "alt": "buck",
+       "swap": "Buck opens smaller holes, so make two short strips."
+      },
+      {
+       "op": "finka",
+       "role": "entry",
+       "gear": "Stun Grenade",
+       "job": "Lead the push into Dining and Kitchen.",
+       "also": "Boost the team before the hatch opens.",
+       "prep": "Drone Office and the Kitchen doorway.",
+       "early": "Flash and take Dining with Hibana.",
+       "mid": "Hold Kitchen against a push from the stairs.",
+       "late": "Boost everybody as the planter drops.",
+       "say": "Dining clear, boost ready.",
+       "alt": "ash",
+       "swap": "Ash enters faster but has no health boost."
+      },
+      {
+       "op": "twitch",
+       "role": "intel",
+       "gear": "Smoke Grenade",
+       "job": "Shock the devices that guard the hatches.",
+       "also": "Smoke the plant in Garage.",
+       "prep": "Hide a drone near Kitchen Stairs.",
+       "early": "Follow Sledge into Gaming and hold Lobby.",
+       "mid": "Drive down the stairs and shoot jammers or claws.",
+       "late": "Smoke Garage and call who moves.",
+       "say": "Claw is gone, breach now.",
+       "alt": "thatcher",
+       "swap": "Thatcher scans from Dining and switches devices off through the floor."
+      },
+      {
+       "op": "zofia",
+       "role": "flex",
+       "gear": "Claymore",
+       "job": "Carry the defuser and clear the last corner.",
+       "also": "Leave a claymore at Back Stairs.",
+       "prep": "Drone Back Stairs from the bottom up.",
+       "early": "Clear Gaming, then trap Back Stairs.",
+       "mid": "Wait at Kitchen Stairs with the defuser.",
+       "late": "Stun the weaker bomb room and plant.",
+       "say": "I have defuser, bottom of Kitchen Stairs.",
+       "alt": "nomad",
+       "swap": "Nomad guards Back Stairs with an Airjab and keeps the defuser."
+      }
+     ]
+    },
+    {
+     "id": "house-garage-gym-a-laundry-first",
+     "name": "Laundry First",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "coordinated",
+     "level": 2,
+     "evidence": "original",
+     "refs": [],
+     "basis": "Our own plan. It uses the Kitchen hatch and the two staircases that end at Laundry on the R6Calls plan.",
+     "summary": "Skip the bombs at first. Crash Laundry from the Kitchen hatch and both staircases so Garage and Gym can no longer help each other.",
+     "needs": "Fast entries within the same five seconds.",
+     "prep": "Drones count how many defenders sit in Laundry and look for traps on Kitchen Stairs.",
+     "early": "Enter by Kitchen and clear Dining only as far as the doorway.",
+     "mid": "Open the Kitchen hatch and hit Laundry from above, Kitchen Stairs and Back Stairs together.",
+     "late": "Turn both ways from Laundry and plant in the weaker bomb room.",
+     "turns": [
+      {
+       "if": "Laundry holds three defenders",
+       "do": "Hold the hatch and send the stairs pair back to open Gaming"
+      },
+      {
+       "if": "Laundry is empty",
+       "do": "Go straight to Garage before they reset"
+      }
+     ],
+     "say": [
+      "Laundry on three, stairs ready",
+      "Laundry ours, turn Garage"
+     ],
+     "mistakes": [
+      "Sending the stairs pair before the hatch opens.",
+      "Stopping in Laundry with no gun on the Garage doorway."
+     ],
+     "beat": "A shield or barbed wire at the foot of Kitchen Stairs breaks the timing.",
+     "planb": "Hold Laundry from the hatch and plant in Garage behind smoke.",
+     "why": "Fast operators, flashes and a quick breach suit a five-second fight in a small room.",
+     "weak": "Almost no way to clear traps slowly if the stairs are packed.",
+     "good": "Teams who leave only one player in Laundry.",
+     "bans": [
+      {
+       "op": "ash",
+       "swap": "zofia",
+       "change": "Zofia opens the hatch area and stuns but moves slower"
+      },
+      {
+       "op": "ying",
+       "swap": "blitz",
+       "change": "Blitz leads the stairs with his shield instead of candelas"
+      }
+     ],
+     "team": [
+      {
+       "op": "ying",
+       "role": "entry",
+       "gear": "Smoke Grenade",
+       "job": "Blind Laundry before anybody drops in.",
+       "also": "Smoke the Garage doorway afterwards.",
+       "prep": "Drone Laundry and mark the used corners.",
+       "early": "Clear Kitchen with Ace beside you.",
+       "mid": "Throw candelas down the hatch and stairs.",
+       "late": "Smoke the plant and hold Kitchen Stairs.",
+       "say": "Candelas out, go now.",
+       "alt": "blitz",
+       "swap": "Blitz goes first down Kitchen Stairs with his shield."
+      },
+      {
+       "op": "ace",
+       "role": "breach",
+       "gear": "Stun Grenade",
+       "job": "Open the Kitchen hatch over Laundry.",
+       "also": "Stun the room below.",
+       "prep": "Drone Kitchen and look for a jammer.",
+       "early": "Enter Kitchen and place canisters on the hatch.",
+       "mid": "Blow the hatch on the count.",
+       "late": "Hold Laundry by aiming through the hatch.",
+       "say": "Kitchen hatch ready.",
+       "alt": "thermite",
+       "swap": "A charge on the hatch works but takes longer to place."
+      },
+      {
+       "op": "ash",
+       "role": "second",
+       "gear": "Breach Charge",
+       "job": "Follow the flash down Kitchen Stairs.",
+       "also": "Break the wall by the stairs into Garage.",
+       "prep": "Drone the bottom step for traps.",
+       "early": "Watch the Lobby side while Ace works.",
+       "mid": "Run Kitchen Stairs behind the blind.",
+       "late": "Push Garage from the Laundry doorway.",
+       "say": "I am bottom stairs, turning Garage.",
+       "alt": "zofia",
+       "swap": "Zofia launches a stun first and arrives second."
+      },
+      {
+       "op": "jackal",
+       "role": "flank",
+       "gear": "Claymore",
+       "job": "Bring the second angle by Back Stairs.",
+       "also": "Scan prints to find the roamer.",
+       "prep": "Drone Back Stairs top to bottom.",
+       "early": "Clear Gaming edge and scan prints.",
+       "mid": "Come down Back Stairs on the same count.",
+       "late": "Leave a claymore behind and hold Gym side.",
+       "say": "Back Stairs clear, one print to Pink.",
+       "alt": "nokk",
+       "swap": "Nøkk is quieter on the stairs but cannot track the roamer."
+      },
+      {
+       "op": "montagne",
+       "role": "support",
+       "gear": "Smoke Grenade",
+       "job": "Walk the planter from Laundry into Garage.",
+       "also": "Block shots from the Gym opening.",
+       "prep": "Drone Garage for the planned corner.",
+       "early": "Stay with the defuser in Kitchen.",
+       "mid": "Enter Laundry last and extend at the doorway.",
+       "late": "Cover the planter with the shield.",
+       "say": "Shield on Gym opening, plant.",
+       "alt": "blitz",
+       "swap": "Blitz covers less but can threaten the defender."
+      }
+     ]
+    },
+    {
+     "id": "house-garage-gym-a-quiet-depot",
+     "name": "Quiet Depot",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "beginner",
+     "level": 1,
+     "evidence": "original",
+     "refs": [],
+     "basis": "Our own plan. It uses the outside steps into Depot and the Gaming floor above Gym, both shown on the R6Calls plan.",
+     "summary": "A simple split. Three players make noise in Gaming while two wait outside Depot and enter Gym when the anchors look up.",
+     "needs": "One agreed call and nothing else.",
+     "prep": "Everyone drones one entrance and leaves the drone there.",
+     "early": "Three players clear Gaming slowly and break the floor. Two watch the Depot door from outside.",
+     "mid": "Shots through the Gaming floor push the Gym anchor. The Depot pair opens the door.",
+     "late": "The Depot pair plants in Gym while Gaming covers from above.",
+     "turns": [
+      {
+       "if": "Depot is trapped",
+       "do": "Shoot the trap from the steps, then wait for the next shots from above"
+      },
+      {
+       "if": "Gym is reinforced with three players",
+       "do": "Hold Depot and send the defuser to Dining"
+      }
+     ],
+     "say": [
+      "Shooting down now, go Depot",
+      "In Gym, planting left side"
+     ],
+     "mistakes": [
+      "Opening Depot before the floor is broken.",
+      "All five drifting into Gaming."
+     ],
+     "beat": "One patient defender watching Depot from inside Gym stops the whole idea.",
+     "planb": "Bring the Depot pair back through Kitchen and plant in Garage.",
+     "why": "Everyone has a clear, simple job and only one timing matters.",
+     "weak": "No hard breach plan if both hatches are needed.",
+     "good": "Teams who react to every sound above them.",
+     "bans": [
+      {
+       "op": "buck",
+       "swap": "sledge",
+       "change": "The hammer is quieter but he must stand on the floor he opens"
+      },
+      {
+       "op": "lion",
+       "swap": "iana",
+       "change": "Iana's hologram checks Depot instead of a scan"
+      }
+     ],
+     "team": [
+      {
+       "op": "buck",
+       "role": "vertical",
+       "gear": "Stun Grenade",
+       "job": "Open the Gaming floor above Gym.",
+       "also": "Call which corner the anchor uses.",
+       "prep": "Drone Gaming and hide the drone.",
+       "early": "Enter Gaming together with two teammates.",
+       "mid": "Shoot holes in a line and fire through them.",
+       "late": "Cover the planter in Gym from above.",
+       "say": "He moved to the Depot side.",
+       "alt": "sledge",
+       "swap": "Sledge must hammer close to the hole, so take cover first."
+      },
+      {
+       "op": "lion",
+       "role": "intel",
+       "gear": "Claymore",
+       "job": "Scan when the Depot pair opens the door.",
+       "also": "Guard Back Stairs.",
+       "prep": "Drone Lobby first, then Back Stairs.",
+       "early": "Clear Gaming one step behind Buck.",
+       "mid": "Scan as the Depot door opens.",
+       "late": "Hold Back Stairs with a claymore.",
+       "say": "Scan now, do not move.",
+       "alt": "iana",
+       "swap": "Send the hologram first through Depot."
+      },
+      {
+       "op": "striker",
+       "role": "support",
+       "gear": "Hard Breach Charge",
+       "job": "Open the Gaming hatch if it is closed.",
+       "also": "Bring smoke for the planter.",
+       "prep": "Drone the hatch and check for claws.",
+       "early": "Clear Gaming with Buck and Lion.",
+       "mid": "Place the charge on the Gaming hatch.",
+       "late": "Hold the Gym bomb through the hatch.",
+       "say": "Hatch charge set.",
+       "alt": "thermite",
+       "swap": "Thermite brings three charges and a real chance at Dining too."
+      },
+      {
+       "op": "blackbeard",
+       "role": "entry",
+       "gear": "Claymore",
+       "job": "Open the Depot door and lead into Gym.",
+       "also": "Break a soft wall if Laundry is closed.",
+       "prep": "Drone Depot from the outside steps.",
+       "early": "Wait low on the outside steps.",
+       "mid": "Enter behind the shield as shots start above.",
+       "late": "Hold the opening between Gym and Garage.",
+       "say": "Depot open, one Gym.",
+       "alt": "osa",
+       "swap": "Place the clear shield in the Depot doorway and fight from it."
+      },
+      {
+       "op": "grim",
+       "role": "second",
+       "gear": "Impact EMP Grenade",
+       "job": "Send bees into Gym and carry the defuser.",
+       "also": "Throw an EMP at a Gym device.",
+       "prep": "Leave a drone just outside the Depot door.",
+       "early": "Watch the outside steps with Blackbeard.",
+       "mid": "Launch a swarm into Gym, then follow.",
+       "late": "Plant in Gym near the Depot side.",
+       "say": "Bees in Gym, he is moving to Laundry.",
+       "alt": "deimos",
+       "swap": "Deimos tracks the anchor instead of using bees."
+      }
+     ]
+    },
+    {
+     "id": "house-garage-gym-d-hatch-lockdown",
+     "name": "Hatch Lockdown",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "ranked",
+     "level": 2,
+     "evidence": "original",
+     "refs": [],
+     "basis": "Our own plan. The three hatches are on the R6Calls plan and Kaid's claw is described on Ubisoft's operator page.",
+     "summary": "Close all three hatches, keep them electrified or jammed and make the attackers walk down narrow stairs.",
+     "needs": "Kaid alive or his claws placed well before the action phase.",
+     "prep": "Reinforce the Dining, Gaming and Kitchen hatches. Open a gap between Garage and Gym.",
+     "early": "Two players delay in Dining and Gaming and leave when they lose a gunfight or their cover.",
+     "mid": "Everybody returns to Garage, Laundry and Gym and listens for breaching.",
+     "late": "Hold the two staircases and swing the planter as a pair.",
+     "turns": [
+      {
+       "if": "One hatch is opened",
+       "do": "Leave the room below and hold it from the next doorway"
+      },
+      {
+       "if": "Twitch drones appear",
+       "do": "Mute's jammer and the Laundry player take them before the claw is lost"
+      }
+     ],
+     "say": [
+      "Claw Dining still up",
+      "Two on Kitchen Stairs, Garage swing"
+     ],
+     "mistakes": [
+      "Placing a claw where a drone in Kitchen Stairs can see it.",
+      "Delaying until both upstairs players die."
+     ],
+     "beat": "A patient team that opens the Gaming floor does not need a hatch over Gym.",
+     "planb": "If two hatches fall, give up Gym and stack Garage and Laundry.",
+     "why": "Two hatch protectors, one plant denier, one intel player and one fast delay player.",
+     "weak": "Nobody sees a slow climb through the second floor.",
+     "good": "Teams with one hard breacher.",
+     "bans": [
+      {
+       "op": "kaid",
+       "swap": "bandit",
+       "change": "Bandit cannot cover a hatch from below in the same way, so put Mute on Dining"
+      },
+      {
+       "op": "smoke",
+       "swap": "tachanka",
+       "change": "Fire grenades replace the gas on the Garage plant"
+      }
+     ],
+     "team": [
+      {
+       "op": "kaid",
+       "role": "support",
+       "gear": "Nitro Cell",
+       "job": "Electrify the Dining and Gaming hatches.",
+       "also": "Hold Garage with a long gun.",
+       "prep": "Place claws so each reaches one hatch.",
+       "early": "Stay in Laundry and listen for breaching.",
+       "mid": "Cover Garage from the Laundry door.",
+       "late": "Use the nitro cell on a planter.",
+       "say": "Dining claw up, Gaming claw up.",
+       "alt": "bandit",
+       "swap": "Put batteries on the site walls and leave the hatches to Mute."
+      },
+      {
+       "op": "mute",
+       "role": "deny",
+       "gear": "Bulletproof Camera",
+       "job": "Jam the Kitchen hatch and the stairs.",
+       "also": "Keep drones out of Laundry.",
+       "prep": "Set jammers by the hatch and stair foot.",
+       "early": "Hold Laundry and destroy the first drones.",
+       "mid": "Watch the bottom of Kitchen Stairs.",
+       "late": "Swing Garage at the same time as Smoke.",
+       "say": "Kitchen hatch jammed.",
+       "alt": "solis",
+       "swap": "Solis finds drones but cannot block a charge, so call each device early."
+      },
+      {
+       "op": "smoke",
+       "role": "anchor",
+       "gear": "Barbed Wire",
+       "job": "Hold Garage and deny the plant.",
+       "also": "Wire the foot of Kitchen Stairs.",
+       "prep": "Reinforce the Dining hatch over your bomb.",
+       "early": "Stay on the Laundry side of Garage.",
+       "mid": "Move out from under the hatch if it opens.",
+       "late": "Gas the planter with the last canister.",
+       "say": "Gas on Garage in two.",
+       "alt": "tachanka",
+       "swap": "Launch fire across Garage and keep three for the end."
+      },
+      {
+       "op": "pulse",
+       "role": "roam",
+       "gear": "Nitro Cell",
+       "job": "Delay in Dining and read the floor above later.",
+       "also": "Nitro an attacker standing over Gym.",
+       "prep": "Reinforce the Gaming hatch and scout Dining.",
+       "early": "Hold Dining from Office for one fight.",
+       "mid": "Scan the Gym ceiling for people above.",
+       "late": "Call which stairs they are using.",
+       "say": "One above Gym bomb.",
+       "alt": "vigil",
+       "swap": "Vigil delays longer but has no sensor or nitro cell."
+      },
+      {
+       "op": "lesion",
+       "role": "anchor2",
+       "gear": "Bulletproof Camera",
+       "job": "Hold Gym and slow the Depot door.",
+       "also": "Trap Kitchen Stairs.",
+       "prep": "Mine Depot steps and make the Gym opening.",
+       "early": "Stay on the Depot side of Gym.",
+       "mid": "Fall to Garage if the floor opens.",
+       "late": "Use fresh mines on the bomb.",
+       "say": "Mine hit, Depot.",
+       "alt": "kapkan",
+       "swap": "Use door traps on Depot and Kitchen Stairs instead."
+      }
+     ]
+    },
+    {
+     "id": "house-garage-gym-d-empty-ceiling",
+     "name": "Empty Ceiling",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "coordinated",
+     "level": 2,
+     "evidence": "original",
+     "refs": [],
+     "basis": "Our own plan. It follows from the R6Calls plan, where every hatch and open floor over the site is in Gaming, Kitchen or Dining.",
+     "summary": "Fight for the first floor. If Gaming and Dining stay yours until 1:00, the attackers have no ceiling to open.",
+     "needs": "Three players who can fall back at the same moment.",
+     "prep": "Reinforce the hatches, then open Dining and Kitchen to each other for quick crossfires.",
+     "early": "One player each in Gaming, Kitchen and Dining, two in the basement.",
+     "mid": "Trade in pairs and leave by Kitchen Stairs when two attackers are inside.",
+     "late": "Collapse into Garage and Laundry with whatever time is left.",
+     "turns": [
+      {
+       "if": "Gaming falls first",
+       "do": "Kitchen and Dining hold the Lobby side and make Gaming costly to leave"
+      },
+      {
+       "if": "Two attackers wait outside Depot",
+       "do": "One basement player moves to Gym early"
+      }
+     ],
+     "say": [
+      "Dropping stairs, Kitchen lost",
+      "Dining still ours, one twenty"
+     ],
+     "mistakes": [
+      "Fighting alone in Office with no exit.",
+      "Coming down the stairs one after another under fire."
+     ],
+     "beat": "Grenades through the windows and a pair on Back Stairs cut the retreat.",
+     "planb": "If a first-floor player dies early, the other two leave at once.",
+     "why": "Traps and shields make windows slow and Oryx and Ela leave quickly.",
+     "weak": "The basement starts thin and has little plant denial.",
+     "good": "Teams that need the hatches to win.",
+     "bans": [
+      {
+       "op": "ela",
+       "swap": "thorn",
+       "change": "Thorn's shells cover the windows but do not blind"
+      },
+      {
+       "op": "oryx",
+       "swap": "vigil",
+       "change": "Vigil hides from drones and leaves by the normal stairs"
+      }
+     ],
+     "team": [
+      {
+       "op": "oryx",
+       "role": "roam",
+       "gear": "Barbed Wire",
+       "job": "Hold Kitchen and trade for both sides.",
+       "also": "Climb back up through an open hatch.",
+       "prep": "Open the wall between Kitchen and Dining.",
+       "early": "Wait beside the doorway into Dining.",
+       "mid": "Dash away once two attackers are in.",
+       "late": "Hang on an open hatch and flank.",
+       "say": "Kitchen, I can trade you.",
+       "alt": "vigil",
+       "swap": "Vigil stays longer and uses Back Stairs to return."
+      },
+      {
+       "op": "ela",
+       "role": "shallow",
+       "gear": "Impact Grenade",
+       "job": "Hold Gaming with mines on the windows.",
+       "also": "Rotate to the Gym side.",
+       "prep": "Place mines beside two Gaming windows.",
+       "early": "Fight the first window that pops.",
+       "mid": "Leave by Back Stairs before they cut you off.",
+       "late": "Hold the bottom of Back Stairs.",
+       "say": "Mine popped, Gaming window.",
+       "alt": "thorn",
+       "swap": "Place shells high and give them time to go off."
+      },
+      {
+       "op": "frost",
+       "role": "flex",
+       "gear": "Deployable Shield",
+       "job": "Hold Dining from behind a shield.",
+       "also": "Trap a second window.",
+       "prep": "Mats under Dining windows, shield by Office.",
+       "early": "Watch the Office door over your shield.",
+       "mid": "Fall down Kitchen Stairs to Garage.",
+       "late": "Hold the Garage doorway from Laundry.",
+       "say": "Mat is set, do not break Dining window.",
+       "alt": "kapkan",
+       "swap": "Put traps on the door frames instead of under windows."
+      },
+      {
+       "op": "rook",
+       "role": "anchor",
+       "gear": "Nitro Cell",
+       "job": "Hold Garage and give everyone armor.",
+       "also": "Keep the nitro cell for the plant.",
+       "prep": "Drop armor and reinforce Dining hatch.",
+       "early": "Stay in Laundry and call the stairs.",
+       "mid": "Cover teammates coming down Kitchen Stairs.",
+       "late": "Throw the nitro cell at the plant.",
+       "say": "Armor down, Garage held.",
+       "alt": "doc",
+       "swap": "Doc heals the first-floor players from Laundry with his monitor."
+      },
+      {
+       "op": "valkyrie",
+       "role": "intel",
+       "gear": "Nitro Cell",
+       "job": "Give the first floor cameras to leave on time.",
+       "also": "Guard Depot from Gym.",
+       "prep": "Cameras facing Gaming windows and Lobby.",
+       "early": "Call every entry while sitting in Gym.",
+       "mid": "Watch Depot while the others come down.",
+       "late": "Nitro the Gym bomb if they plant.",
+       "say": "Two entering Gaming, one Office.",
+       "alt": "echo",
+       "swap": "Keep one Yokai over Kitchen Stairs and one in Garage."
+      }
+     ]
+    },
+    {
+     "id": "house-garage-gym-d-laundry-nest",
+     "name": "Laundry Nest",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "beginner",
+     "level": 1,
+     "evidence": "original",
+     "refs": [],
+     "basis": "Our own plan. Laundry touches Garage and two staircases on the R6Calls plan, which makes it the safest place to learn this site from.",
+     "summary": "Keep everybody within one room of Laundry, trap the stairs and fight every push with two guns.",
+     "needs": "Players who stay put and call what they hear.",
+     "prep": "Reinforce the three hatches, then set traps on Kitchen Stairs, Back Stairs and Depot.",
+     "early": "All five stay downstairs and watch cameras.",
+     "mid": "Call each trap that goes off and move one player toward it.",
+     "late": "Hold Garage and Gym from Laundry and swing together on the plant sound.",
+     "turns": [
+      {
+       "if": "The Gaming floor breaks",
+       "do": "Leave Gym and hold its Garage opening"
+      },
+      {
+       "if": "The Dining hatch opens",
+       "do": "Everyone in Garage steps back into Laundry"
+      }
+     ],
+     "say": [
+      "Trap on Back Stairs",
+      "Planting Garage, swing with me"
+     ],
+     "mistakes": [
+      "Leaving Laundry to chase one kill upstairs.",
+      "Everyone watching the same staircase."
+     ],
+     "beat": "Attackers who open two ceilings and never use the stairs.",
+     "planb": "Give up Gym and hold Garage with four players.",
+     "why": "Traps do the watching, and healing stations beside the stairs forgive small mistakes.",
+     "weak": "Attackers get the first floor for free.",
+     "good": "Quick rushes and teams who do not check for traps.",
+     "bans": [
+      {
+       "op": "kapkan",
+       "swap": "lesion",
+       "change": "Mines replace the door traps and refill during the round"
+      },
+      {
+       "op": "thunderbird",
+       "swap": "doc",
+       "change": "Doc must watch his monitor instead of placing stations"
+      }
+     ],
+     "team": [
+      {
+       "op": "kapkan",
+       "role": "area",
+       "gear": "Bulletproof Camera",
+       "job": "Trap Kitchen Stairs and Depot doors.",
+       "also": "Hold Gym at first.",
+       "prep": "Place traps on both routes and a camera in Kitchen.",
+       "early": "Watch the Depot door from inside Gym.",
+       "mid": "Step back to Laundry if the ceiling opens.",
+       "late": "Swing the planter as Goyo's fire lands.",
+       "say": "Trap down, Kitchen Stairs.",
+       "alt": "lesion",
+       "swap": "Put mines on the steps, not on the door frames."
+      },
+      {
+       "op": "goyo",
+       "role": "deny",
+       "gear": "Impact Grenade",
+       "job": "Block Laundry and Garage with fire.",
+       "also": "Open the Garage and Gym wall.",
+       "prep": "One canister in Garage, one in Laundry.",
+       "early": "Hold from behind the Laundry door.",
+       "mid": "Shoot the canister when they step near it.",
+       "late": "Burn the Garage plant with the last canister.",
+       "say": "Canister Garage is still up.",
+       "alt": "smoke",
+       "swap": "Throw gas on the plant instead of shooting canisters."
+      },
+      {
+       "op": "thunderbird",
+       "role": "support",
+       "gear": "Barbed Wire",
+       "job": "Keep the players around Laundry healed.",
+       "also": "Wire Back Stairs.",
+       "prep": "Place stations in Laundry and Garage.",
+       "early": "Reinforce the Kitchen hatch, then stay below.",
+       "mid": "Hold Back Stairs from beside a station.",
+       "late": "Stay close to a station and trade.",
+       "say": "Station is on the stairs side of Laundry.",
+       "alt": "doc",
+       "swap": "Heal one teammate at a time with the monitor."
+      },
+      {
+       "op": "maestro",
+       "role": "intel",
+       "gear": "Impact Grenade",
+       "job": "Watch Garage and Gym with Evil Eyes.",
+       "also": "Zap a planter through smoke.",
+       "prep": "One Eye in Garage, one in Gym.",
+       "early": "Call entries from a safe spot in Laundry.",
+       "mid": "Keep the Eyes closed until needed.",
+       "late": "Laser the planter and call his place.",
+       "say": "Eye sees two in Garage.",
+       "alt": "valkyrie",
+       "swap": "Black Eyes see just as much but cannot hurt anyone."
+      },
+      {
+       "op": "warden",
+       "role": "anchor",
+       "gear": "Nitro Cell",
+       "job": "Hold the Garage bomb from its Laundry side.",
+       "also": "See through smoke on the plant.",
+       "prep": "Reinforce the Dining hatch before anything else.",
+       "early": "Sit on the Laundry side of Garage.",
+       "mid": "Turn on the glasses when smoke lands.",
+       "late": "Shoot the planter through the smoke.",
+       "say": "I can see him in the smoke.",
+       "alt": "rook",
+       "swap": "Give armor first and hold the same corner without the glasses."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "house-tv-music",
+   "name": "TV and Music",
+   "floor": "1F",
+   "rooms": [
+    "TV",
+    "Music"
+   ],
+   "overview": "Both bombs sit in the south extension that was added in 2020. Neither room has a hatch, so the ceiling threat is the Reading floor over TV. Kitchen, Connector, Red Stairs and Back Stairs all touch the site, and the defenders cannot hold every one of them.",
+   "key": [
+    "Reading, above TV. Its floor opens onto the bomb and Red Stairs drop you beside it.",
+    "The wall between TV and Kitchen. It is soft, long and faces straight into the bomb room.",
+    "Red Stairs. They end at TV and are the fastest link to the second floor.",
+    "Back Stairs. They touch Music, Kitchen and Gaming, so they are the defenders' way out and the attackers' way in.",
+    "Connector. A tiny link from Dining into TV that is easy to forget.",
+    "The wall between TV and Music. Open, it lets one anchor cover both bombs."
+   ],
+   "attack": {
+    "plan": "Own Reading above and Kitchen beside the site, then squeeze TV from two sides. Music is easier to finish once TV is empty.",
+    "intel": "Drone Play and Reading first, because a defender up there ruins every push below. After that, check whether the Kitchen wall is reinforced.",
+    "entry": "Reading Balcony gives one pair the room over TV. A second pair should clear Gaming or Dining and walk toward Kitchen.",
+    "utility": "Burn or blind the corner of TV beside Red Stairs before anybody steps off them. Keep one smoke for the opening between TV and Music.",
+    "breach": "The Kitchen wall into TV is the breach that matters. The two soft walls between Kitchen and Dining also need opening so you do not have to stand in the Kitchen doorway.",
+    "vertical": "Cut the Reading floor over TV. There is no confirmed open floor over Music, so plan to clear Music on foot.",
+    "flank": "Defenders often leave through Back Stairs and return by the front of the house. Put a claymore at Lobby or on the Back Stairs landing.",
+    "time": "Reading should be yours by 2:00 and the Kitchen wall open by 1:15. That leaves time to fight for Music if TV is fully covered.",
+    "plant": "Plant in TV, close to the Kitchen side, where both Reading and Kitchen can cover you.",
+    "post": "Leave one player in Reading looking down and one in Kitchen. Defenders in Music then have to cross open floor.",
+    "switch": "If TV is filled with traps and gas, turn the Kitchen pair to Back Stairs and plant in Music instead.",
+    "solo": "Play Reading and make small holes. Each one forces the TV anchor to move, and Red Stairs give you a safe way out.",
+    "mistakes": [
+     "Walking down Red Stairs while a defender still waits in Music.",
+     "Breaking the Kitchen wall from inside the Kitchen doorway.",
+     "Leaving Play uncleared, since it opens onto Reading and Red Stairs."
+    ],
+    "counter": [
+     {
+      "if": "The Kitchen wall is reinforced and electrified",
+      "do": "Clear the device from Dining, or skip it and use Connector"
+     },
+     {
+      "if": "Two defenders hold Reading",
+      "do": "Enter Play as well and cut them off from Red Stairs"
+     },
+     {
+      "if": "Music is packed with a shield and wire",
+      "do": "Take TV and plant there, then let them come to you"
+     }
+    ]
+   },
+   "defend": {
+    "plan": "Hold one room more than the site on each floor. Reading above and Kitchen beside are the buffers, and Music is where the round should end.",
+    "walls": [
+     {
+      "what": "TV wall toward Kitchen",
+      "why": "It is the attackers' best line into the bomb room",
+      "who": "TV anchor"
+     },
+     {
+      "what": "Kitchen walls toward Dining",
+      "why": "They stop a second long angle from Dining",
+      "who": "Kitchen player"
+     },
+     {
+      "what": "Office wall toward Dining",
+      "why": "Cuts the shot from Office through to Kitchen",
+      "who": "Any flex player with time left"
+     }
+    ],
+    "openings": "Open the TV and Music wall wide enough to walk through. Without it each anchor is alone.",
+    "hatches": "There is no hatch over either bomb. Reinforce the one near the top of Lobby Stairs only if you plan to hold Kitchen.",
+    "vertical": "Reading looks down on TV. Either fight for it at the start or treat the middle of TV as lost ground.",
+    "intel": "One camera in Reading and one watching Connector cover the two routes people forget.",
+    "deny": "Deny the TV plant from Music through the open wall. A nitro cell on the Reading floor side also punishes attackers who stand there.",
+    "area": "Wire Red Stairs and Connector. Both are narrow and both open right next to the bomb.",
+    "roam": "Play in Play or Car on the second floor. You protect Reading and can return by Back Stairs.",
+    "anchor": "One anchor in Music behind cover and one in TV close to Red Stairs, out of sight of the ceiling holes.",
+    "late": "Move everybody to Music in the last thirty seconds and make the attackers cross TV.",
+    "retake": "Come back from Music and Back Stairs together. Do not retake down Red Stairs alone if Reading is lost.",
+    "solo": "Hold Music and watch Back Stairs. It is the one place that sees a rotation and still protects a bomb.",
+    "mistakes": [
+     "Leaving Reading empty without telling the TV anchor.",
+     "Reinforcing the TV and Music wall by habit.",
+     "Sending the roamer to Gaming, where he gets cut off from both staircases."
+    ],
+    "adapt": [
+     {
+      "if": "They take Reading every round",
+      "do": "Start two players there and leave through Red Stairs after the first trade"
+     },
+     {
+      "if": "They open the Kitchen wall early",
+      "do": "Electrify it, or hold it from Music at an angle"
+     },
+     {
+      "if": "They ignore Kitchen",
+      "do": "Bring that defender to Connector and add a trap"
+     },
+     {
+      "if": "They push Porch and TV Entrance",
+      "do": "Move the Music anchor back so he cannot be shot from outside."
+     }
+    ]
+   },
+   "ops": {
+    "attack": [
+     {
+      "op": "buck",
+      "why": "Cuts the Reading floor above TV and can still fight with a rifle."
+     },
+     {
+      "op": "ace",
+      "why": "Opens the reinforced TV wall from Kitchen while staying away from the doorway."
+     },
+     {
+      "op": "flores",
+      "why": "Explosive drones clear wire and shields on the way into Music."
+     },
+     {
+      "op": "zero",
+      "why": "A camera in the TV ceiling or Kitchen wall sees both sides."
+     },
+     {
+      "op": "dokkaebi",
+      "why": "Payloads flush a hidden anchor out of Music at the moment of the push."
+     },
+     {
+      "op": "nokk",
+      "why": "Slips up Red Stairs or through Connector without showing on cameras."
+     }
+    ],
+    "defend": [
+     {
+      "op": "castle",
+      "why": "Panels on Connector and a Kitchen doorway remove two of the many entries."
+     },
+     {
+      "op": "bandit",
+      "why": "His batteries protect the TV wall toward Kitchen."
+     },
+     {
+      "op": "melusi",
+      "why": "A Banshee above Red Stairs slows every push that uses them."
+     },
+     {
+      "op": "denari",
+      "why": "Laser links across Connector and the TV door catch anybody running in."
+     },
+     {
+      "op": "azami",
+      "why": "Barriers fill the ceiling-side angles and holes that Reading creates."
+     },
+     {
+      "op": "jager",
+      "why": "Stops the grenades that attackers throw down through the Reading floor."
+     }
+    ]
+   },
+   "audio": [
+    {
+     "hear": "Footsteps on the ceiling of TV",
+     "means": "Someone has reached Reading",
+     "do": "Tell the TV anchor to leave the middle and decide now whether you fight for Reading."
+    },
+    {
+     "hear": "A heavy blast from the Kitchen side",
+     "means": "The TV wall is being opened",
+     "do": "Hold the hole from Music, not from in front of it."
+    },
+    {
+     "hear": "A barricade breaking behind Music",
+     "means": "A push from Porch",
+     "do": "Turn one player, but keep the other on Red Stairs in case it is a fake."
+    },
+    {
+     "hear": "Slow steps on wood near Lobby",
+     "means": "Attackers are walking to Back Stairs",
+     "do": "Call a rotation to Music before the stairs are lost."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Which room is directly above the TV bomb and has a floor that can be opened?",
+     "options": [
+      "Reading",
+      "Play",
+      "Master",
+      "Pink"
+     ],
+     "right": 0,
+     "why": "Reading covers almost all of TV on the plan. Play is mostly over Music."
+    },
+    {
+     "q": "Which wall should be reinforced first here?",
+     "options": [
+      "TV to Music",
+      "Music to Back Stairs",
+      "TV to Kitchen",
+      "Lobby to Gaming"
+     ],
+     "right": 2,
+     "why": "The TV to Kitchen wall gives attackers a long line into the bomb. The TV to Music wall is better opened."
+    },
+    {
+     "q": "You are clearing the second floor to protect a push down Red Stairs. Which room must you not skip?",
+     "options": [
+      "Bathroom",
+      "Pink Dressing",
+      "Master Dressing",
+      "Play"
+     ],
+     "right": 3,
+     "why": "Play opens onto both Reading and Red Stairs, so a defender there can shoot the push in the back."
+    },
+    {
+     "q": "Why does an anchor usually prefer Music to TV late in the round?",
+     "options": [
+      "Reading cannot see into Music",
+      "Music has a hatch to escape through",
+      "Music has no outside wall",
+      "Music is on a different floor"
+     ],
+     "right": 0,
+     "why": "The open floor above is over TV, so Music stays out of the ceiling fight. Music does face the Porch side."
+    }
+   ],
+   "sense": [
+    {
+     "side": "attack",
+     "state": "3v2, 0:40 left. You hold Reading and a teammate holds Kitchen. Both defenders are in Music.",
+     "ask": "How do you plant?",
+     "options": [
+      {
+       "do": "Plant TV near the Kitchen side with smoke on the Music opening",
+       "good": "Two guns cover the planter from above and beside",
+       "bad": "Gas or a nitro through the opening can still stop it",
+       "mark": 3
+      },
+      {
+       "do": "Push Music from Back Stairs with two players",
+       "good": "It may end the round before the plant",
+       "bad": "It turns a 3v2 into short even fights",
+       "mark": 1
+      },
+      {
+       "do": "Fake the plant sound and hold the TV angles",
+       "good": "Defenders must swing into your guns",
+       "bad": "It costs about five seconds you may need",
+       "mark": 2
+      }
+     ],
+     "more": "Whether either defender still has gas, fire or a nitro cell.",
+     "flip": "If one defender were in TV, you would have to clear him first and Music would no longer be boxed in."
+    },
+    {
+     "side": "defend",
+     "state": "4v4, 1:40 left. Attackers have Reading and one teammate is alone in TV. Kitchen is still quiet.",
+     "ask": "What is the next move?",
+     "options": [
+      {
+       "do": "Pull the TV anchor into Music and hold the opening",
+       "good": "He stops being shot from above and still covers the bomb",
+       "bad": "Attackers can now walk down Red Stairs freely",
+       "mark": 3
+      },
+      {
+       "do": "Send two up Back Stairs to retake Reading through Play",
+       "good": "A win gives you the ceiling back",
+       "bad": "You leave two players against any Kitchen push",
+       "mark": 2
+      },
+      {
+       "do": "Keep him in TV under a barrier",
+       "good": "He keeps Red Stairs closed for longer",
+       "bad": "One flash or a second hole kills him",
+       "mark": 1
+      }
+     ],
+     "more": "Whether the Kitchen wall is reinforced.",
+     "flip": "If Reading had only one attacker, taking it back would be worth the risk."
+    }
+   ],
+   "strategies": [
+    {
+     "id": "house-tv-music-a-reading-lamp",
+     "name": "Reading Lamp",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "ranked",
+     "level": 2,
+     "evidence": "original",
+     "refs": [],
+     "basis": "Our own plan. R6Calls marks the Reading floor as one that opens a line of sight, and Reading sits over TV on the same plan.",
+     "summary": "Take the room above TV, light up the bomb from the ceiling and let a second pair finish from Kitchen.",
+     "needs": "Reading cleared completely, including Play next door.",
+     "prep": "Drones look for defenders in Reading, Play and Car before the round starts.",
+     "early": "Three players enter by Reading Balcony and the south side. Two clear Dining.",
+     "mid": "Buck opens the Reading floor while the Dining pair moves into Kitchen and opens the TV wall.",
+     "late": "Plant in TV on the Kitchen side with a gun above and a gun beside it.",
+     "turns": [
+      {
+       "if": "Reading is held by two defenders",
+       "do": "Enter Play as well and push them down Red Stairs"
+      },
+      {
+       "if": "TV is abandoned",
+       "do": "Skip the wall breach and plant from Red Stairs"
+      }
+     ],
+     "say": [
+      "Reading and Play clear, cutting floor",
+      "TV anchor moved to Music"
+     ],
+     "mistakes": [
+      "Cutting the floor before Play is clear.",
+      "Everyone looking down while Back Stairs brings a flank."
+     ],
+     "beat": "A defender who gives up TV and holds the bomb from Music with gas.",
+     "planb": "If the floor work fails, go down Red Stairs behind smoke and trade.",
+     "why": "One floor breaker, one wall breacher and three players who can fight on the second floor.",
+     "weak": "Little help against a fully trapped Music room.",
+     "good": "Anchors who like to sit in TV.",
+     "bans": [
+      {
+       "op": "buck",
+       "swap": "sledge",
+       "change": "Same strip with the hammer, but clear Red Stairs first"
+      },
+      {
+       "op": "ace",
+       "swap": "thermite",
+       "change": "One charge from Kitchen replaces two canisters"
+      }
+     ],
+     "team": [
+      {
+       "op": "buck",
+       "role": "vertical",
+       "gear": "Stun Grenade",
+       "job": "Open the Reading floor above the TV bomb.",
+       "also": "Shoot the anchor through the gaps.",
+       "prep": "Drone Reading from the balcony side.",
+       "early": "Enter Reading and check the corner by Red Stairs.",
+       "mid": "Cut two strips and change position between them.",
+       "late": "Watch the bomb from above during the plant.",
+       "say": "Floor open, he is by the Music wall.",
+       "alt": "sledge",
+       "swap": "Hammer a strip and use the frag on the anchor."
+      },
+      {
+       "op": "ace",
+       "role": "breach",
+       "gear": "Claymore",
+       "job": "Open the TV wall from the Kitchen side.",
+       "also": "Hold Kitchen once the wall is open.",
+       "prep": "Drone Kitchen and see if the wall is reinforced.",
+       "early": "Clear Dining with Nomad and stop at the doorway.",
+       "mid": "Throw a canister on the TV wall from an angle.",
+       "late": "Hold the hole and watch the Music opening.",
+       "say": "Kitchen wall open, clear left side.",
+       "alt": "thermite",
+       "swap": "Place the charge by hand, so smoke the Kitchen corner first."
+      },
+      {
+       "op": "iana",
+       "role": "entry",
+       "gear": "Smoke Grenade",
+       "job": "Lead into Reading with the hologram.",
+       "also": "Clear Play before the floor work starts.",
+       "prep": "Drone Play and Car for a roamer.",
+       "early": "Send the hologram in, then enter behind it.",
+       "mid": "Hold the door from Play to Red Stairs.",
+       "late": "Go down Red Stairs when the planter calls.",
+       "say": "Hologram saw one in Play.",
+       "alt": "ash",
+       "swap": "Ash opens the wall from Play instead of scouting it."
+      },
+      {
+       "op": "nomad",
+       "role": "flank",
+       "gear": "Breach Charge",
+       "job": "Guard Back Stairs and the Lobby side.",
+       "also": "Carry the spare breach for Connector.",
+       "prep": "Leave a drone facing Lobby Stairs.",
+       "early": "Enter Dining with Ace and check Office.",
+       "mid": "Put an Airjab at Back Stairs and one at Lobby.",
+       "late": "Hold Connector so nobody returns to TV.",
+       "say": "Airjab popped, someone on Back Stairs.",
+       "alt": "gridlock",
+       "swap": "Stingers slow the flank but do not throw anyone back."
+      },
+      {
+       "op": "capitao",
+       "role": "support",
+       "gear": "Impact EMP Grenade",
+       "job": "Burn the TV corners and carry the defuser.",
+       "also": "EMP any device on the Kitchen wall.",
+       "prep": "Keep a drone alive inside Music.",
+       "early": "Follow Iana into Reading with the defuser.",
+       "mid": "Fire a bolt through the floor at the anchor.",
+       "late": "Smoke the Music opening and plant.",
+       "say": "Smoke on the Music opening, planting.",
+       "alt": "finka",
+       "swap": "Finka has a frag and smoke but cannot burn a corner."
+      }
+     ]
+    },
+    {
+     "id": "house-tv-music-a-kitchen-window",
+     "name": "Kitchen Window",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "coordinated",
+     "level": 3,
+     "evidence": "original",
+     "refs": [],
+     "basis": "Our own plan. It joins three soft walls on the R6Calls plan, two between Kitchen and Dining and one between Kitchen and TV.",
+     "summary": "Turn Dining, Kitchen and TV into one long line. The team shoots from Dining and nobody has to stand in Kitchen.",
+     "needs": "Two different breaches opened in order and a planter waiting at Connector.",
+     "prep": "Drones check both Kitchen walls and the TV wall for reinforcement and batteries.",
+     "early": "Clear Office and Dining. One player holds the hatch area at the top of Lobby Stairs.",
+     "mid": "Open the Dining side first, then the TV wall, then fire down the line.",
+     "late": "The planter walks in through Connector while the line keeps Music defenders back.",
+     "turns": [
+      {
+       "if": "A battery sits on the TV wall",
+       "do": "Maverick cuts a small hole and shoots it while Thatcher scans"
+      },
+      {
+       "if": "Defenders hold Kitchen itself",
+       "do": "Frag it from Dining and wait before opening anything"
+      }
+     ],
+     "say": [
+      "Dining side open, long line is up",
+      "Connector, planting behind the shield"
+     ],
+     "mistakes": [
+      "Opening the TV wall before Kitchen is empty.",
+      "Letting the planter go early through Connector."
+     ],
+     "beat": "A defender in Reading who drops nitro or comes down Red Stairs behind the planter.",
+     "planb": "Use the opened Kitchen walls to reach Back Stairs and hit Music.",
+     "why": "Two breaches, one gadget clearer, a shield for the planter and a long gun for the line.",
+     "weak": "Nobody controls Reading, so the ceiling is a risk for you as well.",
+     "good": "Defences that spend their energy on the second floor.",
+     "bans": [
+      {
+       "op": "thermite",
+       "swap": "hibana",
+       "change": "Hibana opens smaller gaps, so use two sets on the TV wall"
+      },
+      {
+       "op": "thatcher",
+       "swap": "twitch",
+       "change": "Twitch drives a drone through Kitchen to reach the battery"
+      }
+     ],
+     "team": [
+      {
+       "op": "thermite",
+       "role": "breach",
+       "gear": "Stun Grenade",
+       "job": "Open the TV wall from Kitchen.",
+       "also": "Flash the TV corner before stepping in.",
+       "prep": "Drone the TV wall and find a safe path.",
+       "early": "Enter Dining behind Montagne and wait.",
+       "mid": "Place the charge once Maverick clears the battery.",
+       "late": "Hold the opening from the Dining side.",
+       "say": "TV wall burning, stay back.",
+       "alt": "hibana",
+       "swap": "Shoot pellets from Dining if both Kitchen walls are already open."
+      },
+      {
+       "op": "maverick",
+       "role": "clear",
+       "gear": "Frag Grenade",
+       "job": "Cut the batteries off the wall.",
+       "also": "Open a sight line from Dining into Kitchen.",
+       "prep": "Drone Kitchen for a defender lying down.",
+       "early": "Clear Office and then the Dining corner.",
+       "mid": "Burn a small hole low in the wall and shoot the device.",
+       "late": "Frag the Music opening when the plant starts.",
+       "say": "Battery is down, wall is free.",
+       "alt": "kali",
+       "swap": "A lance destroys the battery from Dining with no hole needed."
+      },
+      {
+       "op": "thatcher",
+       "role": "support",
+       "gear": "Claymore",
+       "job": "Find electronics through the Kitchen wall.",
+       "also": "Trap the Lobby side behind the team.",
+       "prep": "Drone Dining and place yourself near Connector.",
+       "early": "Scan the wall from Dining before anyone steps in.",
+       "mid": "Switch off cameras and batteries on call.",
+       "late": "Switch off Music devices as the planter moves.",
+       "say": "Two devices, wall and Music corner.",
+       "alt": "twitch",
+       "swap": "Use the shock drone in place of the scan."
+      },
+      {
+       "op": "montagne",
+       "role": "second",
+       "gear": "Smoke Grenade",
+       "job": "Protect the planter as he crosses Connector.",
+       "also": "Hold the attention of TV.",
+       "prep": "Drone Connector for a trap or a panel.",
+       "early": "Enter Dining first with the shield up.",
+       "mid": "Stand at Connector and extend toward TV.",
+       "late": "Walk the planter in and cover Red Stairs.",
+       "say": "Shield in Connector, go behind me.",
+       "alt": "rauora",
+       "swap": "Fire a panel into the Connector doorway and open it on call."
+      },
+      {
+       "op": "glaz",
+       "role": "flex",
+       "gear": "Smoke Grenade",
+       "job": "Shoot down the long line through smoke.",
+       "also": "Carry the defuser with Montagne.",
+       "prep": "Leave a drone looking at Red Stairs.",
+       "early": "Hold Lobby Stairs until Dining is clear.",
+       "mid": "Watch the line and call anybody who crosses.",
+       "late": "Smoke TV, then plant behind the shield.",
+       "say": "I see him through the smoke, left side.",
+       "alt": "sens",
+       "swap": "A light screen replaces smoke, but you cannot see through it."
+      }
+     ]
+    },
+    {
+     "id": "house-tv-music-a-porch-pressure",
+     "name": "Porch Pressure",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "beginner",
+     "level": 1,
+     "evidence": "original",
+     "refs": [],
+     "basis": "Our own plan. On the R6Calls plan Porch runs along Music and TV Entrance sits beside TV, so both bombs can be threatened from outside.",
+     "summary": "Stay outside at first. Two players worry the site from Porch while three walk in through Gaming and take Back Stairs.",
+     "needs": "Patience for the first minute and one clear call to go.",
+     "prep": "Everyone drones Music and TV, then keeps a drone near Back Stairs.",
+     "early": "Two hold Porch and TV Entrance from outside. Three clear Gaming together.",
+     "mid": "The inside group takes Back Stairs while Porch players break barricades and shoot.",
+     "late": "Both groups enter Music within a few seconds and plant there.",
+     "turns": [
+      {
+       "if": "Music is empty",
+       "do": "Plant at once and hold it from Back Stairs"
+      },
+      {
+       "if": "Defenders step outside",
+       "do": "Stop pushing and win that fight first"
+      }
+     ],
+     "say": [
+      "Porch, making noise now",
+      "Back Stairs ours, enter Music"
+     ],
+     "mistakes": [
+      "Porch players jumping in before the others arrive.",
+      "Leaving nobody to look at Lobby."
+     ],
+     "beat": "Defenders who ignore the noise and stack Back Stairs.",
+     "planb": "Send the Porch pair to TV Entrance and plant in TV.",
+     "why": "Simple guns, a scan, a flash and a safe outside angle suit newer teams.",
+     "weak": "No reliable answer to a reinforced Kitchen wall.",
+     "good": "Teams that react to every barricade.",
+     "bans": [
+      {
+       "op": "lion",
+       "swap": "dokkaebi",
+       "change": "Payloads push hidden players instead of a scan"
+      },
+      {
+       "op": "ash",
+       "swap": "zofia",
+       "change": "Zofia's impact shots break the same walls"
+      }
+     ],
+     "team": [
+      {
+       "op": "lion",
+       "role": "intel",
+       "gear": "Stun Grenade",
+       "job": "Scan when both groups start the push.",
+       "also": "Flash into Music from Back Stairs.",
+       "prep": "Drone Gaming and leave the drone at the back.",
+       "early": "Clear Gaming with Ash and Gridlock.",
+       "mid": "Scan as the first barricade on Porch breaks.",
+       "late": "Hold Back Stairs behind the planter.",
+       "say": "Scanning in two, stand still.",
+       "alt": "dokkaebi",
+       "swap": "Start a payload on a known defender instead of scanning."
+      },
+      {
+       "op": "ash",
+       "role": "entry",
+       "gear": "Breach Charge",
+       "job": "Break into Music from Back Stairs.",
+       "also": "Open a hole toward TV if Music is empty.",
+       "prep": "Drone the Music door by Back Stairs.",
+       "early": "Lead through Gaming and call each corner.",
+       "mid": "Fire a breaching round where the drone saw cover.",
+       "late": "Clear Music left to right with Gridlock.",
+       "say": "Round out, going into Music.",
+       "alt": "striker",
+       "swap": "Bring breach charges and frags, and place them by hand."
+      },
+      {
+       "op": "gridlock",
+       "role": "support",
+       "gear": "Frag Grenade",
+       "job": "Seal Lobby and carry the defuser.",
+       "also": "Cover the planter with stingers.",
+       "prep": "Drone Lobby and the front of the house.",
+       "early": "Throw stingers across the Lobby side.",
+       "mid": "Follow Ash to Back Stairs with the defuser.",
+       "late": "Throw stingers at the TV opening, then plant.",
+       "say": "Stingers on TV opening, planting Music.",
+       "alt": "nomad",
+       "swap": "Airjabs cover Lobby and the TV opening instead."
+      },
+      {
+       "op": "osa",
+       "role": "flex",
+       "gear": "Claymore",
+       "job": "Fight safely from the Porch side.",
+       "also": "Place a shield in an opened window.",
+       "prep": "Drone the Porch side of Music for traps.",
+       "early": "Set a clear shield outside and peek from it.",
+       "mid": "Break one barricade and shoot anybody who turns.",
+       "late": "Enter Music from Porch as Lion scans.",
+       "say": "Two looking at Porch, go inside.",
+       "alt": "blackbeard",
+       "swap": "Use the folding shield on the same angle."
+      },
+      {
+       "op": "deimos",
+       "role": "second",
+       "gear": "Frag Grenade",
+       "job": "Watch TV Entrance and track one anchor.",
+       "also": "Frag the corner beside Red Stairs.",
+       "prep": "Leave the drone looking at Red Stairs.",
+       "early": "Hold TV Entrance so nobody leaves that way.",
+       "mid": "Track the anchor and call his room.",
+       "late": "Enter TV if every defender turns to Music.",
+       "say": "Tracking him, he is in Music.",
+       "alt": "jackal",
+       "swap": "Scan prints near TV Entrance after a defender walks past."
+      }
+     ]
+    },
+    {
+     "id": "house-tv-music-d-attic-attitude",
+     "name": "Attic Attitude",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "coordinated",
+     "level": 3,
+     "evidence": "original",
+     "refs": [],
+     "basis": "Our own plan. It uses the open floor between Reading and TV that R6Calls marks, but with defenders owning the top.",
+     "summary": "Put three players on the second floor around Reading and Play, and make the attackers fight there instead of over TV.",
+     "needs": "Agreed exits by Red Stairs and Back Stairs.",
+     "prep": "Reinforce the TV wall toward Kitchen. Open walls between Play, Car and Reading for movement.",
+     "early": "Three hold Reading, Play and Car. Two hold TV and Music.",
+     "mid": "Trade one for one upstairs and drop only when both sides of Reading are entered.",
+     "late": "Survivors come down to Music and hold the bomb through the open wall.",
+     "turns": [
+      {
+       "if": "Attackers ignore the second floor",
+       "do": "Bring one player down Red Stairs and keep two for a flank"
+      },
+      {
+       "if": "Reading falls quickly",
+       "do": "Everyone leaves by Back Stairs and Music becomes the hold"
+      }
+     ],
+     "say": [
+      "Reading balcony, two of them",
+      "Leaving Play, coming to Music"
+     ],
+     "mistakes": [
+      "Keeping Reading alive with one player after Play is lost.",
+      "Forgetting to tell TV that the ceiling is gone."
+     ],
+     "beat": "Attackers who enter Master and Reading at once cut both routes.",
+     "planb": "Pull all three down and play Kitchen Shield positions with four on the first floor.",
+     "why": "A sensor, traps and quick operators make the top hard to clear, with a strong bomb pair below.",
+     "weak": "Two players hold two bombs for the first ninety seconds.",
+     "good": "Teams that need the Reading floor.",
+     "bans": [
+      {
+       "op": "fenrir",
+       "swap": "ela",
+       "change": "Ela's mines stun instead of blind, but she has fewer of them"
+      },
+      {
+       "op": "vigil",
+       "swap": "caveira",
+       "change": "Caveira hides from ears instead of drones"
+      }
+     ],
+     "team": [
+      {
+       "op": "vigil",
+       "role": "roam",
+       "gear": "Impact Grenade",
+       "job": "Hold Play and disappear from drones.",
+       "also": "Use impacts to open Play toward Reading.",
+       "prep": "Open the soft wall between Car and Play.",
+       "early": "Wait inside Play and let the balcony player pass.",
+       "mid": "Shoot from Play as they start on the floor.",
+       "late": "Return by Back Stairs to Music.",
+       "say": "They are in Reading, I am behind them.",
+       "alt": "caveira",
+       "swap": "Walk silently and use the pistol only on a lone attacker."
+      },
+      {
+       "op": "fenrir",
+       "role": "shallow",
+       "gear": "Bulletproof Camera",
+       "job": "Blind the first player who enters Reading.",
+       "also": "Switch active mines during the round.",
+       "prep": "Hide mines beside the balcony door and Red Stairs.",
+       "early": "Wait on the Red Stairs side of Reading.",
+       "mid": "Activate the stair mine as you leave.",
+       "late": "Hold the foot of Red Stairs from TV.",
+       "say": "Mine active on Red Stairs, do not cross.",
+       "alt": "ela",
+       "swap": "Mines go off by themselves, so place them where you will not walk."
+      },
+      {
+       "op": "solis",
+       "role": "intel",
+       "gear": "Impact Grenade",
+       "job": "Call every gadget and drone upstairs.",
+       "also": "Break a floor hole for a return shot.",
+       "prep": "Check the outside walls for drones.",
+       "early": "Stand in Car and scan toward Reading.",
+       "mid": "Call where the breacher is working.",
+       "late": "Scan the defuser and call the plant room.",
+       "say": "Defuser is in Reading, going down.",
+       "alt": "valkyrie",
+       "swap": "Cameras replace scans, one in Reading and one at Connector."
+      },
+      {
+       "op": "bandit",
+       "role": "anchor",
+       "gear": "Nitro Cell",
+       "job": "Protect the Kitchen wall and hold TV.",
+       "also": "Move to Music when the ceiling opens.",
+       "prep": "Put batteries on the reinforced TV wall.",
+       "early": "Hold TV from the Red Stairs corner.",
+       "mid": "Leave TV when Reading is lost.",
+       "late": "Nitro the TV plant from Music.",
+       "say": "Battery still on the Kitchen wall.",
+       "alt": "kaid",
+       "swap": "Claws cover the wall and he anchors with a longer gun."
+      },
+      {
+       "op": "rook",
+       "role": "anchor2",
+       "gear": "Impact Grenade",
+       "job": "Hold Music and hand out armor.",
+       "also": "Watch the Back Stairs door for the roamers.",
+       "prep": "Open the TV and Music wall with impacts.",
+       "early": "Stay in Music and guard Back Stairs.",
+       "mid": "Cover the players who come down.",
+       "late": "Hold the TV bomb through the opening.",
+       "say": "Armor is by the Music door.",
+       "alt": "doc",
+       "swap": "Use the monitor on an upstairs teammate who gets hurt."
+      }
+     ]
+    },
+    {
+     "id": "house-tv-music-d-kitchen-shield",
+     "name": "Kitchen Shield",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "ranked",
+     "level": 2,
+     "evidence": "original",
+     "refs": [],
+     "basis": "Our own plan. It starts from the soft TV to Kitchen wall and the Connector link on the R6Calls plan.",
+     "summary": "Hold Kitchen as part of the site. If attackers cannot stand there, TV can only be hit from above or by the stairs.",
+     "needs": "One stubborn Kitchen player and a clear retreat through Back Stairs.",
+     "prep": "Reinforce Kitchen toward Dining and TV toward Kitchen. Panel or trap Connector.",
+     "early": "One player in Kitchen, one in Reading as a delay, three on the bombs.",
+     "mid": "Leave Reading after the first contact. Kitchen stays until Dining is opened.",
+     "late": "Everyone plays Music and the Red Stairs corner of TV.",
+     "turns": [
+      {
+       "if": "Dining is breached",
+       "do": "Kitchen player leaves by Back Stairs and warns TV"
+      },
+      {
+       "if": "Attackers go for Porch",
+       "do": "Kitchen player walks through Back Stairs to help Music"
+      }
+     ],
+     "say": [
+      "Kitchen still ours, Dining opened",
+      "Falling to Music through Back Stairs"
+     ],
+     "mistakes": [
+      "Staying in Kitchen with both Dining walls gone.",
+      "Putting the panel where it blocks your own rotation."
+     ],
+     "beat": "Attackers who take Reading first and never touch Kitchen.",
+     "planb": "Give up Kitchen and hold the electrified TV wall from Music.",
+     "why": "Panels, lasers and cameras hold small doors with few people.",
+     "weak": "The delay in Reading is short and can die alone.",
+     "good": "Teams with a wall-breach plan from Dining.",
+     "bans": [
+      {
+       "op": "castle",
+       "swap": "azami",
+       "change": "Barriers close Connector and can be placed again later"
+      },
+      {
+       "op": "denari",
+       "swap": "thorn",
+       "change": "Thorn's shells punish the same door"
+      }
+     ],
+     "team": [
+      {
+       "op": "castle",
+       "role": "support",
+       "gear": "Bulletproof Camera",
+       "job": "Close Connector and a Kitchen doorway.",
+       "also": "Hold the TV corner by Red Stairs.",
+       "prep": "Panel Connector and one Kitchen door.",
+       "early": "Watch Kitchen on the bulletproof camera.",
+       "mid": "Listen for tools on the panels and call it.",
+       "late": "Hold Red Stairs from the TV corner.",
+       "say": "They are opening the Connector panel.",
+       "alt": "azami",
+       "swap": "Place barriers low so that attackers cannot walk over them."
+      },
+      {
+       "op": "denari",
+       "role": "area",
+       "gear": "Deployable Shield",
+       "job": "Link lasers across the TV doors.",
+       "also": "Block the Music door with a shield.",
+       "prep": "Set connectors at Red Stairs and Connector.",
+       "early": "Hold Music and keep connectors out of sight.",
+       "mid": "Move spare connectors when a door is lost.",
+       "late": "Shoot the player who trips a laser.",
+       "say": "Laser tripped, foot of Red Stairs.",
+       "alt": "thorn",
+       "swap": "Shells give a delay sound, so hold your shot until they fire."
+      },
+      {
+       "op": "maestro",
+       "role": "intel",
+       "gear": "Barbed Wire",
+       "job": "Watch Kitchen and TV with Evil Eyes.",
+       "also": "Wire the Kitchen floor by the door.",
+       "prep": "One Eye in Kitchen, one high in TV.",
+       "early": "Hold Kitchen and use the Eye before you peek.",
+       "mid": "Fall to Back Stairs when Dining opens.",
+       "late": "Burn the planter in TV with the laser.",
+       "say": "Eye sees the breacher in Dining.",
+       "alt": "echo",
+       "swap": "Yokai drones replace the Eyes and can stop a plant."
+      },
+      {
+       "op": "alibi",
+       "role": "shallow",
+       "gear": "Observation Blocker",
+       "job": "Delay in Reading with false targets.",
+       "also": "Block the drone view at the balcony door.",
+       "prep": "Place holograms near the balcony door.",
+       "early": "Shoot one attacker who fires at a hologram.",
+       "mid": "Leave by Red Stairs and turn to hold them.",
+       "late": "Hold TV from behind the bomb.",
+       "say": "One pinged in Reading, coming down.",
+       "alt": "melusi",
+       "swap": "A Banshee slows the balcony entry and she leaves earlier."
+      },
+      {
+       "op": "smoke",
+       "role": "anchor",
+       "gear": "Barbed Wire",
+       "job": "Hold Music and deny the plant.",
+       "also": "Wire the foot of Back Stairs.",
+       "prep": "Open the TV and Music wall with your shotgun.",
+       "early": "Hold the Back Stairs door from Music.",
+       "mid": "Stay in Music as the others return.",
+       "late": "Throw gas through the opening on the planter.",
+       "say": "Two gas left for TV.",
+       "alt": "tubarao",
+       "swap": "Freeze the planter's area and slow him in place of gas."
+      }
+     ]
+    },
+    {
+     "id": "house-tv-music-d-two-room-sofa",
+     "name": "Two Room Sofa",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "beginner",
+     "level": 1,
+     "evidence": "original",
+     "refs": [],
+     "basis": "Our own plan. TV and Music share a soft wall on the R6Calls plan, and opening it is the simplest useful setup on this site.",
+     "summary": "Make one big room out of two. Four players share it, watch each other's doors and never fight alone.",
+     "needs": "The shared wall opened before anything else.",
+     "prep": "Break the TV and Music wall, reinforce TV toward Kitchen and trap Red Stairs and Connector.",
+     "early": "Four stay on site. One sits in Kitchen and comes back early.",
+     "mid": "Hold doors in pairs and call the ceiling when it breaks.",
+     "late": "Move to the Music side and defend the TV bomb from there.",
+     "turns": [
+      {
+       "if": "The ceiling over TV opens",
+       "do": "Everyone steps into Music and holds the opening"
+      },
+      {
+       "if": "Porch is attacked",
+       "do": "Two players watch it, two keep watching TV"
+      }
+     ],
+     "say": [
+      "Ceiling open, come to Music",
+      "Trap Connector, one inside"
+     ],
+     "mistakes": [
+      "Standing in front of the shared opening.",
+      "All four looking at Porch."
+     ],
+     "beat": "Fire or gas thrown into the one big room.",
+     "planb": "Fall back through Back Stairs and retake with everyone alive.",
+     "why": "Simple traps, fire and extra health let new players learn the doors.",
+     "weak": "Reading is given away and the attackers can take their time.",
+     "good": "Fast pushes through one door.",
+     "bans": [
+      {
+       "op": "frost",
+       "swap": "kapkan",
+       "change": "Door traps replace mats under windows"
+      },
+      {
+       "op": "tachanka",
+       "swap": "goyo",
+       "change": "Fire canisters replace the launcher"
+      }
+     ],
+     "team": [
+      {
+       "op": "frost",
+       "role": "flex",
+       "gear": "Bulletproof Camera",
+       "job": "Trap windows on the Porch side of Music.",
+       "also": "Place a camera that sees Connector.",
+       "prep": "Mats under Porch windows and behind cover.",
+       "early": "Hold Music and leave the mats alone.",
+       "mid": "Listen for a trapped attacker and finish him.",
+       "late": "Hold the Back Stairs door from Music.",
+       "say": "One caught in the mat, Porch.",
+       "alt": "kapkan",
+       "swap": "Trap the Connector and TV door frames."
+      },
+      {
+       "op": "tachanka",
+       "role": "deny",
+       "gear": "Deployable Shield",
+       "job": "Burn the TV doors and the plant.",
+       "also": "Set a shield in Music for cover.",
+       "prep": "Shield behind the opening facing TV.",
+       "early": "Watch the Kitchen wall from Music.",
+       "mid": "Launch fire at Red Stairs when they push.",
+       "late": "Keep three grenades for the plant.",
+       "say": "Fire on Red Stairs, do not cross.",
+       "alt": "goyo",
+       "swap": "Shoot canisters that you placed at the same doors."
+      },
+      {
+       "op": "doc",
+       "role": "support",
+       "gear": "Barbed Wire",
+       "job": "Keep the group healthy with the monitor.",
+       "also": "Wire Red Stairs with Wamai.",
+       "prep": "Wire Red Stairs and reinforce the Kitchen wall.",
+       "early": "Stay in Music and watch teammates' health.",
+       "mid": "Heal the player who holds TV.",
+       "late": "Save the monitor for the last fight.",
+       "say": "Healing you, stay behind the wall.",
+       "alt": "thunderbird",
+       "swap": "Stations heal without a button but attackers can shoot them."
+      },
+      {
+       "op": "wamai",
+       "role": "area",
+       "gear": "Proximity Alarm",
+       "job": "Catch grenades meant for the big room.",
+       "also": "Place an alarm at Connector.",
+       "prep": "Magnets by the opening and at Red Stairs.",
+       "early": "Hold TV near the Music opening.",
+       "mid": "Replace a magnet once it is used.",
+       "late": "Cover the bomb from the Music side.",
+       "say": "Magnet took the flash, still one left.",
+       "alt": "jager",
+       "swap": "Two ADS cover the opening and never need replacing by hand."
+      },
+      {
+       "op": "mozzie",
+       "role": "intel",
+       "gear": "Impact Grenade",
+       "job": "Steal a drone and watch Kitchen.",
+       "also": "Come back to site before Dining falls.",
+       "prep": "Pests at Connector and the Kitchen door.",
+       "early": "Sit in Kitchen and take the first drone.",
+       "mid": "Return to TV as soon as Dining is loud.",
+       "late": "Use the stolen drone to watch Reading.",
+       "say": "I have their drone, two in Dining.",
+       "alt": "mute",
+       "swap": "Jammers stop drones at the doors but give no camera."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "house-master-car",
+   "name": "Master and Car",
+   "floor": "2F",
+   "rooms": [
+    "Master",
+    "Car"
+   ],
+   "overview": "The two bombs sit on opposite sides of the second floor with Master Dressing and Top Hallway between them. Attackers can reach the floor from three staircases and from outside at the same time. Defenders win by owning the middle, not by sitting on both bombs.",
+   "key": [
+    "Master Dressing. It touches Master, Car, Reading and Top Hallway, so it is the hinge between the bombs.",
+    "Reading. It shares walls with Car and Master Dressing and opens onto the balcony.",
+    "Bathroom. It has two soft walls into Master and one onto Lobby Stairs.",
+    "Back Stairs. They arrive right beside Car behind a soft wall.",
+    "Top Hallway. Every quick rotation between the bombs crosses it.",
+    "The Master hatch to Dining. It is the defenders' fast exit and an attacker's way to listen or climb."
+   ],
+   "attack": {
+    "plan": "Pick one bomb and cut it from the other. Reading and Master Dressing cut Master from Car better than any other two rooms.",
+    "intel": "Drone Play, Reading and Bathroom, since those rooms hide the player who shoots you in the back. A drone in Top Hallway shows every rotation.",
+    "entry": "Take Reading from the balcony and Bathroom from the front hallway. Leave Back Stairs to one patient player.",
+    "utility": "Use stuns and frags on Master Dressing. It is a small closet, so one grenade clears it.",
+    "breach": "The walls worth breaking are Bathroom to Master and Reading to Master Dressing. Reinforcements usually go there, so bring at least one hard breach.",
+    "vertical": "The roof has no hatch on the plan and we do not rely on shooting through the Master floor. Use the Master hatch only for a late climb with Amaru or to block an escape.",
+    "flank": "Defenders drop to Dining and come back up Lobby Stairs. Put a claymore on Lobby Stairs once Bathroom is yours.",
+    "time": "Reading and Bathroom by 2:00, Master Dressing by 1:10, plant by 0:35.",
+    "plant": "Plant in Master when you own Bathroom and Reading. Plant in Car when you own Play and Back Stairs.",
+    "post": "Hold from the rooms around the bomb. After a Master plant, stand in Bathroom and Reading and leave Master empty.",
+    "switch": "If Master is walled off on both sides, use Play and Back Stairs to take Car. It has more soft walls.",
+    "solo": "Take Reading and shoot into Master Dressing. Every defender who changes bomb has to pass near you.",
+    "mistakes": [
+     "Rappelling into Master as the first move.",
+     "Clearing Reading and forgetting Play beside it.",
+     "Splitting so wide that nobody can trade the player on Lobby Stairs."
+    ],
+    "counter": [
+     {
+      "if": "They reinforce both Bathroom walls",
+      "do": "Hard breach one of them and send a pair through Reading as the second route"
+     },
+     {
+      "if": "They keep a roamer in Play",
+      "do": "Clear it with two players and a flash before Reading"
+     },
+     {
+      "if": "They drop through the Master hatch to escape",
+      "do": "Leave one player in Dining and wait"
+     }
+    ]
+   },
+   "defend": {
+    "plan": "Hold the middle with two players, use the south rooms as a buffer and let one player roam downstairs. Do not try to hold both bomb rooms with equal numbers.",
+    "walls": [
+     {
+      "what": "Bathroom walls into Master",
+      "why": "They give the longest view of the Master bomb",
+      "who": "Master anchor"
+     },
+     {
+      "what": "Wall between Master Dressing and Reading",
+      "why": "It protects the hinge of the site",
+      "who": "Middle player"
+     },
+     {
+      "what": "Wall between Back Stairs and Car",
+      "why": "It stops a quick shot from the stairs into the bomb",
+      "who": "Car anchor"
+     }
+    ],
+    "openings": "Open Car to Master Dressing so you can walk between the bombs without Top Hallway. Make the hole low if you only want to shoot.",
+    "hatches": "Leave the Master hatch closed until you need it. It is a good way out when Bathroom and Reading are both lost.",
+    "vertical": "Attackers rarely gain much from below here. Pulse or a camera in Dining is enough to notice someone waiting under the hatch.",
+    "intel": "One camera in Reading and one in Bathroom Hallway cover the two best entries.",
+    "deny": "Cover the Master bomb from Master Dressing. A gas canister or fire grenade thrown from there stops most plants.",
+    "area": "Trap the balcony door of Reading and the top of Back Stairs. Slowing one side lets four players fight on the other.",
+    "roam": "Roam Kitchen and Dining on the first floor. You can come up Lobby Stairs behind Bathroom or Red Stairs behind Reading.",
+    "anchor": "The Master anchor plays near Master Dressing, not by the windows. The Car anchor stays off the line from Back Stairs.",
+    "late": "With less than thirty seconds, everybody returns to the middle and swings the plant from two doors.",
+    "retake": "Take Master back from Dressing and Lobby Stairs together. Take Car back from Dressing and Play.",
+    "solo": "Play Master Dressing. You see both bombs and can make every plant uncomfortable.",
+    "mistakes": [
+     "Holding Master from the window side, where a rappelling player sees you first.",
+     "Two players in Car while Bathroom is lost.",
+     "Closing the Car to Dressing wall and losing the rotation."
+    ],
+    "adapt": [
+     {
+      "if": "They always start on the balcony",
+      "do": "Trap the door and put a second gun in Play"
+     },
+     {
+      "if": "They break Bathroom each round",
+      "do": "Put wall denial there and hold the hole from Top Hallway"
+     },
+     {
+      "if": "They climb Back Stairs with three players",
+      "do": "Move the middle player to Car and slow the stairs with wire"
+     },
+     {
+      "if": "They wait in Dining for hatch drops",
+      "do": "Stop using the hatch and leave by Lobby Stairs."
+     }
+    ]
+   },
+   "ops": {
+    "attack": [
+     {
+      "op": "thermite",
+      "why": "A charge from Bathroom opens the widest view of Master."
+     },
+     {
+      "op": "amaru",
+      "why": "Reaches Reading or the front windows before the floor is set, and can climb an open hatch."
+     },
+     {
+      "op": "osa",
+      "why": "A clear shield in the balcony doorway gives a safe gun on Reading."
+     },
+     {
+      "op": "jackal",
+      "why": "Prints show which side the first-floor roamer left."
+     },
+     {
+      "op": "ying",
+      "why": "Candelas in Master Dressing blind both rotations at once."
+     },
+     {
+      "op": "iq",
+      "why": "Finds the devices that guard the Bathroom walls and Back Stairs."
+     }
+    ],
+    "defend": [
+     {
+      "op": "mira",
+      "why": "A mirror between Master and Dressing watches the bomb and the rotation."
+     },
+     {
+      "op": "aruni",
+      "why": "Gates on Reading and Bathroom doors cost the attackers utility."
+     },
+     {
+      "op": "wamai",
+      "why": "Magnets protect the small Dressing closet from grenades."
+     },
+     {
+      "op": "clash",
+      "why": "Her shield can hold Top Hallway while she watches from a safe distance."
+     },
+     {
+      "op": "thorn",
+      "why": "Shells near the balcony door punish the most common entry."
+     },
+     {
+      "op": "tubarao",
+      "why": "Freezes a breaching charge on the Bathroom walls."
+     }
+    ]
+   },
+   "audio": [
+    {
+     "hear": "Rope or glass on the south side",
+     "means": "Someone is entering Reading",
+     "do": "Hold the Dressing wall and tell Play to leave or fight now."
+    },
+    {
+     "hear": "Steps on tiles beside Master",
+     "means": "Bathroom has been taken",
+     "do": "Get away from the soft walls and ask who can cover Lobby Stairs."
+    },
+    {
+     "hear": "A hatch opening under your feet in Master",
+     "means": "A drop to Dining or a climb up",
+     "do": "Check whether a teammate made it before you shoot."
+    },
+    {
+     "hear": "Running in Top Hallway",
+     "means": "Somebody is changing bomb",
+     "do": "Hold the sound at the Dressing opening instead of chasing it."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Which small room links Master, Car and Reading?",
+     "options": [
+      "Pink Dressing",
+      "Master Dressing",
+      "Bathroom",
+      "Play"
+     ],
+     "right": 1,
+     "why": "Master Dressing sits between all three. Pink Dressing is at the front beside Pink."
+    },
+    {
+     "q": "From which two rooms can you isolate the Master bomb from Car?",
+     "options": [
+      "Pink and Bathroom Hallway",
+      "Play and Back Stairs",
+      "Reading and Master Dressing",
+      "Lobby and Office"
+     ],
+     "right": 2,
+     "why": "Reading faces Dressing and Dressing is the rotation, so owning both cuts the site in two."
+    },
+    {
+     "q": "Where does the hatch in Master lead?",
+     "options": [
+      "Dining",
+      "Kitchen",
+      "Garage",
+      "Connector"
+     ],
+     "right": 0,
+     "why": "The Master hatch drops into Dining. The Dining floor has its own hatch to Garage."
+    },
+    {
+     "q": "A defender drops out of Master through the hatch. Which stairs bring him back behind Bathroom fastest?",
+     "options": [
+      "Red Stairs",
+      "Kitchen Stairs",
+      "Back Stairs",
+      "Lobby Stairs"
+     ],
+     "right": 3,
+     "why": "Lobby Stairs come up beside Bathroom. Red Stairs come up beside Reading."
+    }
+   ],
+   "sense": [
+    {
+     "side": "attack",
+     "state": "3v3, 1:00 left. You own Reading. Both Bathroom walls are reinforced and one hard breach is left.",
+     "ask": "How do you use the last breach?",
+     "options": [
+      {
+       "do": "Open Dressing from Reading and take the middle",
+       "good": "It cuts the bombs apart and gives two plant choices",
+       "bad": "Both sides of the closet can shoot at you",
+       "mark": 3
+      },
+      {
+       "do": "Send it to Bathroom and pinch Master",
+       "good": "It gives a strong crossfire on the Master bomb",
+       "bad": "It takes time to walk round and leaves Reading thin",
+       "mark": 2
+      },
+      {
+       "do": "Save it and push Top Hallway",
+       "good": "It keeps a tool for later",
+       "bad": "You fight a hallway that defenders already watch",
+       "mark": 0
+      }
+     ],
+     "more": "Which bomb room the third defender is in.",
+     "flip": "If Bathroom were already open, you would keep the breach for Dressing."
+    },
+    {
+     "side": "defend",
+     "state": "4v4, 1:20 left. Reading is lost and an attacker is on Back Stairs. You are in Master Dressing.",
+     "ask": "Do you hold, fall back or fight?",
+     "options": [
+      {
+       "do": "Fall back to Master and hold the Dressing door",
+       "good": "You leave a closet that can be cleared with one grenade",
+       "bad": "Car is now cut off",
+       "mark": 2
+      },
+      {
+       "do": "Stay and ask the Car anchor to join you",
+       "good": "Two guns can keep the rotation alive",
+       "bad": "A stun or frag can hit both of you",
+       "mark": 2
+      },
+      {
+       "do": "Push Reading alone",
+       "good": "A quick kill breaks their timing",
+       "bad": "You peek a room they have had time to set up",
+       "mark": 1
+      }
+     ],
+     "more": "Whether Bathroom is still quiet.",
+     "flip": "If Bathroom were lost too, Master would be the wrong place to go."
+    }
+   ],
+   "strategies": [
+    {
+     "id": "house-master-car-a-balcony-breakfast",
+     "name": "Balcony Breakfast",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "ranked",
+     "level": 2,
+     "evidence": "original",
+     "refs": [],
+     "basis": "Our own plan. Reading touches the balcony, Car and Master Dressing on the R6Calls plan, which is why everything starts there.",
+     "summary": "Take Reading as a trio, break into Master Dressing and plant Master while Bathroom watches the exit.",
+     "needs": "Reading and Play cleared before 1:50.",
+     "prep": "Drones check Play, Reading and the Dressing wall. One stays in Top Hallway.",
+     "early": "Three enter by the balcony and south windows. Two walk up Lobby Stairs to Bathroom.",
+     "mid": "Open the wall from Reading into Dressing and force the middle player out.",
+     "late": "Plant in Master with guns in Bathroom and Dressing.",
+     "turns": [
+      {
+       "if": "The middle player goes to Car",
+       "do": "Follow with one gun and plant Master behind him"
+      },
+      {
+       "if": "Bathroom is contested",
+       "do": "Keep two in Reading and send the third to help on the stairs"
+      }
+     ],
+     "say": [
+      "Dressing open, he went Car",
+      "Bathroom ours, plant Master"
+     ],
+     "mistakes": [
+      "Opening Dressing while Play is still alive.",
+      "Planting by the window with nobody in Bathroom."
+     ],
+     "beat": "A defender who waits in Play until the trio has its back turned.",
+     "planb": "Turn right from Reading and take Car through its soft wall.",
+     "why": "A fast window entry, a hard breach and a flash for one small closet.",
+     "weak": "Limited answers to a roamer who returns through Dining.",
+     "good": "Defences that hold the two bombs and leave the middle thin.",
+     "bans": [
+      {
+       "op": "amaru",
+       "swap": "nokk",
+       "change": "Nøkk enters quietly by the balcony instead of by hook"
+      },
+      {
+       "op": "hibana",
+       "swap": "ace",
+       "change": "Ace opens the Dressing wall with one throw"
+      }
+     ],
+     "team": [
+      {
+       "op": "amaru",
+       "role": "entry",
+       "gear": "Stun Grenade",
+       "job": "Enter Reading first with the hook.",
+       "also": "Flash the corner by Red Stairs.",
+       "prep": "Drone Reading for a trap under the window.",
+       "early": "Hook in as the balcony door breaks.",
+       "mid": "Clear Play with Zofia before turning back.",
+       "late": "Hold Top Hallway from the Dressing door.",
+       "say": "I am in Reading, Play is next.",
+       "alt": "nokk",
+       "swap": "Walk in through the balcony door without showing on cameras."
+      },
+      {
+       "op": "hibana",
+       "role": "breach",
+       "gear": "Breach Charge",
+       "job": "Open the wall into Master Dressing.",
+       "also": "Use spare pellets on a Bathroom wall.",
+       "prep": "Drone the Dressing wall for wall denial.",
+       "early": "Enter by the balcony after Amaru.",
+       "mid": "Shoot pellets on the wall and step aside.",
+       "late": "Watch the Car side through the opening.",
+       "say": "Dressing wall going now.",
+       "alt": "ace",
+       "swap": "Throw one canister and hold the hole with your rifle."
+      },
+      {
+       "op": "zofia",
+       "role": "second",
+       "gear": "Claymore",
+       "job": "Trade Amaru and clear the closet.",
+       "also": "Stun Dressing before anybody steps in.",
+       "prep": "Drone Play and leave the drone there.",
+       "early": "Follow Amaru and look left into Play.",
+       "mid": "Fire a stun through the new opening.",
+       "late": "Leave a claymore at Red Stairs.",
+       "say": "Stunned one in Dressing.",
+       "alt": "ash",
+       "swap": "Ash has no stun, so pair the hole with a flash."
+      },
+      {
+       "op": "iq",
+       "role": "support",
+       "gear": "Frag Grenade",
+       "job": "Check Bathroom and Master for devices.",
+       "also": "Frag the Master bomb corner.",
+       "prep": "Leave a drone near Lobby Stairs.",
+       "early": "Walk up Lobby Stairs behind Sens.",
+       "mid": "Scan the Bathroom walls and call devices.",
+       "late": "Hold Master from the Bathroom side.",
+       "say": "One device behind the Bathroom wall.",
+       "alt": "twitch",
+       "swap": "Drive a drone through Bathroom before the pair arrives."
+      },
+      {
+       "op": "sens",
+       "role": "flex",
+       "gear": "Hard Breach Charge",
+       "job": "Carry the defuser and hide the plant.",
+       "also": "Open one Bathroom wall with the charge.",
+       "prep": "Drone Bathroom, then Bathroom Hallway beside it.",
+       "early": "Clear Bathroom with IQ watching the hallway.",
+       "mid": "Open the wall when Hibana opens hers.",
+       "late": "Roll a screen across Dressing and plant.",
+       "say": "Screen across the closet, planting.",
+       "alt": "capitao",
+       "swap": "Use smoke bolts in place of the light screen."
+      }
+     ]
+    },
+    {
+     "id": "house-master-car-a-tile-smash",
+     "name": "Tile Smash",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "coordinated",
+     "level": 3,
+     "evidence": "original",
+     "refs": [],
+     "basis": "Our own plan. The R6Calls plan marks two soft walls between Bathroom and Master and one between Bathroom and Lobby Stairs.",
+     "summary": "Turn Bathroom into the attackers' base. Open both walls into Master and win the bomb room from its longest side.",
+     "needs": "Lobby Stairs watched for the whole round.",
+     "prep": "Drones look for wall denial on the Bathroom side and count players in Master.",
+     "early": "Four take Lobby Stairs and Bathroom. One stays below in Dining under the hatch.",
+     "mid": "Clear devices, open the first wall wide and the second one low.",
+     "late": "Plant Master close to Bathroom while Dining punishes any hatch escape.",
+     "turns": [
+      {
+       "if": "Defenders hold Top Hallway against you",
+       "do": "Rauora closes that doorway with a panel"
+      },
+      {
+       "if": "They leave Master",
+       "do": "Take the bomb room and hold Dressing at once"
+      }
+     ],
+     "say": [
+      "Both Bathroom walls open",
+      "He dropped the hatch, Dining has him"
+     ],
+     "mistakes": [
+      "Everybody standing in the bathroom when a nitro cell comes over the wall.",
+      "Leaving Dining because nothing happens there for a minute."
+     ],
+     "beat": "Defenders in Reading and Car who ignore Master and retake after the plant.",
+     "planb": "If the walls stay electrified, push Top Hallway behind the shield and flash Dressing.",
+     "why": "Strong breaching with two ways to remove denial and a player to catch the escape.",
+     "weak": "Slow. A failed first breach costs half the round.",
+     "good": "Teams that put every reinforcement on Bathroom and trust it.",
+     "bans": [
+      {
+       "op": "thermite",
+       "swap": "maverick",
+       "change": "Maverick makes small lines first and a door later"
+      },
+      {
+       "op": "rauora",
+       "swap": "osa",
+       "change": "Osa's shield blocks the Hallway angle but can be passed on the side"
+      }
+     ],
+     "team": [
+      {
+       "op": "thermite",
+       "role": "breach",
+       "gear": "Smoke Grenade",
+       "job": "Open the main Bathroom wall into Master.",
+       "also": "Smoke Lobby Stairs if the group is stuck.",
+       "prep": "Drone Bathroom and look for wall denial.",
+       "early": "Follow Rauora closely up Lobby Stairs.",
+       "mid": "Place a charge after Thatcher calls the wall clear.",
+       "late": "Hold the wide opening from inside Bathroom.",
+       "say": "Charge placed, clear of Bathroom.",
+       "alt": "maverick",
+       "swap": "Cut a line at head height first, then widen it."
+      },
+      {
+       "op": "thatcher",
+       "role": "clear",
+       "gear": "Breach Charge",
+       "job": "Switch off wall denial and cameras.",
+       "also": "Open the second wall low.",
+       "prep": "Drone Top Hallway and mark any cameras.",
+       "early": "Stay behind Thermite on the stairs.",
+       "mid": "Scan the wall and fire the disruptor on call.",
+       "late": "Break the lower wall when Thermite opens his.",
+       "say": "Devices off, breach now.",
+       "alt": "kali",
+       "swap": "Shoot a lance into the wall from Lobby Stairs."
+      },
+      {
+       "op": "rauora",
+       "role": "support",
+       "gear": "Smoke Grenade",
+       "job": "Close the Top Hallway doorway with a panel.",
+       "also": "Give the planter cover.",
+       "prep": "Drone Lobby Stairs and mark any traps.",
+       "early": "Lead up Lobby Stairs and place a panel at the top.",
+       "mid": "Open the panel only to take a fight.",
+       "late": "Place a panel on the Dressing door for the plant.",
+       "say": "Panel on Top Hallway, I control it.",
+       "alt": "montagne",
+       "swap": "Stand in the doorway with the shield open."
+      },
+      {
+       "op": "grim",
+       "role": "flank",
+       "gear": "Claymore",
+       "job": "Wait in Dining under the Master hatch.",
+       "also": "Trap the bottom of Lobby Stairs.",
+       "prep": "Leave a drone in Kitchen watching Dining.",
+       "early": "Clear Office and then hold Dining.",
+       "mid": "Shoot anybody who drops from Master.",
+       "late": "Send bees through the hatch if it opens.",
+       "say": "One dropped, I have him.",
+       "alt": "striker",
+       "swap": "Bring claymore and frag and play the same post."
+      },
+      {
+       "op": "finka",
+       "role": "entry",
+       "gear": "Frag Grenade",
+       "job": "Take the first fight in Master.",
+       "also": "Boost the group before the breach.",
+       "prep": "Drone Master for cover and shields.",
+       "early": "Clear Bathroom Hallway together with Rauora.",
+       "mid": "Frag the far cover after the wall opens.",
+       "late": "Enter Master and plant or cover it.",
+       "say": "Boosting, I go in first.",
+       "alt": "lion",
+       "swap": "Scan replaces the boost and the frag stays."
+      }
+     ]
+    },
+    {
+     "id": "house-master-car-a-three-staircases",
+     "name": "Three Staircases",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "beginner",
+     "level": 1,
+     "evidence": "original",
+     "refs": [],
+     "basis": "Our own plan. House has three staircases that reach this floor on the R6Calls plan, and one small group on each is easy to understand.",
+     "summary": "One player or pair on Lobby Stairs, Red Stairs and Back Stairs. Everybody steps up on the same call and Car gets hit from two sides.",
+     "needs": "One voice that counts down.",
+     "prep": "Drones go up all three stairs and stay on the second floor.",
+     "early": "Clear the first floor together, then split to the stairs.",
+     "mid": "Lobby Stairs makes noise first. Red Stairs and Back Stairs move three seconds later.",
+     "late": "Red and Back Stairs meet in Car and plant there.",
+     "turns": [
+      {
+       "if": "Red Stairs meet three defenders",
+       "do": "They stop and shoot while Back Stairs goes"
+      },
+      {
+       "if": "Car is empty",
+       "do": "Plant immediately and hold Dressing"
+      }
+     ],
+     "say": [
+      "Lobby loud, go Red and Back",
+      "In Car, planting by the wall"
+     ],
+     "mistakes": [
+      "Going up alone before the call.",
+      "Clearing the first floor for so long that nobody has time to plant."
+     ],
+     "beat": "A roamer who hides downstairs and follows one group up.",
+     "planb": "Join Lobby Stairs and Red Stairs in Reading and play for Master.",
+     "why": "Loud, simple tools that force defenders to turn.",
+     "weak": "Every group is small, so a good first shot can stop one.",
+     "good": "Defences that send most players to the balcony side.",
+     "bans": [
+      {
+       "op": "fuze",
+       "swap": "flores",
+       "change": "Flores sends a drone up Back Stairs rather than a charge"
+      },
+      {
+       "op": "blitz",
+       "swap": "montagne",
+       "change": "Montagne is slower but safer at the top step"
+      }
+     ],
+     "team": [
+      {
+       "op": "fuze",
+       "role": "support",
+       "gear": "Smoke Grenade",
+       "job": "Clear Car from the Back Stairs wall.",
+       "also": "Smoke the plant in Car.",
+       "prep": "Drone the Back Stairs wall for reinforcement.",
+       "early": "Clear Gaming with Buck and stay by the stairs.",
+       "mid": "Start a cluster charge as Lobby makes noise.",
+       "late": "Smoke the Dressing opening and plant.",
+       "say": "Cluster in Car, wait for it.",
+       "alt": "flores",
+       "swap": "Drive an explosive drone through the Back Stairs door."
+      },
+      {
+       "op": "buck",
+       "role": "vertical",
+       "gear": "Claymore",
+       "job": "Open the Car wall beside Back Stairs.",
+       "also": "Guard the stairs below.",
+       "prep": "Drone Back Stairs up to the top.",
+       "early": "Leave a claymore on the lower steps.",
+       "mid": "Shoot holes into Car after the cluster.",
+       "late": "Hold Top Hallway from the Car door.",
+       "say": "Car wall open, one inside.",
+       "alt": "sledge",
+       "swap": "One hammer hit opens the wall if you can stand beside it."
+      },
+      {
+       "op": "blitz",
+       "role": "entry",
+       "gear": "Smoke Grenade",
+       "job": "Lead Red Stairs with the shield.",
+       "also": "Smoke Reading if someone holds it.",
+       "prep": "Drone Red Stairs for traps and wire.",
+       "early": "Wait in TV until the call.",
+       "mid": "Charge up and flash the first defender.",
+       "late": "Hold Reading so nobody hits Car from behind.",
+       "say": "Shield up Red, one flashed.",
+       "alt": "montagne",
+       "swap": "Extend at the top and let Jackal shoot past you."
+      },
+      {
+       "op": "jackal",
+       "role": "second",
+       "gear": "Claymore",
+       "job": "Follow the shield and find prints.",
+       "also": "Trap Red Stairs behind you.",
+       "prep": "Drone Play by way of Red Stairs.",
+       "early": "Scan for prints on the first floor.",
+       "mid": "Clear Play while Blitz faces Reading.",
+       "late": "Join Car through the Play wall.",
+       "say": "Play clear, moving into Car.",
+       "alt": "deimos",
+       "swap": "Track one defender instead of reading prints."
+      },
+      {
+       "op": "dokkaebi",
+       "role": "intel",
+       "gear": "Smoke Grenade",
+       "job": "Make the noise on Lobby Stairs.",
+       "also": "Send a payload at the right moment.",
+       "prep": "Drone Top Hallway and leave it there.",
+       "early": "Clear Office and stop under the stairs.",
+       "mid": "Send a payload and shoot down the hallway.",
+       "late": "Watch Bathroom so Master cannot rotate.",
+       "say": "Payload sent, they are moving now.",
+       "alt": "iana",
+       "swap": "Send the hologram up the stairs to draw shots."
+      }
+     ]
+    },
+    {
+     "id": "house-master-car-d-closet-kings",
+     "name": "Closet Kings",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "coordinated",
+     "level": 3,
+     "evidence": "original",
+     "refs": [],
+     "basis": "Our own plan. It is built on Master Dressing, which touches both bombs and Reading on the R6Calls plan.",
+     "summary": "Make Master Dressing the strongest room on the floor. Two players own it and everyone else feeds attackers toward it.",
+     "needs": "Grenade protection for a tiny room.",
+     "prep": "Open Car to Dressing. Put a mirror from Dressing toward Master and reinforce the Reading side.",
+     "early": "Two in Dressing and Car, one in Master, one in Play, one in Dining.",
+     "mid": "Play falls back to Car after the balcony is entered. Dining listens for Lobby Stairs.",
+     "late": "Dressing fights the plant in whichever room it happens.",
+     "turns": [
+      {
+       "if": "The mirror is broken",
+       "do": "Leave Dressing for Car and keep the same view through the hole"
+      },
+      {
+       "if": "Bathroom goes loud",
+       "do": "Dining player climbs Lobby Stairs behind them"
+      }
+     ],
+     "say": [
+      "Mirror sees Master, two in Bathroom",
+      "Leaving closet, going Car"
+     ],
+     "mistakes": [
+      "Three players in the closet at once.",
+      "Making the mirror face Reading, where it is shot from outside."
+     ],
+     "beat": "Two stuns and a frag into the closet within a few seconds.",
+     "planb": "Drop through the Master hatch and retake by both stairs.",
+     "why": "A mirror, magnets and a cloaked helper protect one small but central room.",
+     "weak": "Few traps, so entries go unheard.",
+     "good": "Teams that try to separate the two bombs.",
+     "bans": [
+      {
+       "op": "mira",
+       "swap": "maestro",
+       "change": "An Evil Eye above the closet door watches Master in place of the mirror"
+      },
+      {
+       "op": "wamai",
+       "swap": "jager",
+       "change": "ADS devices catch grenades without being replaced"
+      }
+     ],
+     "team": [
+      {
+       "op": "mira",
+       "role": "anchor",
+       "gear": "Nitro Cell",
+       "job": "Hold Master through a mirror in Dressing.",
+       "also": "Nitro the plant around the corner.",
+       "prep": "Place the mirror and reinforce beside it.",
+       "early": "Watch the Bathroom side of Master.",
+       "mid": "Call the position of every attacker you see.",
+       "late": "Open the mirror and swing if they plant.",
+       "say": "Two in Master, mirror still up.",
+       "alt": "maestro",
+       "swap": "Hold from an Eye and shoot from the closet door."
+      },
+      {
+       "op": "wamai",
+       "role": "support",
+       "gear": "Deployable Shield",
+       "job": "Protect the Dressing closet from grenades.",
+       "also": "Shield the low hole into Car.",
+       "prep": "Put a magnet over each closet door.",
+       "early": "Stay in Dressing and trade for Mira.",
+       "mid": "Replace used magnets and call how many remain.",
+       "late": "Hold the Car bomb from the hole.",
+       "say": "Last magnet on the Reading side.",
+       "alt": "jager",
+       "swap": "Place ADS on the floor behind the door frames."
+      },
+      {
+       "op": "tubarao",
+       "role": "deny",
+       "gear": "Proximity Alarm",
+       "job": "Freeze breaches on the Bathroom walls.",
+       "also": "Put an alarm on Lobby Stairs.",
+       "prep": "Reinforce both Bathroom walls into Master.",
+       "early": "Hold Master from the Dressing side.",
+       "mid": "Throw a canister when you hear a charge.",
+       "late": "Freeze the planter and swing with Mira.",
+       "say": "Charge frozen, shoot him now.",
+       "alt": "kaid",
+       "swap": "Electrify the walls from the start instead of answering each charge."
+      },
+      {
+       "op": "echo",
+       "role": "anchor2",
+       "gear": "Impact Grenade",
+       "job": "Hold Car and watch Reading by drone.",
+       "also": "Stun a planter with Yokai.",
+       "prep": "Hide one Yokai in Master and one in Reading.",
+       "early": "Stay in Car away from Back Stairs.",
+       "mid": "Use the Reading drone to time the retreat.",
+       "late": "Burst the planter in either room.",
+       "say": "Yokai on Master, plant stopped.",
+       "alt": "valkyrie",
+       "swap": "Cameras see more places but cannot interrupt a plant."
+      },
+      {
+       "op": "warden",
+       "role": "roam",
+       "gear": "Nitro Cell",
+       "job": "Listen from Dining and come back up.",
+       "also": "Fight through smoke and flashes.",
+       "prep": "Reinforce the hatch near Lobby Stairs.",
+       "early": "Wait in Dining, below the Master hatch.",
+       "mid": "Climb Lobby Stairs behind the Bathroom group.",
+       "late": "Join Dressing if the flank is closed.",
+       "say": "Behind them, Lobby Stairs.",
+       "alt": "pulse",
+       "swap": "Use the sensor on the Dining ceiling and climb after it."
+      }
+     ]
+    },
+    {
+     "id": "house-master-car-d-south-wing",
+     "name": "South Wing",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "ranked",
+     "level": 2,
+     "evidence": "original",
+     "refs": [],
+     "basis": "Our own plan. Play and Reading form a buffer beside Car on the R6Calls plan, and Ubisoft added both rooms in the 2020 rework.",
+     "summary": "Treat Play and Reading as extra site. Make the balcony expensive and return to Car through a hole that attackers do not own.",
+     "needs": "Two players who leave Play at the same time.",
+     "prep": "Open Play to Car. Trap Reading's balcony door and Red Stairs. Reinforce Car toward Back Stairs.",
+     "early": "Two in Play and Reading, two around Dressing, one in Bathroom.",
+     "mid": "Give Reading after the first trap or trade, then hold it from Play.",
+     "late": "Fall into Car and Dressing and wait for the plant.",
+     "turns": [
+      {
+       "if": "They skip the south and take Bathroom",
+       "do": "South pair crosses Reading and attacks from behind"
+      },
+      {
+       "if": "Red Stairs and balcony are pushed together",
+       "do": "Leave Play at once through the hole"
+      }
+     ],
+     "say": [
+      "Balcony trap popped",
+      "Play to Car, closing behind us"
+     ],
+     "mistakes": [
+      "Holding Reading with your back to Red Stairs.",
+      "Making the Play hole visible from the south window."
+     ],
+     "beat": "A team that enters through Bathroom and Master while the south pair watches an empty balcony.",
+     "planb": "Bring everyone to Master and let them have Car.",
+     "why": "Traps for two doors, gates for a third and a flexible pair.",
+     "weak": "Bathroom is held by one player.",
+     "good": "Balcony rushes and hook entries.",
+     "bans": [
+      {
+       "op": "aruni",
+       "swap": "castle",
+       "change": "Panels block the same doors but also block you"
+      },
+      {
+       "op": "thorn",
+       "swap": "ela",
+       "change": "Ela stuns the entry instead of hurting it"
+      }
+     ],
+     "team": [
+      {
+       "op": "thorn",
+       "role": "area",
+       "gear": "Deployable Shield",
+       "job": "Cover the balcony door of Reading.",
+       "also": "Put a shield at the top of Red Stairs.",
+       "prep": "Place shells high near the balcony door.",
+       "early": "Hold Play and listen for a shell.",
+       "mid": "Shoot into Reading after the shell opens.",
+       "late": "Leave the last shell above the Car bomb.",
+       "say": "Shell on the balcony, one hurt.",
+       "alt": "ela",
+       "swap": "Mines stun and give the south pair time to swing."
+      },
+      {
+       "op": "aruni",
+       "role": "support",
+       "gear": "Bulletproof Camera",
+       "job": "Put gates on Reading, Bathroom and Dressing.",
+       "also": "Punch small holes for sight.",
+       "prep": "Gate the two Reading doors and one in Bathroom.",
+       "early": "Stand in Dressing with a long gun.",
+       "mid": "Rebuild a gate when it recharges.",
+       "late": "Hold the Master bomb from Dressing.",
+       "say": "Gate on Bathroom is down.",
+       "alt": "castle",
+       "swap": "Panels must stay off the rotation door."
+      },
+      {
+       "op": "oryx",
+       "role": "roam",
+       "gear": "Proximity Alarm",
+       "job": "Fight from Play and break walls to move.",
+       "also": "Knock down a player at Red Stairs.",
+       "prep": "Open the Play to Car wall by hand or dash.",
+       "early": "Wait in Play beside the Reading door.",
+       "mid": "Dash back to Car when both sides are pushed.",
+       "late": "Climb an opened hatch for a late flank.",
+       "say": "Out of Play, two chasing me.",
+       "alt": "vigil",
+       "swap": "Use impacts for the holes and stay hidden from drones."
+      },
+      {
+       "op": "skopos",
+       "role": "intel",
+       "gear": "Proximity Alarm",
+       "job": "Watch Bathroom with one shell and play the other.",
+       "also": "Switch to the live side when attackers choose.",
+       "prep": "Leave the second shell in Bathroom Hallway.",
+       "early": "Hold Car with the first shell.",
+       "mid": "Switch shells if Bathroom is entered.",
+       "late": "Hold the bomb with whichever shell is closer.",
+       "say": "Second shell sees three in Bathroom.",
+       "alt": "solis",
+       "swap": "Scan gadgets from Dressing instead of using a second body."
+      },
+      {
+       "op": "smoke",
+       "role": "anchor",
+       "gear": "Barbed Wire",
+       "job": "Hold Car and gas the last push.",
+       "also": "Wire Back Stairs at the top.",
+       "prep": "Reinforce the Car wall toward Back Stairs.",
+       "early": "Stay in the Dressing corner of Car.",
+       "mid": "Gas Back Stairs if they come together.",
+       "late": "Save one canister for each bomb.",
+       "say": "Gas on Back Stairs, turn to Reading.",
+       "alt": "tachanka",
+       "swap": "Fire on the stairs lasts and covers the same corner."
+      }
+     ]
+    },
+    {
+     "id": "house-master-car-d-bath-time",
+     "name": "Bath Time",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "beginner",
+     "level": 1,
+     "evidence": "original",
+     "refs": [],
+     "basis": "Our own plan. Bathroom has two soft walls into Master on the R6Calls plan, so this version uses it as a front line.",
+     "summary": "Three players defend Master as a small fortress around Bathroom and Dressing. Car is watched by traps and one anchor.",
+     "needs": "Everybody close enough to trade.",
+     "prep": "Reinforce Bathroom on the Lobby Stairs side. Leave one soft gap into Master.",
+     "early": "Two in Bathroom and Master, one in Dressing, one in Car, one watching Lobby Stairs.",
+     "mid": "Bathroom falls back through the gap when it is flashed.",
+     "late": "Everyone plays the Master bomb or retakes Car as a group.",
+     "turns": [
+      {
+       "if": "Car is attacked first",
+       "do": "Stay together and retake through Dressing"
+      },
+      {
+       "if": "Bathroom is quiet for a minute",
+       "do": "Move one player to Dressing"
+      }
+     ],
+     "say": [
+      "Bathroom flashed, coming to Master",
+      "All go Car through Dressing"
+     ],
+     "mistakes": [
+      "Running across Top Hallway alone to help Car.",
+      "Leaving the gap open after Bathroom is lost."
+     ],
+     "beat": "A quick plant in Car with the attackers holding Dressing.",
+     "planb": "Use the Master hatch, then come back by Lobby Stairs together.",
+     "why": "Clear positions and tools that work without much timing.",
+     "weak": "Car can be lost early.",
+     "good": "Teams that push Bathroom out of habit.",
+     "bans": [
+      {
+       "op": "clash",
+       "swap": "rook",
+       "change": "Rook gives armor and holds the same hallway"
+      },
+      {
+       "op": "lesion",
+       "swap": "kapkan",
+       "change": "Door traps cover Back Stairs in the same place"
+      }
+     ],
+     "team": [
+      {
+       "op": "clash",
+       "role": "shallow",
+       "gear": "Barbed Wire",
+       "job": "Hold Top Hallway with the anchored shield.",
+       "also": "Wire the top of Lobby Stairs.",
+       "prep": "Wire Lobby Stairs and pick a shield spot.",
+       "early": "Anchor the shield facing Lobby Stairs.",
+       "mid": "Shock from a distance and call how many push.",
+       "late": "Return to Master with the shield up.",
+       "say": "Three on Lobby Stairs, slowed.",
+       "alt": "rook",
+       "swap": "Hold from a corner and use a nitro cell on the stairs."
+      },
+      {
+       "op": "lesion",
+       "role": "area",
+       "gear": "Bulletproof Camera",
+       "job": "Guard Car with mines while others hold Master.",
+       "also": "Camera on Back Stairs.",
+       "prep": "Mines on Back Stairs and inside Car.",
+       "early": "Stay in Dressing and collect new mines.",
+       "mid": "Add mines at the Play side of Car.",
+       "late": "Mine the way to the defuser.",
+       "say": "Mine in Car, one inside.",
+       "alt": "kapkan",
+       "swap": "Trap the Car door frames and hold with a shotgun."
+      },
+      {
+       "op": "sentry",
+       "role": "flex",
+       "gear": "Nitro Cell",
+       "job": "Fill the gap in Master with two gadgets.",
+       "also": "Give the team wire for Bathroom.",
+       "prep": "Wire Bathroom and keep the nitro cell.",
+       "early": "Hold Bathroom from beside the soft gap.",
+       "mid": "Fall back when you are flashed.",
+       "late": "Nitro the Master plant from Dressing.",
+       "say": "Falling back, close the gap.",
+       "alt": "pulse",
+       "swap": "Use the sensor to choose when to leave Bathroom."
+      },
+      {
+       "op": "thunderbird",
+       "role": "support",
+       "gear": "Bulletproof Camera",
+       "job": "Heal the players who fight over Bathroom.",
+       "also": "Watch Bathroom Hallway on camera.",
+       "prep": "One station in Master and one in Dressing.",
+       "early": "Hold Master from cover near a station.",
+       "mid": "Move a station when Bathroom falls.",
+       "late": "Stay near a station for the last fight.",
+       "say": "Station in Master is ready.",
+       "alt": "doc",
+       "swap": "Heal the Bathroom player from a safe corner."
+      },
+      {
+       "op": "kaid",
+       "role": "anchor",
+       "gear": "Nitro Cell",
+       "job": "Electrify Bathroom walls and hold Master.",
+       "also": "Use a long gun on the window side.",
+       "prep": "Put a claw above the Bathroom wall.",
+       "early": "Hold the Master windows from Dressing.",
+       "mid": "Shoot the breacher through the soft gap.",
+       "late": "Stay on the bomb and call the plant.",
+       "say": "Claw is on the Bathroom wall.",
+       "alt": "bandit",
+       "swap": "Place a battery on each wall and hide the wires."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "house-car-pink",
+   "name": "Car and Pink",
+   "floor": "2F",
+   "rooms": [
+    "Car",
+    "Pink"
+   ],
+   "overview": "Both bombs are on the west half of the second floor with Back Stairs between them. The walls around the stairs are soft, so a few holes let anchors see from Pink to Car. The attackers want the front hallway on one side and Play on the other.",
+   "key": [
+    "Back Stairs. They sit between the two bombs and lead straight to Laundry and Gaming below.",
+    "Bathroom Hallway. The front hallway built in 2020 runs into Pink from the Lobby Stairs side.",
+    "Pink Dressing. It guards the inside of Pink and has soft walls to Pink and Top Hallway.",
+    "Play. Its soft wall looks into Car and it can be reached from Red Stairs.",
+    "Top Hallway. It is the only wide link that does not use the Back Stairs landing."
+   ],
+   "attack": {
+    "plan": "Attack the two ends, front hallway for Pink and Play for Car, then meet at Back Stairs. The centre falls when both ends are lost.",
+    "intel": "Drone Pink Dressing, the Back Stairs landing and Play. The defender who holds the landing usually decides the round.",
+    "entry": "Bathroom Hallway gives a protected walk toward Pink. Red Stairs into Play is the best mirror of it on the other side.",
+    "utility": "Keep a stun for Pink Dressing and explosives for shields on the landing.",
+    "breach": "Car to Play and Pink Dressing to Top Hallway are the walls to open. Neither needs a perfect breach, a hole at chest height is enough.",
+    "vertical": "Gaming sits under Pink. We could not confirm how much of the Pink floor opens, so use Gaming to block the stairs, not as your main attack.",
+    "flank": "Defenders run down Back Stairs and return by Lobby Stairs. One player in Gaming sees both routes.",
+    "time": "Reach both ends by 1:50 and hold the landing by 1:00.",
+    "plant": "Car is better when you own Play. Pink is better when you own Dressing and the front hallway.",
+    "post": "Put one gun on the landing side and one at the end you came from. The defenders must then cross Top Hallway.",
+    "switch": "When the landing is stacked, stay at your end and open the wall there. A plant in the edge of Car or Pink does not need the stairs.",
+    "solo": "Sit in Gaming at the bottom of Back Stairs. You stop every escape and get easy kills when the team pushes.",
+    "mistakes": [
+     "Attacking Pink through its window with nobody in the front hallway.",
+     "Two groups talking about different bombs at the same time.",
+     "Leaving Bathroom unchecked behind the front group."
+    ],
+    "counter": [
+     {
+      "if": "They hold the landing with a shield",
+      "do": "Send an explosive from Top Hallway before anyone climbs"
+     },
+     {
+      "if": "They fill the front hallway with traps",
+      "do": "Use Top Hallway and Pink Dressing instead"
+     },
+     {
+      "if": "They leave Car to one player",
+      "do": "Put three players in Play and plant fast"
+     }
+    ]
+   },
+   "defend": {
+    "plan": "Own the centre and shoot outward. The landing and the two soft walls beside it let three players protect both rooms.",
+    "walls": [
+     {
+      "what": "Car wall toward Play",
+      "why": "It gives attackers their safest shot at the Car bomb",
+      "who": "Car anchor"
+     },
+     {
+      "what": "Pink Dressing wall toward Top Hallway",
+      "why": "It keeps the inside of Pink closed",
+      "who": "Pink anchor"
+     },
+     {
+      "what": "Bathroom Hallway wall by Lobby Stairs",
+      "why": "It denies an early angle from the stairs into the front hallway",
+      "who": "Front player"
+     }
+    ],
+    "openings": "Open Pink and Car toward Back Stairs with small holes at body height. You then see the other bomb without walking.",
+    "hatches": "The hatch near the top of Lobby Stairs opens toward Kitchen Stairs. Reinforce it only if Top Hallway is part of your hold.",
+    "vertical": "Attackers in Gaming can hear the landing. Drop a camera there and warn anyone who wants to run down.",
+    "intel": "Watch the front hallway and Red Stairs. Those two views tell you which end is coming first.",
+    "deny": "Smoke, fire or a drone burst can be thrown over the landing into both rooms, so keep that player alive.",
+    "area": "Trap the door from Bathroom Hallway into Pink and the door from Play into Car.",
+    "roam": "One roamer around Bathroom and Master slows the front group and can leave through the Master hatch.",
+    "anchor": "Play behind the wall between Back Stairs and Car. From there one step shows you either bomb.",
+    "late": "Keep one player on each side of the stairs and wait for the plant sound.",
+    "retake": "Use Back Stairs from below together with Top Hallway. Coming from one side only is easy to stop.",
+    "solo": "Hold the landing with something to block the stairs. You help both anchors and can leave downwards.",
+    "mistakes": [
+     "Holding Pink from the window side.",
+     "Reinforcing the walls next to Back Stairs and killing your own rotation.",
+     "Sending both roamers to the south and leaving the front hallway free."
+    ],
+    "adapt": [
+     {
+      "if": "They come through the front hallway",
+      "do": "Add a gun in Pink Dressing and hold the door from the side"
+     },
+     {
+      "if": "They come through Play",
+      "do": "Move the landing player into Car and drop fire on the hole"
+     },
+     {
+      "if": "They camp Gaming",
+      "do": "Stop leaving by Back Stairs and use Top Hallway"
+     },
+     {
+      "if": "They split evenly",
+      "do": "Give up one bomb for ten seconds, win the other and return."
+     }
+    ]
+   },
+   "ops": {
+    "attack": [
+     {
+      "op": "ash",
+      "why": "Opens Pink Dressing from Top Hallway without going near it."
+     },
+     {
+      "op": "sledge",
+      "why": "Quiet holes from Play into Car, and a frag for the landing shield."
+     },
+     {
+      "op": "brava",
+      "why": "Takes over cameras and traps that guard the front hallway."
+     },
+     {
+      "op": "gridlock",
+      "why": "Stingers on Back Stairs close the defenders' escape."
+     },
+     {
+      "op": "blackbeard",
+      "why": "Pushes the narrow front hallway behind his shield and breaks the wall at the end."
+     },
+     {
+      "op": "nomad",
+      "why": "Airjabs at the top of Lobby Stairs protect the front group."
+     }
+    ],
+    "defend": [
+     {
+      "op": "azami",
+      "why": "Barriers on the landing change every angle between the two bombs."
+     },
+     {
+      "op": "valkyrie",
+      "why": "One camera in Gaming and one in the front hallway show both sides."
+     },
+     {
+      "op": "caveira",
+      "why": "The bathrooms and closets around the site suit a silent roamer."
+     },
+     {
+      "op": "goyo",
+      "why": "A canister on the landing burns both doors beside the stairs."
+     },
+     {
+      "op": "kapkan",
+      "why": "Traps the two doors that attackers must use."
+     },
+     {
+      "op": "melusi",
+      "why": "A Banshee in the front hallway slows the usual route to Pink."
+     }
+    ]
+   },
+   "audio": [
+    {
+     "hear": "Footsteps from the front of the house on this floor",
+     "means": "Attackers are in Bathroom Hallway",
+     "do": "Get off the Pink door line and hold it from Dressing."
+    },
+    {
+     "hear": "Footsteps below the landing",
+     "means": "Someone is waiting in Gaming",
+     "do": "Do not run down. Tell the roamer to come from Laundry behind him."
+    },
+    {
+     "hear": "Wall damage on the far side of Car",
+     "means": "Play is taken",
+     "do": "Leave the middle of Car and watch the hole from Back Stairs."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What lies between the two bomb rooms?",
+     "options": [
+      "Lobby Stairs",
+      "Master Dressing",
+      "Back Stairs",
+      "Reading"
+     ],
+     "right": 2,
+     "why": "Back Stairs run between Pink and Car and share soft walls with both."
+    },
+    {
+     "q": "Attackers want to shoot the Car bomb without climbing Back Stairs. Which room gives them a soft wall?",
+     "options": [
+      "Bathroom",
+      "Play",
+      "Pink Dressing",
+      "Office"
+     ],
+     "right": 1,
+     "why": "Play is beside Car and the wall between them is breakable. Reading touches Car too but more narrowly."
+    },
+    {
+     "q": "Which area lets attackers walk to Pink from the Lobby Stairs side?",
+     "options": [
+      "Bathroom Hallway",
+      "Reading Balcony",
+      "Connector",
+      "Master Dressing"
+     ],
+     "right": 0,
+     "why": "The 2020 rework closed in the front porch roof and made a hallway between Pink and Bathroom."
+    },
+    {
+     "q": "You hold the landing and hear steps in Gaming. What is the main danger?",
+     "options": [
+      "A shot through the Car window",
+      "A drop from the roof",
+      "Losing your escape down the stairs",
+      "A plant in Pink"
+     ],
+     "right": 2,
+     "why": "Gaming is at the bottom of Back Stairs, so a player there waits for anyone who leaves the site."
+    }
+   ],
+   "sense": [
+    {
+     "side": "attack",
+     "state": "4v3, 0:55 left. Two of you hold Play, two hold the front hallway. A shield blocks the landing.",
+     "ask": "Where is the plant?",
+     "options": [
+      {
+       "do": "Plant in Car from Play while the front pair holds Top Hallway",
+       "good": "The planter is close to his cover and the shield does not matter",
+       "bad": "Pink defenders can still shoot across the stairs",
+       "mark": 3
+      },
+      {
+       "do": "Break the shield and take the landing first",
+       "good": "It would end the crossfire for good",
+       "bad": "It spends time and grenades you need for the plant",
+       "mark": 1
+      },
+      {
+       "do": "Plant in Pink through Dressing",
+       "good": "The front pair is ready and may surprise them",
+       "bad": "Dressing must be cleared first",
+       "mark": 2
+      }
+     ],
+     "more": "Which end the defuser is on.",
+     "flip": "If only one attacker were left in Play, Pink would become the better plan."
+    },
+    {
+     "side": "defend",
+     "state": "3v4, 1:15 left. You are on the landing. The front hallway is lost and Play is quiet.",
+     "ask": "Who moves where?",
+     "options": [
+      {
+       "do": "Keep the landing and pull the Car anchor to Top Hallway",
+       "good": "You build a crossfire on Pink",
+       "bad": "Car is open for a fast group from Play",
+       "mark": 2
+      },
+      {
+       "do": "Stay as you are and hold Pink through the stair wall",
+       "good": "Nobody walks and both bombs stay watched",
+       "bad": "One grenade can clear the landing",
+       "mark": 3
+      },
+      {
+       "do": "Push the front hallway with two players",
+       "good": "It may catch them planning",
+       "bad": "You give up the strong centre",
+       "mark": 1
+      }
+     ],
+     "more": "Whether a camera still sees Red Stairs.",
+     "flip": "If you heard steps in Reading, leaving Car empty would be a mistake."
+    }
+   ],
+   "strategies": [
+    {
+     "id": "house-car-pink-a-front-porch-fever",
+     "name": "Front Porch Fever",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "ranked",
+     "level": 2,
+     "evidence": "original",
+     "refs": [],
+     "basis": "Our own plan. Ubisoft's 2020 map guide describes the front hallway between the pink bedroom and the bathroom, and the plan walks through it.",
+     "summary": "Take Bathroom and the front hallway with three players, enter Pink and use Dressing to shut out Top Hallway.",
+     "needs": "Bathroom and Master checked before anyone faces Pink.",
+     "prep": "Drones look for traps on the Pink door and for a roamer in Master.",
+     "early": "Three go up Lobby Stairs into Bathroom. Two hold Gaming and the bottom of Back Stairs.",
+     "mid": "Clear the hallway trap, blind Dressing and enter Pink.",
+     "late": "Plant in Pink while Gaming stops every return up Back Stairs.",
+     "turns": [
+      {
+       "if": "Pink is stacked",
+       "do": "Hold the door and send the Gaming pair up Back Stairs"
+      },
+      {
+       "if": "A roamer comes from Master",
+       "do": "Turn two guns and forget Pink until he is dead"
+      }
+     ],
+     "say": [
+      "Bathroom clear, moving to Pink door",
+      "Gaming holds stairs, plant Pink"
+     ],
+     "mistakes": [
+      "Standing in a line in the hallway.",
+      "Leaving Gaming as soon as Pink is entered."
+     ],
+     "beat": "Fire on the Pink door and a crossfire from the landing.",
+     "planb": "Break Pink Dressing from Top Hallway and plant from there.",
+     "why": "Trap removal, a strong shield for a narrow hallway and two players to lock the stairs.",
+     "weak": "Car is never threatened, so its anchor is free to help.",
+     "good": "Defences that place traps in the hallway and trust them.",
+     "bans": [
+      {
+       "op": "brava",
+       "swap": "twitch",
+       "change": "Twitch destroys the traps she finds in place of stealing them"
+      },
+      {
+       "op": "blackbeard",
+       "swap": "blitz",
+       "change": "Blitz forces the door open and flashes Dressing"
+      }
+     ],
+     "team": [
+      {
+       "op": "brava",
+       "role": "intel",
+       "gear": "Smoke Grenade",
+       "job": "Steal or break the hallway devices.",
+       "also": "Smoke the Pink door for the planter.",
+       "prep": "Drive a drone through Bathroom Hallway.",
+       "early": "Climb Lobby Stairs as the third player.",
+       "mid": "Take a camera or trap with the Kludge drone.",
+       "late": "Smoke Top Hallway and call swings.",
+       "say": "Camera is ours, one in Dressing.",
+       "alt": "twitch",
+       "swap": "Shoot the trap with a drone and keep going."
+      },
+      {
+       "op": "blackbeard",
+       "role": "entry",
+       "gear": "Frag Grenade",
+       "job": "Lead through the hallway behind the shield.",
+       "also": "Break the soft wall into Dressing.",
+       "prep": "Drone Pink for the anchor's corner.",
+       "early": "Clear Bathroom and look at Master.",
+       "mid": "Walk to the Pink door and take the first shots.",
+       "late": "Hold the stair wall from Pink.",
+       "say": "Shield at the Pink door, frag out.",
+       "alt": "blitz",
+       "swap": "Close the distance fast because the shield does not shoot far."
+      },
+      {
+       "op": "zofia",
+       "role": "second",
+       "gear": "Claymore",
+       "job": "Stun Dressing and trade the shield.",
+       "also": "Trap Lobby Stairs behind the group.",
+       "prep": "Drone Dressing and stay on camera.",
+       "early": "Claymore on Lobby Stairs, then follow.",
+       "mid": "Stun Dressing at the moment Blackbeard enters.",
+       "late": "Carry the defuser into the Pink corner.",
+       "say": "Dressing stunned, enter now.",
+       "alt": "ying",
+       "swap": "Use a candela and keep two for the stair side."
+      },
+      {
+       "op": "gridlock",
+       "role": "flank",
+       "gear": "Impact EMP Grenade",
+       "job": "Lock the bottom of Back Stairs.",
+       "also": "EMP a device on the landing.",
+       "prep": "Drone Gaming for a player waiting.",
+       "early": "Clear Gaming with Kali covering the stairs.",
+       "mid": "Throw stingers on the first steps.",
+       "late": "Hold the stairs while they plant.",
+       "say": "Stingers on Back Stairs, nobody leaves.",
+       "alt": "nomad",
+       "swap": "Put Airjabs on the wall by the stairs."
+      },
+      {
+       "op": "kali",
+       "role": "flex",
+       "gear": "Breach Charge",
+       "job": "Remove shields and devices on the landing.",
+       "also": "Break a second gap beside the stairs if the landing stays shut.",
+       "prep": "Leave a drone looking up Back Stairs.",
+       "early": "Hold the long line through Gaming.",
+       "mid": "Shoot a lance at the landing shield.",
+       "late": "Watch the stairs with the rifle.",
+       "say": "Shield is gone, landing open.",
+       "alt": "flores",
+       "swap": "Send an explosive drone up the steps to the same shield."
+      }
+     ]
+    },
+    {
+     "id": "house-car-pink-a-toy-box-pinch",
+     "name": "Toy Box Pinch",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "coordinated",
+     "level": 3,
+     "evidence": "original",
+     "refs": [],
+     "basis": "Our own plan. Play and Back Stairs both share a soft wall with Car on the R6Calls plan, so Car can be opened from two sides.",
+     "summary": "Ignore Pink. Put guns in Play and below Back Stairs and make Car impossible to stand in.",
+     "needs": "The two sides opening Car within two seconds of each other.",
+     "prep": "Drones watch Play, Reading and the landing. The defuser stays with the Play group.",
+     "early": "Three take Red Stairs into Play and Reading. One takes Gaming. One stays in Top Hallway.",
+     "mid": "Open the Play wall and the stair wall together and shoot the corners of Car.",
+     "late": "Plant in Car on the Play side with light screens across the landing.",
+     "turns": [
+      {
+       "if": "Car is reinforced toward Play",
+       "do": "Hard breach it and let the stair side shoot first"
+      },
+      {
+       "if": "Pink defenders cross the hallway",
+       "do": "The Top Hallway player holds them there"
+      }
+     ],
+     "say": [
+      "Play wall in three, two, one",
+      "Car empty, planting Play side"
+     ],
+     "mistakes": [
+      "Forgetting Reading while everyone faces Car.",
+      "Opening one wall and waiting for the other."
+     ],
+     "beat": "A roamer in Master or Reading who hits the Play group from behind.",
+     "planb": "Take the landing from Car and plant there anyway behind the shield.",
+     "why": "Two wall openers, a distraction, a safe flank and a screen for the plant.",
+     "weak": "Weak if Play is defended by three.",
+     "good": "One-player holds in Car.",
+     "bans": [
+      {
+       "op": "ram",
+       "swap": "buck",
+       "change": "Buck opens a similar line with less noise"
+      },
+      {
+       "op": "sens",
+       "swap": "capitao",
+       "change": "Smoke bolts cover the landing for a shorter time"
+      }
+     ],
+     "team": [
+      {
+       "op": "ram",
+       "role": "breach",
+       "gear": "Stun Grenade",
+       "job": "Drive the robot through the Play wall.",
+       "also": "Flash Car from the new gap.",
+       "prep": "Drone Play and Reading for defenders.",
+       "early": "Enter Play first by Red Stairs.",
+       "mid": "Aim the robot along the Car wall and send it.",
+       "late": "Hold Reading's door behind the planter.",
+       "say": "Robot going through Car wall.",
+       "alt": "buck",
+       "swap": "Shoot a line of holes and repeat from another spot."
+      },
+      {
+       "op": "sledge",
+       "role": "vertical",
+       "gear": "Impact EMP Grenade",
+       "job": "Break the stair wall into Car from the landing.",
+       "also": "EMP a device beside the landing.",
+       "prep": "Drone the landing, coming up from Gaming.",
+       "early": "Clear Gaming and wait three steps down.",
+       "mid": "Hammer the wall when the robot starts.",
+       "late": "Hold the landing against anyone from Pink.",
+       "say": "Stair side open, he is in the corner.",
+       "alt": "ash",
+       "swap": "Fire a round from the lower steps instead of climbing."
+      },
+      {
+       "op": "sens",
+       "role": "support",
+       "gear": "Claymore",
+       "job": "Hide the planter from Pink and the landing.",
+       "also": "Claymore the top of Red Stairs.",
+       "prep": "Drone Red Stairs and check for traps.",
+       "early": "Clear Reading while Ram takes Play.",
+       "mid": "Keep the first screen for a retreat.",
+       "late": "Roll a screen between Car and the stairs.",
+       "say": "Screen across the stairs, plant.",
+       "alt": "capitao",
+       "swap": "Launch smoke at the landing instead of a rolling screen."
+      },
+      {
+       "op": "iana",
+       "role": "intel",
+       "gear": "Impact EMP Grenade",
+       "job": "Hold Top Hallway and see both rooms.",
+       "also": "Carry news between the groups.",
+       "prep": "Drone Top Hallway and Pink Dressing.",
+       "early": "Climb Lobby Stairs alone and stay hidden.",
+       "mid": "Send the hologram past the Pink door.",
+       "late": "Shoot anybody who crosses toward Car.",
+       "say": "Hologram sees two in Pink.",
+       "alt": "solid-snake",
+       "swap": "Use the radar from the corner and stay silent."
+      },
+      {
+       "op": "thermite",
+       "role": "flex",
+       "gear": "Smoke Grenade",
+       "job": "Open a reinforced Play wall if needed.",
+       "also": "Carry the defuser.",
+       "prep": "Check the Play wall for reinforcement.",
+       "early": "Follow the group into Play with the defuser.",
+       "mid": "Charge the wall or cover Ram.",
+       "late": "Plant close to the Play opening.",
+       "say": "Wall is soft, saving my charge.",
+       "alt": "hibana",
+       "swap": "Pellets from inside Play do the same job from further away."
+      }
+     ]
+    },
+    {
+     "id": "house-car-pink-a-up-the-middle",
+     "name": "Up the Middle",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "beginner",
+     "level": 1,
+     "evidence": "original",
+     "refs": [],
+     "basis": "Our own plan. Back Stairs is the only staircase that touches all three floors on the R6Calls plan and it comes up between the bombs.",
+     "summary": "A fast hit through the centre. Enter by Gaming, throw everything at the landing and split left and right.",
+     "needs": "Speed, and a clear order for who climbs first.",
+     "prep": "Two drones find the landing player and his shield.",
+     "early": "All five enter Gaming and Porch side within ten seconds.",
+     "mid": "Flash and frag the landing, climb as a line and turn both ways.",
+     "late": "Plant in the room that had fewer defenders and stay close to the stairs.",
+     "turns": [
+      {
+       "if": "The landing is full of wire and fire",
+       "do": "Stop at the bottom and take Lobby Stairs into Top Hallway"
+      },
+      {
+       "if": "Two defenders die on the landing",
+       "do": "Do not slow down, plant at once"
+      }
+     ],
+     "say": [
+      "Landing flashed, go up",
+      "Left Pink clear, plant Car"
+     ],
+     "mistakes": [
+      "Hesitating on the stairs.",
+      "Turning all guns to the same room."
+     ],
+     "beat": "Anyone who saved a nitro cell for the stairs.",
+     "planb": "Hold Gaming, count to twenty and go again through Lobby Stairs.",
+     "why": "Fast operators, two kinds of blinding tool and one player who guards the front.",
+     "weak": "One good trap on the stairs can end it.",
+     "good": "Slow setups that need the first minute.",
+     "bans": [
+      {
+       "op": "ying",
+       "swap": "lion",
+       "change": "Lion scans the climb in place of blinding it"
+      },
+      {
+       "op": "finka",
+       "swap": "nokk",
+       "change": "Nøkk climbs first and quietly, without the boost"
+      }
+     ],
+     "team": [
+      {
+       "op": "ying",
+       "role": "entry",
+       "gear": "Smoke Grenade",
+       "job": "Blind the landing and both doors.",
+       "also": "Smoke Top Hallway after the climb.",
+       "prep": "Drone the landing and call its cover.",
+       "early": "Enter Gaming and go straight to the stairs.",
+       "mid": "Throw one candela at each door.",
+       "late": "Hold the door toward Top Hallway.",
+       "say": "Two candelas up, climb.",
+       "alt": "lion",
+       "swap": "Scan and use a stun grenade on the landing."
+      },
+      {
+       "op": "ash",
+       "role": "second",
+       "gear": "Breach Charge",
+       "job": "Climb behind the flash and turn to Pink.",
+       "also": "Break a shield with a round.",
+       "prep": "Drone Pink and the door beside it.",
+       "early": "Run to the stairs right behind Ying.",
+       "mid": "Fire at the landing shield and climb.",
+       "late": "Clear Pink and hold the Dressing door.",
+       "say": "Shield broken, turning Pink.",
+       "alt": "maverick",
+       "swap": "Bring a frag for the shield because the torch is too slow."
+      },
+      {
+       "op": "finka",
+       "role": "support",
+       "gear": "Frag Grenade",
+       "job": "Keep the group alive on the stairs.",
+       "also": "Frag the landing first.",
+       "prep": "Drone the first steps for wire.",
+       "early": "Follow Ash with the frag ready.",
+       "mid": "Boost as the first player climbs.",
+       "late": "Turn to Car and trade for Deimos.",
+       "say": "Boost now, Car side.",
+       "alt": "gridlock",
+       "swap": "Frag as well, then drop stingers behind the group."
+      },
+      {
+       "op": "deimos",
+       "role": "flex",
+       "gear": "Frag Grenade",
+       "job": "Track the landing player and plant.",
+       "also": "Frag a corner of Car.",
+       "prep": "Leave a drone in Car, facing the door.",
+       "early": "Enter Gaming fourth with the defuser.",
+       "mid": "Track the anchor so nobody guesses his corner.",
+       "late": "Plant beside the wall next to the stairs.",
+       "say": "Tracked, he is in Car corner.",
+       "alt": "jackal",
+       "swap": "Follow prints up the stairs and keep smoke for the plant."
+      },
+      {
+       "op": "zero",
+       "role": "intel",
+       "gear": "Claymore",
+       "job": "Watch Lobby and Top Hallway by camera.",
+       "also": "Claymore the front stairs.",
+       "prep": "Drone Lobby Stairs for a waiting roamer.",
+       "early": "Shoot a camera into the wall by Top Hallway.",
+       "mid": "Call anybody who leaves Master for the site.",
+       "late": "Shoot a trap or device with the camera laser.",
+       "say": "Camera sees two leaving Master.",
+       "alt": "flores",
+       "swap": "Drones clear Lobby Stairs but give no lasting view."
+      }
+     ]
+    },
+    {
+     "id": "house-car-pink-d-landing-party",
+     "name": "Landing Party",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "ranked",
+     "level": 2,
+     "evidence": "original",
+     "refs": [],
+     "basis": "Our own plan. The soft walls between Back Stairs, Pink and Car are on the R6Calls plan and give the landing its value.",
+     "summary": "Build a small fort on the Back Stairs landing and let it shoot into both bomb rooms.",
+     "needs": "Someone who keeps the fort supplied and never leaves early.",
+     "prep": "Open small holes from Back Stairs into Pink and Car. Put barriers or a shield on the landing.",
+     "early": "Two on the landing, one in Pink Dressing, one in Car, one around Bathroom.",
+     "mid": "The Bathroom player falls back to Dressing after the first contact.",
+     "late": "The landing decides which bomb gets help.",
+     "turns": [
+      {
+       "if": "The landing is flashed and fragged",
+       "do": "Drop into Car, not down the stairs"
+      },
+      {
+       "if": "Attackers wait in Gaming",
+       "do": "Leave Back Stairs closed and use Top Hallway"
+      }
+     ],
+     "say": [
+      "Landing sees Pink door",
+      "Off landing, I am in Car"
+     ],
+     "mistakes": [
+      "Making the holes so big that the landing can be seen from Play.",
+      "Running down the stairs into Gaming."
+     ],
+     "beat": "Explosives from Top Hallway followed by a push from both ends.",
+     "planb": "Split two and two into the bomb rooms and fight for time.",
+     "why": "Barriers, grenade defence and one trap player for each door.",
+     "weak": "Little information about the ground floor.",
+     "good": "Attackers who hit one end at a time.",
+     "bans": [
+      {
+       "op": "azami",
+       "swap": "castle",
+       "change": "Panels close the bomb doors instead of shaping the landing"
+      },
+      {
+       "op": "jager",
+       "swap": "wamai",
+       "change": "Magnets must be thrown again when they are used"
+      }
+     ],
+     "team": [
+      {
+       "op": "azami",
+       "role": "support",
+       "gear": "Barbed Wire",
+       "job": "Build cover on the landing with barriers.",
+       "also": "Refill holes after a grenade.",
+       "prep": "Leave two gaps, one toward each bomb.",
+       "early": "Stay on the landing behind a barrier.",
+       "mid": "Replace the barrier that breaks first.",
+       "late": "Close one door to slow a plant.",
+       "say": "New barrier up, Pink side.",
+       "alt": "castle",
+       "swap": "Panel the Pink and Car doors and hold through the soft wall."
+      },
+      {
+       "op": "jager",
+       "role": "anchor",
+       "gear": "Bulletproof Camera",
+       "job": "Protect the landing and Car from grenades.",
+       "also": "Hold the Car bomb by the stair wall.",
+       "prep": "One ADS on the landing and one in Car.",
+       "early": "Watch Play from the edge of Car.",
+       "mid": "Move toward the landing when Play opens.",
+       "late": "Swing Car when the plant starts.",
+       "say": "ADS on the landing is spent.",
+       "alt": "wamai",
+       "swap": "Throw magnets higher so that they survive longer."
+      },
+      {
+       "op": "kapkan",
+       "role": "area",
+       "gear": "Bulletproof Camera",
+       "job": "Trap the front hallway and the Play door.",
+       "also": "Camera above the front hallway.",
+       "prep": "Trap Pink's front door and Car's south door.",
+       "early": "Hold the Pink bomb from Dressing.",
+       "mid": "Shoot at the trap sound and step back.",
+       "late": "Hold the Pink bomb from the stairs.",
+       "say": "Trap gone, front hallway.",
+       "alt": "frost",
+       "swap": "Place mats behind the doors and windows instead."
+      },
+      {
+       "op": "noor",
+       "role": "deny",
+       "gear": "Deployable Shield",
+       "job": "Burn planters through the stair walls.",
+       "also": "Shield the landing if a barrier is lost.",
+       "prep": "Reinforce the Car wall toward Play.",
+       "early": "Stay on the landing beside Azami.",
+       "mid": "Fire one shot through the wall at a shield push.",
+       "late": "Burn the defuser area through the wall.",
+       "say": "Fire through the wall into Pink.",
+       "alt": "smoke",
+       "swap": "Throw gas over the landing into the same two rooms."
+      },
+      {
+       "op": "vigil",
+       "role": "roam",
+       "gear": "Impact Grenade",
+       "job": "Delay around Bathroom and return on time.",
+       "also": "Open a gap in Dressing for your return.",
+       "prep": "Open Dressing toward Top Hallway low.",
+       "early": "Wait in Bathroom and shoot from the door.",
+       "mid": "Leave through Top Hallway before you are cut off.",
+       "late": "Hold Top Hallway from inside Dressing.",
+       "say": "Two in Bathroom, coming back.",
+       "alt": "oryx",
+       "swap": "Dash through a soft wall to return, at the cost of some health."
+      }
+     ]
+    },
+    {
+     "id": "house-car-pink-d-pink-is-bait",
+     "name": "Pink Is Bait",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "coordinated",
+     "level": 3,
+     "evidence": "original",
+     "refs": [],
+     "basis": "Our own plan. Pink has more outside doors than Car on the plan, so we use the weaker room to pull attackers in.",
+     "summary": "Leave Pink nearly empty and watched by devices. Hold Car, the landing and Top Hallway and hit the attackers once they start planting.",
+     "needs": "Discipline. Nobody shoots when Pink is entered.",
+     "prep": "Hide cameras and traps in Pink. Open the stair wall into Pink at two heights.",
+     "early": "Four stay in Car, landing and Top Hallway. One roams in Master.",
+     "mid": "Let the front group clear Pink and lose its utility.",
+     "late": "Attack the plant from the stair wall, Dressing and the front hallway at once.",
+     "turns": [
+      {
+       "if": "They hesitate at the Pink door",
+       "do": "The Master roamer shoots their back"
+      },
+      {
+       "if": "They go to Car instead",
+       "do": "Your main group is already there"
+      }
+     ],
+     "say": [
+      "Let them in, wait for the plant",
+      "Now, swing Pink all sides"
+     ],
+     "mistakes": [
+      "One impatient shot that shows where everyone is.",
+      "Starting the retake before all three angles are ready."
+     ],
+     "beat": "A team that clears the landing before it plants.",
+     "planb": "Return to a normal hold with two players in Dressing and one on the stairs.",
+     "why": "Hidden eyes, a drone that can stop a plant, and fast fighters for the swing.",
+     "weak": "One lost fight in Car leaves nothing between the attackers and both bombs.",
+     "good": "Teams that plant as soon as a room is empty.",
+     "bans": [
+      {
+       "op": "echo",
+       "swap": "maestro",
+       "change": "A hidden Evil Eye hurts the planter but cannot stop him every time"
+      },
+      {
+       "op": "caveira",
+       "swap": "alibi",
+       "change": "Alibi leaves holograms in Master to turn heads"
+      }
+     ],
+     "team": [
+      {
+       "op": "echo",
+       "role": "deny",
+       "gear": "Deployable Shield",
+       "job": "Stop the first plant with Yokai.",
+       "also": "Block the Car door with a shield.",
+       "prep": "Hide both Yokai in Pink ceiling corners.",
+       "early": "Stay in Car on the drone view.",
+       "mid": "Say when the defuser is out.",
+       "late": "Burst the planter and call the swing.",
+       "say": "Plant stopped, swing Pink.",
+       "alt": "maestro",
+       "swap": "Keep the Eye shut until the defuser is out."
+      },
+      {
+       "op": "valkyrie",
+       "role": "intel",
+       "gear": "Impact Grenade",
+       "job": "Show the whole attack before it lands.",
+       "also": "Open the stair wall with impacts.",
+       "prep": "Cameras in the front hallway, Pink and Gaming.",
+       "early": "Stay in Car and talk the team through it.",
+       "mid": "Watch which player carries the defuser.",
+       "late": "Swing Pink through the stair wall.",
+       "say": "Defuser is on the left side of Pink.",
+       "alt": "solis",
+       "swap": "Scan the wall from the landing to find the defuser."
+      },
+      {
+       "op": "caveira",
+       "role": "roam",
+       "gear": "Observation Blocker",
+       "job": "Wait in Master and close the trap.",
+       "also": "Block drones from the Master door.",
+       "prep": "Place observation blockers near the Master doors.",
+       "early": "Stay silent while they pass Bathroom.",
+       "mid": "Follow them to the front hallway.",
+       "late": "Shoot the player who watches the door.",
+       "say": "Behind them in the front hallway.",
+       "alt": "alibi",
+       "swap": "Use holograms near Bathroom to pull shots before the swing."
+      },
+      {
+       "op": "thorn",
+       "role": "area",
+       "gear": "Deployable Shield",
+       "job": "Leave shells above the likely plant spot.",
+       "also": "Shield Top Hallway.",
+       "prep": "Hide shells high in Pink and Dressing.",
+       "early": "Hold Top Hallway from the Car doorway.",
+       "mid": "Save one shell for the retake.",
+       "late": "Throw a shell on the defuser and swing.",
+       "say": "Shell on the defuser, go in after it.",
+       "alt": "goyo",
+       "swap": "Hide a fire canister near the plant spot and shoot it."
+      },
+      {
+       "op": "mute",
+       "role": "anchor",
+       "gear": "Nitro Cell",
+       "job": "Hold Car and blind drones around it.",
+       "also": "Keep the nitro cell for the stairs.",
+       "prep": "Jam the Play door and the landing.",
+       "early": "Watch Play from behind the Car bomb.",
+       "mid": "Hold Car alone for ten seconds if needed.",
+       "late": "Nitro the plant through the stair wall.",
+       "say": "Play side quiet, Car is fine.",
+       "alt": "bandit",
+       "swap": "Hold Car the same way, but drones will see you."
+      }
+     ]
+    },
+    {
+     "id": "house-car-pink-d-hold-hands",
+     "name": "Hold Hands",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "beginner",
+     "level": 1,
+     "evidence": "original",
+     "refs": [],
+     "basis": "Our own plan. The rooms are close together on the R6Calls plan, so pairs can cover the whole site without long rotations.",
+     "summary": "Play in pairs. One pair owns Pink and Dressing, one pair owns Car and Play, and the fifth player blocks Back Stairs.",
+     "needs": "Partners who stay close enough to trade.",
+     "prep": "Reinforce Car toward Play and Dressing toward Top Hallway. Wire the stairs.",
+     "early": "Each pair watches two doors. The fifth player sits on the landing.",
+     "mid": "The pair under attack calls it and the landing moves over.",
+     "late": "The free pair crosses Top Hallway together to retake.",
+     "turns": [
+      {
+       "if": "Play is lost",
+       "do": "The Car pair steps back to the stairs"
+      },
+      {
+       "if": "Pink's hallway is loud but nobody enters",
+       "do": "Nobody moves yet"
+      }
+     ],
+     "say": [
+      "Pair Pink has two at the door",
+      "Car pair crossing now"
+     ],
+     "mistakes": [
+      "One partner running to help while the other stays.",
+      "The landing player going downstairs to look."
+     ],
+     "beat": "Two entries at the same time, which leaves the landing guessing.",
+     "planb": "Both pairs move into Car and wait for the plant in Pink.",
+     "why": "Armor, a slowing device and simple guns make even fights a little easier.",
+     "weak": "No surprise and few late tricks.",
+     "good": "Attackers who arrive one by one.",
+     "bans": [
+      {
+       "op": "melusi",
+       "swap": "lesion",
+       "change": "Mines slow the hallway and do not need to be close"
+      },
+      {
+       "op": "rook",
+       "swap": "thunderbird",
+       "change": "Stations heal both pairs from the landing"
+      }
+     ],
+     "team": [
+      {
+       "op": "melusi",
+       "role": "area",
+       "gear": "Impact Grenade",
+       "job": "Slow the front hallway and Play door.",
+       "also": "Break a small stair wall hole.",
+       "prep": "One Banshee in each approach and one on the stairs.",
+       "early": "Hold the Pink bomb together with Tachanka.",
+       "mid": "Shoot the slowed player from Dressing.",
+       "late": "Listen for the last Banshee and call it.",
+       "say": "Banshee in the hallway is humming.",
+       "alt": "lesion",
+       "swap": "Place mines at the same doors and add more later."
+      },
+      {
+       "op": "tachanka",
+       "role": "anchor",
+       "gear": "Barbed Wire",
+       "job": "Hold Pink and burn its door.",
+       "also": "Wire the front door of Pink.",
+       "prep": "Wire the door and reinforce Dressing.",
+       "early": "Hold Pink from the Dressing side.",
+       "mid": "Fire at the hallway floor when steps get close.",
+       "late": "Burn the bomb if Pink is lost.",
+       "say": "Fire at Pink door, stay back.",
+       "alt": "smoke",
+       "swap": "Gas covers the same door for a shorter time."
+      },
+      {
+       "op": "rook",
+       "role": "anchor2",
+       "gear": "Proximity Alarm",
+       "job": "Hold Car and give everyone armor.",
+       "also": "Put an alarm on Red Stairs.",
+       "prep": "Drop armor by the stairs and set the alarm.",
+       "early": "Watch the Play wall with Pulse.",
+       "mid": "Step back to the stairs if Play is opened.",
+       "late": "Cross to Pink with your partner.",
+       "say": "Armor is on the landing.",
+       "alt": "doc",
+       "swap": "Watch both pairs and heal the one in trouble."
+      },
+      {
+       "op": "pulse",
+       "role": "shallow",
+       "gear": "Nitro Cell",
+       "job": "Read Play through the wall with the sensor.",
+       "also": "Nitro the Play side of the wall.",
+       "prep": "Reinforce Car toward Play before scanning.",
+       "early": "Scan Play and Reading from Car.",
+       "mid": "Tell Rook which corner to aim at.",
+       "late": "Nitro the planter through a hole.",
+       "say": "One in Play, low by the wall.",
+       "alt": "bandit",
+       "swap": "Electrify the reinforced wall and hold the door."
+      },
+      {
+       "op": "sentry",
+       "role": "flex",
+       "gear": "Deployable Shield",
+       "job": "Block Back Stairs and support either pair.",
+       "also": "Bring wire as the second gadget.",
+       "prep": "Shield and wire on the landing.",
+       "early": "Hold the stairs behind the shield.",
+       "mid": "Move to the pair that calls first.",
+       "late": "Stay between the bombs and shoot the planter.",
+       "say": "Stairs blocked, coming to Car.",
+       "alt": "goyo",
+       "swap": "A fire canister on the landing blocks it more strongly."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "ubi-house",
+   "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/maps/house",
+   "kind": "official",
+   "claim": "House was updated in September 2026 and is played in Quick Match and Unranked.",
+   "accessed": "2026-12-31"
+  },
+  {
+   "id": "ubi-splitfire",
+   "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/seasons/splitfire",
+   "kind": "official",
+   "claim": "The September 2026 season lists House under modernized maps, next to both Stadium maps, and names no layout change.",
+   "accessed": "2026-12-31"
+  },
+  {
+   "id": "ubi-steelwave",
+   "url": "https://news.ubisoft.com/en-us/article/1K0voinbjWYnKnYs0QNdav/rainbow-six-siege-operation-steel-wave-operator-and-map-guide",
+   "kind": "official",
+   "claim": "The 2020 rework added the south extension, a new staircase, a balcony and the front hallway, and closed the main entrance and one garage door. Older than the 2026 refresh.",
+   "accessed": "2026-12-31"
+  },
+  {
+   "id": "sense-map",
+   "url": "https://senseos.gg/wiki/rainbow-six-siege/interactive-map/",
+   "kind": "community",
+   "claim": "Floor plans from R6Calls with the four site pairs, hatches, breakable walls and stairs. The page says its House plan was last updated in October 2025, before the 2026 refresh.",
+   "accessed": "2026-12-31"
+  },
+  {
+   "id": "sense-reworks",
+   "url": "https://senseos.gg/guides/rainbow-six-siege/map-reworks/",
+   "kind": "guide",
+   "claim": "Explains that a modernization keeps a map's layout and changes textures, lighting and some destructible objects, and lists House as modernized in September 2026.",
+   "accessed": "2026-12-31"
+  },
+  {
+   "id": "gamecoach",
+   "url": "https://gamecoach.gg/games/r6siege/house",
+   "kind": "community",
+   "claim": "Plan updated in November 2026 that lists the same four pairs: Car and Pink, Master and Car, TV and Music, Garage and Gym.",
+   "accessed": "2026-12-31"
+  },
+  {
+   "id": "gfinity",
+   "url": "https://www.gfinityesports.com/rainbow-six-siege/rainbow-six-siege-house-map-rework-operation-steel-wave/",
+   "kind": "guide",
+   "claim": "Summary of the 2020 rework: the Living and Training site left, two sites were added and most floors became breakable. Older than the 2026 refresh.",
+   "accessed": "2026-12-31"
+  }
+ ],
+ "unsure": [
+  "Ubisoft published no list of small changes for the September 2026 refresh, so single walls and windows should be checked in a custom game.",
+  "Sources disagree about how much of the outside Garage door can be opened with breach charges. No plan here depends on breaching it.",
+  "R6Calls does not mark the Dining, Kitchen, Play or Car floors as opening a line of sight, so those floors are not used for shooting through.",
+  "The exact places of the gas pipes and fire extinguishers added with modernized maps were not confirmed."
+ ],
+ "checked": "2026-12-31"
+}

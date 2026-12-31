@@ -1,0 +1,151 @@
+{
+ "env": "rural",
+ "game": "r6siege",
+ "aim": [
+  {
+   "id": "stance",
+   "name": "Front Hall Heights",
+   "kind": "stance",
+   "at": [
+    -0.2,
+    0,
+    7,
+    180
+   ],
+   "why": "",
+   "seed": 1,
+   "game": ""
+  },
+  {
+   "id": "window",
+   "name": "Farmhouse Windows",
+   "kind": "window",
+   "at": [
+    -1.7,
+    0,
+    -15.8,
+    0
+   ],
+   "why": "",
+   "seed": 1,
+   "game": "",
+   "room": {
+    "size": 1,
+    "reverb": 1,
+    "noProps": false,
+    "thick": 1,
+    "tall": 1,
+    "soft": 1,
+    "set": {
+     "living_south": 1,
+     "living_south2": 1,
+     "living_west": 1,
+     "dining_west": 1,
+     "dining_north": 1,
+     "kitchen_north": 1,
+     "kitchen_north2": 1,
+     "study_south": 1,
+     "master_south": 1,
+     "master_south2": 1,
+     "kids_west": 1,
+     "bath_north": 1,
+     "guest_south": 1,
+     "guest_south2": 1,
+     "guest_east": 1,
+     "nursery_east": 1,
+     "nursery_north": 1,
+     "linen_north": 1,
+     "attic_south": 1,
+     "attic_north": 1
+    }
+   }
+  },
+  {
+   "id": "leanhead",
+   "name": "Front Drive Leans",
+   "kind": "lean",
+   "at": [
+    -15.4,
+    0,
+    -16.8,
+    0
+   ],
+   "why": "",
+   "seed": 1,
+   "game": ""
+  },
+  {
+   "id": "switch",
+   "name": "Garden Angles",
+   "kind": "switch",
+   "at": [
+    -14.2,
+    0,
+    13.5,
+    135
+   ],
+   "why": "",
+   "seed": 1,
+   "game": ""
+  },
+  {
+   "id": "hold",
+   "name": "Landing Patience",
+   "kind": "hold",
+   "at": [
+    -0.2,
+    2.9,
+    -2,
+    225
+   ],
+   "why": "",
+   "seed": 1,
+   "game": ""
+  },
+  {
+   "id": "slice",
+   "skip": [2],
+   "name": "Farmhouse Corner Slices",
+   "kind": "slice",
+   "at": [
+    -3.8,
+    0,
+    18,
+    135
+   ],
+   "why": "",
+   "seed": 1,
+   "game": ""
+  },
+  {
+   "id": "identify",
+   "name": "Orchard Pickers",
+   "kind": "identify",
+   "at": [
+    -13.4,
+    0,
+    -4.5,
+    0
+   ],
+   "why": "",
+   "seed": 1,
+   "game": ""
+  },
+  {
+   "id": "strafe",
+   "name": "Orchard Strafes",
+   "kind": "strafe",
+   "at": [
+    -22,
+    0,
+    -0.2,
+    90
+   ],
+   "why": "",
+   "seed": 1,
+   "game": ""
+  }
+ ],
+ "audio": [],
+ "both": []
+}

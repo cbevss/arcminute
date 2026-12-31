@@ -1,0 +1,50 @@
+{
+ "env": "scrapyard",
+ "game": "cod",
+ "audio": [
+  {
+   "id": "hear-room",
+   "name": "Garage Search",
+   "kind": "room",
+   "stand": "garage"
+  },
+  {
+   "id": "hear-stair",
+   "name": "Yard Stairs",
+   "kind": "stair",
+   "stand": "centre"
+  },
+  {
+   "id": "hear-locate",
+   "name": "Car Lane Ear",
+   "kind": "locate",
+   "stand": "cars"
+  },
+  {
+   "id": "hear-ground",
+   "name": "Scrap Footing",
+   "kind": "ground",
+   "stand": "south"
+  }
+ ],
+ "both": [
+  {
+   "id": "hear-enter",
+   "name": "North Yard Read",
+   "kind": "enter",
+   "stand": "north"
+  },
+  {
+   "id": "hear-knock",
+   "name": "Paint Shop Knock",
+   "kind": "knock",
+   "stand": "paint"
+  },
+  {
+   "id": "hear-compete",
+   "name": "Crane Clues",
+   "kind": "compete",
+   "stand": "platform"
+  }
+ ]
+}

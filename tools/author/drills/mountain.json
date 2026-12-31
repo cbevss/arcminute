@@ -1,0 +1,120 @@
+{
+ "env": "mountain",
+ "game": "r6siege",
+ "aim": [
+  {
+   "id": "slit",
+   "name": "Loft Rail Gap",
+   "kind": "slit",
+   "at": [
+    -1,
+    3.1,
+    2,
+    180
+   ],
+   "why": "",
+   "seed": 1,
+   "game": ""
+  },
+  {
+   "id": "burst",
+   "name": "Slope Bursts",
+   "kind": "burst",
+   "at": [
+    -0.4,
+    0,
+    -11.5,
+    0
+   ],
+   "why": "",
+   "seed": 1,
+   "game": ""
+  },
+  {
+   "id": "transfer",
+   "name": "Dining Room Transfer",
+   "kind": "transfer",
+   "at": [
+    -10.9,
+    0,
+    8,
+    135
+   ],
+   "why": "",
+   "seed": 1,
+   "game": ""
+  },
+  {
+   "id": "entry",
+   "name": "Great Room Entry",
+   "kind": "entry",
+   "at": [
+    -5.8,
+    0,
+    -5.5,
+    315
+   ],
+   "why": "",
+   "seed": 1,
+   "game": ""
+  },
+  {
+   "id": "scope",
+   "name": "Slope Sight Change",
+   "kind": "scope",
+   "at": [
+    -19.6,
+    0,
+    -16.2,
+    45
+   ],
+   "why": "",
+   "seed": 1,
+   "game": ""
+  },
+  {
+   "id": "low",
+   "name": "Spa Low Cover",
+   "kind": "low",
+   "at": [
+    1.8,
+    -3.1,
+    -3.4,
+    135
+   ],
+   "why": "",
+   "seed": 1,
+   "game": ""
+  },
+  {
+   "id": "jiggle",
+   "name": "Sled Track Peeks",
+   "kind": "jiggle",
+   "at": [
+    24.2,
+    0,
+    6.8,
+    270
+   ],
+   "why": "",
+   "seed": 1,
+   "game": ""
+  },
+  {
+   "id": "stairs",
+   "name": "Stairs from the Slope",
+   "kind": "stairs",
+   "at": [
+    -1.6,
+    0,
+    -18.4,
+    0
+   ],
+   "why": "",
+   "seed": 1,
+   "game": ""
+  }
+ ],
+ "audio": [],
+ "both": []
+}

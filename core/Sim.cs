@@ -1,6 +1,6 @@
 namespace Arcminute.Core;
 
-public enum Btn : byte { Fire, Ads, LeanLeft, LeanRight, Forward, Back, Left, Right, Crouch, Jump, Reload, ZeroUp, ZeroDown }
+public enum Btn : byte { Fire, Ads, LeanLeft, LeanRight, Forward, Back, Left, Right, Crouch, Jump, Reload, ZeroUp, ZeroDown, Sprint, Walk }
 public enum InKind : byte { Move, Down, Up, Frame, StickLook, StickMove, Interrupt, Stall, Heard = 16, Pick, Value }
 
 /// <summary>One timestamped input. T is seconds on the run clock. Move carries mouse counts, Frame carries the simulation time that was drawn.</summary>
@@ -104,11 +104,12 @@ public sealed class Sim
     public struct Proj { public Vec3 P, V; public double Born; public int ShotIndex; public bool Live; }
     public readonly List<Proj> Projs = new(32);
     public readonly struct Snapshot { public readonly double T, Yaw, Pitch, X, Y, Z; public readonly int Opp, Shots, Hits; public Snapshot(Sim s) { T = s.T; Yaw = s.Yaw; Pitch = s.Pitch; X = s.Foot.X; Y = s.Foot.Y; Z = s.Foot.Z; Opp = s.Opp; Shots = s.Shots.Count; Hits = s.TotalHits; } }
-    public int TotalHits;
+    public int TotalHits; /// <summary>In an environment the player is a body that walks, climbs steps and meets walls.</summary>
+    public readonly Maps.Body? Person; Maps.Wish wish;
 
     public Sim(Scenario s, AimSettings a)
     {
-        S = s; A = a; shotRng = new Rng(Rng.Hash(s.Seed, 0x51)); Foot = s.StartPos; Yaw = s.StartYaw; Pitch = s.Rig.Pitch; lagYaw = Yaw; lagPitch = Pitch; Ammo = W.Mag;
+        S = s; A = a; shotRng = new Rng(Rng.Hash(s.Seed, 0x51)); Foot = s.StartPos; Yaw = s.StartYaw; Pitch = s.Rig.Pitch; lagYaw = Yaw; lagPitch = Pitch; Ammo = W.Mag; if (s.Opps.Length > 0 && s.Opps[0].Env is { } env) Person = new(env, s.StartPos, new() { Run = s.Rig.Speed, Walk = s.Rig.Speed * .5, Sprint = s.Rig.Speed * 1.45, Crouch = s.Rig.Speed * .45, Accel = s.Rig.Accel, Stop = s.Rig.Stop, Eye = s.Rig.Eye, Low = s.Rig.CrouchEye, CanLean = s.Rig.Lean, CanJump = s.Rig.Jump, CanVault = s.Rig.Jump });
         for (int i = 0; i < Hist; i++) eyeHist[i] = Eye; NextOpp();
     }
 
@@ -118,7 +119,7 @@ public sealed class Sim
     public double PhaseTime => T - phaseAt;
     public bool Reloading => T < reloadEnd; public double ChargeK => double.IsNaN(chargeAt) ? 0 : Num.Clamp01((T - chargeAt) / W.Charge);
     double EyeH => Num.Lerp(S.Rig.Eye, S.Rig.CrouchEye, Crouch);
-    public Vec3 Eye { get { var r = Basis.Euler(Yaw).R; return Foot + rideOff + new Vec3(0, EyeH + jumpY, 0) + r * (Lean * 0.48); } }
+    public Vec3 Eye { get { if (Person != null) return Person.Eye(Yaw); var r = Basis.Euler(Yaw).R; return Foot + rideOff + new Vec3(0, EyeH + jumpY, 0) + r * (Lean * 0.48); } }
     Vec3 EyeAt(double t) { double k = t / Dt; long i = (long)Math.Floor(k); if (i >= tick) return eyeHist[tick & (Hist - 1)]; if (i < 0 || i <= tick - Hist + 1) return eyeHist[(tick + 1) & (Hist - 1)]; return Vec3.Lerp(eyeHist[i & (Hist - 1)], eyeHist[(i + 1) & (Hist - 1)], k - i); }
     /// <summary>Eye position for drawing at time t, interpolated between fixed steps.</summary>
     public Vec3 EyeFor(double t) => EyeAt(t);
@@ -149,8 +150,8 @@ public sealed class Sim
         if (s.Parent >= 0) { var pp = TargetPos(s.Parent, t); double a = s.Spin * (t - T0) * Ang.D2R, c = Math.Cos(a), n = Math.Sin(a); var off = new Vec3(s.Offset.X * c - s.Offset.Y * n, s.Offset.X * n + s.Offset.Y * c, s.Offset.Z); return pp + FaceBasis(pp).ToWorld(off); }
         return s.Path.At(Math.Max(0, t - (double.IsFinite(st.ActiveAt) ? st.ActiveAt : T0)));
     }
-    Basis FaceBasis(Vec3 p) => Basis.Euler(Ang.YawOf(p - S.StartPos));
-    public double FaceYaw(Vec3 p) => Ang.YawOf(p - S.StartPos);
+    Basis FaceBasis(Vec3 p) => Basis.Euler(FaceYaw(p));
+    public double FaceYaw(Vec3 p) => Ang.YawOf(p - (O?.Home ?? S.StartPos));
     double TargetHit(int i, Vec3 o, Vec3 d, double t)
     {
         var s = Targets[i].S; var p = TargetPos(i, t);
@@ -161,7 +162,7 @@ public sealed class Sim
         var op = O; if (op == null) return double.PositiveInfinity; double best = double.PositiveInfinity;
         foreach (var b in op.Arena) { var h = b.Hit(o, d, t); if (h < best) best = h; }
         double lt = LocalT(t); foreach (var b in op.Props) { var h = b.Hit(o, d, lt); if (h < best) best = h; }
-        return best;
+        if (op.Env != null) best = Math.Min(best, op.Env.Cast(o, d, Math.Min(Math.Min(best, max), 600))); return best;
     }
     /// <summary>True when the weapon sits apart from the camera and something stands between it and the point aimed at.</summary>
     public bool MuzzleBlocked(Vec3 eye, double yaw, double pitch, Vec3 at, double t)
@@ -173,14 +174,14 @@ public sealed class Sim
     public bool CanSee(int i, Vec3 eye, double t)
     {
         var s = Targets[i].S; var p = TargetPos(i, t); var f = (p - eye).Normalised; var r = Vec3.Up.Cross(f).Normalised; var u = f.Cross(r); double hx = s.A, hy = s.Shape == Shape.Orb ? s.A : s.Shape == Shape.Plate ? s.B : s.B + s.A;
-        foreach (var (a, b) in samples) { double q = s.Shape == Shape.Orb && a != 0 && b != 0 ? 0.7 : 1; var v = p + r * (a * hx * q) + u * (b * hy * q) - eye; double len = v.Length; if (BlockDist(eye, v * (1 / len), t) >= len - 0.05) return true; }
+        foreach (var (a, b) in samples) { double q = s.Shape == Shape.Orb && a != 0 && b != 0 ? 0.7 : 1; var v = p + r * (a * hx * q) + u * (b * hy * q) - eye; double len = v.Length; if (BlockDist(eye, v * (1 / len), t, len) >= len - 0.05) return true; }
         return false;
     }
     /// <summary>The part of a target with a clear line from the eye, preferring its centre. Null when fully hidden.</summary>
     public Vec3? ClearPoint(int i, Vec3 eye, double t)
     {
         var s = Targets[i].S; var p = TargetPos(i, t); var f = (p - eye).Normalised; var r = Vec3.Up.Cross(f).Normalised; var u = f.Cross(r); double hx = s.A, hy = s.Shape == Shape.Orb ? s.A : s.Shape == Shape.Plate ? s.B : s.B + s.A;
-        foreach (var (a, b) in samples) { double q = s.Shape == Shape.Orb && a != 0 && b != 0 ? 0.7 : 1, m = 0.75; var w = p + r * (a * hx * q * m) + u * (b * hy * q * m); var v = w - eye; double len = v.Length; if (BlockDist(eye, v * (1 / len), t) >= len - 0.05) return w; }
+        foreach (var (a, b) in samples) { double q = s.Shape == Shape.Orb && a != 0 && b != 0 ? 0.7 : 1, m = 0.75; var w = p + r * (a * hx * q * m) + u * (b * hy * q * m); var v = w - eye; double len = v.Length; if (BlockDist(eye, v * (1 / len), t, len) >= len - 0.05) return w; }
         return null;
     }
     bool InFrame(Vec3 p, Vec3 cam) { var v = ViewAt(T); var l = Basis.Euler(v.Yaw, v.Pitch).ToLocal(p - cam); if (l.Z <= 0.05) return false; double z = ZoomNow; return Math.Abs(l.X / l.Z) < Math.Tan(A.HFov / 2 * Ang.D2R) / z && Math.Abs(l.Y / l.Z) < Math.Tan(A.VFov / 2 * Ang.D2R) / z; }
@@ -190,10 +191,10 @@ public sealed class Sim
     {
         Opp++; Projs.Clear(); if (Opp >= S.Opps.Length) { Phase = Phase.Done; Cur = null; Targets = Array.Empty<TargetState>(); Fx.Add(new(FxKind.Finish, T, -1, Vec3.Zero)); return; }
         var o = S.Opps[Opp]; phaseAt = T; gateHeld = 0; cueAt = double.PositiveInfinity; cued = swapped = shoved = false; lastValidTarget = -1; handoffAt = double.NaN;
-        Targets = new TargetState[o.Targets.Length]; for (int i = 0; i < Targets.Length; i++) Targets[i] = new() { S = o.Targets[i], Role = o.Targets[i].Role };
+        if (Person != null && o.Env != null) Person.E = o.Env; Targets = new TargetState[o.Targets.Length]; for (int i = 0; i < Targets.Length; i++) Targets[i] = new() { S = o.Targets[i], Role = o.Targets[i].Role };
         Cur = new() { Index = Opp, Wave = o.Wave, Mirrored = o.Mirrored, Tag = o.Tag, NoShoot = o.NoShoot, Window = o.Window, Start = T, Need = o.Targets.Where(t => t.ValidEver).Sum(t => t.Hp) };
         errSum = errDegSum = turnErrSum = 0; errN = turnErrN = 0; trYaw.Clear(); trPitch.Clear(); trTY.Clear(); trTP.Clear(); seenIdx = -1;
-        if (o.Start is { } st) { Yaw = st.Yaw; Pitch = st.Pitch; lagYaw = Yaw; lagPitch = Pitch; Foot = new(st.X, Foot.Y, st.Z); vel = Vec3.Zero; PunchP = PunchY = 0; }
+        if (o.Start is { } st) { Yaw = st.Yaw; Pitch = st.Pitch; lagYaw = Yaw; lagPitch = Pitch; Foot = new(st.X, Person != null ? o.StartY : Foot.Y, st.Z); vel = Vec3.Zero; if (Person != null) { Person.Foot = Foot; Person.Vel = Vec3.Zero; Person.Lift = 0; Person.Ground = true; Array.Fill(eyeHist, Eye); } PunchP = PunchY = 0; }
         if (S.Def.Weapons.Count > 1 && Weapon != 0) SetWeapon(0);
         // Every round starts with a loaded weapon that is ready to fire, however late the last round ended.
         Ammo = W.Mag; reloadEnd = -1; burstLeft = 0; nextShot = Math.Min(nextShot, T); Phase = o.Gate != null ? Phase.Gate : Phase.Delay;
@@ -278,7 +279,7 @@ public sealed class Sim
         switch (e.K)
         {
             case InKind.Move: { var (h, v) = Gains(); Turn((A.InvertX ? -e.A : e.A) * h, (A.InvertY ? e.B : -e.B) * v); break; }
-            case InKind.Down: { var b = (Btn)(int)e.A; held[(int)b] = true; if (b == Btn.Fire) Trigger_(t); else if (b == Btn.Reload && W.Mag > 0 && Ammo < W.Mag && !Reloading) StartReload(t); else if (b == Btn.Jump && S.Rig.Jump && jumpY <= 0) jumpV = 4.4; else if (b == Btn.ZeroUp && W.Zero != null) ZeroIndex = Math.Min(ZeroIndex + 1, W.Zero.Length - 1); else if (b == Btn.ZeroDown && W.Zero != null) ZeroIndex = Math.Max(0, ZeroIndex - 1); break; }
+            case InKind.Down: { var b = (Btn)(int)e.A; held[(int)b] = true; if (b == Btn.Fire) Trigger_(t); else if (b == Btn.Reload && W.Mag > 0 && Ammo < W.Mag && !Reloading) StartReload(t); else if (b == Btn.Jump && S.Rig.Jump && jumpY <= 0 && Person == null) jumpV = 4.4; else if (b == Btn.ZeroUp && W.Zero != null) ZeroIndex = Math.Min(ZeroIndex + 1, W.Zero.Length - 1); else if (b == Btn.ZeroDown && W.Zero != null) ZeroIndex = Math.Max(0, ZeroIndex - 1); break; }
             case InKind.Up: { var b = (Btn)(int)e.A; held[(int)b] = false; if (b == Btn.Fire) { fireLatch = false; chargeAt = double.NaN; } break; }
             case InKind.Frame: shownPose = e.P; shownAt = t; foreach (var q in Targets) if (double.IsInfinity(q.FirstShown) && q.FirstOnScreen <= e.P) q.FirstShown = t; break;
             case InKind.StickLook: stickX = e.A; stickY = e.B; break;
@@ -377,6 +378,7 @@ public sealed class Sim
         double Toward(double v, double to, double rate) => v < to ? Math.Min(to, v + rate * Dt) : Math.Max(to, v - rate * Dt);
         Crouch = Toward(Crouch, rig.Crouch && held[(int)Btn.Crouch] ? 1 : 0, 5); Lean = Toward(Lean, rig.Lean ? (held[(int)Btn.LeanRight] ? 1 : 0) - (held[(int)Btn.LeanLeft] ? 1 : 0) : 0, 5);
         Ads = Toward(Ads, w.Ads && held[(int)Btn.Ads] && !Reloading ? 1 : 0, 1 / Math.Max(0.02, w.AdsTime));
+        if (Person != null) { Walk(t); goto moved; }
         if (jumpV != 0 || jumpY > 0) { jumpV -= 12 * Dt; jumpY += jumpV * Dt; if (jumpY <= 0) { jumpY = 0; jumpV = 0; } }
         if (rig.K == "walk")
         {
@@ -385,6 +387,7 @@ public sealed class Sim
         }
         else if (rig.K == "stand") Bumping = false;
         var wantRide = S.Ride?.At(t) ?? Vec3.Zero; var o = O!; if (o.Ride != null && Phase == Phase.Live) rideOff = wantRide + o.Ride.At(t - T0); else if (o.Ride != null || (rideOff - wantRide).Length > 1e-6) rideOff = Vec3.Lerp(rideOff, wantRide, S.Ride != null && (rideOff - wantRide).Length < 0.05 ? 1 : 0.02); else rideOff = wantRide;
+        moved:
         // Weapon recovery and automatic fire.
         double rec = Math.Exp(-w.KickBack * Dt); if (t - lastShot > 0.06) { PunchP *= rec; PunchY *= rec; } if (bloom > 0) bloom = Math.Max(0, bloom - w.Bloom * 6 / Math.Max(0.05, w.Settle) * Dt);
         if (w.Lag > 0) { double k = 1 - Math.Exp(-Dt * 3 / w.Lag); lagYaw += (Yaw - lagYaw) * k; lagPitch += (Pitch - lagPitch) * k; } else { lagYaw = Yaw; lagPitch = Pitch; }
@@ -393,6 +396,12 @@ public sealed class Sim
         if (!Reloading) { if (burstLeft > 0 && w.Mode == "burst") { while (burstLeft > 0 && nextShot <= t && Phase != Phase.Done) ShootAt(Math.Max(prev, nextShot)); } else if (fireLatch && w.Mode is "auto" or "beam") { if (fireLatch) while (nextShot <= t && fireLatch && !Reloading && Phase != Phase.Done) ShootAt(Math.Max(prev, nextShot)); } else if (!double.IsNaN(chargeAt) && t - chargeAt >= w.Charge) { double ts = chargeAt + w.Charge; chargeAt = double.NaN; ShootAt(ts); } }
         if (Phase == Phase.Done) return;
         MoveProjectiles(t); Flow(t); OnTick?.Invoke(this);
+    }
+    void Walk(double t)
+    {
+        var p = Person!; var rig = S.Rig; bool walk = rig.K == "walk"; double On(Btn b) => held[(int)b] ? 1 : 0; wish = new() { Yaw = Yaw, Forward = walk ? Math.Clamp(On(Btn.Forward) - On(Btn.Back) + moveY, -1, 1) : 0, Right = walk ? Math.Clamp(On(Btn.Right) - On(Btn.Left) + moveX, -1, 1) : 0, Walk = held[(int)Btn.Walk], Sprint = held[(int)Btn.Sprint], Crouch = rig.Crouch && held[(int)Btn.Crouch], Jump = rig.Jump && held[(int)Btn.Jump], Aim = Ads > .5, Lean = rig.Lean ? On(Btn.LeanRight) - On(Btn.LeanLeft) : 0 };
+        var was = p.Foot; p.Step(Dt, wish); if (walk && rig.Roam > 0 && O?.Home is { } h) { var d = new Vec3(p.Foot.X - h.X, 0, p.Foot.Z - h.Z); if (d.Length > rig.Roam && d.Length > new Vec3(was.X - h.X, 0, was.Z - h.Z).Length) { p.Foot = was; p.Vel = Vec3.Zero; } }
+        Foot = p.Foot; vel = p.Vel; Crouch = p.Crouch; Lean = p.Lean; jumpY = p.Ground ? 0 : .5; Bumping = false;
     }
     void Collide(ref Vec3 p, double t)
     {

@@ -1,0 +1,50 @@
+{
+ "env": "gardens",
+ "game": "valorant",
+ "audio": [
+  {
+   "id": "hear-locate",
+   "name": "Garden Ear",
+   "kind": "locate",
+   "stand": "mid"
+  },
+  {
+   "id": "hear-ground",
+   "name": "Tea House Footing",
+   "kind": "ground",
+   "stand": "tea"
+  },
+  {
+   "id": "hear-heading",
+   "name": "Lobby Traffic",
+   "kind": "heading",
+   "stand": "alobby"
+  },
+  {
+   "id": "hear-signal",
+   "name": "Garden Bustle",
+   "kind": "signal",
+   "stand": "sitea"
+  }
+ ],
+ "both": [
+  {
+   "id": "hear-enter",
+   "name": "B Garden Read",
+   "kind": "enter",
+   "stand": "siteb"
+  },
+  {
+   "id": "hear-sight",
+   "name": "Court Snap",
+   "kind": "sight",
+   "stand": "court"
+  },
+  {
+   "id": "hear-noise",
+   "name": "Gallery Patience",
+   "kind": "noise",
+   "stand": "gallery"
+  }
+ ]
+}

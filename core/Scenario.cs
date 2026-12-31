@@ -24,7 +24,9 @@ public sealed class Opportunity
     /// <summary>Yaw, pitch and radius in degrees that the view must rest inside before the delay begins.</summary>
     public (double Yaw, double Pitch, double R)? Gate;
     /// <summary>Set for retries: the opportunity starts from this view and position.</summary>
-    public (double Yaw, double Pitch, double X, double Z)? Start;
+    public (double Yaw, double Pitch, double X, double Z)? Start; public double StartY;
+    /// <summary>The environment around this opportunity, and where the player begins in it. Flat targets face that spot.</summary>
+    public Audio.EnvInst? Env; public Vec3? Home;
     public bool NoShoot; public double RigYaw;
 }
 
@@ -51,7 +53,7 @@ public sealed class Scenario
     public static Scenario Build(DrillDef d, Level level, ulong seed, string variant = "full", bool mirror = false, LevelDef? tune = null)
     {
         var k = tune ?? Tune(d, level); var rng = new Rng(Rng.Hash(d.Id, seed));
-        var arena = new List<Box>(); foreach (var p in d.Arena) arena.AddRange(Parts.Expand(p, new Rng(Rng.Hash(p.Seed, 5))));
+        var env = d.Env == null ? null : Audio.EnvInst.Get(d.Env, d.Room); var arena = new List<Box>(); foreach (var p in d.Arena) arena.AddRange(Parts.Expand(p, new Rng(Rng.Hash(p.Seed, 5))));
         var s = new Scenario { Def = d, Level = level, Seed = seed, Mirror = mirror, Variant = variant, StartPos = Vec3.Of(d.Rig.At), StartYaw = d.Rig.Yaw };
         int count = Rounds(d, variant);
         var slots = Schedule(d, level, count, rng);
@@ -59,7 +61,7 @@ public sealed class Scenario
         s.Opps = new Opportunity[slots.Count];
         for (int i = 0; i < slots.Count; i++)
         {
-            var o = MakeOpp(d, slots[i].Wave, slots[i].Mirror, k, new Rng(Rng.Hash(Rng.Hash(d.Id, seed), (ulong)i + 1000)), arena); o.Index = i; s.Opps[i] = o;
+            var o = MakeOpp(d, env, slots[i].Wave, slots[i].Mirror, k, new Rng(Rng.Hash(Rng.Hash(d.Id, seed), (ulong)i + 1000)), arena); o.Index = i; s.Opps[i] = o;
         }
         s.Arena = arena.ToArray();
         if (mirror) s = s.Mirrored();
@@ -96,10 +98,10 @@ public sealed class Scenario
 
     static Role ParseRole(string s) => Enum.TryParse<Role>(s, true, out var v) ? v : throw new FormatException($"unknown role '{s}'");
 
-    static Opportunity MakeOpp(DrillDef d, int wi, bool mirrored, LevelDef k, Rng r, List<Box> arena)
+    static Opportunity MakeOpp(DrillDef d, Audio.EnvInst? env, int wi, bool mirrored, LevelDef k, Rng r, List<Box> arena)
     {
-        var w = d.Waves[wi]; var origin = Vec3.Of(d.Rig.At); var eye = origin + Vec3.Up * d.Rig.Eye;
-        var o = new Opportunity { Wave = wi, Tag = w.Tag ?? "", Window = w.Window * k.Window, Delay = (w.Delay ?? d.Task.Delay).Pick(r) * k.Delay, Light = w.Light, Arena = arena.ToArray(), RigYaw = d.Rig.Yaw };
+        var w = d.Waves[wi]; var origin = w.Stand != null ? Vec3.Of(w.Stand[..3]) : Vec3.Of(d.Rig.At); var eye = origin + Vec3.Up * d.Rig.Eye;
+        var o = new Opportunity { Wave = wi, Tag = w.Tag ?? "", Window = w.Window * k.Window, Delay = (w.Delay ?? d.Task.Delay).Pick(r) * k.Delay, Light = w.Light, Arena = arena.ToArray(), RigYaw = w.Stand?[3] ?? d.Rig.Yaw, Env = env }; if (env != null) { o.Home = origin; if (w.Stand != null || d.Rig.K == "walk") { o.Start = (o.RigYaw, w.Stand?[4] ?? d.Rig.Pitch, origin.X, origin.Z); o.StartY = origin.Y; } }
         var jit = w.Jit != null ? new Vec3(r.Range(-1, 1) * w.Jit[0], r.Range(-1, 1) * w.Jit[1], r.Range(-1, 1) * w.Jit[2]) : Vec3.Zero;
         o.Targets = w.T.Select(t =>
         {
@@ -119,7 +121,7 @@ public sealed class Scenario
             // Stored as half extents for plates, radius for orbs, radius and half straight length for pills.
             (spec.A, spec.B) = spec.Shape switch { Shape.Plate => (s0 / 2 * k.Size, s1 / 2 * k.Size), Shape.Orb => (s0 * k.Size, s0 * k.Size), _ => (s0 * k.Size, Math.Max(0, s1 / 2 - s0) * k.Size) };
             // An easier level makes targets larger. One that stands near the floor grows upward, so its feet stay where they were.
-            if (k.Size > 1 && spec.Parent < 0) { double half = spec.Shape == Shape.Pill ? spec.A + spec.B : spec.Shape == Shape.Orb ? spec.A : spec.B, grow = half - half / k.Size; if (spec.Path.P.Min(p => p.Y) - half / k.Size < 0.4) spec.Path = spec.Path.Map(p => p + Vec3.Up * grow); }
+            if (k.Size > 1 && spec.Parent < 0) { double half = spec.Shape == Shape.Pill ? spec.A + spec.B : spec.Shape == Shape.Orb ? spec.A : spec.B, grow = half - half / k.Size; if ((env != null ? spec.Shape == Shape.Pill && half / k.Size > .5 : spec.Path.P.Min(p => p.Y) - half / k.Size < 0.4)) spec.Path = spec.Path.Map(p => p + Vec3.Up * grow); }
             return spec;
         }).ToArray();
         o.Props = w.Props.SelectMany(p => Parts.Expand(p, r)).ToArray();
@@ -136,7 +138,7 @@ public sealed class Scenario
         Index = o.Index, Wave = o.Wave, Mirrored = !o.Mirrored, Tag = o.Tag, Delay = o.Delay, Window = o.Window, Light = o.Light, CueAt = o.CueAt, NoShoot = o.NoShoot, Swap = o.Swap, RigYaw = arena ? -o.RigYaw : o.RigYaw,
         Arena = arena ? o.Arena.Select(b => b.Mirrored()).ToArray() : o.Arena, Props = o.Props.Select(b => b.Mirrored()).ToArray(), Ride = o.Ride?.Map(p => p.MirrorX),
         Shove = o.Shove == null ? null : new[] { o.Shove[0], -o.Shove[1], o.Shove[2] }, Cue = FlipCue(o.Cue),
-        Gate = o.Gate is { } g ? (-g.Yaw, g.Pitch, g.R) : null, Start = o.Start is { } s ? (-s.Yaw, s.Pitch, -s.X, s.Z) : null,
+        Gate = o.Gate is { } g ? (-g.Yaw, g.Pitch, g.R) : null, Start = o.Start is { } s ? (-s.Yaw, s.Pitch, -s.X, s.Z) : null, StartY = o.StartY, Env = arena ? o.Env?.Other : o.Env, Home = arena ? o.Home?.MirrorX : o.Home,
         Targets = o.Targets.Select(t => { var c = t.Copy(); c.Path = t.Path.Map(p => p.MirrorX); c.Offset = t.Offset.MirrorX; c.Spin = -t.Spin; return c; }).ToArray(),
     };
     static CueDef? FlipCue(CueDef? c)
@@ -157,8 +159,8 @@ public sealed class Scenario
         var o = Opps[opp]; double best = 0.3, most = -1;
         for (double t = 0.1; t < Math.Min(o.Window, 6); t += 0.1)
         {
-            var eye = StartPos + Vec3.Up * Rig.Eye + (o.Ride?.At(t) ?? Vec3.Zero) + (Ride?.At(t) ?? Vec3.Zero); double n = 0;
-            foreach (var q in o.Targets) { if (q.Parent >= 0 || q.On != Trigger.Time || t < q.At || t > q.At + q.Stay) continue; var v = q.Path.At(t - q.At) - eye; double len = v.Length; if (len < 0.5) continue; var dir = v * (1 / len); if (!o.Arena.Concat(o.Props).Any(b => !b.Ghost && Ray.Box(eye, dir, b.Pos(t), b.Half, b.B) < len - 0.05)) n++; }
+            var eye = (o.Home ?? StartPos) + Vec3.Up * Rig.Eye + (o.Ride?.At(t) ?? Vec3.Zero) + (Ride?.At(t) ?? Vec3.Zero); double n = 0;
+            foreach (var q in o.Targets) { if (q.Parent >= 0 || q.On != Trigger.Time || t < q.At || t > q.At + q.Stay) continue; var v = q.Path.At(t - q.At) - eye; double len = v.Length; if (len < 0.5) continue; var dir = v * (1 / len); if (!(o.Env?.Cast(eye, dir, len) < len - .05) && !o.Arena.Concat(o.Props).Any(b => !b.Ghost && Ray.Box(eye, dir, b.Pos(t), b.Half, b.B) < len - 0.05)) n++; }
             if (n > most) { most = n; best = t; }
         }
         return best;
@@ -166,7 +168,7 @@ public sealed class Scenario
     /// <summary>Share of a path that has a clear line to the eye, ignoring cover that moves.</summary>
     static double Seen(Opportunity o, Vec3 eye, Track path)
     {
-        int clear = 0; foreach (var p in path.P) { var v = p - eye; double len = v.Length; if (len < 1e-6) { clear++; continue; } var dir = v * (1 / len); if (!o.Arena.Concat(o.Props).Any(b => !b.Ghost && b.Move == null && Ray.Box(eye, dir, b.C, b.Half, b.B) < len - 0.05)) clear++; }
+        int clear = 0; foreach (var p in path.P) { var v = p - eye; double len = v.Length; if (len < 1e-6) { clear++; continue; } var dir = v * (1 / len); if (!(o.Env?.Cast(eye, dir, len) < len - .05) && !o.Arena.Concat(o.Props).Any(b => !b.Ghost && b.Move == null && Ray.Box(eye, dir, b.C, b.Half, b.B) < len - 0.05)) clear++; }
         return clear / (double)Math.Max(1, path.P.Length);
     }
 
@@ -174,19 +176,19 @@ public sealed class Scenario
     /// A drill built from one recorded opportunity. The first repeats are exact, including the view the player had.
     /// Later repeats change the side, the height, or the timing so the movement is learned rather than the answer.
     /// </summary>
-    public static Scenario Retry(Scenario src, int index, (double Yaw, double Pitch, double X, double Z) start, int exact = 3, int varied = 5)
+    public static Scenario Retry(Scenario src, int index, (double Yaw, double Pitch, double X, double Z) start, int exact = 3, int varied = 5, double? floor = null)
     {
         var baseOpp = src.Opps[index]; var r = new Rng(Rng.Hash(src.Seed, (ulong)index + 4242)); var list = new List<Opportunity>();
         for (int i = 0; i < exact + varied; i++)
         {
-            var o = Flip(Flip(baseOpp, true), true); o.Mirrored = baseOpp.Mirrored; o.Gate = null; o.Start = start; o.Index = i; o.Tag = "exact";
+            var o = Flip(Flip(baseOpp, true), true); o.Mirrored = baseOpp.Mirrored; o.Gate = null; o.Start = start; if (o.Env != null) o.StartY = floor ?? o.StartY; o.Index = i; o.Tag = "exact";
             if (i >= exact)
             {
                 int kind = (i - exact) % 3;
                 if (kind == 0) { o = Flip(o, true); o.Index = i; o.Tag = "other side"; }
                 else if (kind == 1)
                 {
-                    double dy = r.Coin() ? 0.22 : -0.22; var eye = new Vec3(start.X, src.StartPos.Y + src.Rig.Eye, start.Z); var was = o.Targets.Select(t => t.Path).ToArray();
+                    double dy = r.Coin() ? 0.22 : -0.22; var eye = new Vec3(start.X, (o.Env != null ? o.StartY : src.StartPos.Y) + src.Rig.Eye, start.Z); var was = o.Targets.Select(t => t.Path).ToArray();
                     // A shift must not push the target behind cover. Try the other way, then less, and otherwise leave the height alone.
                     foreach (double d in new[] { dy, -dy, dy / 2, -dy / 2, 0 })
                     {

@@ -1,0 +1,4483 @@
+{
+ "schema": "arcminute.siege-map/1",
+ "id": "emerald-plains",
+ "name": "Emerald Plains",
+ "about": "Emerald Plains is a two-floor country club with big rooms, three inside staircases and a fireplace hall that is open to both floors. The upper floor runs in a ring around that hall, so a room you cleared can fill up again behind you. Both ground-floor sites have soft ceilings, and both upper sites have an outside wall worth fighting over.",
+ "version": "June 2026 modernization. Ubisoft lists visual changes, new lighting and destructible ingredients. It lists no change to rooms or bomb sites. The layout is the one from April 2022.",
+ "floors": [
+  {
+   "id": "1F",
+   "name": "First floor",
+   "rooms": [
+    {
+     "name": "Kitchen",
+     "alt": []
+    },
+    {
+     "name": "Pantry",
+     "alt": [
+      "Freezer"
+     ],
+     "note": "Sits between the outside wall and both Kitchen and Dining."
+    },
+    {
+     "name": "Dining",
+     "alt": [
+      "Dining Room"
+     ],
+     "note": "Has a hatch above it from Private Gallery."
+    },
+    {
+     "name": "Wine Cellar",
+     "alt": [],
+     "note": "Open corner of Dining, not a separate room."
+    },
+    {
+     "name": "Memorial",
+     "alt": [],
+     "note": "The Orange Stairs start here."
+    },
+    {
+     "name": "Dining Hall",
+     "alt": [
+      "Toilet Corridor"
+     ],
+     "note": "L-shaped hall between Fireplace, Lounge, Lobby, Toilets and Memorial."
+    },
+    {
+     "name": "Toilets",
+     "alt": []
+    },
+    {
+     "name": "Lobby",
+     "alt": []
+    },
+    {
+     "name": "Lounge",
+     "alt": []
+    },
+    {
+     "name": "Mud Room",
+     "alt": [
+      "Mudroom"
+     ],
+     "note": "A small and a large room joined by an open doorway. The Green Stairs are here."
+    },
+    {
+     "name": "Pool",
+     "alt": [],
+     "note": "A pool table, not water."
+    },
+    {
+     "name": "Bar",
+     "alt": []
+    },
+    {
+     "name": "Bar Stock",
+     "alt": [
+      "Stock"
+     ]
+    },
+    {
+     "name": "Fireplace",
+     "alt": [],
+     "note": "Open to the floor above."
+    },
+    {
+     "name": "West Fountain",
+     "alt": [
+      "Blue"
+     ],
+     "note": "The Fountain Stairs start here."
+    },
+    {
+     "name": "East Fountain",
+     "alt": [
+      "Blue"
+     ]
+    },
+    {
+     "name": "Back Entrance",
+     "alt": []
+    }
+   ]
+  },
+  {
+   "id": "2F",
+   "name": "Second floor",
+   "rooms": [
+    {
+     "name": "CEO Office",
+     "alt": [
+      "CEO"
+     ]
+    },
+    {
+     "name": "Administration",
+     "alt": [
+      "Admin"
+     ]
+    },
+    {
+     "name": "Waiting Room",
+     "alt": [
+      "Waiting"
+     ]
+    },
+    {
+     "name": "Meeting",
+     "alt": []
+    },
+    {
+     "name": "Private Gallery",
+     "alt": [
+      "Painting",
+      "Gallery"
+     ]
+    },
+    {
+     "name": "Statue",
+     "alt": [
+      "Statue Gallery"
+     ]
+    },
+    {
+     "name": "Ceramic Gallery",
+     "alt": [
+      "Ceramics",
+      "Pink"
+     ]
+    },
+    {
+     "name": "Vault",
+     "alt": []
+    },
+    {
+     "name": "Archives",
+     "alt": [
+      "Archive"
+     ]
+    },
+    {
+     "name": "Library",
+     "alt": []
+    },
+    {
+     "name": "Hunting Hall",
+     "alt": [
+      "Hunting"
+     ]
+    },
+    {
+     "name": "Music Hall",
+     "alt": [
+      "Music"
+     ],
+     "note": "The top of the Green Stairs."
+    },
+    {
+     "name": "Clock Hall",
+     "alt": [
+      "Clock"
+     ],
+     "note": "The top of the Orange Stairs."
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": "Memorial",
+   "to": "Clock Hall",
+   "kind": "stairs",
+   "note": "Orange Stairs"
+  },
+  {
+   "from": "Mud Room",
+   "to": "Music Hall",
+   "kind": "stairs",
+   "note": "Green Stairs"
+  },
+  {
+   "from": "West Fountain",
+   "to": "Library",
+   "kind": "stairs",
+   "note": "Fountain Stairs"
+  },
+  {
+   "from": "Kitchen",
+   "to": "Ceramic Gallery",
+   "kind": "above",
+   "note": "The south side of the Kitchen ceiling can be opened."
+  },
+  {
+   "from": "Pantry",
+   "to": "Vault",
+   "kind": "above",
+   "note": "Only a small part of the ceiling at the south end can be opened."
+  },
+  {
+   "from": "Dining",
+   "to": "Private Gallery",
+   "kind": "hatch",
+   "note": "The hatch is close to the Dining Hall wall."
+  },
+  {
+   "from": "Lounge",
+   "to": "Administration",
+   "kind": "above",
+   "note": "The Lounge ceiling can be opened."
+  },
+  {
+   "from": "Lounge",
+   "to": "Meeting",
+   "kind": "above",
+   "note": "The Lounge ceiling can be opened."
+  },
+  {
+   "from": "Pool",
+   "to": "Administration",
+   "kind": "above",
+   "note": "The east side of the Pool ceiling can be opened."
+  },
+  {
+   "from": "Mud Room",
+   "to": "Administration",
+   "kind": "above",
+   "note": "Part of the ceiling can be opened."
+  },
+  {
+   "from": "Lobby",
+   "to": "CEO Office",
+   "kind": "above",
+   "note": "Most of the Lobby ceiling can be opened."
+  },
+  {
+   "from": "Dining Hall",
+   "to": "Meeting",
+   "kind": "above",
+   "note": "One arm of the hall lies under Meeting."
+  },
+  {
+   "from": "Bar",
+   "to": "Hunting Hall",
+   "kind": "hatch",
+   "note": "The hatch is by the door to West Fountain."
+  }
+ ],
+ "spawns": [
+  "Front Gate",
+  "Stables",
+  "Golf Course"
+ ],
+ "sites": [
+  {
+   "id": "emerald-plains-ceo-admin",
+   "name": "CEO Office and Administration",
+   "floor": "2F",
+   "rooms": [
+    "CEO Office",
+    "Administration"
+   ],
+   "overview": "The site sits on the front side of the upper floor, next to Music Hall and the top of the Green Stairs. Attackers can climb to the CEO window from the balcony or open the outside wall by Waiting Room straight into Administration. Defenders win it from Meeting, Music Hall and Hunting Hall, and the two bomb rooms themselves are bad places to stand once that wall is open.",
+   "key": [
+    "The outside wall by Waiting Room. It opens straight into Administration, so both teams spend their utility here first.",
+    "Meeting. A defender here can see into Administration and still leave toward Private Gallery.",
+    "The corner between Hunting Hall and Music Hall. It decides who controls the top of the Green Stairs.",
+    "The Administration walls to Music Hall. Reinforced, they close the second big entry. Open, they give attackers a crossfire.",
+    "Lobby. Most of its ceiling is soft and lies under CEO Office, so the floor of that bomb room is never safe."
+   ],
+   "attack": {
+    "mistakes": [
+     "Entering CEO Office by the window with nobody watching Meeting.",
+     "Opening the Waiting wall and then waiting so long that the defenders settle behind it again.",
+     "Leaving Clock Hall unwatched while all five players stand on the west side."
+    ],
+    "counter": [
+     {
+      "if": "The Waiting wall is electrified or jammed",
+      "do": "Find the device with a drone or Thatcher, switch it off, and breach within the same few seconds."
+     },
+     {
+      "if": "Nobody is on the site at all",
+      "do": "Expect the hold from Meeting and Hunting Hall. Clear those rooms before you plant."
+     },
+     {
+      "if": "A bulletproof window or shield faces the breach",
+      "do": "Attack it from Music Hall, where its owner has to turn around."
+     }
+    ],
+    "plan": "Open the outside wall by Waiting Room, but do not walk in at once. Take Music Hall or pressure the CEO window first, so the defender in Meeting has two things to watch.",
+    "intel": "Leave one drone in Music Hall and one looking at the Meeting door. Those two rooms tell you if the defenders are holding from outside the site.",
+    "entry": "Use the CEO window and the Waiting wall at the same moment. Entering through only one of them meets every gun in Meeting.",
+    "utility": "Clear what sits behind the Waiting wall before the hard breach. Keep two smokes for the plant, because Administration is open toward Meeting.",
+    "breach": "The Waiting wall is the main breach. The panels between Music Hall and Administration are the second, and they are worth opening when the first one is denied.",
+    "vertical": "From Lobby you can open most of the floor of CEO Office. Use it to move people off the bomb there, not to fight Administration.",
+    "flank": "The Orange Stairs and Clock Hall are the usual way behind you. If you hold Music Hall, the Green Stairs need a claymore as well.",
+    "time": "Have the Waiting wall open by the middle of the round. If it is still closed with a minute left, enter through Music Hall instead.",
+    "plant": "Plant in Administration close to the opened outside wall, so teammates on the balcony can cover the defuser.",
+    "post": "Leave one player outside looking through the breach and one in Music Hall. The defuser is then covered from two sides without anyone in the room.",
+    "switch": "Move from the outside wall to Music Hall once the hard breach fails twice. The defender who stops the wall is usually not the one watching the Green Stairs.",
+    "solo": "Drone Music Hall, then hold the Administration door from there. You will catch defenders who leave the bomb rooms for Hunting Hall."
+   },
+   "defend": {
+    "walls": [
+     {
+      "what": "The outside wall by Waiting Room",
+      "why": "It opens the bomb room to the whole balcony",
+      "who": "Kaid, Bandit or Mute, reinforced first"
+     },
+     {
+      "what": "The two Administration panels toward Music Hall",
+      "why": "They stop the attackers from joining Music Hall with the outside breach",
+      "who": "Two players who start in Administration"
+     },
+     {
+      "what": "The wall between Meeting and Private Gallery, if attackers often come from Vault",
+      "why": "It protects the back of your Meeting anchor",
+      "who": "The anchor, only after the first two walls are done"
+     }
+    ],
+    "mistakes": [
+     "Holding CEO Office with three players after the Waiting wall is open.",
+     "Leaving the Administration to Meeting path closed, so nobody can help in time.",
+     "Sending two roamers to the ground floor when the whole attack climbs to the balcony."
+    ],
+    "adapt": [
+     {
+      "if": "They open the Waiting wall early",
+      "do": "Leave both bomb rooms and hold from Meeting and Music Hall."
+     },
+     {
+      "if": "They come up the Green Stairs",
+      "do": "The Hunting Hall player holds the corner while Meeting watches the breach alone."
+     },
+     {
+      "if": "They shoot through the floor from Lobby",
+      "do": "Move away from CEO Office and drop a Nitro Cell or send one player down the Orange Stairs."
+     },
+     {
+      "if": "They take Vault and Private Gallery first",
+      "do": "Pull the anchor out of Meeting into Administration before the door is watched."
+     }
+    ],
+    "plan": "Deny the Waiting wall for as long as you can, but place your guns outside the bomb rooms. Meeting and Music Hall let you hit the plant without standing in the breach.",
+    "openings": "Open a path between CEO Office and Administration, and one from Administration into Meeting. Without them the player in CEO Office is trapped.",
+    "hatches": "The room guides we read list no hatch into these two rooms. Think about the soft floor over Lobby instead, and leave CEO Office when you hear shots below.",
+    "vertical": "A Nitro Cell from Lobby or Lounge can reach attackers who plant above. Shoot a test hole first, because guides disagree about the strip next to the breach.",
+    "intel": "Keep one camera on the balcony outside the CEO window and one in Music Hall. The clock tells you which group is the real one.",
+    "deny": "Put the wall denial on the Waiting breach. If you have a second device, the Music Hall panels are the next best place.",
+    "area": "Save fire, gas or mines for the floor just inside the Waiting wall. Attackers want to plant near it.",
+    "roam": "One player in Hunting Hall is enough. Their job is to slow the Music Hall push and then return through Library or Meeting.",
+    "anchor": "Anchor in Meeting beside the solid wall, not in CEO Office. You keep the bomb door in view and you have a way out.",
+    "late": "With 30 seconds left, stay out of sight of the breach and listen for the defuser. Peek together from Meeting and Music Hall.",
+    "retake": "Come from Meeting and Music Hall at the same time. Coming only through the CEO door puts you in front of the breach.",
+    "solo": "Play Hunting Hall. You will hear the Fountain Stairs, the Green Stairs and the Library balcony, and those calls help even without a microphone."
+   },
+   "ops": {
+    "attack": [
+     {
+      "op": "thermite",
+      "why": "The Waiting wall is the biggest entry and one charge opens room for two players."
+     },
+     {
+      "op": "thatcher",
+      "why": "He finds and switches off the device that protects the outside wall without entering the building."
+     },
+     {
+      "op": "hibana",
+      "why": "She can open the Waiting wall from the balcony or the Music Hall panels from a distance."
+     },
+     {
+      "op": "buck",
+      "why": "From Lobby he opens the CEO Office floor and forces the anchor out of the corner."
+     },
+     {
+      "op": "nomad",
+      "why": "Her Airjabs cover Clock Hall and the Green Stairs, the two usual ways behind this attack."
+     }
+    ],
+    "defend": [
+     {
+      "op": "kaid",
+      "why": "One Electroclaw keeps the Waiting wall closed while he plays from Meeting."
+     },
+     {
+      "op": "mira",
+      "why": "A mirror toward Administration lets the Meeting anchor watch the plant without peeking."
+     },
+     {
+      "op": "azami",
+      "why": "Her barriers close the doorway corner in Hunting Hall and buy the roamer a safe exit."
+     },
+     {
+      "op": "wamai",
+      "why": "His Mag-NETs catch the grenades and smokes thrown through the CEO window."
+     },
+     {
+      "op": "bandit",
+      "why": "He can trick the Waiting wall by hand, and still has a Nitro Cell for the breach."
+     }
+    ]
+   },
+   "audio": [
+    {
+     "hear": "Metal steps or a rope on the balcony side",
+     "means": "Attackers are lining up for the CEO window or the Waiting wall",
+     "do": "Leave the window line and get your denial ready."
+    },
+    {
+     "hear": "Shots from below and splinters in CEO Office",
+     "means": "Somebody holds Lobby and is opening the floor",
+     "do": "Step out toward Administration and call Lobby."
+    },
+    {
+     "hear": "Footsteps on the Green Stairs",
+     "means": "A second group is heading for Music Hall",
+     "do": "Tell Hunting Hall, and keep Meeting on the breach."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Why do many defenders hold this site from Meeting?",
+     "options": [
+      "Because Meeting has the only stairs on this side",
+      "Because it looks into Administration and still has a way out toward Private Gallery",
+      "Because the breach by Waiting Room opens into Meeting",
+      "Because the floor of Meeting cannot be shot through"
+     ],
+     "right": 1,
+     "why": "Meeting borders Administration, so you can fight the plant without standing in front of the outside breach."
+    },
+    {
+     "q": "Which room lets attackers open the floor of CEO Office from below?",
+     "options": [
+      "Lobby",
+      "Fireplace",
+      "Bar",
+      "Pantry"
+     ],
+     "right": 0,
+     "why": "Most of the Lobby ceiling is soft and lies under CEO Office."
+    },
+    {
+     "q": "The Waiting wall has been denied twice. What is the best second breach?",
+     "options": [
+      "The Library balcony door",
+      "The Vault wall",
+      "The hatch over Bar",
+      "The Administration panels toward Music Hall"
+     ],
+     "right": 3,
+     "why": "Those panels open the same bomb room from the other side and need a different defender to stop them."
+    },
+    {
+     "q": "Which route brings defenders behind a team that stands in Music Hall?",
+     "options": [
+      "The hatch into Dining",
+      "The Lobby reception desk",
+      "The Green Stairs from Mud Room",
+      "The Vault balcony"
+     ],
+     "right": 2,
+     "why": "The Green Stairs end in Music Hall, so one defender in Mud Room can come up behind you."
+    }
+   ],
+   "sense": [
+    {
+     "side": "attack",
+     "state": "The Waiting wall is open. You are 4 against 3 with 50 seconds left. Your drone saw one defender in Meeting and nobody in Music Hall.",
+     "ask": "You carry the defuser on the balcony. What now?",
+     "options": [
+      {
+       "do": "Send one player through Music Hall, then plant next to the breach",
+       "good": "Meeting has to watch two sides and the defuser stays covered from outside",
+       "bad": "It costs about ten seconds before the plant starts",
+       "mark": 3
+      },
+      {
+       "do": "Smoke the Meeting side and plant at once",
+       "good": "You keep the time and the breach covers you",
+       "bad": "One defender can still shoot through the smoke or throw a Nitro Cell",
+       "mark": 2
+      },
+      {
+       "do": "Rush Meeting with three players first",
+       "good": "A won fight ends the round",
+       "bad": "You give up the better position and may lose the man advantage",
+       "mark": 1
+      }
+     ],
+     "more": "An unwatched Music Hall is worth the ten seconds. If your drone had seen a defender there, the quick plant would be better.",
+     "flip": "With less than 25 seconds left, smoke and plant at once."
+    },
+    {
+     "side": "defend",
+     "state": "You anchor in Meeting. The Waiting wall just opened and your teammate in CEO Office is alone. 1:20 left, 4 against 5.",
+     "ask": "What do you tell the player in CEO Office?",
+     "options": [
+      {
+       "do": "Leave through Administration now and join me in Meeting",
+       "good": "You keep two guns together on the bomb door",
+       "bad": "CEO Office is free and the window becomes a safe entry",
+       "mark": 3
+      },
+      {
+       "do": "Stay in the corner and call the window",
+       "good": "You keep information about the balcony",
+       "bad": "The player may be cut off from help and shot from Lobby",
+       "mark": 2
+      },
+      {
+       "do": "Hold the breach from inside Administration",
+       "good": "It delays the first entry",
+       "bad": "They face the whole balcony and usually lose that fight",
+       "mark": 1
+      }
+     ],
+     "more": "The bomb room cannot be held from inside after the breach. Two players in Meeting can still stop the plant.",
+     "flip": "If your drone or camera shows that nobody is on the CEO balcony, the corner is fine for longer."
+    }
+   ],
+   "strategies": [
+    {
+     "id": "emerald-plains-ceo-admin-a-waiting-wall-first",
+     "name": "Waiting Wall First",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "ranked",
+     "level": 2,
+     "evidence": "ranked",
+     "refs": [
+      "gameplan",
+      "ss-ceo"
+     ],
+     "turns": [
+      {
+       "if": "Music Hall is held by two defenders",
+       "do": "Stay on the balcony and pressure the CEO window, because Meeting is then short of a gun."
+      },
+      {
+       "if": "The wall opens in the first minute",
+       "do": "Do not rush. Take Music Hall first, then plant."
+      }
+     ],
+     "say": [
+      "Denial is on the Waiting wall, left side.",
+      "Music Hall is ours, start the smoke."
+     ],
+     "mistakes": [
+      "Opening the wall before anyone is in Music Hall.",
+      "Planting deep in the room, where the balcony cannot see the defuser."
+     ],
+     "bans": [
+      {
+       "op": "thermite",
+       "swap": "hibana",
+       "change": "Hibana opens the wall from further away but the hole is smaller, so crouch through or fire a second round."
+      },
+      {
+       "op": "thatcher",
+       "swap": "kali",
+       "change": "Kali destroys the device through the wall, but she has to stand in line with it."
+      }
+     ],
+     "team": [
+      {
+       "op": "thermite",
+       "role": "second",
+       "gear": "Smoke Grenade",
+       "also": "Cover the CEO window with your rifle while Thatcher works.",
+       "job": "Open the outside wall by Waiting Room and make the plant possible.",
+       "prep": "Drone the inside of Administration and find the denial device.",
+       "early": "Climb to the balcony and stay beside the wall, not in front of it.",
+       "mid": "Place the charge right after the EMP call and step back.",
+       "late": "Throw smoke toward the Meeting door and enter behind it.",
+       "say": "Charge is on.",
+       "alt": "hibana",
+       "swap": "Open two sets of pellets and enter one at a time."
+      },
+      {
+       "op": "thatcher",
+       "role": "support",
+       "gear": "Claymore",
+       "also": "Leave a claymore at the end of the balcony against runouts.",
+       "job": "Switch off everything electronic behind the Waiting wall.",
+       "prep": "Drone the outside wall and leave the drone near Waiting Room.",
+       "early": "Scan the wall from the balcony and call each device you see.",
+       "mid": "Fire the EMP when Thermite says he is ready.",
+       "late": "Watch the CEO window so nobody steps out behind the planter.",
+       "say": "EMP now.",
+       "alt": "kali",
+       "swap": "Shoot the lance at the same wall, then hold the balcony at range."
+      },
+      {
+       "op": "buck",
+       "role": "flex",
+       "gear": "Stun Grenade",
+       "also": "Watch the Green Stairs behind you when you stop.",
+       "job": "Take Music Hall and become the second angle into Administration.",
+       "prep": "Drone Mud Room and the Green Stairs before you enter.",
+       "early": "Go in by Mud Room and climb the Green Stairs with Lion.",
+       "mid": "Open soft parts of the Music Hall side and look through toward Meeting.",
+       "late": "Hold the Meeting door while the plant goes down.",
+       "say": "I see the Meeting door.",
+       "alt": "sledge",
+       "swap": "Break the same soft parts by hammer, but stand closer to the wall."
+      },
+      {
+       "op": "lion",
+       "role": "intel",
+       "gear": "Stun Grenade",
+       "also": "Trade Buck on the stairs if he falls.",
+       "job": "Scan when the wall opens so Meeting cannot reposition.",
+       "prep": "Keep one drone alive in Hunting Hall for the whole round.",
+       "early": "Follow Buck through Mud Room and clear Hunting Hall.",
+       "mid": "Scan as soon as Thermite's charge goes off.",
+       "late": "Save the last scan for the start of the plant.",
+       "say": "Scan coming, hold still in three.",
+       "alt": "dokkaebi",
+       "swap": "Call the phones at the breach instead, and listen for the ringing in Meeting."
+      },
+      {
+       "op": "nomad",
+       "role": "flank",
+       "gear": "Breach Charge",
+       "also": "Tell the team when a trap goes off and where.",
+       "job": "Close the way behind the balcony group.",
+       "prep": "Check Clock Hall and the Orange Stairs with a drone.",
+       "early": "Place the first Airjab near the balcony entrance the team used.",
+       "mid": "Cover the CEO window while the wall opens.",
+       "late": "Stay outside and watch the defuser through the breach.",
+       "say": "Airjab went off behind us.",
+       "alt": "gridlock",
+       "swap": "Spread Trax across the way in, which slows a flanker but does not knock him down."
+      }
+     ],
+     "basis": "Ubisoft's tips video and the Siege Strats plan both name the outside wall by Waiting Room as the main way in. The five and the timing are ours.",
+     "summary": "Clear the denial behind the Waiting wall, open it, and use Music Hall as a second angle before you plant beside the breach.",
+     "needs": "One player who can open a reinforced wall and one who can remove the device that protects it.",
+     "prep": "Drones go to Administration, Music Hall and Meeting. Look for the wall denial first, then count who stands in Meeting.",
+     "early": "Buck and Lion enter by the Mud Room door and take the Green Stairs while the others climb to the balcony.",
+     "mid": "Thatcher switches off the denial and Thermite opens the wall. Buck reaches Music Hall at the same time.",
+     "late": "Smoke the Meeting side of Administration and plant close to the breach.",
+     "beat": "Bandit or Kaid on the wall while the anchor waits in Meeting.",
+     "planb": "If the wall stays shut with a minute left, Buck opens the Music Hall panels as far as they are soft and all five enter there.",
+     "why": "The defenders must protect a wall, a window and a hall with few rooms to stand in.",
+     "weak": "A roamer in Clock Hall can reach the balcony group from behind.",
+     "good": "Use it when your drones find the denial early and nobody contests the balcony."
+    },
+    {
+     "id": "emerald-plains-ceo-admin-a-music-hall-squeeze",
+     "name": "Music Hall Squeeze",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "coordinated",
+     "level": 3,
+     "evidence": "ranked",
+     "refs": [
+      "ss-ceo"
+     ],
+     "turns": [
+      {
+       "if": "The Hunting Hall roamer runs back to the site",
+       "do": "Follow at once, because he will tell his team that the west is open."
+      },
+      {
+       "if": "Both Music Hall panels are electrified",
+       "do": "Twitch clears one panel only. One hole is enough."
+      }
+     ],
+     "say": [
+      "Hunting Hall is clear, stairs are closed.",
+      "CEO window, start shooting now."
+     ],
+     "mistakes": [
+      "Leaving the Green Stairs open behind three players in Music Hall.",
+      "The window player going quiet, so everybody turns to Music Hall."
+     ],
+     "bans": [
+      {
+       "op": "twitch",
+       "swap": "iq",
+       "change": "IQ finds the claw through the wall and shoots it, but she must get a line to it."
+      },
+      {
+       "op": "ace",
+       "swap": "maverick",
+       "change": "Maverick burns the panel by hand. Give him cover for the full burn."
+      }
+     ],
+     "team": [
+      {
+       "op": "ace",
+       "role": "second",
+       "gear": "Stun Grenade",
+       "also": "Carry the defuser until the panel is open.",
+       "job": "Open one Administration panel from Music Hall.",
+       "prep": "Drone both panels from the Administration side.",
+       "early": "Enter Library behind Jackal and stay second in line.",
+       "mid": "Throw one S.E.L.M.A. at the cleared panel and wait for it to finish.",
+       "late": "Enter to the side of the hole and plant in cover.",
+       "say": "Panel opens in five.",
+       "alt": "maverick",
+       "swap": "Burn a tall gap in the same panel while two players cover you."
+      },
+      {
+       "op": "twitch",
+       "role": "support",
+       "gear": "Smoke Grenade",
+       "also": "Look for cameras in Library with the first shock drone.",
+       "job": "Clear denial and cameras between Library and Administration.",
+       "prep": "Drive a shock drone from Library toward Music Hall.",
+       "early": "Remove the camera or trap that watches the Library balcony.",
+       "mid": "Shoot the device on the panel with the second drone.",
+       "late": "Smoke the Meeting door when Ace starts the plant.",
+       "say": "Panel is clean.",
+       "alt": "iq",
+       "swap": "Use the scanner through the wall and shoot the device from an angle."
+      },
+      {
+       "op": "jackal",
+       "role": "entry",
+       "gear": "Smoke Grenade",
+       "also": "Read footprints in Library to learn where the roamer went.",
+       "job": "Find and remove the player in Hunting Hall.",
+       "prep": "Drone Library and the long side of Hunting Hall.",
+       "early": "Enter first by the Library balcony and hold the fountain side.",
+       "mid": "Track the Hunting Hall roamer and push him toward Music Hall.",
+       "late": "Hold the Meeting door from inside Administration.",
+       "say": "Tracks go to Music Hall.",
+       "alt": "nokk",
+       "swap": "Walk in quietly through Library and surprise the same roamer."
+      },
+      {
+       "op": "gridlock",
+       "role": "clear",
+       "gear": "Frag Grenade",
+       "also": "Throw one frag at the Hunting Hall corner if it is held.",
+       "job": "Close the Green Stairs so the group in Music Hall is safe.",
+       "prep": "Check the Mud Room and the bottom of the stairs with a drone.",
+       "early": "Follow through Library and cover the Fountain Stairs.",
+       "mid": "Throw Trax over the top of the Green Stairs.",
+       "late": "Stay in Music Hall and watch the stairs until the plant is down.",
+       "say": "Stairs are blocked.",
+       "alt": "nomad",
+       "swap": "Put two Airjabs on the wall by the stairs instead."
+      },
+      {
+       "op": "zofia",
+       "role": "flank",
+       "gear": "Claymore",
+       "also": "Leave the claymore on the balcony behind you.",
+       "job": "Keep the CEO window busy from outside.",
+       "prep": "Drone the CEO Office corners from the balcony side.",
+       "early": "Climb to the CEO balcony alone and break the window early.",
+       "mid": "Fire an impact into the room when Ace calls the breach.",
+       "late": "Enter by the window only after the defuser is planted.",
+       "say": "Window is loud, go.",
+       "alt": "ash",
+       "swap": "Break and shoot into the same window, then move to a new angle."
+      }
+     ],
+     "basis": "The Siege Strats guide describes attackers coming through Hunting Hall, Music Hall and the Green Stairs, and opening Administration from Music Hall. Our five and roles are different.",
+     "summary": "Ignore the outside wall. Take Library and Hunting Hall, then open Administration from Music Hall while one player keeps the CEO window busy.",
+     "needs": "Three players who move together through the west hall, and a hard breacher inside the building.",
+     "prep": "Drones go into Library and Hunting Hall. Mark every mine and camera on the way to Music Hall.",
+     "early": "Three players enter Library from its outside balcony. One goes to the CEO balcony and makes noise there.",
+     "mid": "Clear Hunting Hall, close the Green Stairs, and open the panels from Music Hall into Administration.",
+     "late": "Enter from Music Hall and plant on the side of Administration that Meeting cannot see.",
+     "beat": "Teams that stack the Waiting wall and leave one roamer in Hunting Hall.",
+     "planb": "If Hunting Hall costs two players, go back to the balcony and enter the CEO window with what is left.",
+     "why": "The hard floor of Library and Hunting Hall protects you from below, and the defenders lose their usual rotation.",
+     "weak": "It takes time. A slow start leaves no room for a second try.",
+     "good": "Pick it when the enemy team puts its denial on the Waiting wall every time."
+    },
+    {
+     "id": "emerald-plains-ceo-admin-a-lobby-drill",
+     "name": "Lobby Drill",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "beginner",
+     "level": 1,
+     "evidence": "original",
+     "refs": [
+      "wiki"
+     ],
+     "turns": [
+      {
+       "if": "A defender drops down the Orange Stairs",
+       "do": "Two players turn to Dining Hall and the others stop shooting for a moment."
+      },
+      {
+       "if": "CEO Office is empty",
+       "do": "Go up at once and plant there. The floor is already open for your cover."
+      }
+     ],
+     "say": [
+      "Lobby is clear, look up.",
+      "I am at the window, stop shooting."
+     ],
+     "mistakes": [
+      "Standing under your own hole, where a Nitro Cell can fall on you.",
+      "Shooting the ceiling while a teammate climbs in."
+     ],
+     "bans": [
+      {
+       "op": "blitz",
+       "swap": "montagne",
+       "change": "Montagne is slower but safer at the Dining Hall door. Clear Lobby with drones first."
+      },
+      {
+       "op": "buck",
+       "swap": "zofia",
+       "change": "Zofia opens fewer holes in the ceiling, so agree on one corner before she fires."
+      }
+     ],
+     "team": [
+      {
+       "op": "buck",
+       "role": "vertical",
+       "gear": "Claymore",
+       "also": "Leave a claymore at the front door behind the group.",
+       "job": "Open the CEO Office floor and make its corners unsafe.",
+       "prep": "Drone Lobby and count the ways in before the round starts.",
+       "early": "Walk in behind Blitz and clear the reception desk.",
+       "mid": "Shoot holes in the ceiling below the CEO Office corners, then step aside.",
+       "late": "Keep firing up at any footstep while the climbers enter.",
+       "say": "Hole is open, front corner.",
+       "alt": "zofia",
+       "swap": "Fire impact grenades at the ceiling and save the concussion for the climb."
+      },
+      {
+       "op": "ash",
+       "role": "support",
+       "gear": "Breach Charge",
+       "also": "Stand by the Dining Hall door between shots.",
+       "job": "Open the second half of the CEO Office floor from below.",
+       "prep": "Drone CEO Office to see where people stand.",
+       "early": "Enter Lobby third and stay beside the reception desk.",
+       "mid": "Fire a breaching round at the ceiling where Buck has not opened it.",
+       "late": "Leave by the front door and climb after Capitao.",
+       "say": "Round going up, step back.",
+       "alt": "zofia",
+       "swap": "Use impact grenades on the same part of the ceiling."
+      },
+      {
+       "op": "blitz",
+       "role": "entry",
+       "gear": "Smoke Grenade",
+       "also": "Block the Dining Hall door with your shield when needed.",
+       "job": "Lead the group through the front door and into Lobby.",
+       "prep": "Drone the front door for mats and mines.",
+       "early": "Walk in first with the shield up and flash the reception desk.",
+       "mid": "Hold the door to Dining Hall so nobody walks in on Buck.",
+       "late": "Smoke the reception side and leave last.",
+       "say": "Follow my shield.",
+       "alt": "montagne",
+       "swap": "Move slower with the full shield and just hold the Dining Hall door."
+      },
+      {
+       "op": "capitao",
+       "role": "breach",
+       "gear": "Claymore",
+       "also": "Drop a claymore under the balcony before you climb.",
+       "job": "Break the CEO window and burn the corner behind it.",
+       "prep": "Drone CEO Office from the window side.",
+       "early": "Climb to the CEO balcony and break the barricade from the side.",
+       "mid": "Fire a burning bolt at the corner Buck calls.",
+       "late": "Send a smoke bolt at the Administration door and enter.",
+       "say": "Corner is burning.",
+       "alt": "nomad",
+       "swap": "Send an Airjab at the Administration door and clear the corner with your rifle."
+      },
+      {
+       "op": "finka",
+       "role": "flex",
+       "gear": "Smoke Grenade",
+       "also": "Revive people with the boost if the entry goes badly.",
+       "job": "Keep the Lobby group alive and carry the defuser.",
+       "prep": "Leave a drone at the bottom of the Orange Stairs.",
+       "early": "Enter third and watch the stairs side of Dining Hall.",
+       "mid": "Boost when the window player calls the entry.",
+       "late": "Plant in CEO Office behind the desk side cover you find first.",
+       "say": "Boost is on, go.",
+       "alt": "lion",
+       "swap": "Scan when the window player climbs in, so the corners stop moving."
+      }
+     ],
+     "basis": "Our own plan. The room guide on the wiki says most of the Lobby ceiling is soft and lies under CEO Office.",
+     "summary": "Take Lobby together, open the floor of CEO Office, and climb through the CEO window once nobody can stand there.",
+     "needs": "Two players who open floors and three who stay close to them.",
+     "prep": "All drones start at the front door. Leave two of them in Lobby and Dining Hall.",
+     "early": "Go through the front door as a group of four and clear Lobby, then the door to Dining Hall.",
+     "mid": "Open the ceiling near the front of CEO Office. The fifth player waits on the balcony outside the window.",
+     "late": "The balcony player and one more enter CEO Office. Those below keep shooting at any noise near the bomb.",
+     "beat": "Defenders who sit in the corners of CEO Office.",
+     "planb": "If Lobby cannot be held, leave by the front door and join the balcony player.",
+     "why": "Everyone has one clear job, and the group in Lobby is hard to surprise when both doors are watched.",
+     "weak": "It does nothing against a defender in Meeting.",
+     "good": "Use it when you play with new friends or without a hard breacher."
+    },
+    {
+     "id": "emerald-plains-ceo-admin-d-meeting-anchor",
+     "name": "Meeting Anchor",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "ranked",
+     "level": 2,
+     "evidence": "ranked",
+     "refs": [
+      "ss-ceo",
+      "gameplan"
+     ],
+     "turns": [
+      {
+       "if": "Both groups come from the west",
+       "do": "Lesion returns to Meeting through Administration before the wall opens."
+      },
+      {
+       "if": "They clear Vault first",
+       "do": "Mira's mirror stays, but she moves to the Administration side of it."
+      }
+     ],
+     "say": [
+      "Wall is open, leave the site.",
+      "Planter by the breach, peek with me."
+     ],
+     "mistakes": [
+      "Peeking the breach from Administration to get one kill.",
+      "Nobody watches the door from Meeting to Private Gallery."
+     ],
+     "bans": [
+      {
+       "op": "kaid",
+       "swap": "bandit",
+       "change": "Bandit must stay near the wall, so he leaves Administration later than Kaid would."
+      },
+      {
+       "op": "mira",
+       "swap": "maestro",
+       "change": "Put an Evil Eye in Administration and watch the plant from Meeting through it."
+      }
+     ],
+     "team": [
+      {
+       "op": "kaid",
+       "role": "deny",
+       "gear": "Barbed Wire",
+       "also": "Wire the door from Administration to Music Hall.",
+       "job": "Keep the Waiting wall closed as long as possible.",
+       "prep": "Reinforce the Waiting wall and place a claw above it.",
+       "early": "Stay in Administration and listen for the first charge.",
+       "mid": "Leave to Meeting when the claw is destroyed.",
+       "late": "Hold the Administration door from Meeting.",
+       "say": "Claw is gone.",
+       "alt": "bandit",
+       "swap": "Place batteries and hold the same corner until the EMP."
+      },
+      {
+       "op": "mira",
+       "role": "anchor",
+       "gear": "Proximity Alarm",
+       "also": "Put an alarm at the Private Gallery door.",
+       "job": "Watch Administration through a mirror from Meeting.",
+       "prep": "Place a mirror in the wall between Meeting and Administration.",
+       "early": "Sit in Meeting and call who enters the breach.",
+       "mid": "Stay out of the mirror line and let others peek.",
+       "late": "Open the mirror only for a clear shot at the planter.",
+       "say": "Two at the breach.",
+       "alt": "maestro",
+       "swap": "Use an Evil Eye to stop the plant and stay out of sight."
+      },
+      {
+       "op": "wamai",
+       "role": "support",
+       "gear": "Deployable Shield",
+       "also": "Put the shield at the inner Meeting door.",
+       "job": "Catch what comes through the CEO window and the breach.",
+       "prep": "Place Mag-NETs near the Waiting wall and the CEO window.",
+       "early": "Hold CEO Office until the balcony gets loud.",
+       "mid": "Move to Music Hall when the wall opens.",
+       "late": "Throw the last net above the planter's smoke.",
+       "say": "Nets are used up.",
+       "alt": "jager",
+       "swap": "Place two ADS in the same spots and refresh them."
+      },
+      {
+       "op": "lesion",
+       "role": "roam",
+       "gear": "Observation Blocker",
+       "also": "Hide the mines around the Library doorway.",
+       "job": "Slow the west side through Hunting Hall.",
+       "prep": "Place mines on the Green Stairs and in Hunting Hall.",
+       "early": "Wait in Hunting Hall and count the Gu alarms.",
+       "mid": "Fall back toward Music Hall while attackers remove needles.",
+       "late": "Come behind the planter from Music Hall.",
+       "say": "Mine on the Green Stairs.",
+       "alt": "ela",
+       "swap": "Stick Grzmot mines at the same doors and fight right after the blast."
+      },
+      {
+       "op": "doc",
+       "role": "anchor2",
+       "gear": "Bulletproof Camera",
+       "also": "Watch your camera on the balcony when it is quiet.",
+       "job": "Hold the second angle into Administration with Mira.",
+       "prep": "Place the camera toward the CEO balcony.",
+       "early": "Play the CEO Office corner for the first minute.",
+       "mid": "Go to Meeting and heal whoever left the site.",
+       "late": "Trade Mira if she is pushed from Private Gallery.",
+       "say": "I am in Meeting with you.",
+       "alt": "rook",
+       "swap": "Give armor at the start and hold the same angle."
+      }
+     ],
+     "basis": "The Siege Strats defence plan holds this site from Meeting and leaves the bomb rooms once the breach opens. Ubisoft's video asks for hard breach denial on the outside wall. The five is ours.",
+     "summary": "Deny the Waiting wall, then hold Administration from Meeting and Music Hall instead of standing inside it.",
+     "needs": "One wall denier and two players who are happy to wait.",
+     "prep": "Reinforce the Waiting wall and the Music Hall panels. Open the path from Administration to Meeting.",
+     "early": "Three players stay near the site while Lesion plays Hunting Hall.",
+     "mid": "When the wall opens, everyone leaves the bomb rooms and calls where they stand.",
+     "late": "Watch the planter from Meeting and make him stop with one short peek at a time.",
+     "beat": "Attackers who put everything into the outside wall.",
+     "planb": "If Meeting is lost, fall back to Private Gallery and retake with whoever is left in Music Hall.",
+     "why": "The breach shows an empty room and the attackers still have two doors to clear.",
+     "weak": "Pressure from Vault and Private Gallery hits the anchor in the back.",
+     "good": "Good against teams with a hard breacher and a slow start."
+    },
+    {
+     "id": "emerald-plains-ceo-admin-d-hunting-corner",
+     "name": "Hunting Corner",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "coordinated",
+     "level": 3,
+     "evidence": "ranked",
+     "refs": [
+      "ss-ceo"
+     ],
+     "turns": [
+      {
+       "if": "Nobody comes from the west by 1:45",
+       "do": "Send one player back to Administration at once."
+      },
+      {
+       "if": "The Library balcony is smoked",
+       "do": "Do not shoot into it. Wait at the corner for the first footsteps."
+      }
+     ],
+     "say": [
+      "Two in Library, holding.",
+      "Leaving Hunting Hall, cover Music."
+     ],
+     "mistakes": [
+      "Following an attacker into Library, where the Fountain Stairs open behind you.",
+      "Three players in the west and nobody on the CEO window."
+     ],
+     "bans": [
+      {
+       "op": "azami",
+       "swap": "castle",
+       "change": "Castle blocks the doorway with a panel. It is stronger against bullets but it also blocks your view."
+      },
+      {
+       "op": "fenrir",
+       "swap": "lesion",
+       "change": "Lesion's mines hurt and slow but do not blind, so the crossfire must start a little later."
+      }
+     ],
+     "team": [
+      {
+       "op": "azami",
+       "role": "shallow",
+       "gear": "Barbed Wire",
+       "also": "Keep one barrier for the CEO Office side.",
+       "job": "Close the corner at Hunting Hall so only one line is open.",
+       "prep": "Place barriers low at the Hunting Hall doorway.",
+       "early": "Hold the corner with Fenrir on the opposite side.",
+       "mid": "Block the hall behind you as you step back.",
+       "late": "Seal the Music Hall door during the plant.",
+       "say": "Barrier up, fall back.",
+       "alt": "castle",
+       "swap": "Use one armor panel at the doorway and leave the wall soft."
+      },
+      {
+       "op": "fenrir",
+       "role": "area",
+       "gear": "Observation Blocker",
+       "also": "Block the drone view of your mines at the Library door.",
+       "job": "Blind the first attacker who enters the west hall.",
+       "prep": "Place mines at the Library door and the Green Stairs.",
+       "early": "Activate the Library mines when you hear the balcony.",
+       "mid": "Switch the active mine to the stairs when they move there.",
+       "late": "Activate a mine near the breach for the last push.",
+       "say": "Mine active in Library.",
+       "alt": "lesion",
+       "swap": "Put three mines on the same path and listen for the alarm."
+      },
+      {
+       "op": "valkyrie",
+       "role": "intel",
+       "gear": "Nitro Cell",
+       "also": "Keep the Nitro Cell for the CEO window corner.",
+       "job": "Give the west players eyes on the stairs and the balcony.",
+       "prep": "Throw cameras above the Green Stairs, Library and the CEO balcony.",
+       "early": "Sit in Administration and read the cameras aloud.",
+       "mid": "Tell Azami when the group leaves the Green Stairs.",
+       "late": "Use the balcony camera to time the last peek.",
+       "say": "Three on the balcony.",
+       "alt": "mozzie",
+       "swap": "Take over their drones and use those as cameras instead."
+      },
+      {
+       "op": "bandit",
+       "role": "deny",
+       "gear": "Nitro Cell",
+       "also": "Listen for the breach charge from the Music Hall door.",
+       "job": "Trick the Waiting wall alone while others hold the west.",
+       "prep": "Reinforce the Waiting wall and place two batteries.",
+       "early": "Stay beside the wall and out of the window line.",
+       "mid": "Put the last battery on when you hear the charge.",
+       "late": "Throw the Nitro Cell at the open breach and leave to Meeting.",
+       "say": "Tricked it, wall is closed.",
+       "alt": "mute",
+       "swap": "Put a jammer at the wall, so you can stand further back."
+      },
+      {
+       "op": "jager",
+       "role": "flex",
+       "gear": "Bulletproof Camera",
+       "also": "Trade Azami from Music Hall if she falls.",
+       "job": "Move between Music Hall and the site as the third gun.",
+       "prep": "Place one ADS at the Hunting Hall corner.",
+       "early": "Wait in Music Hall behind the two in front.",
+       "mid": "Walk back to Administration when the west goes quiet.",
+       "late": "Take the CEO window angle from Administration.",
+       "say": "I have the window.",
+       "alt": "wamai",
+       "swap": "Place nets at the corner and take the same middle position."
+      }
+     ],
+     "basis": "The Siege Strats plan names the corner from Hunting Hall to the top of the Green Stairs as the position to own. Barriers, traps and the five are ours.",
+     "summary": "Fight for the west hall with three players so that attackers can never join Music Hall with the outside breach.",
+     "needs": "Three players who trade each other and one patient player on the site.",
+     "prep": "Azami closes part of the Hunting Hall doorway. Fenrir hides mines at the Library balcony and the Green Stairs.",
+     "early": "Two players hold Hunting Hall and one watches Music Hall. Nobody chases into Library.",
+     "mid": "Give up Hunting Hall only after the first mines are used, then hold Music Hall.",
+     "late": "The west players come back through Administration together.",
+     "beat": "Attackers who climb the Green Stairs or enter by the Library balcony.",
+     "planb": "If Hunting Hall falls in the first minute, all five play the Meeting hold.",
+     "why": "The corner covers two entries with one crossfire, and Hunting Hall has a hard floor that protects you from below.",
+     "weak": "The site is thin. A fast push through the CEO window meets one player.",
+     "good": "Use it when the enemy drones spend their time in Hunting Hall and Music Hall."
+    },
+    {
+     "id": "emerald-plains-ceo-admin-d-locked-office",
+     "name": "Locked Office",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "beginner",
+     "level": 1,
+     "evidence": "original",
+     "refs": [
+      "gamerant"
+     ],
+     "turns": [
+      {
+       "if": "Someone breaks a Castle panel",
+       "do": "Leave that door and shoot it from the next room."
+      },
+      {
+       "if": "The floor in CEO Office is shot open",
+       "do": "Everyone moves to the Administration side."
+      }
+     ],
+     "say": [
+      "Window is still closed.",
+      "All to Meeting, now."
+     ],
+     "mistakes": [
+      "Closing the path to Meeting with your own barricades.",
+      "Everyone looking at the first noise."
+     ],
+     "bans": [
+      {
+       "op": "castle",
+       "swap": "thorn",
+       "change": "Thorn cannot close a door, but her shell punishes the first person through the CEO window."
+      },
+      {
+       "op": "smoke",
+       "swap": "tachanka",
+       "change": "Tachanka burns the same floor by the breach. Fire early, because it lasts longer than gas."
+      }
+     ],
+     "team": [
+      {
+       "op": "castle",
+       "role": "support",
+       "gear": "Bulletproof Camera",
+       "also": "Watch the camera in Music Hall between fights.",
+       "job": "Close the CEO window and the Music Hall door.",
+       "prep": "Put panels on the CEO window and the Music Hall door.",
+       "early": "Stand in Administration and listen for hits on the panels.",
+       "mid": "Leave a broken panel alone and call it.",
+       "late": "Hold the Meeting door for the others.",
+       "say": "They hit the window panel.",
+       "alt": "thorn",
+       "swap": "Put shells beside the window and call when one starts."
+      },
+      {
+       "op": "rook",
+       "role": "anchor",
+       "gear": "Impact Grenade",
+       "also": "Use the impact grenade to open a small path to Meeting.",
+       "job": "Hold Administration from the corner away from the breach.",
+       "prep": "Drop the armor and tell everyone to take it.",
+       "early": "Watch the door to Music Hall from inside.",
+       "mid": "Step back toward Meeting when the outside wall opens.",
+       "late": "Help a downed friend first, then peek.",
+       "say": "Armor is by the bomb.",
+       "alt": "doc",
+       "swap": "Skip the armor and use the healing monitor when someone is hurt."
+      },
+      {
+       "op": "mute",
+       "role": "deny",
+       "gear": "Bulletproof Camera",
+       "also": "Jam one drone hole near Waiting Room as well.",
+       "job": "Keep drones and breach charges off the Waiting wall.",
+       "prep": "Reinforce the Waiting wall and put a jammer on each side.",
+       "early": "Hold the CEO Office door and watch for lost drones.",
+       "mid": "Move the last jammer to the Music Hall panels.",
+       "late": "Fall back with Rook and watch the breach.",
+       "say": "Jammer is down.",
+       "alt": "solis",
+       "swap": "Spot the electronics through the wall and warn the team."
+      },
+      {
+       "op": "smoke",
+       "role": "area",
+       "gear": "Barbed Wire",
+       "also": "Wire the floor just inside the outside wall.",
+       "job": "Stop the plant next to the breach with gas.",
+       "prep": "Place wire by the breach and the CEO window.",
+       "early": "Stay in Administration behind the solid side.",
+       "mid": "Throw one canister only when somebody enters.",
+       "late": "Use the last two canisters one after the other.",
+       "say": "Gas on the breach.",
+       "alt": "tachanka",
+       "swap": "Bounce fire off the wall beside the breach."
+      },
+      {
+       "op": "frost",
+       "role": "shallow",
+       "gear": "Deployable Shield",
+       "also": "Watch the shield at the Meeting door.",
+       "job": "Punish anybody who climbs through the CEO window.",
+       "prep": "Put mats under the CEO window and behind the shield.",
+       "early": "Wait in CEO Office where the mat is in view.",
+       "mid": "Finish the caught player only if no one covers him.",
+       "late": "Stay with the group in Meeting.",
+       "say": "Mat worked at the window.",
+       "alt": "kapkan",
+       "swap": "Put traps on the window and door frames instead of the floor."
+      }
+     ],
+     "basis": "Our own plan. GameRant's guide says to barricade the CEO windows and warns about the balcony wall, which this setup covers.",
+     "summary": "Close every way in, stay on the site side, and leave to Meeting together when the first wall falls.",
+     "needs": "Five players who can place things quickly. Nobody has to roam.",
+     "prep": "Reinforce the Waiting wall and the Music Hall panels. Castle blocks the CEO window and one door.",
+     "early": "Everyone stays close and only cameras look outside.",
+     "mid": "When one entry breaks, two players answer and the others keep their own door.",
+     "late": "Smoke's gas and a shield keep attackers off the plant for the last seconds.",
+     "beat": "Unorganised attacks that come one player at a time.",
+     "planb": "If two entries open together, all walk to Meeting and defend its two doors.",
+     "why": "New players get clear places to stand and the attackers have to spend tools on each door.",
+     "weak": "Patient teams with a lot of utility open it piece by piece.",
+     "good": "Use it with a new group, or in Quick Match where time is short."
+    }
+   ]
+  },
+  {
+   "id": "emerald-plains-gallery-meeting",
+   "name": "Private Gallery and Meeting",
+   "floor": "2F",
+   "rooms": [
+    "Private Gallery",
+    "Meeting"
+   ],
+   "overview": "One bomb stands in the gallery rooms and the other in Meeting, with a door between them. Attackers come through the Vault walls, the Archives door, or the windows on the east side by Meeting and Clock Hall. Large parts of the site have a hard floor, so most of the round is about doors, walls and windows.",
+   "key": [
+    "Vault. Its two outside walls are the way to bring a whole team into the galleries at once.",
+    "Archives. Its outside door is the quiet entry and leads to the back of the galleries.",
+    "Clock Hall. It joins the Orange Stairs to the Private Gallery door and has its own window.",
+    "The door between Private Gallery and Meeting. Whoever holds it can cut the site in two.",
+    "The Meeting window over Fireplace. Library's inside balcony looks straight across at it."
+   ],
+   "attack": {
+    "mistakes": [
+     "Planting in Private Gallery while the Meeting door is still open and unwatched.",
+     "Hanging in the Meeting window for a long time, where the whole room sees you.",
+     "Clearing Statue and Ceramic Gallery one player at a time."
+    ],
+    "counter": [
+     {
+      "if": "A shield user blocks the Private Gallery door from Clock Hall",
+      "do": "Leave that door alone and enter from Vault, behind the shield."
+     },
+     {
+      "if": "Both Vault walls are electrified",
+      "do": "Switch the device off and open one wall, or send the group through Archives while they protect Vault."
+     },
+     {
+      "if": "The anchor stays behind the solid wall in Meeting",
+      "do": "Go around by the east window and make them turn."
+     }
+    ],
+    "plan": "Open Vault or walk in through Archives, then hold the Private Gallery door before you decide on a bomb. Keep one gun on the east windows so Meeting cannot send help freely.",
+    "intel": "Put a drone in Ceramic Gallery and one in Clock Hall. Together they show both ways a defender can leave Private Gallery.",
+    "entry": "Clear Vault and Ceramic Gallery as one area. A player who walks into Private Gallery alone is seen from Meeting and Clock Hall.",
+    "utility": "Use grenades on Ceramic Gallery before the push from Vault. Save smoke for the line between Meeting and Private Gallery.",
+    "breach": "The two Vault walls are the breach that matters. One opened wall is enough if a teammate already stands in Archives.",
+    "vertical": "From Kitchen you can open the floor under the south part of Ceramic Gallery. Do not count on it for Meeting, where much of the floor is hard.",
+    "flank": "Defenders return by the Orange Stairs and through Clock Hall. Put your trap there and not in Archives.",
+    "time": "Start the Vault breach by 1:45. Clearing the galleries room by room takes longer than it looks.",
+    "plant": "Plant in Private Gallery on the side away from the Meeting door. In Meeting, plant beside the wall that the east window covers.",
+    "post": "Hold from Vault and from the east window. Defenders then have to cross the galleries with a gun behind them.",
+    "switch": "If Vault is closed twice, send three players to Archives and leave the hard breacher outside to keep the noise up.",
+    "solo": "Take the Clock Hall window on a rope and watch the Orange Stairs. You will stop rotations even if your team never talks."
+   },
+   "defend": {
+    "walls": [
+     {
+      "what": "The two outside walls of Vault",
+      "why": "One open wall lets five attackers into the galleries",
+      "who": "Kaid, Bandit or Mute, first job of the round"
+     },
+     {
+      "what": "The hatch between Private Gallery and Dining",
+      "why": "It stops attackers below from climbing or shooting into the bomb room",
+      "who": "Any player on the way up from Dining"
+     },
+     {
+      "what": "Any soft panel between Private Gallery and Meeting next to the anchor",
+      "why": "It keeps the anchor's back closed when the galleries fall",
+      "who": "The Meeting anchor"
+     }
+    ],
+    "mistakes": [
+     "Forgetting Archives because Vault is loud.",
+     "Three defenders in Meeting, where one flash from the east window hits all of them.",
+     "Leaving Clock Hall empty and losing the Orange Stairs without a call."
+    ],
+    "adapt": [
+     {
+      "if": "They come through Archives with a shield",
+      "do": "Fall back to Ceramic Gallery and shoot from the side, or use fire on the doorway."
+     },
+     {
+      "if": "Two attackers hang at the east windows",
+      "do": "Leave their line and wait behind the wall. They cannot plant from a rope."
+     },
+     {
+      "if": "Vault opens early",
+      "do": "Give up Ceramic Gallery and hold Private Gallery from Clock Hall and Meeting."
+     },
+     {
+      "if": "They spend a minute in Library",
+      "do": "Bring the roamer back through Hunting Hall before he is cut off."
+     }
+    ],
+    "plan": "Keep Vault closed and make Archives slow. Then hold Private Gallery from Meeting and Clock Hall so that no attacker can face both.",
+    "openings": "Keep the Meeting to Private Gallery door open for yourselves. Barricade the east windows first, because they give no warning when they are already broken.",
+    "hatches": "The floor of Private Gallery has a hatch to Dining. Reinforce it, or leave it open on purpose as a way back from below.",
+    "vertical": "A defender in Kitchen can shoot up through the south part of Ceramic Gallery. It is a good surprise once, not a place to stay.",
+    "intel": "A camera in Archives pays off most, because that entry makes little noise. The second one belongs above the Orange Stairs.",
+    "deny": "Put the wall denial on Vault. Attackers without that breach have to use doors you already watch.",
+    "area": "Gas or fire works best in the short space between Vault and Ceramic Gallery.",
+    "roam": "The roamer plays Library and Hunting Hall. From Library he can see the Meeting window side and still come back through Archives.",
+    "anchor": "Anchor in Meeting behind the solid part of its wall. You can turn to the east window or to the gallery door.",
+    "late": "When the smoke covers Private Gallery, shoot low through it from two sides instead of walking in.",
+    "retake": "Come up the Orange Stairs and out of Meeting together. Archives is a good third angle if somebody is still outside.",
+    "solo": "Hold Clock Hall. You hear the stairs, the window and the gallery door from one place."
+   },
+   "ops": {
+    "attack": [
+     {
+      "op": "hibana",
+      "why": "She can open a Vault wall from the balcony and stay out of close range."
+     },
+     {
+      "op": "iq",
+      "why": "She finds claws, jammers and cameras behind the Vault walls through the wall itself."
+     },
+     {
+      "op": "glaz",
+      "why": "The long line from Library to the Meeting window suits a scope that sees through smoke."
+     },
+     {
+      "op": "montagne",
+      "why": "His shield makes the narrow way from Archives into the galleries possible."
+     },
+     {
+      "op": "osa",
+      "why": "A clear shield in the Clock Hall window holds the Orange Stairs safely."
+     }
+    ],
+    "defend": [
+     {
+      "op": "mute",
+      "why": "Jammers at Vault stop both the drones and the breach charges."
+     },
+     {
+      "op": "maestro",
+      "why": "An Evil Eye in Private Gallery stops the defuser while he sits in Meeting."
+     },
+     {
+      "op": "clash",
+      "why": "She can hold the narrow end of Clock Hall and slow everyone who comes up the Orange Stairs."
+     },
+     {
+      "op": "pulse",
+      "why": "From Kitchen he can feel attackers in Ceramic Gallery and answer with a Nitro Cell."
+     },
+     {
+      "op": "goyo",
+      "why": "His Volcán burns the space between Vault and Ceramic Gallery for a long time."
+     }
+    ]
+   },
+   "audio": [
+    {
+     "hear": "A barricade breaks near Archives",
+     "means": "The quiet entry is being used",
+     "do": "Turn one gun to Ceramic Gallery and keep the other on Vault."
+    },
+    {
+     "hear": "Running steps on wood from below in Clock Hall",
+     "means": "Someone is on the Orange Stairs",
+     "do": "Decide if it is your own roamer before you shoot."
+    },
+    {
+     "hear": "Rope noise on the east side",
+     "means": "An attacker is about to use the Meeting or Clock Hall window",
+     "do": "Leave the window line and wait for the glass."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What makes the Vault walls so important at this site?",
+     "options": [
+      "They let a whole team enter the gallery rooms from outside",
+      "They are the only way to reach Library",
+      "They open the floor over Dining",
+      "They protect the Green Stairs"
+     ],
+     "right": 0,
+     "why": "Both walls lead from the outside balcony into Vault, right beside Ceramic Gallery."
+    },
+    {
+     "q": "Which entry is easy to miss because it is quiet and away from the Vault noise?",
+     "options": [
+      "The Lobby front door",
+      "The Waiting Room wall",
+      "The outside door of Archives",
+      "The hatch over Bar"
+     ],
+     "right": 2,
+     "why": "Archives has its own outside door and leads to the back of the galleries."
+    },
+    {
+     "q": "What lies under Private Gallery's hatch?",
+     "options": [
+      "Lounge",
+      "Dining",
+      "Bar Stock",
+      "Pool"
+     ],
+     "right": 1,
+     "why": "The hatch drops into Dining, so it matters for this site and for the one below."
+    },
+    {
+     "q": "From which room can you look straight across at the Meeting window over Fireplace?",
+     "options": [
+      "Clock Hall",
+      "Waiting Room",
+      "Vault",
+      "Library"
+     ],
+     "right": 3,
+     "why": "Library's inside balcony and the Meeting window face each other over the open Fireplace."
+    }
+   ],
+   "sense": [
+    {
+     "side": "attack",
+     "state": "You hold Vault and Ceramic Gallery with three players. The other two hang at the east windows. 45 seconds left, 5 against 3. Nobody knows who holds Clock Hall.",
+     "ask": "Your planter asks where to go. What do you call?",
+     "options": [
+      {
+       "do": "Smoke the Meeting door and plant in Private Gallery",
+       "good": "The east windows keep Meeting busy and three players cover the plant",
+       "bad": "Clock Hall can still surprise the planter",
+       "mark": 3
+      },
+      {
+       "do": "Send one player to look at Clock Hall first",
+       "good": "You remove the last unknown",
+       "bad": "It leaves about 30 seconds and costs one gun near the planter",
+       "mark": 2
+      },
+      {
+       "do": "Move everyone to Meeting for the other bomb",
+       "good": "The windows help there",
+       "bad": "You leave the rooms you already own",
+       "mark": 1
+      }
+     ],
+     "more": "You have the numbers and the room. The smoke makes the plant safe enough, and one player can turn to Clock Hall during it.",
+     "flip": "In an even fight, clear Clock Hall before you plant."
+    },
+    {
+     "side": "defend",
+     "state": "You are in Library as roamer. Vault has just been opened. Two teammates are in Meeting, one in Clock Hall. 1:30 left, 4 against 5.",
+     "ask": "What do you do now?",
+     "options": [
+      {
+       "do": "Go back through Hunting Hall and join the site from the west",
+       "good": "You reach Meeting's side with a fifth angle",
+       "bad": "It takes time and you must be quiet",
+       "mark": 3
+      },
+      {
+       "do": "Go to Archives and attack the Vault group from behind",
+       "good": "You can catch them while they look at Private Gallery",
+       "bad": "If they left a trap or a player there, you die alone",
+       "mark": 2
+      },
+      {
+       "do": "Stay in Library and wait for a rope at the Meeting window",
+       "good": "You cover one entry safely",
+       "bad": "The real push is somewhere else",
+       "mark": 1
+      },
+      {
+       "do": "Drop to the first floor and look for kills",
+       "good": "Nobody expects you there",
+       "bad": "The site loses you for the rest of the round",
+       "mark": 0
+      }
+     ],
+     "more": "The team needs a fourth gun more than a hero. The Archives flank is good only when a camera shows the door is not watched.",
+     "flip": "If your camera shows Archives empty, the flank becomes the better choice."
+    }
+   ],
+   "strategies": [
+    {
+     "id": "emerald-plains-gallery-meeting-a-vault-door-policy",
+     "name": "Vault Door Policy",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "ranked",
+     "level": 2,
+     "evidence": "ranked",
+     "refs": [
+      "gameplan",
+      "ss-gallery",
+      "gamerant"
+     ],
+     "turns": [
+      {
+       "if": "Clock Hall is empty",
+       "do": "Osa enters and holds the Private Gallery door from inside."
+      },
+      {
+       "if": "They fall back to Meeting at the first charge",
+       "do": "Plant quickly, because no one watches the galleries."
+      }
+     ],
+     "say": [
+      "Vault is open, one hole.",
+      "Panel is on the Meeting door."
+     ],
+     "mistakes": [
+      "Waiting outside after the wall is open.",
+      "Not checking Statue before the plant."
+     ],
+     "bans": [
+      {
+       "op": "hibana",
+       "swap": "thermite",
+       "change": "Thermite has to stand at the wall, so Osa should cover the balcony before she leaves."
+      },
+      {
+       "op": "rauora",
+       "swap": "capitao",
+       "change": "Capitao smokes the Meeting door from range, but the smoke lasts only a short time."
+      }
+     ],
+     "team": [
+      {
+       "op": "hibana",
+       "role": "second",
+       "gear": "Stun Grenade",
+       "also": "Watch the balcony edge for runouts while you wait.",
+       "job": "Open one Vault wall from outside.",
+       "prep": "Drone Vault and look at the inside of both walls.",
+       "early": "Climb with IQ and stand to the side of the wall.",
+       "mid": "Fire pellets as soon as IQ calls the wall clean.",
+       "late": "Keep your rifle on Ceramic Gallery while others plant.",
+       "say": "Pellets out.",
+       "alt": "thermite",
+       "swap": "Stick the charge by hand and step away from the wall."
+      },
+      {
+       "op": "iq",
+       "role": "support",
+       "gear": "Breach Charge",
+       "also": "Check Archives for cameras with the scanner.",
+       "job": "Find and destroy the electronics behind Vault.",
+       "prep": "Leave a drone in Ceramic Gallery.",
+       "early": "Scan both Vault walls from the balcony.",
+       "mid": "Shoot the device through a soft spot or call its place.",
+       "late": "Scan Meeting for a camera that sees the plant.",
+       "say": "Device on the left wall.",
+       "alt": "thatcher",
+       "swap": "Switch it off by EMP instead of shooting it."
+      },
+      {
+       "op": "iana",
+       "role": "entry",
+       "gear": "Smoke Grenade",
+       "also": "Give your last drone to the team, because the hologram replaces it.",
+       "job": "Walk in first and call every corner of the galleries.",
+       "prep": "Drone the door from Vault into Ceramic Gallery.",
+       "early": "Send the hologram through the open wall.",
+       "mid": "Clear Statue and Ceramic Gallery behind the hologram.",
+       "late": "Watch Statue while the defuser goes down.",
+       "say": "Hologram died in Statue.",
+       "alt": "ying",
+       "swap": "Use Candelas for the first room and stay close behind them."
+      },
+      {
+       "op": "rauora",
+       "role": "clear",
+       "gear": "Smoke Grenade",
+       "also": "Smoke the doorway if the panel is shot open.",
+       "job": "Close the Meeting door with a bulletproof panel.",
+       "prep": "Drone Private Gallery and find the bomb.",
+       "early": "Follow Iana's hologram through the Vault opening.",
+       "mid": "Fire a panel into the Meeting door.",
+       "late": "Plant in Private Gallery behind the closed door.",
+       "say": "Meeting is closed.",
+       "alt": "sens",
+       "swap": "Roll a light screen across the door, which hides you but stops nothing."
+      },
+      {
+       "op": "osa",
+       "role": "flank",
+       "gear": "Claymore",
+       "also": "Place a claymore under the window for somebody who goes outside.",
+       "job": "Hold the Clock Hall window and the Orange Stairs.",
+       "prep": "Drone Clock Hall and the stairs below.",
+       "early": "Rappel to the Clock Hall window.",
+       "mid": "Put a clear shield in the window and watch the stairs.",
+       "late": "Shoot any defender who crosses to Private Gallery.",
+       "say": "Two on Orange Stairs.",
+       "alt": "blackbeard",
+       "swap": "Bring your own shield to the window and stay mobile."
+      }
+     ],
+     "basis": "Three guides name the Vault walls as the main breach for this site. The operators and the order of steps are ours.",
+     "summary": "Find the denial behind Vault, open one wall, clear Ceramic Gallery and cut the door between Private Gallery and Meeting.",
+     "needs": "One hard breacher and somebody who can find the denial through the wall.",
+     "prep": "Drones go to Vault, Ceramic Gallery and the Private Gallery door.",
+     "early": "All five climb on the Vault side. Osa leaves for the Clock Hall window.",
+     "mid": "IQ removes the device, Hibana opens one wall, and Iana's hologram shows who is inside.",
+     "late": "Rauora closes the Meeting door with a panel and the team plants in Private Gallery.",
+     "beat": "A closed Vault with one denier and a passive anchor in Meeting.",
+     "planb": "If both walls stay closed, walk around to Archives while Hibana keeps firing at Vault.",
+     "why": "The panel on the Meeting door and the shield at Clock Hall split the defenders into two groups.",
+     "weak": "A defender who waits in Statue can reach the planter without using either door.",
+     "good": "Good when your team is patient and the defenders like to sit in Meeting."
+    },
+    {
+     "id": "emerald-plains-gallery-meeting-a-two-east-ropes",
+     "name": "Two East Ropes",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "coordinated",
+     "level": 3,
+     "evidence": "ranked",
+     "refs": [
+      "ss-gallery"
+     ],
+     "turns": [
+      {
+       "if": "The anchor leaves Meeting",
+       "do": "The rope player enters at once and holds the gallery door."
+      },
+      {
+       "if": "Library is contested",
+       "do": "Send one of the Archives players to help and delay the call."
+      }
+     ],
+     "say": [
+      "On the rope, not breaking yet.",
+      "Three, two, one, windows."
+     ],
+     "mistakes": [
+      "Breaking a window before everyone is ready.",
+      "Staying in the window after the first exchange."
+     ],
+     "bans": [
+      {
+       "op": "glaz",
+       "swap": "kali",
+       "change": "Kali covers the same line with one shot at a time and cannot see through smoke."
+      },
+      {
+       "op": "grim",
+       "swap": "nomad",
+       "change": "An Airjab in Clock Hall stops people but does not show where they are."
+      }
+     ],
+     "team": [
+      {
+       "op": "glaz",
+       "role": "intel",
+       "gear": "Smoke Grenade",
+       "also": "Call every defender who leaves Meeting by the hall.",
+       "job": "Hold the line from Library to the Meeting window.",
+       "prep": "Drone Library and Hunting Hall for a roamer.",
+       "early": "Enter Library after Deimos and lie at the inside balcony.",
+       "mid": "Shoot into Meeting when the windows break.",
+       "late": "Smoke Meeting and watch it through the thermal scope.",
+       "say": "One down in Meeting.",
+       "alt": "kali",
+       "swap": "Hold the same angle and keep your shots for sure targets."
+      },
+      {
+       "op": "grim",
+       "role": "flank",
+       "gear": "Claymore",
+       "also": "Leave the claymore on the balcony by Archives.",
+       "job": "Mark anyone who uses Clock Hall.",
+       "prep": "Drone the Orange Stairs before you climb.",
+       "early": "Rappel above the Clock Hall window.",
+       "mid": "Fire a hive into Clock Hall and call the marks.",
+       "late": "Keep the last hive for the stairs during the plant.",
+       "say": "Mark on the stairs.",
+       "alt": "nomad",
+       "swap": "Shoot Airjabs through the window onto the stair wall."
+      },
+      {
+       "op": "amaru",
+       "role": "entry",
+       "gear": "Stun Grenade",
+       "also": "Carry a spare hook for a quick exit if it fails.",
+       "job": "Enter Meeting by the east window at speed.",
+       "prep": "Drone Meeting and learn where the solid corner is.",
+       "early": "Wait outside under the Meeting window.",
+       "mid": "Throw a stun and hook in when Glaz calls the first hit.",
+       "late": "Hold the gallery door from inside Meeting.",
+       "say": "Hooking in now.",
+       "alt": "blackbeard",
+       "swap": "Break the window with the shield up and climb in slowly."
+      },
+      {
+       "op": "deimos",
+       "role": "clear",
+       "gear": "Frag Grenade",
+       "also": "Protect Glaz until Library is quiet.",
+       "job": "Take Library first, then join the Archives push.",
+       "prep": "Drone Library for traps at its outside door.",
+       "early": "Clear Library and Hunting Hall with Glaz behind you.",
+       "mid": "Hunt the last roamer with DeathMARK and stay near cover.",
+       "late": "Close the way from Hunting Hall during the plant.",
+       "say": "Tracking one in Hunting.",
+       "alt": "jackal",
+       "swap": "Follow footprints from Library instead and share pings."
+      },
+      {
+       "op": "sens",
+       "role": "support",
+       "gear": "Hard Breach Charge",
+       "also": "Open the Private Gallery hatch only if it helps a late plant.",
+       "job": "Walk in through Archives and screen the galleries.",
+       "prep": "Drone Archives and Statue for traps.",
+       "early": "Wait at the outside door of Archives with the drone ready.",
+       "mid": "Roll a screen across Statue so Private Gallery cannot see you.",
+       "late": "Screen the gallery door and plant in Meeting.",
+       "say": "Screen is up.",
+       "alt": "rauora",
+       "swap": "Block one gallery doorway with a panel instead of a screen."
+      }
+     ],
+     "basis": "The Siege Strats plan uses the Meeting window and the Clock Hall window together to squeeze the site. Our five, the Library angle and the order are ours.",
+     "summary": "Two players on ropes hold the east windows, one shoots across Fireplace from Library, and two walk in from Archives.",
+     "needs": "Good timing. All three groups must start within the same few seconds.",
+     "prep": "Drones go to Meeting, Clock Hall and Library. Agree on a countdown.",
+     "early": "The rope players wait above the windows without breaking them. Others clear Library.",
+     "mid": "On the call, all windows break and the Archives pair moves into Statue.",
+     "late": "The planter enters Meeting by the window once the solid wall corner is cleared.",
+     "beat": "Anchors who sit in Meeting and trust its solid wall.",
+     "planb": "If one rope player falls, the other goes up and the Archives pair turns to a slow clear.",
+     "why": "Meeting is seen from the east window and from Library, so its safe corner disappears.",
+     "weak": "Early noise ruins it. A defender in Hunting Hall can kill the Library player.",
+     "good": "Use it when the enemy denies Vault well and stacks Meeting."
+    },
+    {
+     "id": "emerald-plains-gallery-meeting-a-archive-walk",
+     "name": "Archive Walk",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "beginner",
+     "level": 1,
+     "evidence": "ranked",
+     "refs": [
+      "ss-gallery",
+      "gameplan"
+     ],
+     "turns": [
+      {
+       "if": "The door is burning",
+       "do": "Wait it out behind the shield and use the time to drone Clock Hall."
+      },
+      {
+       "if": "They push your back through Archives",
+       "do": "Striker turns around, the others keep walking."
+      }
+     ],
+     "say": [
+      "Next room, behind me.",
+      "Shield is in the door, plant."
+     ],
+     "mistakes": [
+      "Running past the shield to chase one kill.",
+      "Forgetting to leave somebody at the Archives door."
+     ],
+     "bans": [
+      {
+       "op": "montagne",
+       "swap": "blitz",
+       "change": "Blitz does not cover the whole doorway, so plant faster and flash the door."
+      },
+      {
+       "op": "twitch",
+       "swap": "thatcher",
+       "change": "Thatcher cannot shoot traps from far away, but he finds them through walls."
+      }
+     ],
+     "team": [
+      {
+       "op": "montagne",
+       "role": "entry",
+       "gear": "Smoke Grenade",
+       "also": "Tell the team who is hitting your shield.",
+       "job": "Lead through Archives and block the Meeting door at the end.",
+       "prep": "Drone the way from Archives to Statue.",
+       "early": "Extend the shield at the outside door and step in.",
+       "mid": "Stop in each doorway and call the corners.",
+       "late": "Stand in the Meeting door while the bomb is planted.",
+       "say": "They shoot from Statue.",
+       "alt": "blitz",
+       "swap": "Move faster, flash each corner and crouch at the Meeting door."
+      },
+      {
+       "op": "finka",
+       "role": "flex",
+       "gear": "Stun Grenade",
+       "also": "Carry the defuser and stay in the middle of the line.",
+       "job": "Keep the line healthy and plant.",
+       "prep": "Drone Private Gallery to know both bomb corners.",
+       "early": "Walk third and cover the side Montagne cannot see.",
+       "mid": "Boost when the line crosses into Private Gallery.",
+       "late": "Plant on the side away from Meeting.",
+       "say": "Planting now, cover me.",
+       "alt": "lion",
+       "swap": "Scan during the crossing instead of boosting."
+      },
+      {
+       "op": "sledge",
+       "role": "second",
+       "gear": "Frag Grenade",
+       "also": "Break the barricades so nobody has to stop.",
+       "job": "Trade for the shield and open soft walls.",
+       "prep": "Drone the walls between Statue and Private Gallery.",
+       "early": "Walk one step behind Montagne's shield.",
+       "mid": "Open a hammer hole to look at the corner behind the door.",
+       "late": "Throw a frag at whoever waits behind the bomb.",
+       "say": "Hole is open, look left.",
+       "alt": "buck",
+       "swap": "Make the hole by shotgun from a safer distance."
+      },
+      {
+       "op": "twitch",
+       "role": "intel",
+       "gear": "Claymore",
+       "also": "Leave a claymore at the Archives door.",
+       "job": "Remove traps and cameras in front of the group.",
+       "prep": "Send a shock drone through Archives.",
+       "early": "Destroy the camera or mine at the first doorway.",
+       "mid": "Shoot the traps in Statue before Montagne moves.",
+       "late": "Watch Clock Hall with the last drone.",
+       "say": "Doorway is clean.",
+       "alt": "iq",
+       "swap": "Walk close to the shield and call each device you see."
+      },
+      {
+       "op": "striker",
+       "role": "flank",
+       "gear": "Hard Breach Charge",
+       "also": "Listen for steps coming from Library.",
+       "job": "Make noise at Vault, then guard the group's back.",
+       "prep": "Drone Vault and see which wall is reinforced.",
+       "early": "Put the charge on a Vault wall and wait outside.",
+       "mid": "Blow it when the group is in Statue, even if it fails.",
+       "late": "Hold the Archives door against late defenders.",
+       "say": "Vault charge going off.",
+       "alt": "maverick",
+       "swap": "Burn a hole in Vault for the same pressure."
+      }
+     ],
+     "basis": "Ubisoft's video names the Archives door as one of the easiest entries, and Siege Strats sends a shield through it. We turned that into a simple group plan.",
+     "summary": "Follow one shield through Archives, clear the galleries room by room, and plant in Private Gallery.",
+     "needs": "A shield player who goes slowly and calls the next room.",
+     "prep": "Two drones in Archives, one in Statue, one at the Meeting door.",
+     "early": "Climb together and enter Archives. One player makes noise at Vault.",
+     "mid": "The shield stops at each doorway until the room behind it is cleared.",
+     "late": "Montagne stands in the Meeting door while a teammate plants.",
+     "beat": "Defenders who look only at Vault.",
+     "planb": "If the group is stopped in Statue, two players go out and enter at the opened Vault wall.",
+     "why": "The order never changes, so everybody knows where to look next.",
+     "weak": "Fire or gas in the doorway stops the whole line.",
+     "good": "Use it with a full group of new players or when nobody can hard breach well."
+    },
+    {
+     "id": "emerald-plains-gallery-meeting-d-vault-stays-shut",
+     "name": "Vault Stays Shut",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "ranked",
+     "level": 2,
+     "evidence": "ranked",
+     "refs": [
+      "gameplan",
+      "gamerant"
+     ],
+     "turns": [
+      {
+       "if": "They rope the east windows",
+       "do": "Ela moves to Meeting and leaves Clock Hall to the turret."
+      },
+      {
+       "if": "The jammers are gone",
+       "do": "Melusi and Mute step back before the charge goes off."
+      }
+     ],
+     "say": [
+      "Jammer on the right wall is gone.",
+      "Turret sees the planter."
+     ],
+     "mistakes": [
+      "Staying in Vault to shoot through the first hole.",
+      "Watching cameras with both Meeting players at the same time."
+     ],
+     "bans": [
+      {
+       "op": "mute",
+       "swap": "kaid",
+       "change": "A claw keeps its place alone, so you can hold Ceramic Gallery for longer."
+      },
+      {
+       "op": "maestro",
+       "swap": "echo",
+       "change": "A Yokai can stop the defuser too, but it needs its owner safe in Meeting."
+      }
+     ],
+     "team": [
+      {
+       "op": "mute",
+       "role": "deny",
+       "gear": "Nitro Cell",
+       "also": "Save one jammer for the Archives door.",
+       "job": "Jam both Vault walls and stay close to them.",
+       "prep": "Reinforce Vault and set jammers between the panels.",
+       "early": "Hold Ceramic Gallery and call lost drones.",
+       "mid": "Throw the Nitro Cell at the hole and leave.",
+       "late": "Hold the Private Gallery door from the Clock Hall side.",
+       "say": "Vault is open, leaving.",
+       "alt": "kaid",
+       "swap": "Put a claw over both walls and hold the same room."
+      },
+      {
+       "op": "melusi",
+       "role": "area",
+       "gear": "Impact Grenade",
+       "also": "Open a small path from Private Gallery to Meeting by impact.",
+       "job": "Slow the walk from Archives into the galleries.",
+       "prep": "Set Banshees in Archives and Ceramic Gallery.",
+       "early": "Stay in Statue and listen for the first scream.",
+       "mid": "Shoot at slowed players and step back a room.",
+       "late": "Join Meeting before the smoke lands.",
+       "say": "Banshee in Archives.",
+       "alt": "lesion",
+       "swap": "Spread mines along the same path and wait for the alarms."
+      },
+      {
+       "op": "maestro",
+       "role": "anchor",
+       "gear": "Barbed Wire",
+       "also": "Wire the door between the two bombs.",
+       "job": "Watch both bombs through the turrets from Meeting.",
+       "prep": "Put one Evil Eye in Private Gallery and one in Clock Hall.",
+       "early": "Sit behind the solid Meeting wall.",
+       "mid": "Laser gadgets and drones in the galleries.",
+       "late": "Stop the defuser with the laser and call the spot.",
+       "say": "Planter behind the bomb.",
+       "alt": "echo",
+       "swap": "Hang a Yokai in Private Gallery and save it for the plant."
+      },
+      {
+       "op": "ela",
+       "role": "flex",
+       "gear": "Deployable Shield",
+       "also": "Put the shield at the end of Clock Hall.",
+       "job": "Hold Clock Hall and the Orange Stairs.",
+       "prep": "Stick mines by the Clock Hall window and the stairs.",
+       "early": "Stand near the Private Gallery door.",
+       "mid": "Fight right after a mine goes off.",
+       "late": "Come behind the planter from Clock Hall.",
+       "say": "Mine at the window.",
+       "alt": "frost",
+       "swap": "Put mats under the window and at the top of the stairs."
+      },
+      {
+       "op": "thunderbird",
+       "role": "anchor2",
+       "gear": "Bulletproof Camera",
+       "also": "Place the camera so it sees the outside of Archives.",
+       "job": "Hold the east window and heal the Meeting group.",
+       "prep": "Set a Kóna Station behind the Meeting wall.",
+       "early": "Cover the window from the far corner.",
+       "mid": "Swap places with whoever comes back hurt.",
+       "late": "Peek with Maestro when he calls the planter.",
+       "say": "Station is up in Meeting.",
+       "alt": "doc",
+       "swap": "Heal by monitor and hold the same corner."
+      }
+     ],
+     "basis": "Ubisoft's video and GameRant both ask for reinforced and protected Vault walls and a closed Archives door. The five is ours.",
+     "summary": "Two layers protect Vault, traps slow Archives, and a turret in Private Gallery watches for the plant.",
+     "needs": "Somebody who stays with the jammers and someone who watches the turrets.",
+     "prep": "Reinforce both Vault walls and the hatch to Dining. Barricade the east windows.",
+     "early": "Two players hold the galleries, two play Meeting and one starts in Clock Hall.",
+     "mid": "Leave Vault when it opens and fight from the Private Gallery door.",
+     "late": "Use the Evil Eye on the planter and peek only while he moves.",
+     "beat": "Teams that commit to the outside breach.",
+     "planb": "If the galleries are lost, hold Meeting and make them plant in your line of fire.",
+     "why": "Vault and Archives are close together, so the same traps cover both ways inside.",
+     "weak": "The east windows are held by one player.",
+     "good": "A solid first choice when you do not know the enemy."
+    },
+    {
+     "id": "emerald-plains-gallery-meeting-d-kitchen-under-pink",
+     "name": "Kitchen Under Pink",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "coordinated",
+     "level": 3,
+     "evidence": "original",
+     "refs": [
+      "wiki",
+      "ss-gallery"
+     ],
+     "turns": [
+      {
+       "if": "They come by the windows and not through Vault",
+       "do": "Call the lower pair up at once."
+      },
+      {
+       "if": "Someone opens the Dining hatch from above",
+       "do": "Leave Kitchen, because they know about you."
+      }
+     ],
+     "say": [
+      "Three in Ceramic, go.",
+      "Coming up Orange Stairs, friendly."
+     ],
+     "mistakes": [
+      "Shooting before enough attackers are above you.",
+      "Staying below after the first burst."
+     ],
+     "bans": [
+      {
+       "op": "pulse",
+       "swap": "valkyrie",
+       "change": "A camera in Ceramic Gallery gives the same timing if nobody shoots it."
+      },
+      {
+       "op": "oryx",
+       "swap": "solis",
+       "change": "Solis must use the stairs, so she leaves Kitchen earlier."
+      }
+     ],
+     "team": [
+      {
+       "op": "pulse",
+       "role": "intel",
+       "gear": "Nitro Cell",
+       "also": "Listen at the Pantry breach while you wait.",
+       "job": "Read Ceramic Gallery through the ceiling and start the attack.",
+       "prep": "Open two small holes and mark where bomb cover is above.",
+       "early": "Wait in Kitchen beside the counters.",
+       "mid": "Throw the Nitro Cell up under the largest group.",
+       "late": "Go to Clock Hall and check the site with the sensor.",
+       "say": "Three hearts above me.",
+       "alt": "valkyrie",
+       "swap": "Watch a camera upstairs and give the call from Kitchen."
+      },
+      {
+       "op": "oryx",
+       "role": "roam",
+       "gear": "Barbed Wire",
+       "also": "Wire the bottom of the Orange Stairs.",
+       "job": "Follow the Nitro Cell with a fast return to the site.",
+       "prep": "Reinforce Vault, then walk down to Dining.",
+       "early": "Guard Pulse against anyone in Dining Hall.",
+       "mid": "Climb the open hatch when attackers look down.",
+       "late": "Hit the planter from the hatch side.",
+       "say": "Climbing the hatch.",
+       "alt": "solis",
+       "swap": "Guard Pulse and mark electronics, then use the stairs."
+      },
+      {
+       "op": "goyo",
+       "role": "area",
+       "gear": "Impact Grenade",
+       "also": "Keep the impact grenade for a new exit in Meeting.",
+       "job": "Hold attackers in Ceramic Gallery with fire.",
+       "prep": "Put a Volcán between Vault and Ceramic Gallery.",
+       "early": "Watch the Volcán from the Private Gallery door.",
+       "mid": "Shoot it when the first player passes.",
+       "late": "Burn the bomb corner with the second one.",
+       "say": "Fire in the doorway.",
+       "alt": "smoke",
+       "swap": "Throw gas at the same doorway and count the canisters."
+      },
+      {
+       "op": "skopos",
+       "role": "flex",
+       "gear": "Impact Grenade",
+       "also": "Use the parked shell as a camera on the Orange Stairs.",
+       "job": "Hold two places at once with two shells.",
+       "prep": "Park one shell in Clock Hall and one in Meeting.",
+       "early": "Start in the Clock Hall shell and show yourself.",
+       "mid": "Swap to Meeting when the window breaks.",
+       "late": "Swap back to surprise the planter from the hall.",
+       "say": "Swapping to Clock Hall.",
+       "alt": "vigil",
+       "swap": "Move between the two rooms on foot and stay off cameras."
+      },
+      {
+       "op": "castle",
+       "role": "anchor",
+       "gear": "Bulletproof Camera",
+       "also": "Place the camera over the Archives door.",
+       "job": "Close the east side so three can hold it.",
+       "prep": "Put panels on the Meeting window and the Clock Hall window.",
+       "early": "Hold Meeting behind the solid wall.",
+       "mid": "Call which panel is being broken.",
+       "late": "Stay alive until the lower pair arrives.",
+       "say": "East panels are still up.",
+       "alt": "rook",
+       "swap": "Barricade the windows by hand and give out armor."
+      }
+     ],
+     "basis": "The wiki says the south side of the Kitchen ceiling is the floor of Ceramic Gallery, and Siege Strats warns attackers of defenders below. We built the timing and the five around that.",
+     "summary": "Two defenders wait in Kitchen and hit attackers in Ceramic Gallery from below while three hold Meeting and Clock Hall.",
+     "needs": "Calm players below and one good camera above.",
+     "prep": "Open small holes in the south side of the Kitchen ceiling. Leave the Dining hatch open as a way back up for Oryx.",
+     "early": "The upper three show themselves at Vault and then step back.",
+     "mid": "Let the attackers fill Ceramic Gallery, then attack from below on one call.",
+     "late": "The lower pair comes up by the Orange Stairs and joins the retake.",
+     "beat": "Slow teams that gather in Ceramic Gallery before they push.",
+     "planb": "If someone clears Kitchen, both lower players go up through Dining and the hatch or the stairs.",
+     "why": "Attackers look at doors and windows. Few of them expect the floor.",
+     "weak": "Only three guns are upstairs. A rush through the east windows can win at once.",
+     "good": "Use it once or twice in a match, after they have shown the Vault breach."
+    },
+    {
+     "id": "emerald-plains-gallery-meeting-d-two-rooms-one-door",
+     "name": "Two Rooms, One Door",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "beginner",
+     "level": 1,
+     "evidence": "original",
+     "refs": [
+      "gamerant"
+     ],
+     "turns": [
+      {
+       "if": "They attack Meeting by the window",
+       "do": "One player from Private Gallery comes to the door, not into the room."
+      },
+      {
+       "if": "Someone shoots through the floor",
+       "do": "Move to the hard floor side and tell others where it was safe."
+      }
+     ],
+     "say": [
+      "Gallery needs one.",
+      "Door is clear, come through."
+     ],
+     "mistakes": [
+      "Two players leaving the same room at once.",
+      "Standing in the door between the rooms."
+     ],
+     "bans": [
+      {
+       "op": "rook",
+       "swap": "doc",
+       "change": "Heal people between fights instead of giving armor at the start."
+      },
+      {
+       "op": "tachanka",
+       "swap": "noor",
+       "change": "Noor shoots his fire through the wall, but he has only five projectiles."
+      }
+     ],
+     "team": [
+      {
+       "op": "rook",
+       "role": "anchor",
+       "gear": "Nitro Cell",
+       "also": "Tell everyone once that the armor is down.",
+       "job": "Hold the Private Gallery bomb from its far corner.",
+       "prep": "Drop armor and reinforce one Vault wall.",
+       "early": "Stay behind the bomb cover and watch Ceramic Gallery.",
+       "mid": "Throw the Nitro Cell if they gather in Statue.",
+       "late": "Move to Meeting only when two others are there.",
+       "say": "Armor is down.",
+       "alt": "doc",
+       "swap": "Hold the corner and heal others on call."
+      },
+      {
+       "op": "aruni",
+       "role": "support",
+       "gear": "Barbed Wire",
+       "also": "Punch a small rotate if the door gets blocked.",
+       "job": "Put laser gates on the ways into the site.",
+       "prep": "Place gates on the Archives door, the gallery door and the Meeting window.",
+       "early": "Hold Ceramic Gallery on Rook's other side.",
+       "mid": "Step back when a gate goes off and wait for it to return.",
+       "late": "Leave the gate in the middle door on.",
+       "say": "Gate in Archives is off.",
+       "alt": "kapkan",
+       "swap": "Put traps in the same doorways and call each blast."
+      },
+      {
+       "op": "sentry",
+       "role": "flex",
+       "gear": "Bulletproof Camera",
+       "also": "Watch the camera on the Clock Hall window.",
+       "job": "Be the player who crosses to the room under attack.",
+       "prep": "Reinforce the Vault wall Rook left open.",
+       "early": "Stand near the middle door on the gallery side.",
+       "mid": "Cross to Meeting when they call for help.",
+       "late": "Cover the door while others look at the bomb.",
+       "say": "Crossing to Meeting.",
+       "alt": "warden",
+       "swap": "Take the same middle place and watch through flashes."
+      },
+      {
+       "op": "tachanka",
+       "role": "area",
+       "gear": "Deployable Shield",
+       "also": "Use the shield in front of the Meeting bomb.",
+       "job": "Burn the entry that they push.",
+       "prep": "Barricade the Meeting window and reinforce a wall there.",
+       "early": "Hold Meeting together with Thorn's shells.",
+       "mid": "Bounce fire into the doorway they use.",
+       "late": "Cover the defuser with what is left.",
+       "say": "Burning the door.",
+       "alt": "noor",
+       "swap": "Fire through the wall at the same doorway."
+      },
+      {
+       "op": "thorn",
+       "role": "anchor2",
+       "gear": "Deployable Shield",
+       "also": "Tell others when a shell starts to spin.",
+       "job": "Protect the windows of Meeting and Clock Hall.",
+       "prep": "Put a shell near each east window.",
+       "early": "Hold Meeting from the solid wall.",
+       "mid": "Move a shell to the gallery door if windows stay quiet.",
+       "late": "Peek only after the shell bursts.",
+       "say": "Shell at the window.",
+       "alt": "frost",
+       "swap": "Put mats under the same windows."
+      }
+     ],
+     "basis": "Our own simple setup. GameRant advises securing Vault and the door from Archives, and we do both before anything else.",
+     "summary": "Close the outside, split two and three between the bombs, and help each other through the one door between them.",
+     "needs": "Players who stay in their room until someone calls.",
+     "prep": "Reinforce Vault and barricade the Archives door and the east windows.",
+     "early": "Three play Private Gallery and two play Meeting. Nobody goes to Library.",
+     "mid": "The room that is not attacked sends one player through the door.",
+     "late": "Fire and wire cover the bomb they attack.",
+     "beat": "Single attackers and slow drones.",
+     "planb": "If one room falls, all go to the other room and wait for the plant.",
+     "why": "There is one rule to remember, and help is always one door away.",
+     "weak": "Both rooms can be hit at the same time by a good team.",
+     "good": "Good for a first game on this map."
+    }
+   ]
+  },
+  {
+   "id": "emerald-plains-bar-lounge",
+   "name": "Bar and Lounge",
+   "floor": "1F",
+   "rooms": [
+    "Bar",
+    "Lounge"
+   ],
+   "overview": "The two bombs stand in neighbouring rooms on the west side of the ground floor. Attackers use Bar Stock on one end and Pool on the other, and both touch the outside. Everything above Lounge can be opened, so the team that holds Administration and Meeting can hurt the site without entering it.",
+   "key": [
+    "Bar Stock. It has its own outside door and shares two soft walls and a door with Bar.",
+    "Pool. Its big wooden door leads outside and its double doorway opens straight into Lounge.",
+    "The bar counters. They give the best cover for a plant in Bar, close to the Bar Stock walls.",
+    "The hatch above Bar. It opens from Hunting Hall next to the door to West Fountain.",
+    "Administration and Meeting. The whole Lounge ceiling lies under them and can be opened."
+   ],
+   "attack": {
+    "mistakes": [
+     "Walking through the Bar Stock door while the walls on both sides are still closed.",
+     "Planting by the record player in Lounge with defenders still above in Meeting.",
+     "Opening the hatch over Bar and then leaving it alone."
+    ],
+    "counter": [
+     {
+      "if": "The Bar Stock walls are electrified",
+      "do": "Take the device out from inside Bar Stock, or open the unreinforced Pool side."
+     },
+     {
+      "if": "Two defenders stay in Administration and Meeting",
+      "do": "Clear upstairs with three players first. Otherwise they shoot you through the Lounge ceiling."
+     },
+     {
+      "if": "Lounge is empty",
+      "do": "They wait in Dining Hall behind its soft wall. Use a grenade there before you walk in."
+     }
+    ],
+    "plan": "Take one outside room first, Bar Stock or Pool, and open a wall from there. Add pressure from the floor above so the Lounge defenders cannot settle behind furniture.",
+    "intel": "A drone in Bar Stock shows how many people hold the walls. A second one in Fireplace shows help coming from the rest of the house.",
+    "entry": "Break the wooden door of Pool and check behind the pool table from outside. The room offers little cover, so do not cross it alone.",
+    "utility": "Clear shields and wire at the doorway from Pool to Lounge before you spend smoke. Smoke is for the bar counters.",
+    "breach": "The walls between Bar Stock and Bar are the main breach. The soft walls from Pool to Bar are the second and hit the same bomb from behind.",
+    "vertical": "Open the floor in Administration and Meeting to shoot into Lounge. Hunting Hall itself has a hard floor, so only its hatch helps you above Bar.",
+    "flank": "Watch West Fountain. Defenders who leave by Fireplace come back through it and stand behind a player in Bar.",
+    "time": "Use the first minute for Bar Stock or for the upper floor, not both. The breach should be open with 1:15 left.",
+    "plant": "Plant behind the bar counter on the Bar Stock side, where your team outside can still see the bomb.",
+    "post": "Hold Bar Stock from outside and keep one player in Pool. The defenders have to pass a counter to reach the defuser.",
+    "switch": "If Bar Stock is full of gadgets, move two players to Pool and open the Bar walls from there.",
+    "solo": "Open the hatch in Hunting Hall early and stay there. You block one rotation and you see the door to West Fountain."
+   },
+   "defend": {
+    "walls": [
+     {
+      "what": "The two walls between Bar Stock and Bar",
+      "why": "They are the fastest way to the bar counters",
+      "who": "Kaid, Bandit or Mute with one helper"
+     },
+     {
+      "what": "The two walls between Pool and Bar",
+      "why": "They open the back of everyone who faces Bar Stock",
+      "who": "Two players after the Bar Stock walls are done"
+     },
+     {
+      "what": "The hatch above Bar",
+      "why": "It stops explosives and shots from Hunting Hall",
+      "who": "The player who starts upstairs"
+     }
+    ],
+    "mistakes": [
+     "Five defenders on the ground floor while attackers open the ceiling.",
+     "Hiding behind the pool table, where the outside door looks straight at you.",
+     "Reinforcing the wall to Dining Hall and closing your own exit."
+    ],
+    "adapt": [
+     {
+      "if": "They break the Pool door early",
+      "do": "Hold the double doorway from Lounge and do not go into Pool."
+     },
+     {
+      "if": "The Bar Stock wall opens",
+      "do": "Leave the counters and defend from West Fountain and Lounge."
+     },
+     {
+      "if": "They clear Administration",
+      "do": "Move out of the middle of Lounge and send help up by the Fountain Stairs or the Green Stairs."
+     },
+     {
+      "if": "They open the hatch above Bar",
+      "do": "Stay away from the West Fountain door and shoot the hatch only when someone looks down."
+     }
+    ],
+    "plan": "Protect the walls of Bar Stock and slow the walk from Pool. Keep at least one player upstairs, because the ceiling of Lounge belongs to whoever stands on it.",
+    "openings": "Open the wall from Lounge to Dining Hall. It gives both bombs a way out that attackers rarely watch.",
+    "hatches": "Reinforce the hatch above Bar. If it stays soft, attackers drop grenades on the counters.",
+    "vertical": "From Administration you can shoot attackers in Pool and Lounge through the floor. Make holes in the prep phase.",
+    "intel": "The camera spot over the Pool door tells you about half of all attacks. Put the second camera in Hunting Hall.",
+    "deny": "Protect the two walls between Bar Stock and Bar. One wall can be left with a mirror or a hole to see into Bar Stock.",
+    "area": "Slow the double doorway between Pool and Lounge with wire or mines. Keep the gas for the bar counters.",
+    "roam": "The roamer belongs to Administration. He can fall back by the Green Stairs into Mud Room and return to Lounge.",
+    "anchor": "Anchor near the West Fountain door in Bar. You see both the counters and the way into Lounge.",
+    "late": "When the smoke covers the counters, shoot along the floor behind them. Most plants happen there.",
+    "retake": "Use West Fountain and Lounge at the same moment. A player from Dining Hall can add a third line through the open wall.",
+    "solo": "Hold Lounge from the Dining Hall side of the wall. You are hard to reach from Pool and you can leave."
+   },
+   "ops": {
+    "attack": [
+     {
+      "op": "thermite",
+      "why": "Two walls between Bar Stock and Bar need a wide opening for a safe plant."
+     },
+     {
+      "op": "capitao",
+      "why": "His fire empties the space behind the bar counters without exposing him."
+     },
+     {
+      "op": "flores",
+      "why": "A Ratero can drive from Pool into Lounge and clear the wire at the doorway."
+     },
+     {
+      "op": "kali",
+      "why": "From Bar Stock's outside door she shoots a lance into the wall denial."
+     },
+     {
+      "op": "solid-snake",
+      "why": "His radar shows from Pool whether Lounge is held or empty."
+     }
+    ],
+    "defend": [
+     {
+      "op": "kaid",
+      "why": "His claws hold both Bar Stock walls while he stands near West Fountain."
+     },
+     {
+      "op": "mozzie",
+      "why": "His pests stop the drones that come by Pool and Bar Stock early in the round."
+     },
+     {
+      "op": "smoke",
+      "why": "The bar counters are a small plant spot that gas fills completely."
+     },
+     {
+      "op": "alibi",
+      "why": "A hologram in Pool draws shots from people who enter by the outside door."
+     },
+     {
+      "op": "echo",
+      "why": "A Yokai above the counters can stop the defuser again and again."
+     }
+    ]
+   },
+   "audio": [
+    {
+     "hear": "Heavy wood breaking on the west side",
+     "means": "Someone opened the Pool door from the garden",
+     "do": "Turn to the double doorway in Lounge and stay out of Pool."
+    },
+    {
+     "hear": "Shots above and dust falling in Lounge",
+     "means": "Attackers own Administration or Meeting",
+     "do": "Leave the centre of the room and call upstairs."
+    },
+    {
+     "hear": "A hatch blast near Bar",
+     "means": "Hunting Hall is taken",
+     "do": "Move the anchor away from the West Fountain door."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Which floor above this site cannot be opened by shooting, apart from its hatch?",
+     "options": [
+      "Administration",
+      "Hunting Hall",
+      "Meeting",
+      "All three can be opened"
+     ],
+     "right": 1,
+     "why": "Hunting Hall has a hard floor. Only its hatch leads down to Bar."
+    },
+    {
+     "q": "Why is a plant behind the bar counters popular with attackers?",
+     "options": [
+      "The counters cannot be destroyed or climbed",
+      "Defenders cannot enter Bar after a breach",
+      "It is the only place in Bar where the defuser works",
+      "Teammates in Bar Stock can see and cover the bomb there"
+     ],
+     "right": 3,
+     "why": "The counters stand close to the Bar Stock walls, so the outside group protects the defuser."
+    },
+    {
+     "q": "You defend Lounge. Which exit do attackers from Pool rarely see?",
+     "options": [
+      "An opened wall into Dining Hall",
+      "The double doorway to Pool",
+      "The outside door of Bar Stock",
+      "The hatch above Bar"
+     ],
+     "right": 0,
+     "why": "Lounge shares a soft wall with Dining Hall on the side away from Pool."
+    },
+    {
+     "q": "Attackers hold Administration. Which part of the site is in danger first?",
+     "options": [
+      "The Bar counters",
+      "Bar Stock",
+      "The middle of Lounge",
+      "West Fountain"
+     ],
+     "right": 2,
+     "why": "The Lounge ceiling lies under Administration and Meeting and all of it can be opened."
+    }
+   ],
+   "sense": [
+    {
+     "side": "attack",
+     "state": "Bar Stock is yours and one wall is open. 4 against 4, one minute left. Shots come through the Lounge ceiling from above, so at least one defender is in Meeting.",
+     "ask": "Do you deal with the upstairs player or plant now?",
+     "options": [
+      {
+       "do": "Smoke the counters and plant now",
+       "good": "The Bar counters are not under Meeting, so the upstairs gun cannot reach the planter",
+       "bad": "The other three can still push from West Fountain",
+       "mark": 3
+      },
+      {
+       "do": "Send one player up the outside to Meeting",
+       "good": "The upstairs defender is forced to turn",
+       "bad": "You plant with one gun less and lose about 20 seconds",
+       "mark": 2
+      },
+      {
+       "do": "Move everyone to Pool and enter Lounge",
+       "good": "You surprise the players who face Bar Stock",
+       "bad": "You walk under the one gun you know about",
+       "mark": 1
+      }
+     ],
+     "more": "The upstairs defender covers Lounge and not Bar. Use the bomb he cannot see.",
+     "flip": "If the hatch above Bar is open and the noise comes from Hunting Hall, clear it before you plant."
+    },
+    {
+     "side": "defend",
+     "state": "You are alone in Administration. Two attackers break the Pool door below you. Your team holds Bar and Lounge with three. 1:50 left, 4 against 5.",
+     "ask": "How do you use your position?",
+     "options": [
+      {
+       "do": "Shoot through your prepared hole when they cross Pool, then change place",
+       "good": "They have little cover in Pool",
+       "bad": "You show that you are upstairs",
+       "mark": 3
+      },
+      {
+       "do": "Stay quiet and keep the floor for the end",
+       "good": "You are a surprise during the plant",
+       "bad": "Your team fights Pool without help",
+       "mark": 2
+      },
+      {
+       "do": "Go down the Green Stairs and attack from Mud Room",
+       "good": "You can hit them from the side",
+       "bad": "The upper floor is empty and they can take it",
+       "mark": 1
+      }
+     ],
+     "more": "Pool has almost no cover, so early damage from above is worth being seen. Changing place matters as much as the shots.",
+     "flip": "If you hear a third attacker on the balcony outside, stay quiet and hold the stairs instead."
+    }
+   ],
+   "strategies": [
+    {
+     "id": "emerald-plains-bar-lounge-a-behind-the-counter",
+     "name": "Behind the Counter",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "ranked",
+     "level": 2,
+     "evidence": "ranked",
+     "refs": [
+      "gameplan",
+      "gamerant"
+     ],
+     "turns": [
+      {
+       "if": "Gas fills the counter",
+       "do": "Wait for it to end and count the canisters aloud."
+      },
+      {
+       "if": "The hatch above is still soft",
+       "do": "Dokkaebi opens it and shoots the corner by West Fountain."
+      }
+     ],
+     "say": [
+      "Counter is burning, wait.",
+      "Planting behind the bar, hold the breach."
+     ],
+     "mistakes": [
+      "Planting on the far side of the counter, where only defenders see you.",
+      "All four players standing in Bar Stock when a Nitro Cell comes in."
+     ],
+     "bans": [
+      {
+       "op": "maverick",
+       "swap": "thermite",
+       "change": "Thermite opens a full wall but needs the denial to be gone first."
+      },
+      {
+       "op": "capitao",
+       "swap": "zofia",
+       "change": "Zofia clears the counter with impacts but cannot hold people away from it."
+      }
+     ],
+     "team": [
+      {
+       "op": "maverick",
+       "role": "second",
+       "gear": "Stun Grenade",
+       "also": "Burn a small line first to see who holds the counters.",
+       "job": "Open a wall between Bar Stock and Bar with the torch.",
+       "prep": "Drone Bar Stock and check its corners.",
+       "early": "Enter Bar Stock after Kali clears the door.",
+       "mid": "Burn a low gap big enough to crouch through.",
+       "late": "Throw a stun over the counter before the planter enters.",
+       "say": "Gap is ready, crouch.",
+       "alt": "thermite",
+       "swap": "Use the charge when Kali says the device is dead."
+      },
+      {
+       "op": "kali",
+       "role": "support",
+       "gear": "Smoke Grenade",
+       "also": "Use the long scope on the West Fountain door.",
+       "job": "Destroy the denial behind the Bar Stock walls.",
+       "prep": "Drone Bar to see where the devices sit.",
+       "early": "Stay outside the Bar Stock door as cover.",
+       "mid": "Fire a lance into the wall beside the device.",
+       "late": "Smoke the West Fountain side of Bar.",
+       "say": "Lance in, device gone.",
+       "alt": "thatcher",
+       "swap": "Scan the wall and switch the device off with an EMP."
+      },
+      {
+       "op": "capitao",
+       "role": "clear",
+       "gear": "Hard Breach Charge",
+       "also": "Keep the Hard Breach Charge for the hatch or a second wall.",
+       "job": "Push people out from behind the counters.",
+       "prep": "Drone the space behind both counters.",
+       "early": "Watch the back of the group in the garden.",
+       "mid": "Send a fire bolt behind the first counter.",
+       "late": "Send a smoke bolt to the Lounge doorway.",
+       "say": "Fire is on the counter.",
+       "alt": "fuze",
+       "swap": "Put cluster charges on the soft Pool wall instead."
+      },
+      {
+       "op": "dokkaebi",
+       "role": "flank",
+       "gear": "Breach Charge",
+       "also": "Listen for ringing from the hatch and call it.",
+       "job": "Take Hunting Hall and use the hatch above Bar.",
+       "prep": "Drone Hunting Hall and the Library balcony.",
+       "early": "Climb to Library and walk to the hatch quietly.",
+       "mid": "Call the phones when the wall opens and look down.",
+       "late": "Shoot anyone who comes to the counter from West Fountain.",
+       "say": "Phones are ringing in Bar.",
+       "alt": "zero",
+       "swap": "Fire an Argus camera at the hatch and use its laser on gadgets."
+      },
+      {
+       "op": "lion",
+       "role": "entry",
+       "gear": "Frag Grenade",
+       "also": "Throw the frag into the far corner of Bar Stock.",
+       "job": "Enter first and hold Bar from inside.",
+       "prep": "Drone the door from West Fountain.",
+       "early": "Break the Bar Stock door and clear the room.",
+       "mid": "Scan, then step through the gap toward the counter.",
+       "late": "Stand between the planter and the Lounge doorway.",
+       "say": "Scan starts now.",
+       "alt": "nokk",
+       "swap": "Skip the scan and enter silently while others shoot."
+      }
+     ],
+     "basis": "Ubisoft's video recommends a hard breach on the Bar Stock wall and a plant behind the bar. GameRant names the same walls. The five is ours.",
+     "summary": "Take Bar Stock from outside, open one wall, burn the counters and plant behind them.",
+     "needs": "A hard breacher and one player who can clear the counters without walking in.",
+     "prep": "Drones go into Bar Stock, Bar and Hunting Hall. Find the denial and the camera in Bar.",
+     "early": "Four players gather at the Bar Stock door. Dokkaebi enters Hunting Hall from the Library balcony.",
+     "mid": "Kali removes the denial, Maverick opens the wall, and Capitao burns the counters.",
+     "late": "Plant on the Bar Stock side of the counter and leave the building.",
+     "beat": "Defenders who lie behind the counters with a shield.",
+     "planb": "If Bar Stock cannot be entered, break the Pool door and use the soft walls from there.",
+     "why": "The plant spot is a few steps from the outside wall, so nobody has to cross the site.",
+     "weak": "A Yokai or gas on the counter can waste all the time you have.",
+     "good": "Best when you have a strong breacher and the upper floor is quiet."
+    },
+    {
+     "id": "emerald-plains-bar-lounge-a-ceiling-over-the-records",
+     "name": "Ceiling Over the Records",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "coordinated",
+     "level": 3,
+     "evidence": "original",
+     "refs": [
+      "wiki",
+      "gameplan"
+     ],
+     "turns": [
+      {
+       "if": "A defender holds Clock Hall",
+       "do": "Leave one player at the Meeting door and keep working on the floor."
+      },
+      {
+       "if": "Lounge moves into Dining Hall",
+       "do": "Open the floor of Meeting above the hall as well."
+      }
+     ],
+     "say": [
+      "Record corner is open.",
+      "Pool, you can walk in."
+     ],
+     "mistakes": [
+      "Cutting the floor under your own feet beside a window.",
+      "Leaving Pool with no player, so defenders escape there."
+     ],
+     "bans": [
+      {
+       "op": "buck",
+       "swap": "sledge",
+       "change": "Sledge opens single holes. Tell him the exact corner before he hits the floor."
+      },
+      {
+       "op": "flores",
+       "swap": "twitch",
+       "change": "Twitch clears wire and traps but opens nothing."
+      }
+     ],
+     "team": [
+      {
+       "op": "buck",
+       "role": "vertical",
+       "gear": "Stun Grenade",
+       "also": "Leave a safe strip of floor to walk on.",
+       "job": "Open the Lounge ceiling from Meeting.",
+       "prep": "Drone Meeting and find the record player below on your map.",
+       "early": "Clear Meeting from the east window or Clock Hall with Jackal.",
+       "mid": "Shoot long gaps over the record player corner.",
+       "late": "Keep shooting at the doorway to Bar.",
+       "say": "Gap over the records.",
+       "alt": "sledge",
+       "swap": "Hammer single holes at the same corner and throw frags."
+      },
+      {
+       "op": "ash",
+       "role": "second",
+       "gear": "Claymore",
+       "also": "Put the claymore by the Library door when you leave it.",
+       "job": "Open the Administration floor over the Pool side of Lounge.",
+       "prep": "Drone Administration and the Waiting wall.",
+       "early": "Enter by the CEO window and clear toward Administration.",
+       "mid": "Fire breaching rounds into the floor near the Pool side.",
+       "late": "Hold the hole and watch the double doorway.",
+       "say": "Floor open over the doorway.",
+       "alt": "zofia",
+       "swap": "Use impact grenades on the floor and keep a concussion for the entry."
+      },
+      {
+       "op": "jackal",
+       "role": "clear",
+       "gear": "Frag Grenade",
+       "also": "Share pings from the tracks in Clock Hall.",
+       "job": "Remove the roamer upstairs before the floor work starts.",
+       "prep": "Drone Hunting Hall and Clock Hall.",
+       "early": "Scan the first footprints you find in Clock Hall.",
+       "mid": "Hold the Orange Stairs while the others open the floor.",
+       "late": "Drop outside and enter Pool behind Flores.",
+       "say": "Tracks to Hunting Hall.",
+       "alt": "deimos",
+       "swap": "Mark the roamer and hunt him with the same timing."
+      },
+      {
+       "op": "flores",
+       "role": "support",
+       "gear": "Stun Grenade",
+       "also": "Keep one Ratero for a shield behind the bar.",
+       "job": "Clear the Pool doorway with explosive drones.",
+       "prep": "Drone Pool and look at the double doorway.",
+       "early": "Wait at the wooden door and make some noise.",
+       "mid": "Drive a Ratero into the wire at the doorway.",
+       "late": "Break in with Jackal and clear the Bar doorway.",
+       "say": "Ratero at the doorway.",
+       "alt": "twitch",
+       "swap": "Destroy wire and traps with a shock drone."
+      },
+      {
+       "op": "amaru",
+       "role": "flex",
+       "gear": "Hard Breach Charge",
+       "also": "Open the Bar hatch if Lounge is too crowded.",
+       "job": "Carry the defuser and change floors quickly.",
+       "prep": "Drone Pool and keep that drone alive.",
+       "early": "Climb with the hook and hold the Waiting side.",
+       "mid": "Protect Ash from Music Hall while she works.",
+       "late": "Jump outside, enter Pool and plant by the record player.",
+       "say": "Coming down to Pool.",
+       "alt": "finka",
+       "swap": "Walk down by the balcony earlier and boost the entry."
+      }
+     ],
+     "basis": "The wiki describes the whole Lounge ceiling as soft, under Administration and Meeting. The plan to clear upstairs first and finish through Pool is ours.",
+     "summary": "Take the upper floor, open the Lounge ceiling, then send two players through Pool into an empty room.",
+     "needs": "Two players who open floors and good calls between upstairs and downstairs.",
+     "prep": "Drones go to Administration, Meeting and Hunting Hall. Leave one in Pool for later.",
+     "early": "Four players climb and clear Administration and Meeting. One waits outside Pool.",
+     "mid": "Open long gaps above Lounge and make the record player corner unsafe.",
+     "late": "Two players drop back outside and enter through Pool to plant in Lounge.",
+     "beat": "A ground floor stack behind furniture in Lounge.",
+     "planb": "If upstairs takes longer than 90 seconds, plant in Bar through the hatch side instead.",
+     "why": "Defenders cannot shoot up as easily as you shoot down, and Pool falls when Lounge is empty.",
+     "weak": "It needs time. Gas and barbed wire in the Pool doorway cost the last seconds.",
+     "good": "Good against defenders who do not leave anybody upstairs."
+    },
+    {
+     "id": "emerald-plains-bar-lounge-a-garden-party",
+     "name": "Garden Party",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "beginner",
+     "level": 1,
+     "evidence": "ranked",
+     "refs": [
+      "gameplan"
+     ],
+     "turns": [
+      {
+       "if": "Shots come from above",
+       "do": "Stay near the walls of Pool and keep moving to Lounge."
+      },
+      {
+       "if": "Bar Stock is free",
+       "do": "The pair walks in and holds the door to Bar."
+      }
+     ],
+     "say": [
+      "Bar Stock goes first.",
+      "Pool group, walk now."
+     ],
+     "mistakes": [
+      "Both groups entering at the same second without looking.",
+      "Standing around the pool table."
+     ],
+     "bans": [
+      {
+       "op": "ying",
+       "swap": "blitz",
+       "change": "Blitz flashes one direction only, so check the corners behind his shield."
+      },
+      {
+       "op": "gridlock",
+       "swap": "nomad",
+       "change": "Nomad covers two doors with Airjabs instead of a floor."
+      }
+     ],
+     "team": [
+      {
+       "op": "ying",
+       "role": "entry",
+       "gear": "Smoke Grenade",
+       "also": "Keep one Candela for the plant.",
+       "job": "Lead the group from Pool into Lounge.",
+       "prep": "Drone Lounge and see where the furniture stands.",
+       "early": "Wait at the wooden door until Bar Stock is loud.",
+       "mid": "Roll a Candela through the double doorway and follow it.",
+       "late": "Smoke the doorway that leads to Bar.",
+       "say": "Candela out, eyes closed.",
+       "alt": "blitz",
+       "swap": "Flash with the shield and stay in front."
+      },
+      {
+       "op": "blackbeard",
+       "role": "second",
+       "gear": "Frag Grenade",
+       "also": "Use the shield to break thin walls to Bar if you get stuck.",
+       "job": "Hold the double doorway with a raised shield.",
+       "prep": "Drone the ceiling holes above Pool.",
+       "early": "Break the wooden door from the side.",
+       "mid": "Follow Ying and watch the Bar doorway.",
+       "late": "Stand in front of the planter with the shield up.",
+       "say": "I block the Bar door.",
+       "alt": "osa",
+       "swap": "Place a clear shield in the doorway and shoot past it."
+      },
+      {
+       "op": "gridlock",
+       "role": "flex",
+       "gear": "Smoke Grenade",
+       "also": "Carry the defuser and plant when Lounge is quiet.",
+       "job": "Close the way from Mud Room to Lounge.",
+       "prep": "Drone Mud Room and the Green Stairs.",
+       "early": "Enter Pool last and look at the Mud Room wall.",
+       "mid": "Throw Trax at the small Mud Room door.",
+       "late": "Plant near the Pool side of Lounge.",
+       "say": "Mud Room is blocked.",
+       "alt": "nomad",
+       "swap": "Shoot an Airjab over that door instead."
+      },
+      {
+       "op": "striker",
+       "role": "breach",
+       "gear": "Stun Grenade",
+       "also": "Go to Pool if your partner falls.",
+       "job": "Make the attack on Bar Stock look real.",
+       "prep": "Drone Bar Stock and look for traps.",
+       "early": "Break the Bar Stock door and throw a stun.",
+       "mid": "Shoot at the walls and keep the defenders busy.",
+       "late": "Hold the Bar door from Bar Stock.",
+       "say": "Bar Stock is loud.",
+       "alt": "thermite",
+       "swap": "Open one wall for real if it is not protected."
+      },
+      {
+       "op": "solid-snake",
+       "role": "intel",
+       "gear": "Impact EMP Grenade",
+       "also": "Pick up dropped gadgets for the plant.",
+       "job": "Tell the Pool group how many people wait in Lounge.",
+       "prep": "Check the garden doors with a drone.",
+       "early": "Use the radar beside the Bar Stock door.",
+       "mid": "Call contacts in Bar and Lounge before the group walks.",
+       "late": "Watch the West Fountain door through Bar.",
+       "say": "Two contacts in Lounge.",
+       "alt": "grim",
+       "swap": "Send a hive into Bar and call what it marks."
+      }
+     ],
+     "basis": "Ubisoft's video calls Pool and Bar Stock the best entrances to this site. The simple split and the five are ours.",
+     "summary": "Three players break into Pool while two make noise in Bar Stock. The group in Pool walks into Lounge together.",
+     "needs": "A clear countdown. No special breaching is needed.",
+     "prep": "One drone in Pool, one in Lounge, one in Bar Stock.",
+     "early": "Split three and two at the garden. Nobody enters yet.",
+     "mid": "The Bar Stock pair shoots and breaks its door. Ten seconds later the Pool group walks in.",
+     "late": "Smoke the Bar doorway and plant in Lounge near the Pool side.",
+     "beat": "Defenders who all turn to the first noise.",
+     "planb": "If Pool is too dangerous, the three join the pair in Bar Stock and plant in Bar.",
+     "why": "Both entries are outside doors close to each other, so help arrives quickly.",
+     "weak": "Traps in the doorway and a gun above in Administration.",
+     "good": "Good for a team that knows few details of the map."
+    },
+    {
+     "id": "emerald-plains-bar-lounge-d-stock-exchange",
+     "name": "Stock Exchange",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "ranked",
+     "level": 2,
+     "evidence": "ranked",
+     "refs": [
+      "gamerant",
+      "gameplan"
+     ],
+     "turns": [
+      {
+       "if": "They go upstairs instead",
+       "do": "Mozzie calls it and one Lounge player goes up the Green Stairs."
+      },
+      {
+       "if": "The Bar hatch opens",
+       "do": "Move away from the West Fountain door and fight from Lounge."
+      }
+     ],
+     "say": [
+      "Bandit is still on the wall.",
+      "Planter behind the first counter."
+     ],
+     "mistakes": [
+      "Tricking the wall while someone stands in Pool behind you.",
+      "Two players behind the same counter."
+     ],
+     "bans": [
+      {
+       "op": "bandit",
+       "swap": "mute",
+       "change": "Mute blocks the charge without standing next to the wall, but he cannot trick a second try."
+      },
+      {
+       "op": "mozzie",
+       "swap": "caveira",
+       "change": "Caveira surprises drones' owners but gives no camera."
+      }
+     ],
+     "team": [
+      {
+       "op": "bandit",
+       "role": "deny",
+       "gear": "Barbed Wire",
+       "also": "Listen for the outside door of Bar Stock.",
+       "job": "Stop the breach between Bar Stock and Bar.",
+       "prep": "Reinforce both walls and put a battery on each.",
+       "early": "Stand by the counter and listen at the wall.",
+       "mid": "Trick the wall once, then leave to West Fountain.",
+       "late": "Shoot low along the counter from the fountain door.",
+       "say": "I tricked the left wall.",
+       "alt": "mute",
+       "swap": "Put jammers between the walls and hold West Fountain."
+      },
+      {
+       "op": "alibi",
+       "role": "shallow",
+       "gear": "Proximity Alarm",
+       "also": "Put an alarm at the Mud Room door.",
+       "job": "Make Pool confusing for the first person inside.",
+       "prep": "Set one hologram in Pool and one in the double doorway.",
+       "early": "Watch Pool from the Lounge corner.",
+       "mid": "Call who shot a hologram and where he is.",
+       "late": "Hold the Lounge doorway to Bar.",
+       "say": "Hologram hit in Pool.",
+       "alt": "denari",
+       "swap": "Link lasers across the double doorway instead."
+      },
+      {
+       "op": "mozzie",
+       "role": "intel",
+       "gear": "Nitro Cell",
+       "also": "Drop the Nitro Cell through the hatch if they plant below.",
+       "job": "Own Hunting Hall and the hatch above Bar.",
+       "prep": "Shoot pests at Pool, Bar Stock and Library.",
+       "early": "Stay in Hunting Hall near the hatch.",
+       "mid": "Use a captured drone to look at Bar Stock.",
+       "late": "Open the hatch yourself for the last push.",
+       "say": "I have their drone.",
+       "alt": "valkyrie",
+       "swap": "Hide cameras outside Bar Stock and by Library."
+      },
+      {
+       "op": "lesion",
+       "role": "area",
+       "gear": "Bulletproof Camera",
+       "also": "Place the camera toward the Pool door.",
+       "job": "Slow everyone between Pool and Lounge.",
+       "prep": "Throw mines at the wooden door and the double doorway.",
+       "early": "Hold Lounge from beside the Dining Hall wall.",
+       "mid": "Add mines near the counter as they recharge.",
+       "late": "Shoot from Dining Hall through the opened wall.",
+       "say": "Needle in Pool.",
+       "alt": "ela",
+       "swap": "Use Grzmot mines at the doorway and swing after a blast."
+      },
+      {
+       "op": "rook",
+       "role": "anchor",
+       "gear": "Impact Grenade",
+       "also": "Open the wall to Dining Hall by impact.",
+       "job": "Hold Bar from the West Fountain door.",
+       "prep": "Drop armor and reinforce the hatch from above with Mozzie.",
+       "early": "Watch the doorway between Bar and Lounge.",
+       "mid": "Cover Bandit when he leaves the wall.",
+       "late": "Peek the counter together with Bandit.",
+       "say": "Leaving through the fountain.",
+       "alt": "doc",
+       "swap": "Play the same door and heal Bandit after the breach."
+      }
+     ],
+     "basis": "GameRant tells defenders to reinforce the Bar hatch and secure the walls from Lounge, Pool and Bar Stock. Ubisoft's video adds denial from the hatch above. The five is ours.",
+     "summary": "Hold both walls of Bar Stock, slow Pool with mines, and keep one player above the hatch.",
+     "needs": "A patient wall denier and one player who can live upstairs alone.",
+     "prep": "Reinforce the Bar Stock walls, the Pool walls and the hatch. Open Lounge toward Dining Hall.",
+     "early": "Bandit stays by the wall, Alibi watches Pool and Mozzie takes Hunting Hall.",
+     "mid": "When a wall opens, leave the counters and hold from West Fountain and Lounge.",
+     "late": "Attack the counters from two sides during the plant.",
+     "beat": "Teams that put all their utility into Bar Stock.",
+     "planb": "If Pool falls first, Bandit leaves the wall and all fight from Dining Hall and Fireplace.",
+     "why": "Attackers need the counter, and every defender can see it from another side.",
+     "weak": "Administration is open, so Lounge can be hit from above.",
+     "good": "A good default against a team with one hard breacher."
+    },
+    {
+     "id": "emerald-plains-bar-lounge-d-upstairs-lounge",
+     "name": "Upstairs Lounge",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "coordinated",
+     "level": 3,
+     "evidence": "original",
+     "refs": [
+      "wiki",
+      "gameplan"
+     ],
+     "turns": [
+      {
+       "if": "They breach Bar Stock",
+       "do": "One upper player goes to the hatch in Hunting Hall at once."
+      },
+      {
+       "if": "They enter CEO Office",
+       "do": "Stop looking down and hold Meeting."
+      }
+     ],
+     "say": [
+      "Shooting down on Pool, stay out.",
+      "Hatch is mine."
+     ],
+     "mistakes": [
+      "Making holes so large that attackers can shoot back easily.",
+      "Shooting down while a teammate crosses Lounge."
+     ],
+     "bans": [
+      {
+       "op": "noor",
+       "swap": "smoke",
+       "change": "Smoke's gas falls through an opened floor, but he needs a hole first."
+      },
+      {
+       "op": "solis",
+       "swap": "pulse",
+       "change": "Pulse finds people instead of gadgets, which is better for the floor and worse against drones."
+      }
+     ],
+     "team": [
+      {
+       "op": "noor",
+       "role": "projectile",
+       "gear": "Barbed Wire",
+       "also": "Keep one projectile for a shield player.",
+       "job": "Burn attackers in Pool and Lounge through the floor.",
+       "prep": "Open two thin lines above the Pool doorway.",
+       "early": "Wait in Administration away from the window.",
+       "mid": "Fire down when somebody stands at the double doorway.",
+       "late": "Burn the record player corner if they plant there.",
+       "say": "Fire going down on Pool.",
+       "alt": "smoke",
+       "swap": "Open a hole and drop a canister through it."
+      },
+      {
+       "op": "solis",
+       "role": "roam",
+       "gear": "Impact Grenade",
+       "also": "Use the impact to widen a hole.",
+       "job": "Find the attackers' electronics under the floor.",
+       "prep": "Reinforce the Waiting wall with Vigil.",
+       "early": "Watch the gadgets of the first group from above.",
+       "mid": "Call who carries the breach or a drone.",
+       "late": "Come down by the Green Stairs into Mud Room.",
+       "say": "Breach charge by Bar Stock.",
+       "alt": "pulse",
+       "swap": "Read heartbeats and call the places directly."
+      },
+      {
+       "op": "vigil",
+       "role": "flex",
+       "gear": "Bulletproof Camera",
+       "also": "Look at the camera above the Pool door.",
+       "job": "Protect the upper floor from attackers on the balcony.",
+       "prep": "Place the camera above the garden door.",
+       "early": "Hide in Meeting and stay off their drones.",
+       "mid": "Remove a single attacker who enters Library.",
+       "late": "Follow Solis down the Green Stairs and trade her.",
+       "say": "Library is clean.",
+       "alt": "caveira",
+       "swap": "Do the same job quietly and use silent steps."
+      },
+      {
+       "op": "tubarao",
+       "role": "deny",
+       "gear": "Nitro Cell",
+       "also": "Keep the Nitro Cell for the bar counter.",
+       "job": "Freeze gadgets at the Bar Stock wall.",
+       "prep": "Reinforce both Bar Stock walls with help.",
+       "early": "Stay in Bar near the Lounge doorway.",
+       "mid": "Throw a canister at the wall when the breach device beeps.",
+       "late": "Freeze the planter's smoke area and listen for steps.",
+       "say": "Breach is frozen.",
+       "alt": "kaid",
+       "swap": "Put claws on the wall and stay in the same place."
+      },
+      {
+       "op": "warden",
+       "role": "anchor",
+       "gear": "Deployable Shield",
+       "also": "Set the shield beside the record player.",
+       "job": "Hold Lounge alone and see through smoke.",
+       "prep": "Open the wall toward Dining Hall.",
+       "early": "Watch the Pool doorway from the far corner.",
+       "mid": "Fall back into Dining Hall when they enter.",
+       "late": "Use the glasses to find the planter in smoke.",
+       "say": "Smoke in Lounge, I see one.",
+       "alt": "doc",
+       "swap": "Hold the same corner and keep yourself alive with healing."
+      }
+     ],
+     "basis": "The wiki's soft ceilings under Administration and Ubisoft's note on defending from above give the idea. The three-player hold upstairs is ours.",
+     "summary": "Three defenders live in Administration and Meeting and fight Pool and Lounge through the floor.",
+     "needs": "Good knowledge of what lies under each part of Administration.",
+     "prep": "Open thin lines in the floor above Pool and Lounge. Reinforce the Waiting wall so the group is safe.",
+     "early": "Two hold Bar and Lounge lightly. Three listen above.",
+     "mid": "Shoot people who enter Pool, then change to the next line.",
+     "late": "Drop gas or a Nitro Cell on the plant and come down the Green Stairs.",
+     "beat": "Attackers who go straight to the ground floor.",
+     "planb": "If attackers climb to the balcony, the upper three defend the rooms and the lower two hold Bar.",
+     "why": "Pool has almost no cover and Lounge has a soft ceiling from wall to wall.",
+     "weak": "Bar has a hard floor above it, so only the hatch reaches the counters.",
+     "good": "Strong when the enemy avoids the upper floor for the first minute."
+    },
+    {
+     "id": "emerald-plains-bar-lounge-d-last-orders",
+     "name": "Last Orders",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "beginner",
+     "level": 1,
+     "evidence": "original",
+     "refs": [
+      "wiki"
+     ],
+     "turns": [
+      {
+       "if": "The ceiling opens",
+       "do": "Lounge players step into Dining Hall and hold the doorway."
+      },
+      {
+       "if": "Nobody comes for a minute",
+       "do": "Stay. Time helps you, not them."
+      }
+     ],
+     "say": [
+      "Wire in Pool, someone is there.",
+      "Meet in Fireplace."
+     ],
+     "mistakes": [
+      "Going outside to look for attackers.",
+      "The Fireplace player leaving for a kill."
+     ],
+     "bans": [
+      {
+       "op": "kapkan",
+       "swap": "aruni",
+       "change": "Gates cover the same doors. They hurt less, but they come back after a while."
+      },
+      {
+       "op": "goyo",
+       "swap": "smoke",
+       "change": "Smoke's gas ends sooner than the fire but can be used three times."
+      }
+     ],
+     "team": [
+      {
+       "op": "kapkan",
+       "role": "area",
+       "gear": "Barbed Wire",
+       "also": "Wire the Bar Stock door as well.",
+       "job": "Trap the doors that lead into the site.",
+       "prep": "Put traps on the wooden door, the Bar Stock door and the Mud Room door.",
+       "early": "Stay in Lounge and listen for a blast.",
+       "mid": "Shoot the doorway right after a trap goes off.",
+       "late": "Watch the Mud Room door until the end.",
+       "say": "Trap at Pool went off.",
+       "alt": "aruni",
+       "swap": "Put laser gates on the same three doors."
+      },
+      {
+       "op": "goyo",
+       "role": "area",
+       "gear": "Proximity Alarm",
+       "also": "Put the alarm in Bar Stock.",
+       "job": "Burn the two doorways into the bomb rooms.",
+       "prep": "Place a Volcán in the double doorway and one behind the counter.",
+       "early": "Hold Lounge from the corner by Bar.",
+       "mid": "Shoot the Volcán at the doorway when they stand behind it.",
+       "late": "Burn the counter during a plant.",
+       "say": "Counter is burning, wait.",
+       "alt": "tachanka",
+       "swap": "Shoot fire at the same doorways from a distance."
+      },
+      {
+       "op": "doc",
+       "role": "anchor",
+       "gear": "Barbed Wire",
+       "also": "Wire the floor between the counters.",
+       "job": "Hold Bar and keep others healthy.",
+       "prep": "Reinforce the Bar Stock wall by the door.",
+       "early": "Stay low behind the far counter.",
+       "mid": "Heal the Fireplace player when he is hit.",
+       "late": "Leave to West Fountain if two attackers enter.",
+       "say": "I can heal you in Bar.",
+       "alt": "rook",
+       "swap": "Give armor at the start and hold the same counter."
+      },
+      {
+       "op": "frost",
+       "role": "shallow",
+       "gear": "Deployable Shield",
+       "also": "Put the shield in front of the Lounge bomb.",
+       "job": "Catch people who climb or rush into Bar.",
+       "prep": "Put mats behind the Bar Stock door and the counter.",
+       "early": "Hold the doorway between the bomb rooms.",
+       "mid": "Watch the mats while Doc watches the wall.",
+       "late": "Move to Lounge if the mats are used.",
+       "say": "Someone is on the mat.",
+       "alt": "thorn",
+       "swap": "Hide shells near the same door and wait."
+      },
+      {
+       "op": "sentry",
+       "role": "flex",
+       "gear": "Observation Blocker",
+       "also": "Block the drone view of the counters.",
+       "job": "Help the room that is attacked from Fireplace.",
+       "prep": "Reinforce the second Bar Stock wall.",
+       "early": "Stand in Fireplace and look at both doors.",
+       "mid": "Walk to the room that calls.",
+       "late": "Lead the way back in if a bomb room is lost.",
+       "say": "Coming to Lounge.",
+       "alt": "skopos",
+       "swap": "Leave one shell in Fireplace and one near Lounge."
+      }
+     ],
+     "basis": "Our own beginner setup, built on the door and wall list in the wiki.",
+     "summary": "Leave Pool and Bar Stock to the attackers and fight for the two bomb rooms from their inner doors.",
+     "needs": "Players who do not chase. Everyone keeps one door.",
+     "prep": "Reinforce the walls to Pool and Bar Stock. Wire the double doorway and the Bar Stock door.",
+     "early": "Two in Bar, two in Lounge, one in Fireplace who can help both.",
+     "mid": "Shoot when an attacker touches the wire and then hide again.",
+     "late": "Two players throw their area gadgets at the bomb that is being planted.",
+     "beat": "Attackers who hurry through the doors.",
+     "planb": "If one bomb room falls, meet in Fireplace and go back in together.",
+     "why": "The inner doors to West Fountain and Dining Hall keep your way out open.",
+     "weak": "A team above Lounge can break this setup slowly.",
+     "good": "Good for the first rounds with people who do not know the house."
+    }
+   ]
+  },
+  {
+   "id": "emerald-plains-dining-kitchen",
+   "name": "Dining and Kitchen",
+   "floor": "1F",
+   "rooms": [
+    "Dining",
+    "Kitchen"
+   ],
+   "overview": "Dining and Kitchen lie side by side on the east half of the ground floor, and Pantry touches both. Pantry's outside wall is the biggest entry, but the floor above matters just as much. Ceramic Gallery sits over the south part of Kitchen, and Private Gallery has a hatch that opens into Dining.",
+   "key": [
+    "Pantry. Two soft panels to the outside, and walls or doors into both bomb rooms.",
+    "The Private Gallery hatch over Dining. It decides if the upper team can reach the bomb by the Pantry wall.",
+    "The wall between Kitchen and Dining. It has three soft parts, so the two rooms can be joined or closed.",
+    "East Fountain. Its Kitchen door is the way for attackers who enter by Back Entrance.",
+    "Memorial. The Orange Stairs end here, and two soft walls look into Dining."
+   ],
+   "attack": {
+    "mistakes": [
+     "Entering Pantry while defenders still hold Vault above it.",
+     "Planting under the hatch or the open ceiling before upstairs is clear.",
+     "Forgetting the window in Pantry's side wall, where a defender can look out."
+    ],
+    "counter": [
+     {
+      "if": "Both Pantry panels are electrified",
+      "do": "Attack the galleries and use the hatch. Come back to Pantry when the denier has moved."
+     },
+     {
+      "if": "A bulletproof mirror faces the Pantry breach",
+      "do": "Look at it from the Dining side or drop a grenade from Vault's soft floor."
+     },
+     {
+      "if": "Two defenders hold Private Gallery",
+      "do": "Enter from Archives and Clock Hall together, so they cannot face one door."
+     }
+    ],
+    "plan": "Take the galleries or take Pantry, and use the other one as pressure. When the floor and the outside wall are both open, the defenders have almost no safe corner in Kitchen.",
+    "intel": "Send one drone up to Ceramic Gallery. If two defenders are there, you know the ground floor has only three.",
+    "entry": "The door from East Fountain to Kitchen and the walls from Memorial to Dining give you two sides without touching Pantry.",
+    "utility": "Use grenades from above on the Kitchen counters. Keep smoke for the doorway between Pantry and the bomb you choose.",
+    "breach": "Pantry has two outside panels side by side. Open both if you can, because a single hole is easy to watch.",
+    "vertical": "Open the floor in Ceramic Gallery above the south side of Kitchen. For Dining, use the hatch near the Dining Hall wall.",
+    "flank": "Defenders run between the floors by the Orange Stairs. A trap at Clock Hall covers both your vertical player and the stairs.",
+    "time": "Take the galleries first and start on Pantry when they are quiet. If you have less than 70 seconds, go straight for Pantry.",
+    "plant": "In Dining, plant by the counter next to the Pantry walls. In Kitchen, use the counters on the north side, away from the open ceiling.",
+    "post": "One player stays above the plant and one outside Pantry. The defender has to look up and out at the same time.",
+    "switch": "If the galleries cannot be taken, leave two players there to make noise and move three to East Fountain.",
+    "solo": "Climb to Vault, stay near the balcony and open small holes over Pantry. You help any plan your team has."
+   },
+   "defend": {
+    "walls": [
+     {
+      "what": "The two outside panels of Pantry",
+      "why": "They open a short way to both bombs",
+      "who": "Kaid, Bandit or Mute before anything else"
+     },
+     {
+      "what": "The hatch in Private Gallery",
+      "why": "It protects the Dining bomb from above",
+      "who": "The first player who goes upstairs"
+     },
+     {
+      "what": "The two soft walls between Pantry and Dining",
+      "why": "They keep attackers in Pantry from choosing their angle",
+      "who": "The Dining anchor and one helper"
+     }
+    ],
+    "mistakes": [
+     "Giving up Ceramic Gallery without a fight and then hiding in Kitchen under it.",
+     "Standing in Pantry when the outside charge goes off.",
+     "All roamers in the west while attackers climb to Vault."
+    ],
+    "adapt": [
+     {
+      "if": "They take Ceramic Gallery",
+      "do": "Leave the south side of Kitchen and play Dining or East Fountain."
+     },
+     {
+      "if": "They enter by Back Entrance",
+      "do": "Hold the Kitchen door from the side and let the roamer hit them in East Fountain."
+     },
+     {
+      "if": "Pantry is open and quiet",
+      "do": "Expect the push from above. Look at the hatch, not at the hole."
+     },
+     {
+      "if": "They break the Memorial walls",
+      "do": "The anchor leaves Wine Cellar and holds Dining from Kitchen."
+     }
+    ],
+    "plan": "Fight for the galleries first. Two players above keep the ceiling closed, and three on the ground make Pantry a bad place to stand.",
+    "openings": "Open one part of the wall between Kitchen and Dining. Keep the Memorial walls closed until you need a way out.",
+    "hatches": "Reinforce the hatch in Private Gallery unless a player lives beside it. An open hatch without an owner helps only the attackers.",
+    "vertical": "From Vault and Ceramic Gallery you can shoot down at people who walk in through Pantry. Prepare the holes and stay near the door to Private Gallery.",
+    "intel": "Cameras in Ceramic Gallery and East Fountain cover the two entries that make the least noise.",
+    "deny": "Put the wall denial on the double Pantry panels. One device between them can protect both.",
+    "area": "Gas and fire belong in Pantry. The room is small and everyone who enters from outside must cross it.",
+    "roam": "The roamer plays Fireplace and the Fountain rooms. From there he can reach Kitchen or go up the Fountain Stairs.",
+    "anchor": "The anchor stands in Dining near Wine Cellar. That corner is away from the hatch and still sees the Pantry walls.",
+    "late": "Listen for the defuser and shoot down from Private Gallery if you still have it. If not, enter from Memorial and East Fountain together.",
+    "retake": "Use the Orange Stairs to regain the galleries or to come into Dining by Memorial. Choose one and tell your partner.",
+    "solo": "Hold Private Gallery and its Meeting door. Your calls about the floor above are the most useful ones on this site."
+   },
+   "ops": {
+    "attack": [
+     {
+      "op": "hibana",
+      "why": "She can open both Pantry panels from outside and later the hatch from above."
+     },
+     {
+      "op": "sledge",
+      "why": "His hammer opens the Ceramic Gallery floor quickly and quietly."
+     },
+     {
+      "op": "ram",
+      "why": "One BU-GI in Ceramic Gallery cuts a long strip out of the Kitchen ceiling."
+     },
+     {
+      "op": "maverick",
+      "why": "He can burn small lines in the Pantry panels and look for the mirror first."
+     },
+     {
+      "op": "grim",
+      "why": "A hive through the hatch shows who hides near Wine Cellar."
+     }
+    ],
+    "defend": [
+     {
+      "op": "kaid",
+      "why": "One claw between the two Pantry panels can protect both."
+     },
+     {
+      "op": "castle",
+      "why": "Panels on the gallery doors give the two upstairs players time."
+     },
+     {
+      "op": "smoke",
+      "why": "Pantry is small enough for one canister to stop the whole entry."
+     },
+     {
+      "op": "vigil",
+      "why": "He can move between Fireplace and the galleries without being tracked by drones."
+     },
+     {
+      "op": "valkyrie",
+      "why": "One camera in Ceramic Gallery tells the Kitchen player when to leave."
+     }
+    ]
+   },
+   "audio": [
+    {
+     "hear": "Hammering or shotgun fire above Kitchen",
+     "means": "They are opening the Ceramic Gallery floor",
+     "do": "Move to the north side or into Dining."
+    },
+    {
+     "hear": "A loud blast on the outside wall",
+     "means": "Pantry is open",
+     "do": "Do not look at once. Wait for steps and use your area gadget."
+    },
+    {
+     "hear": "Water and footsteps in East Fountain",
+     "means": "Somebody came in by Back Entrance",
+     "do": "Cover the Kitchen door from the side."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Which upper room lies over the south part of Kitchen?",
+     "options": [
+      "Clock Hall",
+      "Library",
+      "Ceramic Gallery",
+      "Waiting Room"
+     ],
+     "right": 2,
+     "why": "The south side of the Kitchen ceiling is the floor of Ceramic Gallery and can be opened."
+    },
+    {
+     "q": "Why is Pantry called the power position of this site?",
+     "options": [
+      "It has the only stairs to the galleries",
+      "It touches the outside and both bomb rooms",
+      "It cannot be entered from Kitchen",
+      "Its whole ceiling is solid"
+     ],
+     "right": 1,
+     "why": "From Pantry a team can reach Kitchen or Dining, and it opens directly to the outside."
+    },
+    {
+     "q": "You defend Dining and hear steps in Private Gallery. Where should you not stand?",
+     "options": [
+      "Near the Dining Hall wall, under the hatch",
+      "In Wine Cellar",
+      "At the door to Kitchen",
+      "Beside the Memorial walls"
+     ],
+     "right": 0,
+     "why": "The gallery hatch opens into Dining close to its wall with Dining Hall."
+    },
+    {
+     "q": "Which stairs join Clock Hall to the back of Dining?",
+     "options": [
+      "The Green Stairs",
+      "The Fountain Stairs",
+      "There are no stairs near Dining",
+      "The Orange Stairs"
+     ],
+     "right": 3,
+     "why": "The Orange Stairs start in Memorial, which shares two soft walls with Dining."
+    }
+   ],
+   "sense": [
+    {
+     "side": "attack",
+     "state": "You hold Ceramic Gallery and the floor is open. Pantry is still closed. 3 against 3 with 55 seconds left. Your drone shows one defender in Private Gallery behind you.",
+     "ask": "What comes first?",
+     "options": [
+      {
+       "do": "Two players clear Private Gallery, one keeps looking down",
+       "good": "You also win the hatch and the Orange Stairs",
+       "bad": "It leaves about 35 seconds for the plant",
+       "mark": 3
+      },
+      {
+       "do": "Call the third player to breach Pantry now",
+       "good": "The defenders below cannot look at the hole and the ceiling",
+       "bad": "The gallery defender can shoot you in the back",
+       "mark": 2
+      },
+      {
+       "do": "Drop down into Kitchen through the open floor",
+       "good": "It is sudden",
+       "bad": "You land in the middle of the room without cover",
+       "mark": 1
+      }
+     ],
+     "more": "One defender behind you can undo the whole plan. Clearing him also gives you the hatch above Dining.",
+     "flip": "With less than 35 seconds, breach Pantry and let one player hold the gallery door."
+    },
+    {
+     "side": "defend",
+     "state": "You and a teammate hold Private Gallery. Attackers have opened Pantry below and you hear the defuser in Kitchen. 25 seconds left, 3 against 3.",
+     "ask": "What do you do?",
+     "options": [
+      {
+       "do": "One shoots down through Ceramic Gallery, the other uses the Orange Stairs",
+       "good": "The planter gets no quiet moment and a second gun arrives at Dining",
+       "bad": "You split up and can lose two single fights",
+       "mark": 3
+      },
+      {
+       "do": "Both shoot down from above",
+       "good": "Two guns on one small spot are hard to survive",
+       "bad": "Attackers may stand on the north side where you cannot reach",
+       "mark": 2
+      },
+      {
+       "do": "Both run down to Dining",
+       "good": "You arrive together",
+       "bad": "The stairs take most of the time you have",
+       "mark": 1
+      }
+     ],
+     "more": "You own the floor over part of Kitchen, so use it at once. A second direction stops them from simply moving aside.",
+     "flip": "If the plant is in Dining, open the hatch and use that instead of Ceramic Gallery."
+    }
+   ],
+   "strategies": [
+    {
+     "id": "emerald-plains-dining-kitchen-a-freezer-break",
+     "name": "Freezer Break",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "ranked",
+     "level": 2,
+     "evidence": "ranked",
+     "refs": [
+      "gameplan",
+      "ss-kitchen"
+     ],
+     "turns": [
+      {
+       "if": "Vault is held above you",
+       "do": "Wait outside. The climber clears Vault before anybody enters Pantry."
+      },
+      {
+       "if": "Dining is stacked",
+       "do": "Change to Kitchen and move the panel to the Dining doorway."
+      }
+     ],
+     "say": [
+      "Both panels open.",
+      "Kitchen door is blocked, go Dining."
+     ],
+     "mistakes": [
+      "Standing in the Pantry hole to look around.",
+      "Opening the Dining wall before the Kitchen doorway is closed."
+     ],
+     "bans": [
+      {
+       "op": "ace",
+       "swap": "hibana",
+       "change": "Hibana opens the panels one after the other, so guard the first hole while she reloads."
+      },
+      {
+       "op": "rauora",
+       "swap": "capitao",
+       "change": "Capitao smokes or burns the Kitchen doorway instead of closing it."
+      }
+     ],
+     "team": [
+      {
+       "op": "ace",
+       "role": "second",
+       "gear": "Claymore",
+       "also": "Leave a claymore at the outside corner toward Back Entrance.",
+       "job": "Open both Pantry panels from outside.",
+       "prep": "Drone the inside of the Pantry wall.",
+       "early": "Wait beside the panels, out of line with the side window.",
+       "mid": "Throw a S.E.L.M.A. on each panel once Zero has cleared them.",
+       "late": "Hold the outside hole during the plant.",
+       "say": "Both S.E.L.M.A. are on.",
+       "alt": "hibana",
+       "swap": "Fire a set of pellets at each panel from range."
+      },
+      {
+       "op": "zero",
+       "role": "support",
+       "gear": "Hard Breach Charge",
+       "also": "Use the second barrel of the camera to watch Dining.",
+       "job": "See through the Pantry wall and shoot the denial.",
+       "prep": "Drone Pantry to learn where the device is.",
+       "early": "Fire an Argus camera into the outside wall.",
+       "mid": "Destroy the claw or battery with its laser.",
+       "late": "Watch the doorway from the camera and call pushes.",
+       "say": "Claw destroyed by camera.",
+       "alt": "twitch",
+       "swap": "Send a shock drone through the vent from Dining."
+      },
+      {
+       "op": "rauora",
+       "role": "clear",
+       "gear": "Breach Charge",
+       "also": "Open the Dining wall with the Breach Charge.",
+       "job": "Close the doorway from Pantry to Kitchen.",
+       "prep": "Drone the two inner doors of Pantry.",
+       "early": "Stand behind Ace and watch the balcony above.",
+       "mid": "Fire a panel into the Kitchen doorway.",
+       "late": "Reload the launcher and cover the opened Dining wall.",
+       "say": "Kitchen doorway is shut.",
+       "alt": "sens",
+       "swap": "Use a light screen there and expect shots through it."
+      },
+      {
+       "op": "blackbeard",
+       "role": "entry",
+       "gear": "Frag Grenade",
+       "also": "Break the soft Dining wall with the shield if needed.",
+       "job": "Enter Pantry first with the shield up.",
+       "prep": "Drone the corners and ceiling of Pantry.",
+       "early": "Hold the side window of Pantry from outside.",
+       "mid": "Walk in after the panel is placed and look at Dining.",
+       "late": "Stand in the Dining opening while the bomb is planted.",
+       "say": "In Pantry, Dining side clear.",
+       "alt": "ying",
+       "swap": "Enter behind a Candela instead of a shield."
+      },
+      {
+       "op": "nokk",
+       "role": "flank",
+       "gear": "Impact EMP Grenade",
+       "also": "Throw the EMP down at the wall if Zero fails.",
+       "job": "Clear Vault alone and protect the team from above.",
+       "prep": "Drone Vault first, then Ceramic Gallery.",
+       "early": "Climb to the Vault balcony and enter quietly.",
+       "mid": "Surprise the defender who watches Pantry through the floor.",
+       "late": "Stay in Vault and look down at the doorway.",
+       "say": "Vault is clear above you.",
+       "alt": "iana",
+       "swap": "Send a hologram into Vault first, then follow it."
+      }
+     ],
+     "basis": "Ubisoft's video calls Pantry the power position and suggests a plant behind the opened Dining wall. Siege Strats says attackers come through the same breach. The five is ours.",
+     "summary": "Open both outside panels of Pantry, block the Kitchen side, and plant in Dining next to the Pantry wall.",
+     "needs": "A hard breacher who can make a wide opening and a player who closes a door.",
+     "prep": "Drones go into Pantry, Dining and Vault. Find the mirror or the claw first.",
+     "early": "Four players wait outside Pantry. One climbs to Vault and looks for the upstairs defenders.",
+     "mid": "Zero kills the denial, Ace opens the panels, and Rauora closes the Kitchen doorway.",
+     "late": "Open the wall from Pantry into Dining and plant by the counter.",
+     "beat": "Three ground defenders who rely on a protected Pantry wall.",
+     "planb": "If Pantry stays closed, use Back Entrance and take the Kitchen door from East Fountain.",
+     "why": "Pantry gives you both bombs. The panel lets you fight only one room.",
+     "weak": "A Nitro Cell or fire in Pantry hits everyone, because the room is small.",
+     "good": "Good when the upper floor has only one defender."
+    },
+    {
+     "id": "emerald-plains-dining-kitchen-a-pink-floor-first",
+     "name": "Pink Floor First",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "coordinated",
+     "level": 3,
+     "evidence": "ranked",
+     "refs": [
+      "ss-kitchen",
+      "wiki"
+     ],
+     "turns": [
+      {
+       "if": "No one is upstairs",
+       "do": "Do not waste time. Open the floor and start the push at once."
+      },
+      {
+       "if": "The Private Gallery doors have armor panels",
+       "do": "Breach the soft wall next to them rather than hitting the panels."
+      }
+     ],
+     "say": [
+      "Galleries are ours, floor is opening.",
+      "Fountain pair, go into Kitchen."
+     ],
+     "mistakes": [
+      "Dropping through the hatch into Dining alone.",
+      "The East Fountain pair starting before the floor is open."
+     ],
+     "bans": [
+      {
+       "op": "ram",
+       "swap": "sledge",
+       "change": "Sledge hits the same strip by hand. It takes longer, so start one minute earlier."
+      },
+      {
+       "op": "thermite",
+       "swap": "hibana",
+       "change": "Hibana opens the hatch quickly and stays further from the edge."
+      }
+     ],
+     "team": [
+      {
+       "op": "ram",
+       "role": "vertical",
+       "gear": "Smoke Grenade",
+       "also": "Keep the second BU-GI for the Statue side.",
+       "job": "Cut the floor of Ceramic Gallery over Kitchen.",
+       "prep": "Drone Ceramic Gallery and the Kitchen counters below.",
+       "early": "Enter Archives a few steps behind Zofia.",
+       "mid": "Send a BU-GI along the south side of the room.",
+       "late": "Watch the counters through the gap.",
+       "say": "Breacher is over Kitchen.",
+       "alt": "sledge",
+       "swap": "Hammer three big holes above the counters."
+      },
+      {
+       "op": "zofia",
+       "role": "entry",
+       "gear": "Claymore",
+       "also": "Leave the claymore at the Archives door.",
+       "job": "Clear Statue and Private Gallery first.",
+       "prep": "Drone Statue and the gallery corners.",
+       "early": "Enter by Archives and throw a concussion ahead.",
+       "mid": "Meet Grim's marks in Private Gallery and finish them.",
+       "late": "Hold the Meeting door from the gallery.",
+       "say": "Statue is clear.",
+       "alt": "ash",
+       "swap": "Break each wall early and enter fast."
+      },
+      {
+       "op": "thermite",
+       "role": "second",
+       "gear": "Stun Grenade",
+       "also": "Watch the Orange Stairs while the charge burns.",
+       "job": "Open the gallery hatch above Dining.",
+       "prep": "Drone the hatch and check if it is reinforced.",
+       "early": "Climb with Grim to the Clock Hall window.",
+       "mid": "Burn the hatch after Private Gallery is clear.",
+       "late": "Cover Dining from the hatch edge.",
+       "say": "Hatch opens in three.",
+       "alt": "hibana",
+       "swap": "Shoot the hatch open from the door of the room."
+      },
+      {
+       "op": "grim",
+       "role": "intel",
+       "gear": "Hard Breach Charge",
+       "also": "Use the Hard Breach Charge if Thermite falls.",
+       "job": "Mark defenders in Clock Hall and Dining.",
+       "prep": "Drone Clock Hall and the stairs down to Memorial.",
+       "early": "Break the Clock Hall window and send a hive in.",
+       "mid": "Fire a hive through the open hatch into Dining.",
+       "late": "Mark the Orange Stairs during the plant.",
+       "say": "Mark near Wine Cellar.",
+       "alt": "lion",
+       "swap": "Scan at the same moments and call the outlines."
+      },
+      {
+       "op": "finka",
+       "role": "support",
+       "gear": "Smoke Grenade",
+       "also": "Revive the entry player from below with the boost.",
+       "job": "Carry the defuser through East Fountain.",
+       "prep": "Leave a drone in Fireplace for later.",
+       "early": "Enter Back Entrance and hold the fountain.",
+       "mid": "Boost when the floor opens, then take the Kitchen door.",
+       "late": "Smoke the Dining side and plant by the north counters.",
+       "say": "Walking into Kitchen.",
+       "alt": "gridlock",
+       "swap": "Close the Fireplace door with Trax and plant alone."
+      }
+     ],
+     "basis": "Siege Strats explains that the team upstairs wins this site and that attackers pinch the top floor from Archives and Clock Hall. The wiki confirms the soft ceiling. Our five differs.",
+     "summary": "Take the galleries from two sides, open the Ceramic Gallery floor and the hatch, and send the plant through East Fountain.",
+     "needs": "Three players who clear rooms well and one who can open floors fast.",
+     "prep": "Drones go to Private Gallery, Clock Hall and Kitchen. Count the upstairs defenders.",
+     "early": "Two enter by Archives and one by the Clock Hall window. The last two take Back Entrance.",
+     "mid": "Clear Private Gallery, then cut the floor over Kitchen while Thermite works on the hatch.",
+     "late": "The two players in East Fountain enter Kitchen and plant on the north side.",
+     "beat": "Two defenders in the galleries and three on the ground.",
+     "planb": "If the upstairs fight is lost, the East Fountain pair joins the rest at Pantry.",
+     "why": "Kitchen has no safe south side, and Dining is watched from the hatch.",
+     "weak": "The two groups are far apart and need clear calls.",
+     "good": "Best against teams that protect Pantry with everything they have."
+    },
+    {
+     "id": "emerald-plains-dining-kitchen-a-fountain-walk",
+     "name": "Fountain Walk",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "beginner",
+     "level": 1,
+     "evidence": "original",
+     "refs": [
+      "wiki"
+     ],
+     "turns": [
+      {
+       "if": "Defenders shoot from Fireplace",
+       "do": "Two players hold there while three enter Kitchen."
+      },
+      {
+       "if": "Someone comes down from Ceramic Gallery",
+       "do": "Stay under the solid part and wait for him."
+      }
+     ],
+     "say": [
+      "East Fountain is ours.",
+      "Stay on the north side."
+     ],
+     "mistakes": [
+      "Splitting up between both Fountain rooms.",
+      "Planting in the middle of Kitchen under the soft ceiling."
+     ],
+     "bans": [
+      {
+       "op": "nomad",
+       "swap": "gridlock",
+       "change": "Trax close the Fireplace door and slow people, but make noise late."
+      },
+      {
+       "op": "sledge",
+       "swap": "buck",
+       "change": "Buck opens the Kitchen walls from further back."
+      }
+     ],
+     "team": [
+      {
+       "op": "brava",
+       "role": "intel",
+       "gear": "Smoke Grenade",
+       "also": "Turn a captured camera toward the Pantry door.",
+       "job": "Take over cameras and traps near the Kitchen door.",
+       "prep": "Drone East Fountain and look for devices.",
+       "early": "Send a Kludge drone to the first camera or trap.",
+       "mid": "Use what you captured to look into Kitchen.",
+       "late": "Smoke the doorway from Kitchen to Dining.",
+       "say": "Their camera is ours.",
+       "alt": "twitch",
+       "swap": "Shoot the devices instead of taking them."
+      },
+      {
+       "op": "nomad",
+       "role": "flank",
+       "gear": "Stun Grenade",
+       "also": "Tell others when a trap is used.",
+       "job": "Close the doors that lead from Fireplace.",
+       "prep": "Drone Fireplace and the balcony above it.",
+       "early": "Put an Airjab at the Fireplace door.",
+       "mid": "Stay in East Fountain with your back to the wall.",
+       "late": "Watch the Fountain Stairs until the end.",
+       "say": "Airjab at Fireplace.",
+       "alt": "gridlock",
+       "swap": "Spread Trax in the same door."
+      },
+      {
+       "op": "sledge",
+       "role": "second",
+       "gear": "Impact EMP Grenade",
+       "also": "Throw the EMP at a shield or jammer in the doorway.",
+       "job": "Open a second hole beside the Kitchen door.",
+       "prep": "Drone the wall by the Kitchen door.",
+       "early": "Follow Montagne to the Kitchen door.",
+       "mid": "Break the barricade and any soft panel you find next to it.",
+       "late": "Enter to the north side and cover Dining.",
+       "say": "Hole beside the door.",
+       "alt": "buck",
+       "swap": "Shoot the panel open and stay behind the shield."
+      },
+      {
+       "op": "montagne",
+       "role": "entry",
+       "gear": "Smoke Grenade",
+       "also": "Use your voice more than your gun.",
+       "job": "Walk into Kitchen first and draw fire.",
+       "prep": "Drone the counters and corners of Kitchen.",
+       "early": "Lead the group through Back Entrance.",
+       "mid": "Extend at the Kitchen door and call the corners.",
+       "late": "Stand between the planter and Pantry.",
+       "say": "One at the counters.",
+       "alt": "blitz",
+       "swap": "Run to the first counter and flash."
+      },
+      {
+       "op": "glaz",
+       "role": "support",
+       "gear": "Frag Grenade",
+       "also": "Roll a frag to the Pantry door if someone hides there.",
+       "job": "Cover the way into Kitchen from East Fountain.",
+       "prep": "Drone the line from the fountain to the Kitchen door.",
+       "early": "Set up behind the fountain wall.",
+       "mid": "Shoot past Montagne through the smoke.",
+       "late": "Plant while the smoke stands and Montagne blocks.",
+       "say": "I can see through the smoke.",
+       "alt": "capitao",
+       "swap": "Fire a smoke bolt and hold the line with your rifle."
+      }
+     ],
+     "basis": "Our own beginner plan. The wiki describes Back Entrance, East Fountain and the Kitchen door as one short way inside.",
+     "summary": "Enter by Back Entrance as a group, hold East Fountain, and take Kitchen through its door with smoke.",
+     "needs": "A group that stays together and one flank watcher.",
+     "prep": "Two drones in East Fountain, one in Kitchen, one in Fireplace.",
+     "early": "Clear Back Entrance and East Fountain. Close the Fireplace side.",
+     "mid": "Look into Kitchen, use stuns and walk in along the north wall.",
+     "late": "Plant at the north counters and hold East Fountain.",
+     "beat": "Defenders who stand in Pantry or stay upstairs.",
+     "planb": "If the Kitchen door is blocked, go around to Memorial through Fireplace and Dining Hall.",
+     "why": "The way is short, and the north side of Kitchen is not under Ceramic Gallery's soft floor.",
+     "weak": "The fountain rooms have several doors, so someone must always look back.",
+     "good": "Use it when you have no hard breacher."
+    },
+    {
+     "id": "emerald-plains-dining-kitchen-d-gallery-guard",
+     "name": "Gallery Guard",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "ranked",
+     "level": 2,
+     "evidence": "ranked",
+     "refs": [
+      "ss-kitchen",
+      "gamerant"
+     ],
+     "turns": [
+      {
+       "if": "They climb with four players",
+       "do": "Move a third defender up the Orange Stairs at once."
+      },
+      {
+       "if": "Pantry opens first",
+       "do": "The upper pair shoots down into Pantry before they check any door."
+      }
+     ],
+     "say": [
+      "Two in Archives, leaving now.",
+      "Shooting into Pantry from Vault."
+     ],
+     "mistakes": [
+      "Both upstairs players watching the same door.",
+      "Kitchen defenders staying under the open ceiling."
+     ],
+     "bans": [
+      {
+       "op": "kaid",
+       "swap": "mute",
+       "change": "Mute needs a jammer per panel, so he uses most of them in Pantry."
+      },
+      {
+       "op": "azami",
+       "swap": "castle",
+       "change": "Castle closes the Private Gallery door fully. Leave one door open for your own exit."
+      }
+     ],
+     "team": [
+      {
+       "op": "kaid",
+       "role": "deny",
+       "gear": "Nitro Cell",
+       "also": "Drop the Nitro Cell in Pantry if they gather there.",
+       "job": "Protect both outside panels of Pantry.",
+       "prep": "Reinforce the panels and place a claw between them.",
+       "early": "Stay in Dining beside the Pantry wall.",
+       "mid": "Use the second claw on the gallery hatch.",
+       "late": "Hold the Pantry wall from Wine Cellar.",
+       "say": "Claw on Pantry is gone.",
+       "alt": "mute",
+       "swap": "Jam both panels and stay in the same corner."
+      },
+      {
+       "op": "azami",
+       "role": "roam",
+       "gear": "Impact Grenade",
+       "also": "Block the hatch edge when you leave.",
+       "job": "Hold Private Gallery and its door from Clock Hall.",
+       "prep": "Narrow the Clock Hall door with barriers.",
+       "early": "Look at Clock Hall while Jager watches Statue.",
+       "mid": "Close the door behind you and take the Orange Stairs.",
+       "late": "Return to Memorial and enter Dining.",
+       "say": "Leaving the gallery.",
+       "alt": "castle",
+       "swap": "Use a panel on the same door and keep the Meeting side open."
+      },
+      {
+       "op": "jager",
+       "role": "flex",
+       "gear": "Observation Blocker",
+       "also": "Keep one ADS for the Kitchen counters.",
+       "job": "Hold Ceramic Gallery and shoot down into Pantry.",
+       "prep": "Open holes in the Vault floor above Pantry.",
+       "early": "Watch the Archives door from Statue.",
+       "mid": "Shoot at anyone who walks in below, then fall back.",
+       "late": "Join Azami at the Orange Stairs.",
+       "say": "One down in Pantry.",
+       "alt": "wamai",
+       "swap": "Place nets in the galleries and use the same holes."
+      },
+      {
+       "op": "smoke",
+       "role": "area",
+       "gear": "Deployable Shield",
+       "also": "Set the shield at the Kitchen side of Pantry.",
+       "job": "Stop the entry through Pantry with gas.",
+       "prep": "Place the shield and pick a safe throwing spot.",
+       "early": "Stay in Kitchen on the north side.",
+       "mid": "Throw gas when you hear steps in Pantry.",
+       "late": "Keep one canister for the Dining counter.",
+       "say": "Gas in Pantry.",
+       "alt": "goyo",
+       "swap": "Put a Volcán in Pantry and shoot it at the first steps."
+      },
+      {
+       "op": "valkyrie",
+       "role": "intel",
+       "gear": "Impact Grenade",
+       "also": "Open a rotation between Kitchen and Dining.",
+       "job": "Watch the quiet entries from the ground floor.",
+       "prep": "Put cameras in Ceramic Gallery, East Fountain and outside Pantry.",
+       "early": "Read the cameras aloud from Dining.",
+       "mid": "Warn the upper pair when Clock Hall is entered.",
+       "late": "Hold the door toward East Fountain.",
+       "say": "Three outside Pantry.",
+       "alt": "maestro",
+       "swap": "Place turrets at Pantry and the Kitchen door."
+      }
+     ],
+     "basis": "Siege Strats keeps two defenders in Private Gallery and denies the double Pantry breach. GameRant also protects Pantry. The five and our door choices are different.",
+     "summary": "Two players hold the rooms above, three hold the ground, and Pantry stays closed for as long as possible.",
+     "needs": "Two upstairs players who stay together and leave on a call.",
+     "prep": "Reinforce Pantry and the gallery hatch. Make holes in the Vault floor above the Pantry entry.",
+     "early": "The upper pair watches Archives and Clock Hall. The ground stays quiet.",
+     "mid": "When the galleries are attacked from two sides, fall back to the Orange Stairs.",
+     "late": "One defender above and one below fight the plant together.",
+     "beat": "Attackers who begin with Pantry.",
+     "planb": "If the galleries fall early, hold Dining and East Fountain and give up Kitchen.",
+     "why": "As long as you own the floor above, the attackers cannot open the ceiling.",
+     "weak": "The upper pair can be trapped if they stay after the second door is lost.",
+     "good": "Good for most ranked rounds on this site."
+    },
+    {
+     "id": "emerald-plains-dining-kitchen-d-fireplace-hunt",
+     "name": "Fireplace Hunt",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "coordinated",
+     "level": 3,
+     "evidence": "original",
+     "refs": [
+      "wiki"
+     ],
+     "turns": [
+      {
+       "if": "They rush Pantry",
+       "do": "The anchors leave to Dining and the roamers hit Kitchen from East Fountain."
+      },
+      {
+       "if": "All five attackers go upstairs",
+       "do": "Roamers use the Orange Stairs and the Fountain Stairs together."
+      }
+     ],
+     "say": [
+      "One alone in Library.",
+      "Coming back through Memorial."
+     ],
+     "mistakes": [
+      "Two roamers chasing one player to the west side.",
+      "Arriving at the site one by one."
+     ],
+     "bans": [
+      {
+       "op": "caveira",
+       "swap": "oryx",
+       "change": "Oryx is louder but can climb the hatch if somebody opens it."
+      },
+      {
+       "op": "skopos",
+       "swap": "vigil",
+       "change": "Vigil is only in one place, so choose Clock Hall or Fireplace before the round."
+      }
+     ],
+     "team": [
+      {
+       "op": "caveira",
+       "role": "roam",
+       "gear": "Impact Grenade",
+       "also": "Use an impact to make a quick exit through Kitchen.",
+       "job": "Find the player who is alone on the upper floor.",
+       "prep": "Open a soft wall between Dining Hall and Lounge.",
+       "early": "Start in Library and stay off the balcony.",
+       "mid": "Follow the last attacker in the line.",
+       "late": "Return by the Fountain Stairs with 40 seconds left.",
+       "say": "One down in Ceramic Gallery.",
+       "alt": "oryx",
+       "swap": "Dash through a soft wall to reach the same player."
+      },
+      {
+       "op": "skopos",
+       "role": "flex",
+       "gear": "Proximity Alarm",
+       "also": "Leave an alarm by Back Entrance.",
+       "job": "Watch both floors with two shells.",
+       "prep": "Park one shell in East Fountain and one in Clock Hall.",
+       "early": "Begin in Clock Hall and show yourself once.",
+       "mid": "Swap to East Fountain when they turn.",
+       "late": "Use the upper shell as a camera on the stairs.",
+       "say": "Swapping down.",
+       "alt": "vigil",
+       "swap": "Hide from drones in Clock Hall and move by foot."
+      },
+      {
+       "op": "mozzie",
+       "role": "intel",
+       "gear": "Barbed Wire",
+       "also": "Wire the Kitchen door from East Fountain.",
+       "job": "Take drones so nobody sees the roamers.",
+       "prep": "Shoot pests in East Fountain and at Back Entrance.",
+       "early": "Stand in East Fountain behind the water.",
+       "mid": "Use a captured drone to find the next group.",
+       "late": "Go into Kitchen with the others.",
+       "say": "Their drone is mine.",
+       "alt": "solis",
+       "swap": "Look for drones by scanner and shoot them."
+      },
+      {
+       "op": "mira",
+       "role": "anchor",
+       "gear": "Nitro Cell",
+       "also": "Drop the Nitro Cell in Pantry from the Dining side.",
+       "job": "Watch Pantry from Dining through a mirror.",
+       "prep": "Put a mirror in the Dining wall toward Pantry.",
+       "early": "Stay behind it and call the breach.",
+       "mid": "Step away from the mirror if they open the hatch.",
+       "late": "Hold Wine Cellar for the retake.",
+       "say": "I see Pantry, one inside.",
+       "alt": "thunderbird",
+       "swap": "Hold the same corner and heal returning roamers."
+      },
+      {
+       "op": "fenrir",
+       "role": "area",
+       "gear": "Bulletproof Camera",
+       "also": "Watch your camera on the outside of Pantry.",
+       "job": "Blind the ones who enter through Pantry or Kitchen.",
+       "prep": "Hide mines in Pantry and at the Kitchen door.",
+       "early": "Stay in Kitchen near the north counters.",
+       "mid": "Activate the mine at the door they open.",
+       "late": "Turn on the mine near the planted bomb.",
+       "say": "Mine in Pantry is on.",
+       "alt": "ela",
+       "swap": "Stick Grzmot mines above both doors."
+      }
+     ],
+     "basis": "Our own active plan. The wiki shows that Fireplace joins both Fountain rooms and Dining Hall and is open to the floor above.",
+     "summary": "Three players move around Fireplace and attack anyone who enters the galleries or East Fountain, while two hold the site.",
+     "needs": "Roamers who come back in time and call every door they leave.",
+     "prep": "Reinforce Pantry and the hatch. Open the wall between Kitchen and Dining.",
+     "early": "One roamer starts in Library, one in East Fountain and one in Clock Hall.",
+     "mid": "Attack the group that is split off, then leave through Fireplace.",
+     "late": "All roamers return by 40 seconds and enter from Memorial and East Fountain.",
+     "beat": "Attackers who send two small groups to different floors.",
+     "planb": "After losing one roamer, the others return to Dining at once.",
+     "why": "Fireplace gives short ways to both floors, and attackers there can be seen from many places.",
+     "weak": "The site is weak in the first minute if they rush Pantry.",
+     "good": "Use it when the enemy leaves drones and people alone."
+    },
+    {
+     "id": "emerald-plains-dining-kitchen-d-pantry-is-lava",
+     "name": "Pantry Is Lava",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "beginner",
+     "level": 1,
+     "evidence": "original",
+     "refs": [
+      "gameplan"
+     ],
+     "turns": [
+      {
+       "if": "The upstairs listener hears two or more",
+       "do": "He comes down the Orange Stairs and does not fight."
+      },
+      {
+       "if": "The first trap goes off",
+       "do": "Only the owner of the next gadget acts. Others keep their door."
+      }
+     ],
+     "say": [
+      "Pantry is on fire, wait.",
+      "They are above us, move to Dining."
+     ],
+     "mistakes": [
+      "Using all gadgets on the first noise.",
+      "Standing in Pantry to see out of the side window."
+     ],
+     "bans": [
+      {
+       "op": "tachanka",
+       "swap": "goyo",
+       "change": "Goyo's shield also blocks the doorway, so leave it on the Pantry side."
+      },
+      {
+       "op": "denari",
+       "swap": "lesion",
+       "change": "Lesion's mines are harder to see but do not hold a line."
+      }
+     ],
+     "team": [
+      {
+       "op": "tachanka",
+       "role": "area",
+       "gear": "Proximity Alarm",
+       "also": "Put the alarm at the East Fountain door.",
+       "job": "Burn Pantry whenever attackers are inside.",
+       "prep": "Reinforce one outside panel of Pantry.",
+       "early": "Stand in Kitchen and look at the Pantry door from the side.",
+       "mid": "Bounce two grenades into Pantry after the breach.",
+       "late": "Save three grenades for the plant.",
+       "say": "Pantry burns now.",
+       "alt": "goyo",
+       "swap": "Set a Volcán inside Pantry before the round."
+      },
+      {
+       "op": "denari",
+       "role": "projectile",
+       "gear": "Deployable Shield",
+       "also": "Put the shield at the Kitchen door from the fountain.",
+       "job": "Draw laser lines across the Pantry floor.",
+       "prep": "Place connectors across Pantry at different heights.",
+       "early": "Wait in Dining behind the wall.",
+       "mid": "Shoot at anyone who is slowed by the beams.",
+       "late": "Move a connector to the Dining doorway.",
+       "say": "Laser hit in Pantry.",
+       "alt": "lesion",
+       "swap": "Throw mines on the same floor."
+      },
+      {
+       "op": "frost",
+       "role": "shallow",
+       "gear": "Bulletproof Camera",
+       "also": "Watch Back Entrance through your camera.",
+       "job": "Trap the Pantry side window and the Kitchen door.",
+       "prep": "Put mats under the side window and by the Kitchen door.",
+       "early": "Hold Kitchen from the north counters.",
+       "mid": "Check the mats when you hear metal.",
+       "late": "Join the others in Dining near Wine Cellar.",
+       "say": "Mat at the window.",
+       "alt": "kapkan",
+       "swap": "Trap the window and door frames."
+      },
+      {
+       "op": "doc",
+       "role": "anchor",
+       "gear": "Bulletproof Camera",
+       "also": "Aim your camera at the Memorial stairs.",
+       "job": "Hold Dining and heal who comes back.",
+       "prep": "Open a gap between Kitchen and Dining.",
+       "early": "Stay in Wine Cellar and watch the Pantry wall.",
+       "mid": "Heal the Kitchen players at the gap.",
+       "late": "Fight for the counter beside the bomb.",
+       "say": "Come to me in Wine Cellar.",
+       "alt": "rook",
+       "swap": "Give armor and hold the corner."
+      },
+      {
+       "op": "pulse",
+       "role": "support",
+       "gear": "Observation Blocker",
+       "also": "Hide the hatch from drones with a blocker.",
+       "job": "Listen above and tell the team what comes.",
+       "prep": "Reinforce the hatch in Private Gallery.",
+       "early": "Stay in Private Gallery with the scanner out.",
+       "mid": "Come down by the Orange Stairs when two attackers enter.",
+       "late": "Scan the ceiling of Dining before the last fight.",
+       "say": "Two in Ceramic Gallery.",
+       "alt": "bandit",
+       "swap": "Stay in the gallery and just listen, then come down early."
+      }
+     ],
+     "basis": "Our own simple plan. Ubisoft's video says Pantry is the strongest position, so we make it the worst room to stand in.",
+     "summary": "Fill Pantry with traps and fire, and let the rest of the team watch the other doors from safe corners.",
+     "needs": "Players who keep out of Pantry.",
+     "prep": "Reinforce the outside panels and the hatch. Put every area gadget toward Pantry.",
+     "early": "Two in Dining, two in Kitchen, one in Private Gallery as a listener.",
+     "mid": "Use one gadget at a time when someone enters Pantry.",
+     "late": "Stay close to the bomb that is attacked and shoot low through smoke.",
+     "beat": "Teams that always open the outside wall.",
+     "planb": "If the ceiling opens, everybody meets in Dining near Wine Cellar.",
+     "why": "New players know exactly which room is dangerous for everyone.",
+     "weak": "A team that starts in the galleries avoids all your traps.",
+     "good": "Good in Quick Match and with a new team."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "ubi-map",
+   "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/maps/emerald-plains",
+   "kind": "official",
+   "claim": "Lists the map as reworked in June 2026 and playable in Quick Match, Unranked and Team Deathmatch.",
+   "accessed": "2026-12-31"
+  },
+  {
+   "id": "ubi-y11s2",
+   "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/seasons/systemoverride",
+   "kind": "official",
+   "claim": "The June 2026 modernization brought visuals, lighting, shadows, 4K textures and destructible ingredients. No layout change is listed.",
+   "accessed": "2026-12-31"
+  },
+  {
+   "id": "ubi-new",
+   "url": "https://www.ubisoft.com/en-ca/game/rainbow-six/siege/news-updates/1gJj6jDJ1h7yRrXmLxlPC1/new-map-emerald-plains",
+   "kind": "official",
+   "claim": "April 2022 introduction: two floors, three inside stairs, a fireplace atrium. Older than the June 2026 modernization, which lists no layout change.",
+   "accessed": "2026-12-31"
+  },
+  {
+   "id": "gameplan",
+   "url": "https://rainbowsix.fandom.com/wiki/Rainbow_Six_Siege_-_Emerald_Plains_Tips",
+   "kind": "guide",
+   "claim": "Transcript of Ubisoft's own tips video from 2022. Names the four site pairs, the outside walls, Vault, Archives, Stock, Pool and Pantry. Older than June 2026, kept only for layout facts.",
+   "accessed": "2026-12-31"
+  },
+  {
+   "id": "wiki",
+   "url": "https://rainbowsix.fandom.com/wiki/Emerald_Plains",
+   "kind": "community",
+   "claim": "Describes every ground-floor room with its doors, soft walls, hatches and ceilings, plus spawns and cameras. Older than June 2026, kept only for layout facts.",
+   "accessed": "2026-12-31"
+  },
+  {
+   "id": "gamerant",
+   "url": "https://gamerant.com/rainbow-six-siege-emerald-plains-tips/",
+   "kind": "guide",
+   "claim": "May 2022 tips by Rhenn Taguiam on walls, hatches and plant spots at each site. Older than June 2026, kept only for layout facts.",
+   "accessed": "2026-12-31"
+  },
+  {
+   "id": "recon6",
+   "url": "https://r6coaching.com/guides/emerald-plains.html",
+   "kind": "guide",
+   "claim": "Aaron Henry's October 2026 guide confirms the four site pairs, the spawns and which operators he starts with.",
+   "accessed": "2026-12-31"
+  },
+  {
+   "id": "ss-ceo",
+   "url": "https://siegestrats.com/strats/emerald-plains-own-the-corner-from-hunting-to-top-green",
+   "kind": "guide",
+   "claim": "Siege Strats plan built on four creators' guides: the breach by Waiting, the Music Hall walls, the solid wall in Meeting and the hard floors of Library and Hunting. It reports no layout change from June 2026.",
+   "accessed": "2026-12-31"
+  },
+  {
+   "id": "ss-gallery",
+   "url": "https://siegestrats.com/strats/emerald-plains-east-side-window-squeeze-lion-and-clock",
+   "kind": "guide",
+   "claim": "Siege Strats plan built on creators' guides: the Meeting and Clock Hall windows, the Vault wall and the push from Archives. Some videos behind it are older than June 2026, so only layout facts are kept.",
+   "accessed": "2026-12-31"
+  },
+  {
+   "id": "ss-kitchen",
+   "url": "https://siegestrats.com/strats/emerald-plains-castle-and-vert-two-above-in-gallery",
+   "kind": "guide",
+   "claim": "Siege Strats plan built on creators' guides: the double Pantry breach, the gallery hatch and holding the rooms above Kitchen and Dining. Some videos behind it are older than June 2026, so only layout facts are kept.",
+   "accessed": "2026-12-31"
+  }
+ ],
+ "unsure": [
+  "Guides disagree about the floor of Administration. Ubisoft's video and the wiki describe it as open to attack from below, while a 2026 plan calls the strip by the outside breach solid. Shoot a test hole before you rely on it.",
+  "Which parts of the Private Gallery and Statue floor are solid is not mapped here. Ubisoft says large parts of the site have a hard floor.",
+  "The exact number of soft panels between CEO Office and Administration was not confirmed.",
+  "Where the new destructible ingredients of June 2026 stand is not listed by Ubisoft, so no plan uses them.",
+  "The name Freezer for part of Pantry comes from one guide only."
+ ],
+ "checked": "2026-12-31"
+}

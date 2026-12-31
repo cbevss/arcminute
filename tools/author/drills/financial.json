@@ -1,0 +1,120 @@
+{
+ "env": "financial",
+ "game": "r6siege",
+ "aim": [
+  {
+   "id": "transfer",
+   "name": "Tellers' Door Transfer",
+   "kind": "transfer",
+   "at": [
+    -13.6,
+    0,
+    -6.6,
+    45
+   ],
+   "why": "",
+   "seed": 1,
+   "game": ""
+  },
+  {
+   "id": "sweep",
+   "name": "Plaza Approach",
+   "kind": "sweep",
+   "at": [
+    -1.1,
+    0,
+    -12.6,
+    45
+   ],
+   "why": "",
+   "seed": 1,
+   "game": ""
+  },
+  {
+   "id": "switch",
+   "name": "Banking Hall Angles",
+   "kind": "switch",
+   "at": [
+    -1.9,
+    0,
+    -3.2,
+    135
+   ],
+   "why": "",
+   "seed": 1,
+   "game": ""
+  },
+  {
+   "id": "slit",
+   "name": "Trading Floor Gap",
+   "kind": "slit",
+   "at": [
+    -11.6,
+    3.4,
+    3.1,
+    180
+   ],
+   "why": "",
+   "seed": 1,
+   "game": ""
+  },
+  {
+   "id": "long",
+   "name": "Across the Plaza",
+   "kind": "long",
+   "at": [
+    4,
+    0,
+    -21,
+    315
+   ],
+   "why": "",
+   "seed": 1,
+   "game": ""
+  },
+  {
+   "id": "stop",
+   "name": "Kitchen Stops",
+   "kind": "stop",
+   "at": [
+    -1.4,
+    0,
+    8.8,
+    90
+   ],
+   "why": "",
+   "seed": 1,
+   "game": ""
+  },
+  {
+   "id": "retreat",
+   "name": "Service Lane Runaway",
+   "kind": "retreat",
+   "at": [
+    -25.6,
+    0,
+    17.4,
+    135
+   ],
+   "why": "",
+   "seed": 1,
+   "game": ""
+  },
+  {
+   "id": "burst",
+   "name": "Plaza Bursts",
+   "kind": "burst",
+   "at": [
+    -5.6,
+    0,
+    -18.8,
+    45
+   ],
+   "why": "",
+   "seed": 1,
+   "game": ""
+  }
+ ],
+ "audio": [],
+ "both": []
+}

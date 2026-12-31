@@ -1,0 +1,105 @@
+{
+ "env": "market",
+ "game": "valorant",
+ "aim": [
+  {
+   "id": "switch",
+   "name": "B Site Crossfire",
+   "kind": "switch",
+   "at": [
+    -0.4,
+    0.5,
+    7,
+    90
+   ],
+   "why": "",
+   "seed": 1,
+   "game": ""
+  },
+  {
+   "id": "window",
+   "name": "B Site Windows",
+   "kind": "window",
+   "at": [
+    -0.4,
+    0.5,
+    15.4,
+    180
+   ],
+   "why": "",
+   "seed": 1,
+   "game": "",
+   "room": {
+    "size": 1,
+    "reverb": 1,
+    "noProps": false,
+    "thick": 1,
+    "tall": 1,
+    "soft": 1,
+    "set": {
+     "ware_nets2": 1,
+     "hall_sitea2": 1,
+     "hall_siteb2": 1
+    }
+   }
+  },
+  {
+   "id": "stop",
+   "name": "Quay Stops",
+   "kind": "stop",
+   "at": [
+    -11.8,
+    0,
+    -26.2,
+    0
+   ],
+   "why": "",
+   "seed": 1,
+   "game": ""
+  },
+  {
+   "id": "transfer",
+   "name": "Covered Alley Transfer",
+   "kind": "transfer",
+   "at": [
+    -16.8,
+    0,
+    2.2,
+    90
+   ],
+   "why": "",
+   "seed": 1,
+   "game": ""
+  },
+  {
+   "id": "identify",
+   "name": "Fishmonger or Foe",
+   "kind": "identify",
+   "at": [
+    -1.2,
+    0,
+    -7,
+    0
+   ],
+   "why": "",
+   "seed": 1,
+   "game": ""
+  },
+  {
+   "id": "low",
+   "name": "Over the Stalls",
+   "kind": "low",
+   "at": [
+    30.8,
+    0.5,
+    -2.2,
+    270
+   ],
+   "why": "",
+   "seed": 1,
+   "game": ""
+  }
+ ],
+ "audio": [],
+ "both": []
+}

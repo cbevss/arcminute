@@ -1,0 +1,92 @@
+{
+ "env": "depot",
+ "game": "cs2",
+ "aim": [
+  {
+   "id": "door",
+   "name": "Side Alley Doorways",
+   "kind": "door",
+   "at": [
+    -13.4,
+    0,
+    -7.2,
+    90
+   ],
+   "why": "",
+   "seed": 1,
+   "game": ""
+  },
+  {
+   "id": "identify",
+   "name": "Engine Shed Faces",
+   "kind": "identify",
+   "at": [
+    -1.1,
+    0,
+    27.2,
+    135
+   ],
+   "why": "",
+   "seed": 1,
+   "game": ""
+  },
+  {
+   "id": "swing",
+   "name": "Wagon Swings",
+   "kind": "swing",
+   "at": [
+    21.4,
+    0,
+    -7,
+    270
+   ],
+   "why": "",
+   "seed": 1,
+   "game": ""
+  },
+  {
+   "id": "stop",
+   "name": "Signal House Stops",
+   "kind": "stop",
+   "at": [
+    -10.7,
+    0,
+    -16,
+    0
+   ],
+   "why": "",
+   "seed": 1,
+   "game": ""
+  },
+  {
+   "id": "head",
+   "name": "Fence Lane Heads",
+   "kind": "head",
+   "at": [
+    -16.4,
+    0,
+    -31.2,
+    0
+   ],
+   "why": "",
+   "seed": 1,
+   "game": ""
+  },
+  {
+   "id": "slit",
+   "name": "Between the Wagons",
+   "kind": "slit",
+   "at": [
+    -0.5,
+    0,
+    -18,
+    315
+   ],
+   "why": "",
+   "seed": 1,
+   "game": ""
+  }
+ ],
+ "audio": [],
+ "both": []
+}

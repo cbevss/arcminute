@@ -1,0 +1,10822 @@
+{
+ "schema": "arcminute.siege-evidence/1",
+ "checked": "2026-12-31",
+ "reviewed": 28,
+ "events": [
+  "Osaka Major 2026",
+  "Esports World Cup 2026"
+ ],
+ "note": "Facts from public match pages. Operators are only those the match log names for a kill streak, plant, clutch or disable, so a line-up is never complete. Tallies count the 28 matches reviewed and nothing else.",
+ "tallies": [
+  {
+   "map": "border",
+   "site": "Archives/Armory",
+   "rounds": 31,
+   "attack": 12
+  },
+  {
+   "map": "border",
+   "site": "Tellers/Bathroom",
+   "rounds": 15,
+   "attack": 7
+  },
+  {
+   "map": "border",
+   "site": "Ventilation/Workshop",
+   "rounds": 22,
+   "attack": 10
+  },
+  {
+   "map": "border",
+   "site": "Supply/Customs",
+   "rounds": 5,
+   "attack": 1
+  },
+  {
+   "map": "fortress",
+   "site": "Commander's/Bathroom",
+   "rounds": 20,
+   "attack": 11
+  },
+  {
+   "map": "fortress",
+   "site": "Dormitory/Games Room",
+   "rounds": 16,
+   "attack": 5
+  },
+  {
+   "map": "fortress",
+   "site": "Waiting Room/Cafeteria",
+   "rounds": 18,
+   "attack": 6
+  },
+  {
+   "map": "kafe-dostoyevsky",
+   "site": "Mining/Dining",
+   "rounds": 31,
+   "attack": 13
+  },
+  {
+   "map": "kafe-dostoyevsky",
+   "site": "Service/Cooking",
+   "rounds": 28,
+   "attack": 10
+  },
+  {
+   "map": "kafe-dostoyevsky",
+   "site": "Bar/Cocktail",
+   "rounds": 6,
+   "attack": 3
+  },
+  {
+   "map": "kafe-dostoyevsky",
+   "site": "Reading/Dining",
+   "rounds": 27,
+   "attack": 11
+  },
+  {
+   "map": "bank",
+   "site": "Lockers/CCTV",
+   "rounds": 28,
+   "attack": 8
+  },
+  {
+   "map": "bank",
+   "site": "CEO/Lounge",
+   "rounds": 21,
+   "attack": 16
+  },
+  {
+   "map": "bank",
+   "site": "Open Area/Kitchen",
+   "rounds": 18,
+   "attack": 11
+  },
+  {
+   "map": "nighthaven-labs",
+   "site": "Command Center/Servers",
+   "rounds": 30,
+   "attack": 13
+  },
+  {
+   "map": "nighthaven-labs",
+   "site": "Storage/Control Room",
+   "rounds": 18,
+   "attack": 7
+  },
+  {
+   "map": "nighthaven-labs",
+   "site": "Assembly/Tank",
+   "rounds": 19,
+   "attack": 12
+  },
+  {
+   "map": "consulate",
+   "site": "Exposition/Piano",
+   "rounds": 7,
+   "attack": 5
+  },
+  {
+   "map": "consulate",
+   "site": "CEO/Meeting",
+   "rounds": 10,
+   "attack": 8
+  },
+  {
+   "map": "consulate",
+   "site": "Garage/Cafeteria",
+   "rounds": 8,
+   "attack": 5
+  },
+  {
+   "map": "chalet",
+   "site": "Master/Office",
+   "rounds": 32,
+   "attack": 16
+  },
+  {
+   "map": "chalet",
+   "site": "Bar/Gaming",
+   "rounds": 25,
+   "attack": 12
+  },
+  {
+   "map": "chalet",
+   "site": "Kitchen/Dining",
+   "rounds": 20,
+   "attack": 16
+  },
+  {
+   "map": "clubhouse",
+   "site": "Church/Arsenal",
+   "rounds": 61,
+   "attack": 23
+  },
+  {
+   "map": "clubhouse",
+   "site": "Master/Gym",
+   "rounds": 38,
+   "attack": 22
+  },
+  {
+   "map": "clubhouse",
+   "site": "Cash/CCTV",
+   "rounds": 42,
+   "attack": 19
+  },
+  {
+   "map": "consulate",
+   "site": "Servers/Tellers",
+   "rounds": 1,
+   "attack": 1
+  },
+  {
+   "map": "nighthaven-labs",
+   "site": "Kitchen/Cafeteria",
+   "rounds": 5,
+   "attack": 2
+  },
+  {
+   "map": "lair",
+   "site": "Master/R6 Room",
+   "rounds": 48,
+   "attack": 24
+  },
+  {
+   "map": "lair",
+   "site": "Bunks/Briefing",
+   "rounds": 29,
+   "attack": 15
+  },
+  {
+   "map": "lair",
+   "site": "Lab/Lab Support",
+   "rounds": 34,
+   "attack": 12
+  },
+  {
+   "map": "lair",
+   "site": "Armory/Weapon",
+   "rounds": 2,
+   "attack": 0
+  },
+  {
+   "map": "bank",
+   "site": "Tellers/Archives",
+   "rounds": 2,
+   "attack": 2
+  },
+  {
+   "map": "villa",
+   "site": "Aviator/Game Room",
+   "rounds": 19,
+   "attack": 8
+  },
+  {
+   "map": "villa",
+   "site": "Kitchen/Dining",
+   "rounds": 13,
+   "attack": 6
+  },
+  {
+   "map": "villa",
+   "site": "Art Storage/Old Office",
+   "rounds": 17,
+   "attack": 3
+  },
+  {
+   "map": "villa",
+   "site": "Trophy/Statue",
+   "rounds": 2,
+   "attack": 2
+  }
+ ],
+ "rounds": [
+  {
+   "id": "m6141-1-6",
+   "map": "border",
+   "site": "Archives/Armory",
+   "event": "Esports World Cup 2026",
+   "stage": "group stage, lower bracket quarter-finals",
+   "date": "2026-08-09",
+   "patch": "Y11S2",
+   "atk": "Fnatic",
+   "defn": "FURIA",
+   "round": 6,
+   "win": "attack",
+   "how": "elimination",
+   "plant": "00:04",
+   "seen": [
+    {
+     "op": "twitch",
+     "who": "Sm1ss",
+     "did": "planted the defuser"
+    },
+    {
+     "op": "aruni",
+     "who": "HerdsZ",
+     "did": "got 2 kills"
+    },
+    {
+     "op": "twitch",
+     "who": "Sm1ss",
+     "did": "got 2 kills"
+    },
+    {
+     "op": "nomad",
+     "who": "DEADSHT",
+     "did": "got 2 kills"
+    }
+   ],
+   "bans": [
+    {
+     "op": "azami",
+     "round": 1
+    },
+    {
+     "op": "wamai",
+     "round": 1
+    },
+    {
+     "op": "montagne",
+     "round": 1
+    },
+    {
+     "op": "blackbeard",
+     "round": 1
+    },
+    {
+     "op": "smoke",
+     "round": 4
+    },
+    {
+     "op": "blitz",
+     "round": 4
+    },
+    {
+     "op": "mira",
+     "round": 7
+    },
+    {
+     "op": "wamai",
+     "round": 7
+    },
+    {
+     "op": "solid-snake",
+     "round": 7
+    },
+    {
+     "op": "deimos",
+     "round": 7
+    },
+    {
+     "op": "smoke",
+     "round": 10
+    },
+    {
+     "op": "montagne",
+     "round": 10
+    }
+   ],
+   "official": "https://www.ubisoft.com/en-us/esports/rainbow-six/siege/match/9110",
+   "video": null,
+   "stats": "https://siege.gg/matches/6141-ewc-intl-furia-esports-vs-fnatic"
+  },
+  {
+   "id": "m6157-2-5",
+   "map": "border",
+   "site": "Archives/Armory",
+   "event": "Esports World Cup 2026",
+   "stage": "final",
+   "date": "2026-08-15",
+   "patch": "Y11S2",
+   "atk": "FaZe Clan",
+   "defn": "FURIA",
+   "round": 5,
+   "win": "defence",
+   "how": "round timer",
+   "plant": null,
+   "seen": [
+    {
+     "op": "mute",
+     "who": "Bokzera",
+     "did": "got 2 kills"
+    },
+    {
+     "op": "twitch",
+     "who": "Cyber",
+     "did": "got 3 kills"
+    },
+    {
+     "op": "ela",
+     "who": "Loira",
+     "did": "got 2 kills"
+    },
+    {
+     "op": "mute",
+     "who": "Bokzera",
+     "did": "won a 1v1"
+    }
+   ],
+   "bans": [
+    {
+     "op": "mira",
+     "round": 1
+    },
+    {
+     "op": "wamai",
+     "round": 1
+    },
+    {
+     "op": "blackbeard",
+     "round": 1
+    },
+    {
+     "op": "deimos",
+     "round": 1
+    },
+    {
+     "op": "warden",
+     "round": 4
+    },
+    {
+     "op": "montagne",
+     "round": 4
+    },
+    {
+     "op": "wamai",
+     "round": 7
+    },
+    {
+     "op": "mute",
+     "round": 7
+    },
+    {
+     "op": "montagne",
+     "round": 7
+    },
+    {
+     "op": "glaz",
+     "round": 7
+    },
+    {
+     "op": "azami",
+     "round": 10
+    },
+    {
+     "op": "solid-snake",
+     "round": 10
+    }
+   ],
+   "official": "https://www.ubisoft.com/en-us/esports/rainbow-six/siege/match/9070",
+   "video": "https://www.youtube.com/watch?v=eZiDda6eM6E",
+   "stats": "https://siege.gg/matches/6157-ewc-intl-furia-esports-vs-faze-clan"
+  },
+  {
+   "id": "m9105-1-7",
+   "map": "border",
+   "site": "Archives/Armory",
+   "event": "Osaka Major 2026",
+   "stage": "final",
+   "date": "2026-11-15",
+   "patch": "Y11S3",
+   "atk": "DarkZero",
+   "defn": "FaZe Clan",
+   "round": 7,
+   "win": "attack",
+   "how": "elimination",
+   "plant": null,
+   "seen": [
+    {
+     "op": "lion",
+     "who": "Fultz",
+     "did": "got 2 kills"
+    }
+   ],
+   "bans": [
+    {
+     "op": "wamai",
+     "round": 1
+    },
+    {
+     "op": "mira",
+     "round": 1
+    },
+    {
+     "op": "solid-snake",
+     "round": 1
+    },
+    {
+     "op": "lion",
+     "round": 1
+    },
+    {
+     "op": "azami",
+     "round": 4
+    },
+    {
+     "op": "zofia",
+     "round": 4
+    },
+    {
+     "op": "mira",
+     "round": 7
+    },
+    {
+     "op": "wamai",
+     "round": 7
+    },
+    {
+     "op": "glaz",
+     "round": 7
+    },
+    {
+     "op": "nomad",
+     "round": 7
+    },
+    {
+     "op": "thorn",
+     "round": 10
+    },
+    {
+     "op": "blitz",
+     "round": 10
+    }
+   ],
+   "official": "https://www.ubisoft.com/en-us/esports/rainbow-six/siege/match/9115",
+   "video": "https://www.youtube.com/watch?v=6LtxTmBrLtg",
+   "stats": "https://siege.gg/matches/9105-mjr-intl-darkzero-esports-vs-faze-clan"
+  },
+  {
+   "id": "m6152-3-4",
+   "map": "border",
+   "site": "Archives/Armory",
+   "event": "Esports World Cup 2026",
+   "stage": "quarter-finals",
+   "date": "2026-08-13",
+   "patch": "Y11S2",
+   "atk": "Team Liquid",
+   "defn": "FaZe Clan",
+   "round": 4,
+   "win": "defence",
+   "how": "elimination",
+   "plant": null,
+   "seen": [
+    {
+     "op": "solid-snake",
+     "who": "Maia",
+     "did": "got 2 kills"
+    },
+    {
+     "op": "mute",
+     "who": "VITAKING",
+     "did": "got 2 kills"
+    },
+    {
+     "op": "mira",
+     "who": "KDS",
+     "did": "got 2 kills"
+    }
+   ],
+   "bans": [
+    {
+     "op": "wamai",
+     "round": 1
+    },
+    {
+     "op": "warden",
+     "round": 1
+    },
+    {
+     "op": "montagne",
+     "round": 1
+    },
+    {
+     "op": "glaz",
+     "round": 1
+    },
+    {
+     "op": "azami",
+     "round": 4
+    },
+    {
+     "op": "zofia",
+     "round": 4
+    },
+    {
+     "op": "mira",
+     "round": 7
+    },
+    {
+     "op": "smoke",
+     "round": 7
+    },
+    {
+     "op": "deimos",
+     "round": 7
+    },
+    {
+     "op": "capitao",
+     "round": 7
+    }
+   ],
+   "official": "https://www.ubisoft.com/en-us/esports/rainbow-six/siege/match/9075",
+   "video": null,
+   "stats": "https://siege.gg/matches/6152-ewc-intl-faze-clan-vs-team-liquid"
+  },
+  {
+   "id": "m6157-2-9",
+   "map": "border",
+   "site": "Tellers/Bathroom",
+   "event": "Esports World Cup 2026",
+   "stage": "final",
+   "date": "2026-08-15",
+   "patch": "Y11S2",
+   "atk": "FURIA",
+   "defn": "FaZe Clan",
+   "round": 9,
+   "win": "attack",
+   "how": "elimination",
+   "plant": "00:00",
+   "seen": [
+    {
+     "op": "solid-snake",
+     "who": "Loira",
+     "did": "planted the defuser"
+    },
+    {
+     "op": "ela",
+     "who": "Cyber",
+     "did": "got 3 kills"
+    },
+    {
+     "op": "solid-snake",
+     "who": "Loira",
+     "did": "got 2 kills"
+    },
+    {
+     "op": "ace",
+     "who": "DiasLucas",
+     "did": "got 2 kills"
+    },
+    {
+     "op": "ace",
+     "who": "DiasLucas",
+     "did": "won a 1v1"
+    }
+   ],
+   "bans": [
+    {
+     "op": "mira",
+     "round": 1
+    },
+    {
+     "op": "wamai",
+     "round": 1
+    },
+    {
+     "op": "blackbeard",
+     "round": 1
+    },
+    {
+     "op": "deimos",
+     "round": 1
+    },
+    {
+     "op": "warden",
+     "round": 4
+    },
+    {
+     "op": "montagne",
+     "round": 4
+    },
+    {
+     "op": "wamai",
+     "round": 7
+    },
+    {
+     "op": "mute",
+     "round": 7
+    },
+    {
+     "op": "montagne",
+     "round": 7
+    },
+    {
+     "op": "glaz",
+     "round": 7
+    },
+    {
+     "op": "azami",
+     "round": 10
+    },
+    {
+     "op": "solid-snake",
+     "round": 10
+    }
+   ],
+   "official": "https://www.ubisoft.com/en-us/esports/rainbow-six/siege/match/9070",
+   "video": "https://www.youtube.com/watch?v=eZiDda6eM6E",
+   "stats": "https://siege.gg/matches/6157-ewc-intl-furia-esports-vs-faze-clan"
+  },
+  {
+   "id": "m9105-1-12",
+   "map": "border",
+   "site": "Tellers/Bathroom",
+   "event": "Osaka Major 2026",
+   "stage": "final",
+   "date": "2026-11-15",
+   "patch": "Y11S3",
+   "atk": "DarkZero",
+   "defn": "FaZe Clan",
+   "round": 12,
+   "win": "defence",
+   "how": "elimination",
+   "plant": null,
+   "seen": [
+    {
+     "op": "sentry",
+     "who": "soulz",
+     "did": "got 3 kills"
+    },
+    {
+     "op": "zofia",
+     "who": "Nuers",
+     "did": "got 2 kills"
+    }
+   ],
+   "bans": [
+    {
+     "op": "wamai",
+     "round": 1
+    },
+    {
+     "op": "mira",
+     "round": 1
+    },
+    {
+     "op": "solid-snake",
+     "round": 1
+    },
+    {
+     "op": "lion",
+     "round": 1
+    },
+    {
+     "op": "azami",
+     "round": 4
+    },
+    {
+     "op": "zofia",
+     "round": 4
+    },
+    {
+     "op": "mira",
+     "round": 7
+    },
+    {
+     "op": "wamai",
+     "round": 7
+    },
+    {
+     "op": "glaz",
+     "round": 7
+    },
+    {
+     "op": "nomad",
+     "round": 7
+    },
+    {
+     "op": "thorn",
+     "round": 10
+    },
+    {
+     "op": "blitz",
+     "round": 10
+    }
+   ],
+   "official": "https://www.ubisoft.com/en-us/esports/rainbow-six/siege/match/9115",
+   "video": "https://www.youtube.com/watch?v=6LtxTmBrLtg",
+   "stats": "https://siege.gg/matches/9105-mjr-intl-darkzero-esports-vs-faze-clan"
+  },
+  {
+   "id": "m6152-3-9",
+   "map": "border",
+   "site": "Tellers/Bathroom",
+   "event": "Esports World Cup 2026",
+   "stage": "quarter-finals",
+   "date": "2026-08-13",
+   "patch": "Y11S2",
+   "atk": "FaZe Clan",
+   "defn": "Team Liquid",
+   "round": 9,
+   "win": "attack",
+   "how": "elimination",
+   "plant": "00:37",
+   "seen": [
+    {
+     "op": "ace",
+     "who": "KDS",
+     "did": "planted the defuser"
+    },
+    {
+     "op": "nomad",
+     "who": "soulz",
+     "did": "got 3 kills"
+    },
+    {
+     "op": "goyo",
+     "who": "Jv92",
+     "did": "got 3 kills"
+    },
+    {
+     "op": "twitch",
+     "who": "VITAKING",
+     "did": "got 2 kills"
+    },
+    {
+     "op": "nomad",
+     "who": "soulz",
+     "did": "won a 1v1"
+    }
+   ],
+   "bans": [
+    {
+     "op": "wamai",
+     "round": 1
+    },
+    {
+     "op": "warden",
+     "round": 1
+    },
+    {
+     "op": "montagne",
+     "round": 1
+    },
+    {
+     "op": "glaz",
+     "round": 1
+    },
+    {
+     "op": "azami",
+     "round": 4
+    },
+    {
+     "op": "zofia",
+     "round": 4
+    },
+    {
+     "op": "mira",
+     "round": 7
+    },
+    {
+     "op": "smoke",
+     "round": 7
+    },
+    {
+     "op": "deimos",
+     "round": 7
+    },
+    {
+     "op": "capitao",
+     "round": 7
+    }
+   ],
+   "official": "https://www.ubisoft.com/en-us/esports/rainbow-six/siege/match/9075",
+   "video": null,
+   "stats": "https://siege.gg/matches/6152-ewc-intl-faze-clan-vs-team-liquid"
+  },
+  {
+   "id": "m6141-1-8",
+   "map": "border",
+   "site": "Tellers/Bathroom",
+   "event": "Esports World Cup 2026",
+   "stage": "group stage, lower bracket quarter-finals",
+   "date": "2026-08-09",
+   "patch": "Y11S2",
+   "atk": "FURIA",
+   "defn": "Fnatic",
+   "round": 8,
+   "win": "defence",
+   "how": "elimination",
+   "plant": null,
+   "seen": [
+    {
+     "op": "ela",
+     "who": "DEADSHT",
+     "did": "got 2 kills"
+    },
+    {
+     "op": "pulse",
+     "who": "Deapek",
+     "did": "got 2 kills"
+    }
+   ],
+   "bans": [
+    {
+     "op": "azami",
+     "round": 1
+    },
+    {
+     "op": "wamai",
+     "round": 1
+    },
+    {
+     "op": "montagne",
+     "round": 1
+    },
+    {
+     "op": "blackbeard",
+     "round": 1
+    },
+    {
+     "op": "smoke",
+     "round": 4
+    },
+    {
+     "op": "blitz",
+     "round": 4
+    },
+    {
+     "op": "mira",
+     "round": 7
+    },
+    {
+     "op": "wamai",
+     "round": 7
+    },
+    {
+     "op": "solid-snake",
+     "round": 7
+    },
+    {
+     "op": "deimos",
+     "round": 7
+    },
+    {
+     "op": "smoke",
+     "round": 10
+    },
+    {
+     "op": "montagne",
+     "round": 10
+    }
+   ],
+   "official": "https://www.ubisoft.com/en-us/esports/rainbow-six/siege/match/9110",
+   "video": null,
+   "stats": "https://siege.gg/matches/6141-ewc-intl-furia-esports-vs-fnatic"
+  },
+  {
+   "id": "m6157-2-10",
+   "map": "border",
+   "site": "Ventilation/Workshop",
+   "event": "Esports World Cup 2026",
+   "stage": "final",
+   "date": "2026-08-15",
+   "patch": "Y11S2",
+   "atk": "FURIA",
+   "defn": "FaZe Clan",
+   "round": 10,
+   "win": "attack",
+   "how": "elimination",
+   "plant": "00:50",
+   "seen": [
+    {
+     "op": "blackbeard",
+     "who": "volpz",
+     "did": "planted the defuser"
+    },
+    {
+     "op": "deimos",
+     "who": "Loira",
+     "did": "got 3 kills"
+    },
+    {
+     "op": "dokkaebi",
+     "who": "Bokzera",
+     "did": "got 2 kills"
+    }
+   ],
+   "bans": [
+    {
+     "op": "mira",
+     "round": 1
+    },
+    {
+     "op": "wamai",
+     "round": 1
+    },
+    {
+     "op": "blackbeard",
+     "round": 1
+    },
+    {
+     "op": "deimos",
+     "round": 1
+    },
+    {
+     "op": "warden",
+     "round": 4
+    },
+    {
+     "op": "montagne",
+     "round": 4
+    },
+    {
+     "op": "wamai",
+     "round": 7
+    },
+    {
+     "op": "mute",
+     "round": 7
+    },
+    {
+     "op": "montagne",
+     "round": 7
+    },
+    {
+     "op": "glaz",
+     "round": 7
+    },
+    {
+     "op": "azami",
+     "round": 10
+    },
+    {
+     "op": "solid-snake",
+     "round": 10
+    }
+   ],
+   "official": "https://www.ubisoft.com/en-us/esports/rainbow-six/siege/match/9070",
+   "video": "https://www.youtube.com/watch?v=eZiDda6eM6E",
+   "stats": "https://siege.gg/matches/6157-ewc-intl-furia-esports-vs-faze-clan"
+  },
+  {
+   "id": "m9105-1-8",
+   "map": "border",
+   "site": "Ventilation/Workshop",
+   "event": "Osaka Major 2026",
+   "stage": "final",
+   "date": "2026-11-15",
+   "patch": "Y11S3",
+   "atk": "DarkZero",
+   "defn": "FaZe Clan",
+   "round": 8,
+   "win": "defence",
+   "how": "site retake and defuser disable",
+   "plant": "01:09",
+   "seen": [
+    {
+     "op": "montagne",
+     "who": "Kyno",
+     "did": "planted the defuser"
+    },
+    {
+     "op": "ela",
+     "who": "Cyber",
+     "did": "got 3 kills"
+    },
+    {
+     "op": "mute",
+     "who": "VITAKING",
+     "did": "disabled the defuser"
+    }
+   ],
+   "bans": [
+    {
+     "op": "wamai",
+     "round": 1
+    },
+    {
+     "op": "mira",
+     "round": 1
+    },
+    {
+     "op": "solid-snake",
+     "round": 1
+    },
+    {
+     "op": "lion",
+     "round": 1
+    },
+    {
+     "op": "azami",
+     "round": 4
+    },
+    {
+     "op": "zofia",
+     "round": 4
+    },
+    {
+     "op": "mira",
+     "round": 7
+    },
+    {
+     "op": "wamai",
+     "round": 7
+    },
+    {
+     "op": "glaz",
+     "round": 7
+    },
+    {
+     "op": "nomad",
+     "round": 7
+    },
+    {
+     "op": "thorn",
+     "round": 10
+    },
+    {
+     "op": "blitz",
+     "round": 10
+    }
+   ],
+   "official": "https://www.ubisoft.com/en-us/esports/rainbow-six/siege/match/9115",
+   "video": "https://www.youtube.com/watch?v=6LtxTmBrLtg",
+   "stats": "https://siege.gg/matches/9105-mjr-intl-darkzero-esports-vs-faze-clan"
+  },
+  {
+   "id": "m6141-1-13",
+   "map": "border",
+   "site": "Ventilation/Workshop",
+   "event": "Esports World Cup 2026",
+   "stage": "group stage, lower bracket quarter-finals",
+   "date": "2026-08-09",
+   "patch": "Y11S2",
+   "atk": "FURIA",
+   "defn": "Fnatic",
+   "round": 13,
+   "win": "attack",
+   "how": "elimination",
+   "plant": "01:40",
+   "seen": [
+    {
+     "op": "blitz",
+     "who": "volpz",
+     "did": "planted the defuser"
+    },
+    {
+     "op": "ela",
+     "who": "DEADSHT",
+     "did": "got 3 kills"
+    },
+    {
+     "op": "grim",
+     "who": "Loira",
+     "did": "got 2 kills"
+    },
+    {
+     "op": "blitz",
+     "who": "volpz",
+     "did": "got 3 kills"
+    },
+    {
+     "op": "blitz",
+     "who": "volpz",
+     "did": "won a 1v3"
+    }
+   ],
+   "bans": [
+    {
+     "op": "azami",
+     "round": 1
+    },
+    {
+     "op": "wamai",
+     "round": 1
+    },
+    {
+     "op": "montagne",
+     "round": 1
+    },
+    {
+     "op": "blackbeard",
+     "round": 1
+    },
+    {
+     "op": "smoke",
+     "round": 4
+    },
+    {
+     "op": "blitz",
+     "round": 4
+    },
+    {
+     "op": "mira",
+     "round": 7
+    },
+    {
+     "op": "wamai",
+     "round": 7
+    },
+    {
+     "op": "solid-snake",
+     "round": 7
+    },
+    {
+     "op": "deimos",
+     "round": 7
+    },
+    {
+     "op": "smoke",
+     "round": 10
+    },
+    {
+     "op": "montagne",
+     "round": 10
+    }
+   ],
+   "official": "https://www.ubisoft.com/en-us/esports/rainbow-six/siege/match/9110",
+   "video": null,
+   "stats": "https://siege.gg/matches/6141-ewc-intl-furia-esports-vs-fnatic"
+  },
+  {
+   "id": "m6152-3-2",
+   "map": "border",
+   "site": "Ventilation/Workshop",
+   "event": "Esports World Cup 2026",
+   "stage": "quarter-finals",
+   "date": "2026-08-13",
+   "patch": "Y11S2",
+   "atk": "Team Liquid",
+   "defn": "FaZe Clan",
+   "round": 2,
+   "win": "defence",
+   "how": "elimination",
+   "plant": null,
+   "seen": [
+    {
+     "op": "solis",
+     "who": "Handyy",
+     "did": "got 2 kills"
+    },
+    {
+     "op": "mute",
+     "who": "VITAKING",
+     "did": "got 2 kills"
+    }
+   ],
+   "bans": [
+    {
+     "op": "wamai",
+     "round": 1
+    },
+    {
+     "op": "warden",
+     "round": 1
+    },
+    {
+     "op": "montagne",
+     "round": 1
+    },
+    {
+     "op": "glaz",
+     "round": 1
+    },
+    {
+     "op": "azami",
+     "round": 4
+    },
+    {
+     "op": "zofia",
+     "round": 4
+    },
+    {
+     "op": "mira",
+     "round": 7
+    },
+    {
+     "op": "smoke",
+     "round": 7
+    },
+    {
+     "op": "deimos",
+     "round": 7
+    },
+    {
+     "op": "capitao",
+     "round": 7
+    }
+   ],
+   "official": "https://www.ubisoft.com/en-us/esports/rainbow-six/siege/match/9075",
+   "video": null,
+   "stats": "https://siege.gg/matches/6152-ewc-intl-faze-clan-vs-team-liquid"
+  },
+  {
+   "id": "m6141-1-5",
+   "map": "border",
+   "site": "Supply/Customs",
+   "event": "Esports World Cup 2026",
+   "stage": "group stage, lower bracket quarter-finals",
+   "date": "2026-08-09",
+   "patch": "Y11S2",
+   "atk": "Fnatic",
+   "defn": "FURIA",
+   "round": 5,
+   "win": "attack",
+   "how": "elimination",
+   "plant": null,
+   "seen": [
+    {
+     "op": "flores",
+     "who": "CTZN",
+     "did": "got 2 kills"
+    }
+   ],
+   "bans": [
+    {
+     "op": "azami",
+     "round": 1
+    },
+    {
+     "op": "wamai",
+     "round": 1
+    },
+    {
+     "op": "montagne",
+     "round": 1
+    },
+    {
+     "op": "blackbeard",
+     "round": 1
+    },
+    {
+     "op": "smoke",
+     "round": 4
+    },
+    {
+     "op": "blitz",
+     "round": 4
+    },
+    {
+     "op": "mira",
+     "round": 7
+    },
+    {
+     "op": "wamai",
+     "round": 7
+    },
+    {
+     "op": "solid-snake",
+     "round": 7
+    },
+    {
+     "op": "deimos",
+     "round": 7
+    },
+    {
+     "op": "smoke",
+     "round": 10
+    },
+    {
+     "op": "montagne",
+     "round": 10
+    }
+   ],
+   "official": "https://www.ubisoft.com/en-us/esports/rainbow-six/siege/match/9110",
+   "video": null,
+   "stats": "https://siege.gg/matches/6141-ewc-intl-furia-esports-vs-fnatic"
+  },
+  {
+   "id": "m9105-1-6",
+   "map": "border",
+   "site": "Supply/Customs",
+   "event": "Osaka Major 2026",
+   "stage": "final",
+   "date": "2026-11-15",
+   "patch": "Y11S3",
+   "atk": "FaZe Clan",
+   "defn": "DarkZero",
+   "round": 6,
+   "win": "defence",
+   "how": "elimination",
+   "plant": null,
+   "seen": [
+    {
+     "op": "tubarao",
+     "who": "J9O",
+     "did": "got 3 kills"
+    },
+    {
+     "op": "mute",
+     "who": "Fultz",
+     "did": "got 2 kills"
+    }
+   ],
+   "bans": [
+    {
+     "op": "wamai",
+     "round": 1
+    },
+    {
+     "op": "mira",
+     "round": 1
+    },
+    {
+     "op": "solid-snake",
+     "round": 1
+    },
+    {
+     "op": "lion",
+     "round": 1
+    },
+    {
+     "op": "azami",
+     "round": 4
+    },
+    {
+     "op": "zofia",
+     "round": 4
+    },
+    {
+     "op": "mira",
+     "round": 7
+    },
+    {
+     "op": "wamai",
+     "round": 7
+    },
+    {
+     "op": "glaz",
+     "round": 7
+    },
+    {
+     "op": "nomad",
+     "round": 7
+    },
+    {
+     "op": "thorn",
+     "round": 10
+    },
+    {
+     "op": "blitz",
+     "round": 10
+    }
+   ],
+   "official": "https://www.ubisoft.com/en-us/esports/rainbow-six/siege/match/9115",
+   "video": "https://www.youtube.com/watch?v=6LtxTmBrLtg",
+   "stats": "https://siege.gg/matches/9105-mjr-intl-darkzero-esports-vs-faze-clan"
+  },
+  {
+   "id": "m6141-2-1",
+   "map": "fortress",
+   "site": "Commander's/Bathroom",
+   "event": "Esports World Cup 2026",
+   "stage": "group stage, lower bracket quarter-finals",
+   "date": "2026-08-09",
+   "patch": "Y11S2",
+   "atk": "FURIA",
+   "defn": "Fnatic",
+   "round": 1,
+   "win": "attack",
+   "how": "elimination",
+   "plant": "00:00",
+   "seen": [
+    {
+     "op": "blackbeard",
+     "who": "volpz",
+     "did": "planted the defuser"
+    },
+    {
+     "op": "twitch",
+     "who": "HerdsZ",
+     "did": "got 3 kills"
+    },
+    {
+     "op": "thorn",
+     "who": "Wizard",
+     "did": "got 2 kills"
+    },
+    {
+     "op": "twitch",
+     "who": "HerdsZ",
+     "did": "won a 1v2"
+    }
+   ],
+   "bans": [
+    {
+     "op": "kaid",
+     "round": 1
+    },
+    {
+     "op": "bandit",
+     "round": 1
+    },
+    {
+     "op": "solid-snake",
+     "round": 1
+    },
+    {
+     "op": "mira",
+     "round": 4
+    },
+    {
+     "op": "grim",
+     "round": 4
+    },
+    {
+     "op": "kaid",
+     "round": 7
+    },
+    {
+     "op": "bandit",
+     "round": 7
+    },
+    {
+     "op": "montagne",
+     "round": 7
+    },
+    {
+     "op": "blackbeard",
+     "round": 7
+    },
+    {
+     "op": "mira",
+     "round": 10
+    },
+    {
+     "op": "blitz",
+     "round": 10
+    }
+   ],
+   "official": "https://www.ubisoft.com/en-us/esports/rainbow-six/siege/match/9110",
+   "video": null,
+   "stats": "https://siege.gg/matches/6141-ewc-intl-furia-esports-vs-fnatic"
+  },
+  {
+   "id": "m6157-3-11",
+   "map": "fortress",
+   "site": "Commander's/Bathroom",
+   "event": "Esports World Cup 2026",
+   "stage": "final",
+   "date": "2026-08-15",
+   "patch": "Y11S2",
+   "atk": "FaZe Clan",
+   "defn": "FURIA",
+   "round": 11,
+   "win": "defence",
+   "how": "elimination",
+   "plant": null,
+   "seen": [
+    {
+     "op": "smoke",
+     "who": "Bokzera",
+     "did": "got 3 kills"
+    },
+    {
+     "op": "fuze",
+     "who": "Cyber",
+     "did": "got 2 kills"
+    }
+   ],
+   "bans": [
+    {
+     "op": "kaid",
+     "round": 1
+    },
+    {
+     "op": "bandit",
+     "round": 1
+    },
+    {
+     "op": "montagne",
+     "round": 1
+    },
+    {
+     "op": "glaz",
+     "round": 1
+    },
+    {
+     "op": "ela",
+     "round": 4
+    },
+    {
+     "op": "ying",
+     "round": 4
+    },
+    {
+     "op": "kaid",
+     "round": 7
+    },
+    {
+     "op": "bandit",
+     "round": 7
+    },
+    {
+     "op": "montagne",
+     "round": 7
+    },
+    {
+     "op": "deimos",
+     "round": 7
+    },
+    {
+     "op": "mira",
+     "round": 10
+    },
+    {
+     "op": "solid-snake",
+     "round": 10
+    }
+   ],
+   "official": "https://www.ubisoft.com/en-us/esports/rainbow-six/siege/match/9070",
+   "video": "https://www.youtube.com/watch?v=eZiDda6eM6E",
+   "stats": "https://siege.gg/matches/6157-ewc-intl-furia-esports-vs-faze-clan"
+  },
+  {
+   "id": "m6155-3-7",
+   "map": "fortress",
+   "site": "Commander's/Bathroom",
+   "event": "Esports World Cup 2026",
+   "stage": "semi-finals",
+   "date": "2026-08-14",
+   "patch": "Y11S2",
+   "atk": "FaZe Clan",
+   "defn": "Geekay",
+   "round": 7,
+   "win": "attack",
+   "how": "elimination",
+   "plant": "00:23",
+   "seen": [
+    {
+     "op": "blackbeard",
+     "who": "VITAKING",
+     "did": "planted the defuser"
+    },
+    {
+     "op": "ace",
+     "who": "soulz",
+     "did": "got 3 kills"
+    }
+   ],
+   "bans": [
+    {
+     "op": "azami",
+     "round": 1
+    },
+    {
+     "op": "mira",
+     "round": 1
+    },
+    {
+     "op": "montagne",
+     "round": 1
+    },
+    {
+     "op": "deimos",
+     "round": 1
+    },
+    {
+     "op": "goyo",
+     "round": 4
+    },
+    {
+     "op": "solid-snake",
+     "round": 4
+    },
+    {
+     "op": "kaid",
+     "round": 7
+    },
+    {
+     "op": "bandit",
+     "round": 7
+    },
+    {
+     "op": "montagne",
+     "round": 7
+    },
+    {
+     "op": "solid-snake",
+     "round": 7
+    }
+   ],
+   "official": "https://www.ubisoft.com/en-us/esports/rainbow-six/siege/match/9074",
+   "video": null,
+   "stats": "https://siege.gg/matches/6155-ewc-intl-faze-clan-vs-geekay-esports"
+  },
+  {
+   "id": "m6150-2-15",
+   "map": "fortress",
+   "site": "Commander's/Bathroom",
+   "event": "Esports World Cup 2026",
+   "stage": "quarter-finals",
+   "date": "2026-08-12",
+   "patch": "Y11S2",
+   "atk": "Wildcard",
+   "defn": "FURIA",
+   "round": 15,
+   "win": "defence",
+   "how": "elimination",
+   "plant": null,
+   "seen": [
+    {
+     "op": "ela",
+     "who": "volpz",
+     "did": "got 2 kills"
+    },
+    {
+     "op": "mira",
+     "who": "HerdsZ",
+     "did": "got 2 kills"
+    }
+   ],
+   "bans": [
+    {
+     "op": "kaid",
+     "round": 1
+    },
+    {
+     "op": "bandit",
+     "round": 1
+    },
+    {
+     "op": "blitz",
+     "round": 1
+    },
+    {
+     "op": "solid-snake",
+     "round": 1
+    },
+    {
+     "op": "mira",
+     "round": 4
+    },
+    {
+     "op": "montagne",
+     "round": 4
+    },
+    {
+     "op": "kaid",
+     "round": 7
+    },
+    {
+     "op": "bandit",
+     "round": 7
+    },
+    {
+     "op": "blitz",
+     "round": 7
+    },
+    {
+     "op": "montagne",
+     "round": 7
+    },
+    {
+     "op": "mute",
+     "round": 10
+    },
+    {
+     "op": "blackbeard",
+     "round": 10
+    }
+   ],
+   "official": "https://www.ubisoft.com/en-us/esports/rainbow-six/siege/match/9072",
+   "video": null,
+   "stats": "https://siege.gg/matches/6150-ewc-intl-wildcard-vs-furia-esports"
+  },
+  {
+   "id": "m6150-2-9",
+   "map": "fortress",
+   "site": "Dormitory/Games Room",
+   "event": "Esports World Cup 2026",
+   "stage": "quarter-finals",
+   "date": "2026-08-12",
+   "patch": "Y11S2",
+   "atk": "Wildcard",
+   "defn": "FURIA",
+   "round": 9,
+   "win": "attack",
+   "how": "elimination",
+   "plant": "00:51",
+   "seen": [
+    {
+     "op": "blackbeard",
+     "who": "Spiker",
+     "did": "planted the defuser"
+    },
+    {
+     "op": "twitch",
+     "who": "bbySharKK",
+     "did": "got 2 kills"
+    },
+    {
+     "op": "ace",
+     "who": "Kanzen",
+     "did": "got 2 kills"
+    }
+   ],
+   "bans": [
+    {
+     "op": "kaid",
+     "round": 1
+    },
+    {
+     "op": "bandit",
+     "round": 1
+    },
+    {
+     "op": "blitz",
+     "round": 1
+    },
+    {
+     "op": "solid-snake",
+     "round": 1
+    },
+    {
+     "op": "mira",
+     "round": 4
+    },
+    {
+     "op": "montagne",
+     "round": 4
+    },
+    {
+     "op": "kaid",
+     "round": 7
+    },
+    {
+     "op": "bandit",
+     "round": 7
+    },
+    {
+     "op": "blitz",
+     "round": 7
+    },
+    {
+     "op": "montagne",
+     "round": 7
+    },
+    {
+     "op": "mute",
+     "round": 10
+    },
+    {
+     "op": "blackbeard",
+     "round": 10
+    }
+   ],
+   "official": "https://www.ubisoft.com/en-us/esports/rainbow-six/siege/match/9072",
+   "video": null,
+   "stats": "https://siege.gg/matches/6150-ewc-intl-wildcard-vs-furia-esports"
+  },
+  {
+   "id": "m6141-2-2",
+   "map": "fortress",
+   "site": "Dormitory/Games Room",
+   "event": "Esports World Cup 2026",
+   "stage": "group stage, lower bracket quarter-finals",
+   "date": "2026-08-09",
+   "patch": "Y11S2",
+   "atk": "FURIA",
+   "defn": "Fnatic",
+   "round": 2,
+   "win": "defence",
+   "how": "site retake and defuser disable",
+   "plant": "00:29",
+   "seen": [
+    {
+     "op": "blackbeard",
+     "who": "volpz",
+     "did": "planted the defuser"
+    },
+    {
+     "op": "warden",
+     "who": "CTZN",
+     "did": "got 2 kills"
+    },
+    {
+     "op": "nomad",
+     "who": "Loira",
+     "did": "got 2 kills"
+    },
+    {
+     "op": "fenrir",
+     "who": "Wizard",
+     "did": "disabled the defuser"
+    }
+   ],
+   "bans": [
+    {
+     "op": "kaid",
+     "round": 1
+    },
+    {
+     "op": "bandit",
+     "round": 1
+    },
+    {
+     "op": "solid-snake",
+     "round": 1
+    },
+    {
+     "op": "twitch",
+     "round": 1
+    },
+    {
+     "op": "mira",
+     "round": 4
+    },
+    {
+     "op": "grim",
+     "round": 4
+    },
+    {
+     "op": "kaid",
+     "round": 7
+    },
+    {
+     "op": "bandit",
+     "round": 7
+    },
+    {
+     "op": "montagne",
+     "round": 7
+    },
+    {
+     "op": "blackbeard",
+     "round": 7
+    },
+    {
+     "op": "mira",
+     "round": 10
+    },
+    {
+     "op": "blitz",
+     "round": 10
+    }
+   ],
+   "official": "https://www.ubisoft.com/en-us/esports/rainbow-six/siege/match/9110",
+   "video": null,
+   "stats": "https://siege.gg/matches/6141-ewc-intl-furia-esports-vs-fnatic"
+  },
+  {
+   "id": "m6157-3-12",
+   "map": "fortress",
+   "site": "Dormitory/Games Room",
+   "event": "Esports World Cup 2026",
+   "stage": "final",
+   "date": "2026-08-15",
+   "patch": "Y11S2",
+   "atk": "FaZe Clan",
+   "defn": "FURIA",
+   "round": 12,
+   "win": "attack",
+   "how": "elimination",
+   "plant": null,
+   "seen": [
+    {
+     "op": "twitch",
+     "who": "Handyy",
+     "did": "got 3 kills"
+    },
+    {
+     "op": "warden",
+     "who": "DiasLucas",
+     "did": "got 2 kills"
+    }
+   ],
+   "bans": [
+    {
+     "op": "kaid",
+     "round": 1
+    },
+    {
+     "op": "bandit",
+     "round": 1
+    },
+    {
+     "op": "montagne",
+     "round": 1
+    },
+    {
+     "op": "glaz",
+     "round": 1
+    },
+    {
+     "op": "ela",
+     "round": 4
+    },
+    {
+     "op": "ying",
+     "round": 4
+    },
+    {
+     "op": "kaid",
+     "round": 7
+    },
+    {
+     "op": "bandit",
+     "round": 7
+    },
+    {
+     "op": "montagne",
+     "round": 7
+    },
+    {
+     "op": "deimos",
+     "round": 7
+    },
+    {
+     "op": "mira",
+     "round": 10
+    },
+    {
+     "op": "solid-snake",
+     "round": 10
+    }
+   ],
+   "official": "https://www.ubisoft.com/en-us/esports/rainbow-six/siege/match/9070",
+   "video": "https://www.youtube.com/watch?v=eZiDda6eM6E",
+   "stats": "https://siege.gg/matches/6157-ewc-intl-furia-esports-vs-faze-clan"
+  },
+  {
+   "id": "m6155-3-2",
+   "map": "fortress",
+   "site": "Dormitory/Games Room",
+   "event": "Esports World Cup 2026",
+   "stage": "semi-finals",
+   "date": "2026-08-14",
+   "patch": "Y11S2",
+   "atk": "Geekay",
+   "defn": "FaZe Clan",
+   "round": 2,
+   "win": "defence",
+   "how": "elimination",
+   "plant": null,
+   "seen": [
+    {
+     "op": "ela",
+     "who": "KDS",
+     "did": "got 2 kills"
+    },
+    {
+     "op": "ace",
+     "who": "Eupor",
+     "did": "got 2 kills"
+    },
+    {
+     "op": "smoke",
+     "who": "VITAKING",
+     "did": "got 2 kills"
+    },
+    {
+     "op": "smoke",
+     "who": "VITAKING",
+     "did": "won a 1v1"
+    }
+   ],
+   "bans": [
+    {
+     "op": "azami",
+     "round": 1
+    },
+    {
+     "op": "mira",
+     "round": 1
+    },
+    {
+     "op": "montagne",
+     "round": 1
+    },
+    {
+     "op": "deimos",
+     "round": 1
+    },
+    {
+     "op": "goyo",
+     "round": 4
+    },
+    {
+     "op": "solid-snake",
+     "round": 4
+    },
+    {
+     "op": "kaid",
+     "round": 7
+    },
+    {
+     "op": "bandit",
+     "round": 7
+    },
+    {
+     "op": "montagne",
+     "round": 7
+    },
+    {
+     "op": "solid-snake",
+     "round": 7
+    }
+   ],
+   "official": "https://www.ubisoft.com/en-us/esports/rainbow-six/siege/match/9074",
+   "video": null,
+   "stats": "https://siege.gg/matches/6155-ewc-intl-faze-clan-vs-geekay-esports"
+  },
+  {
+   "id": "m6150-2-14",
+   "map": "fortress",
+   "site": "Waiting Room/Cafeteria",
+   "event": "Esports World Cup 2026",
+   "stage": "quarter-finals",
+   "date": "2026-08-12",
+   "patch": "Y11S2",
+   "atk": "FURIA",
+   "defn": "Wildcard",
+   "round": 14,
+   "win": "attack",
+   "how": "elimination",
+   "plant": "00:16",
+   "seen": [
+    {
+     "op": "dokkaebi",
+     "who": "volpz",
+     "did": "planted the defuser"
+    },
+    {
+     "op": "ram",
+     "who": "Bokzera",
+     "did": "got 2 kills"
+    }
+   ],
+   "bans": [
+    {
+     "op": "kaid",
+     "round": 1
+    },
+    {
+     "op": "bandit",
+     "round": 1
+    },
+    {
+     "op": "blitz",
+     "round": 1
+    },
+    {
+     "op": "solid-snake",
+     "round": 1
+    },
+    {
+     "op": "mira",
+     "round": 4
+    },
+    {
+     "op": "montagne",
+     "round": 4
+    },
+    {
+     "op": "kaid",
+     "round": 7
+    },
+    {
+     "op": "bandit",
+     "round": 7
+    },
+    {
+     "op": "blitz",
+     "round": 7
+    },
+    {
+     "op": "montagne",
+     "round": 7
+    },
+    {
+     "op": "mute",
+     "round": 10
+    },
+    {
+     "op": "blackbeard",
+     "round": 10
+    }
+   ],
+   "official": "https://www.ubisoft.com/en-us/esports/rainbow-six/siege/match/9072",
+   "video": null,
+   "stats": "https://siege.gg/matches/6150-ewc-intl-wildcard-vs-furia-esports"
+  },
+  {
+   "id": "m6157-3-7",
+   "map": "fortress",
+   "site": "Waiting Room/Cafeteria",
+   "event": "Esports World Cup 2026",
+   "stage": "final",
+   "date": "2026-08-15",
+   "patch": "Y11S2",
+   "atk": "FaZe Clan",
+   "defn": "FURIA",
+   "round": 7,
+   "win": "defence",
+   "how": "elimination",
+   "plant": null,
+   "seen": [
+    {
+     "op": "flores",
+     "who": "VITAKING",
+     "did": "got 2 kills"
+    },
+    {
+     "op": "goyo",
+     "who": "Loira",
+     "did": "got 3 kills"
+    },
+    {
+     "op": "thermite",
+     "who": "soulz",
+     "did": "got 2 kills"
+    },
+    {
+     "op": "goyo",
+     "who": "Loira",
+     "did": "won a 1v1"
+    }
+   ],
+   "bans": [
+    {
+     "op": "kaid",
+     "round": 1
+    },
+    {
+     "op": "bandit",
+     "round": 1
+    },
+    {
+     "op": "montagne",
+     "round": 1
+    },
+    {
+     "op": "glaz",
+     "round": 1
+    },
+    {
+     "op": "ela",
+     "round": 4
+    },
+    {
+     "op": "ying",
+     "round": 4
+    },
+    {
+     "op": "kaid",
+     "round": 7
+    },
+    {
+     "op": "bandit",
+     "round": 7
+    },
+    {
+     "op": "montagne",
+     "round": 7
+    },
+    {
+     "op": "deimos",
+     "round": 7
+    },
+    {
+     "op": "mira",
+     "round": 10
+    },
+    {
+     "op": "solid-snake",
+     "round": 10
+    }
+   ],
+   "official": "https://www.ubisoft.com/en-us/esports/rainbow-six/siege/match/9070",
+   "video": "https://www.youtube.com/watch?v=eZiDda6eM6E",
+   "stats": "https://siege.gg/matches/6157-ewc-intl-furia-esports-vs-faze-clan"
+  },
+  {
+   "id": "m6155-3-3",
+   "map": "fortress",
+   "site": "Waiting Room/Cafeteria",
+   "event": "Esports World Cup 2026",
+   "stage": "semi-finals",
+   "date": "2026-08-14",
+   "patch": "Y11S2",
+   "atk": "Geekay",
+   "defn": "FaZe Clan",
+   "round": 3,
+   "win": "attack",
+   "how": "elimination",
+   "plant": null,
+   "seen": [
+    {
+     "op": "warden",
+     "who": "Handyy",
+     "did": "got 2 kills"
+    },
+    {
+     "op": "ram",
+     "who": "Gruby",
+     "did": "got 2 kills"
+    },
+    {
+     "op": "thatcher",
+     "who": "Eupor",
+     "did": "got 2 kills"
+    }
+   ],
+   "bans": [
+    {
+     "op": "azami",
+     "round": 1
+    },
+    {
+     "op": "mira",
+     "round": 1
+    },
+    {
+     "op": "montagne",
+     "round": 1
+    },
+    {
+     "op": "deimos",
+     "round": 1
+    },
+    {
+     "op": "goyo",
+     "round": 4
+    },
+    {
+     "op": "solid-snake",
+     "round": 4
+    },
+    {
+     "op": "kaid",
+     "round": 7
+    },
+    {
+     "op": "bandit",
+     "round": 7
+    },
+    {
+     "op": "montagne",
+     "round": 7
+    },
+    {
+     "op": "solid-snake",
+     "round": 7
+    }
+   ],
+   "official": "https://www.ubisoft.com/en-us/esports/rainbow-six/siege/match/9074",
+   "video": null,
+   "stats": "https://siege.gg/matches/6155-ewc-intl-faze-clan-vs-geekay-esports"
+  },
+  {
+   "id": "m6152-1-6",
+   "map": "fortress",
+   "site": "Waiting Room/Cafeteria",
+   "event": "Esports World Cup 2026",
+   "stage": "quarter-finals",
+   "date": "2026-08-13",
+   "patch": "Y11S2",
+   "atk": "Team Liquid",
+   "defn": "FaZe Clan",
+   "round": 6,
+   "win": "defence",
+   "how": "elimination",
+   "plant": null,
+   "seen": [
+    {
+     "op": "dokkaebi",
+     "who": "FelipoX",
+     "did": "got 2 kills"
+    },
+    {
+     "op": "mira",
+     "who": "VITAKING",
+     "did": "got 2 kills"
+    },
+    {
+     "op": "goyo",
+     "who": "Cyber",
+     "did": "got 2 kills"
+    }
+   ],
+   "bans": [
+    {
+     "op": "thorn",
+     "round": 1
+    },
+    {
+     "op": "ela",
+     "round": 1
+    },
+    {
+     "op": "montagne",
+     "round": 1
+    },
+    {
+     "op": "glaz",
+     "round": 1
+    },
+    {
+     "op": "wamai",
+     "round": 4
+    },
+    {
+     "op": "deimos",
+     "round": 4
+    },
+    {
+     "op": "kaid",
+     "round": 7
+    },
+    {
+     "op": "goyo",
+     "round": 7
+    },
+    {
+     "op": "montagne",
+     "round": 7
+    },
+    {
+     "op": "solid-snake",
+     "round": 7
+    }
+   ],
+   "official": "https://www.ubisoft.com/en-us/esports/rainbow-six/siege/match/9075",
+   "video": null,
+   "stats": "https://siege.gg/matches/6152-ewc-intl-faze-clan-vs-team-liquid"
+  },
+  {
+   "id": "m9091-1-4",
+   "map": "kafe-dostoyevsky",
+   "site": "Mining/Dining",
+   "event": "Osaka Major 2026",
+   "stage": "quarter-finals",
+   "date": "2026-11-13",
+   "patch": "Y11S3",
+   "atk": "Team Liquid",
+   "defn": "DarkZero",
+   "round": 4,
+   "win": "attack",
+   "how": "elimination",
+   "plant": "00:56",
+   "seen": [
+    {
+     "op": "twitch",
+     "who": "Maia",
+     "did": "planted the defuser"
+    },
+    {
+     "op": "twitch",
+     "who": "Maia",
+     "did": "got 4 kills"
+    },
+    {
+     "op": "twitch",
+     "who": "Maia",
+     "did": "won a 1v3"
+    }
+   ],
+   "bans": [
+    {
+     "op": "wamai",
+     "round": 1
+    },
+    {
+     "op": "pulse",
+     "round": 1
+    },
+    {
+     "op": "ying",
+     "round": 1
+    },
+    {
+     "op": "grim",
+     "round": 1
+    },
+    {
+     "op": "mozzie",
+     "round": 4
+    },
+    {
+     "op": "solid-snake",
+     "round": 4
+    },
+    {
+     "op": "wamai",
+     "round": 7
+    },
+    {
+     "op": "kaid",
+     "round": 7
+    },
+    {
+     "op": "grim",
+     "round": 7
+    },
+    {
+     "op": "ying",
+     "round": 7
+    },
+    {
+     "op": "pulse",
+     "round": 10
+    },
+    {
+     "op": "montagne",
+     "round": 10
+    }
+   ],
+   "official": "https://www.ubisoft.com/en-us/esports/rainbow-six/siege/match/9117",
+   "video": null,
+   "stats": "https://siege.gg/matches/9091-mjr-intl-team-liquid-vs-darkzero-esports"
+  },
+  {
+   "id": "m6141-3-10",
+   "map": "kafe-dostoyevsky",
+   "site": "Mining/Dining",
+   "event": "Esports World Cup 2026",
+   "stage": "group stage, lower bracket quarter-finals",
+   "date": "2026-08-09",
+   "patch": "Y11S2",
+   "atk": "FURIA",
+   "defn": "Fnatic",
+   "round": 10,
+   "win": "defence",
+   "how": "site retake and defuser disable",
+   "plant": "00:27",
+   "seen": [
+    {
+     "op": "sledge",
+     "who": "volpz",
+     "did": "planted the defuser"
+    },
+    {
+     "op": "sledge",
+     "who": "volpz",
+     "did": "got 3 kills"
+    },
+    {
+     "op": "solis",
+     "who": "Wizard",
+     "did": "got 2 kills"
+    },
+    {
+     "op": "thorn",
+     "who": "DEADSHT",
+     "did": "disabled the defuser"
+    }
+   ],
+   "bans": [
+    {
+     "op": "castle",
+     "round": 1
+    },
+    {
+     "op": "wamai",
+     "round": 1
+    },
+    {
+     "op": "montagne",
+     "round": 1
+    },
+    {
+     "op": "solid-snake",
+     "round": 1
+    },
+    {
+     "op": "mozzie",
+     "round": 4
+    },
+    {
+     "op": "nomad",
+     "round": 4
+    },
+    {
+     "op": "mira",
+     "round": 7
+    },
+    {
+     "op": "azami",
+     "round": 7
+    },
+    {
+     "op": "montagne",
+     "round": 7
+    },
+    {
+     "op": "blitz",
+     "round": 7
+    },
+    {
+     "op": "pulse",
+     "round": 10
+    },
+    {
+     "op": "solid-snake",
+     "round": 10
+    }
+   ],
+   "official": "https://www.ubisoft.com/en-us/esports/rainbow-six/siege/match/9110",
+   "video": null,
+   "stats": "https://siege.gg/matches/6141-ewc-intl-furia-esports-vs-fnatic"
+  },
+  {
+   "id": "m9099-2-14",
+   "map": "kafe-dostoyevsky",
+   "site": "Mining/Dining",
+   "event": "Osaka Major 2026",
+   "stage": "semi-finals",
+   "date": "2026-11-14",
+   "patch": "Y11S3",
+   "atk": "Virtus.pro",
+   "defn": "DarkZero",
+   "round": 14,
+   "win": "attack",
+   "how": "elimination",
+   "plant": null,
+   "seen": [
+    {
+     "op": "solid-snake",
+     "who": "Nayqo",
+     "did": "got 3 kills"
+    },
+    {
+     "op": "valkyrie",
+     "who": "Nuers",
+     "did": "got 2 kills"
+    },
+    {
+     "op": "hibana",
+     "who": "p4sh4",
+     "did": "got 2 kills"
+    }
+   ],
+   "bans": [
+    {
+     "op": "wamai",
+     "round": 1
+    },
+    {
+     "op": "mira",
+     "round": 1
+    },
+    {
+     "op": "ying",
+     "round": 1
+    },
+    {
+     "op": "grim",
+     "round": 1
+    },
+    {
+     "op": "azami",
+     "round": 4
+    },
+    {
+     "op": "glaz",
+     "round": 4
+    },
+    {
+     "op": "wamai",
+     "round": 7
+    },
+    {
+     "op": "kaid",
+     "round": 7
+    },
+    {
+     "op": "ying",
+     "round": 7
+    },
+    {
+     "op": "blitz",
+     "round": 7
+    },
+    {
+     "op": "goyo",
+     "round": 10
+    },
+    {
+     "op": "grim",
+     "round": 10
+    }
+   ],
+   "official": "https://www.ubisoft.com/en-us/esports/rainbow-six/siege/match/9116",
+   "video": null,
+   "stats": "https://siege.gg/matches/9099-mjr-intl-virtuspro-vs-darkzero-esports"
+  },
+  {
+   "id": "m6156-2-10",
+   "map": "kafe-dostoyevsky",
+   "site": "Mining/Dining",
+   "event": "Esports World Cup 2026",
+   "stage": "third-place",
+   "date": "2026-08-15",
+   "patch": "Y11S2",
+   "atk": "Geekay",
+   "defn": "DarkZero",
+   "round": 10,
+   "win": "defence",
+   "how": "site retake and defuser disable",
+   "plant": "00:14",
+   "seen": [
+    {
+     "op": "ace",
+     "who": "Yoggah",
+     "did": "planted the defuser"
+    },
+    {
+     "op": "ram",
+     "who": "Sarks",
+     "did": "got 3 kills"
+    },
+    {
+     "op": "mute",
+     "who": "Kyno",
+     "did": "got 2 kills"
+    },
+    {
+     "op": "tubarao",
+     "who": "Fultz",
+     "did": "disabled the defuser"
+    }
+   ],
+   "bans": [
+    {
+     "op": "azami",
+     "round": 1
+    },
+    {
+     "op": "wamai",
+     "round": 1
+    },
+    {
+     "op": "montagne",
+     "round": 1
+    },
+    {
+     "op": "grim",
+     "round": 1
+    },
+    {
+     "op": "valkyrie",
+     "round": 4
+    },
+    {
+     "op": "ying",
+     "round": 4
+    },
+    {
+     "op": "mira",
+     "round": 7
+    },
+    {
+     "op": "wamai",
+     "round": 7
+    },
+    {
+     "op": "montagne",
+     "round": 7
+    },
+    {
+     "op": "solid-snake",
+     "round": 7
+    },
+    {
+     "op": "azami",
+     "round": 10
+    },
+    {
+     "op": "grim",
+     "round": 10
+    }
+   ],
+   "official": "https://www.ubisoft.com/en-us/esports/rainbow-six/siege/match/9077",
+   "video": null,
+   "stats": "https://siege.gg/matches/6156-ewc-intl-darkzero-esports-vs-geekay-esports"
+  },
+  {
+   "id": "m9099-2-4",
+   "map": "kafe-dostoyevsky",
+   "site": "Service/Cooking",
+   "event": "Osaka Major 2026",
+   "stage": "semi-finals",
+   "date": "2026-11-14",
+   "patch": "Y11S3",
+   "atk": "Virtus.pro",
+   "defn": "DarkZero",
+   "round": 4,
+   "win": "attack",
+   "how": "elimination",
+   "plant": "00:08",
+   "seen": [
+    {
+     "op": "blitz",
+     "who": "Nayqo",
+     "did": "planted the defuser"
+    },
+    {
+     "op": "sledge",
+     "who": "SkyZs",
+     "did": "got 2 kills"
+    },
+    {
+     "op": "nomad",
+     "who": "RORICK",
+     "did": "got 2 kills"
+    },
+    {
+     "op": "tachanka",
+     "who": "njr",
+     "did": "got 2 kills"
+    }
+   ],
+   "bans": [
+    {
+     "op": "wamai",
+     "round": 1
+    },
+    {
+     "op": "mira",
+     "round": 1
+    },
+    {
+     "op": "ying",
+     "round": 1
+    },
+    {
+     "op": "grim",
+     "round": 1
+    },
+    {
+     "op": "azami",
+     "round": 4
+    },
+    {
+     "op": "glaz",
+     "round": 4
+    },
+    {
+     "op": "wamai",
+     "round": 7
+    },
+    {
+     "op": "kaid",
+     "round": 7
+    },
+    {
+     "op": "ying",
+     "round": 7
+    },
+    {
+     "op": "blitz",
+     "round": 7
+    },
+    {
+     "op": "goyo",
+     "round": 10
+    },
+    {
+     "op": "grim",
+     "round": 10
+    }
+   ],
+   "official": "https://www.ubisoft.com/en-us/esports/rainbow-six/siege/match/9116",
+   "video": null,
+   "stats": "https://siege.gg/matches/9099-mjr-intl-virtuspro-vs-darkzero-esports"
+  },
+  {
+   "id": "m6156-2-9",
+   "map": "kafe-dostoyevsky",
+   "site": "Service/Cooking",
+   "event": "Esports World Cup 2026",
+   "stage": "third-place",
+   "date": "2026-08-15",
+   "patch": "Y11S2",
+   "atk": "Geekay",
+   "defn": "DarkZero",
+   "round": 9,
+   "win": "defence",
+   "how": "elimination",
+   "plant": null,
+   "seen": [
+    {
+     "op": "thatcher",
+     "who": "AsK",
+     "did": "got 2 kills"
+    },
+    {
+     "op": "brava",
+     "who": "Sarks",
+     "did": "got 2 kills"
+    },
+    {
+     "op": "ela",
+     "who": "J9O",
+     "did": "got 3 kills"
+    },
+    {
+     "op": "ela",
+     "who": "J9O",
+     "did": "won a 1v1"
+    }
+   ],
+   "bans": [
+    {
+     "op": "azami",
+     "round": 1
+    },
+    {
+     "op": "wamai",
+     "round": 1
+    },
+    {
+     "op": "montagne",
+     "round": 1
+    },
+    {
+     "op": "grim",
+     "round": 1
+    },
+    {
+     "op": "valkyrie",
+     "round": 4
+    },
+    {
+     "op": "ying",
+     "round": 4
+    },
+    {
+     "op": "mira",
+     "round": 7
+    },
+    {
+     "op": "wamai",
+     "round": 7
+    },
+    {
+     "op": "montagne",
+     "round": 7
+    },
+    {
+     "op": "solid-snake",
+     "round": 7
+    },
+    {
+     "op": "azami",
+     "round": 10
+    },
+    {
+     "op": "grim",
+     "round": 10
+    }
+   ],
+   "official": "https://www.ubisoft.com/en-us/esports/rainbow-six/siege/match/9077",
+   "video": null,
+   "stats": "https://siege.gg/matches/6156-ewc-intl-darkzero-esports-vs-geekay-esports"
+  },
+  {
+   "id": "m6141-3-11",
+   "map": "kafe-dostoyevsky",
+   "site": "Service/Cooking",
+   "event": "Esports World Cup 2026",
+   "stage": "group stage, lower bracket quarter-finals",
+   "date": "2026-08-09",
+   "patch": "Y11S2",
+   "atk": "FURIA",
+   "defn": "Fnatic",
+   "round": 11,
+   "win": "attack",
+   "how": "elimination",
+   "plant": "01:11",
+   "seen": [
+    {
+     "op": "blackbeard",
+     "who": "volpz",
+     "did": "planted the defuser"
+    },
+    {
+     "op": "glaz",
+     "who": "DiasLucas",
+     "did": "got 2 kills"
+    }
+   ],
+   "bans": [
+    {
+     "op": "castle",
+     "round": 1
+    },
+    {
+     "op": "wamai",
+     "round": 1
+    },
+    {
+     "op": "montagne",
+     "round": 1
+    },
+    {
+     "op": "solid-snake",
+     "round": 1
+    },
+    {
+     "op": "mozzie",
+     "round": 4
+    },
+    {
+     "op": "nomad",
+     "round": 4
+    },
+    {
+     "op": "mira",
+     "round": 7
+    },
+    {
+     "op": "azami",
+     "round": 7
+    },
+    {
+     "op": "montagne",
+     "round": 7
+    },
+    {
+     "op": "blitz",
+     "round": 7
+    },
+    {
+     "op": "pulse",
+     "round": 10
+    },
+    {
+     "op": "solid-snake",
+     "round": 10
+    }
+   ],
+   "official": "https://www.ubisoft.com/en-us/esports/rainbow-six/siege/match/9110",
+   "video": null,
+   "stats": "https://siege.gg/matches/6141-ewc-intl-furia-esports-vs-fnatic"
+  },
+  {
+   "id": "m9091-1-10",
+   "map": "kafe-dostoyevsky",
+   "site": "Service/Cooking",
+   "event": "Osaka Major 2026",
+   "stage": "quarter-finals",
+   "date": "2026-11-13",
+   "patch": "Y11S3",
+   "atk": "DarkZero",
+   "defn": "Team Liquid",
+   "round": 10,
+   "win": "defence",
+   "how": "elimination",
+   "plant": null,
+   "seen": [
+    {
+     "op": "ela",
+     "who": "Jv92",
+     "did": "got 3 kills"
+    }
+   ],
+   "bans": [
+    {
+     "op": "wamai",
+     "round": 1
+    },
+    {
+     "op": "pulse",
+     "round": 1
+    },
+    {
+     "op": "ying",
+     "round": 1
+    },
+    {
+     "op": "grim",
+     "round": 1
+    },
+    {
+     "op": "mozzie",
+     "round": 4
+    },
+    {
+     "op": "solid-snake",
+     "round": 4
+    },
+    {
+     "op": "wamai",
+     "round": 7
+    },
+    {
+     "op": "kaid",
+     "round": 7
+    },
+    {
+     "op": "grim",
+     "round": 7
+    },
+    {
+     "op": "ying",
+     "round": 7
+    },
+    {
+     "op": "pulse",
+     "round": 10
+    },
+    {
+     "op": "montagne",
+     "round": 10
+    }
+   ],
+   "official": "https://www.ubisoft.com/en-us/esports/rainbow-six/siege/match/9117",
+   "video": null,
+   "stats": "https://siege.gg/matches/9091-mjr-intl-team-liquid-vs-darkzero-esports"
+  },
+  {
+   "id": "m9099-2-8",
+   "map": "kafe-dostoyevsky",
+   "site": "Bar/Cocktail",
+   "event": "Osaka Major 2026",
+   "stage": "semi-finals",
+   "date": "2026-11-14",
+   "patch": "Y11S3",
+   "atk": "DarkZero",
+   "defn": "Virtus.pro",
+   "round": 8,
+   "win": "attack",
+   "how": "elimination",
+   "plant": "00:50",
+   "seen": [
+    {
+     "op": "montagne",
+     "who": "Fultz",
+     "did": "planted the defuser"
+    },
+    {
+     "op": "nomad",
+     "who": "J9O",
+     "did": "got 3 kills"
+    }
+   ],
+   "bans": [
+    {
+     "op": "wamai",
+     "round": 1
+    },
+    {
+     "op": "mira",
+     "round": 1
+    },
+    {
+     "op": "ying",
+     "round": 1
+    },
+    {
+     "op": "grim",
+     "round": 1
+    },
+    {
+     "op": "azami",
+     "round": 4
+    },
+    {
+     "op": "glaz",
+     "round": 4
+    },
+    {
+     "op": "wamai",
+     "round": 7
+    },
+    {
+     "op": "kaid",
+     "round": 7
+    },
+    {
+     "op": "ying",
+     "round": 7
+    },
+    {
+     "op": "blitz",
+     "round": 7
+    },
+    {
+     "op": "goyo",
+     "round": 10
+    },
+    {
+     "op": "grim",
+     "round": 10
+    }
+   ],
+   "official": "https://www.ubisoft.com/en-us/esports/rainbow-six/siege/match/9116",
+   "video": null,
+   "stats": "https://siege.gg/matches/9099-mjr-intl-virtuspro-vs-darkzero-esports"
+  },
+  {
+   "id": "m6141-3-4",
+   "map": "kafe-dostoyevsky",
+   "site": "Bar/Cocktail",
+   "event": "Esports World Cup 2026",
+   "stage": "group stage, lower bracket quarter-finals",
+   "date": "2026-08-09",
+   "patch": "Y11S2",
+   "atk": "Fnatic",
+   "defn": "FURIA",
+   "round": 4,
+   "win": "defence",
+   "how": "elimination",
+   "plant": null,
+   "seen": [
+    {
+     "op": "ash",
+     "who": "Wizard",
+     "did": "got 2 kills"
+    },
+    {
+     "op": "grim",
+     "who": "Deapek",
+     "did": "got 2 kills"
+    },
+    {
+     "op": "clash",
+     "who": "volpz",
+     "did": "got 2 kills"
+    },
+    {
+     "op": "clash",
+     "who": "volpz",
+     "did": "won a 1v1"
+    }
+   ],
+   "bans": [
+    {
+     "op": "castle",
+     "round": 1
+    },
+    {
+     "op": "wamai",
+     "round": 1
+    },
+    {
+     "op": "montagne",
+     "round": 1
+    },
+    {
+     "op": "solid-snake",
+     "round": 1
+    },
+    {
+     "op": "mozzie",
+     "round": 4
+    },
+    {
+     "op": "nomad",
+     "round": 4
+    },
+    {
+     "op": "mira",
+     "round": 7
+    },
+    {
+     "op": "azami",
+     "round": 7
+    },
+    {
+     "op": "montagne",
+     "round": 7
+    },
+    {
+     "op": "blitz",
+     "round": 7
+    },
+    {
+     "op": "pulse",
+     "round": 10
+    },
+    {
+     "op": "solid-snake",
+     "round": 10
+    }
+   ],
+   "official": "https://www.ubisoft.com/en-us/esports/rainbow-six/siege/match/9110",
+   "video": null,
+   "stats": "https://siege.gg/matches/6141-ewc-intl-furia-esports-vs-fnatic"
+  },
+  {
+   "id": "m9099-2-12",
+   "map": "kafe-dostoyevsky",
+   "site": "Bar/Cocktail",
+   "event": "Osaka Major 2026",
+   "stage": "semi-finals",
+   "date": "2026-11-14",
+   "patch": "Y11S3",
+   "atk": "DarkZero",
+   "defn": "Virtus.pro",
+   "round": 12,
+   "win": "defence",
+   "how": "elimination",
+   "plant": null,
+   "seen": [
+    {
+     "op": "mira",
+     "who": "p4sh4",
+     "did": "got 3 kills"
+    }
+   ],
+   "bans": [
+    {
+     "op": "wamai",
+     "round": 1
+    },
+    {
+     "op": "mira",
+     "round": 1
+    },
+    {
+     "op": "ying",
+     "round": 1
+    },
+    {
+     "op": "grim",
+     "round": 1
+    },
+    {
+     "op": "azami",
+     "round": 4
+    },
+    {
+     "op": "glaz",
+     "round": 4
+    },
+    {
+     "op": "wamai",
+     "round": 7
+    },
+    {
+     "op": "kaid",
+     "round": 7
+    },
+    {
+     "op": "ying",
+     "round": 7
+    },
+    {
+     "op": "blitz",
+     "round": 7
+    },
+    {
+     "op": "goyo",
+     "round": 10
+    },
+    {
+     "op": "grim",
+     "round": 10
+    }
+   ],
+   "official": "https://www.ubisoft.com/en-us/esports/rainbow-six/siege/match/9116",
+   "video": null,
+   "stats": "https://siege.gg/matches/9099-mjr-intl-virtuspro-vs-darkzero-esports"
+  },
+  {
+   "id": "m6141-3-6",
+   "map": "kafe-dostoyevsky",
+   "site": "Reading/Dining",
+   "event": "Esports World Cup 2026",
+   "stage": "group stage, lower bracket quarter-finals",
+   "date": "2026-08-09",
+   "patch": "Y11S2",
+   "atk": "Fnatic",
+   "defn": "FURIA",
+   "round": 6,
+   "win": "attack",
+   "how": "elimination",
+   "plant": "01:06",
+   "seen": [
+    {
+     "op": "zofia",
+     "who": "Wizard",
+     "did": "planted the defuser"
+    },
+    {
+     "op": "iq",
+     "who": "DEADSHT",
+     "did": "got 2 kills"
+    },
+    {
+     "op": "zofia",
+     "who": "Wizard",
+     "did": "got 3 kills"
+    }
+   ],
+   "bans": [
+    {
+     "op": "castle",
+     "round": 1
+    },
+    {
+     "op": "wamai",
+     "round": 1
+    },
+    {
+     "op": "montagne",
+     "round": 1
+    },
+    {
+     "op": "solid-snake",
+     "round": 1
+    },
+    {
+     "op": "mozzie",
+     "round": 4
+    },
+    {
+     "op": "nomad",
+     "round": 4
+    },
+    {
+     "op": "mira",
+     "round": 7
+    },
+    {
+     "op": "azami",
+     "round": 7
+    },
+    {
+     "op": "montagne",
+     "round": 7
+    },
+    {
+     "op": "blitz",
+     "round": 7
+    },
+    {
+     "op": "pulse",
+     "round": 10
+    },
+    {
+     "op": "solid-snake",
+     "round": 10
+    }
+   ],
+   "official": "https://www.ubisoft.com/en-us/esports/rainbow-six/siege/match/9110",
+   "video": null,
+   "stats": "https://siege.gg/matches/6141-ewc-intl-furia-esports-vs-fnatic"
+  },
+  {
+   "id": "m9091-1-11",
+   "map": "kafe-dostoyevsky",
+   "site": "Reading/Dining",
+   "event": "Osaka Major 2026",
+   "stage": "quarter-finals",
+   "date": "2026-11-13",
+   "patch": "Y11S3",
+   "atk": "DarkZero",
+   "defn": "Team Liquid",
+   "round": 11,
+   "win": "defence",
+   "how": "site retake and defuser disable",
+   "plant": "00:00",
+   "seen": [
+    {
+     "op": "ace",
+     "who": "njr",
+     "did": "planted the defuser"
+    },
+    {
+     "op": "goyo",
+     "who": "nade",
+     "did": "got 2 kills"
+    },
+    {
+     "op": "ace",
+     "who": "njr",
+     "did": "got 3 kills"
+    },
+    {
+     "op": "goyo",
+     "who": "nade",
+     "did": "won a 1v2"
+    },
+    {
+     "op": "goyo",
+     "who": "nade",
+     "did": "disabled the defuser"
+    }
+   ],
+   "bans": [
+    {
+     "op": "wamai",
+     "round": 1
+    },
+    {
+     "op": "pulse",
+     "round": 1
+    },
+    {
+     "op": "ying",
+     "round": 1
+    },
+    {
+     "op": "grim",
+     "round": 1
+    },
+    {
+     "op": "mozzie",
+     "round": 4
+    },
+    {
+     "op": "solid-snake",
+     "round": 4
+    },
+    {
+     "op": "wamai",
+     "round": 7
+    },
+    {
+     "op": "kaid",
+     "round": 7
+    },
+    {
+     "op": "grim",
+     "round": 7
+    },
+    {
+     "op": "ying",
+     "round": 7
+    },
+    {
+     "op": "pulse",
+     "round": 10
+    },
+    {
+     "op": "montagne",
+     "round": 10
+    }
+   ],
+   "official": "https://www.ubisoft.com/en-us/esports/rainbow-six/siege/match/9117",
+   "video": null,
+   "stats": "https://siege.gg/matches/9091-mjr-intl-team-liquid-vs-darkzero-esports"
+  },
+  {
+   "id": "m6156-2-5",
+   "map": "kafe-dostoyevsky",
+   "site": "Reading/Dining",
+   "event": "Esports World Cup 2026",
+   "stage": "third-place",
+   "date": "2026-08-15",
+   "patch": "Y11S2",
+   "atk": "DarkZero",
+   "defn": "Geekay",
+   "round": 5,
+   "win": "attack",
+   "how": "elimination",
+   "plant": "00:26",
+   "seen": [
+    {
+     "op": "gridlock",
+     "who": "Kyno",
+     "did": "planted the defuser"
+    },
+    {
+     "op": "solid-snake",
+     "who": "Nuers",
+     "did": "got 2 kills"
+    }
+   ],
+   "bans": [
+    {
+     "op": "azami",
+     "round": 1
+    },
+    {
+     "op": "wamai",
+     "round": 1
+    },
+    {
+     "op": "montagne",
+     "round": 1
+    },
+    {
+     "op": "grim",
+     "round": 1
+    },
+    {
+     "op": "valkyrie",
+     "round": 4
+    },
+    {
+     "op": "ying",
+     "round": 4
+    },
+    {
+     "op": "mira",
+     "round": 7
+    },
+    {
+     "op": "wamai",
+     "round": 7
+    },
+    {
+     "op": "montagne",
+     "round": 7
+    },
+    {
+     "op": "solid-snake",
+     "round": 7
+    },
+    {
+     "op": "azami",
+     "round": 10
+    },
+    {
+     "op": "grim",
+     "round": 10
+    }
+   ],
+   "official": "https://www.ubisoft.com/en-us/esports/rainbow-six/siege/match/9077",
+   "video": null,
+   "stats": "https://siege.gg/matches/6156-ewc-intl-darkzero-esports-vs-geekay-esports"
+  },
+  {
+   "id": "m9099-2-2",
+   "map": "kafe-dostoyevsky",
+   "site": "Reading/Dining",
+   "event": "Osaka Major 2026",
+   "stage": "semi-finals",
+   "date": "2026-11-14",
+   "patch": "Y11S3",
+   "atk": "Virtus.pro",
+   "defn": "DarkZero",
+   "round": 2,
+   "win": "defence",
+   "how": "elimination",
+   "plant": null,
+   "seen": [
+    {
+     "op": "jager",
+     "who": "Kyno",
+     "did": "got 2 kills"
+    },
+    {
+     "op": "mozzie",
+     "who": "njr",
+     "did": "got 2 kills"
+    }
+   ],
+   "bans": [
+    {
+     "op": "wamai",
+     "round": 1
+    },
+    {
+     "op": "mira",
+     "round": 1
+    },
+    {
+     "op": "ying",
+     "round": 1
+    },
+    {
+     "op": "grim",
+     "round": 1
+    },
+    {
+     "op": "azami",
+     "round": 4
+    },
+    {
+     "op": "glaz",
+     "round": 4
+    },
+    {
+     "op": "wamai",
+     "round": 7
+    },
+    {
+     "op": "kaid",
+     "round": 7
+    },
+    {
+     "op": "ying",
+     "round": 7
+    },
+    {
+     "op": "blitz",
+     "round": 7
+    },
+    {
+     "op": "goyo",
+     "round": 10
+    },
+    {
+     "op": "grim",
+     "round": 10
+    }
+   ],
+   "official": "https://www.ubisoft.com/en-us/esports/rainbow-six/siege/match/9116",
+   "video": null,
+   "stats": "https://siege.gg/matches/9099-mjr-intl-virtuspro-vs-darkzero-esports"
+  },
+  {
+   "id": "m9102-2-4",
+   "map": "bank",
+   "site": "Lockers/CCTV",
+   "event": "Osaka Major 2026",
+   "stage": "semi-finals",
+   "date": "2026-11-14",
+   "patch": "Y11S3",
+   "atk": "FaZe Clan",
+   "defn": "Team Falcons",
+   "round": 4,
+   "win": "attack",
+   "how": "elimination",
+   "plant": "00:06",
+   "seen": [
+    {
+     "op": "sens",
+     "who": "VITAKING",
+     "did": "planted the defuser"
+    },
+    {
+     "op": "sens",
+     "who": "VITAKING",
+     "did": "got 2 kills"
+    },
+    {
+     "op": "echo",
+     "who": "Yuzus",
+     "did": "got 2 kills"
+    },
+    {
+     "op": "deimos",
+     "who": "Cyber",
+     "did": "got 2 kills"
+    }
+   ],
+   "bans": [
+    {
+     "op": "kaid",
+     "round": 1
+    },
+    {
+     "op": "wamai",
+     "round": 1
+    },
+    {
+     "op": "ace",
+     "round": 1
+    },
+    {
+     "op": "hibana",
+     "round": 1
+    },
+    {
+     "op": "valkyrie",
+     "round": 4
+    },
+    {
+     "op": "grim",
+     "round": 4
+    },
+    {
+     "op": "mira",
+     "round": 7
+    },
+    {
+     "op": "wamai",
+     "round": 7
+    },
+    {
+     "op": "ace",
+     "round": 7
+    },
+    {
+     "op": "hibana",
+     "round": 7
+    },
+    {
+     "op": "kaid",
+     "round": 10
+    },
+    {
+     "op": "glaz",
+     "round": 10
+    }
+   ],
+   "official": "https://www.ubisoft.com/en-us/esports/rainbow-six/siege/match/9119",
+   "video": null,
+   "stats": "https://siege.gg/matches/9102-mjr-intl-team-falcons-vs-faze-clan"
+  },
+  {
+   "id": "m6157-1-1",
+   "map": "bank",
+   "site": "Lockers/CCTV",
+   "event": "Esports World Cup 2026",
+   "stage": "final",
+   "date": "2026-08-15",
+   "patch": "Y11S2",
+   "atk": "FaZe Clan",
+   "defn": "FURIA",
+   "round": 1,
+   "win": "defence",
+   "how": "site retake and defuser disable",
+   "plant": "00:16",
+   "seen": [
+    {
+     "op": "sens",
+     "who": "VITAKING",
+     "did": "planted the defuser"
+    },
+    {
+     "op": "tachanka",
+     "who": "DiasLucas",
+     "did": "got 2 kills"
+    },
+    {
+     "op": "fenrir",
+     "who": "HerdsZ",
+     "did": "got 2 kills"
+    },
+    {
+     "op": "tachanka",
+     "who": "DiasLucas",
+     "did": "disabled the defuser"
+    }
+   ],
+   "bans": [
+    {
+     "op": "mira",
+     "round": 1
+    },
+    {
+     "op": "kaid",
+     "round": 1
+    },
+    {
+     "op": "montagne",
+     "round": 1
+    },
+    {
+     "op": "hibana",
+     "round": 1
+    },
+    {
+     "op": "wamai",
+     "round": 4
+    },
+    {
+     "op": "ace",
+     "round": 4
+    },
+    {
+     "op": "mira",
+     "round": 7
+    },
+    {
+     "op": "echo",
+     "round": 7
+    },
+    {
+     "op": "montagne",
+     "round": 7
+    },
+    {
+     "op": "ying",
+     "round": 7
+    },
+    {
+     "op": "wamai",
+     "round": 10
+    },
+    {
+     "op": "grim",
+     "round": 10
+    }
+   ],
+   "official": "https://www.ubisoft.com/en-us/esports/rainbow-six/siege/match/9070",
+   "video": "https://www.youtube.com/watch?v=eZiDda6eM6E",
+   "stats": "https://siege.gg/matches/6157-ewc-intl-furia-esports-vs-faze-clan"
+  },
+  {
+   "id": "m6154-3-7",
+   "map": "bank",
+   "site": "Lockers/CCTV",
+   "event": "Esports World Cup 2026",
+   "stage": "semi-finals",
+   "date": "2026-08-14",
+   "patch": "Y11S2",
+   "atk": "DarkZero",
+   "defn": "FURIA",
+   "round": 7,
+   "win": "attack",
+   "how": "elimination",
+   "plant": "00:39",
+   "seen": [
+    {
+     "op": "blitz",
+     "who": "Kyno",
+     "did": "planted the defuser"
+    },
+    {
+     "op": "thatcher",
+     "who": "Fultz",
+     "did": "got 3 kills"
+    }
+   ],
+   "bans": [
+    {
+     "op": "mira",
+     "round": 1
+    },
+    {
+     "op": "clash",
+     "round": 1
+    },
+    {
+     "op": "ace",
+     "round": 1
+    },
+    {
+     "op": "hibana",
+     "round": 1
+    },
+    {
+     "op": "azami",
+     "round": 4
+    },
+    {
+     "op": "montagne",
+     "round": 4
+    },
+    {
+     "op": "wamai",
+     "round": 7
+    },
+    {
+     "op": "kaid",
+     "round": 7
+    },
+    {
+     "op": "montagne",
+     "round": 7
+    },
+    {
+     "op": "glaz",
+     "round": 7
+    },
+    {
+     "op": "azami",
+     "round": 10
+    },
+    {
+     "op": "grim",
+     "round": 10
+    }
+   ],
+   "official": "https://www.ubisoft.com/en-us/esports/rainbow-six/siege/match/9071",
+   "video": null,
+   "stats": "https://siege.gg/matches/6154-ewc-intl-darkzero-esports-vs-furia-esports"
+  },
+  {
+   "id": "m6142-1-1",
+   "map": "bank",
+   "site": "Lockers/CCTV",
+   "event": "Esports World Cup 2026",
+   "stage": "group stage, lower bracket quarter-finals",
+   "date": "2026-08-09",
+   "patch": "Y11S2",
+   "atk": "Team Falcons",
+   "defn": "Team Secret",
+   "round": 1,
+   "win": "defence",
+   "how": "site retake and defuser disable",
+   "plant": "01:06",
+   "seen": [
+    {
+     "op": "blackbeard",
+     "who": "jume",
+     "did": "planted the defuser"
+    },
+    {
+     "op": "blackbeard",
+     "who": "jume",
+     "did": "got 3 kills"
+    },
+    {
+     "op": "smoke",
+     "who": "Oscr",
+     "did": "got 2 kills"
+    },
+    {
+     "op": "smoke",
+     "who": "Oscr",
+     "did": "won a 1v1"
+    },
+    {
+     "op": "smoke",
+     "who": "Oscr",
+     "did": "disabled the defuser"
+    }
+   ],
+   "bans": [
+    {
+     "op": "kaid",
+     "round": 1
+    },
+    {
+     "op": "mira",
+     "round": 1
+    },
+    {
+     "op": "hibana",
+     "round": 1
+    },
+    {
+     "op": "montagne",
+     "round": 1
+    },
+    {
+     "op": "azami",
+     "round": 4
+    },
+    {
+     "op": "ace",
+     "round": 4
+    },
+    {
+     "op": "mira",
+     "round": 7
+    },
+    {
+     "op": "kaid",
+     "round": 7
+    },
+    {
+     "op": "hibana",
+     "round": 7
+    },
+    {
+     "op": "ace",
+     "round": 7
+    },
+    {
+     "op": "valkyrie",
+     "round": 10
+    },
+    {
+     "op": "montagne",
+     "round": 10
+    }
+   ],
+   "official": "https://www.ubisoft.com/en-us/esports/rainbow-six/siege/match/9104",
+   "video": null,
+   "stats": "https://siege.gg/matches/6142-ewc-intl-team-falcons-vs-team-secret"
+  },
+  {
+   "id": "m6157-1-6",
+   "map": "bank",
+   "site": "CEO/Lounge",
+   "event": "Esports World Cup 2026",
+   "stage": "final",
+   "date": "2026-08-15",
+   "patch": "Y11S2",
+   "atk": "FaZe Clan",
+   "defn": "FURIA",
+   "round": 6,
+   "win": "attack",
+   "how": "elimination",
+   "plant": "00:06",
+   "seen": [
+    {
+     "op": "flores",
+     "who": "soulz",
+     "did": "planted the defuser"
+    },
+    {
+     "op": "goyo",
+     "who": "Loira",
+     "did": "got 2 kills"
+    },
+    {
+     "op": "flores",
+     "who": "soulz",
+     "did": "got 3 kills"
+    },
+    {
+     "op": "tubarao",
+     "who": "Bokzera",
+     "did": "got 2 kills"
+    },
+    {
+     "op": "flores",
+     "who": "soulz",
+     "did": "won a 1v1"
+    }
+   ],
+   "bans": [
+    {
+     "op": "mira",
+     "round": 1
+    },
+    {
+     "op": "kaid",
+     "round": 1
+    },
+    {
+     "op": "montagne",
+     "round": 1
+    },
+    {
+     "op": "hibana",
+     "round": 1
+    },
+    {
+     "op": "wamai",
+     "round": 4
+    },
+    {
+     "op": "ace",
+     "round": 4
+    },
+    {
+     "op": "mira",
+     "round": 7
+    },
+    {
+     "op": "echo",
+     "round": 7
+    },
+    {
+     "op": "montagne",
+     "round": 7
+    },
+    {
+     "op": "ying",
+     "round": 7
+    },
+    {
+     "op": "wamai",
+     "round": 10
+    },
+    {
+     "op": "grim",
+     "round": 10
+    }
+   ],
+   "official": "https://www.ubisoft.com/en-us/esports/rainbow-six/siege/match/9070",
+   "video": "https://www.youtube.com/watch?v=eZiDda6eM6E",
+   "stats": "https://siege.gg/matches/6157-ewc-intl-furia-esports-vs-faze-clan"
+  },
+  {
+   "id": "m6145-3-2",
+   "map": "bank",
+   "site": "CEO/Lounge",
+   "event": "Esports World Cup 2026",
+   "stage": "group stage, lower bracket quarter-finals",
+   "date": "2026-08-09",
+   "patch": "Y11S2",
+   "atk": "CAG by VARREL",
+   "defn": "Team Liquid",
+   "round": 2,
+   "win": "defence",
+   "how": "site retake and defuser disable",
+   "plant": "00:50",
+   "seen": [
+    {
+     "op": "montagne",
+     "who": "Anitun",
+     "did": "planted the defuser"
+    },
+    {
+     "op": "hibana",
+     "who": "ShuReap",
+     "did": "got 2 kills"
+    },
+    {
+     "op": "thorn",
+     "who": "Kheyze",
+     "did": "disabled the defuser"
+    }
+   ],
+   "bans": [
+    {
+     "op": "wamai",
+     "round": 1
+    },
+    {
+     "op": "azami",
+     "round": 1
+    },
+    {
+     "op": "ace",
+     "round": 1
+    },
+    {
+     "op": "blackbeard",
+     "round": 1
+    },
+    {
+     "op": "kaid",
+     "round": 4
+    },
+    {
+     "op": "montagne",
+     "round": 4
+    },
+    {
+     "op": "kaid",
+     "round": 7
+    },
+    {
+     "op": "wamai",
+     "round": 7
+    },
+    {
+     "op": "montagne",
+     "round": 7
+    },
+    {
+     "op": "grim",
+     "round": 7
+    },
+    {
+     "op": "warden",
+     "round": 10
+    },
+    {
+     "op": "capitao",
+     "round": 10
+    }
+   ],
+   "official": "https://www.ubisoft.com/en-us/esports/rainbow-six/siege/match/9106",
+   "video": null,
+   "stats": "https://siege.gg/matches/6145-ewc-intl-cag-by-varrel-vs-team-liquid"
+  },
+  {
+   "id": "m9094-1-2",
+   "map": "bank",
+   "site": "CEO/Lounge",
+   "event": "Osaka Major 2026",
+   "stage": "quarter-finals",
+   "date": "2026-11-13",
+   "patch": "Y11S3",
+   "atk": "G2",
+   "defn": "FaZe Clan",
+   "round": 2,
+   "win": "attack",
+   "how": "elimination",
+   "plant": "00:50",
+   "seen": [
+    {
+     "op": "thermite",
+     "who": "Stompn",
+     "did": "planted the defuser"
+    },
+    {
+     "op": "lion",
+     "who": "Alem4o",
+     "did": "got 4 kills"
+    },
+    {
+     "op": "castle",
+     "who": "Handyy",
+     "did": "got 3 kills"
+    },
+    {
+     "op": "lion",
+     "who": "Alem4o",
+     "did": "won a 1v1"
+    }
+   ],
+   "bans": [
+    {
+     "op": "mira",
+     "round": 1
+    },
+    {
+     "op": "azami",
+     "round": 1
+    },
+    {
+     "op": "ace",
+     "round": 1
+    },
+    {
+     "op": "hibana",
+     "round": 1
+    },
+    {
+     "op": "wamai",
+     "round": 4
+    },
+    {
+     "op": "glaz",
+     "round": 4
+    },
+    {
+     "op": "kaid",
+     "round": 7
+    },
+    {
+     "op": "mira",
+     "round": 7
+    },
+    {
+     "op": "ace",
+     "round": 7
+    },
+    {
+     "op": "hibana",
+     "round": 7
+    },
+    {
+     "op": "azami",
+     "round": 10
+    },
+    {
+     "op": "ying",
+     "round": 10
+    }
+   ],
+   "official": "https://www.ubisoft.com/en-us/esports/rainbow-six/siege/match/9121",
+   "video": null,
+   "stats": "https://siege.gg/matches/9094-mjr-intl-g2-esports-vs-faze-clan"
+  },
+  {
+   "id": "m9102-2-5",
+   "map": "bank",
+   "site": "CEO/Lounge",
+   "event": "Osaka Major 2026",
+   "stage": "semi-finals",
+   "date": "2026-11-14",
+   "patch": "Y11S3",
+   "atk": "FaZe Clan",
+   "defn": "Team Falcons",
+   "round": 5,
+   "win": "defence",
+   "how": "elimination",
+   "plant": null,
+   "seen": [
+    {
+     "op": "sentry",
+     "who": "Solotov",
+     "did": "got 2 kills"
+    }
+   ],
+   "bans": [
+    {
+     "op": "kaid",
+     "round": 1
+    },
+    {
+     "op": "wamai",
+     "round": 1
+    },
+    {
+     "op": "ace",
+     "round": 1
+    },
+    {
+     "op": "hibana",
+     "round": 1
+    },
+    {
+     "op": "valkyrie",
+     "round": 4
+    },
+    {
+     "op": "grim",
+     "round": 4
+    },
+    {
+     "op": "mira",
+     "round": 7
+    },
+    {
+     "op": "wamai",
+     "round": 7
+    },
+    {
+     "op": "ace",
+     "round": 7
+    },
+    {
+     "op": "hibana",
+     "round": 7
+    },
+    {
+     "op": "kaid",
+     "round": 10
+    },
+    {
+     "op": "glaz",
+     "round": 10
+    }
+   ],
+   "official": "https://www.ubisoft.com/en-us/esports/rainbow-six/siege/match/9119",
+   "video": null,
+   "stats": "https://siege.gg/matches/9102-mjr-intl-team-falcons-vs-faze-clan"
+  },
+  {
+   "id": "m6145-3-3",
+   "map": "bank",
+   "site": "Open Area/Kitchen",
+   "event": "Esports World Cup 2026",
+   "stage": "group stage, lower bracket quarter-finals",
+   "date": "2026-08-09",
+   "patch": "Y11S2",
+   "atk": "CAG by VARREL",
+   "defn": "Team Liquid",
+   "round": 3,
+   "win": "attack",
+   "how": "bomb defuse",
+   "plant": "00:02",
+   "seen": [
+    {
+     "op": "montagne",
+     "who": "Anitun",
+     "did": "planted the defuser"
+    },
+    {
+     "op": "hibana",
+     "who": "DD",
+     "did": "got 2 kills"
+    },
+    {
+     "op": "goyo",
+     "who": "Maia",
+     "did": "got 4 kills"
+    },
+    {
+     "op": "iq",
+     "who": "ShuReap",
+     "did": "got 2 kills"
+    },
+    {
+     "op": "montagne",
+     "who": "Anitun",
+     "did": "won a 1v1"
+    }
+   ],
+   "bans": [
+    {
+     "op": "wamai",
+     "round": 1
+    },
+    {
+     "op": "azami",
+     "round": 1
+    },
+    {
+     "op": "ace",
+     "round": 1
+    },
+    {
+     "op": "blackbeard",
+     "round": 1
+    },
+    {
+     "op": "kaid",
+     "round": 4
+    },
+    {
+     "op": "montagne",
+     "round": 4
+    },
+    {
+     "op": "kaid",
+     "round": 7
+    },
+    {
+     "op": "wamai",
+     "round": 7
+    },
+    {
+     "op": "montagne",
+     "round": 7
+    },
+    {
+     "op": "grim",
+     "round": 7
+    },
+    {
+     "op": "warden",
+     "round": 10
+    },
+    {
+     "op": "capitao",
+     "round": 10
+    }
+   ],
+   "official": "https://www.ubisoft.com/en-us/esports/rainbow-six/siege/match/9106",
+   "video": null,
+   "stats": "https://siege.gg/matches/6145-ewc-intl-cag-by-varrel-vs-team-liquid"
+  },
+  {
+   "id": "m6157-1-9",
+   "map": "bank",
+   "site": "Open Area/Kitchen",
+   "event": "Esports World Cup 2026",
+   "stage": "final",
+   "date": "2026-08-15",
+   "patch": "Y11S2",
+   "atk": "FURIA",
+   "defn": "FaZe Clan",
+   "round": 9,
+   "win": "defence",
+   "how": "elimination",
+   "plant": null,
+   "seen": [
+    {
+     "op": "melusi",
+     "who": "Cyber",
+     "did": "got 2 kills"
+    }
+   ],
+   "bans": [
+    {
+     "op": "mira",
+     "round": 1
+    },
+    {
+     "op": "kaid",
+     "round": 1
+    },
+    {
+     "op": "montagne",
+     "round": 1
+    },
+    {
+     "op": "hibana",
+     "round": 1
+    },
+    {
+     "op": "wamai",
+     "round": 4
+    },
+    {
+     "op": "ace",
+     "round": 4
+    },
+    {
+     "op": "mira",
+     "round": 7
+    },
+    {
+     "op": "echo",
+     "round": 7
+    },
+    {
+     "op": "montagne",
+     "round": 7
+    },
+    {
+     "op": "ying",
+     "round": 7
+    },
+    {
+     "op": "wamai",
+     "round": 10
+    },
+    {
+     "op": "grim",
+     "round": 10
+    }
+   ],
+   "official": "https://www.ubisoft.com/en-us/esports/rainbow-six/siege/match/9070",
+   "video": "https://www.youtube.com/watch?v=eZiDda6eM6E",
+   "stats": "https://siege.gg/matches/6157-ewc-intl-furia-esports-vs-faze-clan"
+  },
+  {
+   "id": "m9094-1-12",
+   "map": "bank",
+   "site": "Open Area/Kitchen",
+   "event": "Osaka Major 2026",
+   "stage": "quarter-finals",
+   "date": "2026-11-13",
+   "patch": "Y11S3",
+   "atk": "FaZe Clan",
+   "defn": "G2",
+   "round": 12,
+   "win": "attack",
+   "how": "elimination",
+   "plant": "00:39",
+   "seen": [
+    {
+     "op": "montagne",
+     "who": "VITAKING",
+     "did": "planted the defuser"
+    },
+    {
+     "op": "ram",
+     "who": "KDS",
+     "did": "got 2 kills"
+    },
+    {
+     "op": "striker",
+     "who": "soulz",
+     "did": "got 2 kills"
+    }
+   ],
+   "bans": [
+    {
+     "op": "mira",
+     "round": 1
+    },
+    {
+     "op": "azami",
+     "round": 1
+    },
+    {
+     "op": "ace",
+     "round": 1
+    },
+    {
+     "op": "hibana",
+     "round": 1
+    },
+    {
+     "op": "wamai",
+     "round": 4
+    },
+    {
+     "op": "glaz",
+     "round": 4
+    },
+    {
+     "op": "kaid",
+     "round": 7
+    },
+    {
+     "op": "mira",
+     "round": 7
+    },
+    {
+     "op": "ace",
+     "round": 7
+    },
+    {
+     "op": "hibana",
+     "round": 7
+    },
+    {
+     "op": "azami",
+     "round": 10
+    },
+    {
+     "op": "ying",
+     "round": 10
+    }
+   ],
+   "official": "https://www.ubisoft.com/en-us/esports/rainbow-six/siege/match/9121",
+   "video": null,
+   "stats": "https://siege.gg/matches/9094-mjr-intl-g2-esports-vs-faze-clan"
+  },
+  {
+   "id": "m9102-2-12",
+   "map": "bank",
+   "site": "Open Area/Kitchen",
+   "event": "Osaka Major 2026",
+   "stage": "semi-finals",
+   "date": "2026-11-14",
+   "patch": "Y11S3",
+   "atk": "Team Falcons",
+   "defn": "FaZe Clan",
+   "round": 12,
+   "win": "defence",
+   "how": "elimination",
+   "plant": null,
+   "seen": [
+    {
+     "op": "solis",
+     "who": "VITAKING",
+     "did": "got 2 kills"
+    },
+    {
+     "op": "thorn",
+     "who": "soulz",
+     "did": "got 3 kills"
+    }
+   ],
+   "bans": [
+    {
+     "op": "kaid",
+     "round": 1
+    },
+    {
+     "op": "wamai",
+     "round": 1
+    },
+    {
+     "op": "ace",
+     "round": 1
+    },
+    {
+     "op": "hibana",
+     "round": 1
+    },
+    {
+     "op": "valkyrie",
+     "round": 4
+    },
+    {
+     "op": "grim",
+     "round": 4
+    },
+    {
+     "op": "mira",
+     "round": 7
+    },
+    {
+     "op": "wamai",
+     "round": 7
+    },
+    {
+     "op": "ace",
+     "round": 7
+    },
+    {
+     "op": "hibana",
+     "round": 7
+    },
+    {
+     "op": "kaid",
+     "round": 10
+    },
+    {
+     "op": "glaz",
+     "round": 10
+    }
+   ],
+   "official": "https://www.ubisoft.com/en-us/esports/rainbow-six/siege/match/9119",
+   "video": null,
+   "stats": "https://siege.gg/matches/9102-mjr-intl-team-falcons-vs-faze-clan"
+  },
+  {
+   "id": "m6153-2-7",
+   "map": "nighthaven-labs",
+   "site": "Command Center/Servers",
+   "event": "Esports World Cup 2026",
+   "stage": "quarter-finals",
+   "date": "2026-08-13",
+   "patch": "Y11S2",
+   "atk": "Geekay",
+   "defn": "Team Secret",
+   "round": 7,
+   "win": "attack",
+   "how": "elimination",
+   "plant": "00:12",
+   "seen": [
+    {
+     "op": "hibana",
+     "who": "AsK",
+     "did": "planted the defuser"
+    },
+    {
+     "op": "smoke",
+     "who": "Drillz",
+     "did": "got 2 kills"
+    },
+    {
+     "op": "hibana",
+     "who": "AsK",
+     "did": "got 2 kills"
+    },
+    {
+     "op": "nomad",
+     "who": "Eupor",
+     "did": "won a 1v1"
+    }
+   ],
+   "bans": [
+    {
+     "op": "bandit",
+     "round": 1
+    },
+    {
+     "op": "kaid",
+     "round": 1
+    },
+    {
+     "op": "montagne",
+     "round": 1
+    },
+    {
+     "op": "grim",
+     "round": 1
+    },
+    {
+     "op": "mira",
+     "round": 4
+    },
+    {
+     "op": "solid-snake",
+     "round": 4
+    },
+    {
+     "op": "bandit",
+     "round": 7
+    },
+    {
+     "op": "kaid",
+     "round": 7
+    },
+    {
+     "op": "ace",
+     "round": 7
+    },
+    {
+     "op": "thatcher",
+     "round": 7
+    }
+   ],
+   "official": "https://www.ubisoft.com/en-us/esports/rainbow-six/siege/match/9076",
+   "video": null,
+   "stats": "https://siege.gg/matches/6153-ewc-intl-geekay-esports-vs-team-secret"
+  },
+  {
+   "id": "m9091-2-1",
+   "map": "nighthaven-labs",
+   "site": "Command Center/Servers",
+   "event": "Osaka Major 2026",
+   "stage": "quarter-finals",
+   "date": "2026-11-13",
+   "patch": "Y11S3",
+   "atk": "DarkZero",
+   "defn": "Team Liquid",
+   "round": 1,
+   "win": "defence",
+   "how": "elimination",
+   "plant": null,
+   "seen": [
+    {
+     "op": "deimos",
+     "who": "Nuers",
+     "did": "got 2 kills"
+    },
+    {
+     "op": "thorn",
+     "who": "Jv92",
+     "did": "got 3 kills"
+    },
+    {
+     "op": "thorn",
+     "who": "Jv92",
+     "did": "won a 1v1"
+    }
+   ],
+   "bans": [
+    {
+     "op": "kaid",
+     "round": 1
+    },
+    {
+     "op": "bandit",
+     "round": 1
+    },
+    {
+     "op": "ace",
+     "round": 1
+    },
+    {
+     "op": "thermite",
+     "round": 1
+    },
+    {
+     "op": "mira",
+     "round": 4
+    },
+    {
+     "op": "grim",
+     "round": 4
+    },
+    {
+     "op": "bandit",
+     "round": 7
+    },
+    {
+     "op": "mira",
+     "round": 7
+    },
+    {
+     "op": "ace",
+     "round": 7
+    },
+    {
+     "op": "thatcher",
+     "round": 7
+    },
+    {
+     "op": "kaid",
+     "round": 10
+    },
+    {
+     "op": "thermite",
+     "round": 10
+    }
+   ],
+   "official": "https://www.ubisoft.com/en-us/esports/rainbow-six/siege/match/9117",
+   "video": null,
+   "stats": "https://siege.gg/matches/9091-mjr-intl-team-liquid-vs-darkzero-esports"
+  },
+  {
+   "id": "m6156-1-4",
+   "map": "nighthaven-labs",
+   "site": "Command Center/Servers",
+   "event": "Esports World Cup 2026",
+   "stage": "third-place",
+   "date": "2026-08-15",
+   "patch": "Y11S2",
+   "atk": "Geekay",
+   "defn": "DarkZero",
+   "round": 4,
+   "win": "attack",
+   "how": "elimination",
+   "plant": "00:37",
+   "seen": [
+    {
+     "op": "ace",
+     "who": "AsK",
+     "did": "planted the defuser"
+    },
+    {
+     "op": "grim",
+     "who": "Yoggah",
+     "did": "got 3 kills"
+    },
+    {
+     "op": "wamai",
+     "who": "njr",
+     "did": "got 4 kills"
+    },
+    {
+     "op": "ace",
+     "who": "AsK",
+     "did": "won a 1v1"
+    }
+   ],
+   "bans": [
+    {
+     "op": "kaid",
+     "round": 1
+    },
+    {
+     "op": "bandit",
+     "round": 1
+    },
+    {
+     "op": "hibana",
+     "round": 1
+    },
+    {
+     "op": "thermite",
+     "round": 1
+    },
+    {
+     "op": "mira",
+     "round": 4
+    },
+    {
+     "op": "montagne",
+     "round": 4
+    },
+    {
+     "op": "kaid",
+     "round": 7
+    },
+    {
+     "op": "bandit",
+     "round": 7
+    },
+    {
+     "op": "montagne",
+     "round": 7
+    },
+    {
+     "op": "grim",
+     "round": 7
+    },
+    {
+     "op": "azami",
+     "round": 10
+    },
+    {
+     "op": "ace",
+     "round": 10
+    }
+   ],
+   "official": "https://www.ubisoft.com/en-us/esports/rainbow-six/siege/match/9077",
+   "video": null,
+   "stats": "https://siege.gg/matches/6156-ewc-intl-darkzero-esports-vs-geekay-esports"
+  },
+  {
+   "id": "m6142-2-7",
+   "map": "nighthaven-labs",
+   "site": "Command Center/Servers",
+   "event": "Esports World Cup 2026",
+   "stage": "group stage, lower bracket quarter-finals",
+   "date": "2026-08-09",
+   "patch": "Y11S2",
+   "atk": "Team Falcons",
+   "defn": "Team Secret",
+   "round": 7,
+   "win": "defence",
+   "how": "elimination",
+   "plant": null,
+   "seen": [
+    {
+     "op": "wamai",
+     "who": "Mowwwgli",
+     "did": "got 2 kills"
+    },
+    {
+     "op": "thermite",
+     "who": "BriD",
+     "did": "got 2 kills"
+    },
+    {
+     "op": "smoke",
+     "who": "Drillz",
+     "did": "won a 1v1"
+    }
+   ],
+   "bans": [
+    {
+     "op": "bandit",
+     "round": 1
+    },
+    {
+     "op": "kaid",
+     "round": 1
+    },
+    {
+     "op": "grim",
+     "round": 1
+    },
+    {
+     "op": "thermite",
+     "round": 1
+    },
+    {
+     "op": "mira",
+     "round": 4
+    },
+    {
+     "op": "solid-snake",
+     "round": 4
+    },
+    {
+     "op": "bandit",
+     "round": 7
+    },
+    {
+     "op": "mira",
+     "round": 7
+    },
+    {
+     "op": "ace",
+     "round": 7
+    },
+    {
+     "op": "blackbeard",
+     "round": 7
+    },
+    {
+     "op": "wamai",
+     "round": 10
+    },
+    {
+     "op": "montagne",
+     "round": 10
+    }
+   ],
+   "official": "https://www.ubisoft.com/en-us/esports/rainbow-six/siege/match/9104",
+   "video": null,
+   "stats": "https://siege.gg/matches/6142-ewc-intl-team-falcons-vs-team-secret"
+  },
+  {
+   "id": "m9091-2-9",
+   "map": "nighthaven-labs",
+   "site": "Storage/Control Room",
+   "event": "Osaka Major 2026",
+   "stage": "quarter-finals",
+   "date": "2026-11-13",
+   "patch": "Y11S3",
+   "atk": "Team Liquid",
+   "defn": "DarkZero",
+   "round": 9,
+   "win": "attack",
+   "how": "elimination",
+   "plant": "00:19",
+   "seen": [
+    {
+     "op": "lion",
+     "who": "nade",
+     "did": "planted the defuser"
+    },
+    {
+     "op": "maverick",
+     "who": "Jv92",
+     "did": "got 2 kills"
+    },
+    {
+     "op": "zofia",
+     "who": "Maia",
+     "did": "got 2 kills"
+    },
+    {
+     "op": "azami",
+     "who": "J9O",
+     "did": "got 2 kills"
+    }
+   ],
+   "bans": [
+    {
+     "op": "kaid",
+     "round": 1
+    },
+    {
+     "op": "bandit",
+     "round": 1
+    },
+    {
+     "op": "ace",
+     "round": 1
+    },
+    {
+     "op": "thermite",
+     "round": 1
+    },
+    {
+     "op": "mira",
+     "round": 4
+    },
+    {
+     "op": "grim",
+     "round": 4
+    },
+    {
+     "op": "bandit",
+     "round": 7
+    },
+    {
+     "op": "mira",
+     "round": 7
+    },
+    {
+     "op": "ace",
+     "round": 7
+    },
+    {
+     "op": "thatcher",
+     "round": 7
+    },
+    {
+     "op": "kaid",
+     "round": 10
+    },
+    {
+     "op": "thermite",
+     "round": 10
+    }
+   ],
+   "official": "https://www.ubisoft.com/en-us/esports/rainbow-six/siege/match/9117",
+   "video": null,
+   "stats": "https://siege.gg/matches/9091-mjr-intl-team-liquid-vs-darkzero-esports"
+  },
+  {
+   "id": "m6151-1-9",
+   "map": "nighthaven-labs",
+   "site": "Storage/Control Room",
+   "event": "Esports World Cup 2026",
+   "stage": "quarter-finals",
+   "date": "2026-08-12",
+   "patch": "Y11S2",
+   "atk": "DarkZero",
+   "defn": "Weibo Gaming",
+   "round": 9,
+   "win": "defence",
+   "how": "round timer",
+   "plant": null,
+   "seen": [
+    {
+     "op": "azami",
+     "who": "Terd",
+     "did": "got 2 kills"
+    },
+    {
+     "op": "capitao",
+     "who": "njr",
+     "did": "got 3 kills"
+    },
+    {
+     "op": "thorn",
+     "who": "Reeps96",
+     "did": "won a 1v1"
+    }
+   ],
+   "bans": [
+    {
+     "op": "kaid",
+     "round": 1
+    },
+    {
+     "op": "mira",
+     "round": 1
+    },
+    {
+     "op": "ace",
+     "round": 1
+    },
+    {
+     "op": "twitch",
+     "round": 1
+    },
+    {
+     "op": "bandit",
+     "round": 4
+    },
+    {
+     "op": "maverick",
+     "round": 4
+    },
+    {
+     "op": "kaid",
+     "round": 7
+    },
+    {
+     "op": "mira",
+     "round": 7
+    },
+    {
+     "op": "grim",
+     "round": 7
+    },
+    {
+     "op": "thermite",
+     "round": 7
+    },
+    {
+     "op": "bandit",
+     "round": 10
+    },
+    {
+     "op": "glaz",
+     "round": 10
+    }
+   ],
+   "official": "https://www.ubisoft.com/en-us/esports/rainbow-six/siege/match/9073",
+   "video": null,
+   "stats": "https://siege.gg/matches/6151-ewc-intl-darkzero-esports-vs-weibo-gaming"
+  },
+  {
+   "id": "m6145-1-10",
+   "map": "nighthaven-labs",
+   "site": "Storage/Control Room",
+   "event": "Esports World Cup 2026",
+   "stage": "group stage, lower bracket quarter-finals",
+   "date": "2026-08-09",
+   "patch": "Y11S2",
+   "atk": "Team Liquid",
+   "defn": "CAG by VARREL",
+   "round": 10,
+   "win": "attack",
+   "how": "elimination",
+   "plant": "01:06",
+   "seen": [
+    {
+     "op": "thermite",
+     "who": "Jv92",
+     "did": "planted the defuser"
+    },
+    {
+     "op": "clash",
+     "who": "Anitun",
+     "did": "got 2 kills"
+    },
+    {
+     "op": "deimos",
+     "who": "Maia",
+     "did": "got 2 kills"
+    }
+   ],
+   "bans": [
+    {
+     "op": "kaid",
+     "round": 1
+    },
+    {
+     "op": "bandit",
+     "round": 1
+    },
+    {
+     "op": "montagne",
+     "round": 1
+    },
+    {
+     "op": "glaz",
+     "round": 1
+    },
+    {
+     "op": "azami",
+     "round": 4
+    },
+    {
+     "op": "solid-snake",
+     "round": 4
+    },
+    {
+     "op": "bandit",
+     "round": 7
+    },
+    {
+     "op": "mira",
+     "round": 7
+    },
+    {
+     "op": "montagne",
+     "round": 7
+    },
+    {
+     "op": "grim",
+     "round": 7
+    },
+    {
+     "op": "wamai",
+     "round": 10
+    },
+    {
+     "op": "nomad",
+     "round": 10
+    }
+   ],
+   "official": "https://www.ubisoft.com/en-us/esports/rainbow-six/siege/match/9106",
+   "video": null,
+   "stats": "https://siege.gg/matches/6145-ewc-intl-cag-by-varrel-vs-team-liquid"
+  },
+  {
+   "id": "m6142-2-5",
+   "map": "nighthaven-labs",
+   "site": "Storage/Control Room",
+   "event": "Esports World Cup 2026",
+   "stage": "group stage, lower bracket quarter-finals",
+   "date": "2026-08-09",
+   "patch": "Y11S2",
+   "atk": "Team Secret",
+   "defn": "Team Falcons",
+   "round": 5,
+   "win": "defence",
+   "how": "elimination",
+   "plant": null,
+   "seen": [
+    {
+     "op": "azami",
+     "who": "Solotov",
+     "did": "got 2 kills"
+    },
+    {
+     "op": "thorn",
+     "who": "jume",
+     "did": "got 2 kills"
+    }
+   ],
+   "bans": [
+    {
+     "op": "bandit",
+     "round": 1
+    },
+    {
+     "op": "kaid",
+     "round": 1
+    },
+    {
+     "op": "grim",
+     "round": 1
+    },
+    {
+     "op": "thermite",
+     "round": 1
+    },
+    {
+     "op": "mira",
+     "round": 4
+    },
+    {
+     "op": "solid-snake",
+     "round": 4
+    },
+    {
+     "op": "bandit",
+     "round": 7
+    },
+    {
+     "op": "mira",
+     "round": 7
+    },
+    {
+     "op": "ace",
+     "round": 7
+    },
+    {
+     "op": "blackbeard",
+     "round": 7
+    },
+    {
+     "op": "wamai",
+     "round": 10
+    },
+    {
+     "op": "montagne",
+     "round": 10
+    }
+   ],
+   "official": "https://www.ubisoft.com/en-us/esports/rainbow-six/siege/match/9104",
+   "video": null,
+   "stats": "https://siege.gg/matches/6142-ewc-intl-team-falcons-vs-team-secret"
+  },
+  {
+   "id": "m9091-2-11",
+   "map": "nighthaven-labs",
+   "site": "Assembly/Tank",
+   "event": "Osaka Major 2026",
+   "stage": "quarter-finals",
+   "date": "2026-11-13",
+   "patch": "Y11S3",
+   "atk": "Team Liquid",
+   "defn": "DarkZero",
+   "round": 11,
+   "win": "attack",
+   "how": "elimination",
+   "plant": "00:34",
+   "seen": [
+    {
+     "op": "solid-snake",
+     "who": "Maia",
+     "did": "planted the defuser"
+    },
+    {
+     "op": "solid-snake",
+     "who": "Maia",
+     "did": "got 2 kills"
+    },
+    {
+     "op": "valkyrie",
+     "who": "Kyno",
+     "did": "got 3 kills"
+    },
+    {
+     "op": "solid-snake",
+     "who": "Maia",
+     "did": "won a 1v1"
+    }
+   ],
+   "bans": [
+    {
+     "op": "kaid",
+     "round": 1
+    },
+    {
+     "op": "bandit",
+     "round": 1
+    },
+    {
+     "op": "ace",
+     "round": 1
+    },
+    {
+     "op": "thermite",
+     "round": 1
+    },
+    {
+     "op": "mira",
+     "round": 4
+    },
+    {
+     "op": "grim",
+     "round": 4
+    },
+    {
+     "op": "bandit",
+     "round": 7
+    },
+    {
+     "op": "mira",
+     "round": 7
+    },
+    {
+     "op": "ace",
+     "round": 7
+    },
+    {
+     "op": "thatcher",
+     "round": 7
+    },
+    {
+     "op": "kaid",
+     "round": 10
+    },
+    {
+     "op": "thermite",
+     "round": 10
+    }
+   ],
+   "official": "https://www.ubisoft.com/en-us/esports/rainbow-six/siege/match/9117",
+   "video": null,
+   "stats": "https://siege.gg/matches/9091-mjr-intl-team-liquid-vs-darkzero-esports"
+  },
+  {
+   "id": "m6156-1-8",
+   "map": "nighthaven-labs",
+   "site": "Assembly/Tank",
+   "event": "Esports World Cup 2026",
+   "stage": "third-place",
+   "date": "2026-08-15",
+   "patch": "Y11S2",
+   "atk": "DarkZero",
+   "defn": "Geekay",
+   "round": 8,
+   "win": "defence",
+   "how": "site retake and defuser disable",
+   "plant": "01:37",
+   "seen": [
+    {
+     "op": "blitz",
+     "who": "Kyno",
+     "did": "planted the defuser"
+    },
+    {
+     "op": "mira",
+     "who": "AsK",
+     "did": "disabled the defuser"
+    }
+   ],
+   "bans": [
+    {
+     "op": "kaid",
+     "round": 1
+    },
+    {
+     "op": "bandit",
+     "round": 1
+    },
+    {
+     "op": "hibana",
+     "round": 1
+    },
+    {
+     "op": "thermite",
+     "round": 1
+    },
+    {
+     "op": "mira",
+     "round": 4
+    },
+    {
+     "op": "montagne",
+     "round": 4
+    },
+    {
+     "op": "kaid",
+     "round": 7
+    },
+    {
+     "op": "bandit",
+     "round": 7
+    },
+    {
+     "op": "montagne",
+     "round": 7
+    },
+    {
+     "op": "grim",
+     "round": 7
+    },
+    {
+     "op": "azami",
+     "round": 10
+    },
+    {
+     "op": "ace",
+     "round": 10
+    }
+   ],
+   "official": "https://www.ubisoft.com/en-us/esports/rainbow-six/siege/match/9077",
+   "video": null,
+   "stats": "https://siege.gg/matches/6156-ewc-intl-darkzero-esports-vs-geekay-esports"
+  },
+  {
+   "id": "m6153-2-5",
+   "map": "nighthaven-labs",
+   "site": "Assembly/Tank",
+   "event": "Esports World Cup 2026",
+   "stage": "quarter-finals",
+   "date": "2026-08-13",
+   "patch": "Y11S2",
+   "atk": "Team Secret",
+   "defn": "Geekay",
+   "round": 5,
+   "win": "attack",
+   "how": "elimination",
+   "plant": "01:03",
+   "seen": [
+    {
+     "op": "ying",
+     "who": "Flexy",
+     "did": "planted the defuser"
+    },
+    {
+     "op": "azami",
+     "who": "Eupor",
+     "did": "got 2 kills"
+    },
+    {
+     "op": "lion",
+     "who": "Mowwwgli",
+     "did": "got 2 kills"
+    },
+    {
+     "op": "ace",
+     "who": "Oscr",
+     "did": "got 2 kills"
+    }
+   ],
+   "bans": [
+    {
+     "op": "bandit",
+     "round": 1
+    },
+    {
+     "op": "kaid",
+     "round": 1
+    },
+    {
+     "op": "montagne",
+     "round": 1
+    },
+    {
+     "op": "grim",
+     "round": 1
+    },
+    {
+     "op": "mira",
+     "round": 4
+    },
+    {
+     "op": "solid-snake",
+     "round": 4
+    },
+    {
+     "op": "bandit",
+     "round": 7
+    },
+    {
+     "op": "kaid",
+     "round": 7
+    },
+    {
+     "op": "ace",
+     "round": 7
+    },
+    {
+     "op": "thatcher",
+     "round": 7
+    }
+   ],
+   "official": "https://www.ubisoft.com/en-us/esports/rainbow-six/siege/match/9076",
+   "video": null,
+   "stats": "https://siege.gg/matches/6153-ewc-intl-geekay-esports-vs-team-secret"
+  },
+  {
+   "id": "m6151-1-8",
+   "map": "nighthaven-labs",
+   "site": "Assembly/Tank",
+   "event": "Esports World Cup 2026",
+   "stage": "quarter-finals",
+   "date": "2026-08-12",
+   "patch": "Y11S2",
+   "atk": "DarkZero",
+   "defn": "Weibo Gaming",
+   "round": 8,
+   "win": "defence",
+   "how": "elimination",
+   "plant": null,
+   "seen": [
+    {
+     "op": "goyo",
+     "who": "Hovenherst",
+     "did": "got 2 kills"
+    },
+    {
+     "op": "bandit",
+     "who": "Gotti",
+     "did": "got 2 kills"
+    }
+   ],
+   "bans": [
+    {
+     "op": "kaid",
+     "round": 1
+    },
+    {
+     "op": "mira",
+     "round": 1
+    },
+    {
+     "op": "ace",
+     "round": 1
+    },
+    {
+     "op": "twitch",
+     "round": 1
+    },
+    {
+     "op": "bandit",
+     "round": 4
+    },
+    {
+     "op": "maverick",
+     "round": 4
+    },
+    {
+     "op": "kaid",
+     "round": 7
+    },
+    {
+     "op": "mira",
+     "round": 7
+    },
+    {
+     "op": "grim",
+     "round": 7
+    },
+    {
+     "op": "thermite",
+     "round": 7
+    },
+    {
+     "op": "bandit",
+     "round": 10
+    },
+    {
+     "op": "glaz",
+     "round": 10
+    }
+   ],
+   "official": "https://www.ubisoft.com/en-us/esports/rainbow-six/siege/match/9073",
+   "video": null,
+   "stats": "https://siege.gg/matches/6151-ewc-intl-darkzero-esports-vs-weibo-gaming"
+  },
+  {
+   "id": "m6155-2-9",
+   "map": "consulate",
+   "site": "Exposition/Piano",
+   "event": "Esports World Cup 2026",
+   "stage": "semi-finals",
+   "date": "2026-08-14",
+   "patch": "Y11S2",
+   "atk": "Geekay",
+   "defn": "FaZe Clan",
+   "round": 9,
+   "win": "attack",
+   "how": "elimination",
+   "plant": "00:00",
+   "seen": [
+    {
+     "op": "zofia",
+     "who": "Eupor",
+     "did": "planted the defuser"
+    },
+    {
+     "op": "mozzie",
+     "who": "KDS",
+     "did": "got 2 kills"
+    },
+    {
+     "op": "capitao",
+     "who": "Gruby",
+     "did": "got 4 kills"
+    },
+    {
+     "op": "ela",
+     "who": "Handyy",
+     "did": "got 2 kills"
+    },
+    {
+     "op": "capitao",
+     "who": "Gruby",
+     "did": "won a 1v1"
+    }
+   ],
+   "bans": [
+    {
+     "op": "kaid",
+     "round": 1
+    },
+    {
+     "op": "wamai",
+     "round": 1
+    },
+    {
+     "op": "montagne",
+     "round": 1
+    },
+    {
+     "op": "grim",
+     "round": 1
+    },
+    {
+     "op": "solis",
+     "round": 4
+    },
+    {
+     "op": "solid-snake",
+     "round": 4
+    },
+    {
+     "op": "kaid",
+     "round": 7
+    },
+    {
+     "op": "wamai",
+     "round": 7
+    },
+    {
+     "op": "montagne",
+     "round": 7
+    },
+    {
+     "op": "grim",
+     "round": 7
+    },
+    {
+     "op": "azami",
+     "round": 10
+    },
+    {
+     "op": "solid-snake",
+     "round": 10
+    }
+   ],
+   "official": "https://www.ubisoft.com/en-us/esports/rainbow-six/siege/match/9074",
+   "video": null,
+   "stats": "https://siege.gg/matches/6155-ewc-intl-faze-clan-vs-geekay-esports"
+  },
+  {
+   "id": "m6150-1-4",
+   "map": "consulate",
+   "site": "Exposition/Piano",
+   "event": "Esports World Cup 2026",
+   "stage": "quarter-finals",
+   "date": "2026-08-12",
+   "patch": "Y11S2",
+   "atk": "FURIA",
+   "defn": "Wildcard",
+   "round": 4,
+   "win": "defence",
+   "how": "elimination",
+   "plant": null,
+   "seen": [
+    {
+     "op": "bandit",
+     "who": "bbySharKK",
+     "did": "got 2 kills"
+    },
+    {
+     "op": "dokkaebi",
+     "who": "HerdsZ",
+     "did": "got 2 kills"
+    }
+   ],
+   "bans": [
+    {
+     "op": "clash",
+     "round": 1
+    },
+    {
+     "op": "mute",
+     "round": 1
+    },
+    {
+     "op": "blitz",
+     "round": 1
+    },
+    {
+     "op": "blackbeard",
+     "round": 1
+    },
+    {
+     "op": "warden",
+     "round": 4
+    },
+    {
+     "op": "deimos",
+     "round": 4
+    },
+    {
+     "op": "kaid",
+     "round": 7
+    },
+    {
+     "op": "bandit",
+     "round": 7
+    },
+    {
+     "op": "grim",
+     "round": 7
+    },
+    {
+     "op": "deimos",
+     "round": 7
+    }
+   ],
+   "official": "https://www.ubisoft.com/en-us/esports/rainbow-six/siege/match/9072",
+   "video": null,
+   "stats": "https://siege.gg/matches/6150-ewc-intl-wildcard-vs-furia-esports"
+  },
+  {
+   "id": "m6144-1-1",
+   "map": "consulate",
+   "site": "Exposition/Piano",
+   "event": "Esports World Cup 2026",
+   "stage": "group stage, lower bracket quarter-finals",
+   "date": "2026-08-09",
+   "patch": "Y11S2",
+   "atk": "Virtus.pro",
+   "defn": "Weibo Gaming",
+   "round": 1,
+   "win": "attack",
+   "how": "elimination",
+   "plant": null,
+   "seen": [
+    {
+     "op": "twitch",
+     "who": "p4sh4",
+     "did": "got 3 kills"
+    },
+    {
+     "op": "blitz",
+     "who": "Nayqo",
+     "did": "got 2 kills"
+    }
+   ],
+   "bans": [
+    {
+     "op": "clash",
+     "round": 1
+    },
+    {
+     "op": "wamai",
+     "round": 1
+    },
+    {
+     "op": "ying",
+     "round": 1
+    },
+    {
+     "op": "deimos",
+     "round": 1
+    },
+    {
+     "op": "tachanka",
+     "round": 4
+    },
+    {
+     "op": "glaz",
+     "round": 4
+    },
+    {
+     "op": "tachanka",
+     "round": 7
+    },
+    {
+     "op": "mute",
+     "round": 7
+    },
+    {
+     "op": "grim",
+     "round": 7
+    },
+    {
+     "op": "glaz",
+     "round": 7
+    }
+   ],
+   "official": "https://www.ubisoft.com/en-us/esports/rainbow-six/siege/match/9112",
+   "video": null,
+   "stats": "https://siege.gg/matches/6144-ewc-intl-virtuspro-vs-weibo-gaming"
+  },
+  {
+   "id": "m6150-1-3",
+   "map": "consulate",
+   "site": "CEO/Meeting",
+   "event": "Esports World Cup 2026",
+   "stage": "quarter-finals",
+   "date": "2026-08-12",
+   "patch": "Y11S2",
+   "atk": "FURIA",
+   "defn": "Wildcard",
+   "round": 3,
+   "win": "attack",
+   "how": "elimination",
+   "plant": "00:56",
+   "seen": [
+    {
+     "op": "solid-snake",
+     "who": "HerdsZ",
+     "did": "planted the defuser"
+    },
+    {
+     "op": "solid-snake",
+     "who": "HerdsZ",
+     "did": "got 2 kills"
+    },
+    {
+     "op": "warden",
+     "who": "bbySharKK",
+     "did": "got 2 kills"
+    },
+    {
+     "op": "ram",
+     "who": "Loira",
+     "did": "got 2 kills"
+    }
+   ],
+   "bans": [
+    {
+     "op": "clash",
+     "round": 1
+    },
+    {
+     "op": "mute",
+     "round": 1
+    },
+    {
+     "op": "blitz",
+     "round": 1
+    },
+    {
+     "op": "blackbeard",
+     "round": 1
+    },
+    {
+     "op": "warden",
+     "round": 4
+    },
+    {
+     "op": "deimos",
+     "round": 4
+    },
+    {
+     "op": "kaid",
+     "round": 7
+    },
+    {
+     "op": "bandit",
+     "round": 7
+    },
+    {
+     "op": "grim",
+     "round": 7
+    },
+    {
+     "op": "deimos",
+     "round": 7
+    }
+   ],
+   "official": "https://www.ubisoft.com/en-us/esports/rainbow-six/siege/match/9072",
+   "video": null,
+   "stats": "https://siege.gg/matches/6150-ewc-intl-wildcard-vs-furia-esports"
+  },
+  {
+   "id": "m6155-2-10",
+   "map": "consulate",
+   "site": "CEO/Meeting",
+   "event": "Esports World Cup 2026",
+   "stage": "semi-finals",
+   "date": "2026-08-14",
+   "patch": "Y11S2",
+   "atk": "Geekay",
+   "defn": "FaZe Clan",
+   "round": 10,
+   "win": "defence",
+   "how": "elimination",
+   "plant": null,
+   "seen": [
+    {
+     "op": "striker",
+     "who": "Sarks",
+     "did": "got 3 kills"
+    },
+    {
+     "op": "pulse",
+     "who": "Handyy",
+     "did": "got 3 kills"
+    }
+   ],
+   "bans": [
+    {
+     "op": "kaid",
+     "round": 1
+    },
+    {
+     "op": "wamai",
+     "round": 1
+    },
+    {
+     "op": "montagne",
+     "round": 1
+    },
+    {
+     "op": "grim",
+     "round": 1
+    },
+    {
+     "op": "solis",
+     "round": 4
+    },
+    {
+     "op": "solid-snake",
+     "round": 4
+    },
+    {
+     "op": "kaid",
+     "round": 7
+    },
+    {
+     "op": "wamai",
+     "round": 7
+    },
+    {
+     "op": "montagne",
+     "round": 7
+    },
+    {
+     "op": "grim",
+     "round": 7
+    },
+    {
+     "op": "azami",
+     "round": 10
+    },
+    {
+     "op": "solid-snake",
+     "round": 10
+    }
+   ],
+   "official": "https://www.ubisoft.com/en-us/esports/rainbow-six/siege/match/9074",
+   "video": null,
+   "stats": "https://siege.gg/matches/6155-ewc-intl-faze-clan-vs-geekay-esports"
+  },
+  {
+   "id": "m6144-1-4",
+   "map": "consulate",
+   "site": "CEO/Meeting",
+   "event": "Esports World Cup 2026",
+   "stage": "group stage, lower bracket quarter-finals",
+   "date": "2026-08-09",
+   "patch": "Y11S2",
+   "atk": "Virtus.pro",
+   "defn": "Weibo Gaming",
+   "round": 4,
+   "win": "attack",
+   "how": "elimination",
+   "plant": null,
+   "seen": [
+    {
+     "op": "valkyrie",
+     "who": "SpeakEasy",
+     "did": "got 2 kills"
+    },
+    {
+     "op": "grim",
+     "who": "p4sh4",
+     "did": "got 2 kills"
+    }
+   ],
+   "bans": [
+    {
+     "op": "clash",
+     "round": 1
+    },
+    {
+     "op": "wamai",
+     "round": 1
+    },
+    {
+     "op": "ying",
+     "round": 1
+    },
+    {
+     "op": "deimos",
+     "round": 1
+    },
+    {
+     "op": "tachanka",
+     "round": 4
+    },
+    {
+     "op": "glaz",
+     "round": 4
+    },
+    {
+     "op": "tachanka",
+     "round": 7
+    },
+    {
+     "op": "mute",
+     "round": 7
+    },
+    {
+     "op": "grim",
+     "round": 7
+    },
+    {
+     "op": "glaz",
+     "round": 7
+    }
+   ],
+   "official": "https://www.ubisoft.com/en-us/esports/rainbow-six/siege/match/9112",
+   "video": null,
+   "stats": "https://siege.gg/matches/6144-ewc-intl-virtuspro-vs-weibo-gaming"
+  },
+  {
+   "id": "m6144-1-3",
+   "map": "consulate",
+   "site": "Garage/Cafeteria",
+   "event": "Esports World Cup 2026",
+   "stage": "group stage, lower bracket quarter-finals",
+   "date": "2026-08-09",
+   "patch": "Y11S2",
+   "atk": "Virtus.pro",
+   "defn": "Weibo Gaming",
+   "round": 3,
+   "win": "attack",
+   "how": "elimination",
+   "plant": "00:00",
+   "seen": [
+    {
+     "op": "thermite",
+     "who": "p4sh4",
+     "did": "planted the defuser"
+    },
+    {
+     "op": "solid-snake",
+     "who": "RORICK",
+     "did": "got 2 kills"
+    },
+    {
+     "op": "echo",
+     "who": "SpeakEasy",
+     "did": "got 2 kills"
+    },
+    {
+     "op": "blitz",
+     "who": "Nayqo",
+     "did": "got 2 kills"
+    }
+   ],
+   "bans": [
+    {
+     "op": "clash",
+     "round": 1
+    },
+    {
+     "op": "wamai",
+     "round": 1
+    },
+    {
+     "op": "ying",
+     "round": 1
+    },
+    {
+     "op": "deimos",
+     "round": 1
+    },
+    {
+     "op": "tachanka",
+     "round": 4
+    },
+    {
+     "op": "glaz",
+     "round": 4
+    },
+    {
+     "op": "tachanka",
+     "round": 7
+    },
+    {
+     "op": "mute",
+     "round": 7
+    },
+    {
+     "op": "grim",
+     "round": 7
+    },
+    {
+     "op": "glaz",
+     "round": 7
+    }
+   ],
+   "official": "https://www.ubisoft.com/en-us/esports/rainbow-six/siege/match/9112",
+   "video": null,
+   "stats": "https://siege.gg/matches/6144-ewc-intl-virtuspro-vs-weibo-gaming"
+  },
+  {
+   "id": "m6155-2-2",
+   "map": "consulate",
+   "site": "Garage/Cafeteria",
+   "event": "Esports World Cup 2026",
+   "stage": "semi-finals",
+   "date": "2026-08-14",
+   "patch": "Y11S2",
+   "atk": "FaZe Clan",
+   "defn": "Geekay",
+   "round": 2,
+   "win": "defence",
+   "how": "round timer",
+   "plant": null,
+   "seen": [
+    {
+     "op": "mute",
+     "who": "Sarks",
+     "did": "got 2 kills"
+    },
+    {
+     "op": "mira",
+     "who": "AsK",
+     "did": "won a 1v2"
+    }
+   ],
+   "bans": [
+    {
+     "op": "kaid",
+     "round": 1
+    },
+    {
+     "op": "wamai",
+     "round": 1
+    },
+    {
+     "op": "montagne",
+     "round": 1
+    },
+    {
+     "op": "grim",
+     "round": 1
+    },
+    {
+     "op": "solis",
+     "round": 4
+    },
+    {
+     "op": "solid-snake",
+     "round": 4
+    },
+    {
+     "op": "kaid",
+     "round": 7
+    },
+    {
+     "op": "wamai",
+     "round": 7
+    },
+    {
+     "op": "montagne",
+     "round": 7
+    },
+    {
+     "op": "grim",
+     "round": 7
+    },
+    {
+     "op": "azami",
+     "round": 10
+    },
+    {
+     "op": "solid-snake",
+     "round": 10
+    }
+   ],
+   "official": "https://www.ubisoft.com/en-us/esports/rainbow-six/siege/match/9074",
+   "video": null,
+   "stats": "https://siege.gg/matches/6155-ewc-intl-faze-clan-vs-geekay-esports"
+  },
+  {
+   "id": "m6150-1-2",
+   "map": "consulate",
+   "site": "Garage/Cafeteria",
+   "event": "Esports World Cup 2026",
+   "stage": "quarter-finals",
+   "date": "2026-08-12",
+   "patch": "Y11S2",
+   "atk": "FURIA",
+   "defn": "Wildcard",
+   "round": 2,
+   "win": "attack",
+   "how": "elimination",
+   "plant": null,
+   "seen": [
+    {
+     "op": "deimos",
+     "who": "HerdsZ",
+     "did": "got 2 kills"
+    }
+   ],
+   "bans": [
+    {
+     "op": "clash",
+     "round": 1
+    },
+    {
+     "op": "mute",
+     "round": 1
+    },
+    {
+     "op": "blitz",
+     "round": 1
+    },
+    {
+     "op": "blackbeard",
+     "round": 1
+    },
+    {
+     "op": "warden",
+     "round": 4
+    },
+    {
+     "op": "deimos",
+     "round": 4
+    },
+    {
+     "op": "kaid",
+     "round": 7
+    },
+    {
+     "op": "bandit",
+     "round": 7
+    },
+    {
+     "op": "grim",
+     "round": 7
+    },
+    {
+     "op": "deimos",
+     "round": 7
+    }
+   ],
+   "official": "https://www.ubisoft.com/en-us/esports/rainbow-six/siege/match/9072",
+   "video": null,
+   "stats": "https://siege.gg/matches/6150-ewc-intl-wildcard-vs-furia-esports"
+  },
+  {
+   "id": "m9105-2-10",
+   "map": "chalet",
+   "site": "Master/Office",
+   "event": "Osaka Major 2026",
+   "stage": "final",
+   "date": "2026-11-15",
+   "patch": "Y11S3",
+   "atk": "FaZe Clan",
+   "defn": "DarkZero",
+   "round": 10,
+   "win": "attack",
+   "how": "elimination",
+   "plant": null,
+   "seen": [
+    {
+     "op": "lion",
+     "who": "soulz",
+     "did": "got 3 kills"
+    }
+   ],
+   "bans": [
+    {
+     "op": "wamai",
+     "round": 1
+    },
+    {
+     "op": "azami",
+     "round": 1
+    },
+    {
+     "op": "glaz",
+     "round": 1
+    },
+    {
+     "op": "grim",
+     "round": 1
+    },
+    {
+     "op": "thorn",
+     "round": 4
+    },
+    {
+     "op": "solid-snake",
+     "round": 4
+    },
+    {
+     "op": "wamai",
+     "round": 7
+    },
+    {
+     "op": "mira",
+     "round": 7
+    },
+    {
+     "op": "solid-snake",
+     "round": 7
+    },
+    {
+     "op": "deimos",
+     "round": 7
+    },
+    {
+     "op": "azami",
+     "round": 10
+    },
+    {
+     "op": "ying",
+     "round": 10
+    }
+   ],
+   "official": "https://www.ubisoft.com/en-us/esports/rainbow-six/siege/match/9115",
+   "video": "https://www.youtube.com/watch?v=6LtxTmBrLtg",
+   "stats": "https://siege.gg/matches/9105-mjr-intl-darkzero-esports-vs-faze-clan"
+  },
+  {
+   "id": "m9106-2-2",
+   "map": "chalet",
+   "site": "Master/Office",
+   "event": "Osaka Major 2026",
+   "stage": "quarter-finals",
+   "date": "2026-11-13",
+   "patch": "Y11S3",
+   "atk": "Geekay",
+   "defn": "Team Falcons",
+   "round": 2,
+   "win": "defence",
+   "how": "elimination",
+   "plant": null,
+   "seen": [
+    {
+     "op": "warden",
+     "who": "LikEfac",
+     "did": "got 3 kills"
+    },
+    {
+     "op": "azami",
+     "who": "Yuzus",
+     "did": "got 2 kills"
+    }
+   ],
+   "bans": [
+    {
+     "op": "wamai",
+     "round": 1
+    },
+    {
+     "op": "solis",
+     "round": 1
+    },
+    {
+     "op": "solid-snake",
+     "round": 1
+    },
+    {
+     "op": "grim",
+     "round": 1
+    },
+    {
+     "op": "azami",
+     "round": 4
+    },
+    {
+     "op": "thatcher",
+     "round": 4
+    },
+    {
+     "op": "wamai",
+     "round": 7
+    },
+    {
+     "op": "azami",
+     "round": 7
+    },
+    {
+     "op": "solid-snake",
+     "round": 7
+    },
+    {
+     "op": "zofia",
+     "round": 7
+    },
+    {
+     "op": "mira",
+     "round": 10
+    },
+    {
+     "op": "glaz",
+     "round": 10
+    }
+   ],
+   "official": "https://www.ubisoft.com/en-us/esports/rainbow-six/siege/match/9120",
+   "video": null,
+   "stats": "https://siege.gg/matches/9106-mjr-intl-team-falcons-vs-geekay-esports"
+  },
+  {
+   "id": "m6155-1-4",
+   "map": "chalet",
+   "site": "Master/Office",
+   "event": "Esports World Cup 2026",
+   "stage": "semi-finals",
+   "date": "2026-08-14",
+   "patch": "Y11S2",
+   "atk": "Geekay",
+   "defn": "FaZe Clan",
+   "round": 4,
+   "win": "attack",
+   "how": "elimination",
+   "plant": "02:03",
+   "seen": [
+    {
+     "op": "twitch",
+     "who": "Yoggah",
+     "did": "planted the defuser"
+    },
+    {
+     "op": "nomad",
+     "who": "Eupor",
+     "did": "got 2 kills"
+    },
+    {
+     "op": "zofia",
+     "who": "Sarks",
+     "did": "got 2 kills"
+    }
+   ],
+   "bans": [
+    {
+     "op": "azami",
+     "round": 1
+    },
+    {
+     "op": "wamai",
+     "round": 1
+    },
+    {
+     "op": "blackbeard",
+     "round": 1
+    },
+    {
+     "op": "grim",
+     "round": 1
+    },
+    {
+     "op": "mira",
+     "round": 4
+    },
+    {
+     "op": "montagne",
+     "round": 4
+    },
+    {
+     "op": "wamai",
+     "round": 7
+    },
+    {
+     "op": "azami",
+     "round": 7
+    },
+    {
+     "op": "montagne",
+     "round": 7
+    },
+    {
+     "op": "grim",
+     "round": 7
+    },
+    {
+     "op": "denari",
+     "round": 10
+    },
+    {
+     "op": "glaz",
+     "round": 10
+    }
+   ],
+   "official": "https://www.ubisoft.com/en-us/esports/rainbow-six/siege/match/9074",
+   "video": null,
+   "stats": "https://siege.gg/matches/6155-ewc-intl-faze-clan-vs-geekay-esports"
+  },
+  {
+   "id": "m6156-3-7",
+   "map": "chalet",
+   "site": "Master/Office",
+   "event": "Esports World Cup 2026",
+   "stage": "third-place",
+   "date": "2026-08-15",
+   "patch": "Y11S2",
+   "atk": "Geekay",
+   "defn": "DarkZero",
+   "round": 7,
+   "win": "defence",
+   "how": "elimination",
+   "plant": null,
+   "seen": [
+    {
+     "op": "smoke",
+     "who": "J9O",
+     "did": "got 2 kills"
+    },
+    {
+     "op": "nomad",
+     "who": "Eupor",
+     "did": "got 2 kills"
+    },
+    {
+     "op": "kaid",
+     "who": "Kyno",
+     "did": "got 2 kills"
+    }
+   ],
+   "bans": [
+    {
+     "op": "castle",
+     "round": 1
+    },
+    {
+     "op": "wamai",
+     "round": 1
+    },
+    {
+     "op": "montagne",
+     "round": 1
+    },
+    {
+     "op": "grim",
+     "round": 1
+    },
+    {
+     "op": "kaid",
+     "round": 4
+    },
+    {
+     "op": "solid-snake",
+     "round": 4
+    },
+    {
+     "op": "azami",
+     "round": 7
+    },
+    {
+     "op": "wamai",
+     "round": 7
+    },
+    {
+     "op": "solid-snake",
+     "round": 7
+    },
+    {
+     "op": "capitao",
+     "round": 7
+    }
+   ],
+   "official": "https://www.ubisoft.com/en-us/esports/rainbow-six/siege/match/9077",
+   "video": null,
+   "stats": "https://siege.gg/matches/6156-ewc-intl-darkzero-esports-vs-geekay-esports"
+  },
+  {
+   "id": "m9105-2-5",
+   "map": "chalet",
+   "site": "Bar/Gaming",
+   "event": "Osaka Major 2026",
+   "stage": "final",
+   "date": "2026-11-15",
+   "patch": "Y11S3",
+   "atk": "DarkZero",
+   "defn": "FaZe Clan",
+   "round": 5,
+   "win": "attack",
+   "how": "elimination",
+   "plant": "00:07",
+   "seen": [
+    {
+     "op": "zofia",
+     "who": "J9O",
+     "did": "planted the defuser"
+    },
+    {
+     "op": "tachanka",
+     "who": "VITAKING",
+     "did": "got 2 kills"
+    },
+    {
+     "op": "zofia",
+     "who": "J9O",
+     "did": "got 2 kills"
+    }
+   ],
+   "bans": [
+    {
+     "op": "wamai",
+     "round": 1
+    },
+    {
+     "op": "azami",
+     "round": 1
+    },
+    {
+     "op": "glaz",
+     "round": 1
+    },
+    {
+     "op": "grim",
+     "round": 1
+    },
+    {
+     "op": "thorn",
+     "round": 4
+    },
+    {
+     "op": "solid-snake",
+     "round": 4
+    },
+    {
+     "op": "wamai",
+     "round": 7
+    },
+    {
+     "op": "mira",
+     "round": 7
+    },
+    {
+     "op": "solid-snake",
+     "round": 7
+    },
+    {
+     "op": "deimos",
+     "round": 7
+    },
+    {
+     "op": "azami",
+     "round": 10
+    },
+    {
+     "op": "ying",
+     "round": 10
+    }
+   ],
+   "official": "https://www.ubisoft.com/en-us/esports/rainbow-six/siege/match/9115",
+   "video": "https://www.youtube.com/watch?v=6LtxTmBrLtg",
+   "stats": "https://siege.gg/matches/9105-mjr-intl-darkzero-esports-vs-faze-clan"
+  },
+  {
+   "id": "m9094-2-3",
+   "map": "chalet",
+   "site": "Bar/Gaming",
+   "event": "Osaka Major 2026",
+   "stage": "quarter-finals",
+   "date": "2026-11-13",
+   "patch": "Y11S3",
+   "atk": "G2",
+   "defn": "FaZe Clan",
+   "round": 3,
+   "win": "defence",
+   "how": "elimination",
+   "plant": null,
+   "seen": [
+    {
+     "op": "kaid",
+     "who": "Cyber",
+     "did": "got 3 kills"
+    },
+    {
+     "op": "solis",
+     "who": "soulz",
+     "did": "got 2 kills"
+    }
+   ],
+   "bans": [
+    {
+     "op": "azami",
+     "round": 1
+    },
+    {
+     "op": "wamai",
+     "round": 1
+    },
+    {
+     "op": "deimos",
+     "round": 1
+    },
+    {
+     "op": "montagne",
+     "round": 1
+    },
+    {
+     "op": "solis",
+     "round": 4
+    },
+    {
+     "op": "solid-snake",
+     "round": 4
+    },
+    {
+     "op": "wamai",
+     "round": 7
+    },
+    {
+     "op": "mira",
+     "round": 7
+    },
+    {
+     "op": "grim",
+     "round": 7
+    },
+    {
+     "op": "montagne",
+     "round": 7
+    },
+    {
+     "op": "azami",
+     "round": 10
+    },
+    {
+     "op": "solid-snake",
+     "round": 10
+    }
+   ],
+   "official": "https://www.ubisoft.com/en-us/esports/rainbow-six/siege/match/9121",
+   "video": null,
+   "stats": "https://siege.gg/matches/9094-mjr-intl-g2-esports-vs-faze-clan"
+  },
+  {
+   "id": "m6156-3-6",
+   "map": "chalet",
+   "site": "Bar/Gaming",
+   "event": "Esports World Cup 2026",
+   "stage": "third-place",
+   "date": "2026-08-15",
+   "patch": "Y11S2",
+   "atk": "DarkZero",
+   "defn": "Geekay",
+   "round": 6,
+   "win": "attack",
+   "how": "elimination",
+   "plant": "01:05",
+   "seen": [
+    {
+     "op": "sens",
+     "who": "Fultz",
+     "did": "planted the defuser"
+    },
+    {
+     "op": "finka",
+     "who": "njr",
+     "did": "got 2 kills"
+    },
+    {
+     "op": "ash",
+     "who": "Nuers",
+     "did": "got 2 kills"
+    }
+   ],
+   "bans": [
+    {
+     "op": "castle",
+     "round": 1
+    },
+    {
+     "op": "wamai",
+     "round": 1
+    },
+    {
+     "op": "montagne",
+     "round": 1
+    },
+    {
+     "op": "grim",
+     "round": 1
+    },
+    {
+     "op": "kaid",
+     "round": 4
+    },
+    {
+     "op": "solid-snake",
+     "round": 4
+    },
+    {
+     "op": "azami",
+     "round": 7
+    },
+    {
+     "op": "wamai",
+     "round": 7
+    },
+    {
+     "op": "solid-snake",
+     "round": 7
+    },
+    {
+     "op": "capitao",
+     "round": 7
+    }
+   ],
+   "official": "https://www.ubisoft.com/en-us/esports/rainbow-six/siege/match/9077",
+   "video": null,
+   "stats": "https://siege.gg/matches/6156-ewc-intl-darkzero-esports-vs-geekay-esports"
+  },
+  {
+   "id": "m6144-2-2",
+   "map": "chalet",
+   "site": "Bar/Gaming",
+   "event": "Esports World Cup 2026",
+   "stage": "group stage, lower bracket quarter-finals",
+   "date": "2026-08-09",
+   "patch": "Y11S2",
+   "atk": "Weibo Gaming",
+   "defn": "Virtus.pro",
+   "round": 2,
+   "win": "defence",
+   "how": "elimination",
+   "plant": null,
+   "seen": [
+    {
+     "op": "kaid",
+     "who": "RORICK",
+     "did": "got 2 kills"
+    },
+    {
+     "op": "thorn",
+     "who": "p4sh4",
+     "did": "got 2 kills"
+    }
+   ],
+   "bans": [
+    {
+     "op": "wamai",
+     "round": 1
+    },
+    {
+     "op": "mute",
+     "round": 1
+    },
+    {
+     "op": "grim",
+     "round": 1
+    },
+    {
+     "op": "montagne",
+     "round": 1
+    },
+    {
+     "op": "azami",
+     "round": 4
+    },
+    {
+     "op": "solid-snake",
+     "round": 4
+    },
+    {
+     "op": "azami",
+     "round": 7
+    },
+    {
+     "op": "wamai",
+     "round": 7
+    },
+    {
+     "op": "ying",
+     "round": 7
+    },
+    {
+     "op": "glaz",
+     "round": 7
+    },
+    {
+     "op": "mute",
+     "round": 10
+    },
+    {
+     "op": "deimos",
+     "round": 10
+    }
+   ],
+   "official": "https://www.ubisoft.com/en-us/esports/rainbow-six/siege/match/9112",
+   "video": null,
+   "stats": "https://siege.gg/matches/6144-ewc-intl-virtuspro-vs-weibo-gaming"
+  },
+  {
+   "id": "m9105-2-11",
+   "map": "chalet",
+   "site": "Kitchen/Dining",
+   "event": "Osaka Major 2026",
+   "stage": "final",
+   "date": "2026-11-15",
+   "patch": "Y11S3",
+   "atk": "FaZe Clan",
+   "defn": "DarkZero",
+   "round": 11,
+   "win": "attack",
+   "how": "elimination",
+   "plant": null,
+   "seen": [
+    {
+     "op": "twitch",
+     "who": "Cyber",
+     "did": "got 2 kills"
+    },
+    {
+     "op": "grim",
+     "who": "soulz",
+     "did": "got 2 kills"
+    }
+   ],
+   "bans": [
+    {
+     "op": "wamai",
+     "round": 1
+    },
+    {
+     "op": "azami",
+     "round": 1
+    },
+    {
+     "op": "glaz",
+     "round": 1
+    },
+    {
+     "op": "grim",
+     "round": 1
+    },
+    {
+     "op": "thorn",
+     "round": 4
+    },
+    {
+     "op": "solid-snake",
+     "round": 4
+    },
+    {
+     "op": "wamai",
+     "round": 7
+    },
+    {
+     "op": "mira",
+     "round": 7
+    },
+    {
+     "op": "solid-snake",
+     "round": 7
+    },
+    {
+     "op": "deimos",
+     "round": 7
+    },
+    {
+     "op": "azami",
+     "round": 10
+    },
+    {
+     "op": "ying",
+     "round": 10
+    }
+   ],
+   "official": "https://www.ubisoft.com/en-us/esports/rainbow-six/siege/match/9115",
+   "video": "https://www.youtube.com/watch?v=6LtxTmBrLtg",
+   "stats": "https://siege.gg/matches/9105-mjr-intl-darkzero-esports-vs-faze-clan"
+  },
+  {
+   "id": "m9106-2-3",
+   "map": "chalet",
+   "site": "Kitchen/Dining",
+   "event": "Osaka Major 2026",
+   "stage": "quarter-finals",
+   "date": "2026-11-13",
+   "patch": "Y11S3",
+   "atk": "Geekay",
+   "defn": "Team Falcons",
+   "round": 3,
+   "win": "defence",
+   "how": "site retake and defuser disable",
+   "plant": "00:26",
+   "seen": [
+    {
+     "op": "zero",
+     "who": "AsK",
+     "did": "planted the defuser"
+    },
+    {
+     "op": "ela",
+     "who": "Solotov",
+     "did": "got 2 kills"
+    },
+    {
+     "op": "melusi",
+     "who": "BriD",
+     "did": "got 2 kills"
+    },
+    {
+     "op": "azami",
+     "who": "Yuzus",
+     "did": "disabled the defuser"
+    }
+   ],
+   "bans": [
+    {
+     "op": "wamai",
+     "round": 1
+    },
+    {
+     "op": "solis",
+     "round": 1
+    },
+    {
+     "op": "solid-snake",
+     "round": 1
+    },
+    {
+     "op": "grim",
+     "round": 1
+    },
+    {
+     "op": "azami",
+     "round": 4
+    },
+    {
+     "op": "thatcher",
+     "round": 4
+    },
+    {
+     "op": "wamai",
+     "round": 7
+    },
+    {
+     "op": "azami",
+     "round": 7
+    },
+    {
+     "op": "solid-snake",
+     "round": 7
+    },
+    {
+     "op": "zofia",
+     "round": 7
+    },
+    {
+     "op": "mira",
+     "round": 10
+    },
+    {
+     "op": "glaz",
+     "round": 10
+    }
+   ],
+   "official": "https://www.ubisoft.com/en-us/esports/rainbow-six/siege/match/9120",
+   "video": null,
+   "stats": "https://siege.gg/matches/9106-mjr-intl-team-falcons-vs-geekay-esports"
+  },
+  {
+   "id": "m6155-1-9",
+   "map": "chalet",
+   "site": "Kitchen/Dining",
+   "event": "Esports World Cup 2026",
+   "stage": "semi-finals",
+   "date": "2026-08-14",
+   "patch": "Y11S2",
+   "atk": "FaZe Clan",
+   "defn": "Geekay",
+   "round": 9,
+   "win": "attack",
+   "how": "elimination",
+   "plant": "01:29",
+   "seen": [
+    {
+     "op": "ying",
+     "who": "VITAKING",
+     "did": "planted the defuser"
+    },
+    {
+     "op": "denari",
+     "who": "Gruby",
+     "did": "got 2 kills"
+    },
+    {
+     "op": "ash",
+     "who": "Handyy",
+     "did": "got 2 kills"
+    },
+    {
+     "op": "glaz",
+     "who": "soulz",
+     "did": "got 2 kills"
+    }
+   ],
+   "bans": [
+    {
+     "op": "azami",
+     "round": 1
+    },
+    {
+     "op": "wamai",
+     "round": 1
+    },
+    {
+     "op": "blackbeard",
+     "round": 1
+    },
+    {
+     "op": "grim",
+     "round": 1
+    },
+    {
+     "op": "mira",
+     "round": 4
+    },
+    {
+     "op": "montagne",
+     "round": 4
+    },
+    {
+     "op": "wamai",
+     "round": 7
+    },
+    {
+     "op": "azami",
+     "round": 7
+    },
+    {
+     "op": "montagne",
+     "round": 7
+    },
+    {
+     "op": "grim",
+     "round": 7
+    },
+    {
+     "op": "denari",
+     "round": 10
+    },
+    {
+     "op": "glaz",
+     "round": 10
+    }
+   ],
+   "official": "https://www.ubisoft.com/en-us/esports/rainbow-six/siege/match/9074",
+   "video": null,
+   "stats": "https://siege.gg/matches/6155-ewc-intl-faze-clan-vs-geekay-esports"
+  },
+  {
+   "id": "m9094-2-9",
+   "map": "chalet",
+   "site": "Kitchen/Dining",
+   "event": "Osaka Major 2026",
+   "stage": "quarter-finals",
+   "date": "2026-11-13",
+   "patch": "Y11S3",
+   "atk": "FaZe Clan",
+   "defn": "G2",
+   "round": 9,
+   "win": "defence",
+   "how": "elimination",
+   "plant": null,
+   "seen": [
+    {
+     "op": "nomad",
+     "who": "Handyy",
+     "did": "got 2 kills"
+    },
+    {
+     "op": "azami",
+     "who": "Shaiiko",
+     "did": "got 2 kills"
+    },
+    {
+     "op": "fenrir",
+     "who": "Doki",
+     "did": "got 2 kills"
+    }
+   ],
+   "bans": [
+    {
+     "op": "azami",
+     "round": 1
+    },
+    {
+     "op": "wamai",
+     "round": 1
+    },
+    {
+     "op": "deimos",
+     "round": 1
+    },
+    {
+     "op": "montagne",
+     "round": 1
+    },
+    {
+     "op": "solis",
+     "round": 4
+    },
+    {
+     "op": "solid-snake",
+     "round": 4
+    },
+    {
+     "op": "wamai",
+     "round": 7
+    },
+    {
+     "op": "mira",
+     "round": 7
+    },
+    {
+     "op": "grim",
+     "round": 7
+    },
+    {
+     "op": "montagne",
+     "round": 7
+    },
+    {
+     "op": "azami",
+     "round": 10
+    },
+    {
+     "op": "solid-snake",
+     "round": 10
+    }
+   ],
+   "official": "https://www.ubisoft.com/en-us/esports/rainbow-six/siege/match/9121",
+   "video": null,
+   "stats": "https://siege.gg/matches/9094-mjr-intl-g2-esports-vs-faze-clan"
+  },
+  {
+   "id": "m9091-3-2",
+   "map": "clubhouse",
+   "site": "Church/Arsenal",
+   "event": "Osaka Major 2026",
+   "stage": "quarter-finals",
+   "date": "2026-11-13",
+   "patch": "Y11S3",
+   "atk": "DarkZero",
+   "defn": "Team Liquid",
+   "round": 2,
+   "win": "attack",
+   "how": "elimination",
+   "plant": "00:29",
+   "seen": [
+    {
+     "op": "grim",
+     "who": "Fultz",
+     "did": "planted the defuser"
+    },
+    {
+     "op": "hibana",
+     "who": "njr",
+     "did": "got 3 kills"
+    },
+    {
+     "op": "ying",
+     "who": "Kyno",
+     "did": "got 2 kills"
+    }
+   ],
+   "bans": [
+    {
+     "op": "kaid",
+     "round": 1
+    },
+    {
+     "op": "mira",
+     "round": 1
+    },
+    {
+     "op": "ace",
+     "round": 1
+    },
+    {
+     "op": "thermite",
+     "round": 1
+    },
+    {
+     "op": "bandit",
+     "round": 4
+    },
+    {
+     "op": "ying",
+     "round": 4
+    },
+    {
+     "op": "bandit",
+     "round": 7
+    },
+    {
+     "op": "kaid",
+     "round": 7
+    },
+    {
+     "op": "ace",
+     "round": 7
+    },
+    {
+     "op": "ying",
+     "round": 7
+    },
+    {
+     "op": "wamai",
+     "round": 10
+    },
+    {
+     "op": "grim",
+     "round": 10
+    }
+   ],
+   "official": "https://www.ubisoft.com/en-us/esports/rainbow-six/siege/match/9117",
+   "video": null,
+   "stats": "https://siege.gg/matches/9091-mjr-intl-team-liquid-vs-darkzero-esports"
+  },
+  {
+   "id": "m9102-1-9",
+   "map": "clubhouse",
+   "site": "Church/Arsenal",
+   "event": "Osaka Major 2026",
+   "stage": "semi-finals",
+   "date": "2026-11-14",
+   "patch": "Y11S3",
+   "atk": "FaZe Clan",
+   "defn": "Team Falcons",
+   "round": 9,
+   "win": "defence",
+   "how": "elimination",
+   "plant": null,
+   "seen": [
+    {
+     "op": "zofia",
+     "who": "Cyber",
+     "did": "got 3 kills"
+    },
+    {
+     "op": "kaid",
+     "who": "Yuzus",
+     "did": "got 2 kills"
+    },
+    {
+     "op": "goyo",
+     "who": "BriD",
+     "did": "got 2 kills"
+    },
+    {
+     "op": "goyo",
+     "who": "BriD",
+     "did": "won a 1v1"
+    }
+   ],
+   "bans": [
+    {
+     "op": "kaid",
+     "round": 1
+    },
+    {
+     "op": "mira",
+     "round": 1
+    },
+    {
+     "op": "blackbeard",
+     "round": 1
+    },
+    {
+     "op": "thatcher",
+     "round": 1
+    },
+    {
+     "op": "azami",
+     "round": 4
+    },
+    {
+     "op": "thermite",
+     "round": 4
+    },
+    {
+     "op": "azami",
+     "round": 7
+    },
+    {
+     "op": "wamai",
+     "round": 7
+    },
+    {
+     "op": "hibana",
+     "round": 7
+    },
+    {
+     "op": "thatcher",
+     "round": 7
+    },
+    {
+     "op": "mira",
+     "round": 10
+    },
+    {
+     "op": "grim",
+     "round": 10
+    }
+   ],
+   "official": "https://www.ubisoft.com/en-us/esports/rainbow-six/siege/match/9119",
+   "video": null,
+   "stats": "https://siege.gg/matches/9102-mjr-intl-team-falcons-vs-faze-clan"
+  },
+  {
+   "id": "m9099-1-1",
+   "map": "clubhouse",
+   "site": "Church/Arsenal",
+   "event": "Osaka Major 2026",
+   "stage": "semi-finals",
+   "date": "2026-11-14",
+   "patch": "Y11S3",
+   "atk": "DarkZero",
+   "defn": "Virtus.pro",
+   "round": 1,
+   "win": "attack",
+   "how": "elimination",
+   "plant": "00:38",
+   "seen": [
+    {
+     "op": "capitao",
+     "who": "Fultz",
+     "did": "planted the defuser"
+    },
+    {
+     "op": "solid-snake",
+     "who": "Nuers",
+     "did": "got 2 kills"
+    },
+    {
+     "op": "hibana",
+     "who": "njr",
+     "did": "got 2 kills"
+    }
+   ],
+   "bans": [
+    {
+     "op": "kaid",
+     "round": 1
+    },
+    {
+     "op": "bandit",
+     "round": 1
+    },
+    {
+     "op": "ace",
+     "round": 1
+    },
+    {
+     "op": "grim",
+     "round": 1
+    },
+    {
+     "op": "mira",
+     "round": 4
+    },
+    {
+     "op": "ying",
+     "round": 4
+    },
+    {
+     "op": "bandit",
+     "round": 7
+    },
+    {
+     "op": "mira",
+     "round": 7
+    },
+    {
+     "op": "ace",
+     "round": 7
+    },
+    {
+     "op": "ying",
+     "round": 7
+    }
+   ],
+   "official": "https://www.ubisoft.com/en-us/esports/rainbow-six/siege/match/9116",
+   "video": null,
+   "stats": "https://siege.gg/matches/9099-mjr-intl-virtuspro-vs-darkzero-esports"
+  },
+  {
+   "id": "m6145-2-13",
+   "map": "clubhouse",
+   "site": "Church/Arsenal",
+   "event": "Esports World Cup 2026",
+   "stage": "group stage, lower bracket quarter-finals",
+   "date": "2026-08-09",
+   "patch": "Y11S2",
+   "atk": "CAG by VARREL",
+   "defn": "Team Liquid",
+   "round": 13,
+   "win": "defence",
+   "how": "elimination",
+   "plant": null,
+   "seen": [
+    {
+     "op": "ela",
+     "who": "Jv92",
+     "did": "got 2 kills"
+    },
+    {
+     "op": "solid-snake",
+     "who": "ShuReap",
+     "did": "got 2 kills"
+    },
+    {
+     "op": "mute",
+     "who": "FelipoX",
+     "did": "got 2 kills"
+    },
+    {
+     "op": "mute",
+     "who": "FelipoX",
+     "did": "won a 1v1"
+    }
+   ],
+   "bans": [
+    {
+     "op": "mira",
+     "round": 1
+    },
+    {
+     "op": "kaid",
+     "round": 1
+    },
+    {
+     "op": "ying",
+     "round": 1
+    },
+    {
+     "op": "grim",
+     "round": 1
+    },
+    {
+     "op": "wamai",
+     "round": 4
+    },
+    {
+     "op": "montagne",
+     "round": 4
+    },
+    {
+     "op": "kaid",
+     "round": 7
+    },
+    {
+     "op": "bandit",
+     "round": 7
+    },
+    {
+     "op": "montagne",
+     "round": 7
+    },
+    {
+     "op": "thermite",
+     "round": 7
+    },
+    {
+     "op": "mira",
+     "round": 10
+    },
+    {
+     "op": "ace",
+     "round": 10
+    }
+   ],
+   "official": "https://www.ubisoft.com/en-us/esports/rainbow-six/siege/match/9106",
+   "video": null,
+   "stats": "https://siege.gg/matches/6145-ewc-intl-cag-by-varrel-vs-team-liquid"
+  },
+  {
+   "id": "m9099-1-5",
+   "map": "clubhouse",
+   "site": "Master/Gym",
+   "event": "Osaka Major 2026",
+   "stage": "semi-finals",
+   "date": "2026-11-14",
+   "patch": "Y11S3",
+   "atk": "DarkZero",
+   "defn": "Virtus.pro",
+   "round": 5,
+   "win": "attack",
+   "how": "elimination",
+   "plant": "01:16",
+   "seen": [
+    {
+     "op": "flores",
+     "who": "Kyno",
+     "did": "planted the defuser"
+    },
+    {
+     "op": "mute",
+     "who": "p4sh4",
+     "did": "got 2 kills"
+    },
+    {
+     "op": "thermite",
+     "who": "njr",
+     "did": "got 3 kills"
+    }
+   ],
+   "bans": [
+    {
+     "op": "kaid",
+     "round": 1
+    },
+    {
+     "op": "bandit",
+     "round": 1
+    },
+    {
+     "op": "ace",
+     "round": 1
+    },
+    {
+     "op": "grim",
+     "round": 1
+    },
+    {
+     "op": "mira",
+     "round": 4
+    },
+    {
+     "op": "ying",
+     "round": 4
+    },
+    {
+     "op": "bandit",
+     "round": 7
+    },
+    {
+     "op": "mira",
+     "round": 7
+    },
+    {
+     "op": "ace",
+     "round": 7
+    },
+    {
+     "op": "ying",
+     "round": 7
+    }
+   ],
+   "official": "https://www.ubisoft.com/en-us/esports/rainbow-six/siege/match/9116",
+   "video": null,
+   "stats": "https://siege.gg/matches/9099-mjr-intl-virtuspro-vs-darkzero-esports"
+  },
+  {
+   "id": "m9102-1-3",
+   "map": "clubhouse",
+   "site": "Master/Gym",
+   "event": "Osaka Major 2026",
+   "stage": "semi-finals",
+   "date": "2026-11-14",
+   "patch": "Y11S3",
+   "atk": "Team Falcons",
+   "defn": "FaZe Clan",
+   "round": 3,
+   "win": "defence",
+   "how": "elimination",
+   "plant": null,
+   "seen": [
+    {
+     "op": "wamai",
+     "who": "KDS",
+     "did": "got 2 kills"
+    },
+    {
+     "op": "azami",
+     "who": "soulz",
+     "did": "got 2 kills"
+    },
+    {
+     "op": "blitz",
+     "who": "Solotov",
+     "did": "got 2 kills"
+    }
+   ],
+   "bans": [
+    {
+     "op": "kaid",
+     "round": 1
+    },
+    {
+     "op": "mira",
+     "round": 1
+    },
+    {
+     "op": "blackbeard",
+     "round": 1
+    },
+    {
+     "op": "thatcher",
+     "round": 1
+    },
+    {
+     "op": "azami",
+     "round": 4
+    },
+    {
+     "op": "thermite",
+     "round": 4
+    },
+    {
+     "op": "azami",
+     "round": 7
+    },
+    {
+     "op": "wamai",
+     "round": 7
+    },
+    {
+     "op": "hibana",
+     "round": 7
+    },
+    {
+     "op": "thatcher",
+     "round": 7
+    },
+    {
+     "op": "mira",
+     "round": 10
+    },
+    {
+     "op": "grim",
+     "round": 10
+    }
+   ],
+   "official": "https://www.ubisoft.com/en-us/esports/rainbow-six/siege/match/9119",
+   "video": null,
+   "stats": "https://siege.gg/matches/9102-mjr-intl-team-falcons-vs-faze-clan"
+  },
+  {
+   "id": "m6151-3-3",
+   "map": "clubhouse",
+   "site": "Master/Gym",
+   "event": "Esports World Cup 2026",
+   "stage": "quarter-finals",
+   "date": "2026-08-12",
+   "patch": "Y11S2",
+   "atk": "DarkZero",
+   "defn": "Weibo Gaming",
+   "round": 3,
+   "win": "attack",
+   "how": "elimination",
+   "plant": "01:16",
+   "seen": [
+    {
+     "op": "thermite",
+     "who": "Fultz",
+     "did": "planted the defuser"
+    },
+    {
+     "op": "ace",
+     "who": "njr",
+     "did": "got 3 kills"
+    },
+    {
+     "op": "thermite",
+     "who": "Fultz",
+     "did": "got 2 kills"
+    },
+    {
+     "op": "wamai",
+     "who": "Hovenherst",
+     "did": "got 2 kills"
+    }
+   ],
+   "bans": [
+    {
+     "op": "kaid",
+     "round": 1
+    },
+    {
+     "op": "bandit",
+     "round": 1
+    },
+    {
+     "op": "solid-snake",
+     "round": 1
+    },
+    {
+     "op": "grim",
+     "round": 1
+    },
+    {
+     "op": "mira",
+     "round": 4
+    },
+    {
+     "op": "deimos",
+     "round": 4
+    },
+    {
+     "op": "kaid",
+     "round": 7
+    },
+    {
+     "op": "mira",
+     "round": 7
+    },
+    {
+     "op": "montagne",
+     "round": 7
+    },
+    {
+     "op": "hibana",
+     "round": 7
+    },
+    {
+     "op": "bandit",
+     "round": 10
+    },
+    {
+     "op": "thermite",
+     "round": 10
+    }
+   ],
+   "official": "https://www.ubisoft.com/en-us/esports/rainbow-six/siege/match/9073",
+   "video": null,
+   "stats": "https://siege.gg/matches/6151-ewc-intl-darkzero-esports-vs-weibo-gaming"
+  },
+  {
+   "id": "m9091-3-3",
+   "map": "clubhouse",
+   "site": "Master/Gym",
+   "event": "Osaka Major 2026",
+   "stage": "quarter-finals",
+   "date": "2026-11-13",
+   "patch": "Y11S3",
+   "atk": "DarkZero",
+   "defn": "Team Liquid",
+   "round": 3,
+   "win": "defence",
+   "how": "elimination",
+   "plant": null,
+   "seen": [
+    {
+     "op": "smoke",
+     "who": "FelipoX",
+     "did": "got 2 kills"
+    }
+   ],
+   "bans": [
+    {
+     "op": "kaid",
+     "round": 1
+    },
+    {
+     "op": "mira",
+     "round": 1
+    },
+    {
+     "op": "ace",
+     "round": 1
+    },
+    {
+     "op": "thermite",
+     "round": 1
+    },
+    {
+     "op": "bandit",
+     "round": 4
+    },
+    {
+     "op": "ying",
+     "round": 4
+    },
+    {
+     "op": "bandit",
+     "round": 7
+    },
+    {
+     "op": "kaid",
+     "round": 7
+    },
+    {
+     "op": "ace",
+     "round": 7
+    },
+    {
+     "op": "ying",
+     "round": 7
+    },
+    {
+     "op": "wamai",
+     "round": 10
+    },
+    {
+     "op": "grim",
+     "round": 10
+    }
+   ],
+   "official": "https://www.ubisoft.com/en-us/esports/rainbow-six/siege/match/9117",
+   "video": null,
+   "stats": "https://siege.gg/matches/9091-mjr-intl-team-liquid-vs-darkzero-esports"
+  },
+  {
+   "id": "m9099-1-3",
+   "map": "clubhouse",
+   "site": "Cash/CCTV",
+   "event": "Osaka Major 2026",
+   "stage": "semi-finals",
+   "date": "2026-11-14",
+   "patch": "Y11S3",
+   "atk": "DarkZero",
+   "defn": "Virtus.pro",
+   "round": 3,
+   "win": "attack",
+   "how": "elimination",
+   "plant": "00:02",
+   "seen": [
+    {
+     "op": "twitch",
+     "who": "Kyno",
+     "did": "planted the defuser"
+    },
+    {
+     "op": "twitch",
+     "who": "Kyno",
+     "did": "got 3 kills"
+    },
+    {
+     "op": "mira",
+     "who": "dan",
+     "did": "got 2 kills"
+    },
+    {
+     "op": "twitch",
+     "who": "Kyno",
+     "did": "won a 1v1"
+    }
+   ],
+   "bans": [
+    {
+     "op": "kaid",
+     "round": 1
+    },
+    {
+     "op": "bandit",
+     "round": 1
+    },
+    {
+     "op": "ace",
+     "round": 1
+    },
+    {
+     "op": "grim",
+     "round": 1
+    },
+    {
+     "op": "mira",
+     "round": 4
+    },
+    {
+     "op": "ying",
+     "round": 4
+    },
+    {
+     "op": "bandit",
+     "round": 7
+    },
+    {
+     "op": "mira",
+     "round": 7
+    },
+    {
+     "op": "ace",
+     "round": 7
+    },
+    {
+     "op": "ying",
+     "round": 7
+    }
+   ],
+   "official": "https://www.ubisoft.com/en-us/esports/rainbow-six/siege/match/9116",
+   "video": null,
+   "stats": "https://siege.gg/matches/9099-mjr-intl-virtuspro-vs-darkzero-esports"
+  },
+  {
+   "id": "m9102-1-5",
+   "map": "clubhouse",
+   "site": "Cash/CCTV",
+   "event": "Osaka Major 2026",
+   "stage": "semi-finals",
+   "date": "2026-11-14",
+   "patch": "Y11S3",
+   "atk": "Team Falcons",
+   "defn": "FaZe Clan",
+   "round": 5,
+   "win": "defence",
+   "how": "elimination",
+   "plant": null,
+   "seen": [
+    {
+     "op": "thorn",
+     "who": "Cyber",
+     "did": "got 3 kills"
+    },
+    {
+     "op": "smoke",
+     "who": "VITAKING",
+     "did": "got 2 kills"
+    }
+   ],
+   "bans": [
+    {
+     "op": "kaid",
+     "round": 1
+    },
+    {
+     "op": "mira",
+     "round": 1
+    },
+    {
+     "op": "blackbeard",
+     "round": 1
+    },
+    {
+     "op": "thatcher",
+     "round": 1
+    },
+    {
+     "op": "azami",
+     "round": 4
+    },
+    {
+     "op": "thermite",
+     "round": 4
+    },
+    {
+     "op": "azami",
+     "round": 7
+    },
+    {
+     "op": "wamai",
+     "round": 7
+    },
+    {
+     "op": "hibana",
+     "round": 7
+    },
+    {
+     "op": "thatcher",
+     "round": 7
+    },
+    {
+     "op": "mira",
+     "round": 10
+    },
+    {
+     "op": "grim",
+     "round": 10
+    }
+   ],
+   "official": "https://www.ubisoft.com/en-us/esports/rainbow-six/siege/match/9119",
+   "video": null,
+   "stats": "https://siege.gg/matches/9102-mjr-intl-team-falcons-vs-faze-clan"
+  },
+  {
+   "id": "m9091-3-5",
+   "map": "clubhouse",
+   "site": "Cash/CCTV",
+   "event": "Osaka Major 2026",
+   "stage": "quarter-finals",
+   "date": "2026-11-13",
+   "patch": "Y11S3",
+   "atk": "DarkZero",
+   "defn": "Team Liquid",
+   "round": 5,
+   "win": "attack",
+   "how": "elimination",
+   "plant": "00:17",
+   "seen": [
+    {
+     "op": "capitao",
+     "who": "J9O",
+     "did": "planted the defuser"
+    },
+    {
+     "op": "thorn",
+     "who": "FelipoX",
+     "did": "got 2 kills"
+    },
+    {
+     "op": "capitao",
+     "who": "J9O",
+     "did": "got 2 kills"
+    }
+   ],
+   "bans": [
+    {
+     "op": "kaid",
+     "round": 1
+    },
+    {
+     "op": "mira",
+     "round": 1
+    },
+    {
+     "op": "ace",
+     "round": 1
+    },
+    {
+     "op": "thermite",
+     "round": 1
+    },
+    {
+     "op": "bandit",
+     "round": 4
+    },
+    {
+     "op": "ying",
+     "round": 4
+    },
+    {
+     "op": "bandit",
+     "round": 7
+    },
+    {
+     "op": "kaid",
+     "round": 7
+    },
+    {
+     "op": "ace",
+     "round": 7
+    },
+    {
+     "op": "ying",
+     "round": 7
+    },
+    {
+     "op": "wamai",
+     "round": 10
+    },
+    {
+     "op": "grim",
+     "round": 10
+    }
+   ],
+   "official": "https://www.ubisoft.com/en-us/esports/rainbow-six/siege/match/9117",
+   "video": null,
+   "stats": "https://siege.gg/matches/9091-mjr-intl-team-liquid-vs-darkzero-esports"
+  },
+  {
+   "id": "m6145-2-3",
+   "map": "clubhouse",
+   "site": "Cash/CCTV",
+   "event": "Esports World Cup 2026",
+   "stage": "group stage, lower bracket quarter-finals",
+   "date": "2026-08-09",
+   "patch": "Y11S2",
+   "atk": "Team Liquid",
+   "defn": "CAG by VARREL",
+   "round": 3,
+   "win": "defence",
+   "how": "elimination",
+   "plant": null,
+   "seen": [
+    {
+     "op": "ace",
+     "who": "Maia",
+     "did": "got 2 kills"
+    },
+    {
+     "op": "azami",
+     "who": "ShuReap",
+     "did": "got 2 kills"
+    },
+    {
+     "op": "thorn",
+     "who": "Chibisu",
+     "did": "got 2 kills"
+    }
+   ],
+   "bans": [
+    {
+     "op": "mira",
+     "round": 1
+    },
+    {
+     "op": "kaid",
+     "round": 1
+    },
+    {
+     "op": "ying",
+     "round": 1
+    },
+    {
+     "op": "grim",
+     "round": 1
+    },
+    {
+     "op": "wamai",
+     "round": 4
+    },
+    {
+     "op": "montagne",
+     "round": 4
+    },
+    {
+     "op": "kaid",
+     "round": 7
+    },
+    {
+     "op": "bandit",
+     "round": 7
+    },
+    {
+     "op": "montagne",
+     "round": 7
+    },
+    {
+     "op": "thermite",
+     "round": 7
+    },
+    {
+     "op": "mira",
+     "round": 10
+    },
+    {
+     "op": "ace",
+     "round": 10
+    }
+   ],
+   "official": "https://www.ubisoft.com/en-us/esports/rainbow-six/siege/match/9106",
+   "video": null,
+   "stats": "https://siege.gg/matches/6145-ewc-intl-cag-by-varrel-vs-team-liquid"
+  },
+  {
+   "id": "m6150-1-5",
+   "map": "consulate",
+   "site": "Servers/Tellers",
+   "event": "Esports World Cup 2026",
+   "stage": "quarter-finals",
+   "date": "2026-08-12",
+   "patch": "Y11S2",
+   "atk": "FURIA",
+   "defn": "Wildcard",
+   "round": 5,
+   "win": "attack",
+   "how": "elimination",
+   "plant": "01:42",
+   "seen": [
+    {
+     "op": "montagne",
+     "who": "volpz",
+     "did": "planted the defuser"
+    },
+    {
+     "op": "thatcher",
+     "who": "DiasLucas",
+     "did": "got 2 kills"
+    },
+    {
+     "op": "solid-snake",
+     "who": "Loira",
+     "did": "got 2 kills"
+    }
+   ],
+   "bans": [
+    {
+     "op": "clash",
+     "round": 1
+    },
+    {
+     "op": "mute",
+     "round": 1
+    },
+    {
+     "op": "blitz",
+     "round": 1
+    },
+    {
+     "op": "blackbeard",
+     "round": 1
+    },
+    {
+     "op": "warden",
+     "round": 4
+    },
+    {
+     "op": "deimos",
+     "round": 4
+    },
+    {
+     "op": "kaid",
+     "round": 7
+    },
+    {
+     "op": "bandit",
+     "round": 7
+    },
+    {
+     "op": "grim",
+     "round": 7
+    },
+    {
+     "op": "deimos",
+     "round": 7
+    }
+   ],
+   "official": "https://www.ubisoft.com/en-us/esports/rainbow-six/siege/match/9072",
+   "video": null,
+   "stats": "https://siege.gg/matches/6150-ewc-intl-wildcard-vs-furia-esports"
+  },
+  {
+   "id": "m6156-1-6",
+   "map": "nighthaven-labs",
+   "site": "Kitchen/Cafeteria",
+   "event": "Esports World Cup 2026",
+   "stage": "third-place",
+   "date": "2026-08-15",
+   "patch": "Y11S2",
+   "atk": "Geekay",
+   "defn": "DarkZero",
+   "round": 6,
+   "win": "attack",
+   "how": "elimination",
+   "plant": "00:00",
+   "seen": [
+    {
+     "op": "capitao",
+     "who": "Yoggah",
+     "did": "planted the defuser"
+    },
+    {
+     "op": "azami",
+     "who": "J9O",
+     "did": "got 2 kills"
+    },
+    {
+     "op": "capitao",
+     "who": "Yoggah",
+     "did": "got 2 kills"
+    },
+    {
+     "op": "solid-snake",
+     "who": "Gruby",
+     "did": "got 2 kills"
+    },
+    {
+     "op": "capitao",
+     "who": "Yoggah",
+     "did": "won a 1v1"
+    }
+   ],
+   "bans": [
+    {
+     "op": "kaid",
+     "round": 1
+    },
+    {
+     "op": "bandit",
+     "round": 1
+    },
+    {
+     "op": "hibana",
+     "round": 1
+    },
+    {
+     "op": "thermite",
+     "round": 1
+    },
+    {
+     "op": "mira",
+     "round": 4
+    },
+    {
+     "op": "montagne",
+     "round": 4
+    },
+    {
+     "op": "kaid",
+     "round": 7
+    },
+    {
+     "op": "bandit",
+     "round": 7
+    },
+    {
+     "op": "montagne",
+     "round": 7
+    },
+    {
+     "op": "grim",
+     "round": 7
+    },
+    {
+     "op": "azami",
+     "round": 10
+    },
+    {
+     "op": "ace",
+     "round": 10
+    }
+   ],
+   "official": "https://www.ubisoft.com/en-us/esports/rainbow-six/siege/match/9077",
+   "video": null,
+   "stats": "https://siege.gg/matches/6156-ewc-intl-darkzero-esports-vs-geekay-esports"
+  },
+  {
+   "id": "m9091-2-13",
+   "map": "nighthaven-labs",
+   "site": "Kitchen/Cafeteria",
+   "event": "Osaka Major 2026",
+   "stage": "quarter-finals",
+   "date": "2026-11-13",
+   "patch": "Y11S3",
+   "atk": "Team Liquid",
+   "defn": "DarkZero",
+   "round": 13,
+   "win": "defence",
+   "how": "elimination",
+   "plant": null,
+   "seen": [
+    {
+     "op": "glaz",
+     "who": "FelipoX",
+     "did": "got 3 kills"
+    },
+    {
+     "op": "mute",
+     "who": "Kyno",
+     "did": "got 3 kills"
+    },
+    {
+     "op": "mute",
+     "who": "Kyno",
+     "did": "won a 1v1"
+    }
+   ],
+   "bans": [
+    {
+     "op": "kaid",
+     "round": 1
+    },
+    {
+     "op": "bandit",
+     "round": 1
+    },
+    {
+     "op": "ace",
+     "round": 1
+    },
+    {
+     "op": "thermite",
+     "round": 1
+    },
+    {
+     "op": "mira",
+     "round": 4
+    },
+    {
+     "op": "grim",
+     "round": 4
+    },
+    {
+     "op": "bandit",
+     "round": 7
+    },
+    {
+     "op": "mira",
+     "round": 7
+    },
+    {
+     "op": "ace",
+     "round": 7
+    },
+    {
+     "op": "thatcher",
+     "round": 7
+    },
+    {
+     "op": "kaid",
+     "round": 10
+    },
+    {
+     "op": "thermite",
+     "round": 10
+    }
+   ],
+   "official": "https://www.ubisoft.com/en-us/esports/rainbow-six/siege/match/9117",
+   "video": null,
+   "stats": "https://siege.gg/matches/9091-mjr-intl-team-liquid-vs-darkzero-esports"
+  },
+  {
+   "id": "m6151-1-6",
+   "map": "nighthaven-labs",
+   "site": "Kitchen/Cafeteria",
+   "event": "Esports World Cup 2026",
+   "stage": "quarter-finals",
+   "date": "2026-08-12",
+   "patch": "Y11S2",
+   "atk": "Weibo Gaming",
+   "defn": "DarkZero",
+   "round": 6,
+   "win": "attack",
+   "how": "elimination",
+   "plant": "00:21",
+   "seen": [
+    {
+     "op": "capitao",
+     "who": "Hovenherst",
+     "did": "planted the defuser"
+    },
+    {
+     "op": "nomad",
+     "who": "SpeakEasy",
+     "did": "got 3 kills"
+    },
+    {
+     "op": "capitao",
+     "who": "Hovenherst",
+     "did": "got 2 kills"
+    }
+   ],
+   "bans": [
+    {
+     "op": "kaid",
+     "round": 1
+    },
+    {
+     "op": "mira",
+     "round": 1
+    },
+    {
+     "op": "ace",
+     "round": 1
+    },
+    {
+     "op": "twitch",
+     "round": 1
+    },
+    {
+     "op": "bandit",
+     "round": 4
+    },
+    {
+     "op": "maverick",
+     "round": 4
+    },
+    {
+     "op": "kaid",
+     "round": 7
+    },
+    {
+     "op": "mira",
+     "round": 7
+    },
+    {
+     "op": "grim",
+     "round": 7
+    },
+    {
+     "op": "thermite",
+     "round": 7
+    },
+    {
+     "op": "bandit",
+     "round": 10
+    },
+    {
+     "op": "glaz",
+     "round": 10
+    }
+   ],
+   "official": "https://www.ubisoft.com/en-us/esports/rainbow-six/siege/match/9073",
+   "video": null,
+   "stats": "https://siege.gg/matches/6151-ewc-intl-darkzero-esports-vs-weibo-gaming"
+  },
+  {
+   "id": "m6151-1-1",
+   "map": "nighthaven-labs",
+   "site": "Kitchen/Cafeteria",
+   "event": "Esports World Cup 2026",
+   "stage": "quarter-finals",
+   "date": "2026-08-12",
+   "patch": "Y11S2",
+   "atk": "Weibo Gaming",
+   "defn": "DarkZero",
+   "round": 1,
+   "win": "defence",
+   "how": "elimination",
+   "plant": null,
+   "seen": [
+    {
+     "op": "sens",
+     "who": "Hovenherst",
+     "did": "got 2 kills"
+    },
+    {
+     "op": "solis",
+     "who": "Kyno",
+     "did": "got 3 kills"
+    }
+   ],
+   "bans": [
+    {
+     "op": "kaid",
+     "round": 1
+    },
+    {
+     "op": "mira",
+     "round": 1
+    },
+    {
+     "op": "ace",
+     "round": 1
+    },
+    {
+     "op": "twitch",
+     "round": 1
+    },
+    {
+     "op": "bandit",
+     "round": 4
+    },
+    {
+     "op": "maverick",
+     "round": 4
+    },
+    {
+     "op": "kaid",
+     "round": 7
+    },
+    {
+     "op": "mira",
+     "round": 7
+    },
+    {
+     "op": "grim",
+     "round": 7
+    },
+    {
+     "op": "thermite",
+     "round": 7
+    },
+    {
+     "op": "bandit",
+     "round": 10
+    },
+    {
+     "op": "glaz",
+     "round": 10
+    }
+   ],
+   "official": "https://www.ubisoft.com/en-us/esports/rainbow-six/siege/match/9073",
+   "video": null,
+   "stats": "https://siege.gg/matches/6151-ewc-intl-darkzero-esports-vs-weibo-gaming"
+  },
+  {
+   "id": "m6157-4-10",
+   "map": "lair",
+   "site": "Master/R6 Room",
+   "event": "Esports World Cup 2026",
+   "stage": "final",
+   "date": "2026-08-15",
+   "patch": "Y11S2",
+   "atk": "FURIA",
+   "defn": "FaZe Clan",
+   "round": 10,
+   "win": "attack",
+   "how": "elimination",
+   "plant": "00:23",
+   "seen": [
+    {
+     "op": "glaz",
+     "who": "DiasLucas",
+     "did": "planted the defuser"
+    },
+    {
+     "op": "deimos",
+     "who": "Bokzera",
+     "did": "got 3 kills"
+    },
+    {
+     "op": "azami",
+     "who": "soulz",
+     "did": "got 2 kills"
+    },
+    {
+     "op": "glaz",
+     "who": "DiasLucas",
+     "did": "won a 1v1"
+    }
+   ],
+   "bans": [
+    {
+     "op": "kaid",
+     "round": 1
+    },
+    {
+     "op": "wamai",
+     "round": 1
+    },
+    {
+     "op": "montagne",
+     "round": 1
+    },
+    {
+     "op": "ying",
+     "round": 1
+    },
+    {
+     "op": "mira",
+     "round": 4
+    },
+    {
+     "op": "ace",
+     "round": 4
+    },
+    {
+     "op": "kaid",
+     "round": 7
+    },
+    {
+     "op": "bandit",
+     "round": 7
+    },
+    {
+     "op": "montagne",
+     "round": 7
+    },
+    {
+     "op": "grim",
+     "round": 7
+    },
+    {
+     "op": "mira",
+     "round": 10
+    },
+    {
+     "op": "ying",
+     "round": 10
+    }
+   ],
+   "official": "https://www.ubisoft.com/en-us/esports/rainbow-six/siege/match/9070",
+   "video": "https://www.youtube.com/watch?v=eZiDda6eM6E",
+   "stats": "https://siege.gg/matches/6157-ewc-intl-furia-esports-vs-faze-clan"
+  },
+  {
+   "id": "m9105-3-7",
+   "map": "lair",
+   "site": "Master/R6 Room",
+   "event": "Osaka Major 2026",
+   "stage": "final",
+   "date": "2026-11-15",
+   "patch": "Y11S3",
+   "atk": "DarkZero",
+   "defn": "FaZe Clan",
+   "round": 7,
+   "win": "defence",
+   "how": "site retake and defuser disable",
+   "plant": "01:17",
+   "seen": [
+    {
+     "op": "blackbeard",
+     "who": "Kyno",
+     "did": "planted the defuser"
+    },
+    {
+     "op": "smoke",
+     "who": "VITAKING",
+     "did": "got 2 kills"
+    },
+    {
+     "op": "mute",
+     "who": "Handyy",
+     "did": "got 2 kills"
+    },
+    {
+     "op": "smoke",
+     "who": "VITAKING",
+     "did": "disabled the defuser"
+    }
+   ],
+   "bans": [
+    {
+     "op": "kaid",
+     "round": 1
+    },
+    {
+     "op": "bandit",
+     "round": 1
+    },
+    {
+     "op": "grim",
+     "round": 1
+    },
+    {
+     "op": "ying",
+     "round": 1
+    },
+    {
+     "op": "mira",
+     "round": 4
+    },
+    {
+     "op": "solid-snake",
+     "round": 4
+    },
+    {
+     "op": "kaid",
+     "round": 7
+    },
+    {
+     "op": "tachanka",
+     "round": 7
+    },
+    {
+     "op": "montagne",
+     "round": 7
+    },
+    {
+     "op": "blitz",
+     "round": 7
+    },
+    {
+     "op": "mira",
+     "round": 10
+    },
+    {
+     "op": "glaz",
+     "round": 10
+    }
+   ],
+   "official": "https://www.ubisoft.com/en-us/esports/rainbow-six/siege/match/9115",
+   "video": "https://www.youtube.com/watch?v=6LtxTmBrLtg",
+   "stats": "https://siege.gg/matches/9105-mjr-intl-darkzero-esports-vs-faze-clan"
+  },
+  {
+   "id": "m9094-3-1",
+   "map": "lair",
+   "site": "Master/R6 Room",
+   "event": "Osaka Major 2026",
+   "stage": "quarter-finals",
+   "date": "2026-11-13",
+   "patch": "Y11S3",
+   "atk": "FaZe Clan",
+   "defn": "G2",
+   "round": 1,
+   "win": "attack",
+   "how": "elimination",
+   "plant": "00:19",
+   "seen": [
+    {
+     "op": "ace",
+     "who": "VITAKING",
+     "did": "planted the defuser"
+    },
+    {
+     "op": "striker",
+     "who": "Cyber",
+     "did": "got 4 kills"
+    },
+    {
+     "op": "tachanka",
+     "who": "Doki",
+     "did": "got 2 kills"
+    }
+   ],
+   "bans": [
+    {
+     "op": "kaid",
+     "round": 1
+    },
+    {
+     "op": "azami",
+     "round": 1
+    },
+    {
+     "op": "montagne",
+     "round": 1
+    },
+    {
+     "op": "grim",
+     "round": 1
+    },
+    {
+     "op": "wamai",
+     "round": 4
+    },
+    {
+     "op": "glaz",
+     "round": 4
+    },
+    {
+     "op": "kaid",
+     "round": 7
+    },
+    {
+     "op": "tachanka",
+     "round": 7
+    },
+    {
+     "op": "grim",
+     "round": 7
+    },
+    {
+     "op": "capitao",
+     "round": 7
+    },
+    {
+     "op": "wamai",
+     "round": 10
+    },
+    {
+     "op": "glaz",
+     "round": 10
+    }
+   ],
+   "official": "https://www.ubisoft.com/en-us/esports/rainbow-six/siege/match/9121",
+   "video": null,
+   "stats": "https://siege.gg/matches/9094-mjr-intl-g2-esports-vs-faze-clan"
+  },
+  {
+   "id": "m6153-1-12",
+   "map": "lair",
+   "site": "Master/R6 Room",
+   "event": "Esports World Cup 2026",
+   "stage": "quarter-finals",
+   "date": "2026-08-13",
+   "patch": "Y11S2",
+   "atk": "Team Secret",
+   "defn": "Geekay",
+   "round": 12,
+   "win": "defence",
+   "how": "site retake and defuser disable",
+   "plant": "00:33",
+   "seen": [
+    {
+     "op": "flores",
+     "who": "Mowwwgli",
+     "did": "planted the defuser"
+    },
+    {
+     "op": "sentry",
+     "who": "Sarks",
+     "did": "got 2 kills"
+    },
+    {
+     "op": "sentry",
+     "who": "Sarks",
+     "did": "disabled the defuser"
+    }
+   ],
+   "bans": [
+    {
+     "op": "kaid",
+     "round": 1
+    },
+    {
+     "op": "bandit",
+     "round": 1
+    },
+    {
+     "op": "capitao",
+     "round": 1
+    },
+    {
+     "op": "ace",
+     "round": 1
+    },
+    {
+     "op": "mira",
+     "round": 4
+    },
+    {
+     "op": "dokkaebi",
+     "round": 4
+    },
+    {
+     "op": "bandit",
+     "round": 7
+    },
+    {
+     "op": "kaid",
+     "round": 7
+    },
+    {
+     "op": "montagne",
+     "round": 7
+    },
+    {
+     "op": "solid-snake",
+     "round": 7
+    },
+    {
+     "op": "azami",
+     "round": 10
+    },
+    {
+     "op": "grim",
+     "round": 10
+    }
+   ],
+   "official": "https://www.ubisoft.com/en-us/esports/rainbow-six/siege/match/9076",
+   "video": null,
+   "stats": "https://siege.gg/matches/6153-ewc-intl-geekay-esports-vs-team-secret"
+  },
+  {
+   "id": "m9105-3-5",
+   "map": "lair",
+   "site": "Bunks/Briefing",
+   "event": "Osaka Major 2026",
+   "stage": "final",
+   "date": "2026-11-15",
+   "patch": "Y11S3",
+   "atk": "FaZe Clan",
+   "defn": "DarkZero",
+   "round": 5,
+   "win": "attack",
+   "how": "bomb defuse",
+   "plant": "00:25",
+   "seen": [
+    {
+     "op": "striker",
+     "who": "VITAKING",
+     "did": "planted the defuser"
+    },
+    {
+     "op": "gridlock",
+     "who": "soulz",
+     "did": "got 3 kills"
+    }
+   ],
+   "bans": [
+    {
+     "op": "kaid",
+     "round": 1
+    },
+    {
+     "op": "bandit",
+     "round": 1
+    },
+    {
+     "op": "grim",
+     "round": 1
+    },
+    {
+     "op": "ying",
+     "round": 1
+    },
+    {
+     "op": "mira",
+     "round": 4
+    },
+    {
+     "op": "solid-snake",
+     "round": 4
+    },
+    {
+     "op": "kaid",
+     "round": 7
+    },
+    {
+     "op": "tachanka",
+     "round": 7
+    },
+    {
+     "op": "montagne",
+     "round": 7
+    },
+    {
+     "op": "blitz",
+     "round": 7
+    },
+    {
+     "op": "mira",
+     "round": 10
+    },
+    {
+     "op": "glaz",
+     "round": 10
+    }
+   ],
+   "official": "https://www.ubisoft.com/en-us/esports/rainbow-six/siege/match/9115",
+   "video": "https://www.youtube.com/watch?v=6LtxTmBrLtg",
+   "stats": "https://siege.gg/matches/9105-mjr-intl-darkzero-esports-vs-faze-clan"
+  },
+  {
+   "id": "m9094-3-15",
+   "map": "lair",
+   "site": "Bunks/Briefing",
+   "event": "Osaka Major 2026",
+   "stage": "quarter-finals",
+   "date": "2026-11-13",
+   "patch": "Y11S3",
+   "atk": "G2",
+   "defn": "FaZe Clan",
+   "round": 15,
+   "win": "defence",
+   "how": "site retake and defuser disable",
+   "plant": "00:00",
+   "seen": [
+    {
+     "op": "sens",
+     "who": "Stompn",
+     "did": "planted the defuser"
+    },
+    {
+     "op": "thorn",
+     "who": "Handyy",
+     "did": "got 2 kills"
+    },
+    {
+     "op": "gridlock",
+     "who": "Shaiiko",
+     "did": "got 3 kills"
+    },
+    {
+     "op": "thorn",
+     "who": "Handyy",
+     "did": "disabled the defuser"
+    }
+   ],
+   "bans": [
+    {
+     "op": "kaid",
+     "round": 1
+    },
+    {
+     "op": "azami",
+     "round": 1
+    },
+    {
+     "op": "montagne",
+     "round": 1
+    },
+    {
+     "op": "grim",
+     "round": 1
+    },
+    {
+     "op": "wamai",
+     "round": 4
+    },
+    {
+     "op": "glaz",
+     "round": 4
+    },
+    {
+     "op": "kaid",
+     "round": 7
+    },
+    {
+     "op": "tachanka",
+     "round": 7
+    },
+    {
+     "op": "grim",
+     "round": 7
+    },
+    {
+     "op": "capitao",
+     "round": 7
+    },
+    {
+     "op": "wamai",
+     "round": 10
+    },
+    {
+     "op": "glaz",
+     "round": 10
+    }
+   ],
+   "official": "https://www.ubisoft.com/en-us/esports/rainbow-six/siege/match/9121",
+   "video": null,
+   "stats": "https://siege.gg/matches/9094-mjr-intl-g2-esports-vs-faze-clan"
+  },
+  {
+   "id": "m6153-1-10",
+   "map": "lair",
+   "site": "Bunks/Briefing",
+   "event": "Esports World Cup 2026",
+   "stage": "quarter-finals",
+   "date": "2026-08-13",
+   "patch": "Y11S2",
+   "atk": "Team Secret",
+   "defn": "Geekay",
+   "round": 10,
+   "win": "attack",
+   "how": "elimination",
+   "plant": "01:45",
+   "seen": [
+    {
+     "op": "blitz",
+     "who": "Flexy",
+     "did": "planted the defuser"
+    },
+    {
+     "op": "mira",
+     "who": "Gruby",
+     "did": "got 2 kills"
+    },
+    {
+     "op": "thatcher",
+     "who": "Oscr",
+     "did": "got 2 kills"
+    },
+    {
+     "op": "striker",
+     "who": "Drillz",
+     "did": "got 2 kills"
+    },
+    {
+     "op": "thatcher",
+     "who": "Oscr",
+     "did": "won a 1v2"
+    }
+   ],
+   "bans": [
+    {
+     "op": "kaid",
+     "round": 1
+    },
+    {
+     "op": "bandit",
+     "round": 1
+    },
+    {
+     "op": "capitao",
+     "round": 1
+    },
+    {
+     "op": "ace",
+     "round": 1
+    },
+    {
+     "op": "mira",
+     "round": 4
+    },
+    {
+     "op": "dokkaebi",
+     "round": 4
+    },
+    {
+     "op": "bandit",
+     "round": 7
+    },
+    {
+     "op": "kaid",
+     "round": 7
+    },
+    {
+     "op": "montagne",
+     "round": 7
+    },
+    {
+     "op": "solid-snake",
+     "round": 7
+    },
+    {
+     "op": "azami",
+     "round": 10
+    },
+    {
+     "op": "grim",
+     "round": 10
+    }
+   ],
+   "official": "https://www.ubisoft.com/en-us/esports/rainbow-six/siege/match/9076",
+   "video": null,
+   "stats": "https://siege.gg/matches/6153-ewc-intl-geekay-esports-vs-team-secret"
+  },
+  {
+   "id": "m6154-1-2",
+   "map": "lair",
+   "site": "Bunks/Briefing",
+   "event": "Esports World Cup 2026",
+   "stage": "semi-finals",
+   "date": "2026-08-14",
+   "patch": "Y11S2",
+   "atk": "FURIA",
+   "defn": "DarkZero",
+   "round": 2,
+   "win": "defence",
+   "how": "site retake and defuser disable",
+   "plant": "01:42",
+   "seen": [
+    {
+     "op": "montagne",
+     "who": "volpz",
+     "did": "planted the defuser"
+    },
+    {
+     "op": "sledge",
+     "who": "Bokzera",
+     "did": "got 2 kills"
+    },
+    {
+     "op": "smoke",
+     "who": "Kyno",
+     "did": "got 3 kills"
+    },
+    {
+     "op": "mira",
+     "who": "njr",
+     "did": "got 2 kills"
+    },
+    {
+     "op": "clash",
+     "who": "Fultz",
+     "did": "disabled the defuser"
+    }
+   ],
+   "bans": [
+    {
+     "op": "kaid",
+     "round": 1
+    },
+    {
+     "op": "bandit",
+     "round": 1
+    },
+    {
+     "op": "solid-snake",
+     "round": 1
+    },
+    {
+     "op": "deimos",
+     "round": 1
+    },
+    {
+     "op": "mira",
+     "round": 4
+    },
+    {
+     "op": "montagne",
+     "round": 4
+    },
+    {
+     "op": "smoke",
+     "round": 7
+    },
+    {
+     "op": "mute",
+     "round": 7
+    },
+    {
+     "op": "montagne",
+     "round": 7
+    },
+    {
+     "op": "blitz",
+     "round": 7
+    },
+    {
+     "op": "warden",
+     "round": 10
+    },
+    {
+     "op": "glaz",
+     "round": 10
+    }
+   ],
+   "official": "https://www.ubisoft.com/en-us/esports/rainbow-six/siege/match/9071",
+   "video": null,
+   "stats": "https://siege.gg/matches/6154-ewc-intl-darkzero-esports-vs-furia-esports"
+  },
+  {
+   "id": "m9092-2-2",
+   "map": "lair",
+   "site": "Lab/Lab Support",
+   "event": "Osaka Major 2026",
+   "stage": "quarter-finals",
+   "date": "2026-11-13",
+   "patch": "Y11S3",
+   "atk": "Virtus.pro",
+   "defn": "M80",
+   "round": 2,
+   "win": "attack",
+   "how": "elimination",
+   "plant": "00:14",
+   "seen": [
+    {
+     "op": "blackbeard",
+     "who": "Nayqo",
+     "did": "planted the defuser"
+    },
+    {
+     "op": "blackbeard",
+     "who": "Nayqo",
+     "did": "got 2 kills"
+    },
+    {
+     "op": "mute",
+     "who": "Gunnar",
+     "did": "got 3 kills"
+    },
+    {
+     "op": "striker",
+     "who": "SkyZs",
+     "did": "got 2 kills"
+    },
+    {
+     "op": "blackbeard",
+     "who": "Nayqo",
+     "did": "won a 1v2"
+    }
+   ],
+   "bans": [
+    {
+     "op": "kaid",
+     "round": 1
+    },
+    {
+     "op": "wamai",
+     "round": 1
+    },
+    {
+     "op": "ying",
+     "round": 1
+    },
+    {
+     "op": "grim",
+     "round": 1
+    },
+    {
+     "op": "azami",
+     "round": 4
+    },
+    {
+     "op": "blitz",
+     "round": 4
+    },
+    {
+     "op": "kaid",
+     "round": 7
+    },
+    {
+     "op": "bandit",
+     "round": 7
+    },
+    {
+     "op": "grim",
+     "round": 7
+    },
+    {
+     "op": "ying",
+     "round": 7
+    },
+    {
+     "op": "wamai",
+     "round": 10
+    },
+    {
+     "op": "glaz",
+     "round": 10
+    }
+   ],
+   "official": "https://www.ubisoft.com/en-us/esports/rainbow-six/siege/match/9118",
+   "video": null,
+   "stats": "https://siege.gg/matches/9092-mjr-intl-virtuspro-vs-m80"
+  },
+  {
+   "id": "m6157-4-6",
+   "map": "lair",
+   "site": "Lab/Lab Support",
+   "event": "Esports World Cup 2026",
+   "stage": "final",
+   "date": "2026-08-15",
+   "patch": "Y11S2",
+   "atk": "FaZe Clan",
+   "defn": "FURIA",
+   "round": 6,
+   "win": "defence",
+   "how": "elimination",
+   "plant": null,
+   "seen": [
+    {
+     "op": "twitch",
+     "who": "Handyy",
+     "did": "got 2 kills"
+    },
+    {
+     "op": "goyo",
+     "who": "volpz",
+     "did": "got 2 kills"
+    },
+    {
+     "op": "mute",
+     "who": "HerdsZ",
+     "did": "got 2 kills"
+    }
+   ],
+   "bans": [
+    {
+     "op": "kaid",
+     "round": 1
+    },
+    {
+     "op": "wamai",
+     "round": 1
+    },
+    {
+     "op": "montagne",
+     "round": 1
+    },
+    {
+     "op": "ying",
+     "round": 1
+    },
+    {
+     "op": "mira",
+     "round": 4
+    },
+    {
+     "op": "ace",
+     "round": 4
+    },
+    {
+     "op": "kaid",
+     "round": 7
+    },
+    {
+     "op": "bandit",
+     "round": 7
+    },
+    {
+     "op": "montagne",
+     "round": 7
+    },
+    {
+     "op": "grim",
+     "round": 7
+    },
+    {
+     "op": "mira",
+     "round": 10
+    },
+    {
+     "op": "ying",
+     "round": 10
+    }
+   ],
+   "official": "https://www.ubisoft.com/en-us/esports/rainbow-six/siege/match/9070",
+   "video": "https://www.youtube.com/watch?v=eZiDda6eM6E",
+   "stats": "https://siege.gg/matches/6157-ewc-intl-furia-esports-vs-faze-clan"
+  },
+  {
+   "id": "m9094-3-11",
+   "map": "lair",
+   "site": "Lab/Lab Support",
+   "event": "Osaka Major 2026",
+   "stage": "quarter-finals",
+   "date": "2026-11-13",
+   "patch": "Y11S3",
+   "atk": "G2",
+   "defn": "FaZe Clan",
+   "round": 11,
+   "win": "attack",
+   "how": "bomb defuse",
+   "plant": "00:00",
+   "seen": [
+    {
+     "op": "hibana",
+     "who": "Shaiiko",
+     "did": "planted the defuser"
+    },
+    {
+     "op": "mira",
+     "who": "KDS",
+     "did": "got 2 kills"
+    },
+    {
+     "op": "ram",
+     "who": "Stompn",
+     "did": "got 2 kills"
+    },
+    {
+     "op": "ram",
+     "who": "Stompn",
+     "did": "won a 1v2"
+    }
+   ],
+   "bans": [
+    {
+     "op": "kaid",
+     "round": 1
+    },
+    {
+     "op": "azami",
+     "round": 1
+    },
+    {
+     "op": "montagne",
+     "round": 1
+    },
+    {
+     "op": "grim",
+     "round": 1
+    },
+    {
+     "op": "wamai",
+     "round": 4
+    },
+    {
+     "op": "glaz",
+     "round": 4
+    },
+    {
+     "op": "kaid",
+     "round": 7
+    },
+    {
+     "op": "tachanka",
+     "round": 7
+    },
+    {
+     "op": "grim",
+     "round": 7
+    },
+    {
+     "op": "capitao",
+     "round": 7
+    },
+    {
+     "op": "wamai",
+     "round": 10
+    },
+    {
+     "op": "glaz",
+     "round": 10
+    }
+   ],
+   "official": "https://www.ubisoft.com/en-us/esports/rainbow-six/siege/match/9121",
+   "video": null,
+   "stats": "https://siege.gg/matches/9094-mjr-intl-g2-esports-vs-faze-clan"
+  },
+  {
+   "id": "m9105-3-4",
+   "map": "lair",
+   "site": "Lab/Lab Support",
+   "event": "Osaka Major 2026",
+   "stage": "final",
+   "date": "2026-11-15",
+   "patch": "Y11S3",
+   "atk": "FaZe Clan",
+   "defn": "DarkZero",
+   "round": 4,
+   "win": "defence",
+   "how": "elimination",
+   "plant": null,
+   "seen": [
+    {
+     "op": "tachanka",
+     "who": "Fultz",
+     "did": "got 2 kills"
+    }
+   ],
+   "bans": [
+    {
+     "op": "kaid",
+     "round": 1
+    },
+    {
+     "op": "bandit",
+     "round": 1
+    },
+    {
+     "op": "grim",
+     "round": 1
+    },
+    {
+     "op": "ying",
+     "round": 1
+    },
+    {
+     "op": "mira",
+     "round": 4
+    },
+    {
+     "op": "solid-snake",
+     "round": 4
+    },
+    {
+     "op": "kaid",
+     "round": 7
+    },
+    {
+     "op": "tachanka",
+     "round": 7
+    },
+    {
+     "op": "montagne",
+     "round": 7
+    },
+    {
+     "op": "blitz",
+     "round": 7
+    },
+    {
+     "op": "mira",
+     "round": 10
+    },
+    {
+     "op": "glaz",
+     "round": 10
+    }
+   ],
+   "official": "https://www.ubisoft.com/en-us/esports/rainbow-six/siege/match/9115",
+   "video": "https://www.youtube.com/watch?v=6LtxTmBrLtg",
+   "stats": "https://siege.gg/matches/9105-mjr-intl-darkzero-esports-vs-faze-clan"
+  },
+  {
+   "id": "m6154-3-5",
+   "map": "bank",
+   "site": "Tellers/Archives",
+   "event": "Esports World Cup 2026",
+   "stage": "semi-finals",
+   "date": "2026-08-14",
+   "patch": "Y11S2",
+   "atk": "FURIA",
+   "defn": "DarkZero",
+   "round": 5,
+   "win": "attack",
+   "how": "elimination",
+   "plant": "01:10",
+   "seen": [
+    {
+     "op": "dokkaebi",
+     "who": "volpz",
+     "did": "planted the defuser"
+    },
+    {
+     "op": "solid-snake",
+     "who": "HerdsZ",
+     "did": "got 4 kills"
+    }
+   ],
+   "bans": [
+    {
+     "op": "mira",
+     "round": 1
+    },
+    {
+     "op": "clash",
+     "round": 1
+    },
+    {
+     "op": "ace",
+     "round": 1
+    },
+    {
+     "op": "hibana",
+     "round": 1
+    },
+    {
+     "op": "azami",
+     "round": 4
+    },
+    {
+     "op": "montagne",
+     "round": 4
+    },
+    {
+     "op": "wamai",
+     "round": 7
+    },
+    {
+     "op": "kaid",
+     "round": 7
+    },
+    {
+     "op": "montagne",
+     "round": 7
+    },
+    {
+     "op": "glaz",
+     "round": 7
+    },
+    {
+     "op": "azami",
+     "round": 10
+    },
+    {
+     "op": "grim",
+     "round": 10
+    }
+   ],
+   "official": "https://www.ubisoft.com/en-us/esports/rainbow-six/siege/match/9071",
+   "video": null,
+   "stats": "https://siege.gg/matches/6154-ewc-intl-darkzero-esports-vs-furia-esports"
+  },
+  {
+   "id": "m9094-1-9",
+   "map": "bank",
+   "site": "Tellers/Archives",
+   "event": "Osaka Major 2026",
+   "stage": "quarter-finals",
+   "date": "2026-11-13",
+   "patch": "Y11S3",
+   "atk": "FaZe Clan",
+   "defn": "G2",
+   "round": 9,
+   "win": "attack",
+   "how": "elimination",
+   "plant": null,
+   "seen": [
+    {
+     "op": "iq",
+     "who": "Cyber",
+     "did": "got 2 kills"
+    },
+    {
+     "op": "azami",
+     "who": "Shaiiko",
+     "did": "got 2 kills"
+    }
+   ],
+   "bans": [
+    {
+     "op": "mira",
+     "round": 1
+    },
+    {
+     "op": "azami",
+     "round": 1
+    },
+    {
+     "op": "ace",
+     "round": 1
+    },
+    {
+     "op": "hibana",
+     "round": 1
+    },
+    {
+     "op": "wamai",
+     "round": 4
+    },
+    {
+     "op": "glaz",
+     "round": 4
+    },
+    {
+     "op": "kaid",
+     "round": 7
+    },
+    {
+     "op": "mira",
+     "round": 7
+    },
+    {
+     "op": "ace",
+     "round": 7
+    },
+    {
+     "op": "hibana",
+     "round": 7
+    },
+    {
+     "op": "azami",
+     "round": 10
+    },
+    {
+     "op": "ying",
+     "round": 10
+    }
+   ],
+   "official": "https://www.ubisoft.com/en-us/esports/rainbow-six/siege/match/9121",
+   "video": null,
+   "stats": "https://siege.gg/matches/9094-mjr-intl-g2-esports-vs-faze-clan"
+  },
+  {
+   "id": "m9106-1-5",
+   "map": "villa",
+   "site": "Aviator/Game Room",
+   "event": "Osaka Major 2026",
+   "stage": "quarter-finals",
+   "date": "2026-11-13",
+   "patch": "Y11S3",
+   "atk": "Team Falcons",
+   "defn": "Geekay",
+   "round": 5,
+   "win": "attack",
+   "how": "elimination",
+   "plant": "00:27",
+   "seen": [
+    {
+     "op": "montagne",
+     "who": "BriD",
+     "did": "planted the defuser"
+    },
+    {
+     "op": "flores",
+     "who": "Yuzus",
+     "did": "got 2 kills"
+    },
+    {
+     "op": "grim",
+     "who": "LikEfac",
+     "did": "got 2 kills"
+    }
+   ],
+   "bans": [
+    {
+     "op": "wamai",
+     "round": 1
+    },
+    {
+     "op": "azami",
+     "round": 1
+    },
+    {
+     "op": "solid-snake",
+     "round": 1
+    },
+    {
+     "op": "blackbeard",
+     "round": 1
+    },
+    {
+     "op": "mira",
+     "round": 4
+    },
+    {
+     "op": "thatcher",
+     "round": 4
+    },
+    {
+     "op": "azami",
+     "round": 7
+    },
+    {
+     "op": "mira",
+     "round": 7
+    },
+    {
+     "op": "solid-snake",
+     "round": 7
+    },
+    {
+     "op": "ace",
+     "round": 7
+    }
+   ],
+   "official": "https://www.ubisoft.com/en-us/esports/rainbow-six/siege/match/9120",
+   "video": null,
+   "stats": "https://siege.gg/matches/9106-mjr-intl-team-falcons-vs-geekay-esports"
+  },
+  {
+   "id": "m9092-1-5",
+   "map": "villa",
+   "site": "Aviator/Game Room",
+   "event": "Osaka Major 2026",
+   "stage": "quarter-finals",
+   "date": "2026-11-13",
+   "patch": "Y11S3",
+   "atk": "M80",
+   "defn": "Virtus.pro",
+   "round": 5,
+   "win": "defence",
+   "how": "elimination",
+   "plant": null,
+   "seen": [
+    {
+     "op": "solis",
+     "who": "p4sh4",
+     "did": "got 2 kills"
+    },
+    {
+     "op": "twitch",
+     "who": "dfuzr",
+     "did": "got 2 kills"
+    },
+    {
+     "op": "tachanka",
+     "who": "dan",
+     "did": "got 2 kills"
+    }
+   ],
+   "bans": [
+    {
+     "op": "wamai",
+     "round": 1
+    },
+    {
+     "op": "mira",
+     "round": 1
+    },
+    {
+     "op": "deimos",
+     "round": 1
+    },
+    {
+     "op": "solid-snake",
+     "round": 1
+    },
+    {
+     "op": "kaid",
+     "round": 4
+    },
+    {
+     "op": "glaz",
+     "round": 4
+    },
+    {
+     "op": "azami",
+     "round": 7
+    },
+    {
+     "op": "wamai",
+     "round": 7
+    },
+    {
+     "op": "solid-snake",
+     "round": 7
+    },
+    {
+     "op": "thatcher",
+     "round": 7
+    },
+    {
+     "op": "kaid",
+     "round": 10
+    },
+    {
+     "op": "blitz",
+     "round": 10
+    }
+   ],
+   "official": "https://www.ubisoft.com/en-us/esports/rainbow-six/siege/match/9118",
+   "video": null,
+   "stats": "https://siege.gg/matches/9092-mjr-intl-virtuspro-vs-m80"
+  },
+  {
+   "id": "m9099-3-8",
+   "map": "villa",
+   "site": "Aviator/Game Room",
+   "event": "Osaka Major 2026",
+   "stage": "semi-finals",
+   "date": "2026-11-14",
+   "patch": "Y11S3",
+   "atk": "DarkZero",
+   "defn": "Virtus.pro",
+   "round": 8,
+   "win": "defence",
+   "how": "elimination",
+   "plant": null,
+   "seen": [
+    {
+     "op": "twitch",
+     "who": "J9O",
+     "did": "got 2 kills"
+    },
+    {
+     "op": "kaid",
+     "who": "p4sh4",
+     "did": "got 2 kills"
+    },
+    {
+     "op": "smoke",
+     "who": "SkyZs",
+     "did": "got 3 kills"
+    }
+   ],
+   "bans": [
+    {
+     "op": "azami",
+     "round": 1
+    },
+    {
+     "op": "wamai",
+     "round": 1
+    },
+    {
+     "op": "deimos",
+     "round": 1
+    },
+    {
+     "op": "solid-snake",
+     "round": 1
+    },
+    {
+     "op": "clash",
+     "round": 4
+    },
+    {
+     "op": "glaz",
+     "round": 4
+    },
+    {
+     "op": "wamai",
+     "round": 7
+    },
+    {
+     "op": "azami",
+     "round": 7
+    },
+    {
+     "op": "deimos",
+     "round": 7
+    },
+    {
+     "op": "solid-snake",
+     "round": 7
+    },
+    {
+     "op": "goyo",
+     "round": 10
+    },
+    {
+     "op": "glaz",
+     "round": 10
+    }
+   ],
+   "official": "https://www.ubisoft.com/en-us/esports/rainbow-six/siege/match/9116",
+   "video": null,
+   "stats": "https://siege.gg/matches/9099-mjr-intl-virtuspro-vs-darkzero-esports"
+  },
+  {
+   "id": "m9106-1-3",
+   "map": "villa",
+   "site": "Kitchen/Dining",
+   "event": "Osaka Major 2026",
+   "stage": "quarter-finals",
+   "date": "2026-11-13",
+   "patch": "Y11S3",
+   "atk": "Team Falcons",
+   "defn": "Geekay",
+   "round": 3,
+   "win": "attack",
+   "how": "elimination",
+   "plant": "02:15",
+   "seen": [
+    {
+     "op": "blitz",
+     "who": "BriD",
+     "did": "planted the defuser"
+    },
+    {
+     "op": "ace",
+     "who": "LikEfac",
+     "did": "got 4 kills"
+    }
+   ],
+   "bans": [
+    {
+     "op": "wamai",
+     "round": 1
+    },
+    {
+     "op": "azami",
+     "round": 1
+    },
+    {
+     "op": "solid-snake",
+     "round": 1
+    },
+    {
+     "op": "blackbeard",
+     "round": 1
+    },
+    {
+     "op": "mira",
+     "round": 4
+    },
+    {
+     "op": "thatcher",
+     "round": 4
+    },
+    {
+     "op": "azami",
+     "round": 7
+    },
+    {
+     "op": "mira",
+     "round": 7
+    },
+    {
+     "op": "solid-snake",
+     "round": 7
+    },
+    {
+     "op": "ace",
+     "round": 7
+    }
+   ],
+   "official": "https://www.ubisoft.com/en-us/esports/rainbow-six/siege/match/9120",
+   "video": null,
+   "stats": "https://siege.gg/matches/9106-mjr-intl-team-falcons-vs-geekay-esports"
+  },
+  {
+   "id": "m9092-1-3",
+   "map": "villa",
+   "site": "Kitchen/Dining",
+   "event": "Osaka Major 2026",
+   "stage": "quarter-finals",
+   "date": "2026-11-13",
+   "patch": "Y11S3",
+   "atk": "M80",
+   "defn": "Virtus.pro",
+   "round": 3,
+   "win": "defence",
+   "how": "round timer",
+   "plant": null,
+   "seen": [
+    {
+     "op": "thorn",
+     "who": "RORICK",
+     "did": "got 2 kills"
+    },
+    {
+     "op": "twitch",
+     "who": "Ashn",
+     "did": "got 3 kills"
+    },
+    {
+     "op": "melusi",
+     "who": "dan",
+     "did": "won a 1v1"
+    }
+   ],
+   "bans": [
+    {
+     "op": "wamai",
+     "round": 1
+    },
+    {
+     "op": "mira",
+     "round": 1
+    },
+    {
+     "op": "deimos",
+     "round": 1
+    },
+    {
+     "op": "solid-snake",
+     "round": 1
+    },
+    {
+     "op": "kaid",
+     "round": 4
+    },
+    {
+     "op": "glaz",
+     "round": 4
+    },
+    {
+     "op": "azami",
+     "round": 7
+    },
+    {
+     "op": "wamai",
+     "round": 7
+    },
+    {
+     "op": "solid-snake",
+     "round": 7
+    },
+    {
+     "op": "thatcher",
+     "round": 7
+    },
+    {
+     "op": "kaid",
+     "round": 10
+    },
+    {
+     "op": "blitz",
+     "round": 10
+    }
+   ],
+   "official": "https://www.ubisoft.com/en-us/esports/rainbow-six/siege/match/9118",
+   "video": null,
+   "stats": "https://siege.gg/matches/9092-mjr-intl-virtuspro-vs-m80"
+  },
+  {
+   "id": "m9099-3-3",
+   "map": "villa",
+   "site": "Kitchen/Dining",
+   "event": "Osaka Major 2026",
+   "stage": "semi-finals",
+   "date": "2026-11-14",
+   "patch": "Y11S3",
+   "atk": "Virtus.pro",
+   "defn": "DarkZero",
+   "round": 3,
+   "win": "defence",
+   "how": "elimination",
+   "plant": null,
+   "seen": [
+    {
+     "op": "pulse",
+     "who": "njr",
+     "did": "got 2 kills"
+    }
+   ],
+   "bans": [
+    {
+     "op": "azami",
+     "round": 1
+    },
+    {
+     "op": "wamai",
+     "round": 1
+    },
+    {
+     "op": "deimos",
+     "round": 1
+    },
+    {
+     "op": "solid-snake",
+     "round": 1
+    },
+    {
+     "op": "clash",
+     "round": 4
+    },
+    {
+     "op": "glaz",
+     "round": 4
+    },
+    {
+     "op": "wamai",
+     "round": 7
+    },
+    {
+     "op": "azami",
+     "round": 7
+    },
+    {
+     "op": "deimos",
+     "round": 7
+    },
+    {
+     "op": "solid-snake",
+     "round": 7
+    },
+    {
+     "op": "goyo",
+     "round": 10
+    },
+    {
+     "op": "glaz",
+     "round": 10
+    }
+   ],
+   "official": "https://www.ubisoft.com/en-us/esports/rainbow-six/siege/match/9116",
+   "video": null,
+   "stats": "https://siege.gg/matches/9099-mjr-intl-virtuspro-vs-darkzero-esports"
+  },
+  {
+   "id": "m9092-1-8",
+   "map": "villa",
+   "site": "Art Storage/Old Office",
+   "event": "Osaka Major 2026",
+   "stage": "quarter-finals",
+   "date": "2026-11-13",
+   "patch": "Y11S3",
+   "atk": "Virtus.pro",
+   "defn": "M80",
+   "round": 8,
+   "win": "attack",
+   "how": "elimination",
+   "plant": null,
+   "seen": [
+    {
+     "op": "zofia",
+     "who": "SkyZs",
+     "did": "got 2 kills"
+    },
+    {
+     "op": "kali",
+     "who": "dan",
+     "did": "got 2 kills"
+    }
+   ],
+   "bans": [
+    {
+     "op": "wamai",
+     "round": 1
+    },
+    {
+     "op": "mira",
+     "round": 1
+    },
+    {
+     "op": "deimos",
+     "round": 1
+    },
+    {
+     "op": "solid-snake",
+     "round": 1
+    },
+    {
+     "op": "kaid",
+     "round": 4
+    },
+    {
+     "op": "glaz",
+     "round": 4
+    },
+    {
+     "op": "azami",
+     "round": 7
+    },
+    {
+     "op": "wamai",
+     "round": 7
+    },
+    {
+     "op": "solid-snake",
+     "round": 7
+    },
+    {
+     "op": "thatcher",
+     "round": 7
+    },
+    {
+     "op": "kaid",
+     "round": 10
+    },
+    {
+     "op": "blitz",
+     "round": 10
+    }
+   ],
+   "official": "https://www.ubisoft.com/en-us/esports/rainbow-six/siege/match/9118",
+   "video": null,
+   "stats": "https://siege.gg/matches/9092-mjr-intl-virtuspro-vs-m80"
+  },
+  {
+   "id": "m9099-3-7",
+   "map": "villa",
+   "site": "Art Storage/Old Office",
+   "event": "Osaka Major 2026",
+   "stage": "semi-finals",
+   "date": "2026-11-14",
+   "patch": "Y11S3",
+   "atk": "DarkZero",
+   "defn": "Virtus.pro",
+   "round": 7,
+   "win": "defence",
+   "how": "elimination",
+   "plant": null,
+   "seen": [
+    {
+     "op": "goyo",
+     "who": "p4sh4",
+     "did": "got 2 kills"
+    },
+    {
+     "op": "ace",
+     "who": "Fultz",
+     "did": "got 3 kills"
+    },
+    {
+     "op": "valkyrie",
+     "who": "SkyZs",
+     "did": "got 2 kills"
+    },
+    {
+     "op": "valkyrie",
+     "who": "SkyZs",
+     "did": "won a 1v2"
+    }
+   ],
+   "bans": [
+    {
+     "op": "azami",
+     "round": 1
+    },
+    {
+     "op": "wamai",
+     "round": 1
+    },
+    {
+     "op": "deimos",
+     "round": 1
+    },
+    {
+     "op": "solid-snake",
+     "round": 1
+    },
+    {
+     "op": "clash",
+     "round": 4
+    },
+    {
+     "op": "glaz",
+     "round": 4
+    },
+    {
+     "op": "wamai",
+     "round": 7
+    },
+    {
+     "op": "azami",
+     "round": 7
+    },
+    {
+     "op": "deimos",
+     "round": 7
+    },
+    {
+     "op": "solid-snake",
+     "round": 7
+    },
+    {
+     "op": "goyo",
+     "round": 10
+    },
+    {
+     "op": "glaz",
+     "round": 10
+    }
+   ],
+   "official": "https://www.ubisoft.com/en-us/esports/rainbow-six/siege/match/9116",
+   "video": null,
+   "stats": "https://siege.gg/matches/9099-mjr-intl-virtuspro-vs-darkzero-esports"
+  },
+  {
+   "id": "m9106-1-8",
+   "map": "villa",
+   "site": "Art Storage/Old Office",
+   "event": "Osaka Major 2026",
+   "stage": "quarter-finals",
+   "date": "2026-11-13",
+   "patch": "Y11S3",
+   "atk": "Geekay",
+   "defn": "Team Falcons",
+   "round": 8,
+   "win": "defence",
+   "how": "elimination",
+   "plant": null,
+   "seen": [
+    {
+     "op": "kaid",
+     "who": "jume",
+     "did": "got 2 kills"
+    },
+    {
+     "op": "jager",
+     "who": "BriD",
+     "did": "got 2 kills"
+    }
+   ],
+   "bans": [
+    {
+     "op": "wamai",
+     "round": 1
+    },
+    {
+     "op": "azami",
+     "round": 1
+    },
+    {
+     "op": "solid-snake",
+     "round": 1
+    },
+    {
+     "op": "blackbeard",
+     "round": 1
+    },
+    {
+     "op": "mira",
+     "round": 4
+    },
+    {
+     "op": "thatcher",
+     "round": 4
+    },
+    {
+     "op": "azami",
+     "round": 7
+    },
+    {
+     "op": "mira",
+     "round": 7
+    },
+    {
+     "op": "solid-snake",
+     "round": 7
+    },
+    {
+     "op": "ace",
+     "round": 7
+    }
+   ],
+   "official": "https://www.ubisoft.com/en-us/esports/rainbow-six/siege/match/9120",
+   "video": null,
+   "stats": "https://siege.gg/matches/9106-mjr-intl-team-falcons-vs-geekay-esports"
+  },
+  {
+   "id": "m9106-1-6",
+   "map": "villa",
+   "site": "Trophy/Statue",
+   "event": "Osaka Major 2026",
+   "stage": "quarter-finals",
+   "date": "2026-11-13",
+   "patch": "Y11S3",
+   "atk": "Team Falcons",
+   "defn": "Geekay",
+   "round": 6,
+   "win": "attack",
+   "how": "elimination",
+   "plant": null,
+   "seen": [
+    {
+     "op": "dokkaebi",
+     "who": "Yuzus",
+     "did": "got 2 kills"
+    },
+    {
+     "op": "iq",
+     "who": "jume",
+     "did": "got 2 kills"
+    },
+    {
+     "op": "smoke",
+     "who": "Gruby",
+     "did": "got 2 kills"
+    }
+   ],
+   "bans": [
+    {
+     "op": "wamai",
+     "round": 1
+    },
+    {
+     "op": "azami",
+     "round": 1
+    },
+    {
+     "op": "solid-snake",
+     "round": 1
+    },
+    {
+     "op": "blackbeard",
+     "round": 1
+    },
+    {
+     "op": "mira",
+     "round": 4
+    },
+    {
+     "op": "thatcher",
+     "round": 4
+    },
+    {
+     "op": "azami",
+     "round": 7
+    },
+    {
+     "op": "mira",
+     "round": 7
+    },
+    {
+     "op": "solid-snake",
+     "round": 7
+    },
+    {
+     "op": "ace",
+     "round": 7
+    }
+   ],
+   "official": "https://www.ubisoft.com/en-us/esports/rainbow-six/siege/match/9120",
+   "video": null,
+   "stats": "https://siege.gg/matches/9106-mjr-intl-team-falcons-vs-geekay-esports"
+  }
+ ]
+}

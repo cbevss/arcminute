@@ -24,10 +24,12 @@ public sealed class FrameLog
 /// </summary>
 public partial class Runner : Control
 {
-    enum St { Ready, Lead, Run, Pause, Over } St st = St.Ready; readonly RunRequest q; Scenario s = null!; Sim sim = null!; Replay.Recorder rec = null!; Replay rep = null!; readonly RangeBox box; readonly Hud hud = new(); readonly RawMouse? raw; readonly bool useRaw; readonly bool swap = RawMouse.Swapped; readonly FrameLog log = new();
+    enum St { Ready, Lead, Load, Run, Pause, Over } St st = St.Ready; readonly RunRequest q; Scenario s = null!; Sim sim = null!; Replay.Recorder rec = null!; Replay rep = null!; readonly RangeBox box; readonly Hud hud = new(); readonly RawMouse? raw; readonly bool useRaw; readonly bool swap = RawMouse.Swapped; readonly FrameLog log = new();
     long t0; double pausedAt, advanced, lastSnap, overAt; long lastQpc; readonly List<InEvent> pend = new(256); Control? sheet; readonly bool[] toggled = new bool[16]; readonly InputSettings inp = App.Store.Settings.Input; long seen0, lost0; float lx, ly, mx, my; Callable post; bool hooked; Playback? ghost;
     static readonly double F = Stopwatch.Frequency;
-    public Runner(RunRequest r) { q = r; SetAnchorsPreset(LayoutPreset.FullRect); MouseFilter = MouseFilterEnum.Ignore; box = new(); box.SetAnchorsPreset(LayoutPreset.FullRect); hud.SetAnchorsPreset(LayoutPreset.FullRect); hud.Box = box; AddChild(box); AddChild(hud); raw = App.Raw; useRaw = inp.Backend == "raw" && raw != null && q.InputKind == "mouse"; if (q.Ghost != null && !q.Blind) try { ghost = new Playback(q.Ghost); } catch (InvalidDataException) { } }
+    public Runner(RunRequest r) { q = r; SetAnchorsPreset(LayoutPreset.FullRect); MouseFilter = MouseFilterEnum.Ignore; box = new(); box.View.Soon = true; box.SetAnchorsPreset(LayoutPreset.FullRect); hud.SetAnchorsPreset(LayoutPreset.FullRect); hud.Box = box; AddChild(box); AddChild(hud); raw = App.Raw; useRaw = inp.Backend == "raw" && raw != null && q.InputKind == "mouse"; if (q.Ghost != null && !q.Blind) try { ghost = new Playback(q.Ghost); } catch (InvalidDataException) { } }
+    /// <summary>A retry can switch to the mirrored building, so every building of the run has to be ready before it starts.</summary>
+    List<Core.Audio.EnvInst> places = new(); bool Waiting => box.View.Waiting | places.Any(e => RoomMesh.Soon(e) == null);
     double Now(long qpc) => (qpc - t0) / F;
 
     public override void _Ready() { var p = App.Profile; if (p != null) { box.Aspect = p.Aspect; box.Stretch = p.Stretch; } Build(); if (q.AutoStart) LeadIn(); else Ready_(); }
@@ -35,7 +37,7 @@ public partial class Runner : Control
 #if DEBUG
         pilot = null;
 #endif
-        s = q.Spec.Build(); sim = new Sim(s, q.Aim); rec = new(); rep = new() { Spec = q.Spec, Aim = q.Aim, When = DateTime.UtcNow.ToString("o"), Events = rec.Events }; hud.Sim = sim; hud.HitAt = hud.WrongAt = hud.BlockAt = hud.EarlyAt = -9; box.View.Load(s); advanced = 0; lastSnap = 0; pausedAt = 0; pend.Clear(); Array.Clear(toggled); lx = ly = mx = my = 0; hud.Now = 0; box.View.Draw(sim, 0); hud.QueueRedraw(); }
+        s = q.Spec.Build(); places = s.Opps.Select(o => o.Env).OfType<Core.Audio.EnvInst>().Distinct().ToList(); foreach (var e in places) RoomMesh.Start(e); sim = new Sim(s, q.Aim); rec = new(); rep = new() { Spec = q.Spec, Aim = q.Aim, When = DateTime.UtcNow.ToString("o"), Events = rec.Events }; hud.Sim = sim; hud.HitAt = hud.WrongAt = hud.BlockAt = hud.EarlyAt = -9; box.View.Load(s); advanced = 0; lastSnap = 0; pausedAt = 0; pend.Clear(); Array.Clear(toggled); lx = ly = mx = my = 0; hud.Now = 0; box.View.Draw(sim, 0); hud.QueueRedraw(); }
     void Sheet(Control? c) { sheet?.QueueFree(); sheet = c; if (c != null) { c.SetAnchorsPreset(LayoutPreset.FullRect); AddChild(c); } }
 
     void Ready_()
@@ -57,7 +59,7 @@ public partial class Runner : Control
 
     void Begin()
     {
-        Sheet(null); if (st == St.Over || sim.Finished) Build(); Capture(); long now = Stopwatch.GetTimestamp(); t0 = now - (long)(pausedAt * F); lastQpc = now; st = St.Run; if (pausedAt == 0) { log.Reset(); seen0 = raw?.Received ?? 0; lost0 = raw?.Dropped ?? 0; } GC.Collect(0);
+        if (st == St.Over || sim.Finished) Build(); if (Waiting) { st = St.Load; Quiet(); Sheet(Veil(Ui.Col(8, Ui.Text("Preparing the map", Ui.T.Head)), .5f)); return; } Sheet(null); Capture(); long now = Stopwatch.GetTimestamp(); t0 = now - (long)(pausedAt * F); lastQpc = now; st = St.Run; if (pausedAt == 0) { log.Reset(); seen0 = raw?.Received ?? 0; lost0 = raw?.Dropped ?? 0; } GC.Collect(0);
     }
     void Capture() { Input.UseAccumulatedInput = false; Quiet(); if (useRaw && !Piloted && !raw!.Start()) App.Toast(raw.Error + " Using the engine's mouse input instead."); if (!hooked) { post = Callable.From(OnDrawn); RenderingServer.Singleton.Connect(RenderingServer.SignalName.FramePostDraw, post); hooked = true; } }
     void Release() { raw?.Stop(); Input.MouseMode = Input.MouseModeEnum.Visible; if (hooked) { RenderingServer.Singleton.Disconnect(RenderingServer.SignalName.FramePostDraw, post); hooked = false; } }
@@ -78,7 +80,7 @@ public partial class Runner : Control
     void Restart() { if (q.Blind) { App.Toast("Blind blocks keep their place in the order. Leave the test to stop."); if (st == St.Pause) return; return; } Release(); Build(); Begin(); }
     void Exit() { Release(); q.Leave(); }
     public override void _ExitTree() => Release();
-    public override void _Notification(int w) { if (w != NotificationApplicationFocusOut && w != NotificationWMWindowFocusOut) return; if (st == St.Lead) { st = St.Ready; Input.MouseMode = Input.MouseModeEnum.Visible; Later(Ready_); } else Pause(true); }
+    public override void _Notification(int w) { if (w != NotificationApplicationFocusOut && w != NotificationWMWindowFocusOut) return; if (st is St.Lead or St.Load) { st = St.Ready; Input.MouseMode = Input.MouseModeEnum.Visible; Later(Ready_); } else Pause(true); }
 
     void Key(string name, bool down, double t)
     {
@@ -92,7 +94,7 @@ public partial class Runner : Control
     readonly float[] trig = new float[8];
     public override void _Input(InputEvent e)
     {
-        if (st == St.Lead) { if (e is InputEventKey { Pressed: true, Echo: false } k1 && Binds.Of("key:" + k1.PhysicalKeycode).Contains("pause")) Ready_(); GetViewport().SetInputAsHandled(); return; }
+        if (st is St.Lead or St.Load) { if (e is InputEventKey { Pressed: true, Echo: false } k1 && Binds.Of("key:" + k1.PhysicalKeycode).Contains("pause")) Ready_(); GetViewport().SetInputAsHandled(); return; }
         if (st == St.Pause && e is InputEventKey { Pressed: true, Echo: false } k0 && Binds.Of("key:" + k0.PhysicalKeycode).Contains("pause")) { GetViewport().SetInputAsHandled(); Begin(); return; } if (st != St.Run) return; double t = Now(Stopwatch.GetTimestamp());
         switch (e)
         {
@@ -115,6 +117,7 @@ public partial class Runner : Control
     static readonly Comparison<InEvent> byTime = (a, b) => a.T.CompareTo(b.T);
     public override void _Process(double delta)
     {
+        if (st == St.Load) { if (!Waiting) Begin(); return; } if (st != St.Run) _ = box.View.Waiting;
         if (st == St.Lead) { if (Time.GetTicksUsec() / 1e6 >= leadAt) Begin(); hud.QueueRedraw(); return; }
         if (st == St.Over) { if (Time.GetTicksUsec() / 1e6 - overAt > 0.35) { st = St.Ready; Finish(); } return; } if (st != St.Run) { hud.QueueRedraw(); return; }
         long now = Stopwatch.GetTimestamp(); double ft = (now - lastQpc) / F; lastQpc = now; log.Add(ft); Drain(now); double t = Now(now); if (ft > 0.12 && advanced > 0.5) Send(new(advanced, InKind.Stall, (float)ft, 0));

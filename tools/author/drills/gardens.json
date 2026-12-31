@@ -1,0 +1,92 @@
+{
+ "env": "gardens",
+ "game": "valorant",
+ "aim": [
+  {
+   "id": "head",
+   "name": "B Garden Heads",
+   "kind": "head",
+   "at": [
+    -10.2,
+    0.7,
+    12.8,
+    180
+   ],
+   "why": "",
+   "seed": 1,
+   "game": ""
+  },
+  {
+   "id": "stop",
+   "name": "Step and Stop",
+   "kind": "stop",
+   "at": [
+    -0.6,
+    0,
+    -16,
+    45
+   ],
+   "why": "",
+   "seed": 1,
+   "game": ""
+  },
+  {
+   "id": "hold",
+   "name": "Start Lane Patience",
+   "kind": "hold",
+   "at": [
+    -0.6,
+    0,
+    -33.6,
+    0
+   ],
+   "why": "",
+   "seed": 1,
+   "game": ""
+  },
+  {
+   "id": "jiggle",
+   "name": "Garden Wall Peeks",
+   "kind": "jiggle",
+   "at": [
+    -0.2,
+    0.7,
+    18.5,
+    135
+   ],
+   "why": "",
+   "seed": 1,
+   "game": ""
+  },
+  {
+   "id": "burst",
+   "name": "Tea House Bursts",
+   "kind": "burst",
+   "at": [
+    -16.4,
+    0,
+    -17.4,
+    45
+   ],
+   "why": "",
+   "seed": 1,
+   "game": ""
+  },
+  {
+   "id": "door",
+   "name": "Pavilion Doorways",
+   "kind": "door",
+   "at": [
+    -13.2,
+    0.7,
+    23.9,
+    135
+   ],
+   "why": "",
+   "seed": 1,
+   "game": ""
+  }
+ ],
+ "audio": [],
+ "both": []
+}

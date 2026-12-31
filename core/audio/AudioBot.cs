@@ -17,7 +17,7 @@ public sealed class AudioBot
             case AskKind.Metres: if (q >= due && !sent) { sent = true; send(new(t, InKind.Value, (float)Math.Round(a.Truth * Math.Exp(Gauss() * miss / 40), 1), 0)); } break;
             case AskKind.Track: { var e = s.Cur.Emits[a.Emit]; Turn(e.Path.At(Math.Max(0, q - react * .4)) + (e.Person ? Vec3.Up * .9 : Vec3.Zero), 3); break; }
             case AskKind.React: if (a.Right >= 0 && q >= due && !sent) { sent = true; var b = a.Right == 0 ? Btn.Fire : Btn.Ads; send(InEvent.Down(t, b)); send(InEvent.Up(t, b)); } break;
-            case AskKind.Shoot: { var p = s.Cur.Pop!; Turn(p.Pos(Math.Max(q, p.At + (q < p.At && p.Entrance >= 0 ? .55 : 0))), 8); if (q > p.At + react && !sent) { var c = p.Pos(q); if (Ray.Capsule(s.Cur.Eye, s.Dir, c, p.Half, p.R) is var d && double.IsFinite(d) && d > 0 || q > p.At + p.Stay - .1) { sent = true; send(InEvent.Down(t, Btn.Fire)); send(InEvent.Up(t, Btn.Fire)); sent = false; due = q + .3; } } break; }
+            case AskKind.Shoot: { var p = s.Cur.Pop!; Turn(p.Pos(Math.Max(q, p.At + (q < p.At ? p.Settle : 0))), 8); if (q > p.At + react && !sent) { var c = p.Pos(q); if (Ray.Capsule(s.Cur.Eye, s.Dir, c, p.Half, p.R) is var d && double.IsFinite(d) && d > 0 || q > p.At + p.Stay - .1) { sent = true; send(InEvent.Down(t, Btn.Fire)); send(InEvent.Up(t, Btn.Fire)); sent = false; due = q + .3; } } break; }
         }
     }
     /// <summary>Plays a whole run at a frame rate, the way the game does, and returns the recording.</summary>

@@ -58,6 +58,10 @@ public sealed class DrillDef
     public string Why { get; set; } = "";
     /// <summary>What this exercise simplifies compared with a real game. Shown to the player.</summary>
     public string? Approx { get; set; }
+    /// <summary>An environment to train in. Shots, sight and walking then meet its blocks as well as the arena's.</summary>
+    public string? Env { get; set; }
+    /// <summary>Doors, materials and objects set differently for this exercise.</summary>
+    public Audio.EnvTweak? Room { get; set; }
     public List<PartDef> Arena { get; set; } = new();
     public RigDef Rig { get; set; } = new();
     public List<WeaponDef> Weapons { get; set; } = new() { new() };
@@ -124,6 +128,8 @@ public sealed class RigDef
     public bool Lean { get; set; }
     public bool Crouch { get; set; }
     public bool Jump { get; set; }
+    /// <summary>In an environment: how far the player may walk from the start in metres. 0 is anywhere.</summary>
+    public double Roam { get; set; }
     public double Eye { get; set; } = 1.6;
     public double CrouchEye { get; set; } = 1.0;
     /// <summary>Third-person camera offset [right, up, back]. Null means first person.</summary>
@@ -211,6 +217,8 @@ public sealed class WaveDef
     /// <summary>Scene brightness from 0.2 to 1.6.</summary>
     public double Light { get; set; } = 1;
     public double? Gate { get; set; }
+    /// <summary>In an environment: where this opportunity is played from [x, y, z, yaw, pitch].</summary>
+    public double[]? Stand { get; set; }
     /// <summary>Random offset applied to every target in the wave [x, y, z] metres each way.</summary>
     public double[]? Jit { get; set; }
 }
@@ -304,6 +312,9 @@ public static class Catalogue
 {
     static readonly Lazy<List<PackDoc>> packs = new(() => Load<PackDoc>("packs/").OrderBy(p => Order(p.Id)).ToList());
     public static IReadOnlyList<PackDoc> Packs => packs.Value;
+    static readonly Lazy<List<PackDoc>> maps = new(() => Load<PackDoc>("mapdrills/"));
+    /// <summary>Exercises inside the training environments, one pack for each environment.</summary>
+    public static IReadOnlyList<PackDoc> MapPacks => maps.Value;
     static readonly string[] order = { "r6siege", "valorant", "cs2", "apex", "overwatch2", "warzone", "fortnite", "marvelrivals", "thefinals", "bf6", "bf2042", "bo7", "mw3_2023", "pubg", "deltaforce", "tarkov", "arenabreakout", "hunt", "rust", "dayz", "haloinfinite", "destiny2", "titanfall2", "quakechampions", "tf2", "doometernal", "deadlock", "arcraiders", "helldivers2", "sandstorm", "readyornot", "squad" };
     public static IReadOnlyList<string> GameOrder => order;
     static int Order(string id) { int i = Array.IndexOf(order, id); return id == "shared" ? -1 : i < 0 ? 999 : i; }
@@ -322,7 +333,7 @@ public static class Catalogue
     public static double WindowShare(string drillId) { int z = drillId.IndexOf(".z", StringComparison.Ordinal); return pace.Value.GetValueOrDefault(z > 0 && !pace.Value.ContainsKey(drillId) ? drillId[..z] : drillId, 0.45); }
     public static (PackDoc Pack, DrillDef Drill)? Find(string drillId)
     {
-        foreach (var p in Packs) foreach (var d in p.Drills) if (d.Id == drillId) return (p, d);
+        foreach (var p in drillId.StartsWith("map.") ? MapPacks : Packs) foreach (var d in p.Drills) if (d.Id == drillId) return (p, d);
         return null;
     }
 }

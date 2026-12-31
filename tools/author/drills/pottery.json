@@ -1,0 +1,68 @@
+{
+ "env": "pottery",
+ "game": "fortnite",
+ "aim": [
+  {
+   "skip": [],
+   "id": "vertical",
+   "name": "Rooftops from the Cart Yard",
+   "kind": "vertical",
+   "at": [
+    0,
+    0,
+    -24,
+    50
+   ],
+   "why": "",
+   "seed": 1,
+   "game": ""
+  },
+  {
+   "skip": [],
+   "id": "close",
+   "name": "Plum Orchard Close Up",
+   "kind": "close",
+   "at": [
+    24.2,
+    2,
+    8,
+    225
+   ],
+   "why": "",
+   "seed": 1,
+   "game": ""
+  },
+  {
+   "skip": [],
+   "id": "switch",
+   "name": "Glaze Shop Angles",
+   "kind": "switch",
+   "at": [
+    -0.4,
+    2,
+    8,
+    180
+   ],
+   "why": "",
+   "seed": 1,
+   "game": ""
+  },
+  {
+   "skip": [],
+   "id": "stairs",
+   "name": "Ramps up the Hill",
+   "kind": "stairs",
+   "at": [
+    -11.2,
+    0,
+    -26.4,
+    45
+   ],
+   "why": "",
+   "seed": 1,
+   "game": ""
+  }
+ ],
+ "audio": [],
+ "both": []
+}

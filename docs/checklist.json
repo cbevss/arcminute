@@ -1,0 +1,481 @@
+{
+ "schema": "arcminute.checklist/1",
+ "about": "State of every requirement of the map training and Siege expansion. Section numbers follow the brief.",
+ "version": "1.1.0",
+ "updated": "2026-12-31",
+ "season": "Y11S4 Operation Vital Signal",
+ "statuses": {
+  "done": "Built and checked by tests or on screen",
+  "partial": "Works, with an important part missing",
+  "open": "Not built"
+ },
+ "requirements": [
+  {
+   "section": "1-3",
+   "title": "Existing features and open access",
+   "status": "done",
+   "done": "Nothing is locked. 192 game aim drills, 12 audio drills, 155 presets and 32 game profiles are unchanged.",
+   "where": [
+    "tests/open.sh",
+    "tests/OpenAccessTests.cs"
+   ]
+  },
+  {
+   "section": "4",
+   "title": "Map Training section",
+   "status": "done",
+   "done": "Every listed view, plus your own exercises. Game, map, floor, area, role, kind and difficulty are chosen independently.",
+   "where": [
+    "game/src/map/MapHub.cs"
+   ]
+  },
+  {
+   "section": "5",
+   "title": "Import and scale",
+   "status": "done",
+   "done": "GLB, glTF, OBJ and .arcmap. Units, custom unit, measuring, five scale statuses that follow from the known distances. The ruler gives distance, height, angle and running time.",
+   "where": [
+    "core/map/ModelFile.cs",
+    "game/src/map/Import.cs",
+    "game/src/map/EnvMap.cs"
+   ],
+   "gaps": [
+    "Never tried with a real game map, because nobody supplied one with the right to use it."
+   ]
+  },
+  {
+   "section": "6",
+   "title": "One geometry for everything",
+   "status": "done",
+   "done": "Picture, collision, sight, shots, sound and walking come from the same blocks. Doors, windows, soft walls, hatches and materials change all of them.",
+   "where": [
+    "core/audio/Env.cs",
+    "core/map/Verify.cs"
+   ],
+   "gaps": [
+    "A moving obstacle can only be changed between rounds, not during one."
+   ]
+  },
+  {
+   "section": "7",
+   "title": "Siege Academy",
+   "status": "done",
+   "done": "All subsections open on their own.",
+   "where": [
+    "game/src/learn/"
+   ]
+  },
+  {
+   "section": "8",
+   "title": "Every Siege map",
+   "status": "partial",
+   "done": "27 maps with facts, floors, rooms, callouts, sources and review date. Close Quarter has no Bomb sites and says so.",
+   "where": [
+    "data/siege/catalogue.json",
+    "docs/SIEGE_MAP_COVERAGE.md"
+   ],
+   "gaps": [
+    "No separate entries for older versions of a map.",
+    "Nothing was checked inside the game."
+   ],
+   "researchNeeded": [
+    "The open points listed per map in docs/SIEGE_MAP_COVERAGE.md"
+   ]
+  },
+  {
+   "section": "9",
+   "title": "Every bomb site",
+   "status": "done",
+   "done": "103 sites, each with attack, defence, operators, sounds, mistakes, counterplay, exercises, decisions and questions.",
+   "where": [
+    "data/siege/maps",
+    "docs/SIEGE_SITE_COVERAGE.md"
+   ]
+  },
+  {
+   "section": "10",
+   "title": "Five-player line-ups",
+   "status": "partial",
+   "done": "625 legal line-ups, 619 different. Every seat has a replacement and every plan has ban changes.",
+   "where": [
+    "docs/TEAM_COMPOSITIONS.md"
+   ],
+   "gaps": [
+    "Every site has beginner, ranked and coordinated plans. Aggressive, information, utility and ban-proof plans exist for some sites only (26 in all). The builder makes them for any site on request."
+   ]
+  },
+  {
+   "section": "11",
+   "title": "Five-stack builder",
+   "status": "done",
+   "done": "Names, roles, bans, locks, strengths, style and talk level. Explains gaps, compares line-ups and gives the same answer every time.",
+   "where": [
+    "core/learn/Library.cs",
+    "game/src/learn/Team.cs"
+   ]
+  },
+  {
+   "section": "12",
+   "title": "Individual responsibilities",
+   "status": "done",
+   "done": "3125 seat guides, leader, substitute and solo views, saved role sheets and one phone page per player.",
+   "where": [
+    "game/src/learn/Plans.cs",
+    "core/learn/Practice.cs"
+   ]
+  },
+  {
+   "section": "13",
+   "title": "Named strategies",
+   "status": "done",
+   "done": "625 names, each marked as an Arcminute name or a documented one. Search, filter, favourites, comparison and sharing.",
+   "where": [
+    "docs/STRATEGY_LIBRARY.md"
+   ]
+  },
+  {
+   "section": "14",
+   "title": "Professional research",
+   "status": "partial",
+   "done": "127 rounds from 28 matches at the 2026 Osaka Major and Esports World Cup, each with its match page.",
+   "where": [
+    "data/siege/evidence.json",
+    "docs/PROFESSIONAL_EVIDENCE.md"
+   ],
+   "gaps": [
+    "No strategy is labelled tournament verified, because match records do not show setups.",
+    "21 rounds have a public video and none has a timestamp.",
+    "Two events only. No regional leagues, no Six Invitational rounds."
+   ],
+   "researchNeeded": [
+    "Watch the linked matches and note setups with timestamps.",
+    "Rounds for Oregon, Coastline, Clubhouse Bar and Stage, Fortress Hammam.",
+    "Public explanations by players or coaches."
+   ]
+  },
+  {
+   "section": "15",
+   "title": "Evidence labels",
+   "status": "done",
+   "done": "Seven labels, shown on every strategy. The content check refuses a professional label without a source.",
+   "where": [
+    "core/learn/LearnCheck.cs"
+   ]
+  },
+  {
+   "section": "16",
+   "title": "Defending guides",
+   "status": "done",
+   "done": "All listed topics for 103 sites, with a checklist that names the player for each job.",
+   "where": [
+    "data/siege/maps"
+   ]
+  },
+  {
+   "section": "17",
+   "title": "Attacking guides",
+   "status": "done",
+   "done": "All listed topics for 103 sites, and when to change plan.",
+   "where": [
+    "data/siege/maps"
+   ]
+  },
+  {
+   "section": "18",
+   "title": "Interactive strategies",
+   "status": "done",
+   "done": "Board, timeline, slow motion, steps, floors, single player, utility labels, decision tree, reading aloud. A plan can be walked in 3D in the player's own map, or in an original building whose rooms stand in for the real ones.",
+   "where": [
+    "game/src/learn/Plans.cs",
+    "game/src/learn/PlanWalk.cs"
+   ],
+   "gaps": [
+    "The board is a diagram, not a floor plan.",
+    "Reading aloud needs a Windows voice. This PC has none, so it was not heard."
+   ]
+  },
+  {
+   "section": "19",
+   "title": "Operator Academy",
+   "status": "done",
+   "done": "78 guides with loadout, partners, counters, alternatives and sites.",
+   "where": [
+    "docs/OPERATOR_DATABASE.md"
+   ],
+   "gaps": [
+    "Difficulty ratings are our judgement. Health and speed were confirmed again for 6 operators only."
+   ],
+   "researchNeeded": [
+    "The open operator questions in docs/OPERATOR_DATABASE.md"
+   ]
+  },
+  {
+   "section": "20",
+   "title": "Operator recommendations",
+   "status": "done",
+   "done": "Ranked list with reasons and eight separate best choices.",
+   "where": [
+    "core/learn/Library.cs",
+    "game/src/learn/Team.cs"
+   ]
+  },
+  {
+   "section": "21",
+   "title": "Game sense",
+   "status": "done",
+   "done": "206 site decisions and 24 kinds of situation with changing numbers. Other reasonable answers are named.",
+   "where": [
+    "data/siege/situations.json"
+   ]
+  },
+  {
+   "section": "22",
+   "title": "Callouts",
+   "status": "done",
+   "done": "Flashcards, choice, written, listening, timed, matching, weak ones. Any map, floor, site or collection. Abbreviations, landmarks and names that mean another room elsewhere.",
+   "where": [
+    "core/learn/Quiz.cs",
+    "game/src/learn/Quiz.cs"
+   ],
+   "gaps": [
+    "Regional differences are only covered where a source named them.",
+    "Listening shows the text when no voice is installed."
+   ]
+  },
+  {
+   "section": "23",
+   "title": "Communication",
+   "status": "done",
+   "done": "Build or choose a call, five players on one screen, own recordings.",
+   "where": [
+    "game/src/learn/Team.cs"
+   ],
+   "gaps": [
+    "Recording was not tried with a real microphone."
+   ]
+  },
+  {
+   "section": "24",
+   "title": "Aim in maps",
+   "status": "done",
+   "done": "130 exercises in 21 maps, compared with the matching range drill.",
+   "where": [
+    "tools/author/drills",
+    "data/mapdrills"
+   ],
+   "gaps": [
+    "No person has played them."
+   ]
+  },
+  {
+   "section": "25",
+   "title": "Listening in maps",
+   "status": "done",
+   "done": "92 exercises that use the building's own walls and openings.",
+   "where": [
+    "tools/author/mapsounds.py",
+    "data/mapsounds"
+   ],
+   "gaps": [
+    "Nobody has listened to them."
+   ]
+  },
+  {
+   "section": "26",
+   "title": "Combined exercises",
+   "status": "done",
+   "done": "65 exercises. The result says whether hearing, turning or shooting went wrong and offers an exercise for it.",
+   "where": [
+    "core/audio/GenMaps.cs"
+   ]
+  },
+  {
+   "section": "27",
+   "title": "Other games",
+   "status": "done",
+   "done": "Original maps for CS2, Valorant, Apex, Call of Duty, Fortnite, Overwatch 2, Tarkov and Hunt. 84 plans for practising in the real games.",
+   "where": [
+    "data/practice/games.json",
+    "data/maps"
+   ],
+   "gaps": [
+    "Private match rules and map rotation of some games could not be confirmed."
+   ],
+   "researchNeeded": [
+    "The \"unsure\" notes in data/practice/games.json"
+   ]
+  },
+  {
+   "section": "28",
+   "title": "Original buildings",
+   "status": "done",
+   "done": "21 buildings designed in metres, three looks that change no block. The greybox rules replace the earlier wish for detailed art.",
+   "where": [
+    "data/maps",
+    "docs/MAP_VERIFICATION.md"
+   ]
+  },
+  {
+   "section": "29",
+   "title": "Free roam",
+   "status": "done",
+   "done": "All listed ways to move, doors, sights, targets, sounds, places, distances and making exercises.",
+   "where": [
+    "game/src/map/Roam.cs"
+   ],
+   "gaps": [
+    "Climbing is a jump onto low objects, without a separate vault."
+   ]
+  },
+  {
+   "section": "30",
+   "title": "Overhead map",
+   "status": "done",
+   "done": "Everything listed. The answer appears only after a round.",
+   "where": [
+    "game/src/map/EnvMap.cs"
+   ]
+  },
+  {
+   "section": "31",
+   "title": "Practice in the real games",
+   "status": "done",
+   "done": "Alone, two or five players for every Siege site, and plans for 8 other games, with a clock and phone pages.",
+   "where": [
+    "core/learn/Practice.cs",
+    "game/src/learn/PracticePages.cs"
+   ],
+   "gaps": [
+    "Nobody has carried the plans out in a game."
+   ]
+  },
+  {
+   "section": "32",
+   "title": "Personal improvement",
+   "status": "done",
+   "done": "Every goal and length listed, reasons for each step, skills can be left out.",
+   "where": [
+    "core/learn/Improve.cs"
+   ]
+  },
+  {
+   "section": "33",
+   "title": "Statistics and replays",
+   "status": "done",
+   "done": "All listed breakdowns, heat maps and retraining buttons. Replays from your eyes, behind you, outside, above and flying, with floors, tenth speed and single frames.",
+   "where": [
+    "core/learn/Breakdown.cs",
+    "game/src/audio/AudioReplayView.cs",
+    "game/src/map/Replays.cs"
+   ]
+  },
+  {
+   "section": "34",
+   "title": "Editors",
+   "status": "done",
+   "done": "Strategy editor and map editor with all listed parts, undo, groups, layers and testing. Shared files are checked and cannot contain code.",
+   "where": [
+    "game/src/learn/StrategyEditor.cs",
+    "game/src/map/MapEditor.cs"
+   ]
+  },
+  {
+   "section": "35",
+   "title": "Content upkeep",
+   "status": "done",
+   "done": "Versioned data files, update files, a content check and lists of what a change touches.",
+   "where": [
+    "core/learn/LearnCheck.cs",
+    "docs/PATCH_COMPATIBILITY.md"
+   ]
+  },
+  {
+   "section": "36",
+   "title": "Minimum content",
+   "status": "done",
+   "done": "Every site meets the listed minimum. The 17 maps and 251 exercises exist, and 4 maps with 36 exercises were added.",
+   "where": [
+    "docs/totals.json"
+   ],
+   "gaps": [
+    "Professional strategies: none beyond adaptations, see section 14."
+   ]
+  },
+  {
+   "section": "37",
+   "title": "Interface",
+   "status": "done",
+   "done": "One search from every page, links with a difficulty, notes, favourites, collections and comparison.",
+   "where": [
+    "game/src"
+   ],
+   "gaps": [
+    "Checked on screenshots and by scripted clicks, not by users."
+   ]
+  },
+  {
+   "section": "38",
+   "title": "Speed",
+   "status": "partial",
+   "done": "Measured on this PC, see docs/PERFORMANCE.md. Rooms are merged into one mesh, prepared in the background and shaders are compiled at the start.",
+   "where": [
+    "docs/PERFORMANCE.md"
+   ],
+   "gaps": [
+    "Not measured in real full screen, at a real 1440p, at 500 Hz, or on another PC.",
+    "No occlusion culling, detail levels, texture compression or baked light: maps are one mesh without textures, so there is little for them to save.",
+    "Some runs have single frames of 3 to 17 ms."
+   ]
+  },
+  {
+   "section": "39",
+   "title": "Quality checks",
+   "status": "partial",
+   "done": "Automatic tests, simulated players, a new-player run through every page, installer test and independent code reviews.",
+   "where": [
+    "docs/MAP_TESTING.md",
+    "docs/CONTENT_VALIDATION.md"
+   ],
+   "gaps": [
+    "No person has played, listened or used the guides in a match.",
+    "No Siege expert has read the guides."
+   ]
+  },
+  {
+   "section": "41",
+   "title": "Documents",
+   "status": "done",
+   "done": "All listed documents.",
+   "where": [
+    "docs",
+    "HANDOFF.md"
+   ]
+  },
+  {
+   "section": "G1-G8",
+   "title": "Precision greybox",
+   "status": "done",
+   "done": "Obstacles keep their real shape, for example tables are open below. Every map has a measured report with what is not known.",
+   "where": [
+    "core/map/Verify.cs",
+    "docs/MAP_VERIFICATION.md"
+   ],
+   "gaps": [
+    "Lying down is not supported.",
+    "Fidelity to a real map could not be tried, see section 5."
+   ]
+  }
+ ],
+ "needsPeople": [
+  "Play the map exercises and adjust the levels",
+  "Listen in the maps with headphones",
+  "Try the microphone page",
+  "Read the Siege guides as an experienced player and try plans in private matches",
+  "Run the app on another PC, in full screen at 1440p and 240 Hz or more"
+ ],
+ "knownIssues": [
+  "A few rounds of the older drills Which Floor?, Near or Far and Blind Turn are very quiet (down to -32 dB)."
+ ],
+ "results": "docs/MAP_TESTING.md",
+ "totals": "docs/totals.json"
+}

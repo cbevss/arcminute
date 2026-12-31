@@ -93,7 +93,7 @@ public sealed class AudioSim
     {
         double t = Tr; if (++every % 10 == 0) trail.Add((t, Yaw, Pitch)); if (AskAt < Cur.Asks.Count)
         {
-            var a = Cur.Asks[AskAt]; if (a.K == AskKind.Track && t >= a.Open) Track(a, t); if (Cur.Pop is { } p) { if (double.IsNaN(popPre) && t >= p.At - 1e-9) { popPre = Ang.Between(Dir, p.Pos(p.At + (p.Entrance >= 0 ? .55 : 0)) - Cur.Eye); if (Cur.Marks.Count > 0 && p.Entrance >= 0) { double b = 1e9; for (int i = 0; i < Cur.Marks.Count; i++) { double q = Ang.Between(Dir, Cur.Marks[i].At - Cur.Eye); if (q < b) { b = q; nearMark = i; } } } } }
+            var a = Cur.Asks[AskAt]; if (a.K == AskKind.Track && t >= a.Open) Track(a, t); if (Cur.Pop is { } p) { if (double.IsNaN(popPre) && t >= p.At - 1e-9) { popPre = Ang.Between(Dir, p.Pos(p.At + p.Settle) - Cur.Eye); if (Cur.Marks.Count > 0 && p.Entrance >= 0) { double b = 1e9; for (int i = 0; i < Cur.Marks.Count; i++) { double q = Ang.Between(Dir, Cur.Marks[i].At - Cur.Eye); if (q < b) { b = q; nearMark = i; } } } } }
             if (Cur.Pop is { } see && a.K == AskKind.Shoot && t >= see.At - 1e-9 && double.IsNaN(popAcq)) Watch(see, t);
             double open = Math.Max(a.Open, askOpen0); if (t >= open + a.Window) { if (a.K == AskKind.Track) { Givens.Add(new() { A = a, T = T, Yaw = Yaw, Pitch = Pitch }); AskAt++; } else if (a.K == AskKind.Shoot) { Givens.Add(new() { A = a, T = T, Yaw = Yaw, Pitch = Pitch, Out = double.IsNaN(popHit) }); AskAt++; } else Answer(new() { A = a, T = T, Yaw = Yaw, Pitch = Pitch, Out = true }); }
         }
@@ -148,7 +148,7 @@ public sealed class AudioSim
         Obs O(string k) { var o = new Obs { I = Index, K = k, Az = R1(az0), El = R1(el0), M = R2(m0), D = Math.Round(Cur.D, 3), Zone = Cur.Zone, Tag = Cur.Tag, Bal = Cur.Balanced || !S.Adaptive, Noise = R1(Cur.Noise), Snd = main == null ? "" : main.Person ? "step" : main.Sound, Mv = main?.Move ?? "", Sf = main?.Surface ?? "", Way = Cur.Info.GetValueOrDefault("way", "") }; r.Obs.Add(o); return o; }
         if (Givens.Count > 0 && voided == null) { double full = S.Scene?.Full ?? Rule?.Full ?? (S.Adaptive ? Num.Lerp(7, 3, Cur.D) : 5), none = S.Scene?.None ?? Rule?.None ?? (S.Adaptive ? Num.Lerp(70, 45, Cur.D) : 60), share = S.Scene?.SpeedShare ?? Rule?.Speed ?? .15; double Good(double e) => Num.Clamp01((none - e) / (none - full)); double score = 0;
             // Where a sound starts is taken from what the output reported, not from the plan.
-            double heard = Cur.Hears.FindIndex(h => h.Emit == (main?.I ?? 0) && !h.Ref) is var hi && hi >= 0 ? double.IsNaN(Heard[hi]) ? Cur.Hears[hi].T : Heard[hi] : 0; string id = S.Scene != null ? "scene" : S.Source != null ? S.Source.Scene != null ? "scene" : S.Source.Drill : S.Drill; var each = new List<(string K, double S)>(); int place = 0;
+            double heard = Cur.Hears.FindIndex(h => h.Emit == (main?.I ?? 0) && !h.Ref) is var hi && hi >= 0 ? double.IsNaN(Heard[hi]) ? Cur.Hears[hi].T : Heard[hi] : 0; string id = S.Scene != null ? "scene" : S.Source != null ? S.Source.Scene != null ? "scene" : S.Source.Def?.Scores ?? S.Source.Drill : S.Def?.Scores ?? S.Drill; var each = new List<(string K, double S)>(); int place = 0;
             foreach (var g in Givens)
             {
                 var a = g.A; var o = O(a.Key); switch (a.K)

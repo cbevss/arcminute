@@ -1,0 +1,4565 @@
+{
+ "schema": "arcminute.siege-map/1",
+ "id": "hereford-base",
+ "name": "Hereford Base",
+ "about": "Hereford Base is a tall training house with four floors and one bomb site on each. Two inside staircases run from the basement to the top, nine hatches link the floors, and many walls are soft. Every site can be attacked from the floor above, except the top one, which is weakest from below.",
+ "version": "September 2018 rebuild. It is not in a standard playlist now, though Ubisoft has used modified versions for events",
+ "floors": [
+  {
+   "id": "B",
+   "name": "Basement",
+   "rooms": [
+    {
+     "name": "Brewery",
+     "alt": [],
+     "note": "Bomb site. Hatch in the ceiling from Living, close to the bomb."
+    },
+    {
+     "name": "Fermentation",
+     "alt": [
+      "Fermentation Chamber"
+     ],
+     "note": "Bomb site under Kitchen. Shares a soft wall with Brewery."
+    },
+    {
+     "name": "Barrel",
+     "alt": [
+      "Barrel Room"
+     ],
+     "note": "Large room beside Brewery, under Piano."
+    },
+    {
+     "name": "Workshop",
+     "alt": [],
+     "note": "Under Dining, with a hatch in the ceiling."
+    },
+    {
+     "name": "Workshop Hallway",
+     "alt": [],
+     "note": "Middle hallway between Brewery, Workshop and Main Stairs."
+    },
+    {
+     "name": "Generator",
+     "alt": [],
+     "note": "Under Garage, with a hatch in the ceiling. Soft wall into Fermentation."
+    },
+    {
+     "name": "Brewery Hallway",
+     "alt": [],
+     "note": "Between Brewery, West Tunnel and Generator."
+    },
+    {
+     "name": "West Tunnel",
+     "alt": [],
+     "note": "Side tunnel near Blue Stairs."
+    },
+    {
+     "name": "East Tunnel",
+     "alt": [],
+     "note": "Side tunnel with a ladder up to the outside."
+    }
+   ]
+  },
+  {
+   "id": "1F",
+   "name": "First floor",
+   "rooms": [
+    {
+     "name": "Kitchen",
+     "alt": [],
+     "note": "Bomb site under Loom and Closet. Hatch in the ceiling from Loom."
+    },
+    {
+     "name": "Dining",
+     "alt": [
+      "Dining Room"
+     ],
+     "note": "Bomb site under Laundry and Master Hallway. Hatch in the floor to Workshop."
+    },
+    {
+     "name": "Living",
+     "alt": [
+      "Living Room"
+     ],
+     "note": "Hatch in the floor to Brewery."
+    },
+    {
+     "name": "Piano",
+     "alt": [
+      "Piano Room"
+     ],
+     "note": "Beside Dining. Its floor opens over Barrel."
+    },
+    {
+     "name": "Foyer",
+     "alt": [],
+     "note": "Large front room under Sewing and Kids."
+    },
+    {
+     "name": "Garage",
+     "alt": [],
+     "note": "Beside Kitchen. Hatch in the floor to Generator."
+    },
+    {
+     "name": "Garage Hallway",
+     "alt": [],
+     "note": "Between Living, Kitchen and Garage."
+    },
+    {
+     "name": "Living Hallway",
+     "alt": [],
+     "note": "Between Living and Piano."
+    },
+    {
+     "name": "Kitchen Hallway",
+     "alt": [],
+     "note": "Between Kitchen and Dining, at Main Stairs."
+    },
+    {
+     "name": "Prep",
+     "alt": [
+      "Prep Room"
+     ],
+     "note": "Small south room beside Kitchen."
+    },
+    {
+     "name": "Barn",
+     "alt": [],
+     "note": "Room beside Foyer. The plan shows a Barn area in the basement as well."
+    }
+   ]
+  },
+  {
+   "id": "2F",
+   "name": "Second floor",
+   "rooms": [
+    {
+     "name": "Kids",
+     "alt": [
+      "Kids Room"
+     ],
+     "note": "Bomb site with four soft walls and a hatch in the floor to Foyer."
+    },
+    {
+     "name": "Master",
+     "alt": [
+      "Master Bedroom"
+     ],
+     "note": "Bomb site above Piano."
+    },
+    {
+     "name": "Master Hallway",
+     "alt": [],
+     "note": "Between Master, Laundry and Main Stairs."
+    },
+    {
+     "name": "Ninety",
+     "alt": [
+      "90 Hallway"
+     ],
+     "note": "Middle hallway beside Kids, Loom and Closet."
+    },
+    {
+     "name": "Loom",
+     "alt": [
+      "Loom Room"
+     ],
+     "note": "Above Kitchen. Hatch in the floor to Kitchen."
+    },
+    {
+     "name": "Closet",
+     "alt": [],
+     "note": "Small room beside Loom, with a hatch in the ceiling from Tractor."
+    },
+    {
+     "name": "Sewing",
+     "alt": [
+      "Sewing Room"
+     ],
+     "note": "Beside Kids, with a hatch in the ceiling from Armory."
+    },
+    {
+     "name": "Laundry",
+     "alt": [],
+     "note": "Above Dining, with a hatch in the ceiling from Attic South."
+    },
+    {
+     "name": "Bathroom",
+     "alt": [],
+     "note": "Between Kids and Master on the east side, with a hatch in the ceiling."
+    },
+    {
+     "name": "Loom Balcony",
+     "alt": [],
+     "note": "Outside balcony next to Loom."
+    },
+    {
+     "name": "Bathroom Balcony",
+     "alt": [],
+     "note": "Outside balcony next to Bathroom."
+    },
+    {
+     "name": "Garage Roof",
+     "alt": [],
+     "note": "Outside roof next to Closet and Loom."
+    }
+   ]
+  },
+  {
+   "id": "3F",
+   "name": "Third floor",
+   "rooms": [
+    {
+     "name": "Armory",
+     "alt": [
+      "Ammo Storage"
+     ],
+     "note": "Bomb site above Sewing. Hatch in the floor to Sewing."
+    },
+    {
+     "name": "Tractor",
+     "alt": [
+      "Tractor Storage"
+     ],
+     "note": "Bomb site above Loom, Closet and Ninety. Hatch in the floor to Closet."
+    },
+    {
+     "name": "Attic Middle",
+     "alt": [],
+     "note": "Centre of the floor, above Kids and Master."
+    },
+    {
+     "name": "Attic North",
+     "alt": [],
+     "note": "Beside Armory. Hatch in the floor to Bathroom."
+    },
+    {
+     "name": "Attic South",
+     "alt": [],
+     "note": "Above Laundry. Hatch in the floor to Laundry."
+    },
+    {
+     "name": "Main Stairs",
+     "alt": [],
+     "note": "Inside staircase that touches all four floors, on the south side."
+    },
+    {
+     "name": "Blue Stairs",
+     "alt": [],
+     "note": "Inside staircase that touches all four floors, on the west side."
+    },
+    {
+     "name": "Outside Stairs",
+     "alt": [],
+     "note": "Outside staircase between the second and third floors, near Master."
+    },
+    {
+     "name": "Tractor Balcony",
+     "alt": [],
+     "note": "Outside balcony next to Tractor and Main Stairs."
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": "Brewery",
+   "to": "Living",
+   "kind": "hatch",
+   "note": "Hatch in the Living floor, close to the Brewery bomb."
+  },
+  {
+   "from": "Generator",
+   "to": "Garage",
+   "kind": "hatch",
+   "note": "Hatch in the Garage floor."
+  },
+  {
+   "from": "Workshop",
+   "to": "Dining",
+   "kind": "hatch",
+   "note": "Hatch in the Dining floor."
+  },
+  {
+   "from": "Barrel",
+   "to": "Piano",
+   "kind": "above",
+   "note": "R6Calls marks part of the Piano floor as one that opens a line of sight."
+  },
+  {
+   "from": "Fermentation",
+   "to": "Kitchen",
+   "kind": "above",
+   "note": "Kitchen covers most of Fermentation. The floor is not marked as one that opens a line of sight."
+  },
+  {
+   "from": "Kitchen",
+   "to": "Loom",
+   "kind": "hatch",
+   "note": "Hatch in the Loom floor."
+  },
+  {
+   "from": "Kitchen",
+   "to": "Closet",
+   "kind": "above",
+   "note": "The marked floor over Kitchen covers parts of Loom and Closet."
+  },
+  {
+   "from": "Kitchen",
+   "to": "Loom",
+   "kind": "above",
+   "note": "R6Calls marks the Loom floor as one that opens a line of sight."
+  },
+  {
+   "from": "Dining",
+   "to": "Laundry",
+   "kind": "above",
+   "note": "Laundry covers about half of Dining, and Master Hallway a third."
+  },
+  {
+   "from": "Piano",
+   "to": "Master",
+   "kind": "above",
+   "note": "Master sits over most of Piano."
+  },
+  {
+   "from": "Foyer",
+   "to": "Kids",
+   "kind": "hatch",
+   "note": "Hatch in a corner of the Kids floor."
+  },
+  {
+   "from": "Kids",
+   "to": "Attic Middle",
+   "kind": "above",
+   "note": "R6Calls marks the floor over Kids as one that opens a line of sight."
+  },
+  {
+   "from": "Kids",
+   "to": "Armory",
+   "kind": "above",
+   "note": "The Armory side also reaches over part of Kids."
+  },
+  {
+   "from": "Sewing",
+   "to": "Armory",
+   "kind": "above",
+   "note": "R6Calls marks the Armory floor as one that opens a line of sight."
+  },
+  {
+   "from": "Sewing",
+   "to": "Armory",
+   "kind": "hatch",
+   "note": "Hatch in the Armory floor."
+  },
+  {
+   "from": "Laundry",
+   "to": "Attic South",
+   "kind": "hatch",
+   "note": "Hatch in the Attic South floor."
+  },
+  {
+   "from": "Closet",
+   "to": "Tractor",
+   "kind": "hatch",
+   "note": "Hatch in the Tractor floor, near the bomb."
+  },
+  {
+   "from": "Bathroom",
+   "to": "Attic North",
+   "kind": "hatch",
+   "note": "Hatch in the Attic North floor."
+  },
+  {
+   "from": "Workshop Hallway",
+   "to": "Main Stairs",
+   "kind": "stairs",
+   "note": "Bottom of Main Stairs."
+  },
+  {
+   "from": "Kitchen Hallway",
+   "to": "Main Stairs",
+   "kind": "stairs",
+   "note": "First floor landing."
+  },
+  {
+   "from": "Master Hallway",
+   "to": "Main Stairs",
+   "kind": "stairs",
+   "note": "Second floor landing."
+  },
+  {
+   "from": "Brewery Hallway",
+   "to": "Blue Stairs",
+   "kind": "stairs",
+   "note": "Bottom of Blue Stairs."
+  },
+  {
+   "from": "Living",
+   "to": "Blue Stairs",
+   "kind": "stairs",
+   "note": "First floor landing, behind a soft wall."
+  },
+  {
+   "from": "Ninety",
+   "to": "Blue Stairs",
+   "kind": "stairs",
+   "note": "Second floor landing."
+  }
+ ],
+ "spawns": [
+  "Tower",
+  "Spitfire",
+  "Shooting Range"
+ ],
+ "sites": [
+  {
+   "id": "hereford-base-brewery-fermentation",
+   "name": "Brewery and Fermentation",
+   "floor": "B",
+   "rooms": [
+    "Brewery",
+    "Fermentation"
+   ],
+   "overview": "The basement is long, and the bombs share one soft wall. The Living hatch opens close to the Brewery bomb, while the Garage hatch gives a side door into Fermentation. Defenders who lose Living and Garage are attacked from both ends at once.",
+   "key": [
+    "Living, above Brewery. Its hatch is the attackers' best single position.",
+    "Garage, above Generator. Its hatch lets a team drop beside the soft wall into Fermentation.",
+    "Workshop Hallway. It touches Brewery and Main Stairs, and most rotations cross it.",
+    "Barrel. It is a wide side room that shields Brewery, but part of the Piano floor above it can be opened.",
+    "Blue Stairs and Main Stairs. They come down on opposite ends of the site."
+   ],
+   "attack": {
+    "plan": "Win Living and Garage on the first floor, then open both hatches. Use the Living hatch to freeze Brewery while the rest of the team drops into Generator.",
+    "intel": "Drone Living, Foyer and Garage Hallway for roamers. Then hide a drone in Workshop Hallway, because it shows how the defenders move between bombs.",
+    "entry": "Enter on the first floor through Garage and Foyer. The ladder to East Tunnel is a late second route, not an opening.",
+    "utility": "Clear hatch denial over Brewery before anything else. Keep one flash for Generator, where the first player down lands with no cover above him.",
+    "breach": "Two hatches and one wall are enough. The wall between Generator and Fermentation is soft unless reinforced, and it leads straight into the bomb room.",
+    "vertical": "The Living hatch is the only confirmed view onto Brewery from above. Piano can be opened over Barrel, which helps clear the room next door.",
+    "flank": "Both staircases run to the top of the house. Leave a claymore on one and a drone on the other before you drop.",
+    "time": "Own the two rooms above by 1:40 and open the hatches by 1:05.",
+    "plant": "Plant in Brewery under the Living hatch if a teammate stays above it. Plant in Fermentation near Generator if you dropped from Garage.",
+    "post": "Leave the bomb room and hold from Living and Generator. A defender must cross one of those lines to touch the defuser.",
+    "switch": "If Living is held by three, take Dining and drop into Workshop. It is further from the bombs but it opens Main Stairs for you.",
+    "solo": "Stand over the Living hatch and call what moves. You deny half of Brewery alone.",
+    "mistakes": [
+     "Dropping one player at a time from the same hatch.",
+     "Forgetting Barrel, where a defender can wait beside Brewery.",
+     "Using both staircases without anybody above."
+    ],
+    "counter": [
+     {
+      "if": "The Living hatch is electrified",
+      "do": "Cut it from the side with Maverick or remove the device with a lance"
+     },
+     {
+      "if": "They hold Garage Hallway with a shield",
+      "do": "Go through the soft wall from Blue Stairs into Garage"
+     },
+     {
+      "if": "They stack Barrel",
+      "do": "Open the Piano floor over it and use a frag"
+     }
+    ]
+   },
+   "defend": {
+    "plan": "Make the first floor slow, then hold the bombs from the hallway side. Keep Brewery and Fermentation connected so nobody dies alone behind a wall.",
+    "walls": [
+     {
+      "what": "Living hatch",
+      "why": "It looks onto the Brewery bomb",
+      "who": "Brewery anchor"
+     },
+     {
+      "what": "Garage hatch",
+      "why": "It lets a full group into Generator",
+      "who": "Fermentation anchor"
+     },
+     {
+      "what": "Generator wall toward Fermentation",
+      "why": "It turns a drop in Generator into a slow push",
+      "who": "Any second reinforcement"
+     }
+    ],
+    "openings": "Open the wall between Brewery and Fermentation wide enough to run through. Open a low hole from Brewery to Workshop Hallway for a view of Main Stairs.",
+    "hatches": "Reinforce Living, Garage and Dining in that order. Dining only leads to Workshop and can be watched by one trap.",
+    "vertical": "Piano is the soft spot above Barrel. If you hear work there, move out of Barrel and hold its door instead.",
+    "intel": "A camera in Living and one at the foot of Main Stairs tell you which side is real.",
+    "deny": "Keep fire or gas for the floor below the Living hatch. That is the plant the attackers want most.",
+    "area": "Trap the bottom of Blue Stairs and the ladder end of East Tunnel. They are far apart, and one player cannot watch both.",
+    "roam": "One roamer in Garage Hallway and one in Dining can protect two hatches and fall back by different stairs.",
+    "anchor": "The Brewery anchor stays on the Barrel side, away from the hatch. The Fermentation anchor stays near Main Stairs.",
+    "late": "Give up Generator, hold the opening between the bombs and wait for the drop.",
+    "retake": "Come from Workshop Hallway and Barrel together. The attackers will be looking at one of them.",
+    "solo": "Hold Workshop Hallway. You hear the stairs, see Brewery through the hole and reach Fermentation in a few steps.",
+    "mistakes": [
+     "Fighting under the Living hatch once it is open.",
+     "Leaving Garage to the attackers for free.",
+     "Closing the wall between the bombs."
+    ],
+    "adapt": [
+     {
+      "if": "They always open Living",
+      "do": "Put a second gadget on that hatch and wait for them in Foyer"
+     },
+     {
+      "if": "They drop into Generator",
+      "do": "Trap the landing spot and hold it from Brewery Hallway"
+     },
+     {
+      "if": "They come down both stairs",
+      "do": "Shift the Garage roamer back to site at 1:30"
+     },
+     {
+      "if": "They use the ladder",
+      "do": "Leave an alarm in East Tunnel."
+     }
+    ]
+   },
+   "ops": {
+    "attack": [
+     {
+      "op": "maverick",
+      "why": "His torch opens part of a guarded hatch from the edge."
+     },
+     {
+      "op": "kali",
+      "why": "A lance on a hatch destroys denial on the underside."
+     },
+     {
+      "op": "hibana",
+      "why": "Pellets open Living and still leave a set for Garage."
+     },
+     {
+      "op": "nomad",
+      "why": "Airjabs on the two staircases cover the long flanks."
+     },
+     {
+      "op": "fuze",
+      "why": "Cluster charges through the Piano floor clear Barrel."
+     },
+     {
+      "op": "jackal",
+      "why": "Prints on the first floor lead to the roamers who guard hatches."
+     }
+    ],
+    "defend": [
+     {
+      "op": "kaid",
+      "why": "Claws keep the Living and Garage hatches closed."
+     },
+     {
+      "op": "goyo",
+      "why": "A canister below the Living hatch burns the best plant spot."
+     },
+     {
+      "op": "lesion",
+      "why": "Mines cover the long tunnel and stairs."
+     },
+     {
+      "op": "valkyrie",
+      "why": "Cameras on the first floor tell you which hatch comes first."
+     },
+     {
+      "op": "tubarao",
+      "why": "Freezes a charge on a hatch for long enough to reposition."
+     },
+     {
+      "op": "pulse",
+      "why": "Finds the player standing at the Living hatch."
+     }
+    ]
+   },
+   "audio": [
+    {
+     "hear": "Heavy steps above Fermentation",
+     "means": "Someone is walking in Kitchen toward Garage or Main Stairs",
+     "do": "Warn the Garage roamer. The floor there is not a confirmed firing line."
+    },
+    {
+     "hear": "A ladder being climbed in the far tunnel",
+     "means": "One attacker enters from East Tunnel",
+     "do": "Send one player to the Barrel side and keep the others still."
+    },
+    {
+     "hear": "A hatch opening on the Generator side",
+     "means": "A group drop beside Fermentation",
+     "do": "Hold the Generator wall and get the Brewery anchor ready to cross."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Which room holds the hatch closest to the Brewery bomb?",
+     "options": [
+      "Piano",
+      "Garage",
+      "Living",
+      "Dining"
+     ],
+     "right": 2,
+     "why": "The Living hatch opens into Brewery. Garage opens into Generator and Dining into Workshop."
+    },
+    {
+     "q": "You drop through the Garage hatch. Which soft wall leads into a bomb room?",
+     "options": [
+      "Generator to Fermentation",
+      "Barrel to East Tunnel",
+      "Workshop to Barrel",
+      "West Tunnel to Brewery Hallway"
+     ],
+     "right": 0,
+     "why": "Generator sits beside Fermentation and shares a soft wall with it."
+    },
+    {
+     "q": "A defender hides in Barrel. Which room above can be opened to reach him?",
+     "options": [
+      "Kitchen",
+      "Piano",
+      "Living",
+      "Garage"
+     ],
+     "right": 1,
+     "why": "Part of the Piano floor over Barrel is marked as one that opens a line of sight."
+    },
+    {
+     "q": "Why hold Workshop Hallway?",
+     "options": [
+      "It has the only hatch",
+      "It is under Piano",
+      "It leads to the ladder",
+      "It joins Brewery and Main Stairs"
+     ],
+     "right": 3,
+     "why": "The hallway touches Brewery and the foot of Main Stairs, so rotations cross it."
+    }
+   ],
+   "sense": [
+    {
+     "side": "attack",
+     "state": "4v3, 1:00 left. The Living hatch is open and covered. Generator is empty and the Garage hatch is still closed.",
+     "ask": "How do you finish?",
+     "options": [
+      {
+       "do": "Open Garage and drop three into Generator",
+       "good": "Living keeps Brewery busy while you enter the other bomb",
+       "bad": "The breach costs time and is heard",
+       "mark": 3
+      },
+      {
+       "do": "Drop through Living and plant under the hatch",
+       "good": "It is the fastest plant",
+       "bad": "Every defender expects it",
+       "mark": 1
+      },
+      {
+       "do": "Send two down Main Stairs",
+       "good": "It splits the defence with no breach needed",
+       "bad": "The stairs end in Workshop Hallway, where they like to wait",
+       "mark": 2
+      }
+     ],
+     "more": "Whether the Fermentation anchor has been seen.",
+     "flip": "If you had only one breach left and Garage was contested, the Living drop would be better."
+    },
+    {
+     "side": "defend",
+     "state": "4v4, 1:20 left. Living is lost and the hatch is being opened. Your roamer is still in Garage Hallway.",
+     "ask": "What should the roamer do?",
+     "options": [
+      {
+       "do": "Stay and protect the Garage hatch",
+       "good": "One closed hatch keeps the attack on one side",
+       "bad": "He may be surrounded on the first floor",
+       "mark": 2
+      },
+      {
+       "do": "Return by Blue Stairs and hold Brewery Hallway",
+       "good": "You get four players on site before the drop",
+       "bad": "Garage is then free",
+       "mark": 3
+      },
+      {
+       "do": "Attack Living from behind",
+       "good": "They may all be looking down",
+       "bad": "He is alone against the main group",
+       "mark": 1
+      }
+     ],
+     "more": "How many attackers stand in Living.",
+     "flip": "If only one attacker were in Living, a fight there could save the hatch."
+    }
+   ],
+   "strategies": [
+    {
+     "id": "hereford-base-brewery-fermentation-a-brew-pub-drop",
+     "name": "Brew Pub Drop",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "ranked",
+     "level": 2,
+     "evidence": "original",
+     "refs": [],
+     "basis": "Our own plan. The hatches from Living and Garage are on the R6Calls plan, and Generator shares a soft wall with Fermentation.",
+     "summary": "Pin Brewery from the Living hatch and use the Garage hatch as the real entrance.",
+     "needs": "One calm player who holds Living until the end.",
+     "prep": "Drones look for denial under the Living and Garage hatches.",
+     "early": "Clear Foyer and Living with three, Garage with two.",
+     "mid": "Open Living first to pull eyes, then Garage. Drop into Generator as a group of three.",
+     "late": "Break the Generator wall and plant in Fermentation.",
+     "turns": [
+      {
+       "if": "Fermentation is stacked",
+       "do": "Hold Generator and plant in Brewery under the Living hatch"
+      },
+      {
+       "if": "Garage is lost",
+       "do": "Use the Blue Stairs wall to get back in"
+      }
+     ],
+     "say": [
+      "Living open, Brewery is pinned",
+      "Three down in Generator, wall next"
+     ],
+     "mistakes": [
+      "Opening Garage first and showing the real entrance.",
+      "The Living player dropping because he is bored."
+     ],
+     "beat": "A defender who stays in Brewery Hallway and shoots the drop.",
+     "planb": "Keep Garage closed and send the three down Main Stairs while Living still pins Brewery.",
+     "why": "Long-range hatch opening, an electronics hunter and a shield for the first drop.",
+     "weak": "It uses two hard breaches, so a lost gadget hurts.",
+     "good": "Defences that keep both anchors near Brewery.",
+     "bans": [
+      {
+       "op": "hibana",
+       "swap": "thermite",
+       "change": "Thermite must stand on the hatch, so clear Living completely"
+      },
+      {
+       "op": "kali",
+       "swap": "thatcher",
+       "change": "Thatcher finds the denial through the floor"
+      }
+     ],
+     "team": [
+      {
+       "op": "hibana",
+       "role": "breach",
+       "gear": "Claymore",
+       "job": "Open the Living hatch, then the Garage one.",
+       "also": "Use the claymore on Blue Stairs.",
+       "prep": "Drone the ceiling of Brewery for devices.",
+       "early": "Enter Foyer second and clear toward Living.",
+       "mid": "Shoot the Living hatch, then walk to Garage.",
+       "late": "Cover the three players in Generator from above.",
+       "say": "Living hatch opens in three seconds.",
+       "alt": "thermite",
+       "swap": "Place each charge by hand, Living first and Garage second."
+      },
+      {
+       "op": "kali",
+       "role": "clear",
+       "gear": "Smoke Grenade",
+       "job": "Destroy denial under both hatches from above.",
+       "also": "Hold Brewery from the Living hatch edge.",
+       "prep": "Drone Generator for a device under the hatch.",
+       "early": "Stay behind Hibana with the long rifle.",
+       "mid": "Fire a lance into any guarded hatch.",
+       "late": "Keep Brewery pinned until the plant is down.",
+       "say": "Device destroyed, Living is free.",
+       "alt": "thatcher",
+       "swap": "Use the disruptor from Living and pin with a rifle."
+      },
+      {
+       "op": "blitz",
+       "role": "entry",
+       "gear": "Breach Charge",
+       "job": "Drop first into Generator with the shield.",
+       "also": "Break the wall into Fermentation by charge.",
+       "prep": "Drone Generator and Brewery Hallway for traps.",
+       "early": "Clear Garage with Finka behind you.",
+       "mid": "Drop, face Brewery Hallway and flash it.",
+       "late": "Break the wall and step aside.",
+       "say": "I am down, facing the hallway.",
+       "alt": "montagne",
+       "swap": "Extend after landing and let the others work behind you."
+      },
+      {
+       "op": "finka",
+       "role": "second",
+       "gear": "Stun Grenade",
+       "job": "Trade for the shield after the drop.",
+       "also": "Give the health boost before landing.",
+       "prep": "Leave a drone in Garage Hallway.",
+       "early": "Clear Garage and watch its hallway.",
+       "mid": "Boost, drop second and look at the wall.",
+       "late": "Flash Fermentation through the broken wall.",
+       "say": "Boosting now, dropping after you.",
+       "alt": "ash",
+       "swap": "Ash breaks the wall from range but cannot boost."
+      },
+      {
+       "op": "jackal",
+       "role": "flex",
+       "gear": "Frag Grenade",
+       "job": "Find the roamer and carry the defuser.",
+       "also": "Frag the Fermentation corner.",
+       "prep": "Drone the first floor for prints.",
+       "early": "Track the first roamer near Living Hallway.",
+       "mid": "Drop third with the defuser into Generator.",
+       "late": "Plant beside the broken Generator wall.",
+       "say": "Prints go to Dining, one player.",
+       "alt": "lion",
+       "swap": "Scan in place of tracking and keep the frag."
+      }
+     ]
+    },
+    {
+     "id": "hereford-base-brewery-fermentation-a-piano-recital",
+     "name": "Piano Recital",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "coordinated",
+     "level": 3,
+     "evidence": "original",
+     "refs": [],
+     "basis": "Our own plan. R6Calls marks part of the Piano floor as opening a line of sight over Barrel, the room beside Brewery.",
+     "summary": "Destroy the side room first. Open Piano, clear Barrel from above and enter Brewery through the wall the defenders thought was safe.",
+     "needs": "Good timing between Piano and the staircase group.",
+     "prep": "Drones check Barrel, Piano and Workshop for shields and mirrors.",
+     "early": "Four take Piano and Living Hallway. One waits near Main Stairs.",
+     "mid": "Open the Piano floor, send clusters into Barrel and drop pressure on its doors.",
+     "late": "Go down Main Stairs, take Barrel by Workshop and break into Brewery for the plant.",
+     "turns": [
+      {
+       "if": "Barrel is empty",
+       "do": "Skip the clusters and move down at once"
+      },
+      {
+       "if": "They defend Main Stairs",
+       "do": "Open the Dining hatch and drop into Workshop"
+      }
+     ],
+     "say": [
+      "Barrel is clear, going down",
+      "Workshop ours, breaking Barrel wall"
+     ],
+     "mistakes": [
+      "Making noise in Piano for a whole minute without moving anybody down.",
+      "Forgetting the wall between Workshop and Barrel."
+     ],
+     "beat": "Defenders who leave Barrel early and hold it from Brewery.",
+     "planb": "Use Living as well and finish with the hatch.",
+     "why": "One explosive drill, one floor breaker and a guard for the stairs behind the group.",
+     "weak": "Slow and loud, with no direct view of either bomb.",
+     "good": "Strong Barrel anchors and mirrors on that side.",
+     "bans": [
+      {
+       "op": "fuze",
+       "swap": "ram",
+       "change": "Ram's robot opens the floor and the corner players must flash"
+      },
+      {
+       "op": "buck",
+       "swap": "sledge",
+       "change": "The hammer makes the same holes from closer"
+      }
+     ],
+     "team": [
+      {
+       "op": "fuze",
+       "role": "clear",
+       "gear": "Hard Breach Charge",
+       "job": "Send clusters through the Piano floor.",
+       "also": "Open the Dining hatch with the charge.",
+       "prep": "Drone Barrel for the anchor's position.",
+       "early": "Clear Piano with Buck and watch Living Hallway.",
+       "mid": "Start a cluster over each side of Barrel.",
+       "late": "Open the Dining hatch if the stairs are blocked.",
+       "say": "Cluster into Barrel, stay out.",
+       "alt": "ram",
+       "swap": "Send the robot across Piano and add a stun."
+      },
+      {
+       "op": "buck",
+       "role": "vertical",
+       "gear": "Stun Grenade",
+       "job": "Open the Piano floor over Barrel.",
+       "also": "Shoot runners who leave the clusters.",
+       "prep": "Drone Piano and Living Hallway for a delay player.",
+       "early": "Enter Piano and clear the corner.",
+       "mid": "Break the floor beside Fuze and aim down.",
+       "late": "Hold Barrel from above while the others enter.",
+       "say": "One running to Brewery.",
+       "alt": "sledge",
+       "swap": "Hammer the floor and throw an impact EMP at devices."
+      },
+      {
+       "op": "nomad",
+       "role": "flank",
+       "gear": "Breach Charge",
+       "job": "Close Blue Stairs and the top of Main Stairs.",
+       "also": "Break the Workshop wall into Barrel.",
+       "prep": "Leave a drone watching Foyer and Living.",
+       "early": "Set an Airjab near Living Hallway.",
+       "mid": "Follow the others down and trap Main Stairs.",
+       "late": "Hold Workshop Hallway from the stairs.",
+       "say": "Airjab set above us on Main Stairs.",
+       "alt": "gridlock",
+       "swap": "Stingers cover the steps but do not knock anyone down."
+      },
+      {
+       "op": "zofia",
+       "role": "entry",
+       "gear": "Claymore",
+       "job": "Lead down Main Stairs into Workshop.",
+       "also": "Stun Barrel through the broken wall.",
+       "prep": "Drone Workshop and the foot of the stairs.",
+       "early": "Wait in Kitchen Hallway for the call.",
+       "mid": "Go down when the clusters finish.",
+       "late": "Break into Brewery from Barrel and clear the bomb.",
+       "say": "Stairs clear, one in the hallway.",
+       "alt": "iana",
+       "swap": "Send the hologram down the stairs first."
+      },
+      {
+       "op": "sens",
+       "role": "support",
+       "gear": "Claymore",
+       "job": "Hide the plant in Brewery from the hallway side.",
+       "also": "Carry the defuser behind Zofia.",
+       "prep": "Drone Workshop Hallway for crossfires before you go.",
+       "early": "Stay with Nomad near Dining until the stairs are clear.",
+       "mid": "Keep a screen for the hallway crossing.",
+       "late": "Roll a screen along the wall and plant.",
+       "say": "Screen in the hallway, crossing now.",
+       "alt": "capitao",
+       "swap": "Smoke bolts hide the crossing and fire clears a corner."
+      }
+     ]
+    },
+    {
+     "id": "hereford-base-brewery-fermentation-a-two-stairs-one-clock",
+     "name": "Two Stairs, One Clock",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "beginner",
+     "level": 1,
+     "evidence": "original",
+     "refs": [],
+     "basis": "Our own plan. Main Stairs and Blue Stairs reach opposite ends of the basement on the R6Calls plan.",
+     "summary": "Two pairs walk down the two staircases on a countdown while the fifth player makes noise over the Living hatch.",
+     "needs": "Everyone ready before the count starts.",
+     "prep": "Drones run down both stairs and stay near the bottom.",
+     "early": "Clear Living and Kitchen Hallway together, then split.",
+     "mid": "Throw smoke and flashes to the bottom of both stairs and go at the same second.",
+     "late": "Meet at the wall between the bombs and plant in the emptier room.",
+     "turns": [
+      {
+       "if": "One staircase is heavily trapped",
+       "do": "That pair stays loud and the other plants"
+      },
+      {
+       "if": "The Living player sees Brewery empty",
+       "do": "Both pairs turn to Fermentation"
+      }
+     ],
+     "say": [
+      "Ready Blue, ready Main, go",
+      "Meet at the middle wall"
+     ],
+     "mistakes": [
+      "One pair going early after hearing shots.",
+      "Nobody carrying the defuser on the safer staircase."
+     ],
+     "beat": "Mines and wire on both stairs with one good gun behind each.",
+     "planb": "Return to the first floor and use the hatch in Living together.",
+     "why": "Simple flashes and drones that work even when the timing is not perfect.",
+     "weak": "No player protects the stairs behind the pairs.",
+     "good": "Teams who keep three players upstairs.",
+     "bans": [
+      {
+       "op": "dokkaebi",
+       "swap": "lion",
+       "change": "A scan holds defenders still instead of moving them"
+      },
+      {
+       "op": "flores",
+       "swap": "twitch",
+       "change": "Shock drones break traps one at a time"
+      }
+     ],
+     "team": [
+      {
+       "op": "dokkaebi",
+       "role": "intel",
+       "gear": "Breach Charge",
+       "job": "Start a payload just before the push.",
+       "also": "Break the wall between the bombs.",
+       "prep": "Drone Blue Stairs to the bottom.",
+       "early": "Clear Living and stand at Blue Stairs.",
+       "mid": "Send the payload, then follow the flash.",
+       "late": "Hold Brewery Hallway behind the planter.",
+       "say": "Payload in Brewery, going down Blue.",
+       "alt": "lion",
+       "swap": "Call the scan on the count and nobody moves early."
+      },
+      {
+       "op": "flores",
+       "role": "clear",
+       "gear": "Stun Grenade",
+       "job": "Blow traps off the Blue Stairs steps.",
+       "also": "Flash the bottom of the stairs.",
+       "prep": "Drive a normal drone to mark the traps.",
+       "early": "Protect Dokkaebi in Living while she waits.",
+       "mid": "Explode a drone at the bottom step.",
+       "late": "Enter Brewery and call the hatch side.",
+       "say": "Traps gone on Blue, go.",
+       "alt": "twitch",
+       "swap": "Shock each trap and keep a drone for the bomb room."
+      },
+      {
+       "op": "striker",
+       "role": "second",
+       "gear": "Smoke Grenade",
+       "job": "Go down Main Stairs with the smoke.",
+       "also": "Bring a frag for Fermentation.",
+       "prep": "Drone Main Stairs and Workshop Hallway.",
+       "early": "Clear Kitchen Hallway with Ash and stop at the stairs.",
+       "mid": "Smoke the hallway and cross it.",
+       "late": "Plant in Fermentation if it is free.",
+       "say": "Smoke in the hallway, crossing.",
+       "alt": "solid-snake",
+       "swap": "Use the radar at the top step, then smoke."
+      },
+      {
+       "op": "ash",
+       "role": "entry",
+       "gear": "Breach Charge",
+       "job": "Lead Main Stairs and open Fermentation.",
+       "also": "Break a shield at the bottom.",
+       "prep": "Drone Fermentation from the stairs side.",
+       "early": "Take the first fight in Kitchen Hallway.",
+       "mid": "Fire a round at the hallway cover.",
+       "late": "Clear Fermentation left to right for the planter.",
+       "say": "Main is open, entering Fermentation.",
+       "alt": "zofia",
+       "swap": "Stun the bottom step first and go second."
+      },
+      {
+       "op": "amaru",
+       "role": "support",
+       "gear": "Hard Breach Charge",
+       "job": "Make Living look like the real attack.",
+       "also": "Drop in once the hatch is open.",
+       "prep": "Drone Living for a roamer or a trap.",
+       "early": "Clear Living and place the hatch charge.",
+       "mid": "Blow the hatch on the count and shoot down.",
+       "late": "Drop into Brewery after the pairs meet.",
+       "say": "Hatch is open, look up here.",
+       "alt": "deimos",
+       "swap": "Deimos also carries a hard breach charge and tracks whoever runs from Brewery."
+      }
+     ]
+    },
+    {
+     "id": "hereford-base-brewery-fermentation-d-cellar-door",
+     "name": "Cellar Door",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "ranked",
+     "level": 2,
+     "evidence": "original",
+     "refs": [],
+     "basis": "Our own plan. It follows the hatch positions on the R6Calls plan, with the Living hatch closest to a bomb.",
+     "summary": "Protect two hatches, open the middle wall and defend from Workshop Hallway when the hatches finally fall.",
+     "needs": "Reinforcements split before anybody goes upstairs.",
+     "prep": "Reinforce Living, Garage and the Generator wall. Open Brewery to Fermentation.",
+     "early": "Two players contest Garage Hallway and Living Hallway for a short time.",
+     "mid": "Both come down different stairs. The hatches stay shut as long as the claws live.",
+     "late": "Hold the hallway and Barrel, and burn the ground below the open hatch.",
+     "turns": [
+      {
+       "if": "Generator falls",
+       "do": "Hold Fermentation from Main Stairs and Brewery"
+      },
+      {
+       "if": "Piano gets loud",
+       "do": "Leave Barrel and use its door"
+      }
+     ],
+     "say": [
+      "Living hatch still shut",
+      "They dropped Generator, two or three"
+     ],
+     "mistakes": [
+      "Both first-floor players using the same stairs.",
+      "Using the fire before the planter commits."
+     ],
+     "beat": "A lance or disruptor that clears both claws from above.",
+     "planb": "Leave Brewery empty and hold it from three sides.",
+     "why": "Two layers of hatch denial, one burn, one quick scout and one strong gun.",
+     "weak": "Few tools against a slow drone player.",
+     "good": "Teams with a single hatch plan.",
+     "bans": [
+      {
+       "op": "kaid",
+       "swap": "mute",
+       "change": "Jammers block charges and drones but do not stop everything"
+      },
+      {
+       "op": "goyo",
+       "swap": "smoke",
+       "change": "Gas covers the same ground without needing a shot"
+      }
+     ],
+     "team": [
+      {
+       "op": "kaid",
+       "role": "support",
+       "gear": "Observation Blocker",
+       "job": "Electrify the Living and Garage hatches.",
+       "also": "Hide a claw behind an observation blocker.",
+       "prep": "Place both claws and check they reach.",
+       "early": "Hold Fermentation while others go upstairs.",
+       "mid": "Watch Main Stairs with the long gun.",
+       "late": "Stay between the bombs and trade for Maestro.",
+       "say": "Both hatches are electrified.",
+       "alt": "mute",
+       "swap": "Put a jammer under each hatch and one by the stairs."
+      },
+      {
+       "op": "tubarao",
+       "role": "flex",
+       "gear": "Nitro Cell",
+       "job": "Freeze a breach that gets past the claw.",
+       "also": "Nitro the drop in Generator.",
+       "prep": "Reinforce the Generator wall toward Fermentation.",
+       "early": "Hold Brewery Hallway and listen for the hatches.",
+       "mid": "Throw a canister at the first breach sound.",
+       "late": "Freeze the planter below the hatch.",
+       "say": "Froze the Living charge.",
+       "alt": "azami",
+       "swap": "Seal the open hatch with a barrier."
+      },
+      {
+       "op": "goyo",
+       "role": "deny",
+       "gear": "Bulletproof Camera",
+       "job": "Burn the space below the Living hatch.",
+       "also": "Watch Workshop Hallway on camera.",
+       "prep": "Canisters below Living and near Generator.",
+       "early": "Stay in Barrel away from the hatch.",
+       "mid": "Shoot a canister when they drop.",
+       "late": "Keep one canister for the defuser.",
+       "say": "Fire below Living, stay clear.",
+       "alt": "smoke",
+       "swap": "Throw gas from Barrel onto the same place."
+      },
+      {
+       "op": "vigil",
+       "role": "roam",
+       "gear": "Impact Grenade",
+       "job": "Delay the Garage group and disappear.",
+       "also": "Open a wall for your escape.",
+       "prep": "Break the soft wall from Garage to Blue Stairs.",
+       "early": "Fight once from Garage Hallway and do not repeat.",
+       "mid": "Leave by Blue Stairs before you are trapped.",
+       "late": "Hold Blue Stairs from below until the plant.",
+       "say": "Two in Garage, I am leaving.",
+       "alt": "jager",
+       "swap": "Jäger holds the same hallway and protects a shield from grenades."
+      },
+      {
+       "op": "maestro",
+       "role": "anchor",
+       "gear": "Barbed Wire",
+       "job": "Hold Brewery and watch the hallway.",
+       "also": "Wire the foot of Main Stairs.",
+       "prep": "Eyes in Workshop Hallway and Fermentation.",
+       "early": "Stay on the Barrel side of Brewery.",
+       "mid": "Use the Eye instead of peeking.",
+       "late": "Laser the planter through the opening.",
+       "say": "Eye sees one on Main Stairs.",
+       "alt": "echo",
+       "swap": "Place Yokai where the Eyes would be and stop the plant."
+      }
+     ]
+    },
+    {
+     "id": "hereford-base-brewery-fermentation-d-last-orders",
+     "name": "Last Orders",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "coordinated",
+     "level": 2,
+     "evidence": "original",
+     "refs": [],
+     "basis": "Our own plan. Dining, Living and Garage hold every hatch into the basement on the R6Calls plan, so the fight is moved there.",
+     "summary": "Put four players around the first-floor rooms with the hatches and make the attackers pay to enter any of them.",
+     "needs": "A signal that sends everybody down together.",
+     "prep": "Reinforce the hatches, trap Garage and Foyer windows and open Living toward Garage Hallway.",
+     "early": "Two around Living, one in Garage, one in Dining. One stays below.",
+     "mid": "Trade in pairs. The Dining player moves to whoever is attacked.",
+     "late": "At 1:00 everybody drops by the nearest stairs and plays the hallway.",
+     "turns": [
+      {
+       "if": "They enter on the second floor",
+       "do": "Stay quiet and let them come down into you"
+      },
+      {
+       "if": "Two defenders die early",
+       "do": "The rest go down immediately"
+      }
+     ],
+     "say": [
+      "Garage trap popped, one hurt",
+      "One minute, everyone down"
+     ],
+     "mistakes": [
+      "Staying upstairs after the call.",
+      "Guarding Dining when nobody is near it."
+     ],
+     "beat": "Attackers who clear from the second floor and hit Living from Blue Stairs.",
+     "planb": "Play from the basement with four and use the traps already placed as warnings.",
+     "why": "Traps, armor and players who win fights alone.",
+     "weak": "Only one player knows what happens below.",
+     "good": "Slow teams who like to drone every room.",
+     "bans": [
+      {
+       "op": "alibi",
+       "swap": "vigil",
+       "change": "Vigil hides from drones instead of fooling guns"
+      },
+      {
+       "op": "frost",
+       "swap": "ela",
+       "change": "Ela's mines protect the same windows with a stun"
+      }
+     ],
+     "team": [
+      {
+       "op": "alibi",
+       "role": "shallow",
+       "gear": "Proximity Alarm",
+       "job": "Hold Living with false targets for the first minute.",
+       "also": "Put an alarm on Blue Stairs.",
+       "prep": "Place holograms toward the Foyer door.",
+       "early": "Wait beside the opening to Garage Hallway.",
+       "mid": "Fight whoever shoots at a hologram.",
+       "late": "Go down Blue Stairs on the call.",
+       "say": "One fooled in Foyer, he is pinged.",
+       "alt": "vigil",
+       "swap": "Hide from drones and shoot from the same opening."
+      },
+      {
+       "op": "frost",
+       "role": "area",
+       "gear": "Deployable Shield",
+       "job": "Trap the Garage and Foyer windows.",
+       "also": "Use a shield to block Garage Hallway.",
+       "prep": "Mats under two windows, shield in the hallway.",
+       "early": "Hold Garage from behind the shield.",
+       "mid": "Finish trapped players with Rook watching the door.",
+       "late": "Hold Generator from Brewery Hallway once you are down.",
+       "say": "Mat triggered, Garage window.",
+       "alt": "ela",
+       "swap": "Place mines beside the windows in place of mats."
+      },
+      {
+       "op": "rook",
+       "role": "support",
+       "gear": "Proximity Alarm",
+       "job": "Give armor and trade for Frost.",
+       "also": "Put an alarm in East Tunnel.",
+       "prep": "Drop armor in Living Hallway where all can reach it.",
+       "early": "Stand where you can help Garage or Living.",
+       "mid": "Join the first fight, never start one.",
+       "late": "Go down Main Stairs and hold Workshop Hallway.",
+       "say": "I can trade Living and Garage.",
+       "alt": "doc",
+       "swap": "Heal the others from the hallway while watching the monitor."
+      },
+      {
+       "op": "oryx",
+       "role": "roam",
+       "gear": "Barbed Wire",
+       "job": "Move between Dining and Living quickly.",
+       "also": "Climb back up through an open hatch.",
+       "prep": "Open Dining toward Piano for a quick way through.",
+       "early": "Wait in Dining and listen for the first entry.",
+       "mid": "Dash into the fight from Piano.",
+       "late": "Leave last and close the stairs behind you.",
+       "say": "Coming from Piano, do not shoot.",
+       "alt": "caveira",
+       "swap": "Move silently and punish players who are alone."
+      },
+      {
+       "op": "lesion",
+       "role": "anchor",
+       "gear": "Bulletproof Camera",
+       "job": "Stay below and slow both stairs.",
+       "also": "Watch East Tunnel on camera.",
+       "prep": "Mines on Blue Stairs and in Generator.",
+       "early": "Listen from Workshop Hallway and call each mine.",
+       "mid": "Add mines at the foot of Main Stairs.",
+       "late": "Hold the middle wall as the others arrive.",
+       "say": "Basement is quiet, stay up.",
+       "alt": "kapkan",
+       "swap": "Trap the stair doors and the Generator door."
+      }
+     ]
+    },
+    {
+     "id": "hereford-base-brewery-fermentation-d-barrel-watch",
+     "name": "Barrel Watch",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "beginner",
+     "level": 1,
+     "evidence": "original",
+     "refs": [],
+     "basis": "Our own plan. Barrel sits beside Brewery and touches the tunnel and Workshop sides, so it works as a shared base for new teams.",
+     "summary": "Defend with four players around Barrel and Brewery and one in Fermentation. Stay clear of the hatches and shoot whatever lands.",
+     "needs": "Nobody standing below Living.",
+     "prep": "Reinforce three hatches. Open Brewery to Barrel and Brewery to Fermentation.",
+     "early": "Watch cameras and traps from Barrel. One player stays near Main Stairs.",
+     "mid": "Call the first hatch that opens and move away from it.",
+     "late": "Hold the Brewery bomb from Barrel and the hallway.",
+     "turns": [
+      {
+       "if": "Holes appear in the Barrel ceiling",
+       "do": "Move into Workshop Hallway"
+      },
+      {
+       "if": "Fermentation is attacked",
+       "do": "Two players cross through the opening, two stay"
+      }
+     ],
+     "say": [
+      "Living hatch open, stay in Barrel",
+      "Need two for Fermentation"
+     ],
+     "mistakes": [
+      "Four players looking at the same hatch.",
+      "Reloading in the open below Piano."
+     ],
+     "beat": "A drop into Generator with a fast plant in Fermentation.",
+     "planb": "Hold Fermentation from Brewery and let Barrel go.",
+     "why": "Healing, a shield, grenade cover and simple guns.",
+     "weak": "The first floor is free for the attackers.",
+     "good": "Teams who rush down one staircase.",
+     "bans": [
+      {
+       "op": "doc",
+       "swap": "thunderbird",
+       "change": "Stations heal the Barrel group without a player"
+      },
+      {
+       "op": "clash",
+       "swap": "warden",
+       "change": "Warden watches the stairs through smoke and flashes"
+      }
+     ],
+     "team": [
+      {
+       "op": "doc",
+       "role": "support",
+       "gear": "Barbed Wire",
+       "job": "Keep the Barrel group alive with the heal monitor.",
+       "also": "Wire the foot of Blue Stairs.",
+       "prep": "Wire Blue Stairs and reinforce Living.",
+       "early": "Hold Barrel and look at the monitor often.",
+       "mid": "Heal first, shoot second when somebody calls low health.",
+       "late": "Save the last heal for the bomb.",
+       "say": "Healing Fermentation now.",
+       "alt": "thunderbird",
+       "swap": "Place stations in Barrel and beside the opening."
+      },
+      {
+       "op": "clash",
+       "role": "area",
+       "gear": "Impact Grenade",
+       "job": "Block Main Stairs with the anchored shield.",
+       "also": "Open the middle wall with an impact.",
+       "prep": "Pick a shield spot at the foot of Main Stairs.",
+       "early": "Anchor the shield and stand back.",
+       "mid": "Shock whoever pushes and call the number.",
+       "late": "Walk back to Fermentation with the shield.",
+       "say": "Shield is on Main Stairs, two there.",
+       "alt": "warden",
+       "swap": "Hold the same spot with a gun and smart glasses."
+      },
+      {
+       "op": "wamai",
+       "role": "flex",
+       "gear": "Nitro Cell",
+       "job": "Catch grenades thrown down the hatches.",
+       "also": "Keep a nitro cell for Generator.",
+       "prep": "Magnets near Living hatch and Main Stairs.",
+       "early": "Hold Fermentation near Brewery beside the opening.",
+       "mid": "Replace a used magnet and call it.",
+       "late": "Nitro the plant from the opening.",
+       "say": "Caught one under Living.",
+       "alt": "jager",
+       "swap": "ADS on the floor do the same with a delay between catches."
+      },
+      {
+       "op": "castle",
+       "role": "anchor",
+       "gear": "Proximity Alarm",
+       "job": "Slow the door from Brewery Hallway.",
+       "also": "Alarm in the Workshop.",
+       "prep": "Panel Brewery Hallway and place alarms.",
+       "early": "Hold Brewery from Barrel and watch the panel.",
+       "mid": "Listen for tools on the panel.",
+       "late": "Swing the bomb with Doc when the plant begins.",
+       "say": "They are cutting the hallway panel.",
+       "alt": "mira",
+       "swap": "Place a mirror toward Brewery Hallway instead of a panel."
+      },
+      {
+       "op": "mozzie",
+       "role": "intel",
+       "gear": "Impact Grenade",
+       "job": "Steal drones that enter the basement.",
+       "also": "Open a hole from Barrel to Brewery.",
+       "prep": "Pests at Blue Stairs and Workshop Hallway.",
+       "early": "Watch the captured drone for the team.",
+       "mid": "Park a drone below the Garage hatch.",
+       "late": "Tell the team where the defuser goes.",
+       "say": "I have a drone looking at Garage hatch.",
+       "alt": "valkyrie",
+       "swap": "Cameras give the same news with no drone needed."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hereford-base-kitchen-dining",
+   "name": "Kitchen and Dining",
+   "floor": "1F",
+   "rooms": [
+    "Kitchen",
+    "Dining"
+   ],
+   "overview": "The two bombs sit on either side of Kitchen Hallway and Main Stairs. Kitchen is weak from above because the Loom floor opens and a hatch drops from it. Dining is safer overhead but it has Piano beside it and a hatch in its own floor.",
+   "key": [
+    "Loom and Closet, above Kitchen. Their floor opens onto the bomb and Loom has a hatch down.",
+    "Piano, beside Dining. The soft wall between them is the easiest push at the Dining bomb.",
+    "Kitchen Hallway. It is the short bridge between the bombs and the foot of Main Stairs on this floor.",
+    "Garage, beside Kitchen. A soft wall faces straight into the bomb room.",
+    "Prep. The small south room lets defenders leave Kitchen without using the hallway."
+   ],
+   "attack": {
+    "plan": "Decide early between a vertical attack on Kitchen and a flat attack on Dining. Loom gives you the first, Piano gives you the second, and one player in the hallway stops help from crossing.",
+    "intel": "Drone Loom, Closet and Laundry first, since any defender upstairs will ruin the floor work. Then look into Prep from Kitchen.",
+    "entry": "Garage Roof leads to Closet and Loom, which is the shortest way above Kitchen. Foyer is the calm way toward Living and Piano.",
+    "utility": "Keep explosives for shields in Kitchen Hallway. A flash through the Loom floor is worth more than one through a window.",
+    "breach": "Reinforcements usually go to Garage and Piano. Open one of them with a real breach and use a small charge on the other.",
+    "vertical": "Open the Loom floor in two places so the Kitchen defender cannot hide on one side. Do not count on shooting Dining from Laundry.",
+    "flank": "Defenders climb Blue Stairs or come out of the Dining hatch through Workshop. Trap Living Hallway when you hold Piano.",
+    "time": "Be in Loom by 2:15. Holes should be open by 1:30 so that you still have time to change to Dining.",
+    "plant": "Plant in Kitchen under your own holes. In Dining, plant near Piano where the door behind you is yours.",
+    "post": "The best post-plant spots are Loom for Kitchen and Piano for Dining. Both let you shoot the defuser without standing on the site.",
+    "switch": "When Kitchen empties, the defenders are in Dining and the hallway. Hold them from above and plant instead of chasing.",
+    "solo": "Stand in Loom and make a new hole every twenty seconds. The Kitchen anchor has to move each time.",
+    "mistakes": [
+     "Cutting the Loom floor before Closet is checked.",
+     "Entering Kitchen from Prep with no gun on the hallway.",
+     "Leaving the Dining hatch to the defenders as a free escape and return."
+    ],
+    "counter": [
+     {
+      "if": "They hold Loom with two players",
+      "do": "Come from Main Stairs and Garage Roof together"
+     },
+     {
+      "if": "They shield Kitchen Hallway",
+      "do": "Use an explosive drone or a grenade from Main Stairs above"
+     },
+     {
+      "if": "They play from Prep",
+      "do": "Open the outside wall of Prep and shoot from there"
+     }
+    ]
+   },
+   "defend": {
+    "plan": "Contest Loom long enough to waste time, then hold the bombs from Kitchen Hallway and Prep. Keep Dining strong, because it is the room the attackers cannot open from above with certainty.",
+    "walls": [
+     {
+      "what": "Garage wall into Kitchen",
+      "why": "It gives a level shot at the bomb",
+      "who": "Kitchen anchor"
+     },
+     {
+      "what": "Piano wall into Dining",
+      "why": "It is the main door for a flat attack",
+      "who": "Dining anchor"
+     },
+     {
+      "what": "Loom hatch into Kitchen",
+      "why": "It allows a drop beside the planter",
+      "who": "Loom player before the round starts"
+     }
+    ],
+    "openings": "Cut a small line through the Kitchen inner wall if it helps you see Prep. Keep a way open from Dining to the hallway.",
+    "hatches": "Reinforce Loom above Kitchen. Leave the Dining hatch closed unless you agree to use it as an exit.",
+    "vertical": "Someone has to answer the Loom floor. Pulse, a nitro cell or a gun in Loom itself are all better than hoping.",
+    "intel": "Put cameras in Loom and Piano. If both are quiet, the attackers are at Garage.",
+    "deny": "Hold the plant from Prep and Kitchen Hallway. Gas or fire in Kitchen also punishes a drop through the hatch.",
+    "area": "Slow Piano and the Garage door. The players above need time to come home.",
+    "roam": "A roamer in Ninety can hit Loom from the side. His way back is Blue Stairs or Main Stairs.",
+    "anchor": "In Kitchen stay close to the hallway or Prep, never in the middle. In Dining stay off the Piano wall.",
+    "late": "Bring everybody to Dining and Kitchen Hallway for the last forty seconds.",
+    "retake": "Retake Kitchen through Prep and the hallway together. Retake Dining from the hatch only if somebody else makes noise at the door.",
+    "solo": "Hold Kitchen Hallway from the Dining side. You see both doors and the stairs.",
+    "mistakes": [
+     "Two players in the centre of Kitchen after the first hole.",
+     "Losing the Loom player in the first fight with no trade.",
+     "Leaving Piano with no camera or trap."
+    ],
+    "adapt": [
+     {
+      "if": "They take Loom fast",
+      "do": "Set mines or mats on the Garage Roof windows"
+     },
+     {
+      "if": "They go through Piano",
+      "do": "Add a mirror or barrier facing that wall"
+     },
+     {
+      "if": "They open the Prep outside wall",
+      "do": "Leave Prep and hold it from Kitchen"
+     },
+     {
+      "if": "They hold you from above without coming down",
+      "do": "Leave Kitchen empty and wait in Dining."
+     }
+    ]
+   },
+   "ops": {
+    "attack": [
+     {
+      "op": "sledge",
+      "why": "Opens the Loom floor quickly and leaves with a grenade in hand."
+     },
+     {
+      "op": "flores",
+      "why": "Drones reach Kitchen Hallway and blow up shields."
+     },
+     {
+      "op": "thermite",
+      "why": "Opens a full door from Garage or Piano."
+     },
+     {
+      "op": "ram",
+      "why": "One robot cuts a long gap over the Kitchen bomb."
+     },
+     {
+      "op": "twitch",
+      "why": "Shock drones clear devices behind the Garage wall."
+     },
+     {
+      "op": "lion",
+      "why": "A scan stops the crossing between the two bombs."
+     }
+    ],
+    "defend": [
+     {
+      "op": "ela",
+      "why": "Mines in Loom disturb the players who cut the floor."
+     },
+     {
+      "op": "mira",
+      "why": "A mirror in Dining toward Piano makes the flat attack hard."
+     },
+     {
+      "op": "bandit",
+      "why": "Batteries protect the Garage and Piano walls."
+     },
+     {
+      "op": "fenrir",
+      "why": "Mines near Garage Roof windows blind the entry."
+     },
+     {
+      "op": "pulse",
+      "why": "Finds the floor cutter in Loom."
+     },
+     {
+      "op": "smoke",
+      "why": "Holds Kitchen when nobody can stand in it."
+     }
+    ]
+   },
+   "audio": [
+    {
+     "hear": "Hammering or shotgun blasts above Kitchen",
+     "means": "Loom is being opened",
+     "do": "Move to Prep or the hallway before the second hole."
+    },
+    {
+     "hear": "A window breaking on the Garage Roof side",
+     "means": "An entry into Closet or Loom",
+     "do": "Warn the upstairs player and get ready for vertical play."
+    },
+    {
+     "hear": "Steps from Living Hallway into the next room",
+     "means": "Piano is being taken",
+     "do": "Dining should stop looking at the hallway and face the wall."
+    },
+    {
+     "hear": "A hatch below Dining",
+     "means": "Someone moves between Workshop and the bomb room",
+     "do": "Ask your team first, because it may be your own roamer."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Which bomb is easier to attack from above on this site?",
+     "options": [
+      "Kitchen",
+      "Dining",
+      "Both the same",
+      "Neither has a room above"
+     ],
+     "right": 0,
+     "why": "The Loom floor over Kitchen is marked as opening a line of sight. The Laundry floor over Dining is not."
+    },
+    {
+     "q": "What does the hatch in Dining lead to?",
+     "options": [
+      "Brewery",
+      "Generator",
+      "Workshop",
+      "Barrel"
+     ],
+     "right": 2,
+     "why": "It drops into Workshop in the basement. Barrel is under Piano."
+    },
+    {
+     "q": "Which room gives a level attack on the Dining bomb through a soft wall?",
+     "options": [
+      "Garage",
+      "Prep",
+      "Living",
+      "Piano"
+     ],
+     "right": 3,
+     "why": "Piano and Dining share a soft wall. Garage faces Kitchen."
+    },
+    {
+     "q": "A Kitchen defender must leave the middle but wants to keep the bomb covered. Where should he go?",
+     "options": [
+      "Garage",
+      "Prep",
+      "Loom",
+      "Living"
+     ],
+     "right": 1,
+     "why": "Prep is next to Kitchen and is mostly under the balcony, not under the open Loom floor."
+    }
+   ],
+   "sense": [
+    {
+     "side": "attack",
+     "state": "3v3, 1:05 left. You own Loom with two holes. Kitchen is empty. Nobody knows where the third defender is.",
+     "ask": "Plant now or clear more?",
+     "options": [
+      {
+       "do": "Drop the hatch and plant now",
+       "good": "The guns above are already in place",
+       "bad": "An unseen player in Prep can kill the planter",
+       "mark": 2
+      },
+      {
+       "do": "Drone Prep and the hallway, then plant",
+       "good": "It costs little and removes the worst surprise",
+       "bad": "Ten or fifteen seconds are gone",
+       "mark": 3
+      },
+      {
+       "do": "Move to Piano and hit Dining",
+       "good": "It avoids a trap in Kitchen",
+       "bad": "You leave the strongest position you have",
+       "mark": 0
+      }
+     ],
+     "more": "Whether Prep has been droned.",
+     "flip": "If the holes did not cover the bomb, clearing first would be right."
+    },
+    {
+     "side": "defend",
+     "state": "4v5, 1:30 left. Loom has just been lost. You are alone in Kitchen with gas left.",
+     "ask": "What do you do?",
+     "options": [
+      {
+       "do": "Move to Prep and save the gas for the plant",
+       "good": "You keep a useful tool and leave the holes",
+       "bad": "Kitchen looks free and may be taken faster",
+       "mark": 3
+      },
+      {
+       "do": "Go to Dining and join two others",
+       "good": "It makes the safer bomb very strong",
+       "bad": "Only gas from the hallway can stop a Kitchen plant",
+       "mark": 2
+      },
+      {
+       "do": "Stay and shoot upward",
+       "good": "You may catch the floor cutter",
+       "bad": "More guns can look down than up",
+       "mark": 1
+      }
+     ],
+     "more": "Whether the Loom hatch is reinforced.",
+     "flip": "If a teammate still fought in Closet, staying would keep attackers busy for him."
+    }
+   ],
+   "strategies": [
+    {
+     "id": "hereford-base-kitchen-dining-a-loom-over-lunch",
+     "name": "Loom Over Lunch",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "ranked",
+     "level": 2,
+     "evidence": "original",
+     "refs": [],
+     "basis": "Our own plan. R6Calls marks the Loom and Closet floor over Kitchen as opening a line of sight and shows a hatch there.",
+     "summary": "Take Loom from Garage Roof and Main Stairs, open the floor twice and plant Kitchen under your own guns.",
+     "needs": "Closet, Ninety and Laundry cleared before the first hole.",
+     "prep": "Drones scout Loom, Closet and Laundry. One waits in Prep.",
+     "early": "Three climb to Garage Roof and enter Closet and Loom. Two take Kitchen Hallway from Foyer side.",
+     "mid": "Sledge opens the floor while the breacher deals with the hatch.",
+     "late": "The planter enters from Garage as the anchor leaves Kitchen.",
+     "turns": [
+      {
+       "if": "The anchor goes to Prep",
+       "do": "Open a third hole on that side and flash it"
+      },
+      {
+       "if": "Loom is still contested at 1:40",
+       "do": "The Garage pair starts with its own breach"
+      }
+     ],
+     "say": [
+      "Two holes over Kitchen, he is at Prep",
+      "Garage door open, planting now"
+     ],
+     "mistakes": [
+      "Leaving nobody in Ninety.",
+      "Everyone waiting for the hatch when the Garage wall is already open."
+     ],
+     "beat": "A nitro cell on the ceiling under the hole and a fast retake through Prep.",
+     "planb": "Drop to Laundry and Main Stairs and pinch the hallway from above.",
+     "why": "A floor cutter, a wall breaker, a lockdown tool for Ninety and quick guns.",
+     "weak": "Dining stays calm, so its defenders are ready for the retake.",
+     "good": "Defences that give Loom up after one fight.",
+     "bans": [
+      {
+       "op": "sledge",
+       "swap": "buck",
+       "change": "Buck needs more shots but can stand further away"
+      },
+      {
+       "op": "gridlock",
+       "swap": "nomad",
+       "change": "Airjabs watch Ninety instead of stingers"
+      }
+     ],
+     "team": [
+      {
+       "op": "sledge",
+       "role": "vertical",
+       "gear": "Frag Grenade",
+       "job": "Open the Loom floor over the bomb.",
+       "also": "Frag the anchor through a hole.",
+       "prep": "Drone Loom and the Closet corner.",
+       "early": "Enter Closet from Garage Roof and clear Loom.",
+       "mid": "Cut one hole on each side of the bomb.",
+       "late": "Hold the defuser from Loom through the widest hole.",
+       "say": "Holes open, Kitchen bomb is covered.",
+       "alt": "buck",
+       "swap": "Shoot two rows and keep one stun for Prep."
+      },
+      {
+       "op": "ace",
+       "role": "breach",
+       "gear": "Claymore",
+       "job": "Open the Garage wall into Kitchen.",
+       "also": "Leave a claymore in Garage Hallway.",
+       "prep": "Drone the Garage wall for batteries.",
+       "early": "Clear Garage with Glaz behind you.",
+       "mid": "Throw a canister when Sledge has two holes.",
+       "late": "Enter Kitchen and guard the planter.",
+       "say": "Garage wall is open.",
+       "alt": "hibana",
+       "swap": "Pellets on the same wall and one set for the Loom hatch."
+      },
+      {
+       "op": "glaz",
+       "role": "support",
+       "gear": "Smoke Grenade",
+       "job": "Carry the defuser through the Garage opening.",
+       "also": "Smoke Kitchen Hallway for the plant.",
+       "prep": "Drone Garage and look for a trap.",
+       "early": "Cover Ace from the back of Garage.",
+       "mid": "Watch the hallway through the new opening.",
+       "late": "Smoke the hallway side and plant.",
+       "say": "Planting on the Garage side in smoke.",
+       "alt": "finka",
+       "swap": "Boost the planter and use smoke in the same place."
+      },
+      {
+       "op": "gridlock",
+       "role": "flank",
+       "gear": "Impact EMP Grenade",
+       "job": "Lock Ninety and Blue Stairs behind the cutter.",
+       "also": "EMP the Loom hatch device.",
+       "prep": "Leave a drone at Blue Stairs.",
+       "early": "Follow Sledge and turn to Ninety.",
+       "mid": "Throw stingers across Ninety when the first hole opens.",
+       "late": "Stay upstairs and watch the stairs.",
+       "say": "Stingers across Ninety, nobody comes.",
+       "alt": "nomad",
+       "swap": "Put Airjabs on both sides of Ninety."
+      },
+      {
+       "op": "iana",
+       "role": "entry",
+       "gear": "Smoke Grenade",
+       "job": "Clear Loom and Laundry for the floor cutter.",
+       "also": "Smoke a crossing if it goes wrong.",
+       "prep": "Drone Laundry and Master Hallway for a roamer.",
+       "early": "Send the hologram into Loom first.",
+       "mid": "Hold Main Stairs from the second floor.",
+       "late": "Go down Main Stairs when they plant.",
+       "say": "Laundry clear, holding Main Stairs.",
+       "alt": "ying",
+       "swap": "Blind Loom before entering, one candela per door."
+      }
+     ]
+    },
+    {
+     "id": "hereford-base-kitchen-dining-a-piano-lesson",
+     "name": "Piano Lesson",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "coordinated",
+     "level": 3,
+     "evidence": "original",
+     "refs": [],
+     "basis": "Our own plan. Piano and Dining share a soft wall on the R6Calls plan and Living Hallway leads into Piano.",
+     "summary": "A flat attack. Take Living and Piano, break into Dining and use the smoke and shield to close Kitchen Hallway.",
+     "needs": "A clean wall breach and people who keep still when the scan starts.",
+     "prep": "Drones check Piano, Dining and the wall for wall denial.",
+     "early": "Four walk through Foyer and Living. One goes above to Laundry to make noise.",
+     "mid": "Clear the wall device, open the wall and close the hallway door with a panel.",
+     "late": "Plant in Dining beside Piano and hold from the opening.",
+     "turns": [
+      {
+       "if": "A mirror looks at the breach",
+       "do": "Open the wall further along and flash the mirror side before you enter"
+      },
+      {
+       "if": "Kitchen players cross",
+       "do": "Open the panel only when a gun is ready behind it"
+      }
+     ],
+     "say": [
+      "Piano wall open, Dining left clear",
+      "Panel on the hallway, plant"
+     ],
+     "mistakes": [
+      "Walking through the opening before the hatch side of Dining is clear.",
+      "Forgetting that defenders can return through the Dining hatch."
+     ],
+     "beat": "A quick swing from Workshop through the hatch behind the planter.",
+     "planb": "Turn into Kitchen Hallway and plant Kitchen while they guard Dining.",
+     "why": "Breach, denial removal, a door blocker and a scan to freeze the crossing.",
+     "weak": "No floor cutter, so Kitchen is never truly threatened.",
+     "good": "Teams that invest everything in Loom.",
+     "bans": [
+      {
+       "op": "thermite",
+       "swap": "ace",
+       "change": "Ace opens the wall in two smaller throws"
+      },
+      {
+       "op": "rauora",
+       "swap": "montagne",
+       "change": "Montagne holds the hallway door himself"
+      }
+     ],
+     "team": [
+      {
+       "op": "thermite",
+       "role": "breach",
+       "gear": "Smoke Grenade",
+       "job": "Open the Piano wall into Dining.",
+       "also": "Smoke Living Hallway if you are stuck.",
+       "prep": "Drone the Dining side of the wall.",
+       "early": "Follow Rauora through Foyer and Living into Piano.",
+       "mid": "Set the charge after Twitch says clear.",
+       "late": "Hold the opening and watch the hatch.",
+       "say": "Charge on the Piano wall.",
+       "alt": "ace",
+       "swap": "Throw from the Living Hallway side of Piano."
+      },
+      {
+       "op": "twitch",
+       "role": "clear",
+       "gear": "Claymore",
+       "job": "Break devices behind the Piano wall.",
+       "also": "Trap Living Hallway behind the team.",
+       "prep": "Drive the shock drone through Dining.",
+       "early": "Stay in Living with your drone.",
+       "mid": "Shock batteries or jammers, then a camera.",
+       "late": "Guard the way from Living Hallway.",
+       "say": "Battery gone, breach it.",
+       "alt": "thatcher",
+       "swap": "Scan the wall from Piano and switch the device off."
+      },
+      {
+       "op": "rauora",
+       "role": "support",
+       "gear": "Breach Charge",
+       "job": "Close the door to Kitchen Hallway.",
+       "also": "Open a small second gap from Piano.",
+       "prep": "Drone Kitchen Hallway for a shield.",
+       "early": "Lead the walk through Foyer and Living.",
+       "mid": "Fire a panel into the hallway door.",
+       "late": "Open the panel only for a trade.",
+       "say": "Hallway closed, they must go around.",
+       "alt": "montagne",
+       "swap": "Stand in the door with the shield extended."
+      },
+      {
+       "op": "lion",
+       "role": "intel",
+       "gear": "Stun Grenade",
+       "job": "Scan during the crossing and the plant.",
+       "also": "Flash the corner by the Dining hatch.",
+       "prep": "Leave drones in Dining and Prep.",
+       "early": "Watch Garage Hallway from Living during the approach.",
+       "mid": "Scan as the wall opens to freeze the crossing.",
+       "late": "Second scan when the planter starts.",
+       "say": "Scan is live, hold still.",
+       "alt": "deimos",
+       "swap": "Track the anchor in Dining when the wall opens."
+      },
+      {
+       "op": "capitao",
+       "role": "flex",
+       "gear": "Impact EMP Grenade",
+       "job": "Make noise upstairs, then plant in Dining.",
+       "also": "Burn the hatch corner of Dining.",
+       "prep": "Drone Laundry and Main Stairs for traps.",
+       "early": "Walk through Laundry loudly, then go down.",
+       "mid": "Join Piano by Main Stairs or Living.",
+       "late": "Burn the hatch side and plant.",
+       "say": "Fire on the hatch, planting by Piano.",
+       "alt": "zero",
+       "swap": "Place a camera into Dining and shoot devices from it."
+      }
+     ]
+    },
+    {
+     "id": "hereford-base-kitchen-dining-a-garage-sale",
+     "name": "Garage Sale",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "beginner",
+     "level": 1,
+     "evidence": "original",
+     "refs": [],
+     "basis": "Our own plan. Garage touches Kitchen through one soft wall on the R6Calls plan, and it can be reached from outside.",
+     "summary": "Everyone learns one wall. Three open Garage into Kitchen while two watch the hallway from Main Stairs above.",
+     "needs": "A breach for the wall and one flash.",
+     "prep": "Drone Garage, Kitchen and the hallway. Remember where the anchor stands.",
+     "early": "Three clear Garage and wait beside the wall. Two go up to Master Hallway.",
+     "mid": "Open the wall, flash twice and hold instead of running in.",
+     "late": "Enter Kitchen together and plant close to Garage.",
+     "turns": [
+      {
+       "if": "The wall is reinforced",
+       "do": "Use the hard breach and keep the small charge for the next wall"
+      },
+      {
+       "if": "Nobody is in Kitchen",
+       "do": "Enter with two and leave one to guard Garage"
+      }
+     ],
+     "say": [
+      "Wall open, flash in",
+      "Kitchen clear, planting near Garage"
+     ],
+     "mistakes": [
+      "Running through the hole one by one.",
+      "Leaving Garage empty after the plant."
+     ],
+     "beat": "A defender in Prep who waits until the planter kneels.",
+     "planb": "The two upstairs players break the Loom floor with a charge and grenades.",
+     "why": "Each player brings one easy tool, and nobody needs exact timing.",
+     "weak": "It is predictable and the wall can be electrified.",
+     "good": "Defences without wall denial.",
+     "bans": [
+      {
+       "op": "zero",
+       "swap": "zofia",
+       "change": "Zofia opens soft walls and stuns but cannot open reinforcement on her own gadget"
+      },
+      {
+       "op": "jackal",
+       "swap": "lion",
+       "change": "A scan shows who hides in Prep"
+      }
+     ],
+     "team": [
+      {
+       "op": "zero",
+       "role": "breach",
+       "gear": "Hard Breach Charge",
+       "job": "Open the wall and place a camera.",
+       "also": "Carry the hard breach charge for it.",
+       "prep": "Drone the wall from inside Kitchen.",
+       "early": "Clear Garage and check its hallway door.",
+       "mid": "Set the charge and shoot a camera in.",
+       "late": "Watch Prep on the camera while they plant.",
+       "say": "Camera sees Prep, one there.",
+       "alt": "zofia",
+       "swap": "Hard breach charge first, then a stun through the hole."
+      },
+      {
+       "op": "blitz",
+       "role": "entry",
+       "gear": "Smoke Grenade",
+       "job": "Take the first look through the opening.",
+       "also": "Smoke the hallway when they plant.",
+       "prep": "Drone Prep before the wall opens.",
+       "early": "Wait beside the wall with the shield up.",
+       "mid": "Step in, flash and hold the Prep side.",
+       "late": "Stand between Prep and the planter.",
+       "say": "One flashed near Prep.",
+       "alt": "blackbeard",
+       "swap": "Fight from the hole behind the shield."
+      },
+      {
+       "op": "jackal",
+       "role": "second",
+       "gear": "Frag Grenade",
+       "job": "Trade the shield and guard the garage.",
+       "also": "Frag Prep if somebody hides there.",
+       "prep": "Drone Garage Hallway for a flank.",
+       "early": "Scan prints near Living to find the roamer.",
+       "mid": "Follow Blitz one step behind and shoot past him.",
+       "late": "Hold Garage Hallway during the plant.",
+       "say": "Prints lead to Blue Stairs.",
+       "alt": "deimos",
+       "swap": "Track one defender and frag him in Prep."
+      },
+      {
+       "op": "iq",
+       "role": "intel",
+       "gear": "Breach Charge",
+       "job": "Find devices from the stairs above.",
+       "also": "Break the Loom floor as a second plan.",
+       "prep": "Drone Main Stairs to the top.",
+       "early": "Take Master Hallway with Osa and check below.",
+       "mid": "Shoot devices seen near the hallway.",
+       "late": "Move to Loom and open the floor.",
+       "say": "Device in Kitchen Hallway is gone.",
+       "alt": "twitch",
+       "swap": "Use the shock drone from the stairs landing."
+      },
+      {
+       "op": "osa",
+       "role": "flex",
+       "gear": "Claymore",
+       "job": "Hold Main Stairs behind a clear shield.",
+       "also": "Trap Master Hallway behind you.",
+       "prep": "Drone Laundry and Loom for anyone behind you.",
+       "early": "Place the shield on the landing.",
+       "mid": "Shoot anybody crossing between the bombs.",
+       "late": "Keep the hallway closed until the timer ends.",
+       "say": "Hallway is mine, one tried to cross.",
+       "alt": "nokk",
+       "swap": "Wait silently on the landing without the shield."
+      }
+     ]
+    },
+    {
+     "id": "hereford-base-kitchen-dining-d-loom-room-service",
+     "name": "Loom Room Service",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "ranked",
+     "level": 2,
+     "evidence": "original",
+     "refs": [],
+     "basis": "Our own plan. Loom is the only marked open floor above this site on the R6Calls plan, so most of the team starts around it.",
+     "summary": "Defend Loom like a bomb site for ninety seconds. Attackers without it have only level pushes left.",
+     "needs": "Two staircases kept free for the way home.",
+     "prep": "Reinforce the Loom hatch and the Garage wall. Open Closet to Loom and Loom to Ninety.",
+     "early": "Three hold Closet, Loom and Ninety. Two hold Kitchen Hallway and Dining.",
+     "mid": "Trade at the windows and retreat to Ninety, not into Closet.",
+     "late": "Come down both stairs and set a crossfire on Kitchen.",
+     "turns": [
+      {
+       "if": "The attack goes to Piano",
+       "do": "One player comes down Main Stairs, two flank by Living"
+      },
+      {
+       "if": "Closet is lost",
+       "do": "Hold Loom from Ninety through the soft wall"
+      }
+     ],
+     "say": [
+      "Garage Roof, two on the rope",
+      "Leaving Loom by Main Stairs"
+     ],
+     "mistakes": [
+      "Dying in Closet, where nobody can trade you.",
+      "Coming back through Loom's hatch into an attacked Kitchen."
+     ],
+     "beat": "Three attackers from the Garage Roof plus two from Main Stairs at the same time.",
+     "planb": "Put a nitro cell under Loom and defend from below.",
+     "why": "Stuns and blinding mines for two windows and players who move fast.",
+     "weak": "Dining has a single anchor in the first minute.",
+     "good": "Vertical attacks that need clean floor work.",
+     "bans": [
+      {
+       "op": "ela",
+       "swap": "thorn",
+       "change": "Shells hurt instead of stunning the entry"
+      },
+      {
+       "op": "fenrir",
+       "swap": "lesion",
+       "change": "Mines slow the same windows for longer"
+      }
+     ],
+     "team": [
+      {
+       "op": "ela",
+       "role": "shallow",
+       "gear": "Barbed Wire",
+       "job": "Hold Loom and stun the entry.",
+       "also": "Wire the Loom Balcony door.",
+       "prep": "Mines at the balcony door and Closet window.",
+       "early": "Stay on the Ninety side of Loom.",
+       "mid": "Shoot the first stunned player and step back.",
+       "late": "Go down Main Stairs to the hallway.",
+       "say": "Mine popped at the balcony door.",
+       "alt": "thorn",
+       "swap": "Shells need a moment, so retreat first and swing after."
+      },
+      {
+       "op": "fenrir",
+       "role": "area",
+       "gear": "Observation Blocker",
+       "job": "Blind players who enter Closet from Garage Roof.",
+       "also": "Block one drone view of Ninety.",
+       "prep": "Mines in Closet and on Blue Stairs.",
+       "early": "Hold Ninety and choose the active mine.",
+       "mid": "Switch the active mine to the stairs when leaving.",
+       "late": "Hold Living from the bottom of Blue Stairs.",
+       "say": "Closet mine is active.",
+       "alt": "lesion",
+       "swap": "Hide mines on the floor below both windows."
+      },
+      {
+       "op": "vigil",
+       "role": "roam",
+       "gear": "Impact Grenade",
+       "job": "Attack the group from Ninety or Kids.",
+       "also": "Make holes from Ninety into Loom.",
+       "prep": "Open Ninety to Loom at head height.",
+       "early": "Wait in Kids until they enter.",
+       "mid": "Shoot through the hole and move.",
+       "late": "Return by Blue Stairs through Living.",
+       "say": "They face Loom, I have their side.",
+       "alt": "caveira",
+       "swap": "Wait closer and use silent steps."
+      },
+      {
+       "op": "thunderbird",
+       "role": "support",
+       "gear": "Deployable Shield",
+       "job": "Heal between the two fights upstairs and on site.",
+       "also": "Shield Kitchen Hallway for the retreat.",
+       "prep": "One station in Ninety and two on site.",
+       "early": "Hold Kitchen Hallway behind the shield.",
+       "mid": "Watch Main Stairs for your team.",
+       "late": "Hold Kitchen from the hallway beside a station.",
+       "say": "Station in Ninety for the Loom players.",
+       "alt": "doc",
+       "swap": "Use the monitor for the Loom players from the hallway."
+      },
+      {
+       "op": "bandit",
+       "role": "anchor",
+       "gear": "Nitro Cell",
+       "job": "Protect the Garage wall and hold Dining.",
+       "also": "Nitro the Kitchen ceiling if Loom is lost.",
+       "prep": "Batteries on the Garage wall facing Kitchen.",
+       "early": "Listen to the wall, then go to Dining.",
+       "mid": "Hold Dining and watch Piano for a second group.",
+       "late": "Nitro the plant in Kitchen from the hallway.",
+       "say": "Garage wall is electrified.",
+       "alt": "kaid",
+       "swap": "A claw covers the wall and also reaches wire near it."
+      }
+     ]
+    },
+    {
+     "id": "hereford-base-kitchen-dining-d-mirror-at-the-table",
+     "name": "Mirror at the Table",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "coordinated",
+     "level": 3,
+     "evidence": "original",
+     "refs": [],
+     "basis": "Our own plan. It uses the soft wall between Piano and Dining and the open floor over Kitchen shown on the R6Calls plan.",
+     "summary": "Give up the centre of Kitchen. Make Dining a stronghold and deny Kitchen from a distance.",
+     "needs": "Trust that nobody runs into Kitchen to save it early.",
+     "prep": "Place a mirror from Dining toward Piano. Reinforce the rest of that wall and the Garage side.",
+     "early": "Three around Dining and the hallway, one in Prep, one in Loom for a short delay.",
+     "mid": "The Loom player drops home. Prep watches Kitchen from the side.",
+     "late": "Stop every Kitchen plant with fire, drones and gas from two doors.",
+     "turns": [
+      {
+       "if": "Piano is quiet",
+       "do": "Turn the mirror player to the hallway"
+      },
+      {
+       "if": "Kitchen is planted",
+       "do": "Prep and the hallway swing together after the fire"
+      }
+     ],
+     "say": [
+      "Mirror sees two in Piano",
+      "Plant Kitchen, fire first, then swing"
+     ],
+     "mistakes": [
+      "Using both plant stoppers on a fake.",
+      "Leaving the Dining hatch unlocked and unwatched."
+     ],
+     "beat": "Attackers who take Prep first and lock Kitchen from the outside.",
+     "planb": "Move Prep into the hallway and play a normal retake.",
+     "why": "A mirror, long plant denial, a trap on the hatch and quick intel.",
+     "weak": "Kitchen is always open to a plant attempt.",
+     "good": "Vertical teams with little time left.",
+     "bans": [
+      {
+       "op": "mira",
+       "swap": "azami",
+       "change": "Barriers on the Piano wall give cover but no view"
+      },
+      {
+       "op": "tachanka",
+       "swap": "goyo",
+       "change": "Hidden canisters in Kitchen do the burning"
+      }
+     ],
+     "team": [
+      {
+       "op": "mira",
+       "role": "anchor",
+       "gear": "Proximity Alarm",
+       "job": "Hold Dining with a mirror on Piano.",
+       "also": "Alarm at the Dining hatch.",
+       "prep": "Mirror toward Piano, alarm by the hatch.",
+       "early": "Watch Piano and call every step.",
+       "mid": "Stay beside the mirror, not behind it.",
+       "late": "Drop the glass and shoot if they plant.",
+       "say": "Two in Piano, breacher on the left.",
+       "alt": "azami",
+       "swap": "Leave a small gap between barriers to shoot Piano."
+      },
+      {
+       "op": "tachanka",
+       "role": "deny",
+       "gear": "Barbed Wire",
+       "job": "Burn Kitchen from the hallway when they plant.",
+       "also": "Wire the door between hallway and Kitchen.",
+       "prep": "Wire the Kitchen door and reinforce Garage.",
+       "early": "Hold Kitchen Hallway from the Dining doorway.",
+       "mid": "Use the gun until a plant begins.",
+       "late": "Launch fire at the defuser and wait.",
+       "say": "Fire on Kitchen bomb, do not enter.",
+       "alt": "goyo",
+       "swap": "Place two canisters in Kitchen before the round."
+      },
+      {
+       "op": "echo",
+       "role": "intel",
+       "gear": "Impact Grenade",
+       "job": "Watch Kitchen and stop the first plant.",
+       "also": "Open a view hole from Dining.",
+       "prep": "Yokai in Kitchen and Garage Hallway.",
+       "early": "Sit in Dining on the drone.",
+       "mid": "Move a Yokai if the ceiling opens above it.",
+       "late": "Burst the planter before Tachanka fires.",
+       "say": "Stopped the first plant.",
+       "alt": "maestro",
+       "swap": "An Eye behind bulletproof glass watches Kitchen in his place."
+      },
+      {
+       "op": "warden",
+       "role": "flex",
+       "gear": "Nitro Cell",
+       "job": "Hold Prep against smoke and flashes.",
+       "also": "Nitro Kitchen from the Prep side.",
+       "prep": "Reinforce the Loom hatch before you go up.",
+       "early": "Start in Loom and leave after one fight.",
+       "mid": "Reach Prep before the floor opens.",
+       "late": "Swing Kitchen after the fire ends.",
+       "say": "I am Prep, I can see the defuser.",
+       "alt": "rook",
+       "swap": "Give armor and hold Prep with a nitro cell."
+      },
+      {
+       "op": "skopos",
+       "role": "roam",
+       "gear": "Impact Grenade",
+       "job": "Keep one shell in Living and one in Dining.",
+       "also": "Break sight lines from Living Hallway.",
+       "prep": "Leave a shell where it sees Living.",
+       "early": "Play the Living shell first and stay hidden.",
+       "mid": "Switch home when Piano is entered.",
+       "late": "Hold the hallway with the Dining shell.",
+       "say": "Living shell sees four coming.",
+       "alt": "solis",
+       "swap": "Scan devices from Dining and stay near the bomb."
+      }
+     ]
+    },
+    {
+     "id": "hereford-base-kitchen-dining-d-soup-kitchen",
+     "name": "Soup Kitchen",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "beginner",
+     "level": 1,
+     "evidence": "original",
+     "refs": [],
+     "basis": "Our own plan. Prep and Kitchen Hallway are the two ways out of Kitchen that are not under the marked Loom floor.",
+     "summary": "Hold both bombs from their doors. Nobody stands in the middle, everybody has a friend within one room.",
+     "needs": "Reinforcements on Garage, Piano and the Loom hatch.",
+     "prep": "Reinforce those three, then set traps in Piano and Garage.",
+     "early": "Two in Prep and Kitchen, two in Dining, one in the hallway.",
+     "mid": "The hallway player joins the side that is attacked.",
+     "late": "Crossfire on Kitchen or Dining from the two doors.",
+     "turns": [
+      {
+       "if": "The floor breaks above",
+       "do": "Kitchen players leave to Prep and the hallway"
+      },
+      {
+       "if": "Garage is breached",
+       "do": "Stay beside the hole, never in front of it"
+      }
+     ],
+     "say": [
+      "Ceiling is open, go Prep",
+      "Piano trap popped, need one"
+     ],
+     "mistakes": [
+      "Going up to Loom alone to stop the floor.",
+      "Everyone leaving Dining to look at the ceiling."
+     ],
+     "beat": "Slow attackers who open floor, wall and door before they enter.",
+     "planb": "Give away Kitchen and hold Dining and the hallway with five.",
+     "why": "Traps that warn, two grenade answers and strong basic guns.",
+     "weak": "Attackers get Loom without a fight.",
+     "good": "Fast teams who run through Garage.",
+     "bans": [
+      {
+       "op": "kapkan",
+       "swap": "frost",
+       "change": "Mats under windows replace the door traps"
+      },
+      {
+       "op": "aruni",
+       "swap": "castle",
+       "change": "Panels close Piano and the hallway door"
+      }
+     ],
+     "team": [
+      {
+       "op": "kapkan",
+       "role": "area",
+       "gear": "Bulletproof Camera",
+       "job": "Trap the Piano and Garage doors.",
+       "also": "Camera facing Garage Hallway.",
+       "prep": "Traps on both doors, one spare in Prep.",
+       "early": "Hold Dining and listen for a bang.",
+       "mid": "Shoot the player who triggered it.",
+       "late": "Hold the Dining bomb from the hallway door.",
+       "say": "Piano trap popped, one hurt.",
+       "alt": "frost",
+       "swap": "Place mats behind the Piano and Garage doors."
+      },
+      {
+       "op": "aruni",
+       "role": "support",
+       "gear": "Barbed Wire",
+       "job": "Gate doors and shoot through small holes.",
+       "also": "Wire the foot of Main Stairs.",
+       "prep": "Gates on Piano, Prep and the hallway.",
+       "early": "Watch Kitchen from Prep through a small hole.",
+       "mid": "Call each gate that is destroyed.",
+       "late": "Hold Kitchen from Prep with the long gun.",
+       "say": "Piano gate is down.",
+       "alt": "castle",
+       "swap": "Panel Prep's outside door and the Piano door."
+      },
+      {
+       "op": "jager",
+       "role": "flex",
+       "gear": "Bulletproof Camera",
+       "job": "Catch grenades in Kitchen and the hallway.",
+       "also": "Camera on Main Stairs.",
+       "prep": "One ADS in Kitchen, one in the hallway.",
+       "early": "Hold the hallway between the bombs.",
+       "mid": "Join the side that calls first.",
+       "late": "Swing the plant from the hallway.",
+       "say": "ADS in the hallway still works.",
+       "alt": "wamai",
+       "swap": "Magnets need replacing but can be thrown from a distance."
+      },
+      {
+       "op": "solis",
+       "role": "intel",
+       "gear": "Proximity Alarm",
+       "job": "Find drones and breach tools early.",
+       "also": "Alarm on Blue Stairs near Living.",
+       "prep": "Scan the outside walls during preparation.",
+       "early": "Stand in the hallway and scan both sides.",
+       "mid": "Say which wall has a breach on it.",
+       "late": "Scan for the defuser before the swing.",
+       "say": "Charge on the Garage wall.",
+       "alt": "mozzie",
+       "swap": "Catch drones at Garage and Piano instead."
+      },
+      {
+       "op": "smoke",
+       "role": "anchor",
+       "gear": "Deployable Shield",
+       "job": "Hold Kitchen from the hallway door.",
+       "also": "Shield the hallway between the rooms.",
+       "prep": "Reinforce Garage and place the shield.",
+       "early": "Start in Kitchen near the door.",
+       "mid": "Leave as soon as a hole opens.",
+       "late": "Gas the planter and swing with Jäger.",
+       "say": "Gas on Kitchen, wait for it.",
+       "alt": "mute",
+       "swap": "Jam the Garage wall and hold with a nitro cell."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hereford-base-kids-master",
+   "name": "Kids and Master",
+   "floor": "2F",
+   "rooms": [
+    "Kids",
+    "Master"
+   ],
+   "overview": "Kids and Master are neighbours with a soft wall between them, and Kids has soft walls on three more sides. The Attic Middle floor opens over Kids, so height matters again. Master is calmer from above but it is close to the outside stairs.",
+   "key": [
+    "Attic Middle, above Kids and Master. It has the marked open floor over Kids.",
+    "Bathroom. It touches both bombs through soft walls and also has a balcony outside and a hatch above.",
+    "Ninety. The middle hallway faces Kids and leads to both inside staircases.",
+    "Sewing. It shares a soft wall with Kids and can be opened from Armory above.",
+    "Master Hallway. It covers Master and the top of Main Stairs on this floor."
+   ],
+   "attack": {
+    "plan": "Take the third floor first and make Kids unsafe. Then enter Bathroom or Master Hallway and plant next to the shared wall.",
+    "intel": "Drone Attic Middle and Armory before you climb. After that, find out if the wall between Kids and Master is open, since it decides how anchors move.",
+    "entry": "Outside Stairs reach the third floor without touching the inside stairs. Bathroom Balcony is the best entrance for a second pair.",
+    "utility": "Bathroom is small and fills with traps. Send an explosive or shock drone first, then step in.",
+    "breach": "There are so many soft walls that defenders cannot reinforce them all. Test Kids from Sewing and Ninety before spending a hard breach.",
+    "vertical": "Open Attic Middle over Kids and stay there. The Attic floor over Master is not a confirmed firing line, so use it only for sound.",
+    "flank": "Defenders leave by the Kids hatch into Foyer and return by Blue Stairs. A trap at Blue Stairs on this floor stops them.",
+    "time": "The third floor should be yours by 1:55. Enter Bathroom around 1:10.",
+    "plant": "Kids can be planted while a teammate looks down from Attic Middle. Master is better if you own Bathroom and the hallway.",
+    "post": "Leave through Bathroom after a Master plant and hold both soft walls. After a Kids plant stay above it.",
+    "switch": "If Attic Middle is a fortress, stop climbing. Enter Sewing and Ninety and shoot Kids from the side.",
+    "solo": "Play Bathroom Balcony and threaten the room all round. A defender has to stay there for you.",
+    "mistakes": [
+     "Fighting on the third floor for two minutes and planting with ten seconds.",
+     "Leaving Sewing unchecked while you look at Bathroom.",
+     "Shooting blindly into the ceiling side of Master."
+    ],
+    "counter": [
+     {
+      "if": "They defend Attic Middle with three",
+      "do": "Use Main Stairs and Master Hallway, where only two are left"
+     },
+     {
+      "if": "They open every wall around Kids",
+      "do": "Place yourself in Sewing and hold the longest line"
+     },
+     {
+      "if": "They drop to Foyer when pressured",
+      "do": "Keep one player on the ground floor"
+     }
+    ]
+   },
+   "defend": {
+    "plan": "Use the soft walls for yourself. Open the ones between friendly rooms, reinforce the ones that face Sewing and Ninety, and fight for Attic Middle without dying for it.",
+    "walls": [
+     {
+      "what": "Kids wall toward Sewing",
+      "why": "It is the longest easy line into the bomb",
+      "who": "Kids anchor"
+     },
+     {
+      "what": "Kids wall toward Ninety",
+      "why": "It stops shots from the stairs side",
+      "who": "Any second player"
+     },
+     {
+      "what": "Master wall toward Master Hallway",
+      "why": "It protects the calmer bomb",
+      "who": "Master anchor"
+     }
+    ],
+    "openings": "Open Kids to Master so both anchors share one space. A hole from Kids to Bathroom lets you watch the balcony door.",
+    "hatches": "Armory to Sewing and Attic North to Bathroom are drop points beside the site. Reinforce Bathroom first because it touches both bombs.",
+    "vertical": "If you hear cutting above Kids, move into Master through the shared wall. That is why the wall should be open.",
+    "intel": "One camera in Attic Middle and one looking at Bathroom Balcony answer the main question of the round.",
+    "deny": "Keep something for Kids that works from Master, such as gas, a canister or a nitro cell.",
+    "area": "Trap Bathroom and the top of Blue Stairs. The hallway side can be held with guns.",
+    "roam": "The third floor is the right place to roam. Leave by Main Stairs or by the Attic South hatch into Laundry.",
+    "anchor": "Hold Master from the Kids side, and Kids from the Master side. The middle wall is your cover and your door.",
+    "late": "Expect Bathroom and Master Hallway together. Put one player on each and let the rest swing.",
+    "retake": "Retake Kids through Master and Ninety. Retake Master through Kids and the hallway.",
+    "solo": "Stay at the shared wall. You help both bombs and can leave by the Kids hatch.",
+    "mistakes": [
+     "Reinforcing the wall between the bombs.",
+     "Leaving Bathroom because nothing has happened there yet.",
+     "Three players looking up while Master Hallway is entered."
+    ],
+    "adapt": [
+     {
+      "if": "They climb Outside Stairs each round",
+      "do": "Hold the third-floor door from Attic Middle with a trap"
+     },
+     {
+      "if": "They start at Bathroom Balcony",
+      "do": "Put a mirror or gate facing it"
+     },
+     {
+      "if": "They cut Kids open from above",
+      "do": "Play the round from Master and treat Kids as bait"
+     },
+     {
+      "if": "They wait in Foyer below the hatch",
+      "do": "Stop using it and leave by Main Stairs."
+     }
+    ]
+   },
+   "ops": {
+    "attack": [
+     {
+      "op": "buck",
+      "why": "Opens Attic Middle over Kids and fights well on the stairs."
+     },
+     {
+      "op": "amaru",
+      "why": "The hook reaches balconies and open hatches quickly."
+     },
+     {
+      "op": "grim",
+      "why": "Bees follow anchors who move between the two rooms."
+     },
+     {
+      "op": "nokk",
+      "why": "Climbs the outside stairs without appearing on cameras."
+     },
+     {
+      "op": "solid-snake",
+      "why": "Radar in Bathroom tells which of the two rooms is stacked."
+     },
+     {
+      "op": "thatcher",
+      "why": "Switches off devices in Bathroom before the entry."
+     }
+    ],
+    "defend": [
+     {
+      "op": "caveira",
+      "why": "The large attic suits an interrogation, and the team sees everyone after it."
+     },
+     {
+      "op": "azami",
+      "why": "Closes holes in Kids that appear from above."
+     },
+     {
+      "op": "oryx",
+      "why": "Moves through the soft walls around Kids."
+     },
+     {
+      "op": "thunderbird",
+      "why": "Stations at the shared wall help both anchors."
+     },
+     {
+      "op": "mozzie",
+      "why": "Pests on the stairs take the drones that climb with the team."
+     },
+     {
+      "op": "warden",
+      "why": "Holds Master Hallway through smoke."
+     }
+    ]
+   },
+   "audio": [
+    {
+     "hear": "Footsteps on Outside Stairs beside Master",
+     "means": "Someone climbs to the third floor",
+     "do": "Tell the attic player and count how many follow."
+    },
+    {
+     "hear": "Cutting above Kids",
+     "means": "Attic Middle is being opened",
+     "do": "Step through the shared wall into Master and watch the drop."
+    },
+    {
+     "hear": "A barricade breaking at Bathroom Balcony",
+     "means": "Entry into Bathroom",
+     "do": "Hold both soft walls and do not enter the room."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Which soft wall should usually be opened and not reinforced?",
+     "options": [
+      "Kids to Sewing",
+      "Kids to Ninety",
+      "Kids to Master",
+      "Master to Master Hallway"
+     ],
+     "right": 2,
+     "why": "The shared wall lets anchors move between bombs. The others face rooms that attackers use."
+    },
+    {
+     "q": "Which third-floor area has a marked floor that opens over Kids?",
+     "options": [
+      "Attic South",
+      "Attic Middle",
+      "Tractor",
+      "Main Stairs"
+     ],
+     "right": 1,
+     "why": "The marked area is mostly in the middle attic. Tractor is over Loom and Closet."
+    },
+    {
+     "q": "Where does the hatch inside Kids lead?",
+     "options": [
+      "Living",
+      "Kitchen",
+      "Sewing",
+      "Foyer"
+     ],
+     "right": 3,
+     "why": "It drops into Foyer on the first floor."
+    },
+    {
+     "q": "Which small room touches both bombs?",
+     "options": [
+      "Bathroom",
+      "Laundry",
+      "Closet",
+      "Sewing"
+     ],
+     "right": 0,
+     "why": "Bathroom shares soft walls with Kids and with Master. Sewing touches Kids only."
+    }
+   ],
+   "sense": [
+    {
+     "side": "attack",
+     "state": "4v4, 1:15 left. You own Attic Middle with a hole over Kids. Bathroom has a trap that nobody has cleared.",
+     "ask": "What is the best next step?",
+     "options": [
+      {
+       "do": "Clear the trap by drone, then pinch Kids",
+       "good": "Two angles on one bomb with little risk",
+       "bad": "It takes about fifteen seconds",
+       "mark": 3
+      },
+      {
+       "do": "Drop from the attic to Ninety and enter Kids there",
+       "good": "It avoids the trap",
+       "bad": "You give away part of the height advantage",
+       "mark": 1
+      },
+      {
+       "do": "Move to Master Hallway and plant Master",
+       "good": "It surprises anchors who hide from the hole",
+       "bad": "They are probably already in Master",
+       "mark": 2
+      }
+     ],
+     "more": "Whether a drone is left.",
+     "flip": "If the hole were closed, Bathroom would be needed far more."
+    },
+    {
+     "side": "defend",
+     "state": "3v4, 0:45 left. You are in Master. Kids is open from above. One teammate is in Ninety, one in Bathroom.",
+     "ask": "How do you set the last hold?",
+     "options": [
+      {
+       "do": "Hold the shared wall and let Ninety watch the Kids door",
+       "good": "A Kids plant is hit from two sides",
+       "bad": "Bathroom must hold alone",
+       "mark": 3
+      },
+      {
+       "do": "Pull everyone into Master",
+       "good": "Three guns on one bomb",
+       "bad": "A Kids plant under the attic guns is almost free",
+       "mark": 1
+      },
+      {
+       "do": "Send Ninety up Blue Stairs to clear the attic",
+       "good": "It can remove the gun above",
+       "bad": "He may not return before the plant",
+       "mark": 2
+      }
+     ],
+     "more": "Where the defuser was last seen.",
+     "flip": "If the defuser were seen at the hallway, Master would need two guns."
+    }
+   ],
+   "strategies": [
+    {
+     "id": "hereford-base-kids-master-a-attic-lights",
+     "name": "Attic Lights",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "ranked",
+     "level": 2,
+     "evidence": "original",
+     "refs": [],
+     "basis": "Our own plan. R6Calls marks the Attic Middle floor over Kids as opening a line of sight, and Outside Stairs reach that floor.",
+     "summary": "Climb the outside stairs, take the attic and shine into Kids while a second pair takes Bathroom.",
+     "needs": "The attic cleared as a group of three.",
+     "prep": "Drones check Attic Middle, Attic North and Armory for roamers.",
+     "early": "Three go up Outside Stairs. Two wait at Bathroom Balcony.",
+     "mid": "Open the floor over Kids and force the anchor into Master. Then the pair enters Bathroom.",
+     "late": "Plant in Kids under the attic gun.",
+     "turns": [
+      {
+       "if": "Kids is empty early",
+       "do": "Drop to Ninety and take the shared wall"
+      },
+      {
+       "if": "The attic is lost",
+       "do": "The pair at the balcony becomes the main entry"
+      }
+     ],
+     "say": [
+      "Kids open from attic, he went Master",
+      "Bathroom in, plant Kids"
+     ],
+     "mistakes": [
+      "Bathroom going in before the floor is open.",
+      "All three attic players looking down at once."
+     ],
+     "beat": "A roamer who hides in Armory and hits the attic from behind.",
+     "planb": "Come down Main Stairs and attack Master Hallway with four.",
+     "why": "A good floor cutter, one breaker, one trap for the stairs and an early scout.",
+     "weak": "Little smoke for the Kids plant.",
+     "good": "Defences with one attic player.",
+     "bans": [
+      {
+       "op": "buck",
+       "swap": "ram",
+       "change": "The robot opens a longer strip and cannot fight"
+      },
+      {
+       "op": "nomad",
+       "swap": "gridlock",
+       "change": "Stingers cover the attic stairs"
+      }
+     ],
+     "team": [
+      {
+       "op": "buck",
+       "role": "vertical",
+       "gear": "Claymore",
+       "job": "Open Attic Middle over Kids and hold it.",
+       "also": "Claymore at the top of Blue Stairs.",
+       "prep": "Drone Attic Middle for a camera.",
+       "early": "Climb second and clear Armory's doorway.",
+       "mid": "Shoot three holes in a triangle over Kids.",
+       "late": "Hold the bomb from the attic.",
+       "say": "Kids is open, he has left.",
+       "alt": "ram",
+       "swap": "Send the robot from Attic North across Kids."
+      },
+      {
+       "op": "nokk",
+       "role": "entry",
+       "gear": "Frag Grenade",
+       "job": "Lead up Outside Stairs without cameras seeing you.",
+       "also": "Frag the far corner of Attic Middle.",
+       "prep": "Drone Outside Stairs and the attic door.",
+       "early": "Go first and stay quiet up Outside Stairs.",
+       "mid": "Go down Main Stairs when Kids is empty.",
+       "late": "Hold Master Hallway from the stairs.",
+       "say": "Attic door is clear, come up.",
+       "alt": "ash",
+       "swap": "Go faster and break the door with a round."
+      },
+      {
+       "op": "nomad",
+       "role": "flank",
+       "gear": "Stun Grenade",
+       "job": "Guard the attic behind the cutter.",
+       "also": "Flash Armory before entering.",
+       "prep": "Leave a drone at Blue Stairs.",
+       "early": "Clear Armory with Buck before any floor work.",
+       "mid": "Airjabs on Main Stairs and Blue Stairs.",
+       "late": "Stay in the attic until the plant ends.",
+       "say": "Both attic stairs have Airjabs.",
+       "alt": "jackal",
+       "swap": "Track the roamer and leave a claymore at one staircase."
+      },
+      {
+       "op": "thatcher",
+       "role": "clear",
+       "gear": "Breach Charge",
+       "job": "Switch off devices in Bathroom before the entry.",
+       "also": "Open Bathroom into Kids with a charge.",
+       "prep": "Drone Bathroom and mark each device.",
+       "early": "Wait outside on Bathroom Balcony with Deimos.",
+       "mid": "Fire the disruptor and enter behind Deimos.",
+       "late": "Open the wall into Kids for the planter.",
+       "say": "Bathroom is clear of devices.",
+       "alt": "iq",
+       "swap": "Stand on the balcony and shoot the devices you find."
+      },
+      {
+       "op": "deimos",
+       "role": "second",
+       "gear": "Hard Breach Charge",
+       "job": "Carry the defuser through Bathroom into Kids.",
+       "also": "Open a reinforced wall if needed.",
+       "prep": "Track an anchor from the balcony.",
+       "early": "Watch the Bathroom Balcony entry with Thatcher.",
+       "mid": "Enter first and hold the Master side.",
+       "late": "Plant in Kids by the Bathroom wall.",
+       "say": "Planting Kids on the Bathroom side.",
+       "alt": "finka",
+       "swap": "Boost the pair as it enters and trade."
+      }
+     ]
+    },
+    {
+     "id": "hereford-base-kids-master-a-tub-thumping",
+     "name": "Tub Thumping",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "coordinated",
+     "level": 3,
+     "evidence": "original",
+     "refs": [],
+     "basis": "Our own plan. Bathroom touches Kids and Master through soft walls and has a hatch above on the R6Calls plan.",
+     "summary": "Hit Bathroom from the balcony and the ceiling at once. From there open both bombs and let the defenders guess.",
+     "needs": "The hatch and the balcony opened within one or two seconds.",
+     "prep": "Drones study Bathroom and Attic North. Decide who breaks which wall.",
+     "early": "Two enter Attic North by the outside stairs. Three wait on the balcony side.",
+     "mid": "Open the hatch, clear Bathroom and block the way to the hallway.",
+     "late": "Open Kids and Master together and plant in the weaker one.",
+     "turns": [
+      {
+       "if": "Bathroom is full of gas or fire",
+       "do": "Wait, hold both windows and use the hatch only for guns"
+      },
+      {
+       "if": "Everyone shifts to Kids",
+       "do": "Plant Master behind a light screen"
+      }
+     ],
+     "say": [
+      "Hatch and balcony, three, two, one",
+      "Both walls open, Master is weaker"
+     ],
+     "mistakes": [
+      "Filling Bathroom with all five players.",
+      "Opening only one wall and showing the plan."
+     ],
+     "beat": "One patient defender with a nitro cell for the Bathroom wall.",
+     "planb": "Leave the pair above and send three through Sewing.",
+     "why": "A quick climber, two breachers and tools to hide a very short plant.",
+     "weak": "Little cover against a flank from the first floor.",
+     "good": "Teams that hold Bathroom with traps only.",
+     "bans": [
+      {
+       "op": "amaru",
+       "swap": "iana",
+       "change": "Iana's hologram clears Bathroom before the pair enters"
+      },
+      {
+       "op": "maverick",
+       "swap": "hibana",
+       "change": "Hibana opens the hatch from Attic North at range"
+      }
+     ],
+     "team": [
+      {
+       "op": "amaru",
+       "role": "entry",
+       "gear": "Stun Grenade",
+       "job": "Enter Bathroom from outside with the hook.",
+       "also": "Flash Master through the wall gap.",
+       "prep": "Drone Bathroom for traps at the balcony entry.",
+       "early": "Wait on the ground below the balcony.",
+       "mid": "Hook in after the hatch opens.",
+       "late": "Hold the Master wall from inside Bathroom.",
+       "say": "I am in Bathroom, left is clear.",
+       "alt": "iana",
+       "swap": "Walk in from the balcony behind the hologram."
+      },
+      {
+       "op": "maverick",
+       "role": "breach",
+       "gear": "Frag Grenade",
+       "job": "Open the Bathroom hatch from Attic North.",
+       "also": "Frag Bathroom through the hole.",
+       "prep": "Drone Attic North and the hatch.",
+       "early": "Climb Outside Stairs with Grim and clear Attic North.",
+       "mid": "Cut the hatch, starting with a small hole.",
+       "late": "Cover Bathroom from above until the timer ends.",
+       "say": "Hatch is cut, frag going down.",
+       "alt": "hibana",
+       "swap": "Shoot pellets from the attic doorway."
+      },
+      {
+       "op": "grim",
+       "role": "intel",
+       "gear": "Impact EMP Grenade",
+       "job": "Follow anchors with bees and call their room.",
+       "also": "EMP devices in Kids.",
+       "prep": "Leave a drone in Ninety facing the Kids door.",
+       "early": "Guard Maverick from Armory while he cuts.",
+       "mid": "Fire bees at the shared wall.",
+       "late": "Call which bomb has fewer defenders.",
+       "say": "Bees show two in Master.",
+       "alt": "zero",
+       "swap": "Shoot cameras into Kids and Master from above."
+      },
+      {
+       "op": "sens",
+       "role": "support",
+       "gear": "Frag Grenade",
+       "job": "Hide the plant and close the hallway view.",
+       "also": "Frag a corner of Master.",
+       "prep": "Drone Master Hallway for a shield.",
+       "early": "Stay on the balcony with Zofia.",
+       "mid": "Wait to use screens until both walls open.",
+       "late": "Roll a screen through the chosen bomb room.",
+       "say": "Screen in Master, plant behind it.",
+       "alt": "glaz",
+       "swap": "Smoke the same line and shoot through it."
+      },
+      {
+       "op": "zofia",
+       "role": "flex",
+       "gear": "Hard Breach Charge",
+       "job": "Open Kids or Master and carry the defuser.",
+       "also": "Stun the shared wall.",
+       "prep": "Drone the wall between Kids and Bathroom.",
+       "early": "Wait behind Amaru below the balcony.",
+       "mid": "Open both soft walls with impacts.",
+       "late": "Plant in the weaker room beside the shared wall.",
+       "say": "Kids wall gone, Master next.",
+       "alt": "ash",
+       "swap": "Breaching rounds open the same walls from the balcony."
+      }
+     ]
+    },
+    {
+     "id": "hereford-base-kids-master-a-hallway-patrol",
+     "name": "Hallway Patrol",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "beginner",
+     "level": 1,
+     "evidence": "original",
+     "refs": [],
+     "basis": "Our own plan. Ninety and Master Hallway are both reached from inside stairs on the R6Calls plan, so the group never has to climb outside.",
+     "summary": "Walk up from the first floor in two groups. Take Ninety and Master Hallway and squeeze both bombs from the middle.",
+     "needs": "The first floor cleared with care, but not for more than fifty seconds.",
+     "prep": "Drones go to both stair landings on the second floor.",
+     "early": "Clear Foyer and Living together. Leave one player below the Kids hatch.",
+     "mid": "Two go up Blue Stairs to Ninety, two up Main Stairs to Master Hallway.",
+     "late": "Flash from both sides and plant in the room that answers less.",
+     "turns": [
+      {
+       "if": "Someone drops through the Kids hatch",
+       "do": "The Foyer player shoots and the others push at once"
+      },
+      {
+       "if": "Ninety is held by a shield",
+       "do": "That pair makes noise while Main Stairs enters"
+      }
+     ],
+     "say": [
+      "Ninety in position, waiting",
+      "Foyer has one down, go now"
+     ],
+     "mistakes": [
+      "The Foyer player leaving his spot.",
+      "Pushing one hallway because the other group is slow."
+     ],
+     "beat": "A player in Attic Middle who drops behind Master Hallway.",
+     "planb": "Move all four to Sewing and open the Kids wall there.",
+     "why": "Shields, smokes and scans forgive mistakes in long hallways.",
+     "weak": "The attic is not controlled.",
+     "good": "Teams with three players on the third floor.",
+     "bans": [
+      {
+       "op": "montagne",
+       "swap": "blackbeard",
+       "change": "Blackbeard can shoot more but covers less"
+      },
+      {
+       "op": "dokkaebi",
+       "swap": "lion",
+       "change": "Scan the site when both groups are ready"
+      }
+     ],
+     "team": [
+      {
+       "op": "montagne",
+       "role": "entry",
+       "gear": "Smoke Grenade",
+       "job": "Lead up Main Stairs with the shield.",
+       "also": "Smoke Master for the plant.",
+       "prep": "Drone Master Hallway from the stairs.",
+       "early": "Walk in front of the group through Foyer.",
+       "mid": "Extend at the hallway corner and hold.",
+       "late": "Block the shared wall during the plant.",
+       "say": "Shield in Master Hallway, one in Master.",
+       "alt": "blackbeard",
+       "swap": "Push the hallway step by step behind the small shield."
+      },
+      {
+       "op": "dokkaebi",
+       "role": "intel",
+       "gear": "Smoke Grenade",
+       "job": "Force the anchors to move before the flash.",
+       "also": "Smoke Ninety for the crossing.",
+       "prep": "Leave a drone in Ninety near Blue Stairs.",
+       "early": "Clear Living and stop at Blue Stairs.",
+       "mid": "Send a payload toward Kids when both groups are ready.",
+       "late": "Watch Sewing for a swing during the plant.",
+       "say": "Payload in Kids, get ready.",
+       "alt": "lion",
+       "swap": "Use a scan and a stun in place of the payload."
+      },
+      {
+       "op": "solid-snake",
+       "role": "flex",
+       "gear": "Frag Grenade",
+       "job": "Scout Ninety and carry the defuser.",
+       "also": "Call which side of Kids is empty.",
+       "prep": "Drone Kids from Ninety and count the anchors.",
+       "early": "Read the radar at the top of Blue Stairs.",
+       "mid": "Frag the shield or corner in Kids.",
+       "late": "Plant near the door you used.",
+       "say": "Radar shows two in Kids.",
+       "alt": "finka",
+       "swap": "Boost before both groups enter."
+      },
+      {
+       "op": "fuze",
+       "role": "support",
+       "gear": "Breach Charge",
+       "job": "Clear Kids from the Ninety wall.",
+       "also": "Break the Ninety wall into Kids.",
+       "prep": "Drone the wall for reinforcement from Ninety.",
+       "early": "Follow the shield, then cross to Ninety.",
+       "mid": "Cluster through the soft Kids wall.",
+       "late": "Hold Ninety from the stairs side.",
+       "say": "Cluster through Ninety wall.",
+       "alt": "flores",
+       "swap": "Drive an explosive drone under the Kids door."
+      },
+      {
+       "op": "striker",
+       "role": "flank",
+       "gear": "Claymore",
+       "job": "Hold Foyer under the Kids hatch.",
+       "also": "Claymore the bottom of Blue Stairs.",
+       "prep": "Leave a drone in Living Hallway.",
+       "early": "Clear Foyer and Barn and then stand still.",
+       "mid": "Aim at the hatch and stay quiet.",
+       "late": "Come up Blue Stairs after the plant.",
+       "say": "One dropped in Foyer, he is dead.",
+       "alt": "osa",
+       "swap": "A clear shield makes the same post safer."
+      }
+     ]
+    },
+    {
+     "id": "hereford-base-kids-master-d-haunted-attic",
+     "name": "Haunted Attic",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "coordinated",
+     "level": 3,
+     "evidence": "original",
+     "refs": [],
+     "basis": "Our own plan. The attic has several rooms and two inside stairs on the R6Calls plan, with hatches down to Bathroom, Laundry and Sewing.",
+     "summary": "Three players make the third floor dangerous. They delay, appear behind the attackers and drop back beside the site.",
+     "needs": "Hatches prepared so that every attic player has his own exit.",
+     "prep": "Open the Attic South and Attic North hatches or leave them for impacts. Reinforce Kids toward Sewing.",
+     "early": "Three stay in Armory, Attic Middle and Attic South. Two stay at the shared wall.",
+     "mid": "Fight once, move, and never return to the same room.",
+     "late": "Drop home when the first hole opens over Kids.",
+     "turns": [
+      {
+       "if": "Attackers ignore the attic",
+       "do": "Drop behind them through Bathroom or Laundry"
+      },
+      {
+       "if": "One attic player dies early",
+       "do": "The other two leave within ten seconds"
+      }
+     ],
+     "say": [
+      "Attic Middle, two entering from outside",
+      "Dropping Laundry, coming to Master"
+     ],
+     "mistakes": [
+      "Two players choosing the same hatch.",
+      "Leaving the Bathroom hatch open after everybody is home."
+     ],
+     "beat": "A team that takes each attic room with a trap left behind it.",
+     "planb": "Skip the attic and hold Ninety and Master Hallway with four.",
+     "why": "Silence, speed, false targets and a reliable pair on site.",
+     "weak": "If the attic falls quickly the site is short of time and people.",
+     "good": "Attackers who climb by Outside Stairs in a line.",
+     "bans": [
+      {
+       "op": "caveira",
+       "swap": "vigil",
+       "change": "Vigil cannot interrogate but is harder to drone"
+      },
+      {
+       "op": "alibi",
+       "swap": "solis",
+       "change": "Solis tells the team where the climb happens"
+      }
+     ],
+     "team": [
+      {
+       "op": "caveira",
+       "role": "roam",
+       "gear": "Impact Grenade",
+       "job": "Hunt the last climber in the attic.",
+       "also": "Open the Attic South hatch for escape.",
+       "prep": "Open your hatch and wait off the Main Stairs line.",
+       "early": "Wait in Attic South and let them pass.",
+       "mid": "Down one player only if nobody can see you.",
+       "late": "Drop into Laundry and hold Master Hallway.",
+       "say": "Got one down, asking him now.",
+       "alt": "vigil",
+       "swap": "Cloak and shoot from the same corner."
+      },
+      {
+       "op": "alibi",
+       "role": "shallow",
+       "gear": "Proximity Alarm",
+       "job": "Protect Attic Middle with holograms near the outside door.",
+       "also": "Alarm on the attic side of Outside Stairs.",
+       "prep": "Holograms facing the outside door and one in Attic North.",
+       "early": "Hold Attic Middle from Armory through the soft wall.",
+       "mid": "Leave when a real shot breaks a hologram.",
+       "late": "Drop to Sewing and watch the Kids wall.",
+       "say": "Two pinged at the attic door.",
+       "alt": "solis",
+       "swap": "Scan from Armory and call drones and gadgets."
+      },
+      {
+       "op": "oryx",
+       "role": "flex",
+       "gear": "Barbed Wire",
+       "job": "Hold Armory and move by hatch.",
+       "also": "Wire the top of Blue Stairs.",
+       "prep": "Open Armory toward Attic Middle at body height.",
+       "early": "Wait in Armory for the first push.",
+       "mid": "Dash through the wall into their side.",
+       "late": "Climb a hatch for a late angle.",
+       "say": "Going through the Armory wall.",
+       "alt": "ela",
+       "swap": "Leave mines in Armory and exit earlier."
+      },
+      {
+       "op": "thunderbird",
+       "role": "support",
+       "gear": "Bulletproof Camera",
+       "job": "Heal the players who come home.",
+       "also": "Camera in Ninety for the site pair.",
+       "prep": "Stations at the shared wall and in Bathroom.",
+       "early": "Hold Kids from the Master side.",
+       "mid": "Move a station if the ceiling opens.",
+       "late": "Hold Master beside a station and trade.",
+       "say": "Station at the shared wall is ready.",
+       "alt": "rook",
+       "swap": "Armor helps everyone from the start."
+      },
+      {
+       "op": "azami",
+       "role": "anchor",
+       "gear": "Barbed Wire",
+       "job": "Repair the site while the attic fights.",
+       "also": "Wire Master Hallway.",
+       "prep": "Barrier the Ninety view into Kids.",
+       "early": "Hold the shared wall from Master.",
+       "mid": "Close the holes that open above Kids.",
+       "late": "Hide the bomb behind the last barrier.",
+       "say": "Closed the hole over Kids.",
+       "alt": "castle",
+       "swap": "Panels on Bathroom and Master doors save time."
+      }
+     ]
+    },
+    {
+     "id": "hereford-base-kids-master-d-four-soft-walls",
+     "name": "Four Soft Walls",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "ranked",
+     "level": 2,
+     "evidence": "original",
+     "refs": [],
+     "basis": "Our own plan. The R6Calls plan shows soft walls from Kids to Sewing, Bathroom, Master and Ninety.",
+     "summary": "Choose which of the four walls are doors and which are shut. Turn Kids and Master into one long room with a watched Bathroom.",
+     "needs": "Five players who know which walls are open.",
+     "prep": "Shut Sewing and Ninety. Open Master fully and Bathroom at knee height.",
+     "early": "Two at the shared wall, one in Bathroom, one in Master Hallway, one in Ninety.",
+     "mid": "The outer three step back one room when pushed.",
+     "late": "Use the low Bathroom line and the shared wall to cover any plant.",
+     "turns": [
+      {
+       "if": "The attic opens over Kids",
+       "do": "All anchors play the Master half"
+      },
+      {
+       "if": "Sewing is breached",
+       "do": "Shoot along the hole from Master and do not walk into Kids"
+      }
+     ],
+     "say": [
+      "Low hole sees Bathroom feet",
+      "Play Master half, Kids is open"
+     ],
+     "mistakes": [
+      "Opening Bathroom at head height.",
+      "Holding the inside of Kids when Sewing gets breached."
+     ],
+     "beat": "Drones and explosives that clear the shared wall area.",
+     "planb": "Give up Kids and hold it from Master and Ninety.",
+     "why": "Drones caught early, walls guarded and a planter that can be burned from another room.",
+     "weak": "The third floor belongs to the attackers.",
+     "good": "Teams that attack one wall at a time.",
+     "bans": [
+      {
+       "op": "noor",
+       "swap": "smoke",
+       "change": "Gas over the shared wall does the same job"
+      },
+      {
+       "op": "mozzie",
+       "swap": "mute",
+       "change": "Jammers block drones instead of taking them"
+      }
+     ],
+     "team": [
+      {
+       "op": "noor",
+       "role": "deny",
+       "gear": "Deployable Shield",
+       "job": "Burn planters in either room from the other.",
+       "also": "Shield the shared opening.",
+       "prep": "Open Master to Kids as wide as possible.",
+       "early": "Stay on the Master side of the wall.",
+       "mid": "Shoot through a shield or soft wall if they stop.",
+       "late": "Set the plant spot on fire.",
+       "say": "Fire on the Kids plant.",
+       "alt": "smoke",
+       "swap": "Throw gas through the opening at the plant."
+      },
+      {
+       "op": "mozzie",
+       "role": "intel",
+       "gear": "Barbed Wire",
+       "job": "Catch the drones that look for open walls.",
+       "also": "Wire Ninety near Blue Stairs.",
+       "prep": "Pests in Bathroom, Ninety and the hallway.",
+       "early": "Hold Ninety with a captured drone below.",
+       "mid": "Step back into Kids when pushed.",
+       "late": "Drive a drone to the defuser.",
+       "say": "Their drone is mine, two in Sewing.",
+       "alt": "valkyrie",
+       "swap": "Cameras in the attic and Bathroom replace the drones."
+      },
+      {
+       "op": "bandit",
+       "role": "support",
+       "gear": "Nitro Cell",
+       "job": "Electrify the Sewing or Ninety wall.",
+       "also": "Nitro through the low hole.",
+       "prep": "Batteries on the wall they used last round.",
+       "early": "Listen at the wall from inside Kids.",
+       "mid": "Leave for Master when the ceiling opens.",
+       "late": "Nitro the Bathroom side if they plant there.",
+       "say": "Sewing wall is electrified.",
+       "alt": "kaid",
+       "swap": "One claw covers the wall and wire near it."
+      },
+      {
+       "op": "melusi",
+       "role": "area",
+       "gear": "Bulletproof Camera",
+       "job": "Slow Bathroom and Master Hallway for the shooters.",
+       "also": "Camera watching the balcony door.",
+       "prep": "Banshees in Bathroom, hallway and Ninety.",
+       "early": "Stand in Bathroom beside the low hole.",
+       "mid": "Step into Kids after the first contact.",
+       "late": "Shoot slowed players in Bathroom through the low hole.",
+       "say": "Bathroom Banshee is humming.",
+       "alt": "thorn",
+       "swap": "Shells above the balcony door hurt the entry."
+      },
+      {
+       "op": "warden",
+       "role": "anchor",
+       "gear": "Observation Blocker",
+       "job": "Hold Master Hallway through smoke and flashes.",
+       "also": "Block a drone hole near Master.",
+       "prep": "Reinforce Master toward the hallway first.",
+       "early": "Watch the top of Main Stairs.",
+       "mid": "Use the glasses when smoke or flashes come.",
+       "late": "Stay in Master for the last seconds.",
+       "say": "Smoke does not stop me, one inside.",
+       "alt": "tachanka",
+       "swap": "Fire in the hallway buys the same seconds."
+      }
+     ]
+    },
+    {
+     "id": "hereford-base-kids-master-d-bunk-buddies",
+     "name": "Bunk Buddies",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "beginner",
+     "level": 1,
+     "evidence": "original",
+     "refs": [],
+     "basis": "Our own plan. Kids and Master share one soft wall on the R6Calls plan, and opening it lets a new team stay together.",
+     "summary": "Open the shared wall, keep all five on the second floor and answer every noise with two players.",
+     "needs": "The shared wall open and Bathroom trapped.",
+     "prep": "Open Kids to Master, reinforce Sewing and Ninety, trap Bathroom and the stairs.",
+     "early": "Two in Kids, two in Master, one in Master Hallway.",
+     "mid": "The nearest pair answers, the other pair holds.",
+     "late": "Everyone moves to the room without a hole above it.",
+     "turns": [
+      {
+       "if": "Kids is opened from above",
+       "do": "Everybody goes to Master"
+      },
+      {
+       "if": "Master Hallway is flashed",
+       "do": "That player returns into Master and closes the pair"
+      }
+     ],
+     "say": [
+      "Hole over Kids, all to Master",
+      "Bathroom trap, one inside"
+     ],
+     "mistakes": [
+      "Climbing to the attic to stop the noise.",
+      "Watching Bathroom through its open door instead of the wall."
+     ],
+     "beat": "Attackers who take the attic and Bathroom at the same time.",
+     "planb": "Drop through the Kids hatch and return by Main Stairs as a group.",
+     "why": "Easy traps, one mirror, armor and a camera.",
+     "weak": "No early information from the third floor.",
+     "good": "Teams that enter one by one.",
+     "bans": [
+      {
+       "op": "mira",
+       "swap": "maestro",
+       "change": "An Evil Eye above the shared wall gives the same view"
+      },
+      {
+       "op": "lesion",
+       "swap": "frost",
+       "change": "Mats under the Bathroom window replace the mines"
+      }
+     ],
+     "team": [
+      {
+       "op": "mira",
+       "role": "anchor",
+       "gear": "Nitro Cell",
+       "job": "Watch Bathroom through a mirror in the Master wall.",
+       "also": "Nitro Bathroom through the mirror hole.",
+       "prep": "Mirror from Master toward Bathroom, reinforced beside it.",
+       "early": "Call what you see and do not swing.",
+       "mid": "Move to the shared wall when it breaks.",
+       "late": "Hold Master with the nitro cell.",
+       "say": "Mirror sees one in Bathroom.",
+       "alt": "maestro",
+       "swap": "The Eye can shoot and does not need a wall."
+      },
+      {
+       "op": "lesion",
+       "role": "area",
+       "gear": "Observation Blocker",
+       "job": "Mine Bathroom and Blue Stairs to hear the entry.",
+       "also": "Hide one mine with an observation blocker.",
+       "prep": "Mines in Bathroom and at Ninety.",
+       "early": "Stay in Kids and collect new mines.",
+       "mid": "Add mines in Kids if you must leave.",
+       "late": "Listen for a mine before you swing.",
+       "say": "Mine in Bathroom, he is moving.",
+       "alt": "frost",
+       "swap": "Mats behind the balcony door and window."
+      },
+      {
+       "op": "rook",
+       "role": "anchor2",
+       "gear": "Impact Grenade",
+       "job": "Give armor and hold Kids with Lesion.",
+       "also": "Open the shared wall with impacts.",
+       "prep": "Drop armor, then open the wall.",
+       "early": "Hold Kids beside the opening into Master.",
+       "mid": "Walk to Master when the ceiling opens.",
+       "late": "Trade for Mira when Bathroom is pushed.",
+       "say": "Armor is on the Master side.",
+       "alt": "doc",
+       "swap": "Watch health on the monitor from Kids."
+      },
+      {
+       "op": "pulse",
+       "role": "flex",
+       "gear": "Observation Blocker",
+       "job": "Read the attic and Bathroom with the sensor.",
+       "also": "Block a drone view of the hallway.",
+       "prep": "Reinforce Kids toward Sewing before you scan.",
+       "early": "Scan the ceiling from Kids for the attic group.",
+       "mid": "Say when three people are above.",
+       "late": "Scan the walls before the swing.",
+       "say": "Two above Kids, one in Bathroom.",
+       "alt": "solis",
+       "swap": "Look for gadgets above in place of heartbeats."
+      },
+      {
+       "op": "jager",
+       "role": "shallow",
+       "gear": "Observation Blocker",
+       "job": "Hold Master Hallway and stop grenades.",
+       "also": "Cover the landing from drones.",
+       "prep": "One ADS in the hallway, one at the opening.",
+       "early": "Watch Main Stairs from Master's door.",
+       "mid": "Go inside after the first flash.",
+       "late": "Hold the Master door for the last push.",
+       "say": "ADS caught one, hallway is live.",
+       "alt": "wamai",
+       "swap": "Magnets on the hallway wall do the same."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hereford-base-armory-tractor",
+   "name": "Armory and Tractor",
+   "floor": "3F",
+   "rooms": [
+    "Armory",
+    "Tractor"
+   ],
+   "overview": "This is the top floor, so nobody can shoot down at you. The danger comes from Sewing below Armory, from the three soft walls between Tractor and Attic Middle, and from the outside stairs and balconies. The bombs are far apart, with Attic Middle and Blue Stairs between them.",
+   "key": [
+    "Attic Middle. It touches both bombs through soft walls and decides who can rotate.",
+    "Sewing, below Armory. The floor above it opens, so attackers can shoot up into the bomb room.",
+    "Closet and Loom, below Tractor. The Tractor hatch leads here.",
+    "Blue Stairs. They come up between the bombs on the west side.",
+    "Attic North. It is beside Armory and is reached from the outside.",
+    "Tractor Balcony. It gives a quick look into Tractor and at Main Stairs."
+   ],
+   "attack": {
+    "plan": "Split the floor by taking Attic Middle, or make Armory unsafe from Sewing below. Doing both with enough time left wins most rounds.",
+    "intel": "Drone the second floor on the way up, since roamers sit under the site. A roof hole gives a drone a second way into Tractor.",
+    "entry": "Outside Stairs and Attic North lead toward Attic Middle. Main Stairs and Tractor Balcony lead toward Tractor.",
+    "utility": "Save grenades for shields in Attic Middle. The room is long and defenders need cover to hold it.",
+    "breach": "Tractor has three soft walls to Attic Middle, and reinforcing all of them costs a lot. Find the one they left open before using a hard breach.",
+    "vertical": "Shoot up from Sewing into Armory. The Tractor hatch also opens from below with the right tools, but it is mostly a way for defenders to leave.",
+    "flank": "Defenders jump down into Closet, Sewing or Bathroom and climb behind you. A trap on each inside staircase on this floor pays off.",
+    "time": "The second floor under the site must be safe by 2:00. Attic Middle should be yours by 1:10.",
+    "plant": "Plant in Tractor next to the Attic Middle wall you opened. Plant in Armory on the Attic North side if Sewing is covered.",
+    "post": "After an Armory plant, a teammate in Sewing can shoot anybody who comes to the defuser. After a Tractor plant hold from the balcony and Attic Middle.",
+    "switch": "If Attic Middle is held by three, leave it. One bomb is then guarded by one player, so go for it from outside.",
+    "solo": "Play in Sewing and open the ceiling. You stop one anchor and hear every drop.",
+    "mistakes": [
+     "Climbing to the roof edge early and getting shot from inside the attic.",
+     "Clearing the whole house first.",
+     "Forgetting that defenders can leave through four different hatches."
+    ],
+    "counter": [
+     {
+      "if": "They hold Attic Middle behind a shield",
+      "do": "Explode it from Attic North or shoot up from Kids"
+     },
+     {
+      "if": "They keep a roamer in Loom or Kids",
+      "do": "Clear the second floor in pairs before you climb"
+     },
+     {
+      "if": "They stack Tractor",
+      "do": "Open Armory from Sewing and plant there"
+     }
+    ]
+   },
+   "defend": {
+    "plan": "Hold Attic Middle as the third site room and send one or two players to the floor below. Up here attackers need time to climb, so delay is worth more than kills.",
+    "walls": [
+     {
+      "what": "Tractor walls toward Attic Middle",
+      "why": "Three soft walls would let attackers choose any angle",
+      "who": "Tractor anchor and one helper"
+     },
+     {
+      "what": "Armory wall toward Attic Middle",
+      "why": "It keeps the second bomb separate once the middle falls",
+      "who": "Armory anchor"
+     },
+     {
+      "what": "Armory hatch to Sewing",
+      "why": "It gives a gun below a clean shot",
+      "who": "Armory anchor"
+     }
+    ],
+    "openings": "Leave one Tractor wall unreinforced and open a low line in it. You need one way to help Attic Middle.",
+    "hatches": "Keep the Tractor hatch as an exit if you play below. Reinforce the Armory one when Sewing is not defended.",
+    "vertical": "The floor of Armory is the weak side. Keep moving when you hear shots under your feet, and shoot down at the first hole.",
+    "intel": "Cameras in Sewing and on Main Stairs warn you early. Attackers cannot reach this floor quietly from everywhere at once.",
+    "deny": "Fire, gas or a drone burst in Tractor from Attic Middle stops a balcony plant.",
+    "area": "Trap Attic North and the balcony door. They are the two outside entries.",
+    "roam": "The second floor is the best roam. Kids, Loom and Sewing all let you climb back by Blue Stairs.",
+    "anchor": "In Tractor stay away from the balcony door. In Armory stay on the Attic Middle side, not over Sewing.",
+    "late": "Hold the plant sound from Attic Middle. Both bombs are one wall away.",
+    "retake": "Go through Attic Middle and Blue Stairs together. For Armory, a third player in Sewing below is very strong.",
+    "solo": "Hold Attic Middle near the Armory wall. You can reach either bomb and leave by Main Stairs.",
+    "mistakes": [
+     "Leaving nobody on the second floor and losing the floor of Armory.",
+     "Reinforcing every Tractor wall and locking yourselves in.",
+     "Fighting from the balcony doors against rifles outside."
+    ],
+    "adapt": [
+     {
+      "if": "They shoot up from Sewing",
+      "do": "Put a trap or a roamer in Sewing"
+     },
+     {
+      "if": "They enter by the balcony",
+      "do": "Move the Tractor anchor to the Attic side and burn the door"
+     },
+     {
+      "if": "They come up both inside stairs",
+      "do": "Hold the landings from Attic Middle with wire"
+     },
+     {
+      "if": "They clear the second floor slowly",
+      "do": "Let them, then bring the roamers home late."
+     }
+    ]
+   },
+   "ops": {
+    "attack": [
+     {
+      "op": "ash",
+      "why": "Breaks a Tractor wall from Attic Middle and moves on."
+     },
+     {
+      "op": "buck",
+      "why": "Shoots holes in the Armory floor while standing in Sewing."
+     },
+     {
+      "op": "hibana",
+      "why": "Opens a reinforced Tractor wall at range."
+     },
+     {
+      "op": "kali",
+      "why": "Long lines in Attic Middle and lances for shields."
+     },
+     {
+      "op": "blackbeard",
+      "why": "Holds an angle on Tractor from the balcony."
+     },
+     {
+      "op": "solid-snake",
+      "why": "Radar in Attic Middle shows who is behind each soft wall."
+     }
+    ],
+    "defend": [
+     {
+      "op": "wamai",
+      "why": "Magnets protect the cover in Attic Middle."
+     },
+     {
+      "op": "mira",
+      "why": "A mirror from Tractor into Attic Middle controls the centre."
+     },
+     {
+      "op": "castle",
+      "why": "Panels close Attic North and slow the climb."
+     },
+     {
+      "op": "jager",
+      "why": "Keeps shields alive against explosives."
+     },
+     {
+      "op": "kapkan",
+      "why": "Traps on the outside doors punish fast entries."
+     },
+     {
+      "op": "valkyrie",
+      "why": "Cameras on the second floor find the players under Armory."
+     }
+    ]
+   },
+   "audio": [
+    {
+     "hear": "Shots or cutting below Armory",
+     "means": "An attacker is in Sewing",
+     "do": "Leave the middle of the room and tell the roamer below."
+    },
+    {
+     "hear": "Footsteps outside near Tractor",
+     "means": "Players gather on the balcony",
+     "do": "Move to the Attic wall and keep the fire for the door."
+    },
+    {
+     "hear": "A hatch falling on the Tractor side",
+     "means": "A teammate left or an attacker opened Closet",
+     "do": "Ask at once, then cover the hole from a corner."
+    },
+    {
+     "hear": "Glass or a door in Attic North",
+     "means": "The long entry has started",
+     "do": "Hold Attic Middle, since Armory and Tractor can wait."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "From which room can attackers shoot up into Armory?",
+     "options": [
+      "Loom",
+      "Sewing",
+      "Laundry",
+      "Master"
+     ],
+     "right": 1,
+     "why": "Armory is over Sewing and its floor is marked as opening a line of sight."
+    },
+    {
+     "q": "How many soft walls does the plan mark between Tractor and Attic Middle?",
+     "options": [
+      "None",
+      "One",
+      "Two",
+      "Three"
+     ],
+     "right": 3,
+     "why": "Three walls are marked, which is why one team cannot reinforce every angle cheaply."
+    },
+    {
+     "q": "Where does a defender land after using the Tractor hatch?",
+     "options": [
+      "Closet",
+      "Loom Balcony",
+      "Sewing",
+      "Kitchen"
+     ],
+     "right": 0,
+     "why": "The hatch in Tractor drops into Closet on the second floor. Another hatch from Loom leads to Kitchen."
+    },
+    {
+     "q": "What makes this site different from the other three?",
+     "options": [
+      "It has one staircase",
+      "No room lies above it",
+      "Both bombs share a wall",
+      "It has no hatches"
+     ],
+     "right": 1,
+     "why": "It is the top floor. It has two bomb-room hatches and the bombs are apart."
+    }
+   ],
+   "sense": [
+    {
+     "side": "attack",
+     "state": "4v3, 1:10 left. You own Sewing and Attic North. Two defenders hold Attic Middle and one is in Tractor.",
+     "ask": "Which bomb do you choose?",
+     "options": [
+      {
+       "do": "Plant in Armory from Attic North",
+       "good": "Sewing covers the planter from below",
+       "bad": "Attic Middle is one soft wall away",
+       "mark": 3
+      },
+      {
+       "do": "Send two to the balcony for Tractor",
+       "good": "Only one defender is there",
+       "bad": "The walk outside is long and visible",
+       "mark": 2
+      },
+      {
+       "do": "Fight for Attic Middle first",
+       "good": "It would decide both bombs",
+       "bad": "Two prepared defenders and little time",
+       "mark": 1
+      }
+     ],
+     "more": "Whether the Armory floor is already open.",
+     "flip": "If a defender still roamed below, the Sewing player would not be safe and Tractor would look better."
+    },
+    {
+     "side": "defend",
+     "state": "4v4, 1:00 left. Attic Middle has been lost. Your roamer is alive in Kids.",
+     "ask": "How should the team use him?",
+     "options": [
+      {
+       "do": "Bring him up Blue Stairs behind Attic Middle",
+       "good": "He attacks the group from behind",
+       "bad": "The stairs may be trapped",
+       "mark": 3
+      },
+      {
+       "do": "Keep him in Sewing to protect Armory",
+       "good": "One bomb becomes safe from below",
+       "bad": "The fight upstairs stays 3v4",
+       "mark": 2
+      },
+      {
+       "do": "Send him outside to the balcony",
+       "good": "Nobody expects it",
+       "bad": "He leaves cover and may arrive too late",
+       "mark": 0
+      }
+     ],
+     "more": "Whether the attackers left a trap on Blue Stairs.",
+     "flip": "If they had left Sewing empty, keeping him below would be a waste."
+    }
+   ],
+   "strategies": [
+    {
+     "id": "hereford-base-armory-tractor-a-cut-the-attic",
+     "name": "Cut the Attic",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "ranked",
+     "level": 2,
+     "evidence": "original",
+     "refs": [],
+     "basis": "Our own plan. On the R6Calls plan Attic Middle touches Armory with one soft wall and Tractor with three.",
+     "summary": "Take Attic Middle from Attic North and Main Stairs. Then each bomb is one wall away and the defenders are split.",
+     "needs": "A clean second floor so nobody comes up behind.",
+     "prep": "Drones check Kids, Sewing and Attic Middle. One goes through the roof hole into Tractor.",
+     "early": "Three climb Outside Stairs, two clear up Main Stairs.",
+     "mid": "Break the cover in Attic Middle and take it from both ends.",
+     "late": "Open the weakest wall and plant beside it.",
+     "turns": [
+      {
+       "if": "Defenders fall into Tractor",
+       "do": "Hold them there and plant Armory"
+      },
+      {
+       "if": "Attic Middle is trapped",
+       "do": "Clear traps from Attic North before the stairs pair enters"
+      }
+     ],
+     "say": [
+      "Attic Middle ours, they went Tractor",
+      "Opening Armory wall, defuser with me"
+     ],
+     "mistakes": [
+      "Turning your back on Blue Stairs.",
+      "Opening a Tractor wall and an Armory wall at the same time."
+     ],
+     "beat": "A roamer who waits in Kids and climbs Blue Stairs late.",
+     "planb": "Drop to Sewing with two and shoot up at Armory.",
+     "why": "Explosives for cover, range for the long room and a stopper for the stairs.",
+     "weak": "Needs the defuser to climb with the main group.",
+     "good": "Teams that play from inside the bomb rooms.",
+     "bans": [
+      {
+       "op": "ash",
+       "swap": "zofia",
+       "change": "Zofia breaks cover and stuns, a little slower"
+      },
+      {
+       "op": "hibana",
+       "swap": "thermite",
+       "change": "Thermite opens one wide door in Tractor"
+      }
+     ],
+     "team": [
+      {
+       "op": "ash",
+       "role": "entry",
+       "gear": "Claymore",
+       "job": "Break cover in Attic Middle and enter.",
+       "also": "Claymore at Main Stairs after the entry.",
+       "prep": "Drone Attic Middle from Attic North.",
+       "early": "Climb first and clear Attic North.",
+       "mid": "Fire a round at the shield and push.",
+       "late": "Hold Tractor through the broken wall.",
+       "say": "Shield gone, entering Attic Middle.",
+       "alt": "zofia",
+       "swap": "Stun the room first, then break the shield."
+      },
+      {
+       "op": "hibana",
+       "role": "breach",
+       "gear": "Stun Grenade",
+       "job": "Open a reinforced Tractor wall from range.",
+       "also": "Flash the opening before the entry.",
+       "prep": "Drone Tractor and see which wall is closed.",
+       "early": "Follow Ash with the pellets ready.",
+       "mid": "Shoot pellets from the Attic North doorway.",
+       "late": "Keep Tractor busy during an Armory plant.",
+       "say": "Tractor wall is open on the left.",
+       "alt": "thermite",
+       "swap": "Carry the charge to the wall and smoke the approach."
+      },
+      {
+       "op": "kali",
+       "role": "support",
+       "gear": "Claymore",
+       "job": "Hold the long line across the attic.",
+       "also": "Lance a device or a wall gadget.",
+       "prep": "Drone Main Stairs to the top.",
+       "early": "Climb Main Stairs behind Gridlock with the rifle ready.",
+       "mid": "Aim down Attic Middle as Ash enters.",
+       "late": "Cover the planter from the far end.",
+       "say": "I have the long line, cross now.",
+       "alt": "glaz",
+       "swap": "Hold the same line through smoke."
+      },
+      {
+       "op": "gridlock",
+       "role": "flank",
+       "gear": "Frag Grenade",
+       "job": "Block Blue Stairs and Main Stairs.",
+       "also": "Frag the corner by the Armory wall.",
+       "prep": "Leave a drone in Ninety to watch the stairs.",
+       "early": "Clear Master Hallway and climb with Kali.",
+       "mid": "Throw stingers at Blue Stairs on this floor.",
+       "late": "Watch the stairs until the round ends.",
+       "say": "Blue Stairs are covered in stingers.",
+       "alt": "nomad",
+       "swap": "Two Airjabs cover both landings."
+      },
+      {
+       "op": "jackal",
+       "role": "flex",
+       "gear": "Smoke Grenade",
+       "job": "Clear the roamer and carry the defuser.",
+       "also": "Smoke the planted side.",
+       "prep": "Track prints in Kids and Sewing.",
+       "early": "Clear the second floor for thirty seconds.",
+       "mid": "Join the group through Attic North.",
+       "late": "Plant in the split bomb room.",
+       "say": "Roamer went down to Foyer.",
+       "alt": "deimos",
+       "swap": "Track him from Kids and climb when he runs."
+      }
+     ]
+    },
+    {
+     "id": "hereford-base-armory-tractor-a-from-the-sewing-box",
+     "name": "From the Sewing Box",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "coordinated",
+     "level": 3,
+     "evidence": "original",
+     "refs": [],
+     "basis": "Our own plan. R6Calls marks the Armory floor over Sewing as opening a line of sight, so the attack begins one floor lower.",
+     "summary": "Take Sewing and open the ceiling. The Armory anchor loses his room and the plant is covered from below.",
+     "needs": "Sewing and Kids cleared, and strong teamwork between two floors.",
+     "prep": "Drones watch Sewing, Kids and Armory. Mark where the Armory bomb sits.",
+     "early": "Three enter Sewing and Kids. Two climb to Attic North.",
+     "mid": "Cut lines in the ceiling, remove devices and let the pair above enter.",
+     "late": "Plant in Armory with a gun below and a gun in Attic North.",
+     "turns": [
+      {
+       "if": "A defender drops into Sewing",
+       "do": "Trade him, then use the open hatch as an extra hole"
+      },
+      {
+       "if": "Armory is empty",
+       "do": "The pair plants at once and the others climb Blue Stairs"
+      }
+     ],
+     "say": [
+      "Holes left and right of the bomb",
+      "Do not cross the middle, I shoot up there"
+     ],
+     "mistakes": [
+      "Shooting your own planter from below.",
+      "Leaving Kids open behind the Sewing group."
+     ],
+     "beat": "A nitro cell dropped through your own hole.",
+     "planb": "Bring the lower group up Blue Stairs and attack Attic Middle.",
+     "why": "Two tools that open ceilings, eyes from below and a good entry pair.",
+     "weak": "Tractor is left alone, so a defence can shift there and wait.",
+     "good": "Armory anchors who stay near the bomb.",
+     "bans": [
+      {
+       "op": "buck",
+       "swap": "maverick",
+       "change": "Maverick cuts thin lines in the hatch and must stay close"
+      },
+      {
+       "op": "grim",
+       "swap": "zero",
+       "change": "Zero's camera sees both sides of the floor"
+      }
+     ],
+     "team": [
+      {
+       "op": "buck",
+       "role": "vertical",
+       "gear": "Stun Grenade",
+       "job": "Open the Armory floor from Sewing.",
+       "also": "Flash the bomb room through a hole.",
+       "prep": "Drone Sewing for a trap or roamer.",
+       "early": "Enter Sewing and clear the hatch corner.",
+       "mid": "Shoot holes on both sides of the bomb.",
+       "late": "Shoot anyone who touches the defuser.",
+       "say": "Holes are open, bomb side is mine.",
+       "alt": "ash",
+       "swap": "Rounds on the ceiling open it, but only a few times."
+      },
+      {
+       "op": "thatcher",
+       "role": "clear",
+       "gear": "Claymore",
+       "job": "Find devices above and shut them off.",
+       "also": "Claymore the Kids door.",
+       "prep": "Drone Armory and count devices near the floor.",
+       "early": "Enter Sewing behind Buck and cover Kids.",
+       "mid": "Scan the ceiling and disable a guarded hatch.",
+       "late": "Watch Blue Stairs from Ninety for a flank.",
+       "say": "Two devices above, both off.",
+       "alt": "iq",
+       "swap": "Point the scanner at the ceiling and shoot through holes."
+      },
+      {
+       "op": "grim",
+       "role": "intel",
+       "gear": "Hard Breach Charge",
+       "job": "Find who runs from the holes.",
+       "also": "Open the Armory hatch with the charge.",
+       "prep": "Leave a drone in Attic North.",
+       "early": "Hold Kids and watch the stairs.",
+       "mid": "Fire bees up through the hole.",
+       "late": "Call when Attic Middle moves toward the bomb.",
+       "say": "He is on the Attic wall.",
+       "alt": "zero",
+       "swap": "Shoot a camera into the ceiling and watch the room."
+      },
+      {
+       "op": "ying",
+       "role": "entry",
+       "gear": "Smoke Grenade",
+       "job": "Enter Armory from Attic North after the holes open.",
+       "also": "Smoke the wall to Attic Middle.",
+       "prep": "Drone Attic North for door traps.",
+       "early": "Climb Outside Stairs with Montagne and wait.",
+       "mid": "Throw a candela when the shooting starts below.",
+       "late": "Clear Armory and face Attic Middle.",
+       "say": "Armory blind, going in.",
+       "alt": "iana",
+       "swap": "Hologram first, then smoke for the plant."
+      },
+      {
+       "op": "montagne",
+       "role": "support",
+       "gear": "Impact EMP Grenade",
+       "job": "Cover the planter from Attic Middle.",
+       "also": "EMP a device at the Armory door.",
+       "prep": "Drone the door to Armory from Attic North.",
+       "early": "Hold Attic North with Ying until the call.",
+       "mid": "Enter second and extend toward Attic Middle.",
+       "late": "Stay between the wall and the planter.",
+       "say": "Shield faces Attic, start the plant.",
+       "alt": "rauora",
+       "swap": "Fire a panel into the door and plant behind it."
+      }
+     ]
+    },
+    {
+     "id": "hereford-base-armory-tractor-a-harvest-balcony",
+     "name": "Harvest Balcony",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "beginner",
+     "level": 1,
+     "evidence": "original",
+     "refs": [],
+     "basis": "Our own plan. Tractor Balcony is next to Tractor and Main Stairs on the R6Calls plan, which allows a simple two-way attack.",
+     "summary": "Two hold the balcony, three walk up Main Stairs. Everyone attacks Tractor and forgets Armory.",
+     "needs": "Main Stairs checked floor by floor.",
+     "prep": "Drones go up Main Stairs and into Tractor.",
+     "early": "Two climb outside to the balcony. Three clear the stairs side of each floor.",
+     "mid": "Break the balcony door and shoot, then open the wall by the stairs or Attic Middle.",
+     "late": "Smoke Tractor and plant on the balcony side.",
+     "turns": [
+      {
+       "if": "Tractor sends help to Attic Middle",
+       "do": "The balcony pair enters early"
+      },
+      {
+       "if": "The balcony is burning",
+       "do": "Wait and let the inside group go first"
+      }
+     ],
+     "say": [
+      "Balcony ready, breaking the door",
+      "Tractor clear, smoke and plant"
+     ],
+     "mistakes": [
+      "Standing in front of the balcony door.",
+      "Clearing rooms on the far side of the house."
+     ],
+     "beat": "A strong hold in Attic Middle that shoots both groups from the side.",
+     "planb": "Take Attic Middle with the three inside and hit Tractor through a soft wall.",
+     "why": "Rifles with shields, simple grenades and a scan.",
+     "weak": "Armory defenders are free to rotate.",
+     "good": "Teams that forget to trap the balcony door.",
+     "bans": [
+      {
+       "op": "blackbeard",
+       "swap": "osa",
+       "change": "Osa's shield covers the whole door"
+      },
+      {
+       "op": "flores",
+       "swap": "capitao",
+       "change": "Fire bolts clear the anchor from his corner"
+      }
+     ],
+     "team": [
+      {
+       "op": "blackbeard",
+       "role": "entry",
+       "gear": "Claymore",
+       "job": "Hold the balcony door with the shield.",
+       "also": "Claymore the outside approach.",
+       "prep": "Drone Tractor through the roof hole.",
+       "early": "Climb to the balcony once the outside is clear.",
+       "mid": "Break the door and fight from its edge.",
+       "late": "Enter Tractor behind the smoke and guard the planter.",
+       "say": "Balcony door open, one by the wall.",
+       "alt": "osa",
+       "swap": "Set the clear shield in the doorway and hold."
+      },
+      {
+       "op": "lion",
+       "role": "intel",
+       "gear": "Frag Grenade",
+       "job": "Scan before each group enters Tractor.",
+       "also": "Frag the corner of Tractor.",
+       "prep": "Leave a drone in Attic Middle.",
+       "early": "Follow the stairs group and check each landing.",
+       "mid": "Scan when the balcony door breaks.",
+       "late": "Scan again for the plant if they rotate.",
+       "say": "Scan on, shoot what moves.",
+       "alt": "dokkaebi",
+       "swap": "Send a payload to the anchor before the door breaks."
+      },
+      {
+       "op": "flores",
+       "role": "clear",
+       "gear": "Claymore",
+       "job": "Destroy traps and shields inside Tractor.",
+       "also": "Claymore Main Stairs below you.",
+       "prep": "Drone Main Stairs for wire and traps.",
+       "early": "Send an explosive drone up first.",
+       "mid": "Explode one drone in Tractor behind their cover.",
+       "late": "Hold Attic Middle from the stairs.",
+       "say": "Tractor shield destroyed.",
+       "alt": "capitao",
+       "swap": "Burn the corner that the shield protects."
+      },
+      {
+       "op": "finka",
+       "role": "second",
+       "gear": "Smoke Grenade",
+       "job": "Lead the stairs group and boost everyone.",
+       "also": "Smoke Tractor for the planter.",
+       "prep": "Drone the third-floor landing at Main Stairs.",
+       "early": "Clear Laundry's door and climb with Striker.",
+       "mid": "Boost when both groups enter Tractor.",
+       "late": "Smoke the wall to Attic Middle.",
+       "say": "Boost, stairs group entering.",
+       "alt": "sledge",
+       "swap": "Hammer the soft wall and trade for the balcony."
+      },
+      {
+       "op": "striker",
+       "role": "support",
+       "gear": "Hard Breach Charge",
+       "job": "Open a Tractor wall if it is closed.",
+       "also": "Smoke as the second gadget.",
+       "prep": "Drone the wall near Main Stairs.",
+       "early": "Stay behind Finka on the stairs.",
+       "mid": "Place the charge on the reinforced wall.",
+       "late": "Plant on the balcony side of Tractor.",
+       "say": "Wall charge ready on Tractor.",
+       "alt": "ace",
+       "swap": "Throw a canister and keep two for later."
+      }
+     ]
+    },
+    {
+     "id": "hereford-base-armory-tractor-d-centre-aisle",
+     "name": "Centre Aisle",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "ranked",
+     "level": 2,
+     "evidence": "original",
+     "refs": [],
+     "basis": "Our own plan. Attic Middle lies between the two bombs on the R6Calls plan, with soft walls to both.",
+     "summary": "Three players hold Attic Middle and the bombs stay almost empty. Any plant is then attacked through a wall.",
+     "needs": "Cover that survives grenades.",
+     "prep": "Reinforce two of three Tractor walls. Put a shield and grenade catchers in Attic Middle.",
+     "early": "Three in the middle, one in Tractor, one below in Kids.",
+     "mid": "The player from Kids comes up Blue Stairs before the attackers block them.",
+     "late": "Swing the plant through the open wall with two players.",
+     "turns": [
+      {
+       "if": "The middle cover breaks",
+       "do": "Split into both bombs and keep crossfires through the walls"
+      },
+      {
+       "if": "They start below Armory",
+       "do": "The Kids player goes to Sewing"
+      }
+     ],
+     "say": [
+      "Middle still holds, Attic North two",
+      "Shield broken, going Tractor"
+     ],
+     "mistakes": [
+      "Standing behind the shield with no way out.",
+      "Using the open wall as the only cover."
+     ],
+     "beat": "A lance or explosive drone followed by a push from two ends.",
+     "planb": "Hold Tractor with three and leave Armory for a retake.",
+     "why": "Shields and catchers in a long room and one roamer under the floor.",
+     "weak": "The outside doors are only watched, not blocked.",
+     "good": "Attackers who lack explosives.",
+     "bans": [
+      {
+       "op": "jager",
+       "swap": "wamai",
+       "change": "Magnets catch the same grenades and can be moved"
+      },
+      {
+       "op": "goyo",
+       "swap": "tachanka",
+       "change": "Fire launched from the middle covers both bombs"
+      }
+     ],
+     "team": [
+      {
+       "op": "jager",
+       "role": "support",
+       "gear": "Observation Blocker",
+       "job": "Protect the cover in Attic Middle.",
+       "also": "Block a drone path from Main Stairs.",
+       "prep": "ADS on each side of the shield.",
+       "early": "Hold the Main Stairs end of the attic.",
+       "mid": "Watch for an explosive drone and shoot it.",
+       "late": "Swing Tractor through the open wall with Goyo.",
+       "say": "One ADS left on the north side.",
+       "alt": "wamai",
+       "swap": "Throw magnets on the ceiling where they are hard to hit."
+      },
+      {
+       "op": "denari",
+       "role": "area",
+       "gear": "Deployable Shield",
+       "job": "Place the shield and link lasers behind it.",
+       "also": "Laser the Attic North door.",
+       "prep": "Shield in the middle, lasers at two doors.",
+       "early": "Hold Attic North from the shield.",
+       "mid": "Pull connectors back when a door falls.",
+       "late": "Laser the way to the defuser.",
+       "say": "Laser broken, Attic North.",
+       "alt": "frost",
+       "swap": "Use her shield and mats behind the outside doors."
+      },
+      {
+       "op": "goyo",
+       "role": "deny",
+       "gear": "Impact Grenade",
+       "job": "Burn a plant in either bomb room.",
+       "also": "Open the low line into Tractor.",
+       "prep": "One canister in each bomb room.",
+       "early": "Stay in the middle by the Armory wall.",
+       "mid": "Do not waste fire on the first noise.",
+       "late": "Shoot the canister when the plant starts.",
+       "say": "Fire in Armory, swing after it.",
+       "alt": "tachanka",
+       "swap": "Launch grenades through the open wall."
+      },
+      {
+       "op": "vigil",
+       "role": "roam",
+       "gear": "Bulletproof Camera",
+       "job": "Watch Kids and Sewing below the site.",
+       "also": "Camera on the Sewing windows.",
+       "prep": "Place the camera, then hide in Kids.",
+       "early": "Shoot one player and move to Ninety.",
+       "mid": "Return by Blue Stairs before 1:10.",
+       "late": "Hold the Blue Stairs landing behind the middle.",
+       "say": "Two in Sewing, going up.",
+       "alt": "oryx",
+       "swap": "Climb through the Armory hatch in place of the stairs."
+      },
+      {
+       "op": "warden",
+       "role": "anchor",
+       "gear": "Deployable Shield",
+       "job": "Hold Tractor against flashes and smoke.",
+       "also": "Shield the balcony line.",
+       "prep": "Reinforce Tractor's outer pair of walls.",
+       "early": "Watch the balcony door from the side.",
+       "mid": "Use the glasses when they throw smoke.",
+       "late": "Stay alive until the middle swings.",
+       "say": "Balcony, one in the smoke.",
+       "alt": "doc",
+       "swap": "Heal the middle group and hold Tractor."
+      }
+     ]
+    },
+    {
+     "id": "hereford-base-armory-tractor-d-downstairs-neighbours",
+     "name": "Downstairs Neighbours",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "coordinated",
+     "level": 3,
+     "evidence": "original",
+     "refs": [],
+     "basis": "Our own plan. Sewing, Closet and Kids lie under the site on the R6Calls plan, and two bomb-room hatches lead down to them.",
+     "summary": "Start most of the team on the second floor. Attackers who want the ceiling of Sewing meet you first.",
+     "needs": "Open hatches for quick movement and a clear signal to climb.",
+     "prep": "Open the Tractor and Armory hatches yourself. Reinforce Tractor toward Attic Middle.",
+     "early": "Three on the second floor in Sewing, Kids and Loom. Two upstairs.",
+     "mid": "Fight attackers on their way up and climb by Blue Stairs when it gets late.",
+     "late": "Hold bombs from above and one hatch from below.",
+     "turns": [
+      {
+       "if": "Everyone climbs outside",
+       "do": "Return at once by both inside stairs"
+      },
+      {
+       "if": "Two attackers die below",
+       "do": "Stay down for one more fight"
+      }
+     ],
+     "say": [
+      "Second floor, two at Ninety",
+      "They skipped us, climb now"
+     ],
+     "mistakes": [
+      "Two players in Sewing when the attack is outside.",
+      "Forgetting that attackers can use your open hatches."
+     ],
+     "beat": "A team that goes straight to the balcony and Attic North.",
+     "planb": "Leave one player in Sewing and hold a normal attic.",
+     "why": "Quick, silent or tricky operators below and two who can hold alone above.",
+     "weak": "The site is thin against an outside rush.",
+     "good": "Slow teams that clear from the bottom.",
+     "bans": [
+      {
+       "op": "oryx",
+       "swap": "ela",
+       "change": "Ela leaves mines and climbs by stairs"
+      },
+      {
+       "op": "caveira",
+       "swap": "vigil",
+       "change": "Vigil fights at range without the interrogation"
+      }
+     ],
+     "team": [
+      {
+       "op": "oryx",
+       "role": "roam",
+       "gear": "Proximity Alarm",
+       "job": "Use the open hatches both ways.",
+       "also": "Alarm on Main Stairs.",
+       "prep": "Open the Tractor hatch into Closet.",
+       "early": "Play Closet and Loom with quick peeks.",
+       "mid": "Climb back when you are chased.",
+       "late": "Swing Tractor from the hatch in Closet.",
+       "say": "Closet, climbing back up.",
+       "alt": "ela",
+       "swap": "Leave mines in Closet and walk up Blue Stairs."
+      },
+      {
+       "op": "caveira",
+       "role": "flex",
+       "gear": "Proximity Alarm",
+       "job": "Punish single attackers in Sewing and Kids.",
+       "also": "Alarm near the Sewing window.",
+       "prep": "Alarm in Sewing, then hide in Kids.",
+       "early": "Let the first attacker pass and take the second.",
+       "mid": "Interrogate only when Oryx is close by.",
+       "late": "Go up Blue Stairs and hold Armory.",
+       "say": "He is down in Sewing, need ten seconds.",
+       "alt": "vigil",
+       "swap": "Fight through the Kids wall from range."
+      },
+      {
+       "op": "alibi",
+       "role": "shallow",
+       "gear": "Observation Blocker",
+       "job": "Protect Kids and the stairs with holograms.",
+       "also": "Block the drone view from Ninety into Kids.",
+       "prep": "Holograms on Blue Stairs and in Ninety.",
+       "early": "Stand in Kids behind the soft wall.",
+       "mid": "Climb when a hologram is destroyed.",
+       "late": "Hold Attic Middle near Blue Stairs.",
+       "say": "Hologram on Blue Stairs got shot.",
+       "alt": "thorn",
+       "swap": "Shells on the stairs punish the climb."
+      },
+      {
+       "op": "mira",
+       "role": "anchor",
+       "gear": "Nitro Cell",
+       "job": "Hold Tractor with a mirror into the middle.",
+       "also": "Nitro the balcony door.",
+       "prep": "Mirror from Tractor to Attic Middle.",
+       "early": "Watch the middle and call the climb.",
+       "mid": "Stay off the balcony line behind the mirror wall.",
+       "late": "Swing Attic Middle with the nitro cell.",
+       "say": "Mirror sees two in the middle.",
+       "alt": "mute",
+       "swap": "Jam the balcony door and listen instead of looking."
+      },
+      {
+       "op": "thunderbird",
+       "role": "anchor2",
+       "gear": "Barbed Wire",
+       "job": "Hold Armory and heal the climbers.",
+       "also": "Wire Attic North.",
+       "prep": "Stations beside the Armory hatch and Blue Stairs.",
+       "early": "Hold Armory from the Attic Middle wall.",
+       "mid": "Watch Attic North and call it early.",
+       "late": "Stay beside a station and trade.",
+       "say": "Station at the Armory hatch.",
+       "alt": "rook",
+       "swap": "Armor for everybody before they go down."
+      }
+     ]
+    },
+    {
+     "id": "hereford-base-armory-tractor-d-closed-loft",
+     "name": "Closed Loft",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "beginner",
+     "level": 1,
+     "evidence": "original",
+     "refs": [],
+     "basis": "Our own plan. Outside Stairs, the balconies and two inside stairs are the ways up on the R6Calls plan, and each can be slowed.",
+     "summary": "Stay on the third floor, block the doors and force the attackers to spend time on every one.",
+     "needs": "Traps on doors, not in the middle of rooms.",
+     "prep": "Panel or trap Attic North, the balcony door and both landings.",
+     "early": "Two in Tractor, two in Armory, one in Attic Middle.",
+     "mid": "The middle player names the door that is being opened.",
+     "late": "Hold bombs in pairs and swing through the open wall.",
+     "turns": [
+      {
+       "if": "The floor of Armory opens",
+       "do": "The pair moves into Attic Middle"
+      },
+      {
+       "if": "Both outside doors are opened",
+       "do": "The middle player steps back to Tractor"
+      }
+     ],
+     "say": [
+      "Panel Attic North, tools on it",
+      "Armory floor open, coming middle"
+     ],
+     "mistakes": [
+      "Going down to look for attackers.",
+      "Standing over Sewing after the first hole."
+     ],
+     "beat": "A quiet team that opens all doors and then flashes together.",
+     "planb": "Let Armory go and hold Tractor with everybody.",
+     "why": "Door blockers, traps and cameras for players who like clear jobs.",
+     "weak": "No one stops the vertical attack from Sewing.",
+     "good": "Fast climbs and balcony rushes.",
+     "bans": [
+      {
+       "op": "castle",
+       "swap": "aruni",
+       "change": "Gates sting at doors but let people through"
+      },
+      {
+       "op": "kapkan",
+       "swap": "lesion",
+       "change": "Mines on the landings replace door traps"
+      }
+     ],
+     "team": [
+      {
+       "op": "castle",
+       "role": "support",
+       "gear": "Proximity Alarm",
+       "job": "Panel the outside doors and hold Tractor.",
+       "also": "Alarm on Main Stairs.",
+       "prep": "Panels on Attic North and the balcony door.",
+       "early": "Hold Tractor away from the balcony.",
+       "mid": "Reinforce a second wall while they cut.",
+       "late": "Stay with your partner in Tractor.",
+       "say": "They are cutting the balcony panel.",
+       "alt": "aruni",
+       "swap": "Gate the same doors and shoot when a gate goes down."
+      },
+      {
+       "op": "kapkan",
+       "role": "area",
+       "gear": "Barbed Wire",
+       "job": "Trap both stair landings on the top floor.",
+       "also": "Wire Blue Stairs on the third floor.",
+       "prep": "Traps on the landing doors, low and hidden.",
+       "early": "Hold Armory near Attic Middle with Smoke.",
+       "mid": "Shoot a player hurt by a trap.",
+       "late": "Hold Armory from the middle wall.",
+       "say": "Trap at Main Stairs, one hurt.",
+       "alt": "lesion",
+       "swap": "Mines on the top steps slow them longer."
+      },
+      {
+       "op": "valkyrie",
+       "role": "intel",
+       "gear": "Impact Grenade",
+       "job": "Give the team eyes on the second floor.",
+       "also": "Open the Tractor low line.",
+       "prep": "Cameras in Sewing, Ninety and outside.",
+       "early": "Stand in Attic Middle and call entries.",
+       "mid": "Tell Armory if someone is below.",
+       "late": "Watch the defuser and call the bomb.",
+       "say": "One in Sewing, he looks up.",
+       "alt": "echo",
+       "swap": "A Yokai in Sewing and one in Attic North."
+      },
+      {
+       "op": "rook",
+       "role": "anchor",
+       "gear": "Nitro Cell",
+       "job": "Hold Tractor with Castle and give armor.",
+       "also": "Nitro the Tractor planter.",
+       "prep": "Armor first, then reinforce Tractor toward the attic.",
+       "early": "Hold the wall line to Attic Middle.",
+       "mid": "Stay low when the balcony door opens.",
+       "late": "Throw the nitro cell at the balcony side.",
+       "say": "Armor is in Attic Middle.",
+       "alt": "doc",
+       "swap": "Heal your partner and hold the same line."
+      },
+      {
+       "op": "smoke",
+       "role": "anchor2",
+       "gear": "Proximity Alarm",
+       "job": "Hold Armory and gas the plant.",
+       "also": "Alarm at Attic North.",
+       "prep": "Reinforce the Armory hatch above Sewing.",
+       "early": "Watch Attic North from the middle wall.",
+       "mid": "Leave the bomb if the floor opens.",
+       "late": "Gas Armory from Attic Middle when they plant.",
+       "say": "Gas ready for Armory.",
+       "alt": "melusi",
+       "swap": "A Banshee at Attic North slows the same push."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "ubi-hereford",
+   "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/maps/hereford-base",
+   "kind": "official",
+   "claim": "Official map page. It lists no standard playlist for Hereford Base now.",
+   "accessed": "2026-12-31"
+  },
+  {
+   "id": "ubi-grimsky",
+   "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/seasons/grimsky",
+   "kind": "official",
+   "claim": "The September 2018 rebuild gave the map larger floors, more breakable floors and walls, and new stairs and hatches.",
+   "accessed": "2026-12-31"
+  },
+  {
+   "id": "sense-map",
+   "url": "https://senseos.gg/wiki/rainbow-six-siege/interactive-map/",
+   "kind": "community",
+   "claim": "Floor plans from R6Calls with the four site pairs, hatches, breakable walls and floors that open a line of sight.",
+   "accessed": "2026-12-31"
+  },
+  {
+   "id": "sense-reworks",
+   "url": "https://senseos.gg/guides/rainbow-six-siege/map-reworks/",
+   "kind": "guide",
+   "claim": "Lists the 2018 rework as the latest one for Hereford Base.",
+   "accessed": "2026-12-31"
+  },
+  {
+   "id": "gamecoach",
+   "url": "https://gamecoach.gg/games/r6siege/hereford-base",
+   "kind": "community",
+   "claim": "Plan updated in November 2026 that lists the same four site pairs, one on each floor.",
+   "accessed": "2026-12-31"
+  }
+ ],
+ "unsure": [
+  "The plan does not tell windows from doors on the outside walls, so check each outside opening in a custom game before you place a trap there.",
+  "The Kitchen floor over Fermentation, the Laundry floor over Dining and the Attic Middle floor over Master are not marked as opening a line of sight. No plan depends on shooting through them.",
+  "The Tractor floor is not marked either, apart from its hatch.",
+  "The way between the basement Barn area and the first floor was not confirmed, so no plan uses it.",
+  "Changes made only for limited events were not studied."
+ ],
+ "checked": "2026-12-31"
+}

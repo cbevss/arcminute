@@ -1,0 +1,4753 @@
+{
+ "schema": "arcminute.siege-map/1",
+ "id": "kanal",
+ "name": "Kanal",
+ "about": "Kanal is a pair of harbour buildings in Hamburg joined by two bridges. The west building has the coast guard rooms and the basement site, and the east building has Security, Map, Radar and Server. Because every rotation between the buildings uses a bridge, the side that watches the bridges decides who arrives in time.",
+ "version": "Layout from the 2019 rework (Ember Rise). Modernised in June 2026 with new visuals and breakable objects (Y11S2)",
+ "floors": [
+  {
+   "id": "B",
+   "name": "Basement",
+   "rooms": [
+    {
+     "name": "Kayaks",
+     "alt": [
+      "Kayak",
+      "Kayak Room"
+     ],
+     "note": "Bomb room. Doors to Diving Room and the corridor, soft ceiling."
+    },
+    {
+     "name": "Supply Room",
+     "alt": [
+      "Boat Supplies",
+      "Supply"
+     ],
+     "note": "Bomb room. Doors to Pipes and the corridor, soft ceiling."
+    },
+    {
+     "name": "Supply Room Corridor",
+     "alt": [
+      "Basement Corridor",
+      "Trench"
+     ],
+     "note": "Runs along the east side of both bomb rooms. Has an outside door at its south end."
+    },
+    {
+     "name": "Diving Room",
+     "alt": [
+      "Scuba",
+      "Diving"
+     ],
+     "note": "North of Kayaks, with a wide outside opening."
+    },
+    {
+     "name": "Pipes",
+     "alt": [
+      "Pipe Room"
+     ],
+     "note": "Small room south of Supply Room."
+    },
+    {
+     "name": "Locker Room",
+     "alt": [
+      "Lockers"
+     ],
+     "note": "North-east room with an outside opening. A hatch from Lounge drops into it."
+    },
+    {
+     "name": "Shower Corridor",
+     "alt": [
+      "Showers"
+     ],
+     "note": "Links Locker Room, Bathroom and the stairs."
+    },
+    {
+     "name": "Bathroom",
+     "alt": [],
+     "note": "South-east corner of the basement."
+    }
+   ]
+  },
+  {
+   "id": "1F",
+   "name": "First floor",
+   "rooms": [
+    {
+     "name": "Coast Guard Meeting Room",
+     "alt": [
+      "Coast Guard",
+      "Meeting Room"
+     ],
+     "note": "Bomb room in the west building. Its hatch drops into Supply Room."
+    },
+    {
+     "name": "Lounge",
+     "alt": [
+      "Gym"
+     ],
+     "note": "Bomb room on the canal side, across the corridor from Coast Guard Meeting Room."
+    },
+    {
+     "name": "Coast Guard Corridor",
+     "alt": [
+      "Meeting Hallway"
+     ],
+     "note": "Hallway between the two west bomb rooms."
+    },
+    {
+     "name": "Radio Room",
+     "alt": [
+      "Radio"
+     ],
+     "note": "North-west room over Kayaks with an outside window."
+    },
+    {
+     "name": "Radio Room Hallway",
+     "alt": [
+      "Radio Hall"
+     ],
+     "note": "North hallway with an outside opening."
+    },
+    {
+     "name": "Archives",
+     "alt": [],
+     "note": "South-west room next to the meeting room."
+    },
+    {
+     "name": "Reception",
+     "alt": [],
+     "note": "South entrance with three outside openings."
+    },
+    {
+     "name": "Vending",
+     "alt": [],
+     "note": "Small area north of Lounge by Blue Stairs."
+    },
+    {
+     "name": "White Stairs",
+     "alt": [
+      "Main Stairs"
+     ],
+     "note": "Joins all three levels of the west building."
+    },
+    {
+     "name": "Yellow Stairs",
+     "alt": [
+      "Diving Stairs"
+     ],
+     "note": "Joins Diving Room and the Radio side."
+    },
+    {
+     "name": "Blue Stairs",
+     "alt": [
+      "Printer Stairs"
+     ],
+     "note": "Joins the Vending side and Printer Room."
+    },
+    {
+     "name": "Lower Bridge",
+     "alt": [
+      "Old Bridge"
+     ],
+     "note": "First floor bridge from the west corridor to Model Room."
+    },
+    {
+     "name": "Security Room",
+     "alt": [
+      "Security"
+     ],
+     "note": "Bomb room in the east building with a hatch in the ceiling."
+    },
+    {
+     "name": "Map Room",
+     "alt": [
+      "Map"
+     ],
+     "note": "Bomb room between Projector Room and Kitchen."
+    },
+    {
+     "name": "Map Room Corridor",
+     "alt": [
+      "Map Corridor"
+     ],
+     "note": "Hallway south of Map Room."
+    },
+    {
+     "name": "Projector Room",
+     "alt": [
+      "Projector"
+     ],
+     "note": "West of Map Room with an outside window over the canal."
+    },
+    {
+     "name": "Kitchen",
+     "alt": [],
+     "note": "East of Map Room. A hatch from Server Room drops into it."
+    },
+    {
+     "name": "Model Room",
+     "alt": [
+      "Model"
+     ],
+     "note": "East end of Lower Bridge and the only door to Security Room from the south."
+    },
+    {
+     "name": "Museum",
+     "alt": [],
+     "note": "South-east entrance room."
+    },
+    {
+     "name": "Construction Entrance",
+     "alt": [
+      "Construction"
+     ],
+     "note": "East entrance by Kitchen."
+    },
+    {
+     "name": "Red Stairs",
+     "alt": [],
+     "note": "South-east stairs."
+    },
+    {
+     "name": "Green Stairs",
+     "alt": [],
+     "note": "North-east stairs near Kitchen."
+    }
+   ]
+  },
+  {
+   "id": "2F",
+   "name": "Second floor",
+   "rooms": [
+    {
+     "name": "Radar Room",
+     "alt": [
+      "Radar"
+     ],
+     "note": "Bomb room over Security Room and part of Map Room."
+    },
+    {
+     "name": "Server Room",
+     "alt": [
+      "Server",
+      "Servers"
+     ],
+     "note": "Bomb room over Map Room and Kitchen."
+    },
+    {
+     "name": "Control Room",
+     "alt": [
+      "Control"
+     ],
+     "note": "North room that touches both bomb rooms and Upper Bridge."
+    },
+    {
+     "name": "Control Room Hallway",
+     "alt": [
+      "Radar Corridor",
+      "Control Corridor"
+     ],
+     "note": "South hallway with an outside window."
+    },
+    {
+     "name": "Server Room Corridor",
+     "alt": [
+      "Server Corridor"
+     ],
+     "note": "East hallway with an outside door."
+    },
+    {
+     "name": "Renovations",
+     "alt": [
+      "Killbox"
+     ],
+     "note": "South of Radar Room. Has a soft outside wall and a hatch to Security Room."
+    },
+    {
+     "name": "Upper Bridge",
+     "alt": [
+      "Skybridge"
+     ],
+     "note": "Second floor bridge from Printer Room to Control Room."
+    },
+    {
+     "name": "Printer Room",
+     "alt": [
+      "Printer"
+     ],
+     "note": "West end of Upper Bridge, over part of Lounge."
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": "Kayaks",
+   "to": "Radio Room",
+   "kind": "above",
+   "note": "Most of the Kayaks ceiling is soft, including over the bomb."
+  },
+  {
+   "from": "Kayaks",
+   "to": "Coast Guard Meeting Room",
+   "kind": "above",
+   "note": "The north part of the meeting room floor opens onto Kayaks."
+  },
+  {
+   "from": "Supply Room",
+   "to": "Coast Guard Meeting Room",
+   "kind": "above",
+   "note": "Nearly the whole ceiling is soft, including over the bomb."
+  },
+  {
+   "from": "Supply Room",
+   "to": "Archives",
+   "kind": "above",
+   "note": "The south edge of Supply Room opens from Archives."
+  },
+  {
+   "from": "Supply Room",
+   "to": "Coast Guard Meeting Room",
+   "kind": "hatch",
+   "note": "Coast Guard hatch."
+  },
+  {
+   "from": "Locker Room",
+   "to": "Lounge",
+   "kind": "above",
+   "note": "The Lounge floor is soft over Locker Room, including under the Lounge bomb."
+  },
+  {
+   "from": "Locker Room",
+   "to": "Lounge",
+   "kind": "hatch",
+   "note": "Lounge hatch."
+  },
+  {
+   "from": "Lounge",
+   "to": "Printer Room",
+   "kind": "above",
+   "note": "Soft over part of Lounge, but not over the bomb."
+  },
+  {
+   "from": "Security Room",
+   "to": "Radar Room",
+   "kind": "above",
+   "note": "The Radar Room floor is fully soft."
+  },
+  {
+   "from": "Security Room",
+   "to": "Renovations",
+   "kind": "above",
+   "note": "Soft floor over the south of Security Room."
+  },
+  {
+   "from": "Security Room",
+   "to": "Renovations",
+   "kind": "hatch",
+   "note": "Renovations hatch."
+  },
+  {
+   "from": "Map Room",
+   "to": "Server Room",
+   "kind": "above",
+   "note": "Soft over most of Map Room, including the bomb."
+  },
+  {
+   "from": "Map Room",
+   "to": "Radar Room",
+   "kind": "above",
+   "note": "The east side of Radar Room covers part of Map Room."
+  },
+  {
+   "from": "Kitchen",
+   "to": "Server Room",
+   "kind": "above",
+   "note": "The east side of Server Room covers Kitchen."
+  },
+  {
+   "from": "Kitchen",
+   "to": "Server Room",
+   "kind": "hatch",
+   "note": "Server hatch."
+  },
+  {
+   "from": "Diving Room",
+   "to": "Yellow Stairs",
+   "kind": "stairs",
+   "note": "Yellow Stairs."
+  },
+  {
+   "from": "Supply Room Corridor",
+   "to": "White Stairs",
+   "kind": "stairs",
+   "note": "White Stairs reach the basement corridor."
+  },
+  {
+   "from": "Blue Stairs",
+   "to": "Printer Room",
+   "kind": "stairs",
+   "note": "Blue Stairs."
+  },
+  {
+   "from": "Green Stairs",
+   "to": "Server Room Corridor",
+   "kind": "stairs",
+   "note": "Green Stairs."
+  },
+  {
+   "from": "Red Stairs",
+   "to": "Control Room Hallway",
+   "kind": "stairs",
+   "note": "Red Stairs."
+  }
+ ],
+ "spawns": [
+  "Construction Site",
+  "Floating Dock",
+  "Sailboats"
+ ],
+ "sites": [
+  {
+   "id": "kanal-kayaks-supply",
+   "name": "Kayaks / Supply Room",
+   "floor": "B",
+   "rooms": [
+    "Kayaks",
+    "Supply Room"
+   ],
+   "overview": "Kanal's basement site has solid ground but almost no safe ceiling. Coast Guard Meeting Room, Radio Room and Archives open onto both bombs, so the real fight is one floor up. Attackers who own the west first floor can shoot at every anchor before anyone opens a basement wall.",
+   "key": [
+    "Coast Guard Meeting Room above. It has the hatch into Supply Room and soft floor over both bomb rooms.",
+    "Radio Room above. Its floor opens over the Kayaks bomb, and Yellow Stairs are close by.",
+    "Supply Room Corridor. It touches a soft wall and a door of each bomb room, plus White Stairs and an outside door.",
+    "Diving Room. It has a wide outside opening, a door and a soft wall into Kayaks, and the foot of Yellow Stairs.",
+    "Pipes. This small room is the quiet way into Supply Room from the south.",
+    "Locker Room. The Lounge hatch drops here, one step from the corridor."
+   ],
+   "attack": {
+    "mistakes": [
+     "Rushing Diving Room with five while three defenders wait above and drop behind.",
+     "Opening one large hole and standing over it. Small holes in several places are safer.",
+     "Ignoring Pipes. Its player sees the back of anyone who walks into Supply Room."
+    ],
+    "counter": [
+     {
+      "if": "If both hatches are reinforced",
+      "do": "Leave them. The soft floor beside them is large enough for guns and grenades."
+     },
+     {
+      "if": "If the defence plays Lounge and Radio Room",
+      "do": "Split. One pair pins Lounge from outside windows while three clear Radio Room."
+     },
+     {
+      "if": "If a camera or drone watches from the ceiling of Kayaks",
+      "do": "Shoot it from above before the planter goes in."
+     }
+    ],
+    "plan": "Win the first floor of the west building, then open the floor over both bombs. Send one group to Diving Room and keep the corridor door busy. Plant in Kayaks with Diving Room behind you.",
+    "intel": "Drone the first floor before the basement. Look at Coast Guard Meeting Room, Radio Room and Lounge, since that is where the roamers wait.",
+    "entry": "Reception and the Radio Room side give a quick way into the first floor. Diving Room, Locker Room and the corridor each have their own outside opening for the basement group.",
+    "utility": "Look for claws or jammers on the Diving Room wall and near the Coast Guard hatch. Grenades through the Archives and meeting room floor clear shields in Supply Room.",
+    "breach": "The Diving Room wall into Kayaks is the best breach because the group can stay near an exit. The corridor walls are closer to the stairs and harder to hold.",
+    "vertical": "This is the strongest part of the attack. Nearly all of both ceilings opens, so two players above can cover a plant without going down.",
+    "flank": "Defenders return over Lower Bridge or down White Stairs. Trap the corridor in front of Reception and listen for Blue Stairs.",
+    "time": "First floor clear by 1:45, holes open by 1:20 and the Diving Room wall by 1:00. Do not go downstairs before the holes are open.",
+    "plant": "Kayaks bomb is in the south-west corner and can be covered from Radio Room and the meeting room. Smoke the shared door before you kneel.",
+    "post": "Stay upstairs and in Diving Room. A defuser in Kayaks can be shot through the floor without giving anyone a target.",
+    "switch": "If the first floor fight is lost, enter by Diving Room and the south corridor door together. The defenders who won are now a floor too high.",
+    "solo": "Get into Archives with a tool that breaks floors. It covers the south of Supply Room and is rarely checked."
+   },
+   "defend": {
+    "walls": [
+     {
+      "what": "Kayaks to Diving Room",
+      "why": "Attackers can work on it from a room with an outside opening.",
+      "who": "Kaid or Mute"
+     },
+     {
+      "what": "Kayaks to the corridor",
+      "why": "It opens the bomb room from White Stairs and Locker Room at the same time.",
+      "who": "The Kayaks anchor"
+     },
+     {
+      "what": "Supply Room to the corridor",
+      "why": "It protects the second bomb and the shared door.",
+      "who": "The Supply anchor"
+     },
+     {
+      "what": "Pipes to the corridor",
+      "why": "A named guide closes it so Pipes stays a safe corner.",
+      "who": "Anyone still in the basement"
+     }
+    ],
+    "mistakes": [
+     "Anchoring with four. The ceiling makes that easy for the attack.",
+     "Staying in the south-west corner of Kayaks after the floor above has been opened.",
+     "Reinforcing the shared wall, which leaves one door between two bomb rooms."
+    ],
+    "adapt": [
+     {
+      "if": "If they take Radio Room first",
+      "do": "Hold the meeting room door and make them cross it. The Supply Room bomb is still safe."
+     },
+     {
+      "if": "If they come straight to Diving Room",
+      "do": "Send one upstairs player down Yellow Stairs behind them."
+     },
+     {
+      "if": "If Fuze or Ram is seen above",
+      "do": "Leave the middle of both rooms and use Pipes and the corridor."
+     },
+     {
+      "if": "If they never take the first floor",
+      "do": "Keep your three upstairs players alive and drop on the plant."
+     }
+    ],
+    "plan": "Spend the first ninety seconds on the first floor. Two or three players hold Coast Guard Meeting Room, Radio Room and Lounge while the rest set the basement. Drop back only when the floor above is lost.",
+    "openings": "Keep the shared wall between Kayaks and Supply Room soft and cut a second way through near the corridor end. The door alone is easy to smoke.",
+    "hatches": "Reinforce the Coast Guard hatch and the Lounge hatch. They remove the drops, though the soft floor around them stays a problem.",
+    "vertical": "You cannot stop holes with reinforcements, so stop the people. A player in Radio Room or Archives with an escape by Yellow or White Stairs is worth two in the basement.",
+    "intel": "Cameras in Reception, Radio Room Hallway and Diving Room show the three common starts.",
+    "deny": "One device on the Diving Room wall and one on the corridor wall are enough. The rest of your utility belongs upstairs.",
+    "area": "Gas and mines suit the Diving Room door and the corridor. Keep something for the shared door at the end.",
+    "roam": "Use Printer Room, Lounge and the meeting room. Blue Stairs and White Stairs give two ways out, and Lower Bridge is a third.",
+    "anchor": "Play under solid edges and keep moving. The Supply anchor uses Pipes, and the Kayaks anchor uses the corridor side of the shared wall.",
+    "late": "Stand in Pipes and the corridor and make them come down. The planter must leave cover before you do.",
+    "retake": "Come from Pipes and White Stairs together. Someone above must be cleared first if the plant is in Kayaks.",
+    "solo": "Play Archives. You hear Reception, protect the floor over Supply Room and can be in the corridor in seconds."
+   },
+   "ops": {
+    "attack": [
+     {
+      "op": "buck",
+      "why": "Opens the meeting room floor over both bombs and joins fights quickly."
+     },
+     {
+      "op": "fuze",
+      "why": "A community clip shows his charges landing on this site through the floor."
+     },
+     {
+      "op": "ram",
+      "why": "One run across the meeting room removes most of the Supply Room ceiling."
+     },
+     {
+      "op": "thermite",
+      "why": "Opens the Diving Room wall for a plant in Kayaks."
+     },
+     {
+      "op": "nomad",
+      "why": "Covers White Stairs and the corridor by Reception."
+     },
+     {
+      "op": "jackal",
+      "why": "Finds roamers in the first floor maze of the west building."
+     }
+    ],
+    "defend": [
+     {
+      "op": "valkyrie",
+      "why": "Cameras in the meeting room and Radio Room make the first floor hold possible."
+     },
+     {
+      "op": "jager",
+      "why": "A named guide uses him here to keep grenades off the anchors."
+     },
+     {
+      "op": "frost",
+      "why": "Mats under the Diving Room and Locker Room openings punish a rush."
+     },
+     {
+      "op": "caveira",
+      "why": "The first floor has many short loops for her."
+     },
+     {
+      "op": "mute",
+      "why": "Jams the Diving Room wall and drones in the corridor."
+     },
+     {
+      "op": "smoke",
+      "why": "Stops a plant from Pipes or the corridor."
+     }
+    ]
+   },
+   "audio": [
+    {
+     "hear": "Shots through wood over Supply Room",
+     "means": "The meeting room is lost or contested",
+     "do": "Move to Pipes and call it before you look up."
+    },
+    {
+     "hear": "Metal steps north of Kayaks",
+     "means": "Someone uses Yellow Stairs",
+     "do": "Check if a teammate is coming down, then hold the Diving Room door."
+    },
+    {
+     "hear": "Water side glass or wood breaking on the east",
+     "means": "Locker Room or Lounge has been entered",
+     "do": "Watch the corridor and the drop from Lounge."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Which rooms lie over the two basement bombs?",
+     "options": [
+      "Lounge and Printer Room",
+      "Radio Room, Coast Guard Meeting Room and Archives",
+      "Reception and Lower Bridge",
+      "Model Room and Security Room"
+     ],
+     "right": 1,
+     "why": "Kayaks is under Radio Room and the north of the meeting room, and Supply Room is under the meeting room and Archives."
+    },
+    {
+     "q": "Where does the Lounge hatch lead?",
+     "options": [
+      "Kayaks",
+      "Diving Room",
+      "Pipes",
+      "Locker Room"
+     ],
+     "right": 3,
+     "why": "It drops into Locker Room, next to the basement corridor."
+    },
+    {
+     "q": "Which room is the usual place to breach Kayaks from?",
+     "options": [
+      "Diving Room",
+      "Pipes",
+      "Bathroom",
+      "Archives"
+     ],
+     "right": 0,
+     "why": "Diving Room shares a soft wall with Kayaks and has its own outside opening."
+    },
+    {
+     "q": "Both hatches are reinforced. What does that change for the attack?",
+     "options": [
+      "The ceiling can no longer be opened",
+      "Only Kayaks can be shot from above",
+      "Fast drops are gone but the floor can still be opened",
+      "Nothing, since hatches cannot be reinforced here"
+     ],
+     "right": 2,
+     "why": "The floor around the hatches is still soft, so shots and grenades keep coming but the quick drops are gone."
+    }
+   ],
+   "sense": [
+    {
+     "side": "attack",
+     "state": "1:30 left, 5v5. You hold Reception and Archives. Two defenders hold the meeting room and one is in Radio Room.",
+     "ask": "How do you use the next thirty seconds?",
+     "options": [
+      {
+       "do": "Clear the meeting room from Archives and the corridor",
+       "good": "You win the floor over Supply Room",
+       "bad": "It is a hard fight against two",
+       "mark": 3
+      },
+      {
+       "do": "Move three around to Radio Room",
+       "good": "The single player there is easier",
+       "bad": "The pair can leave over the corridor",
+       "mark": 2
+      },
+      {
+       "do": "Open the Archives floor and pin Supply Room",
+       "good": "It starts pressure without a fight",
+       "bad": "Kayaks stays free and the roamers live",
+       "mark": 2
+      },
+      {
+       "do": "Take Diving Room now",
+       "good": "They are out of place",
+       "bad": "They drop on you from above",
+       "mark": 1
+      }
+     ],
+     "more": "Every second in the meeting room is time they want you to lose, but skipping it leaves three players above your planter.",
+     "flip": "With only sixty seconds left, going down with smoke would be the better gamble."
+    },
+    {
+     "side": "defend",
+     "state": "1:15 left, 4v5. The attackers own the first floor. You have two players in the corridor, one in Pipes and one in Diving Room.",
+     "ask": "What do you do with the Diving Room player?",
+     "options": [
+      {
+       "do": "Pull him into Kayaks and hold the wall from inside",
+       "good": "Nobody is isolated",
+       "bad": "The breach costs them nothing",
+       "mark": 2
+      },
+      {
+       "do": "Leave him until the breach tool lands, then pull back",
+       "good": "It costs them another ten seconds",
+       "bad": "He may be caught by Yellow Stairs",
+       "mark": 3
+      },
+      {
+       "do": "Send him up Yellow Stairs to hit Radio Room",
+       "good": "It can break the cover team",
+       "bad": "At 4v5 one bad fight ends it",
+       "mark": 2
+      },
+      {
+       "do": "Send the corridor pair to help him",
+       "good": "Three guns hold Diving Room",
+       "bad": "Supply Room is then almost empty",
+       "mark": 1
+      }
+     ],
+     "more": "He is the only one who can see the likely breach, but he is also the easiest to trap between the outside opening and Yellow Stairs.",
+     "flip": "At even numbers, holding Diving Room longer is fine."
+    }
+   ],
+   "strategies": [
+    {
+     "id": "kanal-kayaks-supply-a-floor-before-door",
+     "name": "Floor Before Door",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "beginner",
+     "level": 1,
+     "evidence": "original",
+     "refs": [
+      "rr-kanal",
+      "stratbook-kanal"
+     ],
+     "turns": [
+      {
+       "if": "If the meeting room is too strong",
+       "do": "Hold it from Archives and send two through the outside window of Radio Room."
+      },
+      {
+       "if": "If the bridge player returns",
+       "do": "Stop the plant for five seconds and kill him first."
+      }
+     ],
+     "say": [
+      "Meeting room is clear, floor is opening.",
+      "Kayaks corner is empty, go plant."
+     ],
+     "mistakes": [
+      "Leaving Reception without anyone behind the group.",
+      "Planting in Supply Room while Pipes has not been looked at."
+     ],
+     "bans": [
+      {
+       "op": "buck",
+       "swap": "ram",
+       "change": "Clear the meeting room fully, then let one robot open the west side of the floor."
+      },
+      {
+       "op": "striker",
+       "swap": "ace",
+       "change": "Ace throws at the wall from the outside opening of Diving Room and plants after."
+      }
+     ],
+     "team": [
+      {
+       "op": "sledge",
+       "role": "entry",
+       "also": "First in and floor help",
+       "gear": "Stun Grenade",
+       "job": "Lead through Reception and Archives.",
+       "prep": "Leave a drone in Archives.",
+       "early": "Open the soft wall between Archives and the meeting room.",
+       "mid": "Clear the meeting room corner.",
+       "late": "Hammer a hole over Supply Room and hold it.",
+       "say": "Archives clear, opening the wall.",
+       "alt": "ash",
+       "swap": "She opens the same wall from farther away but cannot open floors well."
+      },
+      {
+       "op": "buck",
+       "role": "vertical",
+       "also": "Opens the floor over Kayaks",
+       "gear": "Claymore",
+       "job": "Pin the Kayaks anchor.",
+       "prep": "Find which corner the anchor uses.",
+       "early": "Trade Sledge.",
+       "mid": "Open the north floor of the meeting room.",
+       "late": "Hold the shared door from above.",
+       "say": "Kayaks corner is open.",
+       "alt": "ram",
+       "swap": "The robot opens everything at once, so clear the room before you use it."
+      },
+      {
+       "op": "nomad",
+       "role": "flank",
+       "also": "Reception and White Stairs",
+       "gear": "Stun Grenade",
+       "job": "Stop returns from the bridge.",
+       "prep": "Drone Lower Bridge.",
+       "early": "Airjab by the bridge door.",
+       "mid": "Airjab at White Stairs.",
+       "late": "Hold Coast Guard Corridor.",
+       "say": "Bridge side is covered.",
+       "alt": "gridlock",
+       "swap": "Trax in the corridor hold longer but need to be placed before the fight."
+      },
+      {
+       "op": "striker",
+       "role": "breach",
+       "also": "Diving Room wall and plant",
+       "gear": "Hard Breach Charge",
+       "job": "Open Kayaks and plant.",
+       "prep": "Drone Diving Room from outside.",
+       "early": "Wait at the outside opening.",
+       "mid": "Enter when the holes are open.",
+       "late": "Breach the wall and plant in the corner.",
+       "say": "Diving wall in five.",
+       "alt": "thermite",
+       "swap": "He has a second charge for the corridor wall if the first breach fails."
+      },
+      {
+       "op": "dokkaebi",
+       "role": "intel",
+       "also": "Payloads and second gun",
+       "gear": "Smoke Grenade",
+       "job": "Make roamers move.",
+       "prep": "Count players upstairs.",
+       "early": "Send a payload as you enter.",
+       "mid": "Send another at the Kayaks anchor.",
+       "late": "Smoke the shared door from above.",
+       "say": "Payload on the roamer, listen near Radio.",
+       "alt": "lion",
+       "swap": "One scan during the clear and one for the plant do the same work."
+      }
+     ],
+     "basis": "Written from the floor plan. Stratbook gives the same order, clear above first and then go down. The team and the timings are ours.",
+     "summary": "Clear three rooms on the first floor, open the floor and only then send the planter to Diving Room.",
+     "needs": "One player who opens floors and one who guards the way back.",
+     "prep": "Drones in Reception, Coast Guard Meeting Room and Radio Room. No drones in the basement yet.",
+     "early": "Enter Reception as four. One waits outside Diving Room and stays quiet.",
+     "mid": "Clear Archives, then the meeting room. Open small holes over both bombs.",
+     "late": "Striker opens the Diving Room wall and plants in Kayaks while two watch from above.",
+     "beat": "Defenders fall back over Lower Bridge and return when the holes are open.",
+     "planb": "Drop through the soft floor into Supply Room and plant there under the same cover.",
+     "why": "Nobody has to win a fight in the basement until the defenders have been shot at from above.",
+     "weak": "Four players take the same entrance, so a good trap costs time.",
+     "good": "Teams that stack the basement and roam with one."
+    },
+    {
+     "id": "kanal-kayaks-supply-a-cluster-the-canoes",
+     "name": "Cluster the Canoes",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "coordinated",
+     "level": 3,
+     "evidence": "original",
+     "refs": [
+      "st-fuze-kayaks",
+      "rr-kanal"
+     ],
+     "turns": [
+      {
+       "if": "If the clusters are shot down",
+       "do": "Flores looks for the defence systems first and Fuze waits."
+      },
+      {
+       "if": "If the anchors run to the corridor",
+       "do": "Hold White Stairs and the corridor from above and plant at once."
+      }
+     ],
+     "say": [
+      "Cluster on Kayaks in three.",
+      "They ran to the corridor, wall now."
+     ],
+     "mistakes": [
+      "Setting both charges over the same bomb.",
+      "Hibana opening the wall before the noise has started."
+     ],
+     "bans": [
+      {
+       "op": "fuze",
+       "swap": "ram",
+       "change": "The robot removes cover and floor but does not kill, so follow it with grenades."
+      },
+      {
+       "op": "jackal",
+       "swap": "deimos",
+       "change": "Track the roamer who shot last and let two others hunt him."
+      }
+     ],
+     "team": [
+      {
+       "op": "fuze",
+       "role": "clear",
+       "also": "Clusters over the bombs",
+       "gear": "Breach Charge",
+       "job": "Empty the bomb corners.",
+       "prep": "Pick two floor spots, one over each bomb.",
+       "early": "Follow the Archives group.",
+       "mid": "Set the charge over Kayaks on the count.",
+       "late": "Set the next one over Supply Room.",
+       "say": "Three, two, one, cluster.",
+       "alt": "capitao",
+       "swap": "Fire bolts through a hole hold the corner longer but do not break shields."
+      },
+      {
+       "op": "flores",
+       "role": "support",
+       "also": "Removes defence systems",
+       "gear": "Claymore",
+       "job": "Clear gadgets under the floor.",
+       "prep": "Find systems with a drone in Kayaks.",
+       "early": "Stay in Archives.",
+       "mid": "Drive a Ratero down the first hole.",
+       "late": "Send another under White Stairs.",
+       "say": "System is down, cluster is safe.",
+       "alt": "zero",
+       "swap": "He watches the site through the floor and shocks one gadget at a time."
+      },
+      {
+       "op": "hibana",
+       "role": "breach",
+       "also": "Diving Room wall",
+       "gear": "Stun Grenade",
+       "job": "Open Kayaks from Diving Room.",
+       "prep": "Check the wall for a claw.",
+       "early": "Enter Radio Room with Jackal.",
+       "mid": "Go down Yellow Stairs when they are clear.",
+       "late": "Breach on the second cluster.",
+       "say": "Pellets ready on the wall.",
+       "alt": "maverick",
+       "swap": "He cuts it quietly before the clusters, so give him more time."
+      },
+      {
+       "op": "finka",
+       "role": "second",
+       "also": "Boost and planter",
+       "gear": "Smoke Grenade",
+       "job": "Enter Kayaks first and plant.",
+       "prep": "Drone Yellow Stairs.",
+       "early": "Boost for the meeting room fight.",
+       "mid": "Wait in Diving Room with Hibana.",
+       "late": "Boost, smoke and plant.",
+       "say": "Boost in, I plant the corner.",
+       "alt": "blitz",
+       "swap": "He crosses the breach with a shield, and somebody else must plant."
+      },
+      {
+       "op": "jackal",
+       "role": "flank",
+       "also": "Clears the west first floor",
+       "gear": "Claymore",
+       "job": "Hunt roamers in Lounge and Radio Room.",
+       "prep": "Drone Vending.",
+       "early": "Enter the window of Radio Room first.",
+       "mid": "Track prints in the corridor.",
+       "late": "Hold Blue Stairs and the bridge door.",
+       "say": "Prints go to Lounge, one player.",
+       "alt": "nokk",
+       "swap": "She walks up on roamers without cameras seeing her but cannot follow one who left."
+      }
+     ],
+     "basis": "A community clip shows Fuze reaching this site through the floor. We built a full round around it. The order, team and timing are ours.",
+     "summary": "Use explosives from above to move both anchors into the corridor, then enter from Diving Room when they are out of place.",
+     "needs": "Radio Room and the meeting room clear by 1:40 and a fixed count for the first cluster.",
+     "prep": "Drones in Radio Room, Lounge and Kayaks. Mark shields and defence systems.",
+     "early": "Two enter the window of Radio Room and three enter Archives.",
+     "mid": "Fuze sets a charge over Kayaks. Flores sends drones through the first hole at gadgets.",
+     "late": "Second charge over Supply Room as Hibana opens the Diving Room wall. Finka boosts and the pair goes in.",
+     "beat": "Defence systems on both ceilings catch the clusters and the anchors never move.",
+     "planb": "Forget Kayaks. Drop into Supply Room through the hole in the meeting room floor.",
+     "why": "The bomb corners have hard walls on two sides, so explosives leave only one way out.",
+     "weak": "If the first floor is not fully clear, Fuze dies while he sets the charge.",
+     "good": "Setups with deployable shields and players who sit in corners."
+    },
+    {
+     "id": "kanal-kayaks-supply-a-north-and-south-doors",
+     "name": "Both Ends of the Trench",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "ranked",
+     "level": 2,
+     "evidence": "ranked",
+     "refs": [
+      "stratbook-kanal",
+      "rr-kanal"
+     ],
+     "turns": [
+      {
+       "if": "If White Stairs are loud",
+       "do": "The south pair turns and holds the stairs. The north pair keeps going."
+      },
+      {
+       "if": "If Pipes is empty",
+       "do": "Go through it. It is the fastest way to the Supply Room bomb."
+      }
+     ],
+     "say": [
+      "North ready, south ready, go.",
+      "Pipes is mine, planting Supply."
+     ],
+     "mistakes": [
+      "Starting before Archives has a gun on Supply Room.",
+      "Both pairs shooting down the same corridor at each other's height."
+     ],
+     "bans": [
+      {
+       "op": "ash",
+       "swap": "zofia",
+       "change": "One impact round opens the Pipes wall and a concussion round clears behind it."
+      },
+      {
+       "op": "thermite",
+       "swap": "hibana",
+       "change": "She can open two smaller holes in the Diving Room wall for more angles."
+      }
+     ],
+     "team": [
+      {
+       "op": "ash",
+       "role": "entry",
+       "also": "South door and Pipes",
+       "gear": "Breach Charge",
+       "job": "Open Pipes from the corridor.",
+       "prep": "Drone Pipes.",
+       "early": "Break the south barricade.",
+       "mid": "Shoot the Pipes wall and clear it.",
+       "late": "Hold the door from Pipes to Supply Room.",
+       "say": "Pipes is open and empty.",
+       "alt": "iana",
+       "swap": "Send the copy into Pipes and open the wall with a teammate's charge."
+      },
+      {
+       "op": "blackbeard",
+       "role": "second",
+       "also": "Shield in the corridor",
+       "gear": "Frag Grenade",
+       "job": "Cover Ash with the shield.",
+       "prep": "Watch the corridor by drone.",
+       "early": "Enter behind Ash.",
+       "mid": "Face White Stairs with the shield up.",
+       "late": "Plant in Supply Room.",
+       "say": "Corridor is mine, move past me.",
+       "alt": "montagne",
+       "swap": "He blocks more of the corridor but shoots less."
+      },
+      {
+       "op": "thatcher",
+       "role": "support",
+       "also": "Clears Kayaks wall",
+       "gear": "Claymore",
+       "job": "Switch off denial at Diving Room.",
+       "prep": "Find jammers with a drone.",
+       "early": "Enter Diving Room and clear the corners.",
+       "mid": "Pulse the wall on the count.",
+       "late": "Claymore at Yellow Stairs.",
+       "say": "Wall is off, breach.",
+       "alt": "kali",
+       "swap": "A lance works from outside the opening and leaves you more time."
+      },
+      {
+       "op": "thermite",
+       "role": "breach",
+       "also": "Diving Room wall",
+       "gear": "Smoke Grenade",
+       "job": "Open the Kayaks wall.",
+       "prep": "Drone the outside of Diving Room.",
+       "early": "Follow Thatcher.",
+       "mid": "Place the charge low.",
+       "late": "Smoke Kayaks and look at the shared door.",
+       "say": "Kayaks wall is gone.",
+       "alt": "ace",
+       "swap": "He throws the device while Thatcher is still pulsing."
+      },
+      {
+       "op": "zero",
+       "role": "intel",
+       "also": "Archives and cameras",
+       "gear": "Hard Breach Charge",
+       "job": "See both bomb rooms from above.",
+       "prep": "Look for a soft spot in the Archives floor.",
+       "early": "Clear Archives alone with care.",
+       "mid": "Shoot a camera through the floor into Supply Room.",
+       "late": "Use the charge on the hatch if a third entry is needed.",
+       "say": "Two in Supply, none in Kayaks.",
+       "alt": "grim",
+       "swap": "Bees through a hole show players for a short time and make them move."
+      }
+     ],
+     "basis": "Stratbook describes this site as a split between two basement entrances after the rooms above are clear. We chose Diving Room and the south corridor door and wrote the jobs.",
+     "summary": "Hit the basement from its north and south ends at once. The anchors can face only one end of the corridor.",
+     "needs": "One player above to keep Kayaks uncomfortable and a clean count for both doors.",
+     "prep": "Drones in Diving Room, the corridor and Pipes. One more in the meeting room.",
+     "early": "Two take Diving Room. Two wait at the south corridor door. One climbs to Archives.",
+     "mid": "Ash opens the Pipes side while Thatcher clears the Diving Room wall.",
+     "late": "Both groups enter. Plant in Supply Room if Pipes is yours, or in Kayaks if Diving Room is stronger.",
+     "beat": "Roamers come down White Stairs into the middle and split the groups.",
+     "planb": "Join both groups in Diving Room and open Kayaks with the full team.",
+     "why": "The corridor is long and straight. Two guns at its ends make it useless for the defence.",
+     "weak": "The groups cannot help each other until the site is open.",
+     "good": "Teams with four upstairs and one anchor."
+    },
+    {
+     "id": "kanal-kayaks-supply-d-three-floors-one-stair",
+     "name": "One Stair Down",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "beginner",
+     "level": 1,
+     "evidence": "original",
+     "refs": [
+      "rr-kanal"
+     ],
+     "turns": [
+      {
+       "if": "If one of the pair dies",
+       "do": "The other comes down at once. Do not try to win it back."
+      },
+      {
+       "if": "If they breach Diving Room first",
+       "do": "Keep the pair up and shoot down through your own holes."
+      }
+     ],
+     "say": [
+      "Three on first floor, coming down White.",
+      "Holding Pipes, someone take the corridor."
+     ],
+     "mistakes": [
+      "The pair splitting between Radio Room and Lounge.",
+      "Waiting in the bomb corners when the ceiling is open."
+     ],
+     "bans": [
+      {
+       "op": "frost",
+       "swap": "kapkan",
+       "change": "Traps go on the doors from Diving Room and the south corridor door."
+      },
+      {
+       "op": "rook",
+       "swap": "doc",
+       "change": "One player should stay near him so the monitor is used early."
+      }
+     ],
+     "team": [
+      {
+       "op": "rook",
+       "role": "anchor",
+       "also": "Armor and Supply Room",
+       "gear": "Impact Grenade",
+       "job": "Hold Supply Room from Pipes.",
+       "prep": "Drop armor at the shared door.",
+       "early": "Watch the corridor.",
+       "mid": "Call where the holes are.",
+       "late": "Hold the Pipes door.",
+       "say": "Armor at the shared door.",
+       "alt": "thunderbird",
+       "swap": "Put one station in Pipes and one in the corridor."
+      },
+      {
+       "op": "frost",
+       "role": "area",
+       "also": "Mats at the outside openings",
+       "gear": "Bulletproof Camera",
+       "job": "Slow Diving Room and Locker Room.",
+       "prep": "Mats under the Diving Room and Locker Room openings, one at White Stairs.",
+       "early": "Watch the Diving Room door.",
+       "mid": "Shoot trapped players.",
+       "late": "Hold Kayaks from the corridor side.",
+       "say": "Mat hit in Diving Room.",
+       "alt": "thorn",
+       "swap": "Shells near the openings force them to wait but do not hold anyone."
+      },
+      {
+       "op": "mute",
+       "role": "deny",
+       "also": "Walls and drones",
+       "gear": "Bulletproof Camera",
+       "job": "Protect two walls and block drones.",
+       "prep": "Jam the Diving Room wall and the Kayaks corridor wall.",
+       "early": "Shoot drones in the corridor.",
+       "mid": "Go to Pipes when it gets loud.",
+       "late": "Hold the shared door.",
+       "say": "Diving wall is jammed.",
+       "alt": "kaid",
+       "swap": "A claw between two panels saves one device for the hatch."
+      },
+      {
+       "op": "warden",
+       "role": "shallow",
+       "also": "First floor pair",
+       "gear": "Deployable Shield",
+       "job": "Hold the meeting room door.",
+       "prep": "Shield in Coast Guard Corridor.",
+       "early": "Look at Reception through smoke or flashes.",
+       "mid": "Leave down White Stairs.",
+       "late": "Hold the corridor.",
+       "say": "Two in Reception with smoke.",
+       "alt": "alibi",
+       "swap": "Fakes in the corridor make them stop, so shoot from the meeting room."
+      },
+      {
+       "op": "sentry",
+       "role": "shallow",
+       "also": "First floor pair",
+       "gear": "Barbed Wire",
+       "job": "Stay with Warden and watch his back.",
+       "prep": "Wire White Stairs halfway.",
+       "early": "Hold Archives and the south door.",
+       "mid": "Leave first and cover Warden.",
+       "late": "Throw what is left at the plant.",
+       "say": "Behind you in Archives.",
+       "alt": "melusi",
+       "swap": "A banshee in Archives warns you, so you can stand closer to Warden."
+      }
+     ],
+     "basis": "Written from the floor plan. White Stairs join the first floor and the basement corridor, so a simple team can hold both floors with one route home.",
+     "summary": "Two play upstairs near White Stairs and three set the basement. When the upstairs pair is in trouble they take one stair and are home.",
+     "needs": "The pair staying together and three basement walls reinforced.",
+     "prep": "Reinforce the Diving Room wall, both corridor walls and the Coast Guard hatch.",
+     "early": "The pair holds the meeting room door and the corridor. The others watch cameras.",
+     "mid": "Leave when three attackers are on the first floor. Close the stairs with wire and a mat.",
+     "late": "Hold Pipes, the corridor and the shared door. Nobody stands under the holes.",
+     "beat": "Attackers enter by Radio Room and get between the pair and the stairs.",
+     "planb": "The pair goes to Lounge and returns through Locker Room or stays above to slow the holes.",
+     "why": "The attackers have to fight for the first floor, and nobody gets lost on the way back.",
+     "weak": "It gives away Radio Room early.",
+     "good": "Teams that come through Reception."
+    },
+    {
+     "id": "kanal-kayaks-supply-d-sealed-pipes",
+     "name": "Sealed Pipes",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "ranked",
+     "level": 2,
+     "evidence": "ranked",
+     "refs": [
+      "ss-pipes",
+      "rr-kanal"
+     ],
+     "turns": [
+      {
+       "if": "If drones chase Caveira",
+       "do": "She goes to Printer Room and comes back by Blue Stairs."
+      },
+      {
+       "if": "If Diving Room is taken first",
+       "do": "Both roamers drop behind that group by Yellow Stairs."
+      }
+     ],
+     "say": [
+      "One-thirty, are we staying or dropping?",
+      "They are all in Reception, Radio is free."
+     ],
+     "mistakes": [
+      "Both roamers fighting in the same room.",
+      "Leaving Pipes to help in Kayaks."
+     ],
+     "bans": [
+      {
+       "op": "caveira",
+       "swap": "vigil",
+       "change": "He waits longer and joins the fight late, but he gives no information from a kill."
+      },
+      {
+       "op": "valkyrie",
+       "swap": "maestro",
+       "change": "Put one Evil Eye in the meeting room and use the other for the plant."
+      }
+     ],
+     "team": [
+      {
+       "op": "jager",
+       "role": "projectile",
+       "also": "Defence systems below",
+       "gear": "Observation Blocker",
+       "job": "Stop grenades that fall through the ceiling.",
+       "prep": "One system in Pipes, one in Supply Room and one in Kayaks.",
+       "early": "Hold the corridor.",
+       "mid": "Trade with Lesion at White Stairs.",
+       "late": "Hold Pipes.",
+       "say": "Two grenades caught in Supply.",
+       "alt": "aruni",
+       "swap": "A gate at the Diving Room door burns throws there, but the ceiling stays open."
+      },
+      {
+       "op": "mute",
+       "role": "deny",
+       "also": "Diving Room and corridor",
+       "gear": "Nitro Cell",
+       "job": "Delay both breaches.",
+       "prep": "Jam the Diving Room wall and one corridor wall.",
+       "early": "Watch the Kayaks door.",
+       "mid": "Move to the corridor side.",
+       "late": "Nitro at the Kayaks corner.",
+       "say": "Jammers are still alive.",
+       "alt": "bandit",
+       "swap": "He tricks the Diving Room wall from inside Kayaks and leaves when the ceiling opens."
+      },
+      {
+       "op": "lesion",
+       "role": "anchor",
+       "also": "Mines in the basement",
+       "gear": "Bulletproof Camera",
+       "job": "Warn the team about the quiet side.",
+       "prep": "Mines in Diving Room and at the south door.",
+       "early": "Add mines at White Stairs.",
+       "mid": "Hold Pipes with the sealed wall behind you.",
+       "late": "Mine the bomb corner.",
+       "say": "Mine at the south door.",
+       "alt": "ela",
+       "swap": "Mines stun, so be close enough to shoot at once."
+      },
+      {
+       "op": "valkyrie",
+       "role": "intel",
+       "also": "Meeting room and cameras",
+       "gear": "Nitro Cell",
+       "job": "Hold the floor over Supply Room.",
+       "prep": "Cameras in Reception, Archives and Radio Room.",
+       "early": "Play the meeting room with a way to White Stairs.",
+       "mid": "Nitro the group under you or beside you.",
+       "late": "Watch the feeds if you are the last one up.",
+       "say": "Three in Reception, one outside Radio.",
+       "alt": "echo",
+       "swap": "He plays from Pipes, so nobody will hold the meeting room itself."
+      },
+      {
+       "op": "caveira",
+       "role": "roam",
+       "also": "Radio Room and Vending",
+       "gear": "Proximity Alarm",
+       "job": "Hit players who walk alone.",
+       "prep": "Alarm in Vending.",
+       "early": "Wait in Radio Room Hallway.",
+       "mid": "Move with Blue Stairs.",
+       "late": "Come down behind the plant.",
+       "say": "One alone in Lounge, I am on him.",
+       "alt": "oryx",
+       "swap": "Drop through a hole or climb a hatch to change floors faster than they expect."
+      }
+     ],
+     "basis": "A named creator closes Pipes, both hatches and one shared panel, and sends Valkyrie and Caveira to roam until about 1:30. Mute, Jäger and Frost are in that team. We changed one operator and wrote our own jobs.",
+     "summary": "Make Pipes a strong corner, close both hatches and let two roamers take ninety seconds on the first floor.",
+     "needs": "Two confident roamers and an anchor who will not leave Pipes.",
+     "prep": "Reinforce the Pipes wall, both hatches, the Diving Room wall and half of the shared wall.",
+     "early": "Caveira plays Radio Room and Valkyrie the meeting room. The basement stays silent.",
+     "mid": "At 1:30 the roamers decide together, down Yellow Stairs or stay for the backstab.",
+     "late": "Lesion and Jäger hold the corridor and Pipes. Nitro is saved for the Kayaks corner.",
+     "beat": "Attackers clear with five, kill both roamers and have the time to open every floor.",
+     "planb": "Stop roaming and stay in the corridor with four. Take the fight at White Stairs.",
+     "why": "The site is weak from above, so time spent on the first floor is worth more than walls.",
+     "weak": "Two dead roamers before 1:30 make the round very hard.",
+     "good": "Attackers who send only two upstairs and start in Diving Room."
+    },
+    {
+     "id": "kanal-kayaks-supply-d-radio-silence",
+     "name": "Radio Silence",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "coordinated",
+     "level": 3,
+     "evidence": "original",
+     "refs": [
+      "rr-kanal",
+      "siegeiq-kanal"
+     ],
+     "turns": [
+      {
+       "if": "If the basement is hit",
+       "do": "Shoot down. The same soft floor works in your favour now."
+      },
+      {
+       "if": "If Lounge falls",
+       "do": "Close the corridor with a barrier and keep the meeting room."
+      }
+     ],
+     "say": [
+      "Contact Radio Hall, swing with me.",
+      "Two in Diving Room, shoot the floor."
+     ],
+     "mistakes": [
+      "Every player dropping at once and leaving the floor above free.",
+      "Fighting in Radio Room Hallway alone."
+     ],
+     "bans": [
+      {
+       "op": "azami",
+       "swap": "castle",
+       "change": "Panels close the Archives and Radio Room doors before the round starts."
+      },
+      {
+       "op": "solis",
+       "swap": "pulse",
+       "change": "He reads heartbeats through the floor and the walls and brings nitro for the drop."
+      }
+     ],
+     "team": [
+      {
+       "op": "azami",
+       "role": "flex",
+       "also": "Cover in the meeting room",
+       "gear": "Barbed Wire",
+       "job": "Make the meeting room easy to hold.",
+       "prep": "Open the wall to Radio Room Hallway.",
+       "early": "Block the Archives door.",
+       "mid": "Close the corridor wall if it opens.",
+       "late": "Barrier at the Pipes door.",
+       "say": "Archives is blocked.",
+       "alt": "goyo",
+       "swap": "Fire in Archives stops them for a while, but it gives no cover."
+      },
+      {
+       "op": "wamai",
+       "role": "projectile",
+       "also": "Protects the first floor hold",
+       "gear": "Proximity Alarm",
+       "job": "Stop grenades in the meeting room.",
+       "prep": "Discs above both doors.",
+       "early": "Stay with Azami.",
+       "mid": "Drop a disc through the floor for the anchor.",
+       "late": "Hold White Stairs.",
+       "say": "Discs up, stay in here.",
+       "alt": "jager",
+       "swap": "Systems work at once, so use them if the attack starts very fast."
+      },
+      {
+       "op": "solis",
+       "role": "intel",
+       "also": "Finds gadgets in Lounge",
+       "gear": "Impact Grenade",
+       "job": "See drones and tools before the entry.",
+       "prep": "Break the wall from the corridor to Lounge.",
+       "early": "Scan the canal windows.",
+       "mid": "Call a breacher in Diving Room through the floor.",
+       "late": "Hold Lounge or drop into Locker Room.",
+       "say": "Drone and charge by the canal window.",
+       "alt": "mozzie",
+       "swap": "Pests in Lounge and Reception take the drones for your own use."
+      },
+      {
+       "op": "oryx",
+       "role": "roam",
+       "also": "Fast between floors",
+       "gear": "Barbed Wire",
+       "job": "Join any fight in two seconds.",
+       "prep": "Wire Blue Stairs.",
+       "early": "Play Vending.",
+       "mid": "Dash through the soft wall into Lounge.",
+       "late": "Drop to the basement and hit Diving Room.",
+       "say": "On my way, dashing.",
+       "alt": "vigil",
+       "swap": "He takes longer to arrive but drones do not see him coming."
+      },
+      {
+       "op": "tachanka",
+       "role": "anchor",
+       "also": "Alone in the basement",
+       "gear": "Deployable Shield",
+       "job": "Hold the site for thirty seconds without help.",
+       "prep": "Shield in Pipes facing Supply Room.",
+       "early": "Listen in the corridor.",
+       "mid": "Burn Diving Room's door when they enter.",
+       "late": "Burn the plant.",
+       "say": "Diving door is burning, come down.",
+       "alt": "smoke",
+       "swap": "He needs to be nearer to the door but his gas also works through the smoke of a plant."
+      }
+     ],
+     "basis": "Written from the floor plan and from replay data that shows Radio Room Hallway as a place where defenders often die. This plan puts help there on purpose.",
+     "summary": "Hold the whole west first floor as the site. The basement is only the place to fall back to.",
+     "needs": "Four players upstairs who move together and one anchor with strong gadgets.",
+     "prep": "Open lines from the meeting room to Radio Room Hallway and to the corridor. Reinforce the Diving Room wall and the Coast Guard hatch.",
+     "early": "Azami and Wamai set cover in the meeting room. Solis and Oryx hold Lounge and Vending.",
+     "mid": "The player with contact calls and the others swing from the next room.",
+     "late": "Drop through your own hole or White Stairs. Tachanka burns the plant from the corridor.",
+     "beat": "Two attackers in Diving Room and one in Locker Room start on the basement while you wait upstairs.",
+     "planb": "Send Oryx down first and let the rest shoot the basement attackers through the floor.",
+     "why": "Attackers need this floor. Here they meet four defenders and not one lonely roamer.",
+     "weak": "The basement has one player, so a fast entry there is dangerous.",
+     "good": "Slow attacks that plan to open floors."
+    }
+   ]
+  },
+  {
+   "id": "kanal-coastguard-lounge",
+   "name": "Coast Guard Meeting Room / Lounge",
+   "floor": "1F",
+   "rooms": [
+    "Coast Guard Meeting Room",
+    "Lounge"
+   ],
+   "overview": "These two bomb rooms face each other across Coast Guard Corridor and share no wall. That corridor is the heart of the site, because defenders must cross it to help each other. The ceiling of the meeting room is solid, but both floors are soft, so an attacker in the basement is as dangerous as one at the door.",
+   "key": [
+    "Coast Guard Corridor. It holds a door and soft wall of the meeting room and the door and soft walls of Lounge.",
+    "Archives. Its wall opens the meeting room from the south, and Reception feeds it.",
+    "Radio Room. It has a door into the meeting room and a hallway with an outside opening behind it.",
+    "Vending and Blue Stairs. The north wall of Lounge opens from here, and the stairs lead to Printer Room.",
+    "The canal windows. Two barricaded openings on the east side look into Lounge.",
+    "Supply Room and Kayaks below. Their ceilings open into the floor of the meeting room, including under the bomb."
+   ],
+   "attack": {
+    "mistakes": [
+     "Fighting along the corridor. Every door on it belongs to the defence.",
+     "Trying to open the ceiling over the meeting room. It is solid, unlike the floor.",
+     "Planting in Lounge while the corridor door is open and White Stairs are free."
+    ],
+    "counter": [
+     {
+      "if": "If the corridor is full of gadgets",
+      "do": "Never enter it. Breach through Archives and shoot across from there."
+     },
+     {
+      "if": "If a defender plays in the basement under you",
+      "do": "Send one player to the outside door of the lower corridor to trap him."
+     },
+     {
+      "if": "If Printer Room is held",
+      "do": "Take it from its outside opening before you commit to Lounge."
+     }
+    ],
+    "plan": "Take Reception and Archives with one group and Radio Room with another. When the corridor is under fire from both ends, the two bomb rooms cannot help each other. Then choose the room with fewer defenders.",
+    "intel": "Drones should end in the corridor, Vending and Supply Room. Find out if the defence cut a line between the two bomb rooms through the corridor walls.",
+    "entry": "Reception, Radio Room and the north hallway are separate entrances. Lower Bridge joins the south end of the corridor, so a player from the east building can arrive there too.",
+    "utility": "Look for panels or gates on the corridor doors and for mines at the foot of the canal windows. Grenades through Archives help more than grenades from the corridor.",
+    "breach": "The Archives wall is the clean breach for the meeting room. For Lounge, open the Vending wall or use the canal windows with the corridor wall.",
+    "vertical": "Go below, not above. From Supply Room you can open the floor under the meeting room bomb. From Locker Room you can do the same under the Lounge bomb. Printer Room covers only part of Lounge.",
+    "flank": "Someone must watch Lower Bridge and White Stairs. Blue Stairs matter as soon as you touch Vending.",
+    "time": "Archives and Radio Room by 1:50, walls open by 1:10. This site is close to the outside, so you can afford a slow clear.",
+    "plant": "In the meeting room plant behind the bomb on the Archives side. In Lounge plant at the bomb only after the corridor door is blocked.",
+    "post": "Hold the meeting room from Archives and Reception. Hold Lounge from outside the canal windows, where defenders cannot chase you.",
+    "switch": "If Archives is a wall of guns, leave two there and send three to Vending or the canal side. Lounge will have one defender.",
+    "solo": "Hang outside a canal window. You keep a defender in Lounge all round and cut the corridor when the wall opens."
+   },
+   "defend": {
+    "walls": [
+     {
+      "what": "Meeting room to Archives",
+      "why": "It is the easiest hard breach on this site and sees the bomb.",
+      "who": "Kaid or the first player ready"
+     },
+     {
+      "what": "Lounge to Vending",
+      "why": "It opens Lounge from the back, next to Blue Stairs.",
+      "who": "The Lounge anchor"
+     },
+     {
+      "what": "The long corridor wall of the meeting room",
+      "why": "Leave it soft only if your plan needs a line into the corridor.",
+      "who": "The meeting room anchor"
+     }
+    ],
+    "mistakes": [
+     "Leaving the walls on both sides of the corridor closed, so each anchor is alone.",
+     "Standing in front of the canal windows in Lounge.",
+     "Forgetting the floor and calling a shot from Supply Room a wallbang."
+    ],
+    "adapt": [
+     {
+      "if": "If they open Archives early",
+      "do": "Leave the south half of the meeting room and hold from the corridor line in Lounge."
+     },
+     {
+      "if": "If they focus on Lounge",
+      "do": "Bring the Radio Room player into the corridor and hold the Lounge door with him."
+     },
+     {
+      "if": "If they go to the basement",
+      "do": "Drop one player through a hatch behind them, or shoot the floor above their heads."
+     },
+     {
+      "if": "If Printer Room is lost",
+      "do": "Move out of the north part of Lounge and hold from the bomb side."
+     }
+    ],
+    "plan": "Control the corridor and cut one line from room to room so help never has to cross in the open. Put a player at Radio Room and another at Archives early. Keep the basement in mind.",
+    "openings": "Open the corridor walls of both rooms. They do not face each other exactly, so you get a diagonal view from Lounge into the meeting room and a shorter way across.",
+    "hatches": "Both hatches are in your floor. They are useful exits to Supply Room and Locker Room, so reinforce them only if you do not plan to drop.",
+    "vertical": "Shots can come from the basement into both bombs. Printer Room above opens only a part of Lounge, and never the bomb.",
+    "intel": "Cover Reception, the north hallway and the lower corridor. The canal windows announce themselves when a barricade breaks.",
+    "deny": "Protect the Archives wall first. A second device goes on Vending, where the breacher has little space to hide.",
+    "area": "Fire, gas or mines fit Archives and Vending. The corridor is yours, so do not block it for your own team.",
+    "roam": "Roam Printer Room, Radio Room and the basement. All three are one stair away from the corridor.",
+    "anchor": "The meeting room anchor uses the north side near Radio Room. The Lounge anchor stays off the canal windows and near the corridor door.",
+    "late": "Gather around the corridor. Whoever plants must be shot from the opposite room.",
+    "retake": "Use both sides of the corridor or drop from Printer Room through its floor into Lounge. Do not run back over Lower Bridge at the end.",
+    "solo": "Hold Radio Room Hallway from the corridor side. You protect both rooms and always have a teammate one door away."
+   },
+   "ops": {
+    "attack": [
+     {
+      "op": "ace",
+      "why": "The Archives wall is a short throw from good cover."
+     },
+     {
+      "op": "gridlock",
+      "why": "Closes the corridor end by Lower Bridge."
+     },
+     {
+      "op": "twitch",
+      "why": "Finds gadgets on the corridor doors with a shock drone."
+     },
+     {
+      "op": "amaru",
+      "why": "Uses the canal windows before Lounge expects it."
+     },
+     {
+      "op": "buck",
+      "why": "Opens the floor under the meeting room bomb from Supply Room."
+     },
+     {
+      "op": "osa",
+      "why": "A shield in Archives makes the breach a safe window."
+     }
+    ],
+    "defend": [
+     {
+      "op": "melusi",
+      "why": "Banshees in the corridor and Archives slow both normal routes."
+     },
+     {
+      "op": "aruni",
+      "why": "Gates on Archives and Radio Room doors are easy to hear and see."
+     },
+     {
+      "op": "vigil",
+      "why": "Moves between Printer Room and the first floor without being droned."
+     },
+     {
+      "op": "kaid",
+      "why": "Claws suit the Archives and Vending walls."
+     },
+     {
+      "op": "pulse",
+      "why": "Reads the basement through the soft floor."
+     },
+     {
+      "op": "castle",
+      "why": "Panels on the canal windows stop the easy angle into Lounge."
+     }
+    ]
+   },
+   "audio": [
+    {
+     "hear": "Water side barricade breaking",
+     "means": "A canal window into Lounge is open",
+     "do": "Move off that line and check if the corridor push follows."
+    },
+    {
+     "hear": "Steps directly under the meeting room",
+     "means": "Someone is in Supply Room or Kayaks",
+     "do": "Leave the bomb and warn the team that the floor will open."
+    },
+    {
+     "hear": "Quick steps on metal by Vending",
+     "means": "Blue Stairs are used, up or down",
+     "do": "Ask who it is, then hold the north wall of Lounge."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What separates the two bomb rooms on this site?",
+     "options": [
+      "One soft wall",
+      "A locked door",
+      "A corridor",
+      "A staircase"
+     ],
+     "right": 2,
+     "why": "Coast Guard Corridor runs between them, so there is no shared wall."
+    },
+    {
+     "q": "From where can the floor under the meeting room bomb be opened?",
+     "options": [
+      "Supply Room",
+      "Printer Room",
+      "Locker Room",
+      "Reception"
+     ],
+     "right": 0,
+     "why": "Supply Room and Kayaks lie under the meeting room and its floor is soft."
+    },
+    {
+     "q": "You want to open Lounge from the back. Where do you stand?",
+     "options": [
+      "Archives",
+      "Vending",
+      "Radio Room",
+      "Lower Bridge"
+     ],
+     "right": 1,
+     "why": "The north wall of Lounge is shared with the Vending area by Blue Stairs."
+    },
+    {
+     "q": "Why do defenders cut holes in both corridor walls?",
+     "options": [
+      "To reach Reception",
+      "To drop to the basement",
+      "To stop drones",
+      "To connect the two bomb rooms"
+     ],
+     "right": 3,
+     "why": "A hole on each side gives a diagonal view and a shorter route from one bomb room to the other."
+    }
+   ],
+   "sense": [
+    {
+     "side": "attack",
+     "state": "1:10 left, 4v4. Archives wall is open. Your drone shows two in the meeting room, one in Lounge and one missing.",
+     "ask": "Where do you put the pressure?",
+     "options": [
+      {
+       "do": "Keep two at Archives and send two to Vending",
+       "good": "Lounge has one defender",
+       "bad": "The missing one may be at Blue Stairs",
+       "mark": 2
+      },
+      {
+       "do": "Clear the meeting room with four from Archives and Reception",
+       "good": "You trade well and stay together",
+       "bad": "Two defenders hold strong corners",
+       "mark": 3
+      },
+      {
+       "do": "Put one at a canal window and push the corridor",
+       "good": "Lounge is pinned",
+       "bad": "The corridor is dangerous",
+       "mark": 1
+      },
+      {
+       "do": "Send one below the meeting room first",
+       "good": "It moves both anchors",
+       "bad": "It takes twenty seconds and one may be there",
+       "mark": 2
+      }
+     ],
+     "more": "The missing player is most likely below you or in Printer Room. That matters more for Lounge than for the meeting room.",
+     "flip": "If the drone had found the last player in the basement, Lounge would be the best call."
+    },
+    {
+     "side": "defend",
+     "state": "1:00 left, 4v4. You are the Lounge anchor. The Archives wall just opened and your teammate in the meeting room calls for help.",
+     "ask": "What is your move?",
+     "options": [
+      {
+       "do": "Help through the hole in the corridor wall without leaving Lounge",
+       "good": "You shoot into the meeting room and keep your room",
+       "bad": "You can only cover part of it",
+       "mark": 3
+      },
+      {
+       "do": "Cross the corridor and join him",
+       "good": "Two guns on the breach",
+       "bad": "Lounge is empty and the corridor is exposed",
+       "mark": 2
+      },
+      {
+       "do": "Go down the Lounge hatch and come from below",
+       "good": "You surprise the planter",
+       "bad": "You are out of the round for fifteen seconds",
+       "mark": 1
+      },
+      {
+       "do": "Stay silent and hold the canal side",
+       "good": "Lounge is safe",
+       "bad": "You may watch your team lose three on four",
+       "mark": 1
+      }
+     ],
+     "more": "The attack wants the meeting room, but a quiet canal window or Vending can still be real.",
+     "flip": "If the line through the corridor walls did not exist, staying would be too passive."
+    }
+   ],
+   "strategies": [
+    {
+     "id": "kanal-coastguard-lounge-a-archives-window",
+     "name": "Archives Window",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "beginner",
+     "level": 1,
+     "evidence": "original",
+     "refs": [
+      "rr-kanal"
+     ],
+     "turns": [
+      {
+       "if": "If the meeting room is empty",
+       "do": "Plant fast but expect shots through the corridor wall from Lounge."
+      },
+      {
+       "if": "If the wall is powered",
+       "do": "Twitch clears it while the others hold. There is no hurry before 1:00."
+      }
+     ],
+     "say": [
+      "Archives is clear, wall is next.",
+      "Hold the breach, planter stays behind me."
+     ],
+     "mistakes": [
+      "Standing in the breach and in line with the corridor hole.",
+      "Forgetting the stairs behind Reception."
+     ],
+     "bans": [
+      {
+       "op": "ace",
+       "swap": "thermite",
+       "change": "Ask for a teammate at the breach, since he has to place the charge by hand."
+      },
+      {
+       "op": "gridlock",
+       "swap": "nomad",
+       "change": "One airjab at White Stairs and one at the bridge door."
+      }
+     ],
+     "team": [
+      {
+       "op": "ace",
+       "role": "breach",
+       "also": "Archives wall and planter",
+       "gear": "Stun Grenade",
+       "job": "Open the meeting room from Archives.",
+       "prep": "Drone the wall for a claw.",
+       "early": "Enter Reception in the middle.",
+       "mid": "Throw the device from the Reception door.",
+       "late": "Plant on the near side of the bomb.",
+       "say": "Archives wall going.",
+       "alt": "hibana",
+       "swap": "Place two sets of pellets so the hole reaches the floor."
+      },
+      {
+       "op": "zofia",
+       "role": "entry",
+       "also": "Clears Archives",
+       "gear": "Claymore",
+       "job": "Win Archives and stun the meeting room.",
+       "prep": "Find the Archives defender.",
+       "early": "Concuss Archives from Reception.",
+       "mid": "Concuss the meeting room through the breach.",
+       "late": "Hold the corridor door of Reception.",
+       "say": "Archives is stunned, go.",
+       "alt": "sledge",
+       "swap": "Use grenades around the corner and the hammer on the soft side."
+      },
+      {
+       "op": "twitch",
+       "role": "clear",
+       "also": "Shock drones on gadgets",
+       "gear": "Smoke Grenade",
+       "job": "Clear the wall and door gadgets.",
+       "prep": "Drive the first drone through the corridor.",
+       "early": "Shock the device behind the Archives wall.",
+       "mid": "Destroy a camera or gate at the door.",
+       "late": "Smoke the north door of the meeting room.",
+       "say": "Device is dead, wall is free.",
+       "alt": "thatcher",
+       "swap": "Stand in Archives and pulse, then breach within a few seconds."
+      },
+      {
+       "op": "gridlock",
+       "role": "flank",
+       "also": "White Stairs and the bridge",
+       "gear": "Frag Grenade",
+       "job": "Protect the back of the group.",
+       "prep": "Drone Lower Bridge.",
+       "early": "Trax at the bridge end of the corridor.",
+       "mid": "Trax at White Stairs.",
+       "late": "Hold Reception from the west.",
+       "say": "Stairs and bridge are covered.",
+       "alt": "jackal",
+       "swap": "Prints tell you who went where, but nothing stops them from returning."
+      },
+      {
+       "op": "lion",
+       "role": "intel",
+       "also": "Scan for the plant",
+       "gear": "Claymore",
+       "job": "Freeze the two rooms during the plant.",
+       "prep": "Count who is in Lounge.",
+       "early": "Claymore at the corridor door.",
+       "mid": "Scan when the wall opens.",
+       "late": "Scan when the plant starts.",
+       "say": "Scan now, nobody move, call Lounge.",
+       "alt": "grim",
+       "swap": "Bees in the meeting room mark movement in one room only."
+      }
+     ],
+     "basis": "Written from the floor plan. Archives touches the soft south wall of the meeting room and connects to Reception. The team is ours.",
+     "summary": "Take Reception and Archives, open one wall and shoot into the meeting room from cover before anyone goes in.",
+     "needs": "The door between Reception and the corridor closed or watched.",
+     "prep": "Drones in Archives, the corridor and the meeting room. Leave one under a table.",
+     "early": "Five enter Reception through its three openings. One turns to Lower Bridge.",
+     "mid": "Clear Archives, remove gadgets at the wall and open it. Do not cross the hole.",
+     "late": "Smoke, plant on the Archives side of the bomb and hold from Reception.",
+     "beat": "Defenders come up White Stairs into Reception behind you.",
+     "planb": "Send two around to Radio Room and use the breach only as a threat.",
+     "why": "Reception is a big, close entrance, so the team arrives together and can leave together.",
+     "weak": "Everything happens in the south. Lounge can send help without risk.",
+     "good": "Teams that defend the corridor and leave Archives to one gadget."
+    },
+    {
+     "id": "kanal-coastguard-lounge-a-canal-side",
+     "name": "Canal Side Pinch",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "ranked",
+     "level": 2,
+     "evidence": "original",
+     "refs": [
+      "rr-kanal",
+      "siegeiq-kanal"
+     ],
+     "turns": [
+      {
+       "if": "If Lounge is empty from the start",
+       "do": "Skip Vending. Enter the window and block the corridor door."
+      },
+      {
+       "if": "If the east building is occupied",
+       "do": "Kali watches it and does not look into Lounge."
+      }
+     ],
+     "say": [
+      "Lounge pinned, one by the corridor door.",
+      "Vending wall is cut, burn the corner."
+     ],
+     "mistakes": [
+      "Amaru entering before the fire has cleared the corner.",
+      "Nobody watching the corridor from the north end."
+     ],
+     "bans": [
+      {
+       "op": "maverick",
+       "swap": "thermite",
+       "change": "One blast opens the wall, so enter at once and do not wait for the slow cut."
+      },
+      {
+       "op": "amaru",
+       "swap": "iana",
+       "change": "Iana's copy checks the room first and she then climbs in normally."
+      }
+     ],
+     "team": [
+      {
+       "op": "kali",
+       "role": "support",
+       "also": "Long lines from the canal",
+       "gear": "Claymore",
+       "job": "Pin Lounge and break wall denial.",
+       "prep": "Check windows of the east building.",
+       "early": "Hang by the north window.",
+       "mid": "Lance the Vending wall.",
+       "late": "Cover the planter through the window.",
+       "say": "One in Lounge, I have the door.",
+       "alt": "glaz",
+       "swap": "He holds the same line and can see through his own smoke."
+      },
+      {
+       "op": "amaru",
+       "role": "entry",
+       "also": "Fast window entry and plant",
+       "gear": "Stun Grenade",
+       "job": "Enter Lounge at the right second.",
+       "prep": "Mark the window without a trap.",
+       "early": "Break the south window barricade.",
+       "mid": "Wait on the rope until the fire ends.",
+       "late": "Hook in and plant.",
+       "say": "Fire is out, going in.",
+       "alt": "blitz",
+       "swap": "He enters by the corridor door with a shield instead."
+      },
+      {
+       "op": "maverick",
+       "role": "breach",
+       "also": "Vending wall",
+       "gear": "Claymore",
+       "job": "Cut the wall from Vending to Lounge.",
+       "prep": "Drone Vending.",
+       "early": "Enter Printer Room quietly.",
+       "mid": "Cut a low line first, then a door.",
+       "late": "Hold Blue Stairs with the claymore.",
+       "say": "Low line is cut, I see his feet.",
+       "alt": "ace",
+       "swap": "He finishes sooner, but everybody in Lounge will hear it."
+      },
+      {
+       "op": "capitao",
+       "role": "clear",
+       "also": "Fire and smoke for Lounge",
+       "gear": "Impact EMP Grenade",
+       "job": "Empty the bomb corner and block the corridor.",
+       "prep": "Find where the anchor hides.",
+       "early": "Follow Maverick.",
+       "mid": "Fire through the cut into the corner.",
+       "late": "Smoke the corridor door.",
+       "say": "Corner burns, he must move.",
+       "alt": "fuze",
+       "swap": "A charge on the Vending wall does the same in one burst."
+      },
+      {
+       "op": "deimos",
+       "role": "flank",
+       "also": "Hunts in Printer Room",
+       "gear": "Frag Grenade",
+       "job": "Remove the upstairs roamer.",
+       "prep": "Drone Printer Room.",
+       "early": "Mark him when he shows himself.",
+       "mid": "Clear Printer Room, then lead down Blue Stairs.",
+       "late": "Watch the corridor from Vending.",
+       "say": "Marked, he is in Printer.",
+       "alt": "jackal",
+       "swap": "He follows prints from Vending and calls the direction."
+      }
+     ],
+     "basis": "Written from the floor plan. Lounge has two canal windows and one soft wall to Vending, so it can be held from the water and opened from behind.",
+     "summary": "Pin Lounge from its windows, take Vending and Printer Room, then plant in Lounge with the corridor blocked.",
+     "needs": "Two rope players who do not over-peek and a clean fight at Blue Stairs.",
+     "prep": "Drones in Lounge, Vending and Printer Room.",
+     "early": "Kali and Amaru go to the canal side. The other three enter Printer Room from outside.",
+     "mid": "Come down Blue Stairs and clear Vending. Maverick opens the Lounge wall while Capitão burns the bomb corner.",
+     "late": "Amaru enters by a window. Plant at the bomb and hold from outside.",
+     "beat": "A defender in Printer Room shoots both the stairs and the window players.",
+     "planb": "Turn west into Radio Room and hit the meeting room from its north door.",
+     "why": "Lounge has one door that helps defenders. When the corridor is smoked it is cut off.",
+     "weak": "Rope players are open to shots from the east building.",
+     "good": "Defences that place their best players at Archives."
+    },
+    {
+     "id": "kanal-coastguard-lounge-a-under-the-meeting",
+     "name": "Under the Meeting",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "coordinated",
+     "level": 3,
+     "evidence": "original",
+     "refs": [
+      "rr-kanal"
+     ],
+     "turns": [
+      {
+       "if": "If the basement is full of traps",
+       "do": "Leave Diving Room and use Locker Room, then open Lounge from below."
+      },
+      {
+       "if": "If they leave the meeting room",
+       "do": "Plant at once. The floor holes protect the defuser as well."
+      }
+     ],
+     "say": [
+      "Floor is open under the bomb.",
+      "Two steps north of the bomb, shoot him."
+     ],
+     "mistakes": [
+      "Opening the floor so wide that the planter falls through.",
+      "Everyone staying below when it is time to plant."
+     ],
+     "bans": [
+      {
+       "op": "buck",
+       "swap": "ash",
+       "change": "Her rounds open ceilings too, but she has few, so choose the bomb and one door."
+      },
+      {
+       "op": "rauora",
+       "swap": "gridlock",
+       "change": "Trax at the foot of the stairs warn you and hurt, but leave a gun there."
+      }
+     ],
+     "team": [
+      {
+       "op": "buck",
+       "role": "vertical",
+       "also": "Opens the floor from Supply Room",
+       "gear": "Claymore",
+       "job": "Make the bomb area unsafe.",
+       "prep": "Listen for steps over Supply Room.",
+       "early": "Clear the lower corridor.",
+       "mid": "Shoot the ceiling under the bomb.",
+       "late": "Fire at the plant deniers.",
+       "say": "Hole is right under the bomb.",
+       "alt": "zofia",
+       "swap": "Impact rounds open the ceiling and the hatch side, then switch to the gun."
+      },
+      {
+       "op": "hibana",
+       "role": "breach",
+       "also": "Coast Guard hatch",
+       "gear": "Claymore",
+       "job": "Open the hatch from below.",
+       "prep": "See if the hatch is reinforced.",
+       "early": "Clear Supply Room with Buck.",
+       "mid": "Shoot the hatch and move away.",
+       "late": "Hold White Stairs.",
+       "say": "Hatch is open from below.",
+       "alt": "thermite",
+       "swap": "He cannot reach the hatch from below, so he opens the Archives wall instead."
+      },
+      {
+       "op": "rauora",
+       "role": "support",
+       "also": "Closes White Stairs",
+       "gear": "Breach Charge",
+       "job": "Keep defenders from coming down.",
+       "prep": "Drone White Stairs.",
+       "early": "Enter by the south door.",
+       "mid": "Panel at the door by the stairs.",
+       "late": "Second panel at Locker Room.",
+       "say": "Stairs are shut, work in peace.",
+       "alt": "gridlock",
+       "swap": "Trax at the stairs slow and hurt them, but someone must still aim there."
+      },
+      {
+       "op": "osa",
+       "role": "second",
+       "also": "Shield at Radio Room and planter",
+       "gear": "Claymore",
+       "job": "Make a safe door and plant.",
+       "prep": "Drone Radio Room.",
+       "early": "Enter the Radio Room window.",
+       "mid": "Shield in the door to the meeting room.",
+       "late": "Smoke is not needed, plant behind the shield.",
+       "say": "Shield up in the Radio door.",
+       "alt": "montagne",
+       "swap": "He carries the shield himself, so someone else has to plant."
+      },
+      {
+       "op": "iana",
+       "role": "intel",
+       "also": "Copy into the meeting room",
+       "gear": "Smoke Grenade",
+       "job": "Draw shots and show positions.",
+       "prep": "Drone Radio Room Hallway.",
+       "early": "Copy through the hallway.",
+       "mid": "Copy into the meeting room when the floor opens.",
+       "late": "Smoke the corridor side.",
+       "say": "Copy was shot from Lounge.",
+       "alt": "solid-snake",
+       "swap": "The radar shows who moves near the room without giving up a body."
+      }
+     ],
+     "basis": "Written from the floor plan. The whole meeting room floor can be opened from Supply Room and Kayaks. The team and timings are ours.",
+     "summary": "Own the basement, open the floor under the bomb and make the meeting room impossible to stand in.",
+     "needs": "A fast basement clear and a second group ready at Radio Room or Archives.",
+     "prep": "Drones in Diving Room, Supply Room and the corridor above.",
+     "early": "Three enter the basement by the south door and Diving Room. Two enter Radio Room.",
+     "mid": "Rauora closes the bottom of White Stairs. Buck and Hibana open the floor and the hatch.",
+     "late": "The Radio Room pair enters and plants while the basement shoots at every step.",
+     "beat": "Defenders drop two players on the basement group in the first minute.",
+     "planb": "Go up White Stairs behind the defenders with three while the pair holds Radio Room.",
+     "why": "Defenders look at doors and walls. Few have a plan for shots from below.",
+     "weak": "The basement group cannot trade with the pair above.",
+     "good": "Teams with shields and barriers around the meeting room bomb."
+    },
+    {
+     "id": "kanal-coastguard-lounge-d-corridor-keepers",
+     "name": "Corridor Keepers",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "beginner",
+     "level": 1,
+     "evidence": "original",
+     "refs": [
+      "rr-kanal"
+     ],
+     "turns": [
+      {
+       "if": "If the canal window breaks",
+       "do": "The Lounge anchor steps into the corridor and holds the door from there."
+      },
+      {
+       "if": "If you hear the basement",
+       "do": "Kaid wires the corridor and one teammate watches White Stairs."
+      }
+     ],
+     "say": [
+      "Archives gadget is gone, two there.",
+      "Everyone back to the corridor."
+     ],
+     "mistakes": [
+      "Three players looking at the same door after one sound.",
+      "Leaving the bomb rooms to chase a drone."
+     ],
+     "bans": [
+      {
+       "op": "kaid",
+       "swap": "bandit",
+       "change": "He cannot sit on both walls, so give him Archives."
+      },
+      {
+       "op": "melusi",
+       "swap": "lesion",
+       "change": "Mines in Archives and the hallway hurt, but you will hear less."
+      }
+     ],
+     "team": [
+      {
+       "op": "kaid",
+       "role": "deny",
+       "also": "Claws on Archives and Vending",
+       "gear": "Barbed Wire",
+       "job": "Keep two walls shut.",
+       "prep": "One claw near each wall.",
+       "early": "Stay in the meeting room's north side.",
+       "mid": "Wire the Archives door.",
+       "late": "Hold the corridor wall hole.",
+       "say": "Both walls are powered.",
+       "alt": "mute",
+       "swap": "Jammers do it too, and one can also stop drones in the corridor."
+      },
+      {
+       "op": "melusi",
+       "role": "area",
+       "also": "Slows three routes",
+       "gear": "Bulletproof Camera",
+       "job": "Tell the team which door is used.",
+       "prep": "Banshees in Archives, Radio Room Hallway and by Vending.",
+       "early": "Stand in the corridor.",
+       "mid": "Move to the loudest door.",
+       "late": "Hold the Lounge door.",
+       "say": "Archives banshee is humming.",
+       "alt": "clash",
+       "swap": "She blocks one door in person, so choose Archives and let others listen."
+      },
+      {
+       "op": "doc",
+       "role": "anchor",
+       "also": "Healing and Lounge",
+       "gear": "Barbed Wire",
+       "job": "Hold Lounge and keep people up.",
+       "prep": "Wire the south canal window.",
+       "early": "Stay off both windows.",
+       "mid": "Send the monitor to the first hurt player.",
+       "late": "Hold the bomb corner.",
+       "say": "I can heal, come to Lounge.",
+       "alt": "rook",
+       "swap": "Armor at the start is worth one more bullet for everyone."
+      },
+      {
+       "op": "kapkan",
+       "role": "area",
+       "also": "Traps at the entrances",
+       "gear": "Bulletproof Camera",
+       "job": "Hurt the first player in each group.",
+       "prep": "Traps at the canal windows, the Archives door and the hallway.",
+       "early": "Hold Radio Room with an exit.",
+       "mid": "Trap the Vending side.",
+       "late": "Stay near the meeting room bomb.",
+       "say": "Trap in the north hallway.",
+       "alt": "frost",
+       "swap": "Mats under the canal windows are strong because climbers cannot see them."
+      },
+      {
+       "op": "maestro",
+       "role": "intel",
+       "also": "Cameras on both bombs",
+       "gear": "Observation Blocker",
+       "job": "Watch both rooms at once.",
+       "prep": "One Evil Eye in each bomb room.",
+       "early": "Watch the corridor.",
+       "mid": "Burn gadgets at the Archives wall.",
+       "late": "Hurt the planter.",
+       "say": "He plants at Archives side.",
+       "alt": "echo",
+       "swap": "A drone in the corridor can turn into either room when needed."
+      }
+     ],
+     "basis": "Written from the floor plan. The corridor is the only link between the bomb rooms, so the plan is to keep it. The team is ours.",
+     "summary": "Three doors lead into the corridor from outside the site. Put one gadget at each and keep five players near it.",
+     "needs": "A hole in each corridor wall and nobody chasing outside.",
+     "prep": "Reinforce Archives and Vending walls. Open both corridor walls at chest height.",
+     "early": "One in Archives, one in Radio Room, three around the corridor.",
+     "mid": "Step back into the corridor when a gadget goes off. Shoot at the door it covers.",
+     "late": "Two in each bomb room and one in the middle with nitro.",
+     "beat": "Attackers use the basement and shoot everyone from below.",
+     "planb": "Move all five to Lounge, where fewer floor holes reach the bomb corner.",
+     "why": "The plan is simple. Hear a gadget, look at one door.",
+     "weak": "Nobody delays the attackers outside the site.",
+     "good": "Teams that walk in one door at a time."
+    },
+    {
+     "id": "kanal-coastguard-lounge-d-printer-room-shoes",
+     "name": "Printer Room Shoes",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "ranked",
+     "level": 2,
+     "evidence": "ranked",
+     "refs": [
+      "ss-printer",
+      "rr-kanal"
+     ],
+     "turns": [
+      {
+       "if": "If Archives is the real push",
+       "do": "Pulse goes down White Stairs side and leaves Vigil alone above."
+      },
+      {
+       "if": "If the panel on a window breaks",
+       "do": "Vigil shoots the feet of whoever climbs in."
+      }
+     ],
+     "say": [
+      "Feet in Lounge, shooting down.",
+      "Upper Bridge is taken, coming down Blue."
+     ],
+     "mistakes": [
+      "Opening the floor so wide that Vigil is seen from Lounge.",
+      "Castle closing the corridor door that the team needs."
+     ],
+     "bans": [
+      {
+       "op": "vigil",
+       "swap": "alibi",
+       "change": "A fake in Printer Room makes attackers waste time on Blue Stairs."
+      },
+      {
+       "op": "pulse",
+       "swap": "solis",
+       "change": "She finds gadgets through the wall and floor, which shows breachers but not lurkers."
+      }
+     ],
+     "team": [
+      {
+       "op": "vigil",
+       "role": "roam",
+       "also": "Printer Room and floor holes",
+       "gear": "Impact Grenade",
+       "job": "Protect Lounge from above.",
+       "prep": "Break low holes in the Printer Room floor.",
+       "early": "Watch Upper Bridge.",
+       "mid": "Shoot at feet in Lounge.",
+       "late": "Drop to Vending.",
+       "say": "One in Lounge by the window.",
+       "alt": "warden",
+       "swap": "He is easier to find by drone but wins fights through smoke on the bridge."
+      },
+      {
+       "op": "pulse",
+       "role": "shallow",
+       "also": "Reads both floors",
+       "gear": "Nitro Cell",
+       "job": "Call who is where.",
+       "prep": "Pick a scanning spot in Vending with a way up Blue Stairs.",
+       "early": "Scan from Vending.",
+       "mid": "Nitro through the floor or down Blue Stairs.",
+       "late": "Scan the basement under the bomb.",
+       "say": "Heartbeat under the meeting room.",
+       "alt": "mozzie",
+       "swap": "Stolen drones show the same rooms as long as they stay hidden."
+      },
+      {
+       "op": "aruni",
+       "role": "support",
+       "also": "Gates in the south",
+       "gear": "Bulletproof Camera",
+       "job": "Slow Archives and Reception.",
+       "prep": "Gate the Archives door, Reception's corridor door and Radio Room.",
+       "early": "Hold the meeting room.",
+       "mid": "Turn the gates back on.",
+       "late": "Watch the corridor.",
+       "say": "Archives gate is hit.",
+       "alt": "thorn",
+       "swap": "Shells need time to go off, so aim at the door until they do."
+      },
+      {
+       "op": "castle",
+       "role": "flex",
+       "also": "Closes the canal windows",
+       "gear": "Proximity Alarm",
+       "job": "Take away the easy view into Lounge.",
+       "prep": "Panel both canal windows.",
+       "early": "Hold Lounge.",
+       "mid": "Use a panel at Vending.",
+       "late": "Shoot through the corridor hole.",
+       "say": "Windows are closed.",
+       "alt": "azami",
+       "swap": "Barriers cover the windows but can be broken faster."
+      },
+      {
+       "op": "goyo",
+       "role": "anchor",
+       "also": "Fire in Archives",
+       "gear": "Bulletproof Camera",
+       "job": "Hold the meeting room and stop the breach.",
+       "prep": "Canister at the Archives wall and one in Vending.",
+       "early": "Stand on the Radio Room side.",
+       "mid": "Burn the breach.",
+       "late": "Burn the bomb if you have one left.",
+       "say": "Archives is burning.",
+       "alt": "smoke",
+       "swap": "He can choose the time and place, but must survive until the plant."
+      }
+     ],
+     "basis": "A named creator holds this site with a player in Printer Room who shoots low through the floor into Lounge, and with Aruni and Castle. The rest of the team and the jobs are ours.",
+     "summary": "Use Printer Room to protect the north side. Attackers who enter Vending or Lounge are hit at foot level from above.",
+     "needs": "Holes in the Printer Room floor and a player who knows when to leave Upper Bridge.",
+     "prep": "Open small holes in the Printer Room floor. Panel the canal windows and gate Archives.",
+     "early": "Vigil and Pulse hold Printer Room and Vending. The rest keep the south.",
+     "mid": "If Upper Bridge is attacked, come down Blue Stairs. If not, stay above.",
+     "late": "One gun over Lounge, two in the meeting room and two in the corridor.",
+     "beat": "Attackers cross Upper Bridge from the east building and trap the pair.",
+     "planb": "Go down to Vending and protect Lounge through its north wall.",
+     "why": "Attackers rarely clear the floor above a first floor site that has a solid ceiling over one bomb.",
+     "weak": "Printer Room has no soft floor over the Lounge bomb, so the last seconds need a player below.",
+     "good": "Pushes through the north hallway and the canal windows."
+    },
+    {
+     "id": "kanal-coastguard-lounge-d-keep-the-boats",
+     "name": "Keep the Boats",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "coordinated",
+     "level": 3,
+     "evidence": "original",
+     "refs": [
+      "rr-kanal"
+     ],
+     "turns": [
+      {
+       "if": "If the basement is quiet until 1:20",
+       "do": "One stays and one goes up to Radio Room."
+      },
+      {
+       "if": "If the attackers enter by Radio Room",
+       "do": "Bandit and Smoke move into the corridor and the basement pair takes White Stairs."
+      }
+     ],
+     "say": [
+      "Shooting up at the breach, stay off the hole.",
+      "Basement clear, coming up White."
+     ],
+     "mistakes": [
+      "Shooting the floor under your own anchor.",
+      "Both basement players leaving at the same time."
+     ],
+     "bans": [
+      {
+       "op": "skopos",
+       "swap": "oryx",
+       "change": "He can climb through the open hatches, which fits this plan well."
+      },
+      {
+       "op": "smoke",
+       "swap": "tachanka",
+       "change": "Fire from the corridor covers either bomb but should not hit the hatch your team uses."
+      }
+     ],
+     "team": [
+      {
+       "op": "skopos",
+       "role": "roam",
+       "also": "One shell on each floor",
+       "gear": "Proximity Alarm",
+       "job": "Hold the basement and return at once.",
+       "prep": "Second shell in the corridor.",
+       "early": "Fight in Diving Room.",
+       "mid": "Switch up if she is surrounded.",
+       "late": "Hold the meeting room side.",
+       "say": "Switching up, Diving is lost.",
+       "alt": "valkyrie",
+       "swap": "Cameras in the basement replace the second shell, and she plays from the corridor."
+      },
+      {
+       "op": "mozzie",
+       "role": "intel",
+       "also": "Drones and the lower corridor",
+       "gear": "Nitro Cell",
+       "job": "Steal drones and watch the south door.",
+       "prep": "Pests at the south door and Diving Room.",
+       "early": "Hold the lower corridor.",
+       "mid": "Nitro on the ceiling at the breach.",
+       "late": "Come up White Stairs.",
+       "say": "I have their drone in Reception.",
+       "alt": "fenrir",
+       "swap": "Mines in the lower corridor blind the group, so one player can hold it."
+      },
+      {
+       "op": "bandit",
+       "role": "deny",
+       "also": "Tricks Archives",
+       "gear": "Nitro Cell",
+       "job": "Slow the Archives breach.",
+       "prep": "Batteries in hand by the wall.",
+       "early": "Listen in the meeting room.",
+       "mid": "Trick once, then step back.",
+       "late": "Hold the corridor hole.",
+       "say": "One charge down.",
+       "alt": "kaid",
+       "swap": "He protects Archives without being there, so he can guard Vending."
+      },
+      {
+       "op": "thunderbird",
+       "role": "support",
+       "also": "Heals near the hatches",
+       "gear": "Deployable Shield",
+       "job": "Keep both floors alive.",
+       "prep": "One station in Supply Room and one in the corridor.",
+       "early": "Hold Lounge.",
+       "mid": "Hold the corridor door.",
+       "late": "Stand by the Lounge bomb.",
+       "say": "Station under the hatch.",
+       "alt": "doc",
+       "swap": "The monitor needs a target in view, so it will not help the basement pair."
+      },
+      {
+       "op": "smoke",
+       "role": "anchor",
+       "also": "Gas for either bomb",
+       "gear": "Barbed Wire",
+       "job": "Stop the last plant.",
+       "prep": "Wire Archives.",
+       "early": "Hold the meeting room from the north.",
+       "mid": "Gas the breach once.",
+       "late": "Gas the bomb that is being used.",
+       "say": "Two left for the plant.",
+       "alt": "goyo",
+       "swap": "He decides before the round which bomb to protect, so choose the meeting room."
+      }
+     ],
+     "basis": "Written from the floor plan. Both bomb rooms have soft floors, so two defenders in the basement can support the site and deny that route.",
+     "summary": "Hold the basement as part of the site. Hatches stay open so first floor players can drop in to help.",
+     "needs": "Clear names for the holes and one caller for both floors.",
+     "prep": "Open the Coast Guard hatch and the Lounge hatch. Reinforce Archives and Vending. Cut lines in the floor.",
+     "early": "Skopós and Mozzie hold Diving Room and the lower corridor. Three hold the first floor.",
+     "mid": "When Archives opens, the basement shoots up at the breach.",
+     "late": "Smoke denies the plant above while the others return by White Stairs.",
+     "beat": "Attackers trap the lower pair with four and then walk up.",
+     "planb": "Both come up White Stairs while the first floor team covers the top. The hatches only help you go down.",
+     "why": "Attackers must split to clear two floors, and the defenders can join either fight in seconds.",
+     "weak": "Open hatches also help attackers who win the basement.",
+     "good": "Attacks that stack Archives and Reception."
+    }
+   ]
+  },
+  {
+   "id": "kanal-security-map",
+   "name": "Security Room / Map Room",
+   "floor": "1F",
+   "rooms": [
+    "Security Room",
+    "Map Room"
+   ],
+   "overview": "This site sits at the bottom of the east building with Radar Room, Server Room and Renovations on top of it. Both bombs can be shot through the ceiling, and a hatch from Renovations lands in Security Room. The defence usually holds the second floor for a while, then moves to Model Room and Kitchen.",
+   "key": [
+    "Radar Room and Server Room above. Their soft floors cover both bombs.",
+    "Renovations. The hatch into Security Room is here, and its soft outer wall is the fastest way into the second floor.",
+    "Model Room. It has the only south door to Security Room and is the east end of Lower Bridge.",
+    "Kitchen. It shares two soft walls and a door with Map Room, with Green Stairs and the Server hatch nearby.",
+    "Projector Room. It touches both bomb rooms and has an outside window over the canal.",
+    "Map Room Corridor. It joins Kitchen, Map Room and the soft wall of Security Room."
+   ],
+   "attack": {
+    "mistakes": [
+     "Dropping the Renovations hatch first. Security Room and Model Room both watch the landing.",
+     "Leaving Projector Room to the defence and planting next to its window.",
+     "Clearing the second floor with five and arriving below with twenty seconds left."
+    ],
+    "counter": [
+     {
+      "if": "If the hatch is reinforced",
+      "do": "Forget it and shoot through the Radar Room floor. It is soft from wall to wall."
+     },
+     {
+      "if": "If they fold into Model Room",
+      "do": "Close its door to Security Room with a gadget and plant in Map Room."
+     },
+     {
+      "if": "If they hold Kitchen with two",
+      "do": "Drop grenades through the Server Room floor, which covers it."
+     }
+    ],
+    "plan": "Take the second floor first. Open the floor over the bomb you want, then bring a second group through Kitchen or Model Room. A plant in Map Room is easier when Kitchen and Server Room are yours.",
+    "intel": "Send drones to Radar Room, Renovations and Model Room. If all three are empty, the defence has stacked the first floor and you can climb for free.",
+    "entry": "The Control Room window, the Control Room Hallway window and the Server Room Corridor door all lead to the second floor. Kitchen has an outside opening of its own.",
+    "utility": "Expect jammers or claws on the Kitchen walls and gadgets at the foot of Red and Green Stairs. Clear the ceiling side with grenades before you look through a hole.",
+    "breach": "The Kitchen walls open Map Room and are close to Construction Entrance. The Projector Room wall opens Security Room by the bomb, but it is easy to be trapped there.",
+    "vertical": "Radar Room is over Security Room and part of Map Room. Server Room is over the rest of Map Room and over Kitchen. Two players above can see both bombs.",
+    "flank": "The west building sends help over both bridges. Trap Model Room's bridge door and the Control Room end of Upper Bridge.",
+    "time": "Second floor by 1:40, floor open by 1:15 and the ground group in by 0:50. Going too early loses the help from above.",
+    "plant": "The Map Room bomb is by the north wall and can be covered from Server Room and Kitchen. The Security Room bomb is by the canal wall and is best covered from Radar Room.",
+    "post": "Stay above. The defuser can be protected through the floor while one player holds Kitchen.",
+    "switch": "If the second floor is packed with defenders, enter Kitchen and Model Room at once. The site under them is nearly empty.",
+    "solo": "Go to Server Room, open the floor over the Map Room bomb and hold it. You will also hear everyone on Green Stairs."
+   },
+   "defend": {
+    "walls": [
+     {
+      "what": "Map Room to Kitchen, both panels",
+      "why": "It is the most used breach on the first floor and opens the bomb room wide.",
+      "who": "Kaid, Mute or Bandit"
+     },
+     {
+      "what": "Security Room to Map Room Corridor",
+      "why": "It stops a second breach from the Kitchen side.",
+      "who": "The Security anchor"
+     },
+     {
+      "what": "The outer wall of Renovations",
+      "why": "Named guides close it so attackers cannot step straight into the floor above.",
+      "who": "A player who starts upstairs"
+     },
+     {
+      "what": "Projector Room to Security Room",
+      "why": "Close it only if nobody will play Projector Room.",
+      "who": "The Map Room anchor"
+     }
+    ],
+    "mistakes": [
+     "Holding Radar Room until everyone there is dead and the site has two players.",
+     "Anchoring by the Map Room bomb after Server Room has been lost.",
+     "Leaving Lower Bridge without a camera, so help for the attack walks into Model Room."
+    ],
+    "adapt": [
+     {
+      "if": "If they climb with five",
+      "do": "Leave early with everyone. They have spent time on empty rooms."
+     },
+     {
+      "if": "If they enter Kitchen first",
+      "do": "Keep the upstairs pair up and shoot down through the Server Room floor."
+     },
+     {
+      "if": "If they open Projector Room",
+      "do": "Give up Security Room and hold it from Model Room."
+     },
+     {
+      "if": "If Ram or Fuze is above",
+      "do": "Step under Map Room Corridor, which is not under the big holes."
+     }
+    ],
+    "plan": "Use the second floor to slow the attack, but have an agreed time to leave. After that hold from Model Room, Kitchen and Projector Room, where the ceiling matters less. Never sit on a bomb for the whole round.",
+    "openings": "Open the wall between the bomb rooms and keep the door from Security Room to Model Room free. You need a fast way out when the ceiling opens.",
+    "hatches": "Reinforce the Renovations hatch and the Server hatch. Both drop attackers beside the site.",
+    "vertical": "The ceiling is soft nearly everywhere. Protect it with people, traps and noise, since reinforcements only help at the hatches.",
+    "intel": "Put a camera in Radar Room, one at Construction Entrance and one on Lower Bridge. The first tells you when it is time to leave the bombs.",
+    "deny": "Put devices on the Kitchen walls. If you hold the second floor, one more belongs on the Renovations outer wall.",
+    "area": "Red Stairs, Green Stairs and Kitchen are narrow and fit mines, shells or fire. Model Room must stay clean for your team.",
+    "roam": "Hold Radar Room, Renovations and Server Room with two or three. Leave by Red Stairs on the south side or by Green Stairs to Kitchen.",
+    "anchor": "The Security anchor plays from Model Room's door. The Map Room anchor uses Projector Room or the corridor, never the middle of the room.",
+    "late": "Four corners matter at the end, Model Room, Projector Room, the corridor and Kitchen. Shoot into the bombs from there.",
+    "retake": "Enter from two of those corners together. If the attackers are still above, block or avoid the holes first.",
+    "solo": "Take Projector Room. You see both bomb rooms from one place and only the outside window can surprise you."
+   },
+   "ops": {
+    "attack": [
+     {
+      "op": "ram",
+      "why": "Radar Room's floor is open from wall to wall, so one robot shows most of Security Room."
+     },
+     {
+      "op": "ace",
+      "why": "Opens the Kitchen walls from the outside door side."
+     },
+     {
+      "op": "brava",
+      "why": "Takes over gadgets that guard the stairs."
+     },
+     {
+      "op": "montagne",
+      "why": "Holds the Model Room door while others plant."
+     },
+     {
+      "op": "ying",
+      "why": "Flashes through ceiling holes before a drop."
+     },
+     {
+      "op": "nomad",
+      "why": "Protects the second floor from players coming over Upper Bridge."
+     }
+    ],
+    "defend": [
+     {
+      "op": "maestro",
+      "why": "A named guide uses him to watch the ceiling and the plant."
+     },
+     {
+      "op": "mute",
+      "why": "Jams the Kitchen walls or the Renovations wall."
+     },
+     {
+      "op": "pulse",
+      "why": "Sees who stands over the bombs and throws nitro."
+     },
+     {
+      "op": "ela",
+      "why": "Mines on the stairs slow the climb."
+     },
+     {
+      "op": "denari",
+      "why": "Connectors suit Map Room Corridor and Kitchen."
+     },
+     {
+      "op": "clash",
+      "why": "Holds the Model Room door with an anchored shield."
+     }
+    ]
+   },
+   "audio": [
+    {
+     "hear": "Wood breaking in the ceiling over the canal side",
+     "means": "The Radar Room floor is being opened",
+     "do": "Leave Security Room's bomb and hold from Model Room."
+    },
+    {
+     "hear": "Steps on the bridge planks to the west",
+     "means": "Someone crosses Lower Bridge toward Model Room",
+     "do": "Turn one player to the bridge door before the site push starts."
+    },
+    {
+     "hear": "Metal stairs near Kitchen",
+     "means": "Green Stairs are used between Kitchen and Server Room",
+     "do": "Decide if it is a retreat or a drop, then watch the Kitchen door."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Which room has the hatch into Security Room?",
+     "options": [
+      "Server Room",
+      "Control Room",
+      "Renovations",
+      "Printer Room"
+     ],
+     "right": 2,
+     "why": "The hatch is in Renovations, south of Radar Room."
+    },
+    {
+     "q": "Which rooms cover the Map Room bomb from above?",
+     "options": [
+      "Server Room",
+      "Renovations",
+      "Upper Bridge",
+      "Printer Room"
+     ],
+     "right": 0,
+     "why": "Server Room lies over most of Map Room, including the bomb."
+    },
+    {
+     "q": "You defend Security Room and the ceiling is open. What is the best place to hold from?",
+     "options": [
+      "The bomb itself",
+      "Model Room",
+      "The middle of Map Room",
+      "Under the hatch"
+     ],
+     "right": 1,
+     "why": "Model Room has the south door of Security Room and is not under the Radar Room holes."
+    },
+    {
+     "q": "Which corner room touches both bomb rooms?",
+     "options": [
+      "Kitchen",
+      "Museum",
+      "Reception",
+      "Projector Room"
+     ],
+     "right": 3,
+     "why": "Projector Room shares a soft wall with Security Room and a door and window with Map Room."
+    }
+   ],
+   "sense": [
+    {
+     "side": "attack",
+     "state": "1:20 left, 5v4. You own Radar Room and Server Room. One defender is in Kitchen, one in Model Room, and two are not found.",
+     "ask": "How do you use the floor?",
+     "options": [
+      {
+       "do": "Open over Map Room and send two down Green Stairs to Kitchen",
+       "good": "You have help from above for the whole push",
+       "bad": "The Kitchen player hears you",
+       "mark": 3
+      },
+      {
+       "do": "Open both rooms and wait for shots",
+       "good": "They must keep moving",
+       "bad": "It can waste twenty seconds",
+       "mark": 2
+      },
+      {
+       "do": "Hunt the missing pair on the bridges with two",
+       "good": "It protects your back",
+       "bad": "You leave only three for the push",
+       "mark": 2
+      },
+      {
+       "do": "Drop the Renovations hatch now",
+       "good": "You reach Security Room in a second",
+       "bad": "Model Room sees the landing",
+       "mark": 1
+      }
+     ],
+     "more": "You can hit both bombs from here, so time is your main resource. The unknown pair may be on the bridges.",
+     "flip": "If your drones were gone, checking Upper Bridge first would be necessary."
+    },
+    {
+     "side": "defend",
+     "state": "1:35 left, 5v5. Your three players hold Radar Room and Renovations. The attackers have used two grenades and a hard breach on the outer wall.",
+     "ask": "Stay or fold?",
+     "options": [
+      {
+       "do": "Fold to Model Room and Kitchen now",
+       "good": "You are five on site with a plan",
+       "bad": "The floor is theirs with ninety seconds left",
+       "mark": 2
+      },
+      {
+       "do": "Stay until 1:20 while one player holds the exit",
+       "good": "It takes another fifteen seconds",
+       "bad": "One lost fight makes it a bad trade",
+       "mark": 3
+      },
+      {
+       "do": "Move only to Server Room",
+       "good": "You still protect Map Room",
+       "bad": "Security Room opens at once",
+       "mark": 2
+      },
+      {
+       "do": "Swing the breach with three",
+       "good": "It may win the round",
+       "bad": "You walk into the angle they prepared",
+       "mark": 1
+      }
+     ],
+     "more": "They have already paid a lot for this room. Leaving now keeps five alive, but staying can make them pay again.",
+     "flip": "If the way to Red Stairs was under fire, leaving would no longer be free."
+    }
+   ],
+   "strategies": [
+    {
+     "id": "kanal-security-map-a-down-from-radar",
+     "name": "Down from Radar",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "beginner",
+     "level": 1,
+     "evidence": "original",
+     "refs": [
+      "stratbook-kanal",
+      "rr-kanal"
+     ],
+     "turns": [
+      {
+       "if": "If Radar Room is held by three",
+       "do": "Take Server Room first and open the floor there. The plant moves to Map Room."
+      },
+      {
+       "if": "If the first floor is quiet",
+       "do": "Expect Model Room. Send a drone down before the group."
+      }
+     ],
+     "say": [
+      "Radar is clear, robot is running.",
+      "Going down Red, keep the floor busy."
+     ],
+     "mistakes": [
+      "Walking over the floor you just opened.",
+      "Two players staying above and looking at the same bomb."
+     ],
+     "bans": [
+      {
+       "op": "ram",
+       "swap": "fuze",
+       "change": "Two clusters through the Radar Room floor clear corners, but the holes are smaller."
+      },
+      {
+       "op": "thermite",
+       "swap": "maverick",
+       "change": "Cut a line in the corridor wall of Security Room and plant when the room is empty."
+      }
+     ],
+     "team": [
+      {
+       "op": "ram",
+       "role": "vertical",
+       "also": "Radar Room floor",
+       "gear": "Smoke Grenade",
+       "job": "Open the ceiling of the site.",
+       "prep": "Drone Radar Room for wire.",
+       "early": "Follow the entry.",
+       "mid": "Run a robot across Radar Room.",
+       "late": "Smoke the bomb from above.",
+       "say": "Floor is gone on the canal side.",
+       "alt": "buck",
+       "swap": "Open the floor over the bomb by hand and stay to shoot through it."
+      },
+      {
+       "op": "blitz",
+       "role": "entry",
+       "also": "First into Control Room",
+       "gear": "Smoke Grenade",
+       "job": "Clear the second floor corners.",
+       "prep": "Drone the Control Room desk.",
+       "early": "Enter the window with the shield.",
+       "mid": "Flash Radar Room from the door.",
+       "late": "Lead down Red Stairs.",
+       "say": "Flash in Radar, trade.",
+       "alt": "blackbeard",
+       "swap": "He holds an angle better but cannot blind anyone."
+      },
+      {
+       "op": "nomad",
+       "role": "flank",
+       "also": "Upper Bridge and Green Stairs",
+       "gear": "Stun Grenade",
+       "job": "Protect the second floor.",
+       "prep": "Drone Upper Bridge.",
+       "early": "Airjab at the Control Room end of the bridge.",
+       "mid": "Airjab on Green Stairs.",
+       "late": "Stay in Radar Room and shoot down.",
+       "say": "Bridge is covered.",
+       "alt": "gridlock",
+       "swap": "Trax cover Upper Bridge and keep the noise for you."
+      },
+      {
+       "op": "iq",
+       "role": "intel",
+       "also": "Finds electronics below",
+       "gear": "Claymore",
+       "job": "Mark gadgets through the floor.",
+       "prep": "Scan the stairs.",
+       "early": "Clear cameras in Radar Room.",
+       "mid": "Scan the first floor through the hole.",
+       "late": "Claymore at Model Room's door.",
+       "say": "Two devices by the Kitchen wall.",
+       "alt": "twitch",
+       "swap": "Send the shock drone down first, then call what it saw."
+      },
+      {
+       "op": "thermite",
+       "role": "breach",
+       "also": "Corridor wall and planter",
+       "gear": "Stun Grenade",
+       "job": "Open Security Room from Map Room Corridor.",
+       "prep": "Look at the wall with a drone.",
+       "early": "Stay in the back on the way up.",
+       "mid": "Go down Red Stairs third.",
+       "late": "Open the wall and plant by the canal side.",
+       "say": "Corridor wall in five.",
+       "alt": "ace",
+       "swap": "Throw from the corner and let the shot from above clear the breach."
+      }
+     ],
+     "basis": "Stratbook also describes this site as one that is attacked from above. The team, rooms and timings here are ours.",
+     "summary": "Climb as a group, take Radar Room and open its floor. Then go down one staircase together and plant under your own guns.",
+     "needs": "The group staying together until the second floor is clear.",
+     "prep": "Drones in Control Room, Radar Room and Renovations. One waits in Kitchen.",
+     "early": "Two enter the Control Room window and three the Server Room Corridor door.",
+     "mid": "Clear Radar Room. Ram opens the floor over Security Room and part of Map Room.",
+     "late": "Three go down Red Stairs, take Map Room Corridor and plant. Two stay above.",
+     "beat": "Defenders keep Red Stairs busy and stop the group from coming down.",
+     "planb": "Drop through the open floor of Radar Room after a flash.",
+     "why": "The stairs are the only hard step, and by then the defenders are being shot from above.",
+     "weak": "It is slow. If the climb takes a minute, the plant is late.",
+     "good": "Teams that stay on the first floor and do not contest Radar Room."
+    },
+    {
+     "id": "kanal-security-map-a-kitchen-table",
+     "name": "Kitchen Table",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "ranked",
+     "level": 2,
+     "evidence": "original",
+     "refs": [
+      "rr-kanal"
+     ],
+     "turns": [
+      {
+       "if": "If Projector Room is held",
+       "do": "Grim's bees go there first, then Montagne blocks the window side."
+      },
+      {
+       "if": "If Kitchen is not held",
+       "do": "Breach early. They are above you or on the bridges."
+      }
+     ],
+     "say": [
+      "Kitchen wall open, light in front.",
+      "Projector has one, bees are on him."
+     ],
+     "mistakes": [
+      "Entering Map Room before the ceiling player has looked at the bomb.",
+      "Leaving Construction Entrance behind you without a trap."
+     ],
+     "bans": [
+      {
+       "op": "sens",
+       "swap": "capitao",
+       "change": "Smoke bolts replace the light and also cover the Projector Room window."
+      },
+      {
+       "op": "montagne",
+       "swap": "osa",
+       "change": "Put the clear shield beside the bomb and plant on the Kitchen side."
+      }
+     ],
+     "team": [
+      {
+       "op": "ace",
+       "role": "breach",
+       "also": "Kitchen walls",
+       "gear": "Claymore",
+       "job": "Open Map Room from Kitchen.",
+       "prep": "Drone both panels.",
+       "early": "Enter from outside second.",
+       "mid": "Open the panel that is nearer to the bomb.",
+       "late": "Claymore at Green Stairs.",
+       "say": "North panel is opening.",
+       "alt": "hibana",
+       "swap": "She opens the same panel from the outside door."
+      },
+      {
+       "op": "thatcher",
+       "role": "support",
+       "also": "Clears the Kitchen walls",
+       "gear": "Breach Charge",
+       "job": "Switch off wall denial.",
+       "prep": "Ask for the claw position.",
+       "early": "Clear Kitchen's corner.",
+       "mid": "Pulse both panels.",
+       "late": "Hold the corridor door.",
+       "say": "Panels are off for a moment.",
+       "alt": "kali",
+       "swap": "Lance the wall from the outside opening and keep the gun on it."
+      },
+      {
+       "op": "sens",
+       "role": "flex",
+       "also": "Hides the breach",
+       "gear": "Frag Grenade",
+       "job": "Stop Projector Room from seeing the plant.",
+       "prep": "Pick the line for the light.",
+       "early": "Clear Server Room with Grim.",
+       "mid": "Roll a projector through the breach.",
+       "late": "Roll another at the window.",
+       "say": "Light is across the room.",
+       "alt": "glaz",
+       "swap": "Use real smoke and shoot at the Projector Room window through it."
+      },
+      {
+       "op": "grim",
+       "role": "intel",
+       "also": "Bees in Projector Room",
+       "gear": "Claymore",
+       "job": "Mark whoever watches the breach.",
+       "prep": "Find a line to Projector Room.",
+       "early": "Enter Server Room Corridor first.",
+       "mid": "Shoot a hive through the floor hole.",
+       "late": "Shoot another at the window.",
+       "say": "He is marked under the window.",
+       "alt": "dokkaebi",
+       "swap": "One payload can pull him from the window at the right second."
+      },
+      {
+       "op": "montagne",
+       "role": "second",
+       "also": "Shield for the planter and plant",
+       "gear": "Hard Breach Charge",
+       "job": "Block and then plant if needed.",
+       "prep": "Drone the corridor.",
+       "early": "Hold Kitchen's inner door.",
+       "mid": "Walk in on the light.",
+       "late": "Stand toward the window, let Ace plant.",
+       "say": "Plant behind me.",
+       "alt": "blackbeard",
+       "swap": "His shield is smaller, so stand closer to the window."
+      }
+     ],
+     "basis": "Written from the floor plan. Kitchen has its own outside opening, two soft walls into Map Room and the Server Room floor above it.",
+     "summary": "Take Kitchen and Server Room as one block, breach Map Room and plant at its north wall.",
+     "needs": "Server Room clear before the breach and the corridor door blocked.",
+     "prep": "Drones in Kitchen, Server Room and Map Room. Check for a claw on the Kitchen walls.",
+     "early": "Two enter Server Room Corridor. Three enter Kitchen from outside.",
+     "mid": "Grenade through the Server Room floor. Ace opens one Kitchen wall and Sens hides it.",
+     "late": "Montagne enters and stands toward Projector Room. Plant behind him.",
+     "beat": "The defenders give up Kitchen and shoot the breach from Projector Room and the corridor.",
+     "planb": "Move around by Map Room Corridor and open the Security Room wall.",
+     "why": "The bomb is on the same side as Kitchen, so the plant is short and the defuser can be seen from Server Room.",
+     "weak": "Projector Room has a door and a window on the plant.",
+     "good": "Teams that fold to Model Room."
+    },
+    {
+     "id": "kanal-security-map-a-three-holes-at-once",
+     "name": "Three Holes at Once",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "coordinated",
+     "level": 3,
+     "evidence": "original",
+     "refs": [
+      "rr-kanal"
+     ],
+     "turns": [
+      {
+       "if": "If the hatch does not open",
+       "do": "Ying flashes through Sledge's holes and the others use the window."
+      },
+      {
+       "if": "If Nøkk is seen",
+       "do": "She stays outside and holds the window. The drop goes on without her."
+      }
+     ],
+     "say": [
+      "Hatch, floor and window on three.",
+      "Security is empty, they went to Model."
+     ],
+     "mistakes": [
+      "Dropping before the flash has ended.",
+      "The canal pair opening the barricade while the others are still climbing."
+     ],
+     "bans": [
+      {
+       "op": "hibana",
+       "swap": "zofia",
+       "change": "Zofia carries the charge for the hatch and can stun the room after it."
+      },
+      {
+       "op": "brava",
+       "swap": "thatcher",
+       "change": "He turns devices off instead of using them, so call the count sooner."
+      }
+     ],
+     "team": [
+      {
+       "op": "hibana",
+       "role": "breach",
+       "also": "Renovations hatch",
+       "gear": "Stun Grenade",
+       "job": "Open the hatch into Security Room.",
+       "prep": "Drone the hatch.",
+       "early": "Open the Renovations outer wall.",
+       "mid": "Put pellets on the hatch.",
+       "late": "Hold Model Room's door from above.",
+       "say": "Pellets on the hatch, ready.",
+       "alt": "thermite",
+       "swap": "He uses one charge outside and one on the hatch, so there is nothing left after."
+      },
+      {
+       "op": "sledge",
+       "role": "vertical",
+       "also": "Radar Room floor",
+       "gear": "Impact EMP Grenade",
+       "job": "Open the ceiling at the canal side.",
+       "prep": "Mark floor spots over the bomb.",
+       "early": "Enter behind Hibana.",
+       "mid": "Hammer two holes and step back.",
+       "late": "Shoot down during the drop.",
+       "say": "Two holes over the bomb.",
+       "alt": "ash",
+       "swap": "Her rounds make the same holes from the door."
+      },
+      {
+       "op": "ying",
+       "role": "entry",
+       "also": "Flash and drop",
+       "gear": "Smoke Grenade",
+       "job": "Blind Security Room and go in.",
+       "prep": "Learn where the hatch lands.",
+       "early": "Wait in Renovations.",
+       "mid": "Send candelas down through the hatch.",
+       "late": "Drop, smoke and plant.",
+       "say": "Candelas in, dropping after the last.",
+       "alt": "finka",
+       "swap": "Boost everyone and drop with stuns, though the room will not stay blind as long."
+      },
+      {
+       "op": "nokk",
+       "role": "second",
+       "also": "Projector Room window",
+       "gear": "Frag Grenade",
+       "job": "Take the side door of the room.",
+       "prep": "Drone Projector Room.",
+       "early": "Hang silent at the window.",
+       "mid": "Enter on the count.",
+       "late": "Hold the Map Room door.",
+       "say": "In Projector, nobody heard me.",
+       "alt": "amaru",
+       "swap": "She enters faster but the whole site hears the hook."
+      },
+      {
+       "op": "brava",
+       "role": "intel",
+       "also": "Turns gadgets",
+       "gear": "Claymore",
+       "job": "Use defender gadgets against them.",
+       "prep": "Find Evil Eyes or jammers.",
+       "early": "Drive the special drone to Model Room.",
+       "mid": "Take the best gadget.",
+       "late": "Watch Model Room through it.",
+       "say": "Their camera is mine now.",
+       "alt": "iana",
+       "swap": "Her copy checks Model Room but cannot stay there."
+      }
+     ],
+     "basis": "Written from the floor plan. The Renovations hatch, the Radar Room floor and the Projector Room window all reach Security Room. We combined them.",
+     "summary": "Open the ceiling, the hatch and the window side within a few seconds, so Security Room has no safe corner.",
+     "needs": "Quiet movement before the count. If they hear one part early, they leave.",
+     "prep": "Drones in Security Room, Projector Room and Renovations.",
+     "early": "Two take the Renovations outer wall. One climbs to Radar Room. Two stay on ropes over the canal.",
+     "mid": "Brava turns a gadget. Hibana opens the hatch and Sledge the floor.",
+     "late": "Ying flashes from above. Nøkk enters Projector Room and the planter drops.",
+     "beat": "The defenders already left for Model Room and shoot across the empty bomb room.",
+     "planb": "Close Model Room's door from inside and plant anyway, or keep the holes and move to Map Room.",
+     "why": "Every normal hiding place in Security Room is safe from two of these openings and open to the third.",
+     "weak": "The team is in three places and nobody covers Kitchen.",
+     "good": "Anchors who like the canal corner and the Projector Room wall."
+    },
+    {
+     "id": "kanal-security-map-d-model-at-one-thirty",
+     "name": "Model at One-Thirty",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "ranked",
+     "level": 2,
+     "evidence": "ranked",
+     "refs": [
+      "ss-model",
+      "rr-kanal"
+     ],
+     "turns": [
+      {
+       "if": "If they ignore the second floor",
+       "do": "Stay up and shoot them through the Server Room floor."
+      },
+      {
+       "if": "If one upstairs player dies before 1:45",
+       "do": "Leave at once."
+      }
+     ],
+     "say": [
+      "One-thirty, everyone down Red.",
+      "Bridge is clear, Model is ours."
+     ],
+     "mistakes": [
+      "Leaving Radar Room and stopping under it.",
+      "Echo looking at his drone while Model Room is attacked."
+     ],
+     "bans": [
+      {
+       "op": "maestro",
+       "swap": "valkyrie",
+       "change": "Cameras see the holes above, but the plant must be stopped with nitro."
+      },
+      {
+       "op": "pulse",
+       "swap": "solis",
+       "change": "She finds the breacher at the outer wall and calls when tools are out."
+      }
+     ],
+     "team": [
+      {
+       "op": "maestro",
+       "role": "intel",
+       "also": "Cameras under the holes",
+       "gear": "Observation Blocker",
+       "job": "See and hurt planters.",
+       "prep": "One Evil Eye in Security Room and one in Map Room.",
+       "early": "Watch Construction Entrance.",
+       "mid": "Move to Model Room.",
+       "late": "Burn the planter through smoke.",
+       "say": "He plants on the canal side.",
+       "alt": "mira",
+       "swap": "Put a mirror in the Projector Room wall toward Security Room and talk the team through it."
+      },
+      {
+       "op": "mute",
+       "role": "deny",
+       "also": "Kitchen walls",
+       "gear": "Bulletproof Camera",
+       "job": "Hold the Kitchen breach.",
+       "prep": "Jam both Kitchen panels and Green Stairs.",
+       "early": "Watch Kitchen.",
+       "mid": "Stay when the others fold.",
+       "late": "Hold Map Room Corridor.",
+       "say": "Kitchen is jammed on both.",
+       "alt": "bandit",
+       "swap": "He can trick the walls if someone protects him from Server Room."
+      },
+      {
+       "op": "pulse",
+       "role": "roam",
+       "also": "Radar Room and nitro",
+       "gear": "Nitro Cell",
+       "job": "Slow the floor openers.",
+       "prep": "Prepare the way to Red Stairs.",
+       "early": "Scan Control Room from Radar Room.",
+       "mid": "Leave with Ela.",
+       "late": "Nitro up through a hole.",
+       "say": "Two in Control, one on the bridge.",
+       "alt": "vigil",
+       "swap": "He cannot see through walls but may survive longer alone upstairs."
+      },
+      {
+       "op": "ela",
+       "role": "shallow",
+       "also": "Renovations and the stairs",
+       "gear": "Impact Grenade",
+       "job": "Protect the retreat.",
+       "prep": "Mines at the Renovations door and Red Stairs.",
+       "early": "Hold Renovations.",
+       "mid": "Throw the last mine behind you.",
+       "late": "Hold Model Room's south side.",
+       "say": "Renovations stunned, leaving.",
+       "alt": "lesion",
+       "swap": "Mines on the stairs keep working after you have left."
+      },
+      {
+       "op": "echo",
+       "role": "anchor",
+       "also": "Drones over the bombs",
+       "gear": "Deployable Shield",
+       "job": "Stop the plant from Projector Room.",
+       "prep": "Shield in Projector Room.",
+       "early": "Drone in Control Room.",
+       "mid": "Bring it back to Map Room.",
+       "late": "Stop the planter, then ask for a swing.",
+       "say": "Drone sees both bombs.",
+       "alt": "tubarao",
+       "swap": "A freeze delays the plant and his gun can stay on Kitchen."
+      }
+     ],
+     "basis": "A named creator keeps the top floor until about 1:30 and then folds to Model Room, with Maestro, Mute and Pulse in the team. We changed two operators and wrote the jobs.",
+     "summary": "Fight above for a minute and a half, then leave the bombs and hold them from Model Room and Kitchen.",
+     "needs": "One caller with a clock and an open door from Security Room to Model Room.",
+     "prep": "Reinforce the Renovations outer wall, both hatches and the Kitchen walls.",
+     "early": "Ela and Pulse hold Radar Room and Renovations. Echo watches Control Room with a drone.",
+     "mid": "At 1:30 use Red Stairs. The last player throws what is left at the stairs.",
+     "late": "Two in Model Room, one in Projector Room and two toward Kitchen.",
+     "beat": "Attackers take Lower Bridge and meet you in Model Room.",
+     "planb": "Stay inside Map Room Corridor and hold both bomb rooms from its doors.",
+     "why": "The attack spends its time winning rooms that the defence has already planned to leave.",
+     "weak": "If nobody watches the bridge, Model Room is a trap.",
+     "good": "Teams that climb first and go down late."
+    },
+    {
+     "id": "kanal-security-map-d-corridor-toll",
+     "name": "Corridor Toll",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "beginner",
+     "level": 1,
+     "evidence": "original",
+     "refs": [
+      "rr-kanal"
+     ],
+     "turns": [
+      {
+       "if": "If the ceiling opens over one bomb only",
+       "do": "Move to the other room and make them work again."
+      },
+      {
+       "if": "If someone drops through the hatch",
+       "do": "Two players turn to it. The rest keep their doors."
+      }
+     ],
+     "say": [
+      "Ceiling is open over Security.",
+      "Everyone to a corner, wait for the plant."
+     ],
+     "mistakes": [
+      "Running to the bomb as soon as someone says plant.",
+      "Castle closing the door to Model Room."
+     ],
+     "bans": [
+      {
+       "op": "denari",
+       "swap": "kapkan",
+       "change": "Traps on the corridor doors do the same work in single hits."
+      },
+      {
+       "op": "kaid",
+       "swap": "mute",
+       "change": "He protects the Kitchen walls but the hatch stays quiet."
+      }
+     ],
+     "team": [
+      {
+       "op": "kaid",
+       "role": "deny",
+       "also": "Kitchen walls and the hatch",
+       "gear": "Nitro Cell",
+       "job": "Keep Map Room closed.",
+       "prep": "One claw between the Kitchen panels and one at the hatch.",
+       "early": "Watch the Kitchen door.",
+       "mid": "Leave when Server Room opens.",
+       "late": "Nitro from the corridor.",
+       "say": "Kitchen has power.",
+       "alt": "bandit",
+       "swap": "He covers the Kitchen walls only, so tell the team the hatch is free."
+      },
+      {
+       "op": "rook",
+       "role": "anchor",
+       "also": "Armor and Model Room",
+       "gear": "Nitro Cell",
+       "job": "Hold the south door.",
+       "prep": "Drop armor in Security Room.",
+       "early": "Watch Lower Bridge.",
+       "mid": "Hold Security Room from the door.",
+       "late": "Nitro at the canal bomb.",
+       "say": "Armor is down, take it now.",
+       "alt": "thunderbird",
+       "swap": "One station in Model Room keeps that corner alive."
+      },
+      {
+       "op": "denari",
+       "role": "area",
+       "also": "Connectors in the corridor",
+       "gear": "Deployable Shield",
+       "job": "Slow groups in Map Room Corridor.",
+       "prep": "Link connectors across the corridor and Kitchen's door.",
+       "early": "Stand in Projector Room.",
+       "mid": "Shoot at whoever is slowed.",
+       "late": "Shield at the Projector Room door.",
+       "say": "Someone is in the corridor lasers.",
+       "alt": "melusi",
+       "swap": "A banshee slows the same hallway and warns you by sound."
+      },
+      {
+       "op": "thorn",
+       "role": "area",
+       "also": "Shells at the stairs",
+       "gear": "Observation Blocker",
+       "job": "Punish players on Red and Green Stairs.",
+       "prep": "Shells near both stairs and one in Museum.",
+       "early": "Listen from the corridor.",
+       "mid": "Count the seconds and swing.",
+       "late": "Shell on the bomb if one is left.",
+       "say": "Green Stairs shell is going.",
+       "alt": "frost",
+       "swap": "Mats at the foot of the stairs hold one player until you arrive."
+      },
+      {
+       "op": "castle",
+       "role": "support",
+       "also": "Panels for windows and Kitchen",
+       "gear": "Bulletproof Camera",
+       "job": "Close the fast entrances.",
+       "prep": "Panels at the Projector Room window and the Kitchen outer opening.",
+       "early": "Hold Museum side.",
+       "mid": "Close the corridor door that is lost.",
+       "late": "Hold Map Room from the corridor.",
+       "say": "Projector window is closed.",
+       "alt": "azami",
+       "swap": "She can close lines later in the round but also has to live for it."
+      }
+     ],
+     "basis": "Written from the floor plan. Kitchen, Model Room and the stairs all pass by Map Room Corridor, so a new team can defend it with gadgets.",
+     "summary": "Hold the first floor only. Gadgets protect the stairs and Kitchen, and nobody stays under the bombs.",
+     "needs": "Everyone knowing one safe spot, either Model Room, Projector Room or the corridor.",
+     "prep": "Reinforce the Kitchen walls, the corridor wall and both hatches. Open the shared wall.",
+     "early": "Two watch Kitchen and two watch the south. One listens for the ceiling.",
+     "mid": "When wood breaks above, move to the safe spots. Do not shoot up without a target.",
+     "late": "Shoot the bombs from three corners and use nitro on the plant.",
+     "beat": "Attackers take the second floor for free and open all of it.",
+     "planb": "Send two up Red Stairs together while the others hold. The attackers above look down.",
+     "why": "Attackers find guns in the side rooms and nobody on the bomb.",
+     "weak": "The enemy has the whole second floor and plenty of time.",
+     "good": "Attacks through Kitchen or Museum."
+    },
+    {
+     "id": "kanal-security-map-d-projector-glass",
+     "name": "Projector Glass",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "coordinated",
+     "level": 3,
+     "evidence": "original",
+     "refs": [
+      "rr-kanal",
+      "siegeiq-kanal"
+     ],
+     "turns": [
+      {
+       "if": "If they choose Map Room",
+       "do": "Mira stays, everyone else moves through the shared wall."
+      },
+      {
+       "if": "If the mirror breaks",
+       "do": "Clash keeps the door and Mira holds Map Room from the corridor."
+      }
+     ],
+     "say": [
+      "Two dropped, one at the bomb, go.",
+      "Bridge door is open, turn around."
+     ],
+     "mistakes": [
+      "Shooting the first player who drops when three are following.",
+      "Leaving nobody on Lower Bridge."
+     ],
+     "bans": [
+      {
+       "op": "mira",
+       "swap": "maestro",
+       "change": "An Evil Eye in Security Room gives you the view, but it cannot hide behind a wall."
+      },
+      {
+       "op": "clash",
+       "swap": "goyo",
+       "change": "Fire at the door stops a rush once and then you need guns."
+      }
+     ],
+     "team": [
+      {
+       "op": "mira",
+       "role": "anchor",
+       "also": "Mirror from Projector Room",
+       "gear": "Nitro Cell",
+       "job": "Call what happens in Security Room.",
+       "prep": "One mirror toward Security Room and one in the wall between the bomb rooms.",
+       "early": "Stay in Projector Room.",
+       "mid": "Call who drops.",
+       "late": "Nitro into Security Room.",
+       "say": "One on the bomb, back turned.",
+       "alt": "echo",
+       "swap": "His drone sees the same but leaves his own body unprotected."
+      },
+      {
+       "op": "clash",
+       "role": "support",
+       "also": "Shield at the door",
+       "gear": "Impact Grenade",
+       "job": "Hold the door from Model Room to Security Room.",
+       "prep": "Open the shared wall between the bombs.",
+       "early": "Watch the bridge with the shield.",
+       "mid": "Anchor the shield in the doorway.",
+       "late": "Slow the planter.",
+       "say": "Slowing two, shoot now.",
+       "alt": "warden",
+       "swap": "He holds the door with a gun and is not stopped by flashes."
+      },
+      {
+       "op": "noor",
+       "role": "flex",
+       "also": "Fires through soft walls",
+       "gear": "Barbed Wire",
+       "job": "Hurt players behind the Kitchen and shared walls.",
+       "prep": "Wire Green Stairs.",
+       "early": "Hold Kitchen.",
+       "mid": "Fire through the shared wall at the push.",
+       "late": "Burn the Map Room bomb.",
+       "say": "Firing through the shared wall.",
+       "alt": "tachanka",
+       "swap": "His fire does not pass walls, so shoot from the open side."
+      },
+      {
+       "op": "tubarao",
+       "role": "deny",
+       "also": "Freezes tools in Kitchen",
+       "gear": "Proximity Alarm",
+       "job": "Delay the Kitchen breach.",
+       "prep": "Alarm at Construction Entrance.",
+       "early": "Stay in Map Room Corridor.",
+       "mid": "Freeze the charge on the wall.",
+       "late": "Freeze the plant spot.",
+       "say": "Charge frozen, ten seconds.",
+       "alt": "mute",
+       "swap": "Jammers stop the breach without a throw, so set them before the round."
+      },
+      {
+       "op": "vigil",
+       "role": "roam",
+       "also": "Server Room and the flank",
+       "gear": "Impact Grenade",
+       "job": "Slow the top floor and return late.",
+       "prep": "Open a line from Server Room to the hallway.",
+       "early": "Play Server Room.",
+       "mid": "Go down Green Stairs.",
+       "late": "Enter Map Room from Kitchen.",
+       "say": "They drop now, I come from Kitchen.",
+       "alt": "caveira",
+       "swap": "She can stay on the bridges and hit the last player of the group."
+      }
+     ],
+     "basis": "Written from the floor plan. Projector Room shares a soft wall with Security Room, so a mirror in it shows the canal bomb from safety. The team is ours.",
+     "summary": "Leave Security Room empty and watch it. A mirror looks in from Projector Room, a shield holds the Model Room door and two others attack from Kitchen.",
+     "needs": "Panels around the mirror and a player who guards Lower Bridge behind the shield.",
+     "prep": "Mirror in the wall from Projector Room to Security Room. Reinforce beside it, the hatches and the Kitchen walls.",
+     "early": "Vigil and Noor play Server Room and Kitchen. Mira and Clash wait below.",
+     "mid": "Let attackers open Security Room. Mira calls, Clash slows and the others shoot.",
+     "late": "Vigil comes through Map Room when the planter kneels.",
+     "beat": "Attackers enter by the Projector Room window and shoot Mira from behind.",
+     "planb": "Mira moves to Map Room Corridor and the team holds Map Room only.",
+     "why": "Attackers think an empty bomb room is won. It is only the place where they are visible.",
+     "weak": "Map Room is defended by two players.",
+     "good": "Vertical attacks that end with a drop into Security Room."
+    }
+   ]
+  },
+  {
+   "id": "kanal-radar-server",
+   "name": "Radar Room / Server Room",
+   "floor": "2F",
+   "rooms": [
+    "Radar Room",
+    "Server Room"
+   ],
+   "overview": "The top floor of the east building is the site most teams pick first on Kanal. Nothing is above it, but both floors are soft and a shot from Security Room or Map Room reaches the bombs. Replay data shows defenders dying in Server Room to players on Upper Bridge, so that line is worth respect.",
+   "key": [
+    "Control Room. It touches both bomb rooms and the end of Upper Bridge.",
+    "Upper Bridge. It gives a long view through Control Room into Server Room.",
+    "Renovations. Its soft outer wall is the main breach from outside, and it opens onto Radar Room.",
+    "Server Room Corridor. It has an outside door, soft walls into Server Room and the top of Green Stairs.",
+    "Control Room Hallway. It has an outside window, a door to Radar Room and the top of Red Stairs.",
+    "Security Room, Map Room and Kitchen below. Their ceilings open into both bomb rooms."
+   ],
+   "attack": {
+    "mistakes": [
+     "Five players looking down Upper Bridge for a minute.",
+     "Planting on top of the hatch, where a shot or charge from Kitchen ends it.",
+     "Breaching Renovations while Control Room Hallway is still held."
+    ],
+    "counter": [
+     {
+      "if": "If a mirror watches Control Room",
+      "do": "Lance it or break it from the bridge, then use the window."
+     },
+     {
+      "if": "If both stairs have banshees or wire",
+      "do": "Enter by the windows and let the stairs be their wasted gadgets."
+     },
+     {
+      "if": "If the defence plays under the site",
+      "do": "Hold Kitchen with one player. They have to come back up past him."
+     }
+    ],
+    "plan": "Take Control Room or the Server Room Corridor first and connect it to a second side. The site has no single strong wall, so two half open sides are better than one perfect breach. Plant in Server Room when Upper Bridge is yours.",
+    "intel": "Drone Control Room and Renovations. A drone can also go through the Control Room window, as a community clip shows. Look for a mirror or shield that watches the bridge.",
+    "entry": "Upper Bridge, the Control Room window, the hallway window and the corridor door are the four common ways. Inside, Red and Green Stairs come up on the two far sides.",
+    "utility": "The outer wall of Renovations often has a claw or battery. It can be cleared from a window on the same side. Throw grenades from the bridge at shields in Control Room.",
+    "breach": "Renovations opens Radar Room to the outside. The corridor walls open Server Room from the east. Both need another player who looks at the hallway door.",
+    "vertical": "From Security Room and Map Room you can open the floor under both bombs. One player below stops defenders from holding still and can shoot at a defuse.",
+    "flank": "Printer Room, Red Stairs and Green Stairs all lead behind you. Two gadgets and one drone can cover them.",
+    "time": "First side by 1:50, second side by 1:20, wall open near 1:00. The fight on the bridge can take a long time, so set a limit for it.",
+    "plant": "In Server Room plant on the side of the corridor and avoid standing on the hatch to Kitchen. In Radar Room plant near Renovations once its wall is open.",
+    "post": "Leave through the wall you opened and hold from outside or from the corridor. The player below covers the bomb through the floor.",
+    "switch": "If Upper Bridge costs too much, leave one there and bring the rest to the east door. Defenders who look across the bridge cannot turn in time.",
+    "solo": "Stand in Map Room and open the ceiling under Server Room. You need no help and the defence has to answer you."
+   },
+   "defend": {
+    "walls": [
+     {
+      "what": "The Renovations outer wall, both halves",
+      "why": "It is the direct breach into Radar Room from outside.",
+      "who": "Kaid, Mute or Bandit"
+     },
+     {
+      "what": "Server Room to its corridor",
+      "why": "It is the east breach, next to an outside door.",
+      "who": "The Server anchor"
+     },
+     {
+      "what": "Radar Room to Control Room",
+      "why": "It decides if you can be shot from the bridge while standing at the Radar Room bomb.",
+      "who": "The Radar anchor"
+     },
+     {
+      "what": "Server Room to Control Room Hallway",
+      "why": "It protects the anchor from the south window.",
+      "who": "Anyone with a reinforcement left"
+     }
+    ],
+    "mistakes": [
+     "Peeking across Upper Bridge again after you have been seen there.",
+     "Leaving both walls between the bomb rooms closed.",
+     "Putting every gadget to the west while the east door is open."
+    ],
+    "adapt": [
+     {
+      "if": "If they stay on Upper Bridge",
+      "do": "Close Control Room with a barrier or shield and stop giving them shots."
+     },
+     {
+      "if": "If they come from below",
+      "do": "Send one player down Green Stairs and make them defend Kitchen."
+     },
+     {
+      "if": "If the Renovations wall opens",
+      "do": "Leave Renovations and hold the door from Radar Room's shared corner."
+     },
+     {
+      "if": "If they split east and west",
+      "do": "Give up Control Room. A small site with four guns beats a wide one."
+     }
+    ],
+    "plan": "Hold Control Room as long as Upper Bridge can be watched safely. Keep the Renovations outer wall closed and protect both stairs with gadgets. In the end fall back between the two bomb rooms.",
+    "openings": "Open one of the two soft walls between Radar Room and Server Room. There is no door between them, so without this hole you must go through Control Room or the hallway.",
+    "hatches": "Reinforce the Server hatch and the Renovations hatch if you expect players below. Attackers cannot climb them easily, but they can shoot and throw through.",
+    "vertical": "Watch the floor. A defender in Map Room or Security Room for the first minute stops the shots from below and can come back by Red or Green Stairs.",
+    "intel": "Useful cameras are in Printer Room, on the outside of Renovations and at Construction Entrance.",
+    "deny": "The first device goes on the Renovations wall. A second goes on the corridor wall of Server Room.",
+    "area": "Slow both staircases. Fire and gas fit Renovations and the corridor, which are both small.",
+    "roam": "Play Printer Room, the first floor or Lower Bridge. Come home by Green Stairs if the push is west and by Red Stairs if it is east.",
+    "anchor": "In Server Room stay off the line from Upper Bridge. In Radar Room use the corner by the shared wall so you can change rooms.",
+    "late": "Stay close to the hole between the bomb rooms. Attackers must enter one of them, and the other side has the angle.",
+    "retake": "Push from Control Room and the hallway together. From below, one player can shoot at the defuser through the floor.",
+    "solo": "Hold Server Room Corridor. It is the entrance that others forget, and Green Stairs give you a way out."
+   },
+   "ops": {
+    "attack": [
+     {
+      "op": "gridlock",
+      "why": "A community tactic uses her to close the stairs behind a Server Room plant."
+     },
+     {
+      "op": "rauora",
+      "why": "Panels at the Control Room door cut the bridge line in both directions."
+     },
+     {
+      "op": "osa",
+      "why": "Shields make the open side of Server Room safe."
+     },
+     {
+      "op": "hibana",
+      "why": "Opens the Renovations wall from outside at a distance."
+     },
+     {
+      "op": "glaz",
+      "why": "Upper Bridge gives him the longest line on the map."
+     },
+     {
+      "op": "buck",
+      "why": "Shoots both bombs from Map Room and Security Room."
+     }
+    ],
+    "defend": [
+     {
+      "op": "kaid",
+      "why": "One claw covers both halves of the Renovations wall."
+     },
+     {
+      "op": "mira",
+      "why": "A mirror makes Control Room safe to watch."
+     },
+     {
+      "op": "melusi",
+      "why": "Banshees on Red and Green Stairs are part of a named guide's setup."
+     },
+     {
+      "op": "wamai",
+      "why": "Catches grenades from the bridge."
+     },
+     {
+      "op": "smoke",
+      "why": "Holds Renovations or the corridor at the end."
+     },
+     {
+      "op": "fenrir",
+      "why": "Mines on both stairs and Control Room blind the first player."
+     }
+    ]
+   },
+   "audio": [
+    {
+     "hear": "Footsteps on the bridge west of Control Room",
+     "means": "Someone crosses Upper Bridge",
+     "do": "Do not peek alone. Tell the team and hold the door from the side."
+    },
+    {
+     "hear": "Wood breaking under your feet",
+     "means": "An attacker is in Security Room or Map Room",
+     "do": "Move at once and ask for a player to go down."
+    },
+    {
+     "hear": "A rope on the south side",
+     "means": "A player is at the hallway window or the Renovations wall",
+     "do": "Listen for the breach tool and leave the line behind that wall."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "How do Radar Room and Server Room connect at the start of the round?",
+     "options": [
+      "By a double door",
+      "Only by soft walls",
+      "By a hatch",
+      "By a window"
+     ],
+     "right": 1,
+     "why": "There is no door between them, only soft walls that defenders can open."
+    },
+    {
+     "q": "Why is it risky to plant on the hatch in Server Room?",
+     "options": [
+      "It cannot hold the defuser",
+      "It is in view of Printer Room",
+      "It is under a skylight",
+      "A player in Kitchen can attack it from below"
+     ],
+     "right": 3,
+     "why": "The hatch opens to Kitchen, so a player below can break it or shoot through."
+    },
+    {
+     "q": "Which outer wall is the direct breach into this site's side?",
+     "options": [
+      "Renovations",
+      "Control Room",
+      "Printer Room",
+      "Server Room"
+     ],
+     "right": 0,
+     "why": "Renovations has a soft wall to the outside and opens onto Radar Room."
+    },
+    {
+     "q": "You defend Server Room and keep dying to a player you do not see. Where is the likely shooter?",
+     "options": [
+      "Lower Bridge",
+      "Red Stairs",
+      "Upper Bridge",
+      "Museum"
+     ],
+     "right": 2,
+     "why": "Upper Bridge has a long line through Control Room into Server Room."
+    }
+   ],
+   "sense": [
+    {
+     "side": "attack",
+     "state": "1:15 left, 4v4. You own the Server Room Corridor and Green Stairs. Two defenders are in Control Room watching the bridge, where your last player is.",
+     "ask": "What is the best use of the moment?",
+     "options": [
+      {
+       "do": "Open the corridor wall and plant while the bridge player holds them",
+       "good": "The defenders are looking the wrong way",
+       "bad": "They will turn when the wall opens",
+       "mark": 3
+      },
+      {
+       "do": "Attack Control Room from Server Room and the bridge",
+       "good": "You can kill two and win the round there",
+       "bad": "Radar Room can shoot your side",
+       "mark": 2
+      },
+      {
+       "do": "Bring the bridge player around",
+       "good": "You are four in one place",
+       "bad": "It frees the two defenders",
+       "mark": 1
+      },
+      {
+       "do": "Send one to Map Room to open the floor first",
+       "good": "It moves the anchor before you breach",
+       "bad": "It takes fifteen seconds",
+       "mark": 2
+      }
+     ],
+     "more": "The two in Control Room can turn through the door. Your bridge player is what keeps them there.",
+     "flip": "If the bridge player was dead, you would need to clear Control Room before the plant."
+    },
+    {
+     "side": "defend",
+     "state": "1:40 left, 5v5. A sniper holds Upper Bridge. You have two players in Control Room and both are at half health.",
+     "ask": "What do you change?",
+     "options": [
+      {
+       "do": "Close the bridge side with a gadget and stay beside the door",
+       "good": "You keep Control Room without the duel",
+       "bad": "The gadget may be broken from range",
+       "mark": 3
+      },
+      {
+       "do": "Leave Control Room and hold the inner doors",
+       "good": "You save two players",
+       "bad": "Attackers get the window and the bridge",
+       "mark": 2
+      },
+      {
+       "do": "Take one more fight together",
+       "good": "Two guns may win",
+       "bad": "Both are weak and he waits for it",
+       "mark": 1
+      },
+      {
+       "do": "Send one roamer to Printer Room behind him",
+       "good": "The sniper must turn",
+       "bad": "It takes time and may meet his partner",
+       "mark": 2
+      }
+     ],
+     "more": "The bridge line cannot hurt you if nobody stands in it, but giving up Control Room opens the Server Room door.",
+     "flip": "With a healer or a barrier the room can still be held."
+    }
+   ],
+   "strategies": [
+    {
+     "id": "kanal-radar-server-a-hatch-side-plant",
+     "name": "Hatch Side Plant",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "ranked",
+     "level": 2,
+     "evidence": "ranked",
+     "refs": [
+      "st-server-hatch",
+      "stratbook-kanal"
+     ],
+     "turns": [
+      {
+       "if": "If Green Stairs are blocked by fire",
+       "do": "Go outside and climb to the corridor door. Zero stays below."
+      },
+      {
+       "if": "If Radar Room opens the shared wall",
+       "do": "Osa turns the shield there before the planter kneels."
+      }
+     ],
+     "say": [
+      "Kitchen is ours, going up Green.",
+      "Plant is next to the hatch, not on it."
+     ],
+     "mistakes": [
+      "Everyone going up and leaving Kitchen empty.",
+      "Rauora closing the door while a teammate is still in Control Room."
+     ],
+     "bans": [
+      {
+       "op": "rauora",
+       "swap": "capitao",
+       "change": "Smoke bolts hide the Control Room door but do not stop bullets."
+      },
+      {
+       "op": "gridlock",
+       "swap": "nomad",
+       "change": "An airjab on Green Stairs warns you, so leave a drone below as well."
+      }
+     ],
+     "team": [
+      {
+       "op": "ace",
+       "role": "breach",
+       "also": "Corridor wall and planter",
+       "gear": "Claymore",
+       "job": "Open Server Room from the corridor.",
+       "prep": "Drone the wall.",
+       "early": "Follow through Kitchen.",
+       "mid": "Throw the device from the stairs side.",
+       "late": "Plant beside the hatch.",
+       "say": "Corridor wall in three.",
+       "alt": "thermite",
+       "swap": "He opens a bigger hole and should ask Osa for cover at the wall."
+      },
+      {
+       "op": "gridlock",
+       "role": "flank",
+       "also": "Green Stairs and Kitchen",
+       "gear": "Frag Grenade",
+       "job": "Shut the way behind the team.",
+       "prep": "Drone Museum.",
+       "early": "Clear Kitchen first.",
+       "mid": "Trax on Green Stairs.",
+       "late": "Trax at the hallway end of the corridor.",
+       "say": "Stairs are full of Trax.",
+       "alt": "nomad",
+       "swap": "Use one airjab per staircase and stay nearer to them."
+      },
+      {
+       "op": "rauora",
+       "role": "support",
+       "also": "Control Room door",
+       "gear": "Smoke Grenade",
+       "job": "Cut Server Room from Control Room.",
+       "prep": "Look at the door line from the corridor.",
+       "early": "Trade on the stairs.",
+       "mid": "Panel in the Control Room door.",
+       "late": "Panel at the hallway side.",
+       "say": "Control door is shut.",
+       "alt": "sens",
+       "swap": "Light hides the door, though anyone can still walk through it."
+      },
+      {
+       "op": "osa",
+       "role": "second",
+       "also": "Shield in Server Room",
+       "gear": "Claymore",
+       "job": "Protect the planter.",
+       "prep": "Pick a shield spot between plant and Radar Room.",
+       "early": "Clear the corridor.",
+       "mid": "Enter behind the shield.",
+       "late": "Place it toward the shared wall.",
+       "say": "Shield faces Radar, plant now.",
+       "alt": "montagne",
+       "swap": "He is the shield, so tell him which side matters more."
+      },
+      {
+       "op": "zero",
+       "role": "intel",
+       "also": "Holds Kitchen below",
+       "gear": "Hard Breach Charge",
+       "job": "Watch the hatch and the site from Kitchen.",
+       "prep": "Find a spot for the camera in Map Room.",
+       "early": "Stay in Kitchen.",
+       "mid": "Fire a camera up through the ceiling.",
+       "late": "Shoot whoever steps to the defuser.",
+       "say": "Camera is up, one in Radar corner.",
+       "alt": "iq",
+       "swap": "She sees gadgets through the floor and can shoot them from below."
+      }
+     ],
+     "basis": "A community tactic enters by Construction Entrance, Kitchen and Green Stairs with Gridlock, Rauora and Osa, then plants beside the Server hatch and not on it. The other two operators and the timings are ours.",
+     "summary": "Climb the east side, open Server Room from its corridor and plant beside the hatch while panels and shields close the room.",
+     "needs": "Kitchen held by one player until the plant is down.",
+     "prep": "Drones in Kitchen, Server Room Corridor and Control Room.",
+     "early": "Enter Construction Entrance and clear Kitchen. Leave Zero there and go up Green Stairs.",
+     "mid": "Trax on the stairs behind you. Ace opens the corridor wall. Rauora closes the Control Room door.",
+     "late": "Osa enters with a shield. Plant beside the hatch and leave to the corridor.",
+     "beat": "Defenders fight for Green Stairs with two and make the climb take a minute.",
+     "planb": "Use the outside door of the corridor with ropes and keep Kitchen as the distraction.",
+     "why": "The defence faces west and south. The east side needs only one staircase.",
+     "weak": "If Kitchen is lost, the plant is open from below and your exit is gone.",
+     "good": "Teams that fight on Upper Bridge."
+    },
+    {
+     "id": "kanal-radar-server-a-skybridge-first",
+     "name": "Skybridge First",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "beginner",
+     "level": 1,
+     "evidence": "original",
+     "refs": [
+      "siegeiq-kanal",
+      "rr-kanal"
+     ],
+     "turns": [
+      {
+       "if": "If the bridge is blocked by a barrier",
+       "do": "Break it with a grenade or leave one there and move the other."
+      },
+      {
+       "if": "If Renovations is empty",
+       "do": "Open its outer wall as an exit before the plant."
+      }
+     ],
+     "say": [
+      "Bridge pair holds, hallway goes in.",
+      "Control is clear, meet in the middle."
+     ],
+     "mistakes": [
+      "Crossing the bridge before the hallway group is inside.",
+      "Planting in the line of the bridge when a defender may take it back."
+     ],
+     "bans": [
+      {
+       "op": "blackbeard",
+       "swap": "glaz",
+       "change": "He holds the bridge through smoke and should not be the first to cross."
+      },
+      {
+       "op": "thermite",
+       "swap": "hibana",
+       "change": "Open the outer wall from a rope and enter with the group."
+      }
+     ],
+     "team": [
+      {
+       "op": "blackbeard",
+       "role": "support",
+       "also": "Holds the bridge line",
+       "gear": "Frag Grenade",
+       "job": "Win the long view into Server Room.",
+       "prep": "Leave a drone in Control Room.",
+       "early": "Go through Printer Room with Nomad.",
+       "mid": "Hold the line with the shield up.",
+       "late": "Cross to Control Room on the call.",
+       "say": "Bridge is mine, one ran to Radar.",
+       "alt": "kali",
+       "swap": "Her rifle is stronger at this range but she has no shield."
+      },
+      {
+       "op": "nomad",
+       "role": "flank",
+       "also": "Blue Stairs and Red Stairs",
+       "gear": "Breach Charge",
+       "job": "Keep the back of both groups safe.",
+       "prep": "Drone the first floor of the west building.",
+       "early": "Airjab on Blue Stairs.",
+       "mid": "Help Blackbeard on the bridge.",
+       "late": "Airjab at Red Stairs once inside.",
+       "say": "Nobody can come up Blue.",
+       "alt": "jackal",
+       "swap": "He hunts the roamer in the west building and then joins the bridge."
+      },
+      {
+       "op": "thatcher",
+       "role": "clear",
+       "also": "South gadgets",
+       "gear": "Claymore",
+       "job": "Clear the hallway and the outer wall.",
+       "prep": "Check for a claw in Renovations.",
+       "early": "Enter the hallway window second.",
+       "mid": "Pulse Renovations.",
+       "late": "Claymore at Red Stairs.",
+       "say": "Renovations is off.",
+       "alt": "twitch",
+       "swap": "Shock drones enter by the window and remove gadgets before you climb."
+      },
+      {
+       "op": "thermite",
+       "role": "breach",
+       "also": "Renovations wall and plant",
+       "gear": "Smoke Grenade",
+       "job": "Open an exit and plant.",
+       "prep": "Drone the outer wall.",
+       "early": "Wait on a rope.",
+       "mid": "Open the wall when Thatcher calls.",
+       "late": "Smoke and plant in Radar Room.",
+       "say": "Outer wall is open.",
+       "alt": "ace",
+       "swap": "He throws at the wall from the balcony and climbs in after."
+      },
+      {
+       "op": "lion",
+       "role": "entry",
+       "also": "First into the hallway",
+       "gear": "Stun Grenade",
+       "job": "Clear the hallway and scan.",
+       "prep": "Find who watches the window.",
+       "early": "Stun and enter the window.",
+       "mid": "Scan as both groups move.",
+       "late": "Hold the shared wall.",
+       "say": "Scan now, everyone hold still.",
+       "alt": "finka",
+       "swap": "A boost helps the entry but gives no information about Radar Room."
+      }
+     ],
+     "basis": "Written from the floor plan and replay data that shows Server Room under fire from Upper Bridge. The team is simple on purpose.",
+     "summary": "Two hold Upper Bridge and three enter from the south. When Control Room is empty, both groups meet there.",
+     "needs": "Bridge players who hold a line and do not run across.",
+     "prep": "Drones in Control Room, Renovations and Control Room Hallway.",
+     "early": "Two go through Printer Room to the bridge. Three wait under the hallway window.",
+     "mid": "Enter the hallway, clear Renovations and open the wall between Radar Room and Control Room if needed.",
+     "late": "Plant in Radar Room near Renovations and hold from Control Room.",
+     "beat": "A roamer comes up Blue Stairs behind the bridge pair.",
+     "planb": "The bridge pair keeps shooting and the others go to the east door.",
+     "why": "The defence cannot watch the bridge and the south window with the same player.",
+     "weak": "The two groups are far apart until Control Room falls.",
+     "good": "Defenders who peek the bridge again and again."
+    },
+    {
+     "id": "kanal-radar-server-a-cellar-light-show",
+     "name": "Light Through the Floorboards",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "coordinated",
+     "level": 3,
+     "evidence": "original",
+     "refs": [
+      "rr-kanal",
+      "st-control-drone"
+     ],
+     "turns": [
+      {
+       "if": "If the outer wall keeps power",
+       "do": "Kali lances it, or Hibana goes to the hallway window."
+      },
+      {
+       "if": "If defenders come down to stop you",
+       "do": "Good. Breach at once, because the site is a player short."
+      }
+     ],
+     "say": [
+      "Under the Radar bomb, shooting.",
+      "They moved to Server, breach Renovations."
+     ],
+     "mistakes": [
+      "Shooting the floor before the group outside is ready.",
+      "The lower pair staying in one place after the first hole."
+     ],
+     "bans": [
+      {
+       "op": "buck",
+       "swap": "sledge",
+       "change": "He cannot reach the ceiling well, so use his grenades at the stairs and let Snake open lines."
+      },
+      {
+       "op": "hibana",
+       "swap": "ace",
+       "change": "He can open the outer wall in the same way but must hang nearer to it."
+      }
+     ],
+     "team": [
+      {
+       "op": "buck",
+       "role": "vertical",
+       "also": "Ceiling under Radar Room",
+       "gear": "Stun Grenade",
+       "job": "Move the Radar anchor.",
+       "prep": "Mark the bomb spot from Security Room.",
+       "early": "Clear Security Room.",
+       "mid": "Open the ceiling by the canal wall.",
+       "late": "Shoot when the defuser is challenged.",
+       "say": "Radar bomb is open from below.",
+       "alt": "ash",
+       "swap": "Two rounds make two holes, so save them for the bombs."
+      },
+      {
+       "op": "solid-snake",
+       "role": "intel",
+       "also": "Radar and Server floor",
+       "gear": "Breach Charge",
+       "job": "Clear Map Room and open its ceiling.",
+       "prep": "Listen for roamers.",
+       "early": "Use the radar in Model Room.",
+       "mid": "Work under Server Room.",
+       "late": "Hold Red Stairs.",
+       "say": "One roamer in Kitchen on radar.",
+       "alt": "deimos",
+       "swap": "He tracks the first floor roamer and keeps him away from Buck."
+      },
+      {
+       "op": "hibana",
+       "role": "breach",
+       "also": "Renovations wall",
+       "gear": "Claymore",
+       "job": "Open the outside wall on the call.",
+       "prep": "Check for a claw.",
+       "early": "Wait on a rope to the side.",
+       "mid": "Breach when an anchor moves.",
+       "late": "Hold the hallway door.",
+       "say": "Renovations open.",
+       "alt": "thermite",
+       "swap": "He opens it in one piece, which makes the flash and entry easier."
+      },
+      {
+       "op": "ying",
+       "role": "entry",
+       "also": "Flashes Radar Room",
+       "gear": "Smoke Grenade",
+       "job": "Enter first and plant.",
+       "prep": "Drone Renovations.",
+       "early": "Keep all candelas.",
+       "mid": "Roll them from Renovations into Radar Room.",
+       "late": "Smoke the shared wall and plant.",
+       "say": "Candelas in Radar, going.",
+       "alt": "blitz",
+       "swap": "He enters behind a shield, so the lower pair must stop when he is inside."
+      },
+      {
+       "op": "kali",
+       "role": "support",
+       "also": "Mirrors, claws and the hallway",
+       "gear": "Smoke Grenade",
+       "job": "Break the best gadget.",
+       "prep": "Look for a mirror with a drone.",
+       "early": "Hold the hallway window.",
+       "mid": "Lance the wall or the mirror.",
+       "late": "Watch Control Room's door.",
+       "say": "Mirror is gone.",
+       "alt": "zofia",
+       "swap": "Impact rounds break some gadgets and a concussion helps the entry."
+      }
+     ],
+     "basis": "Written from the floor plan. Radar Room and Server Room have soft floors over Security Room and Map Room, and a drone can use the Control Room window. The plan is ours.",
+     "summary": "Two players below shoot the bombs from Map Room and Security Room. Three break Renovations when the anchors start to run.",
+     "needs": "Security Room and Map Room clear by 1:45 and calls that name the bomb room and the wall.",
+     "prep": "Drones in Map Room, Control Room and Renovations.",
+     "early": "Buck and Solid Snake enter by Model Room and Projector Room. Three wait outside Renovations.",
+     "mid": "Open the ceiling under both bombs. Hibana breaches Renovations and Ying flashes Radar Room.",
+     "late": "Plant in Radar Room. The lower pair covers through the floor.",
+     "beat": "Roamers on the first floor keep the lower pair busy all round.",
+     "planb": "Go up Red Stairs with the lower pair and attack Control Room Hallway instead.",
+     "why": "Anchors on this site look at doors. Shots from below take away the corner they trust.",
+     "weak": "Three outside have no second entrance if the wall holds.",
+     "good": "Mirrors, shields and barriers, since none of them protect feet."
+    },
+    {
+     "id": "kanal-radar-server-d-main-wall-and-glass",
+     "name": "Main Wall and Glass",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "ranked",
+     "level": 2,
+     "evidence": "ranked",
+     "refs": [
+      "ss-mainwall",
+      "rr-kanal"
+     ],
+     "turns": [
+      {
+       "if": "If the mirror is broken",
+       "do": "Do not replace it with a body. Close Control Room's door and hold the shared hole."
+      },
+      {
+       "if": "If a banshee sounds on Green Stairs",
+       "do": "Smoke goes to the corridor and Kaid takes Renovations."
+      }
+     ],
+     "say": [
+      "Two crossing Skybridge, wait for them.",
+      "Red Stairs banshee, one coming."
+     ],
+     "mistakes": [
+      "Wamai using every disc in the first thirty seconds.",
+      "Peeking the bridge when Mira can already see it."
+     ],
+     "bans": [
+      {
+       "op": "mira",
+       "swap": "maestro",
+       "change": "One Evil Eye in Control Room does part of the job and can shoot at the bridge."
+      },
+      {
+       "op": "kaid",
+       "swap": "mute",
+       "change": "Two jammers cover the outer wall, but watch them against drones from outside."
+      }
+     ],
+     "team": [
+      {
+       "op": "kaid",
+       "role": "deny",
+       "also": "Outer wall of Renovations",
+       "gear": "Nitro Cell",
+       "job": "Keep Renovations closed.",
+       "prep": "One claw for the outer wall and one for the corridor wall.",
+       "early": "Stay by Radar Room's shared corner.",
+       "mid": "Listen for lances and pulses.",
+       "late": "Nitro from Renovations' door.",
+       "say": "Outer wall is powered.",
+       "alt": "bandit",
+       "swap": "He tricks from inside Renovations and needs cover on the hallway door."
+      },
+      {
+       "op": "mira",
+       "role": "anchor",
+       "also": "Mirror on Control Room",
+       "gear": "Proximity Alarm",
+       "job": "Watch Control Room safely.",
+       "prep": "One mirror toward Control Room, one through the shared wall.",
+       "early": "Talk about the bridge.",
+       "mid": "Call when to swing.",
+       "late": "Move to the second mirror.",
+       "say": "One in Control by the desk.",
+       "alt": "valkyrie",
+       "swap": "Cameras in Printer Room and Control Room warn sooner but give no cover."
+      },
+      {
+       "op": "wamai",
+       "role": "projectile",
+       "also": "Grenades from the bridge",
+       "gear": "Deployable Shield",
+       "job": "Protect Control Room and the mirror.",
+       "prep": "Discs near the mirror and in Renovations.",
+       "early": "Hold Control Room's side.",
+       "mid": "Add a disc in Server Room.",
+       "late": "Hold the shared hole.",
+       "say": "Disc took the grenade.",
+       "alt": "aruni",
+       "swap": "A gate in the Control Room door burns throws and warns you about entries."
+      },
+      {
+       "op": "melusi",
+       "role": "area",
+       "also": "Both stairs",
+       "gear": "Impact Grenade",
+       "job": "Slow players on Red and Green Stairs.",
+       "prep": "Banshees on both stairs and one in Control Room.",
+       "early": "Hold the corridor.",
+       "mid": "Turn to the stairs that sound.",
+       "late": "Hold Server Room.",
+       "say": "Green Stairs, one slowed.",
+       "alt": "lesion",
+       "swap": "Mines on the stairs hurt, but listen for them because nothing slows a sprint."
+      },
+      {
+       "op": "smoke",
+       "role": "support",
+       "also": "Renovations and plant denial",
+       "gear": "Barbed Wire",
+       "job": "Stop the breach group.",
+       "prep": "Wire Renovations.",
+       "early": "Watch the hallway window.",
+       "mid": "Gas Renovations after the breach.",
+       "late": "Gas the bomb through the shared hole.",
+       "say": "Gas in Renovations.",
+       "alt": "goyo",
+       "swap": "Fire canisters in Renovations and the corridor must be placed before the round."
+      }
+     ],
+     "basis": "A named creator holds this site with Kaid, Mira, Wamai, Melusi and Smoke, closes the outer wall, slows both stairs and keeps Skybridge. We use those five with our own jobs, timings and fallback.",
+     "summary": "Keep Renovations shut and watch Control Room through a mirror. Slow stairs give time to turn.",
+     "needs": "The outer wall closed on both halves and someone to protect the claw.",
+     "prep": "Reinforce the outer wall, the corridor walls and the panels beside the mirror. Open one shared wall.",
+     "early": "Mira watches Control Room. Melusi and Wamai hold it from the sides.",
+     "mid": "If the bridge falls, step back behind the shared wall. Smoke moves to Renovations.",
+     "late": "Three in Server Room and two in Radar Room, or the other way when the breach comes east.",
+     "beat": "Attackers open the floor from Security Room and shoot at Mira's feet.",
+     "planb": "Leave Radar Room and hold Server Room from the corridor and the shared hole.",
+     "why": "The two strongest approaches are Renovations and the bridge. Each has one gadget and one gun.",
+     "weak": "Nobody is on the first floor to stop shots from below.",
+     "good": "Attacks from outside with one hard breacher."
+    },
+    {
+     "id": "kanal-radar-server-d-mats-and-mines-upstairs",
+     "name": "Watch Your Step",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "beginner",
+     "level": 1,
+     "evidence": "original",
+     "refs": [
+      "rr-kanal"
+     ],
+     "turns": [
+      {
+       "if": "If a mat holds someone",
+       "do": "Two players go, not four. It may be the smaller half of the attack."
+      },
+      {
+       "if": "If shots come from below",
+       "do": "Change bomb rooms through the shared hole."
+      }
+     ],
+     "say": [
+      "Mat at the hallway window.",
+      "Mine on Green, one player."
+     ],
+     "mistakes": [
+      "Everyone running to the first trap.",
+      "Placing traps where the outside player can see them through the glass."
+     ],
+     "bans": [
+      {
+       "op": "frost",
+       "swap": "kapkan",
+       "change": "Traps go on the window and door frames, so they hurt but do not hold."
+      },
+      {
+       "op": "mute",
+       "swap": "kaid",
+       "change": "He covers the outer wall alone and leaves the drones to your guns."
+      }
+     ],
+     "team": [
+      {
+       "op": "frost",
+       "role": "area",
+       "also": "Mats under windows",
+       "gear": "Bulletproof Camera",
+       "job": "Hold players who climb in.",
+       "prep": "Mats at the Control Room window, the hallway window and the corridor door.",
+       "early": "Stay in Radar Room.",
+       "mid": "Shoot the trapped player from the side.",
+       "late": "Hold the shared hole.",
+       "say": "Got one at the corridor door.",
+       "alt": "ela",
+       "swap": "Mines by the windows stun and are easier to miss on a drone."
+      },
+      {
+       "op": "mute",
+       "role": "deny",
+       "also": "Outer wall and drones",
+       "gear": "Nitro Cell",
+       "job": "Protect Renovations.",
+       "prep": "Jam the outer wall and the hallway door.",
+       "early": "Shoot drones in Radar Room.",
+       "mid": "Stand off the breach line.",
+       "late": "Nitro in Renovations.",
+       "say": "Outer wall jammed.",
+       "alt": "bandit",
+       "swap": "Leave batteries on the wall and do not stay there to trick."
+      },
+      {
+       "op": "lesion",
+       "role": "area",
+       "also": "Mines on the stairs",
+       "gear": "Observation Blocker",
+       "job": "Warn about both stairs.",
+       "prep": "Mines on Green and Red Stairs.",
+       "early": "Hold the corridor from Server Room.",
+       "mid": "Keep adding mines in Control Room.",
+       "late": "Mine the bomb.",
+       "say": "Mine on Red.",
+       "alt": "thorn",
+       "swap": "Shells explode for sure if he stays, so shoot to make him stay."
+      },
+      {
+       "op": "jager",
+       "role": "projectile",
+       "also": "Stops grenades",
+       "gear": "Bulletproof Camera",
+       "job": "Keep traps and shields alive.",
+       "prep": "Two systems in Control Room and one in Renovations.",
+       "early": "Hold Control Room from the side.",
+       "mid": "Fall back with the others.",
+       "late": "Hold Server Room.",
+       "say": "Grenades stopped in Control.",
+       "alt": "wamai",
+       "swap": "He has fewer at the start, so begin with Control Room."
+      },
+      {
+       "op": "doc",
+       "role": "support",
+       "also": "Healing and Server Room",
+       "gear": "Barbed Wire",
+       "job": "Keep the anchors healthy.",
+       "prep": "Wire the bridge door.",
+       "early": "Hold Server Room off the bridge line.",
+       "mid": "Send the monitor to whoever was hit.",
+       "late": "Hold the hatch corner.",
+       "say": "Healing you, stay behind the wall.",
+       "alt": "rook",
+       "swap": "Armor for all five is simple and needs no line of sight."
+      }
+     ],
+     "basis": "Written from the floor plan. There are four windows or doors and two staircases, so this team uses many small gadgets and stays home.",
+     "summary": "Traps at every window and stair tell the team where the attack is. Then everyone turns to that side.",
+     "needs": "Each player owning one side and saying when a trap goes off.",
+     "prep": "Reinforce the outer wall and the corridor walls. Open one shared wall. Mats go under the windows.",
+     "early": "One player per side, nobody on the bridge line.",
+     "mid": "Turn two players to the side with noise. The others stay.",
+     "late": "Meet around the shared hole with a gun on each door.",
+     "beat": "Attackers shoot the traps from outside and enter with three from one side.",
+     "planb": "Give up Control Room and close the inner doors with a shield.",
+     "why": "New players hear one clear sound and know where to look.",
+     "weak": "Good drones find the traps before the entry.",
+     "good": "Quick entries through the hallway window and the corridor door."
+    },
+    {
+     "id": "kanal-radar-server-d-basement-of-the-top",
+     "name": "Guard the Ceiling",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "coordinated",
+     "level": 3,
+     "evidence": "original",
+     "refs": [
+      "rr-kanal",
+      "st-ash-battery"
+     ],
+     "turns": [
+      {
+       "if": "If the first floor is quiet by 2:00",
+       "do": "Send one up. By 1:40 only one should be below."
+      },
+      {
+       "if": "If an anchor dies",
+       "do": "Give up that bomb room and shoot it from below."
+      }
+     ],
+     "say": [
+      "They are over me, two steps from the bomb.",
+      "Oryx is coming up Green."
+     ],
+     "mistakes": [
+      "Shooting through the floor without asking where the anchor is.",
+      "All three climbing the same stairs."
+     ],
+     "bans": [
+      {
+       "op": "oryx",
+       "swap": "vigil",
+       "change": "He takes the stairs like everyone else, so leave Kitchen a little earlier."
+      },
+      {
+       "op": "pulse",
+       "swap": "solis",
+       "change": "She can see the breacher's tools through the ceiling but not a player without them."
+      }
+     ],
+     "team": [
+      {
+       "op": "oryx",
+       "role": "roam",
+       "also": "Kitchen and Green Stairs",
+       "gear": "Proximity Alarm",
+       "job": "Win Kitchen and return fast.",
+       "prep": "Alarm at Construction Entrance.",
+       "early": "Hold Kitchen.",
+       "mid": "Dash up Green Stairs into the corridor.",
+       "late": "Hit the plant from the corridor.",
+       "say": "Kitchen is clear, coming up.",
+       "alt": "caveira",
+       "swap": "She stays below longer and hunts whoever comes in late."
+      },
+      {
+       "op": "pulse",
+       "role": "intel",
+       "also": "Reads the site from below",
+       "gear": "Nitro Cell",
+       "job": "Call and shoot through the ceiling.",
+       "prep": "Stand in Map Room.",
+       "early": "Scan up for attackers.",
+       "mid": "Nitro on the ceiling under the plant.",
+       "late": "Stay under the bomb.",
+       "say": "He is right above the Map bomb.",
+       "alt": "mozzie",
+       "swap": "A stolen drone in Radar Room gives you the same call."
+      },
+      {
+       "op": "valkyrie",
+       "role": "shallow",
+       "also": "Model Room and cameras",
+       "gear": "Nitro Cell",
+       "job": "Watch the bridge and the outside.",
+       "prep": "Cameras in Printer Room, Radar Room and outside Renovations.",
+       "early": "Hold Model Room.",
+       "mid": "Climb Red Stairs.",
+       "late": "Hold the hallway door.",
+       "say": "Rope at Renovations.",
+       "alt": "warden",
+       "swap": "He can fight smoke at the bridge, but you lose the early warning."
+      },
+      {
+       "op": "denari",
+       "role": "anchor",
+       "also": "Connectors in Control Room",
+       "gear": "Observation Blocker",
+       "job": "Slow Control Room and the hallway.",
+       "prep": "Link connectors across Control Room's door and Renovations.",
+       "early": "Hold Server Room.",
+       "mid": "Shoot the slowed player.",
+       "late": "Fall to the shared hole.",
+       "say": "Laser is cut in Control.",
+       "alt": "thunderbird",
+       "swap": "Stations upstairs help the pair to survive but slow nobody."
+      },
+      {
+       "op": "fenrir",
+       "role": "anchor2",
+       "also": "Mines at the entries",
+       "gear": "Bulletproof Camera",
+       "job": "Blind the first player.",
+       "prep": "Mines in Renovations, Control Room and the corridor.",
+       "early": "Switch on the one that is needed.",
+       "mid": "Move with the push.",
+       "late": "Hold Radar Room.",
+       "say": "Renovations mine is on.",
+       "alt": "goyo",
+       "swap": "Fire takes the same rooms away for longer, but only once."
+      }
+     ],
+     "basis": "Written from the floor plan. Both bombs can be shot from Security Room and Map Room, so three defenders start there. The team is ours.",
+     "summary": "Defend the rooms under the site first. The attack loses its easiest shots and meets guns at Kitchen and Model Room.",
+     "needs": "Two strong anchors upstairs and a rule for when the lower group comes back.",
+     "prep": "Reinforce the outer wall and the Server hatch. Open lines in the Map Room ceiling for your own use.",
+     "early": "Oryx, Pulse and Valkyrie hold Kitchen, Map Room and Model Room. Denari and Fenrir stay above.",
+     "mid": "When attackers enter upstairs, the lower group shoots through the floor at them.",
+     "late": "Two climb by the nearest stairs and one stays below the bomb.",
+     "beat": "Attackers come over Upper Bridge and by the windows with five and ignore the first floor.",
+     "planb": "Come up both stairs at once and squeeze them in Control Room.",
+     "why": "The same soft floor that hurts this site can protect it when defenders are the ones below.",
+     "weak": "Two anchors face the first push alone.",
+     "good": "Teams that start with Buck or Snake on the first floor."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "ubi-kanal",
+   "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/maps/kanal",
+   "kind": "official",
+   "claim": "Kanal is in Ranked and was last reworked in June 2026.",
+   "accessed": "2026-12-31"
+  },
+  {
+   "id": "ubi-emberrise",
+   "url": "https://www.ubisoft.com/en-gb/game/rainbow-six/siege/news-updates/seasons/emberrise",
+   "kind": "official",
+   "claim": "The 2019 rework that set the layout: a second bridge, two staircases in each building, the Security Room and Coast Guard and Lounge sites, and the basement site.",
+   "accessed": "2026-12-31"
+  },
+  {
+   "id": "ubi-override",
+   "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/seasons/systemoverride",
+   "kind": "official",
+   "claim": "Y11S2 modernised Kanal with new visuals, lighting and breakable objects. No layout change is listed.",
+   "accessed": "2026-12-31"
+  },
+  {
+   "id": "rr-kanal",
+   "url": "https://rainbowreplays.com/maps/kanal/",
+   "kind": "community",
+   "claim": "Floor plans built from game data: rooms, doors, soft walls, hatches and which floors can be opened.",
+   "accessed": "2026-12-31"
+  },
+  {
+   "id": "siegeiq-kanal",
+   "url": "https://www.siegeiq.gg/maps/kanal",
+   "kind": "community",
+   "claim": "The four bomb sites and in-game room names, updated 18 December 2026, with the rooms where players die most in uploaded replays.",
+   "accessed": "2026-12-31"
+  },
+  {
+   "id": "stratbook-kanal",
+   "url": "https://stratbook.gg/maps/kanal",
+   "kind": "community",
+   "claim": "Site notes for Y11S4: Radar and Server need a bridge and a staircase, and Security and Map are attacked from above.",
+   "accessed": "2026-12-31"
+  },
+  {
+   "id": "st-server-hatch",
+   "url": "https://siegetactics.io/c/27f52e25-deb3-4b81-8d44-8fce8c918498",
+   "kind": "community",
+   "claim": "Server Room attack through Construction, Kitchen and Green Stairs with Gridlock, Rauora and Osa.",
+   "accessed": "2026-12-31"
+  },
+  {
+   "id": "st-fuze-kayaks",
+   "url": "https://siegetactics.io/c/d58f68f5-39a7-4371-8150-e016d2195376",
+   "kind": "community",
+   "claim": "Fuze used through the floor onto the basement site.",
+   "accessed": "2026-12-31"
+  },
+  {
+   "id": "st-control-drone",
+   "url": "https://siegetactics.io/c/1e690bb2-f4c3-402f-8a81-3f069a1c8caf",
+   "kind": "community",
+   "claim": "A drone route through the Control Room window.",
+   "accessed": "2026-12-31"
+  },
+  {
+   "id": "st-ash-battery",
+   "url": "https://siegetactics.io/c/52d2ee3e-1513-44d4-ad84-d1632f3ee115",
+   "kind": "community",
+   "claim": "Clearing a battery on the top floor from a window.",
+   "accessed": "2026-12-31"
+  },
+  {
+   "id": "st-yokai",
+   "url": "https://siegetactics.io/c/901dacf3-7ffb-45fa-8454-973b8b3d9bbc",
+   "kind": "community",
+   "claim": "Echo drone spots on Kanal.",
+   "accessed": "2026-12-31"
+  },
+  {
+   "id": "ss-mainwall",
+   "url": "https://siegestrats.com/strats/kanal-main-wall-lock-and-skybridge-hold",
+   "kind": "guide",
+   "claim": "A named creator's Radar and Server hold: the Renovations outer wall, both staircases and Skybridge.",
+   "accessed": "2026-12-31"
+  },
+  {
+   "id": "ss-pipes",
+   "url": "https://siegestrats.com/strats/kanal-sealed-pipes-both-hatches-valkyrie-over-coast",
+   "kind": "guide",
+   "claim": "A named creator's basement hold: both hatches, the Pipes wall and two roamers above.",
+   "accessed": "2026-12-31"
+  },
+  {
+   "id": "ss-model",
+   "url": "https://siegestrats.com/strats/kanal-hold-the-top-until-1-30-then-play-model",
+   "kind": "guide",
+   "claim": "A named creator's Security and Map hold: keep the top floor until about 1:30, then play Model Room.",
+   "accessed": "2026-12-31"
+  },
+  {
+   "id": "ss-printer",
+   "url": "https://siegestrats.com/strats/kanal-printer-feet-holes-lounge-long-angles-a-player",
+   "kind": "guide",
+   "claim": "A named creator's Coast Guard and Lounge hold that uses Printer Room.",
+   "accessed": "2026-12-31"
+  }
+ ],
+ "unsure": [
+  "Ubisoft lists the June 2026 update as new visuals, lighting and breakable objects, and names no layout change. Walls, doors and floors here come from replay-based plans read in December 2026.",
+  "Guides count five hatches. Four are confirmed here. The fifth is in Control Room, and we could not confirm where it lands, so no plan uses it.",
+  "Two guides mention a small tunnel under the basement. We could not confirm its route, so it is left out.",
+  "Players use old and new names for the same rooms. Lounge is also Gym, Reception side stairs are also Main, and Supply Room Corridor is also Trench. We follow the names shown in game.",
+  "One community site puts Coast Guard Meeting Room and Lounge on the second floor. In-game names, Ubisoft's rework notes and the floor plans place it on the first floor.",
+  "The plans show Vending and Blue Stairs together north of Lounge but not how Vending joins the north hallway. Plans here reach it from Printer Room.",
+  "We could not confirm which first floor room Red Stairs open into.",
+  "The exact step where White Stairs and Yellow Stairs leave the first floor is read from the plans and not from a written guide."
+ ],
+ "checked": "2026-12-31"
+}

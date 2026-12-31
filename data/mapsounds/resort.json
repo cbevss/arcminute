@@ -1,0 +1,68 @@
+{
+ "env": "resort",
+ "game": "r6siege",
+ "audio": [
+  {
+   "id": "hear-levels",
+   "name": "Guest Floor Noises",
+   "kind": "levels",
+   "stand": "corridor"
+  },
+  {
+   "id": "hear-room",
+   "name": "Back of House",
+   "kind": "room",
+   "stand": "back"
+  },
+  {
+   "id": "hear-blocked",
+   "name": "Kitchen Partition",
+   "kind": "blocked",
+   "stand": "kitchen"
+  },
+  {
+   "id": "hear-signal",
+   "name": "Lobby Bustle",
+   "kind": "signal",
+   "stand": "atrium"
+  },
+  {
+   "id": "hear-order",
+   "name": "Reef Sequence",
+   "kind": "order",
+   "stand": "reef"
+  },
+  {
+   "id": "hear-whichfloor",
+   "name": "Lobby Levels",
+   "kind": "whichfloor",
+   "stand": "lobby"
+  }
+ ],
+ "both": [
+  {
+   "id": "hear-knock",
+   "name": "Room Service",
+   "kind": "knock",
+   "stand": "corridor"
+  },
+  {
+   "id": "hear-above",
+   "name": "Balcony Call",
+   "kind": "above",
+   "stand": "atrium"
+  },
+  {
+   "id": "hear-noise",
+   "name": "Terrace Party",
+   "kind": "noise",
+   "stand": "terrace"
+  },
+  {
+   "id": "hear-compete",
+   "name": "Table Talk",
+   "kind": "compete",
+   "stand": "restaurant"
+  }
+ ]
+}

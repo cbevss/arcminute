@@ -1,0 +1,4354 @@
+{
+ "schema": "arcminute.siege-map/1",
+ "id": "favela",
+ "name": "Favela",
+ "about": "Favela is a compact two floor building with two more ways in from the roof. Most outside walls are solid since the 2021 rework, so attackers use doors, windows and the roof stairs, then open the soft walls inside. Rooms are stacked neatly on top of each other, so a team that owns the upper floor also threatens the site below.",
+ "version": "June 2021 rework with the Y11S4 modernisation (lighting, textures and destructible props)",
+ "floors": [
+  {
+   "id": "1F",
+   "name": "First floor",
+   "rooms": [
+    {
+     "name": "Green Apartment",
+     "alt": [
+      "Green"
+     ],
+     "note": "Bomb room with two outside openings and a door to Trash Chute Stairs."
+    },
+    {
+     "name": "Blue Bedroom",
+     "alt": [
+      "Blue Apartment, bedroom end"
+     ],
+     "note": "Bomb corner of Blue Apartment, behind soft partitions."
+    },
+    {
+     "name": "Blue Apartment",
+     "alt": [
+      "Blue"
+     ],
+     "note": "The middle of the floor, between Green Apartment and Pink Apartment."
+    },
+    {
+     "name": "Pink Apartment",
+     "alt": [
+      "Pink"
+     ],
+     "note": "Large bomb room with a side strip behind a soft partition."
+    },
+    {
+     "name": "Pink Kitchen",
+     "alt": [
+      "Kitchen"
+     ],
+     "note": "The kitchen part of Pink Apartment. Both bombs of that site are in the same open space."
+    },
+    {
+     "name": "Trash Chute Stairs",
+     "alt": [
+      "Trash stairs"
+     ],
+     "note": "Stairwell that runs from the first floor to the roof."
+    },
+    {
+     "name": "Stair Well Hall",
+     "alt": [
+      "Stair hall"
+     ],
+     "note": "Corridor between Trash Chute Stairs and Pink Apartment."
+    },
+    {
+     "name": "Football Hall",
+     "alt": [],
+     "note": "Small hall on the football side."
+    },
+    {
+     "name": "Football Stairs",
+     "alt": [
+      "Mezzanine stairs"
+     ],
+     "note": "Second staircase between the first and second floor."
+    },
+    {
+     "name": "Laundry Hall",
+     "alt": [
+      "Laundry"
+     ],
+     "note": "Small room on the Courtyard side."
+    }
+   ]
+  },
+  {
+   "id": "2F",
+   "name": "Second floor",
+   "rooms": [
+    {
+     "name": "Storage",
+     "alt": [
+      "Storage & Shelves",
+      "Shelves"
+     ],
+     "note": "Bomb room over Green Apartment."
+    },
+    {
+     "name": "Coin Farm",
+     "alt": [
+      "Coin"
+     ],
+     "note": "Bomb room in the middle of the floor. Used by both upper sites."
+    },
+    {
+     "name": "Hacker",
+     "alt": [
+      "Hacker room"
+     ],
+     "note": "Narrow room between Coin Farm and Red Corridor."
+    },
+    {
+     "name": "Bunks",
+     "alt": [
+      "Bunk room"
+     ],
+     "note": "Bomb room over Pink Apartment."
+    },
+    {
+     "name": "Office",
+     "alt": [],
+     "note": "Open corner room attached to Bunks, with its own outside opening."
+    },
+    {
+     "name": "Red Corridor",
+     "alt": [
+      "Red"
+     ],
+     "note": "Where the roof stairs at Red Stairs come down."
+    },
+    {
+     "name": "Stair Well",
+     "alt": [
+      "Trash landing"
+     ],
+     "note": "Second floor landing of Trash Chute Stairs."
+    }
+   ]
+  },
+  {
+   "id": "3F",
+   "name": "Roof level",
+   "rooms": [
+    {
+     "name": "Red Stairs",
+     "alt": [],
+     "note": "Roof hut whose stairs lead into Red Corridor."
+    },
+    {
+     "name": "Trash Chute",
+     "alt": [
+      "Roof Stair Well"
+     ],
+     "note": "Roof entry to Trash Chute Stairs."
+    },
+    {
+     "name": "Rooftop Interior",
+     "alt": [
+      "Electrical"
+     ],
+     "note": "Room on the roof beside Trash Chute, over the inner half of Storage."
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": "Green Apartment",
+   "to": "Storage",
+   "kind": "above",
+   "note": "Storage covers most of Green Apartment, including the bomb spot."
+  },
+  {
+   "from": "Blue Apartment",
+   "to": "Coin Farm",
+   "kind": "above",
+   "note": "Coin Farm covers the open part of Blue Apartment."
+  },
+  {
+   "from": "Blue Bedroom",
+   "to": "Red Corridor",
+   "kind": "above",
+   "note": "The bedroom bomb corner is under the end of Red Corridor."
+  },
+  {
+   "from": "Pink Apartment",
+   "to": "Bunks",
+   "kind": "above",
+   "note": "Both bomb spots in Pink are under Bunks."
+  },
+  {
+   "from": "Storage",
+   "to": "Rooftop Interior",
+   "kind": "above",
+   "note": "Rooftop Interior covers the half of Storage next to Stair Well."
+  },
+  {
+   "from": "Trash Chute Stairs",
+   "to": "Stair Well",
+   "kind": "stairs",
+   "note": "The same stairwell goes on up to the roof."
+  },
+  {
+   "from": "Stair Well",
+   "to": "Trash Chute",
+   "kind": "stairs",
+   "note": "Roof entry on the Trash Chute side."
+  },
+  {
+   "from": "Red Corridor",
+   "to": "Red Stairs",
+   "kind": "stairs",
+   "note": "Roof entry on the other side of the building."
+  },
+  {
+   "from": "Football Stairs",
+   "to": "Bunks",
+   "kind": "stairs",
+   "note": "The stairs come out at the side opening of Bunks."
+  }
+ ],
+ "spawns": [
+  "Rooftops",
+  "Schoolyard"
+ ],
+ "sites": [
+  {
+   "key": [
+    "Stair Well has a door into Storage and an open way into Coin Farm, so one attacker there can threaten both bombs.",
+    "Red Corridor has a door into Storage and shares a long soft wall with Hacker. It is the second half of any pinch.",
+    "Hacker has two doors into Coin Farm and a soft wall into Storage. Defenders use it to change rooms without crossing the middle.",
+    "Bunks shares one door and two soft walls with Coin Farm. An attack that starts in Bunks never has to touch the roof.",
+    "The Storage bomb stands near the corner by Stair Well, under Rooftop Interior."
+   ],
+   "attack": {
+    "mistakes": [
+     "All five come down Trash Chute, so one shield on the landing stops the round.",
+     "Breaching Hacker and then walking straight on without checking its second Coin Farm door.",
+     "Planting at Storage while Red Corridor is still open behind the planter."
+    ],
+    "counter": [
+     {
+      "if": "They hold the landing with a shield and gas",
+      "do": "Keep one player at the top of Trash Chute and open Hacker from Red Corridor instead."
+     },
+     {
+      "if": "Two defenders stay in Bunks",
+      "do": "Use Red Stairs and the Storage opening. They have to cross Coin Farm to help."
+     },
+     {
+      "if": "The Hacker wall is electrified",
+      "do": "Use the Red Corridor door into Storage under smoke and leave the wall alone."
+     }
+    ],
+    "plan": "Take one roof stairwell and one low route at the same time. Win Stair Well or Red Corridor, cut Hacker with a wall opening, then plant at the Storage bomb if you own the landing, or in Coin Farm if you own Bunks.",
+    "intel": "Drive one drone down each roof stairwell. You need to know three things: who holds Stair Well, whether Hacker is occupied, and whether the Bunks wall is reinforced.",
+    "entry": "Trash Chute and Rooftop Interior have several roof doors, so open two before anyone goes down. The outside opening in Storage makes a good watch spot while the stairs are cleared.",
+    "utility": "Save at least one grenade for the Stair Well landing and one for the door between Storage and Coin Farm. Those are the two places a shield or barrier hurts most.",
+    "breach": "The best hard breach is Hacker from Red Corridor, because it cuts the swap route. The second best is Coin Farm from Bunks.",
+    "vertical": "Green Apartment lies under Storage and Blue Apartment under Coin Farm. One player down there can keep an anchor moving, but test the floor first.",
+    "flank": "Two stairwells feed this floor, Trash Chute and the football side. Put a gadget on the flight below Stair Well and keep a drone in Bunks.",
+    "time": "Be on the second floor with at least three players by 1:45. If neither landing is yours at 1:00, bring everyone to the same one.",
+    "plant": "Plant at the Storage bomb when Stair Well is yours. In Coin Farm, plant on the Bunks side and keep the two Hacker doors in view.",
+    "post": "For Storage, one gun stays on the landing and one in Red Corridor. For Coin Farm, hold from Bunks and watch the stairs behind you.",
+    "switch": "If Stair Well holds, leave one player making noise there and send the rest round through Bunks, since the football stairs avoid the roof completely.",
+    "solo": "Take the Storage outside opening with a drone in Coin Farm. You see the Storage bomb and pull an anchor off the stairs, which helps any team."
+   },
+   "defend": {
+    "walls": [
+     {
+      "what": "Hacker toward Red Corridor",
+      "why": "Open, it gives the Red Stairs attackers a line through Hacker to both Coin Farm doors",
+      "who": "The wall denial player"
+     },
+     {
+      "what": "Coin Farm toward Bunks, both sections",
+      "why": "Closed, the only way in from Bunks is one door you can watch",
+      "who": "The two anchors in the first ten seconds"
+     },
+     {
+      "what": "Hacker toward Bunks",
+      "why": "Stops an attacker in Bunks from skipping Coin Farm and entering your swap room",
+      "who": "The Hacker player"
+     }
+    ],
+    "mistakes": [
+     "Reinforcing the Storage to Hacker wall and leaving the anchors with one door between the bombs.",
+     "Fighting on the roof with two players while Bunks is empty.",
+     "Standing next to the Storage bomb, where the landing door and the outside opening both see you."
+    ],
+    "adapt": [
+     {
+      "if": "They drop fast through Trash Chute",
+      "do": "Give them the landing, burn the door and shoot from Hacker."
+     },
+     {
+      "if": "They open Hacker first",
+      "do": "Leave it, close the Coin Farm doors with a barrier and hold Storage from the Coin Farm door."
+     },
+     {
+      "if": "They set up in Bunks",
+      "do": "Bring the roamer up the football stairs behind them while the wall holds."
+     },
+     {
+      "if": "They watch the outside opening for a long time",
+      "do": "Stop peeking it. Give that player nothing and use the extra body at Red Corridor."
+     }
+    ],
+    "plan": "Slow both roof stairwells, keep Hacker as your private corridor and let the team lose the stairs one flight at a time. Fall back into the two bomb rooms only when both sides are pushed.",
+    "openings": "Open the soft wall between Storage and Hacker so you can cross without using the main door. Keep the hole low enough that Red Corridor cannot see through both rooms.",
+    "hatches": "We could not confirm the hatches on this version. In prep, look at the ceiling of Storage and Coin Farm and reinforce any you find first.",
+    "vertical": "Rooftop Interior is above the Storage bomb. If you hear boots or a hammer there, step toward Hacker until a teammate has checked the roof side.",
+    "intel": "One camera on the roof side of Stair Well and one in Red Corridor show which stair is real. A third in Bunks covers the quiet route.",
+    "deny": "Charge denial belongs in Hacker. From there one player reaches the Red Corridor wall and the Bunks wall.",
+    "area": "Keep fire or gas for the Storage door from Stair Well. The bomb is a few steps from it, so the plant dies there.",
+    "roam": "Roam in Bunks and down the football stairs. You come back behind anyone who commits to Stair Well.",
+    "anchor": "Hold Storage from the Hacker side, not beside the bomb. You see the landing door and can still leave.",
+    "late": "With 30 seconds left the attack needs the Storage bomb or the Bunks door. Put one player on each and stop checking Red Corridor.",
+    "retake": "Return through Hacker and Bunks together. The landing is the worst way back, because the post-plant player looks at it.",
+    "solo": "Put a trap or slow gadget on the Stair Well door and play Hacker. You get a warning and both bombs are one step away."
+   },
+   "ops": {
+    "attack": [
+     {
+      "op": "hibana",
+      "why": "Opens the Hacker wall from the far end of Red Corridor, away from a shield or gas at the wall."
+     },
+     {
+      "op": "nomad",
+      "why": "One Airjab below Stair Well and one in Bunks cover both ways back."
+     },
+     {
+      "op": "ash",
+      "why": "Clears a shield on the landing from the top of Trash Chute."
+     },
+     {
+      "op": "osa",
+      "why": "Her clear shield turns the Storage opening into a safe watch spot."
+     },
+     {
+      "op": "capitao",
+      "why": "Fire bolts push a defender out of the corner behind the Storage bomb."
+     }
+    ],
+    "defend": [
+     {
+      "op": "kaid",
+      "why": "Protects the Red Corridor wall from inside Hacker, where grenades from the corridor do not reach him."
+     },
+     {
+      "op": "smoke",
+      "why": "One canister at the landing door covers the approach and the Storage bomb."
+     },
+     {
+      "op": "azami",
+      "why": "Repairs Hacker after the wall is opened, which is the usual turning point here."
+     },
+     {
+      "op": "kapkan",
+      "why": "Both roof stairs end at doors, which suits charges on frames."
+     },
+     {
+      "op": "oryx",
+      "why": "Can break through Hacker and Bunks soft walls to change side quickly."
+     }
+    ]
+   },
+   "audio": [
+    {
+     "hear": "Metal steps from the roof side",
+     "means": "Someone is going down Trash Chute or Red Stairs, and the two are on opposite sides",
+     "do": "Call left or right of the building before you move"
+    },
+    {
+     "hear": "A heavy charge in Red Corridor",
+     "means": "Hacker is about to open and your swap route with it",
+     "do": "Leave Hacker and take the Storage to Coin Farm door"
+    },
+    {
+     "hear": "Boards breaking under Coin Farm",
+     "means": "An attacker is in Blue Apartment testing the floor",
+     "do": "Stand near a wall and send the roamer down the football stairs"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "You own Stair Well only. Which bomb is the natural plant?",
+     "options": [
+      "Coin Farm on the Bunks side",
+      "Storage, because its bomb is close to the landing",
+      "Either, the distance is the same",
+      "Neither, take Bunks first"
+     ],
+     "right": 1,
+     "why": "The Storage bomb is in the corner by Stair Well, so the landing can cover it."
+    },
+    {
+     "q": "Why breach Hacker instead of the Storage outside opening?",
+     "options": [
+      "It is the only way into Coin Farm",
+      "It is directly under the roof",
+      "It cuts the defenders' second route between the bombs",
+      "It cannot be denied"
+     ],
+     "right": 2,
+     "why": "Hacker touches both bomb rooms, so losing it leaves one door for swaps."
+    },
+    {
+     "q": "Which defender route comes back behind an attack from the roof?",
+     "options": [
+      "Football side stairs into Bunks",
+      "Rooftop Interior",
+      "Stair Well Hall into Green Apartment",
+      "The Storage opening"
+     ],
+     "right": 0,
+     "why": "The football stairs come up at Bunks, away from both roof stairwells."
+    },
+    {
+     "q": "Which two rooms are under this site?",
+     "options": [
+      "Pink Apartment and Laundry Hall",
+      "Green Apartment and Blue Apartment",
+      "Pink Apartment and Blue Bedroom",
+      "Green Apartment and Football Hall"
+     ],
+     "right": 1,
+     "why": "Storage lies over Green Apartment and Coin Farm over Blue Apartment."
+    }
+   ],
+   "sense": [
+    {
+     "side": "attack",
+     "state": "1:05 left, 4 against 4. You hold Stair Well with two, and two more are in Red Corridor with one hard breach charge. A defender is in Hacker.",
+     "ask": "Where does the breach go?",
+     "options": [
+      {
+       "do": "Open Hacker from Red Corridor",
+       "good": "Cuts the swap route and traps the Storage anchor",
+       "bad": "Uses your only charge on a room without a bomb",
+       "mark": 3
+      },
+      {
+       "do": "Use the Red Corridor door into Storage and keep the charge",
+       "good": "Hits the bomb you can already cover",
+       "bad": "The Hacker defender shoots your backs through the soft wall",
+       "mark": 2
+      },
+      {
+       "do": "Bring everyone to Stair Well",
+       "good": "Four guns on one plant",
+       "bad": "One gas canister at the door stops all four",
+       "mark": 1
+      }
+     ],
+     "more": "Whether the Hacker defender has a nitro cell and who is in Storage",
+     "flip": "If a drone shows Bunks empty, a Coin Farm plant from that side becomes better"
+    },
+    {
+     "side": "defend",
+     "state": "0:40 left, 3 against 3. Two attackers are on the Stair Well landing, one was last heard in Bunks. You are in Hacker, teammates are in Storage and Coin Farm.",
+     "ask": "What do you do?",
+     "options": [
+      {
+       "do": "Stay in Hacker and hold both doors",
+       "good": "You can help either bomb in two steps",
+       "bad": "You do not stop the first push at the landing",
+       "mark": 3
+      },
+      {
+       "do": "Join Storage and fight the landing",
+       "good": "Two guns on the likely plant",
+       "bad": "The Coin Farm player is alone against Bunks and has nobody behind him",
+       "mark": 2
+      },
+      {
+       "do": "Go down the football stairs to flank the landing",
+       "good": "You arrive behind them if they are slow",
+       "bad": "Twenty seconds of walking in a two against three",
+       "mark": 1
+      }
+     ],
+     "more": "Who carries the defuser and whether the Storage anchor still has a gadget",
+     "flip": "If the Bunks attacker opens the Coin Farm wall, go there at once"
+    }
+   ],
+   "strategies": [
+    {
+     "id": "favela-storage-coin-a-roof-pinch",
+     "name": "Roof Pinch",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "ranked",
+     "level": 2,
+     "evidence": "original",
+     "refs": [],
+     "turns": [
+      {
+       "if": "Red Corridor is empty",
+       "do": "Send that pair straight through its Storage door and keep the charge for the retake."
+      },
+      {
+       "if": "The landing is gassed",
+       "do": "Wait at the top and let the Hacker side go first."
+      }
+     ],
+     "say": [
+      "Landing is ours, ready on your count",
+      "Hacker wall in three, go Storage"
+     ],
+     "mistakes": [
+      "One pair goes down early and dies alone.",
+      "The Hacker opening is made but nobody looks through it."
+     ],
+     "bans": [
+      {
+       "op": "hibana",
+       "swap": "ace",
+       "change": "Ace has to stand close to the Hacker wall, so Buck clears the corridor first."
+      },
+      {
+       "op": "osa",
+       "swap": "iana",
+       "change": "The clone scouts the opening instead of holding it with a shield."
+      }
+     ],
+     "team": [
+      {
+       "op": "buck",
+       "role": "entry",
+       "gear": "Stun Grenade",
+       "also": "Opens soft walls on the way",
+       "job": "Lead the Red Stairs pair into Red Corridor.",
+       "prep": "Drone the corridor from the roof hut.",
+       "early": "Clear the hut and stop at the top step.",
+       "mid": "Take the corridor corner that sees the Storage door.",
+       "late": "Swing the Storage door as Hacker opens.",
+       "say": "Red Corridor clear, wall is free",
+       "alt": "sledge",
+       "swap": "Sledge has no gun on his breaching tool, so he goes second."
+      },
+      {
+       "op": "hibana",
+       "role": "breach",
+       "gear": "Stun Grenade",
+       "also": "Second gun of the red pair",
+       "job": "Open Hacker from the far end of the corridor.",
+       "prep": "Check the wall for a claw with your drone.",
+       "early": "Follow Buck down one flight later.",
+       "mid": "Put two sets of pellets on the Hacker wall.",
+       "late": "Fire when the landing pair says ready.",
+       "say": "Pellets on Hacker",
+       "alt": "ace",
+       "swap": "Ace must throw from the middle of the corridor."
+      },
+      {
+       "op": "striker",
+       "role": "second",
+       "gear": "Frag Grenade",
+       "also": "Carries the smokes too",
+       "job": "Take Stair Well with Nomad and hold the stairs below it.",
+       "prep": "Drone the landing for shields that could stop your first step.",
+       "early": "Open the roof door on the Trash Chute side.",
+       "mid": "Roll a frag onto the landing before you step down.",
+       "late": "Enter Storage and clear behind the bomb.",
+       "say": "Frag on the landing, moving",
+       "alt": "ash",
+       "swap": "Ash breaks the shield with a round instead of a frag."
+      },
+      {
+       "op": "nomad",
+       "role": "flank",
+       "gear": "Stun Grenade",
+       "also": "Guards the landing after the plant",
+       "job": "Stop anyone coming up from the first floor.",
+       "prep": "Leave a drone halfway down Trash Chute Stairs.",
+       "early": "Clear the roof hut with Striker.",
+       "mid": "Airjab the flight below the landing.",
+       "late": "Hold the landing and watch down.",
+       "say": "Lower stairs are jabbed",
+       "alt": "gridlock",
+       "swap": "Trax cover the steps, but they must be thrown earlier."
+      },
+      {
+       "op": "osa",
+       "role": "support",
+       "gear": "Impact EMP Grenade",
+       "also": "Plants at Storage",
+       "job": "Hold the outside opening, then plant.",
+       "prep": "Find the opening from outside with your drone.",
+       "early": "Put a shield in the Storage opening.",
+       "mid": "Call who crosses between the shelves.",
+       "late": "Climb in after Striker and plant by the inner corner.",
+       "say": "One crossing to Hacker",
+       "alt": "montagne",
+       "swap": "Montagne joins the landing pair and shields the planter from inside."
+      }
+     ],
+     "basis": "Our own plan. The roof stairwells, the soft Hacker wall and the bomb spots come from the plans drawn from game data.",
+     "summary": "Two players come down each roof stairwell at the same moment and one watches the outside opening. Hacker opens as Storage is entered.",
+     "needs": "Both pairs must call before they step off the stairs. A gap of ten seconds turns this into two small fights.",
+     "prep": "Park a drone at the bottom of each roof stairwell and leave the rooms alone.",
+     "early": "Osa covers the Storage opening while the pairs clear the roof huts.",
+     "mid": "Trash Chute pair takes the landing. Red Stairs pair takes the corridor and prepares the Hacker wall.",
+     "late": "Hacker opens, the landing pair enters Storage and the defuser goes down by the bomb near Stair Well.",
+     "beat": "Defenders ignore the roof, hold the two room doors and use the football stairs to reach the landing from below.",
+     "planb": "Fold both pairs into Red Corridor and go through its Storage door with smoke.",
+     "why": "Two trade pairs, one hard breach at range, one flank gadget and a shield for the opening.",
+     "weak": "Nobody checks for electronics, so an electrified wall costs time.",
+     "good": "Teams that keep three players between the bombs and only cameras on the stairs."
+    },
+    {
+     "id": "favela-storage-coin-a-bunk-side",
+     "name": "Bunk Side",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "beginner",
+     "level": 1,
+     "evidence": "ranked",
+     "refs": [
+      "aperuai"
+     ],
+     "turns": [
+      {
+       "if": "The wall is denied",
+       "do": "Use the door with stuns from two players while Glaz looks through the hole of a broken barricade."
+      },
+      {
+       "if": "Nobody is in Bunks",
+       "do": "Do not rush. Assume they hold Coin Farm through holes and clear the wall line first."
+      }
+     ],
+     "say": [
+      "Bunks and Office clear",
+      "Wall opening, stuns after the blast"
+     ],
+     "mistakes": [
+      "People stand in front of the soft wall while Thermite works.",
+      "The stairs behind the team are never checked."
+     ],
+     "bans": [
+      {
+       "op": "thermite",
+       "swap": "ace",
+       "change": "Ace makes two smaller openings, so call which one the team uses."
+      },
+      {
+       "op": "glaz",
+       "swap": "kali",
+       "change": "Kali covers the same lines and can also remove a gadget on the wall."
+      }
+     ],
+     "team": [
+      {
+       "op": "thermite",
+       "role": "breach",
+       "gear": "Stun Grenade",
+       "also": "Watches the Coin Farm door",
+       "job": "Open one section of the wall into Coin Farm.",
+       "prep": "Drone the wall from the Bunks side.",
+       "early": "Wait outside until Bunks is called clear.",
+       "mid": "Place the charge on the section away from Hacker.",
+       "late": "Detonate and hold the edge of the opening.",
+       "say": "Wall in five seconds",
+       "alt": "ace",
+       "swap": "Throw the breacher from Office for safety."
+      },
+      {
+       "op": "ying",
+       "role": "entry",
+       "gear": "Smoke Grenade",
+       "also": "Smoke for the plant",
+       "job": "Blind Coin Farm for the final entry.",
+       "prep": "Find beds and corners in Bunks.",
+       "early": "Enter Bunks through the side opening.",
+       "mid": "Clear behind the bunks one bed at a time.",
+       "late": "Send Candelas through the opening and follow.",
+       "say": "Candelas out, go go",
+       "alt": "striker",
+       "swap": "Striker brings stuns, which must be thrown by hand from closer."
+      },
+      {
+       "op": "glaz",
+       "role": "support",
+       "gear": "Smoke Grenade",
+       "also": "Post-plant from outside",
+       "job": "Watch Bunks and Office from outside.",
+       "prep": "Pick a rooftop line to both openings.",
+       "early": "Shoot out the Office barricade and look down the beds from outside.",
+       "mid": "Hold the door between Bunks and Coin Farm.",
+       "late": "Smoke the bomb and shoot through it.",
+       "say": "Door to Coin is watched",
+       "alt": "kali",
+       "swap": "Move closer, since she needs a bigger opening to see the door."
+      },
+      {
+       "op": "jackal",
+       "role": "intel",
+       "gear": "Claymore",
+       "also": "Finds the roamer on the stairs",
+       "job": "Track whoever used the football stairs.",
+       "prep": "Drone the football side of the first floor.",
+       "early": "Scan the first steps you find in Office.",
+       "mid": "Claymore the stair opening beside Bunks.",
+       "late": "Keep looking toward the stairs so nobody returns behind the plant.",
+       "say": "Fresh tracks going down",
+       "alt": "lion",
+       "swap": "Lion freezes the roamer instead of following him."
+      },
+      {
+       "op": "finka",
+       "role": "second",
+       "gear": "Stun Grenade",
+       "also": "Carries the defuser",
+       "job": "Trade the entry and plant while the others hold Hacker.",
+       "prep": "Leave your drone under a bed in Bunks.",
+       "early": "Climb in right after Ying and shoot at the corner she skipped.",
+       "mid": "Clear Office and hold its corner.",
+       "late": "Surge at the breach, then plant by the wall.",
+       "say": "Surge now, planting this side",
+       "alt": "zofia",
+       "swap": "No health boost, so wait for the stuns before crossing."
+      }
+     ],
+     "basis": "The November 2026 guide says to stop hunting for outside wall breaches and to enter by visible openings, clearing close corners first. The route through Bunks and the jobs are ours.",
+     "summary": "Ignore the roof fight. Enter Bunks together, take the one door and one soft wall into Coin Farm and plant on that side.",
+     "needs": "Everybody stays within trading distance until Bunks and Office are clear.",
+     "prep": "Send two drones to Bunks and Office. One stays on the football stairs.",
+     "early": "Open the outside openings of Bunks and Office and look for a minute before anyone climbs in.",
+     "mid": "Clear Office, then Bunks, and block the stairs. Thermite sets up on the wall to Coin Farm.",
+     "late": "Open the wall, stun the room and plant on the Bunks side of Coin Farm.",
+     "beat": "Reinforce both sections, leave one player in Office and hit the team as it gathers at the wall.",
+     "planb": "Go back out, use Red Stairs and enter Storage through the corridor door.",
+     "why": "One loud breach, plenty of stuns and a long gun for the openings.",
+     "weak": "There is no gadget detection, so traps on the Office opening can hurt.",
+     "good": "Teams that send two players to the roof every round."
+    },
+    {
+     "id": "favela-storage-coin-a-hacker-cut",
+     "name": "Hacker Cut",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "coordinated",
+     "level": 3,
+     "evidence": "original",
+     "refs": [],
+     "turns": [
+      {
+       "if": "The drone sees Hacker empty",
+       "do": "Skip one breach and walk in through the first opening."
+      },
+      {
+       "if": "They send help to Bunks",
+       "do": "Finish the Red Corridor opening alone and plant in Storage."
+      }
+     ],
+     "say": [
+      "Hacker is off for ten seconds",
+      "Two in Coin, one in Storage, take Storage"
+     ],
+     "mistakes": [
+      "Both breaches open into each other and teammates stand in the crossfire.",
+      "Stair Well is forgotten and a defender walks out behind the red group."
+     ],
+     "bans": [
+      {
+       "op": "maverick",
+       "swap": "kali",
+       "change": "Kali opens holes in the soft parts and removes gadgets, so the hard breach has to be Ram's side only."
+      },
+      {
+       "op": "rauora",
+       "swap": "sens",
+       "change": "A light screen hides the Coin Farm door but does not stop bullets."
+      }
+     ],
+     "team": [
+      {
+       "op": "thatcher",
+       "role": "support",
+       "gear": "Claymore",
+       "also": "Second in the red group",
+       "job": "Find and switch off gadgets on both Hacker walls.",
+       "prep": "Drone Red Corridor for claws and batteries.",
+       "early": "Come down Red Stairs second and stay one flight behind the entry.",
+       "mid": "Scan Hacker from the corridor and call each device.",
+       "late": "Pulse, then cover the first opening.",
+       "say": "Claw behind the left section",
+       "alt": "twitch",
+       "swap": "Shock drones do the same job but need line of sight."
+      },
+      {
+       "op": "maverick",
+       "role": "breach",
+       "gear": "Stun Grenade",
+       "also": "Watches the corridor end",
+       "job": "Cut the Hacker wall from Red Corridor.",
+       "prep": "Pick a spot away from the corridor door.",
+       "early": "Follow Thatcher down and wait away from the corridor door.",
+       "mid": "Burn a sight line at knee height first.",
+       "late": "Widen it as Thatcher calls the pulse.",
+       "say": "I see feet in Hacker",
+       "alt": "hibana",
+       "swap": "She opens faster and louder, so start later."
+      },
+      {
+       "op": "ram",
+       "role": "clear",
+       "gear": "Stun Grenade",
+       "also": "Clears shields in Hacker",
+       "job": "Send the Auto Breacher from Bunks into Hacker.",
+       "prep": "Drone Bunks for a straight path.",
+       "early": "Enter through the Bunks opening with Rauora watching the football stairs.",
+       "mid": "Set the path at the soft wall if it is not reinforced.",
+       "late": "Launch on the pulse so the wall and the claw go together.",
+       "say": "Breacher rolling into Hacker",
+       "alt": "flores",
+       "swap": "His charge must climb the wall and only opens a small hole."
+      },
+      {
+       "op": "rauora",
+       "role": "entry",
+       "gear": "Smoke Grenade",
+       "also": "Smokes the plant",
+       "job": "Seal the door between Storage and Coin Farm.",
+       "prep": "Mark which door your panel must cover.",
+       "early": "Enter Office with Ram and guard his back while he lines up.",
+       "mid": "Take the door from Bunks to Coin Farm.",
+       "late": "Fire a panel into the Storage door and close it.",
+       "say": "Panel is down, Storage is alone",
+       "alt": "sens",
+       "swap": "Use the projector line and move faster."
+      },
+      {
+       "op": "iana",
+       "role": "intel",
+       "gear": "Impact EMP Grenade",
+       "also": "Plants",
+       "job": "Send the clone first into every room.",
+       "prep": "Hide a drone in Hacker behind the shelves near the soft wall.",
+       "early": "Enter Red Corridor first with the clone.",
+       "mid": "Bait the corridor door into Storage.",
+       "late": "Clear Storage behind the clone and plant.",
+       "say": "Clone took a shot from the shelves",
+       "alt": "nokk",
+       "swap": "She goes in herself without a clone, so go later."
+      }
+     ],
+     "basis": "Our own plan built on the room layout: Hacker touches both bomb rooms, Red Corridor and Bunks.",
+     "summary": "Take Red Corridor and Bunks, then open Hacker from two sides so the anchors cannot swap. Finish the bomb with fewer defenders.",
+     "needs": "Two breaches on one clock and a Thatcher who has scanned both walls.",
+     "prep": "One drone hides in Hacker under the desks. It decides the timing.",
+     "early": "Three players take Red Stairs, two enter Office and Bunks. No one fights at Stair Well.",
+     "mid": "Thatcher finds what is on the walls. Ram and Maverick get ready on opposite sides of Hacker.",
+     "late": "Switch the walls off, open both, clear Hacker and rush the bomb room with one defender.",
+     "beat": "Leave Hacker empty and full of traps, then hold its two Coin Farm doors.",
+     "planb": "Use the Red Corridor door and play Storage only, with Rauora closing the Coin Farm door.",
+     "why": "It has a scan, a quiet torch, a loud drone and a panel to seal the room.",
+     "weak": "It is slow. If Red Corridor takes a full minute there is no time to split them.",
+     "good": "Teams whose anchors swap rooms every time a drone finds them."
+    },
+    {
+     "id": "favela-storage-coin-d-two-stairs",
+     "name": "Two Stairs, Two Traps",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "beginner",
+     "level": 1,
+     "evidence": "original",
+     "refs": [],
+     "turns": [
+      {
+       "if": "A trap goes off at Stair Well",
+       "do": "Hacker moves to the Storage side and Coin Farm stays put."
+      },
+      {
+       "if": "Nothing has gone off by 1:15",
+       "do": "Expect Bunks. Move Lesion's last mines to that door."
+      }
+     ],
+     "say": [
+      "Trap on Red Corridor, one hurt",
+      "Staying in Hacker, call me"
+     ],
+     "mistakes": [
+      "Chasing the player who hit a trap.",
+      "Putting every trap on one stairwell."
+     ],
+     "bans": [
+      {
+       "op": "kapkan",
+       "swap": "thorn",
+       "change": "Her shells take a moment to go off, so place them past the door."
+      },
+      {
+       "op": "rook",
+       "swap": "doc",
+       "change": "Doc heals over the fight instead of before it, so tell him who is hurt."
+      }
+     ],
+     "team": [
+      {
+       "op": "kapkan",
+       "role": "projectile",
+       "gear": "Barbed Wire",
+       "also": "Watches Stair Well from Storage",
+       "job": "Trap the doors around Stair Well and Red Corridor.",
+       "prep": "Put charges on both Storage doors.",
+       "early": "Wire the landing and step back.",
+       "mid": "Move spare charges to the Bunks door.",
+       "late": "Hold the Storage door by sound.",
+       "say": "Charge gone at the landing",
+       "alt": "thorn",
+       "swap": "Place shells beside the door, not on the frame."
+      },
+      {
+       "op": "lesion",
+       "role": "support",
+       "gear": "Bulletproof Camera",
+       "also": "Slows Bunks",
+       "job": "Spread mines in Red Corridor and Bunks.",
+       "prep": "Put the camera above the Coin Farm door.",
+       "early": "Two mines in Red Corridor, one at the stairs.",
+       "mid": "Refill whichever side was used and tell the team which one it was.",
+       "late": "Keep one mine for the bomb.",
+       "say": "Mine popped in Bunks",
+       "alt": "melusi",
+       "swap": "Banshees slow without damage, so shoot when they scream."
+      },
+      {
+       "op": "rook",
+       "role": "anchor",
+       "gear": "Impact Grenade",
+       "also": "Opens Storage to Hacker",
+       "job": "Hold Storage from the Hacker side.",
+       "prep": "Drop the armour and break the rotation hole.",
+       "early": "Watch the landing door from the shelves, not from the frame.",
+       "mid": "Fall back through the hole if the opening is broken.",
+       "late": "Stay on the bomb until the end.",
+       "say": "Holding Storage from the hole",
+       "alt": "doc",
+       "swap": "Keep the monitor on whoever holds the landing."
+      },
+      {
+       "op": "castle",
+       "role": "anchor2",
+       "gear": "Proximity Alarm",
+       "also": "Covers Office",
+       "job": "Close the Bunks door and hold Coin Farm.",
+       "prep": "Panel the door from Bunks and one Hacker door.",
+       "early": "Alarm at the football stairs so nobody has to stand there.",
+       "mid": "Listen for charges on the panel.",
+       "late": "Hold the corner that sees both Hacker doors.",
+       "say": "Panel on Bunks still up",
+       "alt": "azami",
+       "swap": "Barriers fill the same door but can be meleed away."
+      },
+      {
+       "op": "warden",
+       "role": "flex",
+       "gear": "Nitro Cell",
+       "also": "Counters stuns and smoke",
+       "job": "Stay in Hacker and help both rooms.",
+       "prep": "Reinforce the Red Corridor wall before you touch the outer wall.",
+       "early": "Watch the wall and listen for tools on the corridor side.",
+       "mid": "Throw the nitro at the first breach attempt.",
+       "late": "Look through smoke at the plant.",
+       "say": "One planting in smoke",
+       "alt": "mira",
+       "swap": "A mirror toward Coin Farm replaces the glasses, so place it early."
+      }
+     ],
+     "basis": "Our own setup. It uses the fact that every roof route ends at a door beside the site.",
+     "summary": "Simple jobs: traps on the roof routes, two anchors in Storage and Coin Farm, one player in Hacker who helps whoever calls.",
+     "needs": "Everyone waits for the trap sound before moving. The setup only works if people stay in place.",
+     "prep": "Reinforce both Coin Farm walls toward Bunks and the Hacker wall toward Red Corridor. Open Storage to Hacker.",
+     "early": "Kapkan and Lesion fill the two landings. Rook drops armour and everyone takes position.",
+     "mid": "Give up the landings after the first trap. Hold the doors from inside the rooms.",
+     "late": "Two on the bomb being pushed, one in Hacker, the others watch the second door.",
+     "beat": "Attackers drone the frames, shoot the traps and come in through Bunks instead.",
+     "planb": "Pull all players into Coin Farm and Hacker and make them plant in Storage under fire.",
+     "why": "Two passive trappers, armour, a slow gadget and one mobile gun.",
+     "weak": "Little against a well denied hard breach.",
+     "good": "Fast squads that run down the stairs without drones."
+    },
+    {
+     "id": "favela-storage-coin-d-keep-hacker",
+     "name": "Keep Hacker",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "ranked",
+     "level": 2,
+     "evidence": "original",
+     "refs": [],
+     "turns": [
+      {
+       "if": "The wall opens anyway",
+       "do": "Azami fills the opening and Kaid moves to the Storage side of Hacker."
+      },
+      {
+       "if": "The roamer gets pinned in Office",
+       "do": "He leaves by the stairs and returns through Trash Chute Stairs."
+      }
+     ],
+     "say": [
+      "Claw is up on Hacker, let them waste it",
+      "Barrier in the hole, swap is open again"
+     ],
+     "mistakes": [
+      "Azami spends all barriers in the first minute.",
+      "Kaid peeks Red Corridor to save a claw."
+     ],
+     "bans": [
+      {
+       "op": "kaid",
+       "swap": "bandit",
+       "change": "Bandit must stand at the wall to save it, so Azami covers him from the corridor door."
+      },
+      {
+       "op": "azami",
+       "swap": "castle",
+       "change": "Panels close the doors but cannot fix a hole in the wall."
+      }
+     ],
+     "team": [
+      {
+       "op": "kaid",
+       "role": "deny",
+       "gear": "Nitro Cell",
+       "also": "Anchors Hacker",
+       "job": "Electrify the Red Corridor wall so Hacker cannot be opened for free.",
+       "prep": "Throw a claw high on the Hacker wall.",
+       "early": "Stay low beside the Coin Farm door.",
+       "mid": "Replace the claw if it is shot.",
+       "late": "Nitro the opening when feet come close.",
+       "say": "Claw is still alive",
+       "alt": "bandit",
+       "swap": "Place batteries and watch the wall from closer."
+      },
+      {
+       "op": "azami",
+       "role": "anchor",
+       "gear": "Barbed Wire",
+       "also": "Rebuilds the swap route",
+       "job": "Hold Storage and repair holes before attackers can use them.",
+       "prep": "Block the long line from the outside opening.",
+       "early": "Wire the corridor door and step back behind the shelves.",
+       "mid": "Keep two barriers for Hacker because that room gets opened last.",
+       "late": "Close the hole and hold the bomb.",
+       "say": "Hole is closed",
+       "alt": "castle",
+       "swap": "Use panels on the Hacker doors instead."
+      },
+      {
+       "op": "solis",
+       "role": "intel",
+       "gear": "Proximity Alarm",
+       "also": "Calls breach gadgets",
+       "job": "Spot devices behind the walls and tell Kaid which one is close.",
+       "prep": "Alarm the football stairs and leave the landing to Vigil.",
+       "early": "Scan toward Red Stairs, then Trash Chute.",
+       "mid": "Tell Kaid when a breach device appears.",
+       "late": "Keep the scan for the defuser.",
+       "say": "Breach device in Red Corridor",
+       "alt": "pulse",
+       "swap": "He sees people instead of devices and has to stand closer."
+      },
+      {
+       "op": "vigil",
+       "role": "roam",
+       "gear": "Impact Grenade",
+       "also": "Late flank on the landing",
+       "job": "Waste time in Bunks and Office.",
+       "prep": "Break a line of sight between Office and Bunks.",
+       "early": "Hide from the first drones in Office.",
+       "mid": "Trade shots once, then leave by the stairs.",
+       "late": "Come up behind Stair Well when the wall group kneels down.",
+       "say": "They droned Office, I am gone",
+       "alt": "caveira",
+       "swap": "She wants a lone target downstairs, so she flanks later."
+      },
+      {
+       "op": "noor",
+       "role": "anchor2",
+       "gear": "Barbed Wire",
+       "also": "Stops shields at the landing",
+       "job": "Hold Coin Farm and the Storage door.",
+       "prep": "Reinforce toward Bunks and leave the Storage side open.",
+       "early": "Watch the door from Bunks and fire only at shields.",
+       "mid": "Save the launcher for a shield or a plant.",
+       "late": "Fire through the shelves at the planter.",
+       "say": "Burning the Storage corner",
+       "alt": "tachanka",
+       "swap": "More grenades, but they do not go through soft walls."
+      }
+     ],
+     "basis": "Our own plan. Game data shows Hacker with doors to Coin Farm and soft walls to Storage, Bunks and Red Corridor.",
+     "summary": "Make Hacker a closed room that only your team can use. Wall denial and barriers keep it shut while a roamer works Bunks.",
+     "needs": "The Hacker player must live until one minute. Trade the roamer for time if you have to.",
+     "prep": "Reinforce Hacker toward Red Corridor and toward Bunks. Azami saves two barriers.",
+     "early": "Vigil starts in Bunks and Office. Solis reads gadgets on the roof side.",
+     "mid": "Kaid denies the first wall. The team leaves Red Corridor and the landing free.",
+     "late": "Close any hole in Hacker and fight only at the two bomb room doors.",
+     "beat": "Attackers scan and disable the claw, then use grenades on the barriers.",
+     "planb": "Drop Hacker and hold Coin Farm with its two doors as a crossfire.",
+     "why": "Denial, repair, information and a hidden roamer.",
+     "weak": "Only one gadget stops a plant, so timing matters.",
+     "good": "Slow teams that put their only breach on Red Corridor."
+    },
+    {
+     "id": "favela-storage-coin-d-bunks-forward",
+     "name": "Bunks Forward",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "coordinated",
+     "level": 3,
+     "evidence": "original",
+     "refs": [],
+     "turns": [
+      {
+       "if": "They attack Bunks with three or more",
+       "do": "Trade once and return at once. The roof will be weak, so hold there."
+      },
+      {
+       "if": "No one touches Bunks",
+       "do": "Send Alibi down the football stairs to flank Trash Chute."
+      }
+     ],
+     "say": [
+      "Three on the roof, Bunks coming back",
+      "Fire at the landing, do not swing"
+     ],
+     "mistakes": [
+      "Both forward players peek the openings and die to one long gun.",
+      "The hole into Coin Farm stays open after they leave."
+     ],
+     "bans": [
+      {
+       "op": "goyo",
+       "swap": "smoke",
+       "change": "A gas canister runs out after a few seconds, so save it for the last push."
+      },
+      {
+       "op": "skopos",
+       "swap": "maestro",
+       "change": "A turret watches the same corner and can fight, but it cannot take over as a player."
+      }
+     ],
+     "team": [
+      {
+       "op": "goyo",
+       "role": "area",
+       "gear": "Impact Grenade",
+       "also": "Makes the low hole",
+       "job": "Put fire at the landing door and the corridor door.",
+       "prep": "Hide canisters behind the shelves where a drone cannot see them from the door.",
+       "early": "Open the hole from Bunks so you can light them from there.",
+       "mid": "Hold Storage away from the doors.",
+       "late": "Shoot the landing canister on the push.",
+       "say": "Landing is burning",
+       "alt": "tachanka",
+       "swap": "He must aim the fire himself, so give him a safe corner."
+      },
+      {
+       "op": "alibi",
+       "role": "shallow",
+       "gear": "Proximity Alarm",
+       "also": "Bait in Office",
+       "job": "Hold Office and move first when the first hologram is hit.",
+       "prep": "Put a hologram where the outside opening can see it.",
+       "early": "Watch the angle the hologram draws.",
+       "mid": "Fall back or go down the stairs.",
+       "late": "Flank from Trash Chute Stairs after they settle in Storage.",
+       "say": "They shot the hologram, one outside Office",
+       "alt": "ela",
+       "swap": "Mines slow the same entry but do not show where the shooter is."
+      },
+      {
+       "op": "skopos",
+       "role": "intel",
+       "gear": "Impact Grenade",
+       "also": "Second view in Coin Farm",
+       "job": "Play Bunks and leave the other shell on site.",
+       "prep": "Park the spare shell facing the Hacker doors.",
+       "early": "Hold the Bunks opening from the bed line.",
+       "mid": "Switch shell when Bunks is lost.",
+       "late": "Watch both rooms through the parked shell.",
+       "say": "Bunks lost, switching to Coin",
+       "alt": "echo",
+       "swap": "His drone covers the plant, but he must sit still to use it."
+      },
+      {
+       "op": "jager",
+       "role": "support",
+       "gear": "Bulletproof Camera",
+       "also": "Fast gun for Red Corridor",
+       "job": "Stop grenades at the two bomb doors.",
+       "prep": "Place defence systems near the landing door.",
+       "early": "Watch the camera on Red Stairs.",
+       "mid": "Move to whichever door is attacked.",
+       "late": "Trade in Coin Farm after Alibi has left Office.",
+       "say": "Two grenades eaten at the landing",
+       "alt": "wamai",
+       "swap": "He starts with few magnets and gains more, so cover the landing door first."
+      },
+      {
+       "op": "clash",
+       "role": "anchor",
+       "gear": "Barbed Wire",
+       "also": "Blocks the Storage door",
+       "job": "Slow the landing push until the Bunks group is ready.",
+       "prep": "Wire the Stair Well door so the first player has to stop.",
+       "early": "Anchor the shield so it covers the door.",
+       "mid": "Shock anyone who steps in while teammates shoot.",
+       "late": "Stand between the bomb and the door.",
+       "say": "He is slowed, swing now",
+       "alt": "thunderbird",
+       "swap": "Stations keep the anchors alive but do not hold the door."
+      }
+     ],
+     "basis": "Our own plan. Bunks and Office cover the low route, and the plans show their only link to Coin Farm is one door and soft walls.",
+     "summary": "Hold Bunks and Office with two players and make the roof the only easy way. Then answer every roof entry with fire and gas at the doors.",
+     "needs": "The Bunks pair needs a clear way back into Coin Farm, and the team must call the exact second it leaves.",
+     "prep": "Leave one low hole from Bunks into Coin Farm. Reinforce the rest and place cameras on both roof huts.",
+     "early": "Bunks pair watches the outside openings. The other three ignore the roof and hold doors.",
+     "mid": "When a roof stairwell is taken, the pair returns to Coin Farm and closes the hole.",
+     "late": "Use fire on the landing door and gas on the bomb. Skopós watches with the second shell.",
+     "beat": "Attackers hold the outside openings, trap the pair in Office and win the site with four against three.",
+     "planb": "Everyone holds Storage and the landing door, and Coin Farm becomes the crossfire.",
+     "why": "Early fights on the side the attackers want quiet, plus strong late denial.",
+     "weak": "Red Corridor has only a camera for the first minute.",
+     "good": "Teams that like the low route and carry only one hard breach."
+    }
+   ],
+   "id": "favela-storage-coin",
+   "name": "Storage / Coin Farm",
+   "floor": "2F",
+   "rooms": [
+    "Storage",
+    "Coin Farm"
+   ],
+   "overview": "The two bombs sit in neighbouring rooms joined by one door, with Hacker as a second way round. Attackers arrive from above on both sides: Trash Chute drops them at Stair Well next to the Storage bomb, and Red Stairs drops them in Red Corridor. Whoever owns Stair Well decides how safe the Storage plant is."
+  },
+  {
+   "key": [
+    "Office is an open corner of Bunks with its own outside opening. A player there sees most of the Bunks bomb area.",
+    "The side opening of Bunks meets the football stairs, so a push from the first floor arrives straight on the bomb.",
+    "The wall between Bunks and Coin Farm has two soft sections and one door. It is the most valuable wall on the site.",
+    "Hacker touches Bunks with a soft wall and Coin Farm with two doors, which makes it the hinge for both teams.",
+    "Coin Farm is open toward Stair Well, so the roof still matters even though no bomb is next to it."
+   ],
+   "attack": {
+    "mistakes": [
+     "Climbing into Office while the Bunks beds have not been droned.",
+     "Opening the Coin Farm wall before anyone watches the football stairs.",
+     "Planting in the middle of Bunks in line with the Coin Farm door."
+    ],
+    "counter": [
+     {
+      "if": "Office is held by a player with a shield or mirror",
+      "do": "Keep him busy from outside and come up the football stairs into his side."
+     },
+     {
+      "if": "They leave Bunks and fill Coin Farm",
+      "do": "Take the free room, reinforce your own flank with gadgets and plant there."
+     },
+     {
+      "if": "Hacker is full of traps",
+      "do": "Go through the wall sections beside it and never step into the room."
+     }
+    ],
+    "plan": "Pick the weaker bomb with drones. Bunks falls to Office plus the football stairs. Coin Farm falls to Stair Well plus Hacker. Use the last two players to hold the door between them.",
+    "intel": "Look for the anchor in Office first. Then check if the two soft sections toward Coin Farm are reinforced, because an open wall means the defenders want to rotate.",
+    "entry": "Break the Office opening and the end opening of Bunks from outside, one player each. Nobody climbs in until the other angle is live.",
+    "utility": "Clear barriers and shields in the Office gap before the entry. Keep stuns for the door to Coin Farm.",
+    "breach": "If you own Bunks, open the Coin Farm section nearest Hacker so you see both Hacker doors. If you own Red Corridor, open Hacker instead.",
+    "vertical": "Pink Apartment lies below Bunks. One player there can shoot at the ceiling to move an anchor, and also blocks the football stairs.",
+    "flank": "Defenders come back by Trash Chute Stairs and the football stairs. After Office is clear, one gadget on the stair opening covers the closest route.",
+    "time": "Have a player inside Office or on the Stair Well landing by 2:00. The rooms are small, so a late start leaves no time for a second try.",
+    "plant": "In Bunks, plant toward the end wall where Office and the outside can both cover you. In Coin Farm, stay close to the Bunks wall.",
+    "post": "Leave the building if you planted in Bunks. The outside openings give two safe lines at the bomb.",
+    "switch": "If Office costs a player, stop feeding it. Keep one gun outside and move three to Stair Well.",
+    "solo": "Hold the Office opening from outside with a long gun. Randoms often rush the roof, and you stop the rotation they need stopped."
+   },
+   "defend": {
+    "walls": [
+     {
+      "what": "Coin Farm toward Bunks, the section beside Hacker",
+      "why": "Closed, an attacker in Bunks cannot see both Hacker doors at once",
+      "who": "The Coin Farm anchor"
+     },
+     {
+      "what": "Hacker toward Red Corridor",
+      "why": "Stops the roof team from cutting the hinge room in one charge",
+      "who": "The wall denial player"
+     },
+     {
+      "what": "Bunks toward Hacker",
+      "why": "Keeps an attacker in Bunks out of the hinge",
+      "who": "The Bunks anchor, if nobody plays Hacker"
+     }
+    ],
+    "mistakes": [
+     "Standing up in Bunks where the end opening and the Office opening cross.",
+     "Reinforcing both sections between the bombs without leaving a hole.",
+     "Everyone watches the outside and nobody hears Stair Well."
+    ],
+    "adapt": [
+     {
+      "if": "They keep one long gun on Office all round",
+      "do": "Put a barrier in the gap and leave the room dark."
+     },
+     {
+      "if": "They come up the football stairs together",
+      "do": "Burn or gas the stair opening and pull back to the Coin Farm side."
+     },
+     {
+      "if": "They start on the roof",
+      "do": "Leave one player in Bunks and stack Hacker and Stair Well."
+     },
+     {
+      "if": "They plant in Bunks and leave",
+      "do": "Go out the same stair opening they used and fight them from behind."
+     }
+    ],
+    "plan": "Hold Office or give it up on purpose, but decide in prep. The strongest version keeps one gun in Bunks, one in Coin Farm and one in Hacker, with two players slowing stairs.",
+    "openings": "Open one wall section between the bombs at crouch height, on the side away from Hacker. The anchors can then trade without using the door.",
+    "hatches": "The hatch positions are not confirmed for this version. Check the ceiling of Bunks and Office in prep, then share what you find before the round.",
+    "vertical": "Most of this site has only roof above it. The bigger risk is a player in Pink Apartment shooting up into Bunks.",
+    "intel": "Watch the outside of Office and the bottom of the football stairs. Those two views tell you if Bunks is the target.",
+    "deny": "Bandit or Kaid belongs in Hacker for the corridor wall. The section toward Bunks can be covered by the same player.",
+    "area": "The Office gap is narrow. Fire, wire or a shield there costs the attack more than anywhere else on this site.",
+    "roam": "Trash Chute Stairs give a fast loop: down, through the first floor and back up the football stairs.",
+    "anchor": "In Bunks, sit on the Coin Farm side of the beds, out of line with both outside openings.",
+    "late": "Attackers outside Bunks must come in to plant. Hold your shots, listen for feet, and use the last gadget on the end wall.",
+    "retake": "Enter from the football stairs and the Coin Farm door together. Do not cross in front of the Office opening.",
+    "solo": "Play Hacker with a sensor or a trap. You can reach both bombs and you see the roof push first."
+   },
+   "ops": {
+    "attack": [
+     {
+      "op": "kali",
+      "why": "Shoots through the Office barricade and removes gadgets on the far wall."
+     },
+     {
+      "op": "blackbeard",
+      "why": "His shield protects him while he hangs at the Bunks end opening."
+     },
+     {
+      "op": "fuze",
+      "why": "The Bunks wall sections are thin cover for a player hiding behind them."
+     },
+     {
+      "op": "sens",
+      "why": "A light wall across Bunks hides the crossing from the Coin Farm door."
+     },
+     {
+      "op": "thermite",
+      "why": "One wide opening beside Hacker shows both of its doors."
+     }
+    ],
+    "defend": [
+     {
+      "op": "frost",
+      "why": "A mat under the Office opening catches the first climber."
+     },
+     {
+      "op": "mira",
+      "why": "A mirror between Coin Farm and Bunks lets one anchor watch both."
+     },
+     {
+      "op": "tachanka",
+      "why": "Fire bounces through the Office gap from the safe side of Bunks."
+     },
+     {
+      "op": "aruni",
+      "why": "A gate on the football stair opening hurts and warns."
+     },
+     {
+      "op": "pulse",
+      "why": "Sits in Hacker and sees heartbeats on both sides of the wall."
+     }
+    ]
+   },
+   "audio": [
+    {
+     "hear": "A barricade breaking near Office",
+     "means": "Someone is about to look into Bunks from outside",
+     "do": "Crouch behind the beds and wait for the climb"
+    },
+    {
+     "hear": "Feet on the stairs beside Bunks",
+     "means": "The low push is coming and the Office shooter is cover for it",
+     "do": "Move to the Coin Farm side of the room and hold the opening"
+    },
+    {
+     "hear": "A hammer or charge in Hacker",
+     "means": "They want both doors into Coin Farm",
+     "do": "Close the far door and tell Bunks to get ready to rotate"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Where does the football side stairwell come out?",
+     "options": [
+      "In Hacker",
+      "At the side opening of Bunks",
+      "Behind Storage",
+      "In Red Corridor"
+     ],
+     "right": 1,
+     "why": "The stairs meet Bunks, which is why this site is weak from the first floor."
+    },
+    {
+     "q": "You broke into Bunks. Which wall section shows the most?",
+     "options": [
+      "The one beside Hacker, because you see both of its doors",
+      "The one furthest from Hacker",
+      "The wall of Office",
+      "The wall toward the stairs"
+     ],
+     "right": 0,
+     "why": "A view of the Hacker doors stops the swap and covers the Coin Farm bomb."
+    },
+    {
+     "q": "Why is planting toward the Bunks end wall better than the middle?",
+     "options": [
+      "The floor there cannot be broken",
+      "It is closer to Coin Farm",
+      "Outside openings and Office can cover it, and it is off the Coin Farm door line",
+      "Defenders cannot hear it"
+     ],
+     "right": 2,
+     "why": "The post-plant guns stand outside, so choose the spot they can see."
+    },
+    {
+     "q": "Which room lies under Bunks?",
+     "options": [
+      "Green Apartment",
+      "Blue Bedroom",
+      "Trash Chute Stairs",
+      "Pink Apartment"
+     ],
+     "right": 3,
+     "why": "Bunks covers Pink, so the two sites threaten each other through the floor."
+    }
+   ],
+   "sense": [
+    {
+     "side": "attack",
+     "state": "1:20 left, 5 against 4. You own the Office opening from outside and the Stair Well landing. Bunks has one defender behind the beds.",
+     "ask": "Which side goes first?",
+     "options": [
+      {
+       "do": "Enter Office with two while the outside gun holds",
+       "good": "Direct pressure on a lone anchor",
+       "bad": "He has the Coin Farm door as an escape",
+       "mark": 2
+      },
+      {
+       "do": "Send the landing pair to the Coin Farm side of the door first",
+       "good": "The anchor loses his way out and his help",
+       "bad": "Costs about fifteen seconds and shows your plan",
+       "mark": 3
+      },
+      {
+       "do": "Everybody shoots Bunks from outside",
+       "good": "Nobody risks a climb",
+       "bad": "He moves two steps and you gain nothing",
+       "mark": 1
+      }
+     ],
+     "more": "Whether the football stairs are trapped and where the fourth defender is",
+     "flip": "If the Bunks anchor has gas or fire left, start at Stair Well to pull it out"
+    },
+    {
+     "side": "defend",
+     "state": "0:55 left, 4 against 3. Office is lost, two attackers stand in it. You are in Coin Farm at the crouch hole.",
+     "ask": "What is your job?",
+     "options": [
+      {
+       "do": "Hold the hole and wait for the plant",
+       "good": "You shoot a player who cannot shoot back",
+       "bad": "They can smoke the hole first",
+       "mark": 3
+      },
+      {
+       "do": "Swing through the door with your teammate",
+       "good": "Two guns against two in a tight room",
+       "bad": "You leave cover while they expect it",
+       "mark": 2
+      },
+      {
+       "do": "Go up to the roof to flank",
+       "good": "Nobody expects it",
+       "bad": "You are away for the rest of the round",
+       "mark": 0
+      }
+     ],
+     "more": "If the third attacker is at Stair Well or on the football stairs",
+     "flip": "If they start the defuser at once, everybody must swing now"
+    }
+   ],
+   "strategies": [
+    {
+     "id": "favela-coin-bunks-a-office-window",
+     "name": "Office Lamp",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "beginner",
+     "level": 1,
+     "evidence": "original",
+     "refs": [],
+     "turns": [
+      {
+       "if": "Office is empty",
+       "do": "Go in at once, because Bunks has no other cover from that side."
+      },
+      {
+       "if": "A trap or mat is seen",
+       "do": "Shoot it from outside before the pair climbs."
+      }
+     ],
+     "say": [
+      "Office clear, beds next",
+      "Smoke on the Coin door, planting end wall"
+     ],
+     "mistakes": [
+      "Both outside guns climb in and nobody covers the plant.",
+      "The pair waits in Office until the defenders return."
+     ],
+     "bans": [
+      {
+       "op": "kali",
+       "swap": "glaz",
+       "change": "Glaz cannot remove gadgets at range, so Ash has to break shields."
+      },
+      {
+       "op": "blitz",
+       "swap": "montagne",
+       "change": "Montagne enters slower but can block the Coin Farm door."
+      }
+     ],
+     "team": [
+      {
+       "op": "kali",
+       "role": "support",
+       "gear": "Claymore",
+       "also": "Breaks gadgets in Office",
+       "job": "Own the outside line into Office.",
+       "prep": "Choose a spot that sees the gap to Bunks.",
+       "early": "Break the barricade and wait for the first defender who crosses.",
+       "mid": "Lance anything placed on the inner wall.",
+       "late": "Cover the bomb after the plant.",
+       "say": "Office corner is hit",
+       "alt": "glaz",
+       "swap": "Use the smoke view for the plant instead of the lance."
+      },
+      {
+       "op": "blackbeard",
+       "role": "second",
+       "gear": "Frag Grenade",
+       "also": "Opens soft walls from Bunks",
+       "job": "Hold the Bunks end opening on the rope.",
+       "prep": "Check the end opening for wire.",
+       "early": "Hang and watch the beds without climbing in yet.",
+       "mid": "Swing in when the pair calls Bunks.",
+       "late": "Break the Coin Farm section to cut a return.",
+       "say": "Beds clear on the left",
+       "alt": "osa",
+       "swap": "Her shield can sit in the opening while she shoots around it."
+      },
+      {
+       "op": "blitz",
+       "role": "entry",
+       "gear": "Smoke Grenade",
+       "also": "Smokes the Coin Farm door",
+       "job": "Enter Office first and flash the beds.",
+       "prep": "Drone Office for a mat before the shield goes through.",
+       "early": "Climb in after Kali's shot and turn the shield to the stairs opening.",
+       "mid": "Walk along the inner wall and flash each bed.",
+       "late": "Block the Coin Farm door and let Ash pass behind you.",
+       "say": "Flashing the last bed",
+       "alt": "montagne",
+       "swap": "Extend the shield in the gap and let Ash clear."
+      },
+      {
+       "op": "ash",
+       "role": "flex",
+       "gear": "Breach Charge",
+       "also": "Carries the defuser",
+       "job": "Follow the shield and plant on the side Kali can see.",
+       "prep": "Leave a drone under the opening.",
+       "early": "Shoot a round at the gap barrier.",
+       "mid": "Trade Blitz in Bunks when he flashes the near corner.",
+       "late": "Plant on the end wall where the outside gun covers you.",
+       "say": "Planting under the opening",
+       "alt": "zofia",
+       "swap": "Impact rounds do the same work and stuns help the crossing."
+      },
+      {
+       "op": "gridlock",
+       "role": "flank",
+       "gear": "Impact EMP Grenade",
+       "also": "Watches Stair Well by drone",
+       "job": "Close the football stairs before the shield enters Bunks.",
+       "prep": "Drone the first floor for roamers.",
+       "early": "Walk in from the football side.",
+       "mid": "Throw Trax on the stair opening.",
+       "late": "Hold the first floor end because the last roamer comes from there.",
+       "say": "Stairs are full of Trax",
+       "alt": "nomad",
+       "swap": "Airjabs knock one runner back, so stay close to the stairs."
+      }
+     ],
+     "basis": "Our own plan. The plans mark an outside opening in Office and an open gap from Office into Bunks.",
+     "summary": "Light up Office from outside, climb in as a pair and clean Bunks from the corner. The other three keep the exits busy.",
+     "needs": "One player must keep the outside angle until the pair has cleared the beds.",
+     "prep": "Put a drone in Office and one at the football stairs. Look for mats under the opening.",
+     "early": "Kali and Blackbeard take the two Bunks openings. The others stand below.",
+     "mid": "Blitz and Ash climb into Office after the first shots. Gridlock closes the stairs.",
+     "late": "Clear the beds, smoke the Coin Farm door and plant at the end wall.",
+     "beat": "Use a barrier in the Office gap and hold Bunks from the Coin Farm hole.",
+     "planb": "Switch the pair to the football stairs and keep the outside guns where they are.",
+     "why": "Two safe long angles, a shield that enters small rooms well and a stair block.",
+     "weak": "No hard breach, so Coin Farm itself is out of reach if fully closed.",
+     "good": "Defenders who anchor inside Bunks."
+    },
+    {
+     "id": "favela-coin-bunks-a-coin-first",
+     "name": "Coin First",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "coordinated",
+     "level": 3,
+     "evidence": "original",
+     "refs": [],
+     "turns": [
+      {
+       "if": "The Bunks anchor leaves",
+       "do": "Zofia climbs in and closes the site from behind."
+      },
+      {
+       "if": "Red Corridor is defended",
+       "do": "Skip the breach and flood Coin Farm from the landing."
+      }
+     ],
+     "say": [
+      "Bunks is pinned, go now",
+      "Camera sees two behind the desks"
+     ],
+     "mistakes": [
+      "Fuze sets his charge on a reinforced floor or wall.",
+      "Thermite walks into Red Corridor alone."
+     ],
+     "bans": [
+      {
+       "op": "fuze",
+       "swap": "flores",
+       "change": "The robots clear gadgets but give up the pressure on a hiding player."
+      },
+      {
+       "op": "zero",
+       "swap": "iq",
+       "change": "She sees gadgets through the wall but not the players."
+      }
+     ],
+     "team": [
+      {
+       "op": "zofia",
+       "role": "support",
+       "gear": "Claymore",
+       "also": "Second entry on Bunks",
+       "job": "Keep the Bunks anchor in place.",
+       "prep": "Find the angle from the end opening.",
+       "early": "Break the barricade and throw a stun in.",
+       "mid": "Shoot every few seconds from a new height.",
+       "late": "Climb in when he leaves and hit the player who stayed.",
+       "say": "He is still behind the beds",
+       "alt": "striker",
+       "swap": "Carry stuns and a claymore, but you lose the ranged launcher."
+      },
+      {
+       "op": "jackal",
+       "role": "entry",
+       "gear": "Smoke Grenade",
+       "also": "Smokes the plant",
+       "job": "Lead down Trash Chute and check each step for prints.",
+       "prep": "Drone the landing corner before the first player goes down.",
+       "early": "Scan the first tracks at Stair Well.",
+       "mid": "Clear the Coin Farm corner so Thermite can work in peace.",
+       "late": "Smoke the Hacker doors and swing.",
+       "say": "Tracks into Hacker",
+       "alt": "nokk",
+       "swap": "She is quiet on the stairs but does not know where they went."
+      },
+      {
+       "op": "zero",
+       "role": "intel",
+       "gear": "Claymore",
+       "also": "Destroys small gadgets",
+       "job": "Give the team eyes in Coin Farm.",
+       "prep": "Mark walls that show both Hacker doors.",
+       "early": "Shoot a camera into the Coin Farm wall.",
+       "mid": "Call who swaps rooms and which bomb is thin.",
+       "late": "Laser the gadget on the bomb.",
+       "say": "Two crossing to Hacker",
+       "alt": "iq",
+       "swap": "She reads gadgets through the wall, so leave a drone for the players."
+      },
+      {
+       "op": "thermite",
+       "role": "breach",
+       "gear": "Stun Grenade",
+       "also": "Watches the corridor",
+       "job": "Open Hacker from Red Corridor when the first floor is yours.",
+       "prep": "Drone the corridor wall for batteries or a claw.",
+       "early": "Follow the group down last and never pass Zofia.",
+       "mid": "Cross to Red Corridor with Jackal's cover.",
+       "late": "Open the wall on the call.",
+       "say": "Charge is on Hacker",
+       "alt": "hibana",
+       "swap": "Fire from the corridor end and stay out of the fight."
+      },
+      {
+       "op": "fuze",
+       "role": "clear",
+       "gear": "Smoke Grenade",
+       "also": "Plants near the Bunks wall",
+       "job": "Clear the desks in Coin Farm.",
+       "prep": "Find a soft wall that is still open.",
+       "early": "Wait on the landing until the wall charge is set.",
+       "mid": "Put a cluster on the Storage side of the wall.",
+       "late": "Launch it, then enter with the defuser.",
+       "say": "Cluster going off, stay out",
+       "alt": "capitao",
+       "swap": "Fire bolts replace the cluster and leave no safe plant spot for a few seconds."
+      }
+     ],
+     "basis": "Our own plan. It uses the open side of Coin Farm toward Stair Well and the soft Hacker walls from the game data.",
+     "summary": "Come from the roof with four, remove Hacker and win Coin Farm. One player outside Bunks keeps that anchor pinned.",
+     "needs": "The outside player must stay alive. Without him the Bunks anchor walks into Hacker behind you.",
+     "prep": "Two drones: Hacker and the corner of Coin Farm toward Stair Well.",
+     "early": "Zofia pins Bunks. The rest open Trash Chute and go down with Jackal reading tracks.",
+     "mid": "Hold the landing, then Zero's cameras watch both Hacker doors. Thermite goes to Red Corridor with cover.",
+     "late": "Hacker opens, fuses land behind the Coin Farm desks and the pair plants near the Bunks wall.",
+     "beat": "Defenders ignore the outside shooter and crash the landing with three players.",
+     "planb": "Leave Coin Farm and join Zofia in Bunks through the outside opening.",
+     "why": "A pin, information from cameras, a hard breach and explosives for a cramped room.",
+     "weak": "Only one smoke, so a long crossing is not possible.",
+     "good": "Teams that anchor Coin Farm behind desks and rotate through Hacker."
+    },
+    {
+     "id": "favela-coin-bunks-a-three-ways",
+     "name": "Three Ways Into Bunks",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "aggressive",
+     "level": 2,
+     "evidence": "original",
+     "refs": [],
+     "turns": [
+      {
+       "if": "The scan shows two in Office",
+       "do": "Office group waits, the other two go first."
+      },
+      {
+       "if": "The entry kills nobody and Bunks is empty",
+       "do": "Stop, block the door and plant quickly."
+      }
+     ],
+     "say": [
+      "Count from three, everyone in Bunks",
+      "Screen is up, plant behind it"
+     ],
+     "mistakes": [
+      "Someone starts early and the scan is wasted.",
+      "Players run on into Coin Farm instead of planting."
+     ],
+     "bans": [
+      {
+       "op": "lion",
+       "swap": "dokkaebi",
+       "change": "Payloads burn phones before the push instead of catching movement during it."
+      },
+      {
+       "op": "amaru",
+       "swap": "blackbeard",
+       "change": "He climbs slower, so the count must start when he hangs."
+      }
+     ],
+     "team": [
+      {
+       "op": "amaru",
+       "role": "entry",
+       "gear": "Stun Grenade",
+       "also": "Opens the end of Bunks",
+       "job": "Hook into the Bunks end opening.",
+       "prep": "Drone the end wall for mats.",
+       "early": "Stand under the opening and hook in on the call.",
+       "mid": "Hook in on the count and clear left.",
+       "late": "Hold the end wall so the planter is not alone.",
+       "say": "Hook in two, one",
+       "alt": "ash",
+       "swap": "She breaks the barricade first and climbs, so go one second earlier."
+      },
+      {
+       "op": "iana",
+       "role": "second",
+       "gear": "Smoke Grenade",
+       "also": "Smoke for the door",
+       "job": "Send the clone into Office, then follow.",
+       "prep": "Check the Office gap for a barrier or a mat.",
+       "early": "Prepare on the outside of Office.",
+       "mid": "Clone in first, body after as soon as it draws a shot.",
+       "late": "Cover the Office side while Sens rolls the light.",
+       "say": "Clone drew the shot, behind the beds",
+       "alt": "striker",
+       "swap": "Use stuns instead of the clone and enter together."
+      },
+      {
+       "op": "sens",
+       "role": "support",
+       "gear": "Claymore",
+       "also": "Hides the plant",
+       "job": "Cut Bunks from the Coin Farm door.",
+       "prep": "Plan the line of the projector.",
+       "early": "Wait behind Iana and keep the projector ready.",
+       "mid": "Roll the projector along the wall to Coin Farm.",
+       "late": "Stand at the edge of the light.",
+       "say": "Light is across the door",
+       "alt": "rauora",
+       "swap": "A panel closes the door fully, but the holes in the wall stay open."
+      },
+      {
+       "op": "lion",
+       "role": "intel",
+       "gear": "Stun Grenade",
+       "also": "Plants",
+       "job": "Scan on the count and come up the stairs.",
+       "prep": "Tag who plays Bunks so the scan finds the right people.",
+       "early": "Hold the bottom of the football stairs.",
+       "mid": "Scan, then climb while they stand still.",
+       "late": "Plant at the end wall with Brava at your back.",
+       "say": "Scan is on",
+       "alt": "dokkaebi",
+       "swap": "Send the payloads five seconds before the entry."
+      },
+      {
+       "op": "brava",
+       "role": "flex",
+       "gear": "Smoke Grenade",
+       "also": "Second up the stairs",
+       "job": "Take or break the gadgets at the stair opening.",
+       "prep": "Look for a trap to steal.",
+       "early": "Drive the Kludge Drone up the stairs.",
+       "mid": "Turn one device against them, best the one near the stairs.",
+       "late": "Watch the stairs for the flank.",
+       "say": "Took the camera at Bunks",
+       "alt": "twitch",
+       "swap": "She breaks gadgets but cannot turn them."
+      }
+     ],
+     "basis": "Our own plan, made for the three separate ways into Bunks.",
+     "summary": "Enter Bunks from three sides within five seconds. Speed replaces the breach.",
+     "needs": "All three groups are in place by 2:10 and nobody shoots before the count.",
+     "prep": "Drones stay outside. One hides on the football stairs and watches who leaves.",
+     "early": "Amaru lines up the Bunks end opening, Sens and Iana the Office opening, two players the stairs.",
+     "mid": "On the count, Lion scans and everyone goes. The projectors cut the room from the Coin Farm door.",
+     "late": "Plant behind the light screen and hold the stairs and the outside.",
+     "beat": "Two gas or fire gadgets in Bunks stop the plant, then the defenders retake through the door.",
+     "planb": "Fall back to the football stairs and use the drone there to start a slow push.",
+     "why": "Three entries, a scan and a wall of light for a plant without a breach.",
+     "weak": "Very little is left after twenty seconds.",
+     "good": "Defenders who spread over the roof and first floor."
+    },
+    {
+     "id": "favela-coin-bunks-d-dark-office",
+     "name": "Dark Office",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "beginner",
+     "level": 1,
+     "evidence": "original",
+     "refs": [],
+     "turns": [
+      {
+       "if": "The barrier breaks",
+       "do": "Fill it again only if nobody holds the outside line."
+      },
+      {
+       "if": "They skip Bunks for Stair Well",
+       "do": "Frost and Thorn turn to Coin Farm and keep the wall behind them."
+      }
+     ],
+     "say": [
+      "Shell popped in Office",
+      "Stairs are slowed, two coming"
+     ],
+     "mistakes": [
+      "Sitting in Bunks between both outside lines.",
+      "Putting the mat where the opening light shows it."
+     ],
+     "bans": [
+      {
+       "op": "frost",
+       "swap": "kapkan",
+       "change": "Charges on the frame hurt but do not hold the climber."
+      },
+      {
+       "op": "azami",
+       "swap": "castle",
+       "change": "The gap has no door frame, so use panels on the Coin Farm door instead."
+      }
+     ],
+     "team": [
+      {
+       "op": "frost",
+       "role": "projectile",
+       "gear": "Bulletproof Camera",
+       "also": "Opens the crouch hole",
+       "job": "Trap the end and Office openings.",
+       "prep": "Mats behind both openings, off to the side.",
+       "early": "Camera facing the stair opening and keep one mat in hand.",
+       "mid": "Hold the hole into Bunks so nobody crosses to the shelves.",
+       "late": "Finish whoever steps on a mat.",
+       "say": "Someone is on the mat",
+       "alt": "kapkan",
+       "swap": "Frame charges only work if the barricade stays up."
+      },
+      {
+       "op": "thorn",
+       "role": "area",
+       "gear": "Deployable Shield",
+       "also": "Shield at the Coin Farm door",
+       "job": "Hide shells beside the stairs and Office.",
+       "prep": "Stick one shell above the Office gap.",
+       "early": "Second shell at the stair opening.",
+       "mid": "Reload the side they choose after the first shell is gone.",
+       "late": "Last shell on the bomb when the plant starts in Bunks.",
+       "say": "Shell going at the stairs",
+       "alt": "lesion",
+       "swap": "Mines warn earlier and do less damage."
+      },
+      {
+       "op": "azami",
+       "role": "anchor",
+       "gear": "Impact Grenade",
+       "also": "Repairs the bomb wall",
+       "job": "Close the Office gap and leave a line to shoot over.",
+       "prep": "Barrier in the gap, one over the end opening line.",
+       "early": "Sit beside the crouch hole so you can leave into Coin Farm.",
+       "mid": "Refill the gap once and save the rest for the end wall.",
+       "late": "Block the plant spot at the end wall.",
+       "say": "Gap is closed again",
+       "alt": "castle",
+       "swap": "Panel the Coin Farm door and play behind it."
+      },
+      {
+       "op": "melusi",
+       "role": "support",
+       "gear": "Bulletproof Camera",
+       "also": "Calls the stairs",
+       "job": "Slow the football stairs with one Banshee below the last step.",
+       "prep": "Banshee at the top of the stairs and in Hacker.",
+       "early": "Watch the camera on Stair Well.",
+       "mid": "Shoot from the sound when the slowed player turns.",
+       "late": "Move to Coin Farm if Bunks is quiet.",
+       "say": "Banshee screaming on the stairs",
+       "alt": "oryx",
+       "swap": "He guards the stairs in person and can dash out."
+      },
+      {
+       "op": "doc",
+       "role": "anchor2",
+       "gear": "Barbed Wire",
+       "also": "Heals through the wall",
+       "job": "Hold Coin Farm and keep the others alive.",
+       "prep": "Wire the stair opening and leave a path for Melusi.",
+       "early": "Watch the desks toward Stair Well.",
+       "mid": "Patch Frost or Thorn when hit.",
+       "late": "Stay near the door between the bombs.",
+       "say": "Healing you, stay down",
+       "alt": "thunderbird",
+       "swap": "Place stations by the hole before the fight."
+      }
+     ],
+     "basis": "Our own setup around the narrow gap between Office and Bunks.",
+     "summary": "Close the Office gap, trap the openings and hold Bunks from the Coin Farm side.",
+     "needs": "Nobody peeks outside. The setup wins when attackers must climb into a trap.",
+     "prep": "Barrier in the Office gap, mats and shells at the openings, one crouch hole into Coin Farm.",
+     "early": "Thorn and Frost leave Bunks after setting up. Everyone sits on the Coin Farm side.",
+     "mid": "Watch the traps by sound. Melusi slows the stairs.",
+     "late": "Shoot the climber who is slowed or caught. Then return to the hole.",
+     "beat": "Attackers shoot the traps from outside and enter with a shield.",
+     "planb": "Leave Bunks, close the crouch hole and defend Coin Farm only.",
+     "why": "Two traps, one slow, one barrier and a healer for a long hold.",
+     "weak": "Weak against patient outside shooters with grenades.",
+     "good": "Quick entries through the Bunks and Office openings."
+    },
+    {
+     "id": "favela-coin-bunks-d-hinge-pulse",
+     "name": "Hinge Room",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "intel",
+     "level": 2,
+     "evidence": "original",
+     "refs": [],
+     "turns": [
+      {
+       "if": "Pulse sees two at the Bunks wall",
+       "do": "Place a nitro on that wall and wait for the breach."
+      },
+      {
+       "if": "The mirror is attacked",
+       "do": "Break it on purpose and use the hole for one shot."
+      }
+     ],
+     "say": [
+      "Two heartbeats, Bunks side of the wall",
+      "Mirror clear, they went up"
+     ],
+     "mistakes": [
+      "Pulse chases heartbeats into Red Corridor.",
+      "Both nitro cells are thrown before the plant."
+     ],
+     "bans": [
+      {
+       "op": "pulse",
+       "swap": "solis",
+       "change": "She sees devices instead of people, which still shows a breach."
+      },
+      {
+       "op": "mira",
+       "swap": "maestro",
+       "change": "A turret gives the same view from Coin Farm but can be shot when it fires."
+      }
+     ],
+     "team": [
+      {
+       "op": "pulse",
+       "role": "flex",
+       "gear": "Nitro Cell",
+       "also": "Finishes the planter",
+       "job": "Read Bunks and Red Corridor from Hacker.",
+       "prep": "Reinforce Hacker toward the corridor so the mirror has a safe side.",
+       "early": "Sweep the sensor every few seconds.",
+       "mid": "Call numbers, then hide the sensor.",
+       "late": "Nitro the wall the planter uses.",
+       "say": "One at the wall, low",
+       "alt": "solis",
+       "swap": "Look for breach devices and drones instead."
+      },
+      {
+       "op": "mira",
+       "role": "anchor",
+       "gear": "Proximity Alarm",
+       "also": "Holds the bomb wall",
+       "job": "Watch Bunks from Coin Farm without showing yourself at the door.",
+       "prep": "Place a mirror beside the door between the bombs.",
+       "early": "Alarm at the stair opening to protect your back.",
+       "mid": "Hold the hole under the mirror.",
+       "late": "Break the mirror for a last shot.",
+       "say": "They are smoking the end wall",
+       "alt": "maestro",
+       "swap": "Put the turret behind the desks and shoot from it."
+      },
+      {
+       "op": "valkyrie",
+       "role": "intel",
+       "gear": "Impact Grenade",
+       "also": "Third roamer eye",
+       "job": "Give views of Office and the roof huts.",
+       "prep": "Throw one camera outside over Office.",
+       "early": "Second camera on the Stair Well landing.",
+       "mid": "Call who climbs and from which side of the roof.",
+       "late": "Play Stair Well when they commit to Bunks.",
+       "say": "Two climbing into Office",
+       "alt": "echo",
+       "swap": "Hover the drone in Bunks and use the pulse on the planter."
+      },
+      {
+       "op": "mozzie",
+       "role": "support",
+       "gear": "Barbed Wire",
+       "also": "Watches the Office gap",
+       "job": "Take the first two drones so they do not see the mirror.",
+       "prep": "Pest at the football stairs and Hacker door.",
+       "early": "Wire the stair opening and hold it from the beds.",
+       "mid": "Use a stolen drone as a camera.",
+       "late": "Cover the Office gap from Coin Farm.",
+       "say": "We own a drone in Pink",
+       "alt": "mute",
+       "swap": "Jammers stop drones but do not give you one."
+      },
+      {
+       "op": "bandit",
+       "role": "deny",
+       "gear": "Nitro Cell",
+       "also": "Second nitro",
+       "job": "Protect the Hacker wall with batteries on your side of it.",
+       "prep": "Batteries on Hacker toward Red Corridor.",
+       "early": "Stand on the Coin Farm side.",
+       "mid": "Come back to the wall on a sound.",
+       "late": "Nitro the Coin Farm door when they gather behind the shelves.",
+       "say": "Wall is live",
+       "alt": "kaid",
+       "swap": "Claws cover both Hacker walls with less running."
+      }
+     ],
+     "basis": "Our own plan. Hacker borders Bunks, Coin Farm and Red Corridor on the game data plans.",
+     "summary": "Turn Hacker into a listening post. The sensor there reads three rooms, and two mirrors make the bomb wall safe to hold.",
+     "needs": "Pulse stays quiet and calls numbers. Others must trust the call and not peek to confirm.",
+     "prep": "Mirror in the wall between the bombs. Reinforce Hacker toward Red Corridor.",
+     "early": "Mozzie and Valkyrie collect drones and cameras around Office and the landing.",
+     "mid": "Pulse calls the side. Mira turns to the matching mirror.",
+     "late": "Nitro cells through soft walls or the floor stop the plant.",
+     "beat": "Attackers enter at the same time from three sides and leave no time for calls.",
+     "planb": "Move to Storage side doors and hold Coin Farm from Stair Well.",
+     "why": "Early information, one-way sight and two nitro cells for the finish.",
+     "weak": "Slow to react if the first caller dies.",
+     "good": "Careful teams that prepare a wall for a long time."
+    },
+    {
+     "id": "favela-coin-bunks-d-football-loop",
+     "name": "Football Loop",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "aggressive",
+     "level": 3,
+     "evidence": "original",
+     "refs": [],
+     "turns": [
+      {
+       "if": "The loop pair is droned",
+       "do": "They split and each takes a different staircase."
+      },
+      {
+       "if": "An attacker is downed on his own",
+       "do": "Caveira asks where the others are before you move."
+      }
+     ],
+     "say": [
+      "Loop is behind them at Trash Chute",
+      "One down in Blue, asking now"
+     ],
+     "mistakes": [
+      "Both roamers use the same stairs.",
+      "The anchors open doors to help the roamers."
+     ],
+     "bans": [
+      {
+       "op": "caveira",
+       "swap": "vigil",
+       "change": "He is harder to drone but does not reveal the others."
+      },
+      {
+       "op": "tubarao",
+       "swap": "smoke",
+       "change": "Gas stops people, not devices, so throw it once the planter kneels."
+      }
+     ],
+     "team": [
+      {
+       "op": "caveira",
+       "role": "roam",
+       "gear": "Proximity Alarm",
+       "also": "Interrogates",
+       "job": "Hunt the lone player below while the others make noise in Bunks.",
+       "prep": "Alarm at the Trash Chute door on the first floor.",
+       "early": "Wait in Blue Apartment, off the main line.",
+       "mid": "Follow the last man up the stairs.",
+       "late": "Come back through Trash Chute Stairs.",
+       "say": "One behind Pink, alone",
+       "alt": "vigil",
+       "swap": "Play for a kill, since there is no interrogation."
+      },
+      {
+       "op": "ela",
+       "role": "shallow",
+       "gear": "Impact Grenade",
+       "also": "Covers Caveira",
+       "job": "Stun the first floor entries and take the first fight with Caveira.",
+       "prep": "Mines at the Pink door and the football stairs.",
+       "early": "Fight from Pink toward the stairs.",
+       "mid": "Go up the football stairs first.",
+       "late": "Hold the stair opening from Bunks.",
+       "say": "He is stunned at the stairs",
+       "alt": "alibi",
+       "swap": "Holograms point at the shooter, so wait for the ping."
+      },
+      {
+       "op": "tubarao",
+       "role": "area",
+       "gear": "Nitro Cell",
+       "also": "Freezes the breach",
+       "job": "Hold Coin Farm and stop devices.",
+       "prep": "Keep both canisters until you hear a breaching tool.",
+       "early": "Watch the wall toward Bunks because Hacker opens first.",
+       "mid": "Freeze a charge on the wall.",
+       "late": "Freeze the plant spot and shoot.",
+       "say": "Charge is frozen, push it",
+       "alt": "smoke",
+       "swap": "Time the gas on the planter instead."
+      },
+      {
+       "op": "wamai",
+       "role": "anchor",
+       "gear": "Deployable Shield",
+       "also": "Shield in the Office gap",
+       "job": "Catch grenades aimed at Bunks before they reach the crouch hole.",
+       "prep": "Shield in the gap, magnet beside it.",
+       "early": "Hold the beds from the Coin Farm side.",
+       "mid": "Move a magnet to the door between the bombs.",
+       "late": "Hold the end wall and trade with Tubarão.",
+       "say": "Magnet took the smoke",
+       "alt": "jager",
+       "swap": "Place the systems low behind the beds."
+      },
+      {
+       "op": "mute",
+       "role": "anchor2",
+       "gear": "Bulletproof Camera",
+       "also": "Jams Hacker",
+       "job": "Keep drones out of the bomb rooms.",
+       "prep": "Jammers at Hacker and the Office gap.",
+       "early": "Camera on the stair opening and listen to the football side.",
+       "mid": "Hold the hole between the bombs.",
+       "late": "Listen for the defuser and call which bomb it is.",
+       "say": "No drones on site",
+       "alt": "mozzie",
+       "swap": "Pests take a drone each, so aim for the entry drones."
+      }
+     ],
+     "basis": "Our own plan. Trash Chute Stairs and the football stairs join the same floors on opposite sides.",
+     "summary": "Two defenders move in a loop between floors and hit attackers from behind. Three stay and never leave the bombs.",
+     "needs": "The loop pair knows that it has until 1:00. After that both are on site.",
+     "prep": "Leave the doors around Blue Apartment open. Close the wall between the bombs except one hole.",
+     "early": "Ela and Caveira start in Pink and Blue Apartment under the site.",
+     "mid": "They pick the attacker left alone below and return by the other stairs.",
+     "late": "All five hold Bunks and Coin Farm for the last plant.",
+     "beat": "Attackers hold both stairs with traps and take a five against three upstairs.",
+     "planb": "Skip the interrogation, return by Stair Well and hold Hacker.",
+     "why": "Two players who win single fights and three with strong plant denial.",
+     "weak": "Few reinforcements get placed, so choose the bomb wall first.",
+     "good": "Teams that send one player alone to the first floor."
+    }
+   ],
+   "id": "favela-coin-bunks",
+   "name": "Coin Farm / Bunks",
+   "floor": "2F",
+   "rooms": [
+    "Coin Farm",
+    "Bunks"
+   ],
+   "overview": "This site stretches across the building from the football side to the middle. Bunks can be entered from outside, from the stair opening and through Office, while Coin Farm is reached from Stair Well and Hacker. The single door between the two rooms and the soft walls beside it decide whether two anchors can help each other."
+  },
+  {
+   "key": [
+    "Two soft sections and a door separate Pink from Blue Apartment. An attacker who owns Blue looks along the whole apartment.",
+    "The side strip lies behind a soft partition. It has its own outside opening and a door to Stair Well Hall, so it is a site within the site.",
+    "The end wall has an outside opening close to one of the bombs.",
+    "The football side room touches Pink with a door and a soft wall. It also holds the stairs down from Bunks.",
+    "Bunks and Office cover the room from above, and both bomb spots are under Bunks."
+   ],
+   "attack": {
+    "mistakes": [
+     "Opening the Blue wall while the side strip still hides a defender with a clear line at it.",
+     "Ignoring Bunks, then losing the planter to shots from the ceiling.",
+     "Standing in the outside opening of the end wall without a second player to trade."
+    ],
+    "counter": [
+     {
+      "if": "They hold Blue Apartment with three",
+      "do": "Leave it, take the strip from outside and use the partition."
+     },
+     {
+      "if": "They play from Bunks",
+      "do": "Send three upstairs first. Without Bunks the site has no overview."
+     },
+     {
+      "if": "Both bombs are behind shields",
+      "do": "Fuze or grenades through the partition, then enter from the strip."
+     }
+    ],
+    "plan": "Take Blue Apartment for the walls and the side strip for the crossfire. When both are yours the defenders have only the football side left. Plant at the bomb your two rooms can see best.",
+    "intel": "Drone Bunks first, because that tells you if they defend from above. Then look for the reinforced sections toward Blue Apartment and check the side strip for a hidden anchor.",
+    "entry": "Enter the ground floor through Trash Chute Stairs or Green Apartment. The outside openings into Pink itself are for pressure, not for the first step inside.",
+    "utility": "Clear the door from Blue Apartment and the inner edge of the soft partition. Shields and barriers there protect both bombs at once.",
+    "breach": "Open one section toward Blue Apartment with the hard breacher. Use a soft breach on the partition once somebody stands in the strip.",
+    "vertical": "Bunks is directly above both bombs. A player there can force anchors off the bomb if the floor breaks, and stops defenders from doing the same after the plant.",
+    "flank": "The football stairs drop defenders right beside Pink. Put a gadget at their foot or keep one player in Bunks for the whole round.",
+    "time": "Hold Blue Apartment by 1:30. The site has no small rooms to clear, so forty seconds is enough for the final hit.",
+    "plant": "Plant at the bomb closer to the Blue wall if you come through Blue. Use the one by the end wall when you own the outside opening and the strip.",
+    "post": "Leave through the way you entered. One gun in Blue Apartment and one outside the end wall see the defuser from two sides.",
+    "switch": "If the Blue walls stay closed, move two players from Blue through Stair Well Hall into the strip and enter there with smoke.",
+    "solo": "Go to Bunks early and stay. You block the stairs, stop vertical defence and can shoot through the floor when the push starts."
+   },
+   "defend": {
+    "walls": [
+     {
+      "what": "Pink toward Blue Apartment, the section by the Stair Well Hall end",
+      "why": "It covers the widest view into the room and the strip door",
+      "who": "The wall denial player"
+     },
+     {
+      "what": "Pink toward Blue Apartment, the middle section",
+      "why": "Open, it shows the bomb next to it from deep inside Blue",
+      "who": "The first anchor"
+     },
+     {
+      "what": "Pink toward the football side room",
+      "why": "Keeps the stairs from becoming a second breach line",
+      "who": "The player who anchors the end wall"
+     }
+    ],
+    "mistakes": [
+     "Holding both bombs from the open floor with no wall behind you.",
+     "Opening the partition so wide that a player in Stair Well Hall can see through it.",
+     "Letting all roamers die in Green Apartment, far away from the site."
+    ],
+    "adapt": [
+     {
+      "if": "They fill Bunks",
+      "do": "Move off the bomb spots, hug the walls and use nitro cells on the ceiling."
+     },
+     {
+      "if": "The strip is lost",
+      "do": "Reinforce nothing more. Shoot through the partition low and hold from the football corner."
+     },
+     {
+      "if": "They breach the middle section",
+      "do": "Barrier the hole and pull the denial player back to the strip."
+     },
+     {
+      "if": "Everything comes from outside",
+      "do": "Stay away from the end wall and listen for the real entry in Blue."
+     }
+    ],
+    "plan": "Keep the Blue walls closed, own the strip and leave one player upstairs in Bunks. The apartment is safe as long as attackers only see it through doors.",
+    "openings": "Put small holes in the partition so the strip player can shoot toward the bombs and still hide. Do not open it fully.",
+    "hatches": "If you find a hatch in the ceiling, close it before the walls. We could not confirm one on the reworked map.",
+    "vertical": "A defender in Bunks sees people who enter the football side and can answer shots through the floor. He is also the late flank by the stairs.",
+    "intel": "A camera in Blue Apartment and one outside the end wall. Add a sound gadget on the stairs if Bunks is empty.",
+    "deny": "Stand in the strip or behind the first bomb to deny the Blue sections. Do not stand in front of the door from Blue.",
+    "area": "Smoke, fire and shields go on the Blue door and on the ground between the two bombs. Every plant crosses that ground.",
+    "roam": "Blue Apartment and Green Apartment are the natural roam. Open the soft wall between Blue and Stair Well Hall, then you can come back through the strip.",
+    "anchor": "One anchor lives in the strip behind the partition, the other in the corner beside the football side door. They cover each other across the bombs.",
+    "late": "Do not crowd the bombs. Let them kneel, then shoot from the strip and from Bunks at the same moment.",
+    "retake": "Come down the football stairs and through the strip. The Blue door is a straight line for the attackers.",
+    "solo": "Anchor the strip with a gadget on its outside opening. It is the least watched corner and sees both plants."
+   },
+   "ops": {
+    "attack": [
+     {
+      "op": "ace",
+      "why": "Opens a Blue section in two quick steps while Blue is still contested."
+     },
+     {
+      "op": "sledge",
+      "why": "Cuts the soft partition from the strip and can work on the floor of Bunks."
+     },
+     {
+      "op": "grim",
+      "why": "Bees through the Blue door mark players who hide behind the bomb."
+     },
+     {
+      "op": "maverick",
+      "why": "A low line in the Blue wall shows feet across the open room."
+     },
+     {
+      "op": "dokkaebi",
+      "why": "Payloads move an anchor who sits still in the strip."
+     }
+    ],
+    "defend": [
+     {
+      "op": "smoke",
+      "why": "The two bombs are close enough that one canister often covers the plant from cover."
+     },
+     {
+      "op": "maestro",
+      "why": "A turret near the football corner watches the whole apartment."
+     },
+     {
+      "op": "bandit",
+      "why": "Has only two sections to protect and can reach both from the first bomb."
+     },
+     {
+      "op": "clash",
+      "why": "Holds the Blue door with the shield anchored and leaves her hands free."
+     },
+     {
+      "op": "echo",
+      "why": "A drone on the ceiling sees both plant spots."
+     }
+    ]
+   },
+   "audio": [
+    {
+     "hear": "A long burn or a deep charge from Blue Apartment",
+     "means": "One of the two sections is about to open",
+     "do": "Leave the line of that section and shoot across it from the strip"
+    },
+    {
+     "hear": "Boots and furniture noise in Bunks",
+     "means": "They have the ceiling and the stairs beside you",
+     "do": "Step off the bomb and tell the football corner to turn"
+    },
+    {
+     "hear": "Glass or wood at the end wall",
+     "means": "A lookout wants you to turn away from the Blue side",
+     "do": "Keep your line and let one player check it"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Why does Pink need fewer rotations than the other sites?",
+     "options": [
+      "Both bombs are in the same open apartment",
+      "The doors cannot be opened",
+      "It has only one entrance",
+      "Blue Apartment is always yours"
+     ],
+     "right": 0,
+     "why": "One room holds both bombs, so the defence is about angles and not about moving."
+    },
+    {
+     "q": "What makes the side strip so useful for a defender?",
+     "options": [
+      "It is the only soft wall",
+      "It leads to the roof",
+      "It hides behind a soft partition and still sees both bombs",
+      "It is above the site"
+     ],
+     "right": 2,
+     "why": "Small holes in the partition give a covered line on every plant."
+    },
+    {
+     "q": "Which route brings a defender from upstairs straight to Pink?",
+     "options": [
+      "Red Stairs",
+      "Trash Chute",
+      "Rooftop Interior",
+      "The football stairs from Bunks"
+     ],
+     "right": 3,
+     "why": "The stairs from Bunks come down next to the apartment."
+    },
+    {
+     "q": "You need one room to pressure the walls of Pink. Which is it?",
+     "options": [
+      "Laundry Hall",
+      "Blue Apartment",
+      "Storage",
+      "Red Corridor"
+     ],
+     "right": 1,
+     "why": "Blue shares a door and two soft sections with Pink."
+    }
+   ],
+   "sense": [
+    {
+     "side": "attack",
+     "state": "1:10 left, 4 against 4. You hold Blue Apartment. The section by Stair Well Hall is electrified and a defender coughs in the strip.",
+     "ask": "How do you open the site?",
+     "options": [
+      {
+       "do": "Send two through Stair Well Hall into the strip, two hold Blue",
+       "good": "Kills the player who protects the wall and opens a second angle",
+       "bad": "Two smaller groups for about ten seconds",
+       "mark": 3
+      },
+      {
+       "do": "Breach the middle section instead",
+       "good": "Fast and does not depend on the strip",
+       "bad": "The strip player sees the hole from the side",
+       "mark": 2
+      },
+      {
+       "do": "Push the Blue door with four",
+       "good": "All guns together",
+       "bad": "One canister at the door covers you all",
+       "mark": 0
+      }
+     ],
+     "more": "Whether Bunks is empty and if your team still has an EMP",
+     "flip": "A player in Bunks changes this, because he can move the denial player off the wall"
+    },
+    {
+     "side": "defend",
+     "state": "0:35 left, 2 against 3. Your partner is in Bunks, you are in the strip. Two attackers enter from Blue with smoke.",
+     "ask": "When do you shoot?",
+     "options": [
+      {
+       "do": "Wait for the defuser sound, then shoot through the partition",
+       "good": "They cannot hold a gun and plant",
+       "bad": "If the smoke hides the exact bomb you may guess wrong",
+       "mark": 3
+      },
+      {
+       "do": "Call your partner down the stairs now and swing together",
+       "good": "Two angles at the same time",
+       "bad": "He arrives late if he was in Office",
+       "mark": 2
+      },
+      {
+       "do": "Spray the smoke right away",
+       "good": "Might hit the first player",
+       "bad": "They learn where you are before they kneel",
+       "mark": 1
+      }
+     ],
+     "more": "How many smokes they have left and where the third attacker is",
+     "flip": "If the third attacker walks into the strip door, you must turn at once"
+    }
+   ],
+   "strategies": [
+    {
+     "id": "favela-pink-kitchen-a-blue-first",
+     "name": "Paint It Blue",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "ranked",
+     "level": 2,
+     "evidence": "original",
+     "refs": [],
+     "turns": [
+      {
+       "if": "The roamer falls back into Pink",
+       "do": "Do not chase. Start on the wall at once while they are settling."
+      },
+      {
+       "if": "Blue costs two players",
+       "do": "Go up to Bunks with the rest and use the stairs."
+      }
+     ],
+     "say": [
+      "Blue is ours, scanning the wall",
+      "Strip is empty, open it"
+     ],
+     "mistakes": [
+      "The whole team watches the wall and nobody watches Green Apartment.",
+      "Nokk enters the strip before the wall draws attention."
+     ],
+     "bans": [
+      {
+       "op": "ace",
+       "swap": "hibana",
+       "change": "She can open the wall from the far side of Blue, so protect her line instead of the wall."
+      },
+      {
+       "op": "nokk",
+       "swap": "iana",
+       "change": "The clone checks the strip first and the entry becomes louder."
+      }
+     ],
+     "team": [
+      {
+       "op": "ace",
+       "role": "breach",
+       "gear": "Claymore",
+       "also": "Claymore on the Green door",
+       "job": "Open the Blue wall at the section near the hall.",
+       "prep": "Drone which sections are closed and where a battery could hide.",
+       "early": "Enter through Green behind Thatcher and stay beside the kitchen counter there.",
+       "mid": "Claymore the door behind you so nobody follows from Green.",
+       "late": "Throw the breacher on the section by the hall.",
+       "say": "Breacher on the pink wall",
+       "alt": "thermite",
+       "swap": "Larger opening, but he must stand at the wall for longer."
+      },
+      {
+       "op": "thatcher",
+       "role": "support",
+       "gear": "Breach Charge",
+       "also": "Plants",
+       "job": "Switch off the wall when Ace has the breacher ready.",
+       "prep": "Look for claws from Blue with your drone.",
+       "early": "Clear Green Apartment before you scan anything.",
+       "mid": "Scan both sections and call the glow.",
+       "late": "Pulse, then plant by the Blue side bomb.",
+       "say": "Battery on the hall section",
+       "alt": "kali",
+       "swap": "Her lance must hit close to the gadget, so she needs a call."
+      },
+      {
+       "op": "nokk",
+       "role": "entry",
+       "gear": "Frag Grenade",
+       "also": "Frags the bomb shield",
+       "job": "Slip into the side strip while they look at the Blue wall.",
+       "prep": "Drone the strip door and leave the drone outside it.",
+       "early": "Wait in Trash Chute Stairs until Blue has been cleared.",
+       "mid": "Move through Stair Well Hall quietly.",
+       "late": "Enter the strip as the wall opens.",
+       "say": "In the strip, nobody looks at me",
+       "alt": "iana",
+       "swap": "Send the clone to the strip first, since she cannot hide from cameras."
+      },
+      {
+       "op": "buck",
+       "role": "vertical",
+       "gear": "Stun Grenade",
+       "also": "Stops the stairs",
+       "job": "Own Bunks above the bombs and block the stairs from there.",
+       "prep": "Drone Bunks and Office for a player who guards the ceiling.",
+       "early": "Climb in from outside through Office or the end opening.",
+       "mid": "Test the floor above the first bomb.",
+       "late": "Shoot down when they stop to fight.",
+       "say": "Bunks is mine, floor breaks here",
+       "alt": "sledge",
+       "swap": "The hammer is quieter but he has to stand over the hole."
+      },
+      {
+       "op": "finka",
+       "role": "second",
+       "gear": "Smoke Grenade",
+       "also": "Smokes the plant",
+       "job": "Trade in Blue and cross with the planter.",
+       "prep": "Leave a drone in Blue that watches the way to the hall.",
+       "early": "Enter by Trash Chute Stairs and cover Thatcher from the side.",
+       "mid": "Hold the Blue door toward Pink.",
+       "late": "Smoke between the bombs and surge.",
+       "say": "Surge is on, crossing",
+       "alt": "striker",
+       "swap": "Pick smokes and enter without the boost."
+      }
+     ],
+     "basis": "Our own plan. Game data shows Blue Apartment with a door and two soft sections into Pink.",
+     "summary": "Win Blue Apartment, scan the wall and open one section. A second pair enters the side strip as the wall falls.",
+     "needs": "Green Apartment must be clean before anyone puts a gadget on the Blue wall.",
+     "prep": "Drones go to Blue Apartment and the strip. Remember which wall section is reinforced.",
+     "early": "Four players enter by Green Apartment and Trash Chute Stairs. Buck goes to Bunks.",
+     "mid": "Clear Blue, close the Trash Chute side and let Thatcher check the wall.",
+     "late": "Ace opens the section beside Stair Well Hall. Nokk walks in through the strip.",
+     "beat": "Fight for Blue with two early, then keep a claw on the last section and shields at the bombs.",
+     "planb": "Use the end opening for smoke and plant with cover from Bunks.",
+     "why": "Hard breach, detection, a silent entry and a player overhead.",
+     "weak": "There is little to stop a runner in the stair room.",
+     "good": "Defences that anchor the open floor."
+    },
+    {
+     "id": "favela-pink-kitchen-a-ceiling-weight",
+     "name": "Upstairs Neighbours",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "coordinated",
+     "level": 3,
+     "evidence": "original",
+     "refs": [],
+     "turns": [
+      {
+       "if": "The floor holds or shows only beams",
+       "do": "Shoot through the gaps for pressure and use the stairs for the entry."
+      },
+      {
+       "if": "They retake Bunks",
+       "do": "Hold Office and make them cross the beds."
+      }
+     ],
+     "say": [
+      "Floor open above the kitchen bomb",
+      "Stairs in two, Blue go"
+     ],
+     "mistakes": [
+      "All five end up in Bunks.",
+      "Holes are opened over an empty corner."
+     ],
+     "bans": [
+      {
+       "op": "sledge",
+       "swap": "fuze",
+       "change": "Clusters go through a soft floor but give no path."
+      },
+      {
+       "op": "grim",
+       "swap": "lion",
+       "change": "Scans show movement, so the anchor can beat it by standing still."
+      }
+     ],
+     "team": [
+      {
+       "op": "sledge",
+       "role": "vertical",
+       "gear": "Stun Grenade",
+       "also": "Leads down the stairs",
+       "job": "Open the floor over the bombs.",
+       "prep": "Find the bomb spots with your drone.",
+       "early": "Break into Bunks through the end opening.",
+       "mid": "Hit the floor near the middle bed first.",
+       "late": "Come down the stairs with Capitão.",
+       "say": "Open above the first bomb",
+       "alt": "ram",
+       "swap": "The robot makes a long hole, so pick the path before you launch it."
+      },
+      {
+       "op": "capitao",
+       "role": "clear",
+       "gear": "Claymore",
+       "also": "Claymore in Office",
+       "job": "Burn the corners below where shields hide the anchors.",
+       "prep": "Drone the football corner of Pink.",
+       "early": "Enter through Office and check Bunks from its gap.",
+       "mid": "Fire bolts through the holes as soon as Sledge has made them.",
+       "late": "Smoke bolt between the bombs before the stairs group moves.",
+       "say": "Fire in the football corner",
+       "alt": "gridlock",
+       "swap": "Trax through a hole block the corner but do not chase anyone out."
+      },
+      {
+       "op": "grim",
+       "role": "intel",
+       "gear": "Impact EMP Grenade",
+       "also": "Turns off a turret",
+       "job": "Track people behind the bombs so the shots from above find them.",
+       "prep": "Look at the Blue door from Green.",
+       "early": "Hold Blue Apartment and keep away from the open door.",
+       "mid": "Send bees through the door when the first hole is open above.",
+       "late": "Call who moves, then swing from the far side of Blue.",
+       "say": "Two behind the near bomb",
+       "alt": "dokkaebi",
+       "swap": "Payloads force them to act but do not mark the room."
+      },
+      {
+       "op": "montagne",
+       "role": "support",
+       "gear": "Smoke Grenade",
+       "also": "Smokes the Blue door",
+       "job": "Stand in the Blue door and draw fire.",
+       "prep": "Check the door for mats and for a shield on the far side.",
+       "early": "Enter Green with Grim and close his flank toward the hall.",
+       "mid": "Step into the doorway at 1:00.",
+       "late": "Extend the shield between bomb and strip.",
+       "say": "All eyes on me at Blue",
+       "alt": "blitz",
+       "swap": "He closes distance and must enter later."
+      },
+      {
+       "op": "deimos",
+       "role": "flank",
+       "gear": "Frag Grenade",
+       "also": "Plants",
+       "job": "Hunt the last roamer, then plant.",
+       "prep": "Note who plays outside Pink, he is your first target.",
+       "early": "Mark the roamer from Bunks when the first shots fall there.",
+       "mid": "Hold the top of the football stairs.",
+       "late": "Go down last with the defuser.",
+       "say": "Tracking Vigil, he is in Green",
+       "alt": "jackal",
+       "swap": "He follows footprints and does not reveal himself."
+      }
+     ],
+     "basis": "Our own plan. Bunks lies over both bomb spots on the plans. Ubisoft's 2021 notes confirm breakable floors with beams, not which rooms.",
+     "summary": "Live in Bunks. Three players own the room above and the stairs beside Pink, two threaten the Blue wall below.",
+     "needs": "Test the floor early. If it does not break, the three upstairs come down the stairs and the plan still works.",
+     "prep": "Put one drone in Bunks and one in Pink under a table.",
+     "early": "Three climb into Bunks and Office. Two take Green Apartment.",
+     "mid": "Capitão and Sledge move defenders below. Grim marks them from the Blue door.",
+     "late": "Go down the stairs and through Blue at the same second. Plant under your own player in Bunks.",
+     "beat": "Keep two defenders in Bunks from the start and fight before the attackers settle.",
+     "planb": "Leave one player in Bunks and join the pair in Blue for a door push.",
+     "why": "Tools that work through floors, information from below and two quick entries.",
+     "weak": "No hard breach, so closed Blue walls stay closed.",
+     "good": "Teams with four players inside Pink."
+    },
+    {
+     "id": "favela-pink-kitchen-a-side-strip",
+     "name": "Side Strip",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "beginner",
+     "level": 1,
+     "evidence": "original",
+     "refs": [],
+     "turns": [
+      {
+       "if": "The strip is trapped",
+       "do": "Shoot the traps from outside and enter by the hall door."
+      },
+      {
+       "if": "A shield holds the end of the partition",
+       "do": "Flores drives a charge behind it."
+      }
+     ],
+     "say": [
+      "Strip clear, opening low holes",
+      "Stun over the partition, go"
+     ],
+     "mistakes": [
+      "Making one big hole that shows you to the whole room.",
+      "Forgetting the hall door behind the strip."
+     ],
+     "bans": [
+      {
+       "op": "flores",
+       "swap": "twitch",
+       "change": "She removes gadgets but cannot open the partition."
+      },
+      {
+       "op": "glaz",
+       "swap": "zofia",
+       "change": "She fights at close range, so she moves to the strip and nobody holds the end wall."
+      }
+     ],
+     "team": [
+      {
+       "op": "flores",
+       "role": "clear",
+       "gear": "Stun Grenade",
+       "also": "Second soft breach",
+       "job": "Remove shields behind the partition so Ash has a clear step.",
+       "prep": "Drive a drone along the strip.",
+       "early": "Wait at the strip opening and do not climb in yet.",
+       "mid": "Send the first charge to the partition end.",
+       "late": "Keep one charge for the bomb.",
+       "say": "Charge behind the shield",
+       "alt": "twitch",
+       "swap": "Shock drones remove small gadgets, but Ash must open the partition alone."
+      },
+      {
+       "op": "ash",
+       "role": "entry",
+       "gear": "Breach Charge",
+       "also": "Opens holes",
+       "job": "Enter the strip first and keep the partition between you and the bombs.",
+       "prep": "Check the strip opening for a trap.",
+       "early": "Break in and clear right while Flores holds the left end.",
+       "mid": "Place a charge low on the partition.",
+       "late": "Go round the partition after the stun.",
+       "say": "Going round the partition",
+       "alt": "buck",
+       "swap": "He makes holes with the shotgun and keeps his gun up."
+      },
+      {
+       "op": "nomad",
+       "role": "flank",
+       "gear": "Stun Grenade",
+       "also": "Stuns the final entry",
+       "job": "Close Stair Well Hall so the strip has a safe back.",
+       "prep": "Leave a drone on the hall.",
+       "early": "Clear Trash Chute Stairs and look up the flight once.",
+       "mid": "Airjab the hall toward Blue before anyone touches the partition.",
+       "late": "Throw stuns over the partition just before Ash goes round it.",
+       "say": "Hall is closed",
+       "alt": "gridlock",
+       "swap": "Trax slow the hall for longer but do not push anyone back."
+      },
+      {
+       "op": "glaz",
+       "role": "support",
+       "gear": "Smoke Grenade",
+       "also": "Post-plant from outside",
+       "job": "Threaten the end wall opening so one defender must watch you.",
+       "prep": "Find a line to the kitchen bomb.",
+       "early": "Break the end barricade and step out of the opening.",
+       "mid": "Shoot at anything that crosses between the two bombs.",
+       "late": "Smoke the bomb and watch it.",
+       "say": "Crossing to the near bomb",
+       "alt": "kali",
+       "swap": "She shoots through more cover but fires slower."
+      },
+      {
+       "op": "thermite",
+       "role": "second",
+       "gear": "Smoke Grenade",
+       "also": "Carries the defuser",
+       "job": "Trade Ash and plant on the side the strip can see.",
+       "prep": "Drone the near bomb for a shield or a gas can.",
+       "early": "Enter the hall behind Nomad and cover the door to Blue.",
+       "mid": "Join Ash in the strip and face the hall door.",
+       "late": "Charge the wall if needed, then plant.",
+       "say": "Planting at the strip side",
+       "alt": "hibana",
+       "swap": "Same job, but her pellets can also open a Blue section from range."
+      }
+     ],
+     "basis": "Our own plan around the strip on the plans, which has an outside opening, a hall door and a soft partition.",
+     "summary": "Take the strip from two sides and use its partition as a wall you can shoot through. Plant when the near bomb is clear.",
+     "needs": "The player at the end wall must keep shooting now and then, so the room has to look both ways.",
+     "prep": "Drone the strip and the Stair Well Hall door.",
+     "early": "Two players at the strip opening, two in Trash Chute Stairs, one at the end wall.",
+     "mid": "Clear the strip, set a gadget on the hall behind you, then open holes in the partition.",
+     "late": "Enter around the partition with stuns and plant at the bomb nearer to you.",
+     "beat": "Fill the strip with gas when both attackers are inside it.",
+     "planb": "Go back to the hall and use the Blue Apartment door together.",
+     "why": "Cheap soft breaching, a flank gadget and one safe long angle.",
+     "weak": "No answer to electrified walls.",
+     "good": "Teams that stack the Blue side."
+    },
+    {
+     "id": "favela-pink-kitchen-d-corner-shop",
+     "name": "Corner Shop",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "beginner",
+     "level": 1,
+     "evidence": "original",
+     "refs": [],
+     "turns": [
+      {
+       "if": "The strip is taken",
+       "do": "Clash turns toward the partition and Smoke moves to the football corner."
+      },
+      {
+       "if": "They stay outside",
+       "do": "Do nothing. Time is on your side."
+      }
+     ],
+     "say": [
+      "Blue door is slowed",
+      "Gas on the kitchen bomb in three"
+     ],
+     "mistakes": [
+      "Smoke throws gas at the Blue door in the first minute.",
+      "Both anchors look at the same door."
+     ],
+     "bans": [
+      {
+       "op": "smoke",
+       "swap": "tubarao",
+       "change": "The canister freezes the planter's feet and gadget, so follow with a shot."
+      },
+      {
+       "op": "clash",
+       "swap": "thorn",
+       "change": "Shells guard the Blue door alone, so Rook has to watch it as well."
+      }
+     ],
+     "team": [
+      {
+       "op": "maestro",
+       "role": "intel",
+       "gear": "Barbed Wire",
+       "also": "Damages the breacher",
+       "job": "Watch the Blue door and the bombs.",
+       "prep": "Turret in the football corner, one over the strip.",
+       "early": "Wire the Blue door to give the turret more time.",
+       "mid": "Shoot gadgets, not players, because a breacher matters more than a hit.",
+       "late": "Fire on the planter as soon as he kneels.",
+       "say": "Breacher at the hall section",
+       "alt": "valkyrie",
+       "swap": "Cameras see the same spots without a laser."
+      },
+      {
+       "op": "clash",
+       "role": "anchor",
+       "gear": "Barbed Wire",
+       "also": "Calls the Blue push",
+       "job": "Hold the Blue door without leaving the apartment.",
+       "prep": "Wire the strip door before you place your shield.",
+       "early": "Plant the shield so it faces the door.",
+       "mid": "Zap whoever steps in and call the number of players.",
+       "late": "Turn the shield to the bomb.",
+       "say": "Two in Blue, one shield",
+       "alt": "goyo",
+       "swap": "His shield blocks the door and burns, but does not follow you."
+      },
+      {
+       "op": "smoke",
+       "role": "area",
+       "gear": "Deployable Shield",
+       "also": "Shields the bomb",
+       "job": "Deny the plant from the football corner.",
+       "prep": "Shield beside the first bomb and leave room to move behind it.",
+       "early": "Stay out of sight from the end wall.",
+       "mid": "Keep every canister until the defuser is out.",
+       "late": "One canister per plant try, thrown from behind the shield.",
+       "say": "They have ten seconds, gas is ready",
+       "alt": "tachanka",
+       "swap": "Fire bounces off the partition, so aim at the floor."
+      },
+      {
+       "op": "frost",
+       "role": "projectile",
+       "gear": "Bulletproof Camera",
+       "also": "Watches the end wall",
+       "job": "Trap the outside openings and listen from the football corner.",
+       "prep": "Mats behind the strip opening and the end wall.",
+       "early": "Camera on the football stairs so the back stays quiet.",
+       "mid": "Hold the strip from the corner.",
+       "late": "Shoot through the partition at the player who is stuck.",
+       "say": "Mat at the strip went off",
+       "alt": "kapkan",
+       "swap": "Charges sit on the frames, so they work until someone shoots them."
+      },
+      {
+       "op": "rook",
+       "role": "anchor2",
+       "gear": "Nitro Cell",
+       "also": "Nitro for Bunks noise",
+       "job": "Hold the football corner and watch the stair door.",
+       "prep": "Armour first, then reinforce the section next to the stairs.",
+       "early": "Watch the stair door while Frost watches the strip.",
+       "mid": "Listen to the ceiling and call steps toward the stairs.",
+       "late": "Throw the nitro at the nearest bomb.",
+       "say": "Steps above the kitchen",
+       "alt": "thunderbird",
+       "swap": "Put a station behind each bomb."
+      }
+     ],
+     "basis": "Our own setup. Both bombs share one room, so two corners with cover see everything.",
+     "summary": "Close the walls, hold two corners and let gadgets watch the doors.",
+     "needs": "Nobody leaves the apartment before the first kill.",
+     "prep": "Reinforce both Blue sections and the football side wall. Shields go beside the bombs.",
+     "early": "Maestro and Clash cover Blue. Frost traps the strip opening and the end wall.",
+     "mid": "Give information from turrets and shields only. Do not peek.",
+     "late": "Smoke on the first plant, turret on the second.",
+     "beat": "Attackers use Bunks to shoot down and remove the turrets with EMP.",
+     "planb": "Stack the football corner and make them plant in the open.",
+     "why": "Gadgets do the watching, so new players can hold an angle and learn.",
+     "weak": "No roamer means attackers take Blue for free.",
+     "good": "Attackers who run at doors."
+    },
+    {
+     "id": "favela-pink-kitchen-d-blue-tax",
+     "name": "Blue Tax",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "ranked",
+     "level": 2,
+     "evidence": "original",
+     "refs": [],
+     "turns": [
+      {
+       "if": "The first fight costs them two",
+       "do": "Stay one more time, then leave through the hall."
+      },
+      {
+       "if": "They enter by Pink directly",
+       "do": "Close them in from Blue behind their back."
+      }
+     ],
+     "say": [
+      "Leaving Blue now, hall is clear",
+      "One heartbeat at the hall section"
+     ],
+     "mistakes": [
+      "Staying in Blue until the walls behind you are breached.",
+      "Returning through the Blue door in front of everyone."
+     ],
+     "bans": [
+      {
+       "op": "ela",
+       "swap": "oryx",
+       "change": "He dashes away through a soft wall and does not need the hall."
+      },
+      {
+       "op": "kaid",
+       "swap": "mute",
+       "change": "Jammers protect the wall from remote charges and Ace's device, but not from a torch."
+      }
+     ],
+     "team": [
+      {
+       "op": "jager",
+       "role": "roam",
+       "gear": "Observation Blocker",
+       "also": "Eats grenades",
+       "job": "Fight in Blue Apartment while the other three prepare Pink.",
+       "prep": "Put a system at the Blue door.",
+       "early": "Hold the Green door from Blue.",
+       "mid": "Go back by Stair Well Hall.",
+       "late": "Hold the hall door from the strip.",
+       "say": "Two in Green, falling back",
+       "alt": "vigil",
+       "swap": "He hides from drones and may stay longer."
+      },
+      {
+       "op": "ela",
+       "role": "shallow",
+       "gear": "Deployable Shield",
+       "also": "Shield in the strip",
+       "job": "Stun the entry into Blue and leave before the second push.",
+       "prep": "Mines at both Green doors and stand where you hear them.",
+       "early": "Shoot when a mine goes off.",
+       "mid": "Leave first and call the hall clear.",
+       "late": "Hold the football corner after the hall is closed.",
+       "say": "He is stunned in Green",
+       "alt": "lesion",
+       "swap": "Mines slow and hurt, but do not win the first fight."
+      },
+      {
+       "op": "kaid",
+       "role": "deny",
+       "gear": "Barbed Wire",
+       "also": "Wires the Blue door",
+       "job": "Electrify the hall section and the middle one.",
+       "prep": "One claw between both sections reaches further than two far apart.",
+       "early": "Stand by the first bomb and out of the Blue door line.",
+       "mid": "Keep the second claw in hand.",
+       "late": "Replace a broken claw and move away from the wall.",
+       "say": "Claw back on the wall",
+       "alt": "bandit",
+       "swap": "Move batteries by sound."
+      },
+      {
+       "op": "pulse",
+       "role": "intel",
+       "gear": "Nitro Cell",
+       "also": "Strip anchor",
+       "job": "Read Blue and Bunks from the strip through the walls.",
+       "prep": "Make two low holes in the partition.",
+       "early": "Count who enters Blue and who stays in Green.",
+       "mid": "Tell the pair when to leave.",
+       "late": "Nitro at the breach when they place the tool.",
+       "say": "Three in Blue, leave",
+       "alt": "solis",
+       "swap": "Shows drones and charges only."
+      },
+      {
+       "op": "wamai",
+       "role": "anchor",
+       "gear": "Proximity Alarm",
+       "also": "Alarm on the stairs",
+       "job": "Protect the bombs from smoke and stuns.",
+       "prep": "Magnet above the first bomb so smoke lands somewhere else.",
+       "early": "Hold the football corner with Kaid on the other side.",
+       "mid": "Add a magnet as they return.",
+       "late": "Watch the end wall because the last entry comes there.",
+       "say": "Smoke got caught",
+       "alt": "aruni",
+       "swap": "A gate on the Blue door burns projectiles as they cross."
+      }
+     ],
+     "basis": "Our own plan. Blue Apartment is the only room that touches Pink with a door and two soft walls.",
+     "summary": "Make attackers pay for Blue Apartment, then return through Stair Well Hall and hold with full gadgets.",
+     "needs": "Leave Blue at 1:40 at the latest, even if the fight is going well.",
+     "prep": "Open the soft wall between Blue Apartment and Stair Well Hall as an exit. Walls into Pink are closed.",
+     "early": "Jäger and Ela fight in Blue. Pulse listens from the strip.",
+     "mid": "Return by the hall. Kaid's claw keeps the last section shut.",
+     "late": "Pulse uses nitro through the partition or up at Bunks.",
+     "beat": "Attackers drone Blue and send three through Stair Well Hall, which cuts the way back.",
+     "planb": "If the pair dies, the strip player joins the football corner.",
+     "why": "Two strong early fighters, denial and a sensor for the finish.",
+     "weak": "Bunks is left alone, so the ceiling is a risk.",
+     "good": "Teams that walk through Green one by one."
+    },
+    {
+     "id": "favela-pink-kitchen-d-attic-watch",
+     "name": "Attic Watch",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "intel",
+     "level": 3,
+     "evidence": "original",
+     "refs": [],
+     "turns": [
+      {
+       "if": "The attack ignores Bunks",
+       "do": "Come down behind Blue Apartment at 0:50."
+      },
+      {
+       "if": "Bunks is lost",
+       "do": "Mozzie watches the stairs and Denari turns her lasers."
+      }
+     ],
+     "say": [
+      "Nobody upstairs, coming down behind Blue",
+      "Laser tripped at the hall door"
+     ],
+     "mistakes": [
+      "The pair upstairs shoots outside and gives its place away.",
+      "The lasers cover a door that is already watched."
+     ],
+     "bans": [
+      {
+       "op": "skopos",
+       "swap": "echo",
+       "change": "Leave the drone in Pink and play Bunks like a roamer."
+      },
+      {
+       "op": "denari",
+       "swap": "thorn",
+       "change": "Shells hit once, lasers keep working."
+      }
+     ],
+     "team": [
+      {
+       "op": "skopos",
+       "role": "shallow",
+       "gear": "Impact Grenade",
+       "also": "Second view in the strip",
+       "job": "Hold Office with one shell, strip with the other.",
+       "prep": "Park a shell in the strip.",
+       "early": "Watch the Office opening and shoot only a lone climber.",
+       "mid": "Switch down if Bunks is attacked.",
+       "late": "Trade from the strip while the upper shell stays hidden.",
+       "say": "Switching, Bunks has three",
+       "alt": "alibi",
+       "swap": "Holograms in Office buy the same time."
+      },
+      {
+       "op": "valkyrie",
+       "role": "roam",
+       "gear": "Nitro Cell",
+       "also": "Nitro on the stairs",
+       "job": "Play Bunks and give cameras without fighting for the outside.",
+       "prep": "Camera outside Office and one in Blue.",
+       "early": "Sit on the Coin Farm side of the beds.",
+       "mid": "Nitro the stairs behind you when they follow you down.",
+       "late": "Come back down for the retake.",
+       "say": "Four on the football side",
+       "alt": "caveira",
+       "swap": "She waits for one lone climber."
+      },
+      {
+       "op": "denari",
+       "role": "area",
+       "gear": "Observation Blocker",
+       "also": "Hides the lasers",
+       "job": "Net the strip and the hall door.",
+       "prep": "Link two devices across the strip.",
+       "early": "Link two more at the Blue door.",
+       "mid": "Refresh the links after each push.",
+       "late": "Laser the near bomb while Warden shoots through the smoke.",
+       "say": "Blue lasers are down",
+       "alt": "melusi",
+       "swap": "Banshees slow a wider area without hurting."
+      },
+      {
+       "op": "warden",
+       "role": "anchor",
+       "gear": "Deployable Shield",
+       "also": "Sees through smoke",
+       "job": "Hold the football corner because the end wall is your view.",
+       "prep": "Shield toward the end wall and keep your back to the stairs.",
+       "early": "Save the glasses for the plant, not for the first stun.",
+       "mid": "Do not swing before smoke lands.",
+       "late": "Glasses on and shoot the planter.",
+       "say": "I see him, near bomb",
+       "alt": "doc",
+       "swap": "He keeps the strip alive but cannot see the plant."
+      },
+      {
+       "op": "mozzie",
+       "role": "support",
+       "gear": "Barbed Wire",
+       "also": "Anchor in the strip",
+       "job": "Take drones that look for the upper pair.",
+       "prep": "Pests in Blue and at the stairs.",
+       "early": "Wire the Blue door before the first drone arrives.",
+       "mid": "Watch Green with a stolen drone.",
+       "late": "Hold the partition holes until the upper pair is back.",
+       "say": "Our drone sees Green, three there",
+       "alt": "mute",
+       "swap": "Jammers at the same doors, no drone in return."
+      }
+     ],
+     "basis": "Our own plan. It places defenders in Bunks because that room lies over both bombs.",
+     "summary": "Two defenders live in Bunks and Office, three in Pink. The upper pair is camera, flank and late retake.",
+     "needs": "The pair upstairs must call every staircase. Silence is the only thing that breaks it.",
+     "prep": "Reinforce the Blue walls below. Upstairs, close Bunks toward Coin Farm and leave the stairs free.",
+     "early": "Skopós and Valkyrie watch the outside of Office and the roof. Warden, Denari and Mozzie hold Pink.",
+     "mid": "Fight for Bunks only if two or fewer come. Otherwise go down the stairs.",
+     "late": "The upper pair returns after the plant while the strip holds.",
+     "beat": "Attackers take Bunks with four in the first minute.",
+     "planb": "All five in Pink with the strip as the last corner.",
+     "why": "Views from above, traps for the doors and a player who can see through smoke.",
+     "weak": "Slow to help if the wall opens early.",
+     "good": "Teams that rely on vertical pressure."
+    }
+   ],
+   "id": "favela-pink-kitchen",
+   "name": "Pink Apartment / Pink Kitchen",
+   "floor": "1F",
+   "rooms": [
+    "Pink Apartment",
+    "Pink Kitchen"
+   ],
+   "overview": "Both bombs stand in one large open apartment, so anchors never have to rotate between rooms. The price is that one lost corner exposes both bombs. Pink has five ways in at floor level and the whole of Bunks above it, and the soft walls toward Blue Apartment decide most rounds."
+  },
+  {
+   "key": [
+    "Green Apartment has two outside openings on different sides, so a player standing beside its bomb can be seen from both.",
+    "Trash Chute Stairs has a door into Green and a soft wall in front of it. The stairs link the roof to this door.",
+    "Blue Bedroom shares a soft wall with Green Apartment. An opening there links the two bombs without crossing the main room of Blue.",
+    "Pink Apartment touches Blue with a door and soft sections. It is the attackers' second front and the defenders' way out.",
+    "Storage covers Green from above, and Red Corridor covers the bedroom corner."
+   ],
+   "attack": {
+    "mistakes": [
+     "Entering Green one at a time through the same opening.",
+     "Planting in Green while the wall to the bedroom is wide open behind the planter.",
+     "Leaving Pink unwatched, so the last defenders walk out and come back from the hall."
+    ],
+    "counter": [
+     {
+      "if": "They leave Green empty",
+      "do": "Plant there early and make them fight you at the openings."
+     },
+     {
+      "if": "They hold Pink with two",
+      "do": "Finish Green first. They are too far away to help it quickly."
+     },
+     {
+      "if": "The bedroom corner is a bunker",
+      "do": "Do not dig it out. Use Green and watch the soft wall."
+     }
+    ],
+    "plan": "Take Green Apartment by the outside openings and Trash Chute, because it is the bomb nearest to you. Close Pink with one player so the defenders cannot leave Blue. Plant in Green, or continue through the soft wall into the bedroom.",
+    "intel": "Drive one drone through Green into Blue. You want to know who sits in the bedroom corner, if the wall between Green and the bedroom is open, and whether Pink is empty.",
+    "entry": "Open both outside openings of Green at the same time. The first player goes in only when somebody covers the Trash Chute door.",
+    "utility": "The bomb in Green is easy to protect with a shield. Bring something that breaks it from the outside opening.",
+    "breach": "Hard breach goes on the wall between Green and Blue Bedroom, or on the stair hall side of Blue Apartment. Both cut the bedroom off from help.",
+    "vertical": "Storage is right over Green and can be reached from the roof in seconds. One player there pushes defenders away from the Green bomb if the floor opens.",
+    "flank": "Defenders return through Stair Well Hall and down Trash Chute Stairs. One gadget at the hall end covers both.",
+    "time": "You can touch Green at once, so do not waste it. Aim to own it by 2:00 and spend the rest on Blue.",
+    "plant": "Plant in Green on the side the outside openings can see. In the bedroom, plant only if both Pink and the main room of Blue are clear.",
+    "post": "After a Green plant, stay outside at both openings. After a bedroom plant, hold from Pink and from the Green side.",
+    "switch": "If Green is full of gas and shields, walk round to Pink and enter Blue through its door and soft walls.",
+    "solo": "Watch Stair Well Hall from Trash Chute Stairs. You stop the usual flank and can trade whoever enters Green."
+   },
+   "defend": {
+    "walls": [
+     {
+      "what": "Green Apartment toward Trash Chute Stairs",
+      "why": "Open, it gives the attackers a wide door next to the narrow one",
+      "who": "The Green anchor"
+     },
+     {
+      "what": "Blue Apartment toward Stair Well Hall",
+      "why": "It keeps the hall push from seeing the whole of Blue",
+      "who": "The denial player"
+     },
+     {
+      "what": "Blue Apartment toward Pink, both sections",
+      "why": "Pink is hard to hold, so the wall has to do the work",
+      "who": "The two players who start in Blue"
+     }
+    ],
+    "mistakes": [
+     "Standing in Green where both outside openings can see you.",
+     "Reinforcing the wall between the bombs without making a hole first.",
+     "Sending the Pink player upstairs and forgetting the Pink door."
+    ],
+    "adapt": [
+     {
+      "if": "They plant in Green early",
+      "do": "Swing from the hole while the hall player attacks at the same time."
+     },
+     {
+      "if": "They enter through Pink",
+      "do": "Pull the Green players into Blue and hold the partitions."
+     },
+     {
+      "if": "They take Storage",
+      "do": "Leave the middle of Green and fight from its edges and from the bedroom."
+     },
+     {
+      "if": "They stay outside both openings",
+      "do": "Barricade again and let them look at wood."
+     }
+    ],
+    "plan": "Play Green for time and Blue for the win. Two players slow Green, two hold Blue, and one watches Pink or the hall. When Green falls, the bedroom side is already prepared.",
+    "openings": "Open the wall between Green Apartment and Blue Bedroom low down. It lets the Green anchor leave without using the door in the middle.",
+    "hatches": "No confirmed hatch list exists for this floor. Check the ceilings of Green and the bedroom and close what you find.",
+    "vertical": "A defender in Storage can shoot down at Green and stops attackers from doing it. He leaves by Red Corridor or Trash Chute.",
+    "intel": "Watch the outside of Green and the first flight of Trash Chute Stairs. A third view in Pink warns you of the long way round.",
+    "deny": "Protect the hall wall of Blue and the bedroom wall. Stand in Blue between the partitions, not in Green.",
+    "area": "The Trash Chute door and the open floor near the Green bomb are the two places where fire or gas changes the round.",
+    "roam": "Pink and Bunks are one loop by the football stairs. Come back through the Blue door from Pink.",
+    "anchor": "The bedroom corner has partitions on two sides. Sit so you see the Green hole and the Pink door without turning.",
+    "late": "The Green bomb is seen from outside, so attackers want to plant and leave. Stop the kneel, do not wait for the retake.",
+    "retake": "Use the hole from the bedroom and the hall door together. Never retake Green through its outside openings.",
+    "solo": "Trap the Trash Chute door and play the bedroom hole. You cover one bomb and hear the other."
+   },
+   "ops": {
+    "attack": [
+     {
+      "op": "iq",
+      "why": "Finds traps and batteries behind the partitions of Blue from Green."
+     },
+     {
+      "op": "maverick",
+      "why": "Opens the bedroom wall quietly while others make noise in Green."
+     },
+     {
+      "op": "striker",
+      "why": "Can bring a hard breach charge for one section or smokes for the plant."
+     },
+     {
+      "op": "solid-snake",
+      "why": "His radar shows if the bedroom corner is occupied before you turn into it."
+     },
+     {
+      "op": "rauora",
+      "why": "A panel in the Trash Chute door protects a planter in Green."
+     }
+    ],
+    "defend": [
+     {
+      "op": "goyo",
+      "why": "Fire near the Green bomb clears a planter from behind the bedroom wall."
+     },
+     {
+      "op": "castle",
+      "why": "Panels on the Green and Pink doors turn Blue into a closed room."
+     },
+     {
+      "op": "lesion",
+      "why": "Mines around the Green openings punish quick entries."
+     },
+     {
+      "op": "skopos",
+      "why": "One shell in the bedroom corner and one in Pink cover both ends."
+     },
+     {
+      "op": "thunderbird",
+      "why": "Stations in Blue heal players who fall back from Green."
+     }
+    ]
+   },
+   "audio": [
+    {
+     "hear": "Two barricades breaking in Green within a second",
+     "means": "A real entry, not a peek",
+     "do": "Leave the bomb side and shoot from the bedroom hole"
+    },
+    {
+     "hear": "Running feet above Green",
+     "means": "They have Storage and may shoot down",
+     "do": "Move under the edges of the room, away from the bomb"
+    },
+    {
+     "hear": "A door opening on the Pink side",
+     "means": "The second front is starting",
+     "do": "One player turns to the Pink door, the other keeps the hole"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Which wall lets a Green anchor leave without the middle door?",
+     "options": [
+      "The wall toward Trash Chute Stairs",
+      "The wall into Stair Well Hall",
+      "The wall between Green Apartment and Blue Bedroom",
+      "The wall of Pink"
+     ],
+     "right": 2,
+     "why": "A low hole there joins the bombs and avoids the open part of Blue."
+    },
+    {
+     "q": "Why should nobody stand beside the Green bomb?",
+     "options": [
+      "Two outside openings on different sides can see that floor",
+      "The bomb makes noise",
+      "The floor is always broken",
+      "The door locks"
+     ],
+     "right": 0,
+     "why": "The openings cross on the bomb, so there is no safe side."
+    },
+    {
+     "q": "What is the best use of one attacker in Pink?",
+     "options": [
+      "Planting there",
+      "Watching Green",
+      "Going to the roof",
+      "Closing the defenders' way out and threatening the Blue walls"
+     ],
+     "right": 3,
+     "why": "Pink is both the exit and the second front, so one player is worth it."
+    },
+    {
+     "q": "Which two rooms above matter for this site?",
+     "options": [
+      "Bunks and Office",
+      "Storage and Red Corridor",
+      "Coin Farm and Office",
+      "Hacker and Bunks"
+     ],
+     "right": 1,
+     "why": "Storage covers Green Apartment, Red Corridor the bedroom corner."
+    }
+   ],
+   "sense": [
+    {
+     "side": "attack",
+     "state": "1:50 left, 5 against 5. Green is empty and you own both openings and the Trash Chute door. The defuser is with you.",
+     "ask": "Plant now or clear Blue first?",
+     "options": [
+      {
+       "do": "Plant at once with two guns at the openings",
+       "good": "Makes them attack while you hold good angles",
+       "bad": "Five defenders are alive and gadgets are unspent",
+       "mark": 3
+      },
+      {
+       "do": "Clear Blue with three and keep two in Green",
+       "good": "A plant with fewer defenders left",
+       "bad": "You give up a free plant and may lose the trade",
+       "mark": 2
+      },
+      {
+       "do": "Wait for them to come back",
+       "good": "You risk nothing right now",
+       "bad": "Their traps and shields stay fresh while your time runs",
+       "mark": 1
+      }
+     ],
+     "more": "Whether the hole into the bedroom is open and how many canisters they have shown",
+     "flip": "With a drone on the bedroom hole, the early plant becomes much safer"
+    },
+    {
+     "side": "defend",
+     "state": "1:15 left, 4 against 4. Green is lost and they hold it from inside. You are in the bedroom, one teammate is in Pink, two in Blue.",
+     "ask": "What is the plan?",
+     "options": [
+      {
+       "do": "Hold Blue and wait for the plant sound",
+       "good": "They must kneel under your hole",
+       "bad": "You give them time to set gadgets",
+       "mark": 2
+      },
+      {
+       "do": "Hit now from the hole and the hall door together",
+       "good": "They have not settled and nobody expects both",
+       "bad": "You may lose two if the timing is off",
+       "mark": 3
+      },
+      {
+       "do": "Bring Pink round the outside",
+       "good": "Surprise from behind",
+       "bad": "He is outside and visible for a long way",
+       "mark": 1
+      }
+     ],
+     "more": "Where the defuser is and if they opened the ceiling from Storage",
+     "flip": "If they begin to plant, the choice is made for you and everybody goes"
+    }
+   ],
+   "strategies": [
+    {
+     "id": "favela-blue-green-a-green-now",
+     "name": "Green Light",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "aggressive",
+     "level": 2,
+     "evidence": "original",
+     "refs": [],
+     "turns": [
+      {
+       "if": "A canister lands on the bomb",
+       "do": "Wait outside, then try again from the other opening."
+      },
+      {
+       "if": "Four defenders are in Green",
+       "do": "Trade from outside and send the stairs player into Storage."
+      }
+     ],
+     "say": [
+      "Green has one, going now",
+      "Shield on the hole, plant plant"
+     ],
+     "mistakes": [
+      "The plant starts before the bedroom hole is blocked.",
+      "Everyone stays in the room after the plant."
+     ],
+     "bans": [
+      {
+       "op": "ying",
+       "swap": "ash",
+       "change": "A fast entry replaces the flashes, so use stuns from the openings."
+      },
+      {
+       "op": "montagne",
+       "swap": "blackbeard",
+       "change": "His shield is smaller, so he must crouch at the hole."
+      }
+     ],
+     "team": [
+      {
+       "op": "ying",
+       "role": "entry",
+       "gear": "Smoke Grenade",
+       "also": "Smokes the bedroom hole",
+       "job": "Blind Green and enter first on the side of the Trash Chute door.",
+       "prep": "Drone the bomb in Green and the corner beside it.",
+       "early": "Throw Candelas through the first opening.",
+       "mid": "Clear the corner beside the bomb.",
+       "late": "Hold the first opening from outside.",
+       "say": "Green is blind, going in",
+       "alt": "zofia",
+       "swap": "Stuns are fewer, so aim them at the bomb."
+      },
+      {
+       "op": "montagne",
+       "role": "support",
+       "gear": "Smoke Grenade",
+       "also": "Smokes the middle door",
+       "job": "Block the hole to the bedroom.",
+       "prep": "Find where the hole is so you know where to stand.",
+       "early": "Walk in behind Ying and turn to Blue immediately.",
+       "mid": "Extend in front of the hole.",
+       "late": "Leave last, facing Blue so the planter gets out first.",
+       "say": "Standing on the hole",
+       "alt": "osa",
+       "swap": "Place her shield over the hole and fight beside it."
+      },
+      {
+       "op": "striker",
+       "role": "second",
+       "gear": "Stun Grenade",
+       "also": "Plants",
+       "job": "Follow the shield and plant at once.",
+       "prep": "Check the second opening for wire or a mat.",
+       "early": "Enter through the second opening at the same time as Ying.",
+       "mid": "Kneel behind the shield and start the defuser at once.",
+       "late": "Watch the bomb from the second opening.",
+       "say": "Down in five",
+       "alt": "finka",
+       "swap": "Her surge helps the first fight, and she plants the same way."
+      },
+      {
+       "op": "amaru",
+       "role": "flank",
+       "gear": "Stun Grenade",
+       "also": "Reaches Storage by rope hook",
+       "job": "Take the Trash Chute door before the plant group enters Green.",
+       "prep": "Drone the stairs and the hall behind them.",
+       "early": "Come in by the lower stair opening.",
+       "mid": "Hold Stair Well Hall with a stun ready for the stairs.",
+       "late": "Keep the stairs after the plant.",
+       "say": "Hall quiet, I have the door",
+       "alt": "nomad",
+       "swap": "Airjabs guard the hall and free her gun for Green."
+      },
+      {
+       "op": "grim",
+       "role": "intel",
+       "gear": "Claymore",
+       "also": "Claymore at the stairs",
+       "job": "Mark defenders who swing through the hole or the middle door.",
+       "prep": "Look at the hole from the opening.",
+       "early": "Send bees into Blue as the plant begins.",
+       "mid": "Call left or right of the partition.",
+       "late": "Bees on the hole when they retake.",
+       "say": "Two behind the partition",
+       "alt": "lion",
+       "swap": "Scan during the plant instead."
+      }
+     ],
+     "basis": "Our own plan. The Green bomb is close to two outside openings and the Trash Chute door on the plans.",
+     "summary": "Three entries into Green in the first thirty seconds, an early plant and a hard hold from outside.",
+     "needs": "Drones must show Green with two defenders or fewer. Otherwise slow down.",
+     "prep": "All drones look at Green, its bomb and the hole into the bedroom.",
+     "early": "Openings break together, stuns go in, Trash Chute door is taken.",
+     "mid": "Montagne stands between the bomb and the bedroom hole while the plant starts.",
+     "late": "Leave the room and hold both openings and the stairs.",
+     "beat": "Keep gas for the first plant and swing from the hole and the hall as one.",
+     "planb": "Take the kills you have, reset to Trash Chute Stairs and play Blue slowly.",
+     "why": "Speed, stuns and a shield that covers the one bad angle.",
+     "weak": "If the first try fails the team has few gadgets left.",
+     "good": "Slow set-ups that need a full minute to be ready."
+    },
+    {
+     "id": "favela-blue-green-a-pink-door",
+     "name": "Back Through Pink",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "ranked",
+     "level": 2,
+     "evidence": "original",
+     "refs": [],
+     "turns": [
+      {
+       "if": "Green is given up",
+       "do": "The pair plants there and Pink becomes the cover."
+      },
+      {
+       "if": "The Pink wall is denied",
+       "do": "Use the door with stuns and keep the breacher on the second section."
+      }
+     ],
+     "say": [
+      "They all look at Green, Pink is ours",
+      "Wall open, one behind the partition"
+     ],
+     "mistakes": [
+      "The Pink group is seen early because it shoots at the football stairs.",
+      "The pair in Green goes quiet."
+     ],
+     "bans": [
+      {
+       "op": "hibana",
+       "swap": "thermite",
+       "change": "Charge needs a player at the wall, so clear the strip fully first."
+      },
+      {
+       "op": "solid-snake",
+       "swap": "iana",
+       "change": "The clone checks each corner one by one, so allow ten more seconds."
+      }
+     ],
+     "team": [
+      {
+       "op": "solid-snake",
+       "role": "intel",
+       "gear": "Frag Grenade",
+       "also": "Carries spare gadgets",
+       "job": "Lead through Pink with the radar.",
+       "prep": "Drone the end wall opening and the strip behind it.",
+       "early": "Pulse the radar before you enter.",
+       "mid": "Check the strip and the stair room.",
+       "late": "Call the bedroom corner, then frag it.",
+       "say": "Radar shows one, bedroom corner",
+       "alt": "iana",
+       "swap": "Use the clone at each corner."
+      },
+      {
+       "op": "hibana",
+       "role": "breach",
+       "gear": "Breach Charge",
+       "also": "Soft breach for partitions",
+       "job": "Open the Pink wall into Blue.",
+       "prep": "See which section is reinforced before you climb in.",
+       "early": "Enter Pink second and stay close to the partition.",
+       "mid": "Pellets on the section by the football side.",
+       "late": "Fire, then cut the partition with a charge.",
+       "say": "Pellets ready on Blue",
+       "alt": "ace",
+       "swap": "He stands closer, so Snake must hold the door."
+      },
+      {
+       "op": "gridlock",
+       "role": "flank",
+       "gear": "Smoke Grenade",
+       "also": "Smokes the bedroom plant",
+       "job": "Close the football stairs so the Pink group has its back free.",
+       "prep": "Drone Bunks for a roamer who could come down behind you.",
+       "early": "Throw Trax at the foot of the stairs.",
+       "mid": "Hold the strip door while Hibana works on the wall.",
+       "late": "Smoke the plant and follow through the opened section.",
+       "say": "Stairs are blocked",
+       "alt": "nomad",
+       "swap": "Airjabs go at the stairs and the strip door."
+      },
+      {
+       "op": "fuze",
+       "role": "clear",
+       "gear": "Breach Charge",
+       "also": "Loud part of the bait",
+       "job": "Make Green unsafe and pull defenders to that side.",
+       "prep": "Find a barricade near the bomb.",
+       "early": "Cluster through the Green opening at the bomb shield.",
+       "mid": "Break walls and barricades for noise.",
+       "late": "Enter Green when Pink opens and meet the others in Blue.",
+       "say": "Cluster into Green",
+       "alt": "flores",
+       "swap": "Send charges along the floor for the same noise."
+      },
+      {
+       "op": "deimos",
+       "role": "second",
+       "gear": "Frag Grenade",
+       "also": "Holds the outside of Green",
+       "job": "Stop anyone who leaves Blue by the hall.",
+       "prep": "Note who protects Green and who runs toward Pink.",
+       "early": "Mark the roamer you saw as soon as Green gets loud.",
+       "mid": "Trade with Fuze at the opening.",
+       "late": "Go in through the Trash Chute door.",
+       "say": "He runs into the hall",
+       "alt": "jackal",
+       "swap": "Tracks show the way instead of a live mark."
+      }
+     ],
+     "basis": "Our own plan. Pink touches Blue with a door and two soft sections, and the football stairs come down beside it.",
+     "summary": "Make noise in Green while three take Pink. Open the Pink wall and attack the bedroom from behind.",
+     "needs": "The Green pair must stay alive and loud for a full minute.",
+     "prep": "Drones in Pink and in the stair room beside it.",
+     "early": "The pair opens Green. Three enter Pink by its outside openings.",
+     "mid": "Clear the side strip, trap the football stairs, prepare the wall between Pink and Blue.",
+     "late": "Open the wall, clear the partitions and plant in the bedroom or meet in Green.",
+     "beat": "Leave one player with traps in Pink and hold the partitions with crossing angles.",
+     "planb": "Return to Green through Stair Well Hall and finish as five.",
+     "why": "A long route needs a scout, a breach and one player who stops the stairs.",
+     "weak": "Green has only two guns, so a strong push there can break the plan.",
+     "good": "Teams that stack the Green side."
+    },
+    {
+     "id": "favela-blue-green-a-quiet-wall",
+     "name": "Quiet Wall",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "coordinated",
+     "level": 3,
+     "evidence": "original",
+     "refs": [],
+     "turns": [
+      {
+       "if": "The torch is heard",
+       "do": "Stop and cut the other end while a teammate shoots the first line."
+      },
+      {
+       "if": "The bedroom player leaves",
+       "do": "Plant in Green, because nobody can reach the hole in time."
+      }
+     ],
+     "say": [
+      "One set of feet in the bedroom",
+      "Batteries down, hall go"
+     ],
+     "mistakes": [
+      "Maverick works with nobody on the middle door.",
+      "The hall player enters early and alone."
+     ],
+     "bans": [
+      {
+       "op": "maverick",
+       "swap": "thermite",
+       "change": "Loud and quick, so skip the slow part and go on the blast."
+      },
+      {
+       "op": "twitch",
+       "swap": "brava",
+       "change": "Take a gadget over instead of shooting it."
+      }
+     ],
+     "team": [
+      {
+       "op": "maverick",
+       "role": "breach",
+       "gear": "Frag Grenade",
+       "also": "Frags through his own hole",
+       "job": "Cut the bedroom wall from Green.",
+       "prep": "Drone the far side of that wall.",
+       "early": "Enter Green third and keep to the wall you will cut.",
+       "mid": "Burn a line at foot level, then a crouch hole.",
+       "late": "Frag the corner and hold the line.",
+       "say": "Line open, I see boots",
+       "alt": "kali",
+       "swap": "She makes fist holes and removes gadgets, but it is loud."
+      },
+      {
+       "op": "iq",
+       "role": "intel",
+       "gear": "Breach Charge",
+       "also": "Opens the hall side of Blue",
+       "job": "Find gadgets behind the walls before anyone crosses the hole.",
+       "prep": "Remember which defenders you meet so your scan makes sense later.",
+       "early": "Take the second opening of Green.",
+       "mid": "Scan along the bedroom wall while Maverick cuts the other end.",
+       "late": "Call the last device, then enter.",
+       "say": "Trap left of the partition",
+       "alt": "thatcher",
+       "swap": "He finds and disables, but cannot fight while scanning."
+      },
+      {
+       "op": "twitch",
+       "role": "support",
+       "gear": "Smoke Grenade",
+       "also": "Smokes for the planter",
+       "job": "Destroy traps and cameras in Blue.",
+       "prep": "Keep one drone in the hall.",
+       "early": "Hold the first opening so nobody retakes Green by surprise.",
+       "mid": "Drive the drone past the middle door.",
+       "late": "Smoke the hole and plant with Rauora's panel at your back.",
+       "say": "Mines are gone",
+       "alt": "brava",
+       "swap": "One stolen trap can guard your back."
+      },
+      {
+       "op": "rauora",
+       "role": "entry",
+       "gear": "Breach Charge",
+       "also": "Soft wall into Trash Chute",
+       "job": "Close and open doors for the team.",
+       "prep": "Mark the Trash Chute door as the first place for a panel.",
+       "early": "Enter Green first after the stairs are watched.",
+       "mid": "Panel on the middle door, which leaves only the hole to watch.",
+       "late": "Open the panel on the call and swing.",
+       "say": "Middle door is mine",
+       "alt": "montagne",
+       "swap": "He is the door himself and cannot swing."
+      },
+      {
+       "op": "jackal",
+       "role": "flank",
+       "gear": "Claymore",
+       "also": "Claymore at the stairs",
+       "job": "Clear Trash Chute Stairs and the hall.",
+       "prep": "Drone Stair Well Hall for a trap at the soft wall.",
+       "early": "Look for prints at the stairs.",
+       "mid": "Claymore the flight up so nobody drops behind Rauora.",
+       "late": "Enter Blue from the hall wall.",
+       "say": "Fresh prints into Pink",
+       "alt": "nokk",
+       "swap": "She cannot read tracks but reaches the hall unseen."
+      }
+     ],
+     "basis": "Our own plan. It uses the soft wall between the two bomb rooms, which defenders often close or cut low.",
+     "summary": "Take Green slowly, then open the bedroom wall without noise. The final hit comes from Green and the hall together.",
+     "needs": "Someone must watch the hole and the middle door while Maverick works.",
+     "prep": "Two drones survive in Blue. One looks at the bedroom, one at the hall wall.",
+     "early": "Green is taken with trades from the openings. No plant yet.",
+     "mid": "IQ finds gadgets through the partitions. Maverick cuts lines at foot height.",
+     "late": "Twitch clears the last gadget, then Green and the hall go on the same call.",
+     "beat": "Swing Green through the middle door as soon as Maverick puts his gun away.",
+     "planb": "Plant in Green under smoke with Rauora's panel in the Trash Chute door.",
+     "why": "Quiet breach, gadget detection and a door that can be shut behind you.",
+     "weak": "Slow, and weak if two players fall in Green.",
+     "good": "Deep bedroom anchors with traps around them."
+    },
+    {
+     "id": "favela-blue-green-d-green-toll",
+     "name": "Green Toll",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "beginner",
+     "level": 1,
+     "evidence": "original",
+     "refs": [],
+     "turns": [
+      {
+       "if": "They ignore Green",
+       "do": "The hole closes and everyone turns to Pink and the hall."
+      },
+      {
+       "if": "Fire is spent",
+       "do": "Doc and Lesion hold the hole and keep shooting the bomb."
+      }
+     ],
+     "say": [
+      "Mine in Green, wait for the next",
+      "Burning the bomb, swing after"
+     ],
+     "mistakes": [
+      "Playing beside the Green bomb.",
+      "Opening the panel on the Pink door to look."
+     ],
+     "bans": [
+      {
+       "op": "goyo",
+       "swap": "tachanka",
+       "change": "He has to aim at the bomb, so he takes the hole himself."
+      },
+      {
+       "op": "doc",
+       "swap": "rook",
+       "change": "Armour goes out at the start, and nobody can heal later."
+      }
+     ],
+     "team": [
+      {
+       "op": "lesion",
+       "role": "support",
+       "gear": "Bulletproof Camera",
+       "also": "Watches the stairs",
+       "job": "Mine both Green openings and leave the room at once.",
+       "prep": "Camera on the Trash Chute door.",
+       "early": "Two mines inside the openings, away from the frames.",
+       "mid": "Throw new mines through the hole.",
+       "late": "Mine the bomb when the first player kneels.",
+       "say": "Someone pulled a mine",
+       "alt": "ela",
+       "swap": "Her mines stun once, so keep a gun on the opening."
+      },
+      {
+       "op": "goyo",
+       "role": "area",
+       "gear": "Impact Grenade",
+       "also": "Makes the low hole",
+       "job": "Burn the Green bomb and door.",
+       "prep": "Canisters by the bomb and the Trash Chute door.",
+       "early": "Open the hole between the bombs.",
+       "mid": "Watch the canisters from the bedroom.",
+       "late": "Shoot the one beside the planter.",
+       "say": "Fire on the bomb",
+       "alt": "smoke",
+       "swap": "Throw gas through the hole and keep some back."
+      },
+      {
+       "op": "castle",
+       "role": "anchor",
+       "gear": "Proximity Alarm",
+       "also": "Holds the Pink side",
+       "job": "Close Blue toward Pink so three guns can face Green.",
+       "prep": "Panels on the Pink door and the middle door.",
+       "early": "Alarm in Stair Well Hall to hear the long way round.",
+       "mid": "Stand between the partitions where both doors are in view.",
+       "late": "Open one panel for the retake.",
+       "say": "Panel cut at Pink",
+       "alt": "azami",
+       "swap": "She can also close the holes in the wall."
+      },
+      {
+       "op": "doc",
+       "role": "anchor2",
+       "gear": "Barbed Wire",
+       "also": "Wires the hall",
+       "job": "Hold the bedroom corner and keep the others healthy.",
+       "prep": "Wire the hole in the partition.",
+       "early": "Look at the Pink door and trust the hole to Goyo.",
+       "mid": "Heal whoever used the hole before the next contact.",
+       "late": "Swing second so the first player gets a trade.",
+       "say": "Healing the hole player",
+       "alt": "thunderbird",
+       "swap": "Stations heal without his attention."
+      },
+      {
+       "op": "wamai",
+       "role": "flex",
+       "gear": "Nitro Cell",
+       "also": "Nitro on the hall wall",
+       "job": "Catch stuns that fly into Blue.",
+       "prep": "Magnet over the hole because stuns come through there.",
+       "early": "Hold the hall side of Blue.",
+       "mid": "Add a magnet at the middle door.",
+       "late": "Nitro the Green bomb through the hole.",
+       "say": "Stun got caught",
+       "alt": "jager",
+       "swap": "His systems take more grenades but can be shot."
+      }
+     ],
+     "basis": "Our own setup. It treats Green as a room to delay in and Blue as the room to win in.",
+     "summary": "Fill Green with things that slow people, stay out of it and hold Blue with three guns.",
+     "needs": "Do not go back into Green after the first contact.",
+     "prep": "Cut a low hole between the bombs. Reinforce Blue toward the hall and Pink.",
+     "early": "Lesion and Goyo prepare Green and step back. Castle closes the Pink door.",
+     "mid": "Shoot from the hole and the middle door only when a trap calls.",
+     "late": "Burn the Green bomb when the plant starts and swing with two.",
+     "beat": "Attackers shoot traps from outside and plant behind smoke while the hole is blocked by a shield.",
+     "planb": "Accept the plant and retake from the hole and the hall with full health.",
+     "why": "Delay, fire and healing, with one player who seals a whole side.",
+     "weak": "Nobody watches the roof or Storage.",
+     "good": "Teams that jump into Green early."
+    },
+    {
+     "id": "favela-blue-green-d-upstairs-lean",
+     "name": "Storage Balcony",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "ranked",
+     "level": 2,
+     "evidence": "original",
+     "refs": [],
+     "turns": [
+      {
+       "if": "The roof is flooded",
+       "do": "Leave by the football stairs and join Pink."
+      },
+      {
+       "if": "Nobody comes upstairs",
+       "do": "Go down early and take the hall."
+      }
+     ],
+     "say": [
+      "Nothing on the roof, both coming down",
+      "Green is open, hit from the stairs"
+     ],
+     "mistakes": [
+      "The upper pair stays for one more kill.",
+      "Both of them return by the same hot staircase."
+     ],
+     "bans": [
+      {
+       "op": "oryx",
+       "swap": "vigil",
+       "change": "He avoids drones upstairs, but he needs the stairs to come back."
+      },
+      {
+       "op": "bandit",
+       "swap": "kaid",
+       "change": "His claws hold the hall wall without him, so he can guard the hole."
+      }
+     ],
+     "team": [
+      {
+       "op": "melusi",
+       "role": "support",
+       "gear": "Impact Grenade",
+       "also": "Opens escape holes",
+       "job": "Slow Stair Well and Storage while the anchors build Blue.",
+       "prep": "Banshees at the landing and the Storage door.",
+       "early": "Hold Storage from Hacker with the corridor as your exit.",
+       "mid": "Leave when the second one breaks.",
+       "late": "Come down behind Green with Oryx on the other side.",
+       "say": "Landing is slowed",
+       "alt": "thorn",
+       "swap": "Shells hurt instead of slowing."
+      },
+      {
+       "op": "oryx",
+       "role": "roam",
+       "gear": "Proximity Alarm",
+       "also": "Breaks soft walls to escape",
+       "job": "Fight on the second floor and return fast.",
+       "prep": "Alarm in Red Corridor to hear the second roof entry.",
+       "early": "Meet the first roof player with Melusi.",
+       "mid": "Dash through Hacker and go down.",
+       "late": "Enter Green from the stairs when Melusi says she is ready.",
+       "say": "Dashing out to Bunks",
+       "alt": "caveira",
+       "swap": "Slow and quiet instead of quick."
+      },
+      {
+       "op": "bandit",
+       "role": "deny",
+       "gear": "Barbed Wire",
+       "also": "Wires the Green openings",
+       "job": "Protect the hall wall so Blue keeps its quiet side.",
+       "prep": "Batteries on Blue toward the hall.",
+       "early": "Watch the wall from the partition.",
+       "mid": "Return to it on each sound.",
+       "late": "Hold the middle door and trade with Maestro.",
+       "say": "Hall wall is live",
+       "alt": "mute",
+       "swap": "One jammer stops remote charges and drones there."
+      },
+      {
+       "op": "noor",
+       "role": "anchor",
+       "gear": "Deployable Shield",
+       "also": "Shield at the hole",
+       "job": "Shoot through the partitions at shields and grouped players.",
+       "prep": "Shield beside the bedroom hole with a clear way to the corner.",
+       "early": "Listen for shields in Green and stay off the hole.",
+       "mid": "Fire through the bedroom wall at the bomb.",
+       "late": "Burn the planter with the last shots.",
+       "say": "Lances into the Green bomb",
+       "alt": "goyo",
+       "swap": "Fire has to be placed before the round starts."
+      },
+      {
+       "op": "maestro",
+       "role": "anchor2",
+       "gear": "Barbed Wire",
+       "also": "Watches smoke",
+       "job": "Keep eyes on Green without standing there.",
+       "prep": "Turret facing the Green bomb from the corner of Blue.",
+       "early": "Second turret at the Pink door.",
+       "mid": "Laser gadgets by the bomb, starting with the breach tools.",
+       "late": "Fire at the plant through smoke.",
+       "say": "Turret sees two in Green",
+       "alt": "echo",
+       "swap": "One drone does it from the ceiling and can stop a plant."
+      }
+     ],
+     "basis": "Our own plan. Storage is above Green on the plans, and Trash Chute Stairs join the two rooms.",
+     "summary": "Two defenders start in Storage and Stair Well. They delay the roof, then drop back into Blue behind the attack.",
+     "needs": "The upper pair uses only Trash Chute or the football stairs to return, never both.",
+     "prep": "Reinforce the hall wall and the Trash Chute wall. Leave Stair Well free of wire.",
+     "early": "Melusi and Oryx hold upstairs. The anchors sit in Blue.",
+     "mid": "When Green is hit, one goes down to the Trash Chute door and one round to Pink.",
+     "late": "Five players around Green with attackers in the middle.",
+     "beat": "Attackers put traps on Trash Chute Stairs and take Green at the same time.",
+     "planb": "The three anchors leave Green completely and guard the bedroom hole.",
+     "why": "Strong delay upstairs, quick movement and a good wall below.",
+     "weak": "Three anchors are thin if five hit Pink.",
+     "good": "Teams that always start on the roof."
+    },
+    {
+     "id": "favela-blue-green-d-closed-loop",
+     "name": "Football Side Trap",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "coordinated",
+     "level": 3,
+     "evidence": "original",
+     "refs": [],
+     "turns": [
+      {
+       "if": "They do not enter Pink",
+       "do": "Vigil goes to Trash Chute and flanks Green instead."
+      },
+      {
+       "if": "They drone Bunks",
+       "do": "Vigil leaves toward Coin Farm and returns when they start on the wall."
+      }
+     ],
+     "say": [
+      "Three in Pink, not yet",
+      "Now, stairs and mirror"
+     ],
+     "mistakes": [
+      "Vigil shoots the first player he hears.",
+      "The mirror gets used for peeking instead of counting."
+     ],
+     "bans": [
+      {
+       "op": "mira",
+       "swap": "pulse",
+       "change": "He counts heartbeats and has no window to shoot through."
+      },
+      {
+       "op": "vigil",
+       "swap": "caveira",
+       "change": "She can wait even closer but drones will find her."
+      }
+     ],
+     "team": [
+      {
+       "op": "mira",
+       "role": "anchor",
+       "gear": "Nitro Cell",
+       "also": "Counts attackers",
+       "job": "Watch Pink from Blue and decide when the trap closes.",
+       "prep": "Mirror beside the Pink door in a reinforced section.",
+       "early": "Stay still behind it, even when they shoot the wall.",
+       "mid": "Give the count and the signal.",
+       "late": "Break the glass and shoot as Vigil reaches the last step.",
+       "say": "Two at the wall, one in the strip",
+       "alt": "maestro",
+       "swap": "A turret in Pink counts too, but attackers will shoot at it."
+      },
+      {
+       "op": "vigil",
+       "role": "roam",
+       "gear": "Impact Grenade",
+       "also": "Late flank",
+       "job": "Hide in Bunks and do not answer any noise.",
+       "prep": "Close the Office barricade again so the room looks unused.",
+       "early": "Cloak when a drone enters and stay off the stairs.",
+       "mid": "Wait at the top of the stairs.",
+       "late": "Come down on the signal and shoot the player at the wall.",
+       "say": "On the stairs, say when",
+       "alt": "alibi",
+       "swap": "A hologram in Bunks hides which body is real."
+      },
+      {
+       "op": "aruni",
+       "role": "area",
+       "gear": "Barbed Wire",
+       "also": "Slows Green",
+       "job": "Gate the Trash Chute door and the Pink door.",
+       "prep": "Punch small holes in the bedroom wall.",
+       "early": "Hold the middle door so Green cannot join the fight.",
+       "mid": "Turn a gate back on after each hit.",
+       "late": "Gate the Green side at the end.",
+       "say": "Gate burned one at the stairs",
+       "alt": "denari",
+       "swap": "Lasers between two devices do the same in the open room."
+      },
+      {
+       "op": "tubarao",
+       "role": "deny",
+       "gear": "Proximity Alarm",
+       "also": "Freezes charges",
+       "job": "Stop the breach into Blue until the count is complete.",
+       "prep": "Canisters stay in your pocket while the walls are prepared.",
+       "early": "Listen at the Pink wall for the sound of a tool.",
+       "mid": "Freeze the first charge and let Mira finish the player.",
+       "late": "Freeze the plant in Green if the trap was only a bait.",
+       "say": "Wall is frozen",
+       "alt": "kaid",
+       "swap": "Claws are ready before the round, but only on reinforced walls."
+      },
+      {
+       "op": "kapkan",
+       "role": "projectile",
+       "gear": "Bulletproof Camera",
+       "also": "Watches the hall",
+       "job": "Trap Green and the hall so two rooms need fewer guns.",
+       "prep": "Charges on both Green doors inside.",
+       "early": "Camera on Stair Well Hall because nobody else watches it.",
+       "mid": "Refill the frame they used, usually the Trash Chute door.",
+       "late": "Hold the bedroom hole and shoot at whoever is hurt.",
+       "say": "Charge gone in Green",
+       "alt": "frost",
+       "swap": "Mats at the outside openings hold someone in place."
+      }
+     ],
+     "basis": "Our own plan. Pink links Blue to the football stairs, which gives defenders a loop behind the attack.",
+     "summary": "Leave Pink looking empty, let attackers walk in and close the door behind them from the stairs.",
+     "needs": "The hidden player must not shoot before the attackers touch the Blue wall.",
+     "prep": "Mirror from Blue into Pink. Close Green's Trash Chute wall.",
+     "early": "Mira and Aruni hold Blue. Vigil hides in Bunks above Pink.",
+     "mid": "Attackers enter Pink. Mira counts them and gives the signal.",
+     "late": "Vigil comes down the stairs, the mirror opens and both sides shoot.",
+     "beat": "Attackers put one player in Bunks and break the plan before it starts.",
+     "planb": "Close the mirror line, drop Pink and hold the bedroom with four.",
+     "why": "One-way sight, a hidden player and gates that make the entry cost health.",
+     "weak": "Green is held by two players only.",
+     "good": "Teams that take the long route through Pink."
+    }
+   ],
+   "id": "favela-blue-green",
+   "name": "Blue Bedroom / Green Apartment",
+   "floor": "1F",
+   "rooms": [
+    "Blue Bedroom",
+    "Green Apartment"
+   ],
+   "overview": "This is the tighter ground floor site. Green Apartment has two outside openings and the Trash Chute door, while Blue Bedroom sits deep behind soft partitions on the football side. Attackers reach Green quickly, so the round is about whether the defence can still cross to the bedroom corner."
+  }
+ ],
+ "sources": [
+  {
+   "id": "ubi-map",
+   "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/maps/favela",
+   "kind": "official",
+   "claim": "Favela was last reworked in June 2021 and is in Quick Match and Unranked.",
+   "accessed": "2026-12-31"
+  },
+  {
+   "id": "ubi-northstar",
+   "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/seasons/northstar",
+   "kind": "official",
+   "claim": "The 2021 rework rebuilt the whole building and kept the roof entries, renamed Red Stairs, Trash Chute and Electrical. Names the Coin Farm sites with Storage and with Bunks.",
+   "accessed": "2026-12-31"
+  },
+  {
+   "id": "ubi-guide",
+   "url": "https://news.ubisoft.com/en-us/article/6N8ndTTrK5oL0lVKTt0eP1/rainbow-six-siege-north-star-operator-and-map-guide",
+   "kind": "official",
+   "claim": "Describes the June 2021 version. Most outside walls became indestructible, and attackers enter by the two roof stairwells, windows and doors.",
+   "accessed": "2026-12-31"
+  },
+  {
+   "id": "ubi-addendum",
+   "url": "https://www.ubisoft.com/en-ca/game/rainbow-six/siege/news-updates/3gJRBcbp6vGmbGscAWj61k/y6s2-north-star-patch-notes-addendum",
+   "kind": "official",
+   "claim": "June 2021 patch notes that use the names Blue Bedroom, Laundry, Mezzanine Stairs, Courtyard, Football Field and Back Alley, and confirm breakable floors.",
+   "accessed": "2026-12-31"
+  },
+  {
+   "id": "ubi-y11s4",
+   "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/seasons/vitalsignal",
+   "kind": "official",
+   "claim": "Y11S4 modernised Favela with destructible ingredients, better lighting, shadows and 4K textures. No layout change is listed.",
+   "accessed": "2026-12-31"
+  },
+  {
+   "id": "rr-plan",
+   "url": "https://rainbowreplays.com/maps/favela/",
+   "kind": "community",
+   "claim": "Floor plans drawn from the game's own map data for replays, with rooms, soft walls, outside openings, bomb spots, the four bomb sites and the two spawns.",
+   "accessed": "2026-12-31"
+  },
+  {
+   "id": "aperuai",
+   "url": "https://aperuai.com/en/blog/rainbow-six-siege-favela-map",
+   "kind": "guide",
+   "claim": "November 2026 guide for the reworked map. Advises against relying on outside wall breaches and tells teams to clear close corners from doors and windows.",
+   "accessed": "2026-12-31"
+  },
+  {
+   "id": "pcgamer",
+   "url": "https://www.pcgamer.com/uk/favela-was-rainbow-six-sieges-most-hated-map-now-its-coming-to-ranked",
+   "kind": "community",
+   "claim": "July 2021 report on the reworked map. Notes far fewer breakable outside walls and more staircases.",
+   "accessed": "2026-12-31"
+  }
+ ],
+ "unsure": [
+  "Where hatches are on the reworked map. No source we could read lists them, so no plan here uses one. Look for them in a custom game.",
+  "Which floors break cleanly. Ubisoft's 2021 notes confirm breakable floors with metal beams, but not room by room. Shots from above are only a bonus in these plans.",
+  "The exact line between Football Hall, Football Stairs and Laundry Hall. The plans show the rooms on that side without labels.",
+  "Whether each outside opening is a door or a window. The plans mark both the same way, so this guide says opening.",
+  "The soft wall at the outer end of Storage looks like it faces the lower roof. Check it before you plan a breach there.",
+  "That Electrical in Ubisoft's text is the room the game data calls Rooftop Interior. The position fits, but no source says it.",
+  "Which half of Pink Apartment the game calls Pink Kitchen."
+ ],
+ "checked": "2026-12-31"
+}

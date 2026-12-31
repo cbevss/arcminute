@@ -1,0 +1,50 @@
+{
+ "env": "observatory",
+ "game": "valorant",
+ "audio": [
+  {
+   "id": "hear-partition",
+   "name": "Cave Echoes",
+   "kind": "partition",
+   "stand": "cave"
+  },
+  {
+   "id": "hear-count",
+   "name": "Cliffside Count",
+   "kind": "count",
+   "stand": "siteb"
+  },
+  {
+   "id": "hear-nearfar",
+   "name": "Dome Distance",
+   "kind": "nearfar",
+   "stand": "dome"
+  },
+  {
+   "id": "hear-order",
+   "name": "Greenhouse Sequence",
+   "kind": "order",
+   "stand": "green"
+  }
+ ],
+ "both": [
+  {
+   "id": "hear-trail",
+   "name": "Stairs Shadow",
+   "kind": "trail",
+   "stand": "mid"
+  },
+  {
+   "id": "hear-compete",
+   "name": "Summit Clues",
+   "kind": "compete",
+   "stand": "sitea"
+  },
+  {
+   "id": "hear-enter",
+   "name": "Terrace Read",
+   "kind": "enter",
+   "stand": "terrace"
+  }
+ ]
+}

@@ -54,7 +54,7 @@ public sealed class Bot
     double Rand(int i) => new Rng(Rng.Hash((ulong)sim.Opp * 31 + (ulong)i, 3)).Unit();
     void ResetOpp(double t) { seen = -1; moving = false; fireAt = -1; memory.Clear(); hiddenFor = 0; goal = null; tried.Clear(); if (!Spam) Key(t, Btn.Fire, false); firing = false; Key(t, Btn.LeanLeft, false); Key(t, Btn.LeanRight, false); Key(t, Btn.Crouch, false); foreach (var b in new[] { Btn.Left, Btn.Right, Btn.Forward, Btn.Back }) Key(t, b, false); }
     void Glide(double t, double dt, double h, double v) { double k = Math.Min(1, dt * 14); Mouse(t, h * k, v * k); }
-    (double H, double V) Hold() => (Ang.Wrap(sim.S.StartYaw - sim.Yaw), sim.S.Rig.Pitch - sim.Pitch);
+    (double H, double V) Hold() => sim.O is { Env: not null } o ? (Ang.Wrap(o.RigYaw - sim.Yaw), (o.Start?.Pitch ?? sim.S.Rig.Pitch) - sim.Pitch) : (Ang.Wrap(sim.S.StartYaw - sim.Yaw), sim.S.Rig.Pitch - sim.Pitch);
     /// <summary>Offset from the hand to a point. A weapon with a trailing marker is steered by the hand and fired by the marker.</summary>
     (double H, double V) Err(Vec3 p, double t) { var a = sim.ViewAt(t); return Ang.Offset(a.Yaw, a.Pitch, p - sim.CameraFor(sim.T)); }
     (double H, double V) MarkerErr(Vec3 p, double t) { var a = sim.AimAt(t); return Ang.Offset(a.Yaw, a.Pitch, p - sim.CameraFor(sim.T)); }
@@ -80,6 +80,7 @@ public sealed class Bot
         if (w < 0) w = Array.FindIndex(sim.Targets, q => q.S.ValidEver && q.Alive(t)); var rig = sim.S.Rig; if (t >= poseUntil)
         {
             poseUntil = t + 0.12; double best = 1e9; (double, double, double, bool)? pick = null; var bd = rig.Bounds; double m = sim.S.Mirror ? -1 : 1; bool walk = rig.K == "walk"; var ride = sim.Eye - sim.Foot; bool gates = sim.O!.Props.Any(b => b.Hazard) || sim.O.Arena.Any(b => b.Hazard); if (!vis && goal is { } was && Math.Abs(was.X - sim.Foot.X) < 0.15 && Math.Abs(was.Z - sim.Foot.Z) < 0.15 && t > 0.5) tried.Add((was.X, was.Z)); if (vis && !gates) { goal = (sim.Foot.X, sim.Foot.Z, Math.Abs(sim.Lean) > 0.5 ? Math.Sign(sim.Lean) : 0, sim.Crouch > 0.5); }
+            else if (sim.O!.Env != null) goal = Scout(t, w);
             else
             {
                 foreach (int lean in rig.Lean ? new[] { 0, -1, 1 } : new[] { 0 }) foreach (bool cr in rig.Crouch ? new[] { false, true } : new[] { false }) for (int i = 0; i <= (walk ? 8 : 0); i++) for (int j = 0; j <= (walk ? 2 : 0); j++)
@@ -90,6 +91,17 @@ public sealed class Bot
             }
         }
         if (goal is not { } g) return; Key(t, Btn.LeanLeft, g.Lean < 0); Key(t, Btn.LeanRight, g.Lean > 0); Key(t, Btn.Crouch, g.Crouch); if (rig.K != "walk") return; var to = new Vec3(g.X - sim.Foot.X, 0, g.Z - sim.Foot.Z); var l = Basis.Euler(sim.Yaw).ToLocal(to); double tol = 0.12; Key(t, Btn.Right, l.X > tol); Key(t, Btn.Left, l.X < -tol); Key(t, Btn.Forward, l.Z > tol); Key(t, Btn.Back, l.Z < -tol);
+    }
+    /// <summary>The nearest place inside an environment, or lean, from which the target can be hit.</summary>
+    (double, double, double, bool)? Scout(double t, int w)
+    {
+        var rig = sim.S.Rig; var me = sim.Person!; var here = sim.Foot; double best = 1e9; (double, double, double, bool)? pick = null; var probe = new Maps.Body(me.E, here, me.M); double reach = rig.K == "walk" ? rig.Roam > 0 ? rig.Roam : 6 : 0; var home = sim.O!.Home ?? here; if (w < 0) return (here.X, here.Z, 0, false); double lead = reach > 0 ? .3 : 0; var goalAt = sim.TargetPos(w, t + lead);
+        for (int ring = 0; ring <= (reach > 0 ? (int)(reach / .35) + 1 : 0); ring++) for (int k = 0; k < (ring == 0 ? 1 : 16); k++)
+            {
+                var to = here + Ang.Dir(k * 22.5, 0) * (ring * .35); double cost0 = ring * .35; if (cost0 >= best) return pick; if (reach > 0 && new Vec3(to.X - home.X, 0, to.Z - home.Z).Length > reach - .15) continue; foreach (var u in tried) if (Math.Abs(u.X - to.X) < 0.3 && Math.Abs(u.Z - to.Z) < 0.3) cost0 += 2; double y = here.Y; bool ok = true; int n = (int)Math.Ceiling(ring * .35 / .12); for (int i = 1; i <= n && ok; i++) { var p = here + (to - here) * (i / (double)n); double f = probe.Floor(new(p.X, y, p.Z)); ok = double.IsFinite(f) && Math.Abs(f - y) < .33 && probe.Fits(new(p.X, f, p.Z), me.M.Eye + .12); y = f; } if (!ok) continue;
+                foreach (int lean in rig.Lean ? new[] { 0, -1, 1 } : new[] { 0 }) foreach (bool cr in rig.Crouch ? new[] { false, true } : new[] { false }) { double cost = cost0 + Math.Abs(lean - sim.Lean) * .4 + (cr ? .8 : 0); if (cost >= best) continue; probe.Foot = new(to.X, y, to.Z); probe.Lean = lean; probe.Crouch = cr ? 1 : 0; var eye = probe.Eye(sim.Yaw); probe.Lean = 0; probe.Crouch = 0; if (sim.ClearPoint(w, eye, t + lead) is not { } c || (c - goalAt).Length > 1e-6 && (cost += 1) >= best) continue; best = cost; pick = (to.X, to.Z, lean, cr); }
+            }
+        return pick;
     }
     bool Danger(Vec3 foot, double t) { for (double a = 0; a <= 1.0; a += 0.1) { foreach (var b in sim.O!.Props) if (b.Hazard && b.Contains(foot + Vec3.Up, sim.LocalT(t) + a, 0.45)) return true; foreach (var b in sim.O.Arena) if (b.Hazard && b.Contains(foot + Vec3.Up, t + a, 0.45)) return true; } return false; }
     bool Inside(Vec3 e, double t) { foreach (var b in sim.O!.Arena) if (!b.Ghost && b.Contains(e, t, 0.05)) return true; foreach (var b in sim.O.Props) if (!b.Ghost && b.Contains(e, sim.LocalT(t), 0.05)) return true; return false; }

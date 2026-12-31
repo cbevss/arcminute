@@ -1,0 +1,4530 @@
+{
+ "schema": "arcminute.siege-map/1",
+ "id": "border",
+ "name": "Border",
+ "about": "Border is a compact two-floor customs building with no basement. Many floors and ceilings are soft and two staircases join the floors, so the team that owns the second floor usually decides the fight for any site below it. Outside balconies give attackers a fast way up.",
+ "version": "June 2025 Siege X version of the March 2021 layout",
+ "floors": [
+  {
+   "id": "1F",
+   "name": "First floor",
+   "rooms": [
+    {
+     "name": "Workshop",
+     "alt": [],
+     "note": "Bomb room beside the Ventilation Room, with an outside wall."
+    },
+    {
+     "name": "Ventilation Room",
+     "alt": [
+      "Vents",
+      "Ventilation"
+     ],
+     "note": "Bomb room next to Workshop."
+    },
+    {
+     "name": "Server Room",
+     "alt": [
+      "Server"
+     ],
+     "note": "Small room by Workshop, with a window toward the Parking Lot."
+    },
+    {
+     "name": "Bathroom",
+     "alt": [],
+     "note": "Bomb room, made larger in 2021, with an outside window."
+    },
+    {
+     "name": "Tellers",
+     "alt": [],
+     "note": "Bomb room next to the Bathroom, behind a soft wall."
+    },
+    {
+     "name": "Main Lobby",
+     "alt": [
+      "Lobby"
+     ],
+     "note": "Central hall between Tellers, Workshop and the Central Stairs."
+    },
+    {
+     "name": "Passport Check",
+     "alt": [
+      "Passport"
+     ],
+     "note": "South room with soft walls into Customs Inspection."
+    },
+    {
+     "name": "Waiting Room",
+     "alt": [],
+     "note": "Room below the interior balcony."
+    },
+    {
+     "name": "Customs Inspection",
+     "alt": [
+      "Customs"
+     ],
+     "note": "Bomb room under the Security Room."
+    },
+    {
+     "name": "Customs Desk",
+     "alt": [],
+     "note": "Between Customs Inspection and the hallway, also under the Security Room."
+    },
+    {
+     "name": "Supply Room",
+     "alt": [
+      "Supply"
+     ],
+     "note": "Bomb room next to Customs Inspection."
+    },
+    {
+     "name": "Detention",
+     "alt": [],
+     "note": "Small room between Tellers and the Customs side."
+    },
+    {
+     "name": "Exit Hallway",
+     "alt": [
+      "Exit"
+     ],
+     "note": "Hallway on the Customs side that leads to the East Stairs."
+    },
+    {
+     "name": "Central Stairs",
+     "alt": [
+      "Main Stairs"
+     ],
+     "note": "Stairs in the middle of the building."
+    },
+    {
+     "name": "East Stairs",
+     "alt": [
+      "Metal Stairs in some guides"
+     ],
+     "note": "Stairs on the east side."
+    }
+   ]
+  },
+  {
+   "id": "2F",
+   "name": "Second floor",
+   "rooms": [
+    {
+     "name": "Armory Lockers",
+     "alt": [
+      "Armory",
+      "Lockers"
+     ],
+     "note": "Bomb room on the west side, with a wall to the West Balcony."
+    },
+    {
+     "name": "Archives",
+     "alt": [],
+     "note": "Bomb room next to Armory Lockers."
+    },
+    {
+     "name": "Armory Desk",
+     "alt": [
+      "Desk"
+     ],
+     "note": "Small room by the Armory."
+    },
+    {
+     "name": "Offices",
+     "alt": [
+      "Office"
+     ],
+     "note": "Joined to Archives since 2021."
+    },
+    {
+     "name": "Fountain",
+     "alt": [],
+     "note": "Hallway outside Archives, with soft walls."
+    },
+    {
+     "name": "Main Hallway",
+     "alt": [],
+     "note": "Joins Fountain, the Central Stairs and the Security Room."
+    },
+    {
+     "name": "Security Room",
+     "alt": [
+      "CCTV",
+      "CC"
+     ],
+     "note": "South room with two hatches down to the Customs side."
+    },
+    {
+     "name": "Break Room",
+     "alt": [],
+     "note": "East room at the end of the interior balcony."
+    },
+    {
+     "name": "Interior Balcony",
+     "alt": [
+      "Inside balcony"
+     ],
+     "note": "Walkway above the Waiting Room, added in 2021."
+    },
+    {
+     "name": "West Balcony",
+     "alt": [],
+     "note": "Outside balcony by the Armory wall."
+    },
+    {
+     "name": "East Balcony",
+     "alt": [],
+     "note": "Outside balcony by Offices, with stairs from the ground since 2021."
+    },
+    {
+     "name": "South Balcony",
+     "alt": [],
+     "note": "Outside balcony on the Break Room and Security side."
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": "Customs Inspection",
+   "to": "Security Room",
+   "kind": "hatch",
+   "note": "Drops into the bomb room."
+  },
+  {
+   "from": "Customs Desk",
+   "to": "Security Room",
+   "kind": "hatch",
+   "note": "The second Security hatch, just outside the bomb room."
+  },
+  {
+   "from": "Waiting Room",
+   "to": "Interior Balcony",
+   "kind": "above",
+   "note": "The balcony is open to the room below."
+  },
+  {
+   "from": "Central Stairs",
+   "to": "Main Hallway",
+   "kind": "stairs",
+   "note": "The shortest way between the floors."
+  },
+  {
+   "from": "East Stairs",
+   "to": "Interior Balcony",
+   "kind": "stairs",
+   "note": "The balcony joins these stairs to the Break Room."
+  }
+ ],
+ "spawns": [
+  "East Vehicle Entrance",
+  "Valley",
+  "West Vehicle Exit"
+ ],
+ "sites": [
+  {
+   "id": "border-armory-archives",
+   "name": "Armory Lockers / Archives",
+   "floor": "2F",
+   "rooms": [
+    "Armory Lockers",
+    "Archives"
+   ],
+   "overview": "The only second floor site on Border. Attackers can climb to a balcony on either side of it, so the defence is stretched from the first minute. It is still a fair fight: attackers won 12 of the 31 pro rounds we reviewed, because the hallways inside give defenders many ways to come back.",
+   "key": [
+    "The Armory wall to the West Balcony. Opening it shows a bomb room from outside, so it gets reinforced and denied first.",
+    "Offices. Since 2021 it belongs to the Archives side and the East Balcony leads straight to it.",
+    "Fountain. This hallway joins both bomb rooms to the rest of the floor and is where most trades happen.",
+    "Security Room and Break Room. Defenders hide here to hit the hallway from behind.",
+    "Central Stairs. They come up next to the site, so a player on them can help either team at any time."
+   ],
+   "attack": {
+    "mistakes": [
+     "Five players on the West Balcony waiting for one wall.",
+     "Clearing Offices and leaving it, so the same defender comes back behind the plant.",
+     "Forgetting the Security Room because it looks far from the site."
+    ],
+    "counter": [
+     {
+      "if": "The Armory wall is electrified",
+      "do": "Hold noise there with one player and enter through Offices with four."
+     },
+     {
+      "if": "They hold Break Room and Security Room",
+      "do": "Take the Central Stairs with a trap and cut them off from the site."
+     },
+     {
+      "if": "They play on the first floor",
+      "do": "Take the whole site quietly, plant early and watch the two stairs."
+     }
+    ],
+    "plan": "Press from both balconies, take Offices and Fountain, then open the Armory wall. The balconies work together or not at all.",
+    "intel": "Drone Offices, Fountain and the Security Room. Those three tell you if the defence is close to the site or behind you.",
+    "entry": "Use the outside stairs to the East Balcony for Offices, and ropes or the West Balcony for the Armory side. Do not send all five to one of them.",
+    "utility": "Expect electricity on the Armory wall and slow gadgets in Offices. Clear Offices by hand and save the disablers for the wall.",
+    "breach": "The Armory wall from the West Balcony is the main breach. The Fountain walls are soft unless reinforced and give a second line into Archives.",
+    "vertical": "You can shoot up from the rooms below through the soft parts of the floor. The strip along the Armory outer walls is solid, so do not plan on it there.",
+    "flank": "The threats are Central Stairs and the way from Break Room through the Security Room. Close both with one gadget each.",
+    "time": "Be in Offices by 2:00 and at the wall by 1:15. The last forty seconds are for a plant with cover.",
+    "plant": "Plant in Armory Lockers just inside the opened wall, or in Archives on the Offices side if the wall never opens.",
+    "post": "Hold from the West Balcony and from Offices. Those two places see both doors into the site and are hard to rush.",
+    "switch": "If the wall stays shut, stop there and enter Archives from Offices and Fountain at the same time.",
+    "solo": "Take the East Balcony and hold the Offices window side. You pin a defender and stop the rotate, even if nobody joins you."
+   },
+   "defend": {
+    "walls": [
+     {
+      "what": "The Armory wall to the West Balcony",
+      "why": "It is the breach attackers plan their round around",
+      "who": "Kaid, Bandit or Mute"
+     },
+     {
+      "what": "The Archives wall to Fountain",
+      "why": "It stops a player in the hallway from seeing the whole room",
+      "who": "The Archives anchor"
+     },
+     {
+      "what": "The Armory wall toward the Security Room side",
+      "why": "It keeps a flanker from opening a third side",
+      "who": "The player near Armory Desk"
+     }
+    ],
+    "mistakes": [
+     "Two players looking out at the West Balcony at the start, where a rope swing can catch both.",
+     "Leaving Offices without a fight and then being squeezed into Archives.",
+     "Roaming on 1F with nobody on Central Stairs, so nobody can return."
+    ],
+    "adapt": [
+     {
+      "if": "They commit to East Balcony",
+      "do": "Hold Offices from Archives, let them enter and trade at the door."
+     },
+     {
+      "if": "They wait on both balconies",
+      "do": "Do not peek. Every ten seconds they stay outside helps you."
+     },
+     {
+      "if": "The wall is open and Offices is held",
+      "do": "Leave Armory Lockers and hold it from Armory Desk and Archives."
+     },
+     {
+      "if": "They attack from below",
+      "do": "Send the hallway player down Central Stairs, since only one or two will be there."
+     }
+    ],
+    "plan": "Hold Offices and Fountain first, deny the Armory wall, and keep one player far enough away to come from behind.",
+    "openings": "Open one way between Armory Lockers and Archives besides the door. Cut a low hole toward Armory Desk to watch the opened wall from the side.",
+    "hatches": "Close any hatch in the site floor that you do not plan to use. The two in the Security Room are far enough away to leave until last.",
+    "vertical": "Attackers can shoot up at you, and you can retreat down Central Stairs and shoot up at them. Keep moving when the floor starts to break.",
+    "intel": "A camera that sees the East Balcony stairs is worth more than one inside the site. Put the second near Central Stairs.",
+    "deny": "Protect the Armory wall until about 1:00. After that, the plant spot behind it matters more than the wall.",
+    "area": "Offices and Fountain are the narrow points. Place something at each, and keep one item for the inside of the Armory wall.",
+    "roam": "Break Room, Interior Balcony and Security Room form a loop around the site. One player can use it to appear in Fountain late.",
+    "anchor": "Hold Armory Desk or the inner corner of Archives. Do not stand where the balcony sees you after the breach.",
+    "late": "At thirty seconds, one player covers the opened wall, one covers Offices and the rest look for the planter.",
+    "retake": "Come from Fountain and Central Stairs in one moment. A lone push into Archives runs into the guns in Offices.",
+    "solo": "Play Armory Desk. You see the plant behind the wall, can reach Fountain and have the Security Room behind you."
+   },
+   "ops": {
+    "attack": [
+     {
+      "op": "thatcher",
+      "why": "He finds and disables what protects the Armory wall from the balcony."
+     },
+     {
+      "op": "hibana",
+      "why": "She opens the wall from the far end of the West Balcony."
+     },
+     {
+      "op": "zofia",
+      "why": "Stuns and small charges clear Offices from the East Balcony."
+     },
+     {
+      "op": "nomad",
+      "why": "Airjabs close Central Stairs and the way from Security Room."
+     },
+     {
+      "op": "capitao",
+      "why": "Fire pushes the anchor out of Armory Desk and smoke covers the plant."
+     },
+     {
+      "op": "amaru",
+      "why": "She can reach a second floor window before a defender has time to rotate."
+     }
+    ],
+    "defend": [
+     {
+      "op": "bandit",
+      "why": "He can trick the Armory wall and be in Fountain seconds later."
+     },
+     {
+      "op": "melusi",
+      "why": "Banshees at Offices and Fountain slow both sides."
+     },
+     {
+      "op": "jager",
+      "why": "His devices stop the grenades that clear Armory Desk."
+     },
+     {
+      "op": "warden",
+      "why": "He holds the wall through smoke when the plant starts."
+     },
+     {
+      "op": "vigil",
+      "why": "He walks the loop from Break Room without being seen by drones."
+     },
+     {
+      "op": "maestro",
+      "why": "An Evil Eye in Fountain watches the hallway and can hurt a breacher."
+     }
+    ]
+   },
+   "audio": [
+    {
+     "hear": "Footsteps on stairs outside, east side",
+     "means": "Someone is climbing to the East Balcony",
+     "do": "Hold Offices from Archives and tell the team it is not all west."
+    },
+    {
+     "hear": "A charge being placed outside the Armory",
+     "means": "The wall goes in a moment",
+     "do": "Leave the line of the wall and look from Armory Desk."
+    },
+    {
+     "hear": "Quiet steps from the Security Room",
+     "means": "It is a flanker, or your own roamer coming back",
+     "do": "Ask before you shoot, then watch Fountain."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Why should attackers not send everybody to the West Balcony?",
+     "options": [
+      "The Armory wall cannot be reinforced",
+      "Offices and Fountain stay free and defenders move safely",
+      "The balcony has no way back to the ground",
+      "The site is only visible from the east"
+     ],
+     "right": 1,
+     "why": "The site has two sides. Pressure on one lets defenders use the whole of the other."
+    },
+    {
+     "q": "Which rooms did the 2021 update connect to make the Archives side larger?",
+     "options": [
+      "Archives and the Security Room",
+      "Archives and Break Room",
+      "Archives and Offices",
+      "Armory Lockers and Fountain"
+     ],
+     "right": 2,
+     "why": "Ubisoft extended the Archives site into Offices, which is why the East Balcony matters so much."
+    },
+    {
+     "q": "You attack from below. Which part of this site cannot be shot out?",
+     "options": [
+      "The strip along the outer walls of the Armory",
+      "The floor of Offices",
+      "The whole of Archives",
+      "The Fountain hallway"
+     ],
+     "right": 0,
+     "why": "That part was made solid in the 2021 update."
+    },
+    {
+     "q": "The wall is open and you anchor. Which spot is best?",
+     "options": [
+      "Behind the lockers facing the opening",
+      "In Offices by the balcony door",
+      "On the Central Stairs",
+      "Armory Desk, looking across the opening"
+     ],
+     "right": 3,
+     "why": "From the side you see who enters, and the balcony does not see you."
+    },
+    {
+     "q": "A roamer in Break Room wants to return to the site. Which way does he normally pass?",
+     "options": [
+      "East Balcony and Offices",
+      "The Security Room and the hallway to Fountain",
+      "The West Balcony",
+      "Down the Security hatch"
+     ],
+     "right": 1,
+     "why": "This is the loop attackers have to close before they breach."
+    }
+   ],
+   "sense": [
+    {
+     "side": "attack",
+     "state": "1:15 left, 4 v 4. You hold Offices with two. The other two are on the West Balcony and the wall is open. Nobody knows where the roamer is.",
+     "ask": "How do you finish?",
+     "options": [
+      {
+       "do": "Plant in Armory Lockers now while Offices watches Archives",
+       "good": "You use both sides you own",
+       "bad": "Fountain may bring the roamer behind the planter",
+       "mark": 3
+      },
+      {
+       "do": "Offices clears Fountain first, then plant",
+       "good": "The back is safe",
+       "bad": "You use twenty seconds and may lose a trade",
+       "mark": 2
+      },
+      {
+       "do": "Offices enters Archives as a decoy, then plant",
+       "good": "They must look away from the wall",
+       "bad": "It can cost a player",
+       "mark": 2
+      },
+      {
+       "do": "Bring all four to the balcony",
+       "good": "Simple to coordinate",
+       "bad": "You hand back Offices and the rotate",
+       "mark": 0
+      }
+     ],
+     "more": "Whether Central Stairs or the Security Room has a trap.",
+     "flip": "If the roamer shows up in Fountain, the clear comes first."
+    },
+    {
+     "side": "defend",
+     "state": "0:55 left, 3 v 4. The Armory wall is open, you are in Armory Desk with a teammate. The third is in Break Room. Nobody has planted.",
+     "ask": "What is the best use of the player in Break Room?",
+     "options": [
+      {
+       "do": "Walk through the Security Room and wait near Fountain for the plant",
+       "good": "He arrives behind them at the right time",
+       "bad": "You two hold alone until then",
+       "mark": 3
+      },
+      {
+       "do": "Go down and come up Central Stairs",
+       "good": "They may not expect that side",
+       "bad": "It takes longer and may meet a trap",
+       "mark": 2
+      },
+      {
+       "do": "Rejoin you in Armory Desk",
+       "good": "Three guns on one opening",
+       "bad": "One grenade can hit all of you",
+       "mark": 1
+      },
+      {
+       "do": "Drop to 1F and wait to retake",
+       "good": "He is safe",
+       "bad": "He is too late for a plant with this little time",
+       "mark": 0
+      }
+     ],
+     "more": "Whether they already closed the hallway from Security Room.",
+     "flip": "With only two attackers alive, rejoin and hold together."
+    }
+   ],
+   "strategies": [
+    {
+     "id": "border-armory-archives-a-two-balconies",
+     "name": "Two Balconies",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "ranked",
+     "level": 2,
+     "evidence": "ranked",
+     "refs": [
+      "ss-west",
+      "bp-border"
+     ],
+     "turns": [
+      {
+       "if": "Offices holds longer than 1:30",
+       "do": "Open the wall first and let them choose which side to leave."
+      },
+      {
+       "if": "The west pair is contested on the balcony",
+       "do": "Pull them down and bring them up through Offices."
+      }
+     ],
+     "say": [
+      "Offices clear, hallway is trapped.",
+      "Wall in three, Zofia goes with it."
+     ],
+     "mistakes": [
+      "Opening the wall when the east group is still outside.",
+      "Both groups going quiet after the breach."
+     ],
+     "bans": [
+      {
+       "op": "thatcher",
+       "swap": "brava",
+       "change": "Brava can turn a battery or claw with a drone, but she needs a hole or door for it."
+      },
+      {
+       "op": "hibana",
+       "swap": "ace",
+       "change": "Ace opens a larger hole and has to stand closer to the wall."
+      }
+     ],
+     "team": [
+      {
+       "op": "zofia",
+       "role": "entry",
+       "gear": "Claymore",
+       "also": "Enters Archives when the wall breaks",
+       "job": "Clear Offices from the East Balcony",
+       "prep": "Drone Offices for shields and mines",
+       "early": "Climb the outside stairs and stun the first corner",
+       "mid": "Break the soft wall toward Fountain",
+       "late": "Swing into Archives on the count",
+       "say": "Offices is mine, going Archives",
+       "alt": "ash",
+       "swap": "Ash clears gadgets faster and has no stun for the corner"
+      },
+      {
+       "op": "nomad",
+       "role": "flank",
+       "gear": "Breach Charge",
+       "also": "Second player through Offices with Zofia",
+       "job": "Close Fountain and the Central Stairs side",
+       "prep": "Drone the Security Room for a roamer",
+       "early": "Follow Zofia and check the Offices door",
+       "mid": "Airjab the hallway toward the stairs",
+       "late": "Hold Fountain from the Offices side",
+       "say": "Airjab in the hallway, it is still there",
+       "alt": "gridlock",
+       "swap": "Trax cover the hallway floor and tell you less about who came"
+      },
+      {
+       "op": "hibana",
+       "role": "breach",
+       "gear": "Claymore",
+       "also": "Watches both ends of the balcony for a runout",
+       "job": "Open the Armory wall from the West Balcony",
+       "prep": "Look at the wall from inside with a drone",
+       "early": "Place the claymore on the balcony and wait",
+       "mid": "Fire when Thatcher says the wall is clear",
+       "late": "Hold the opening toward Armory Desk",
+       "say": "Pellets on, stand back from the wall",
+       "alt": "ace",
+       "swap": "Ace throws at the same wall and saves one device for a denial"
+      },
+      {
+       "op": "thatcher",
+       "role": "support",
+       "gear": "Breach Charge",
+       "also": "Carries the defuser on the west side",
+       "job": "Find and disable the denial on the wall",
+       "prep": "Drone Armory Lockers and count the players",
+       "early": "Reach the West Balcony and scan the wall",
+       "mid": "Pulse the gadget as the east group starts",
+       "late": "Enter with smoke from Capitão and plant",
+       "say": "Battery on the left panel, pulsing",
+       "alt": "twitch",
+       "swap": "Twitch destroys the gadget, and her drone has to be in the Armory"
+      },
+      {
+       "op": "capitao",
+       "role": "flex",
+       "gear": "Impact EMP Grenade",
+       "also": "EMPs a gadget if Thatcher is dead",
+       "job": "Burn the anchor and smoke the plant",
+       "prep": "Send a drone to Armory Desk and leave it",
+       "early": "Hold the East Balcony while Offices is cleared",
+       "mid": "Fire a burning bolt at Armory Desk",
+       "late": "Put smoke between Archives and the planter",
+       "say": "Fire on the desk, smoke next",
+       "alt": "glaz",
+       "swap": "Glaz smokes the plant himself and shoots through it, with no fire"
+      }
+     ],
+     "basis": "The guides support opening the Armory wall while the east side is pressed. The five, the order and the timings are ours.",
+     "summary": "Pin Offices from the East Balcony, take it, then open the Armory wall from the west and plant between the two groups.",
+     "needs": "Two groups that wait for each other. One count for the breach.",
+     "prep": "Drone Offices, Fountain and the Armory wall for electricity.",
+     "early": "Zofia, Nomad and Capitão go east. Hibana and Thatcher go west and stay low.",
+     "mid": "Clear Offices. Nomad closes the hallway toward Central Stairs.",
+     "late": "Open the wall while Zofia enters Archives. Plant inside Armory Lockers.",
+     "beat": "Win Offices early with two defenders and only leave one for the wall.",
+     "planb": "Capitão smokes Fountain and the team plants in Archives from Offices.",
+     "why": "Zofia clears rooms, Hibana and Thatcher own the wall, Nomad protects the hallway and Capitão moves the last anchor.",
+     "weak": "Two small groups can be beaten one after the other.",
+     "good": "Best against teams that anchor three in the site."
+    },
+    {
+     "id": "border-armory-archives-a-offices-together",
+     "name": "Offices Together",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "beginner",
+     "level": 1,
+     "evidence": "original",
+     "refs": [],
+     "turns": [
+      {
+       "if": "Offices is full of gadgets",
+       "do": "Let Sledge open its wall and clear from the side."
+      },
+      {
+       "if": "Someone flanks through Security Room",
+       "do": "Jackal turns, the others keep the entry."
+      }
+     ],
+     "say": [
+      "Offices clear, two hold Fountain.",
+      "Planting on the Offices side."
+     ],
+     "mistakes": [
+      "Standing in a line on the outside stairs.",
+      "Going into Armory Lockers for a kill when Archives is already yours."
+     ],
+     "bans": [
+      {
+       "op": "sledge",
+       "swap": "buck",
+       "change": "Buck opens walls from range, so stay further from the corner."
+      },
+      {
+       "op": "lion",
+       "swap": "dokkaebi",
+       "change": "The payload moves them instead of freezing them, so enter right after it goes off."
+      }
+     ],
+     "team": [
+      {
+       "op": "blackbeard",
+       "role": "entry",
+       "gear": "Claymore",
+       "also": "Breaks a soft wall when a door is trapped",
+       "job": "Walk first into Offices behind the shield",
+       "prep": "Drone the Offices door and first corner",
+       "early": "Lead on the outside stairs and hold the door",
+       "mid": "Push the corner and stop at the Archives door",
+       "late": "Stand between Armory Lockers and the planter",
+       "say": "Shield in the door, he is left",
+       "alt": "montagne",
+       "swap": "Montagne covers more and cannot shoot back, so keep close"
+      },
+      {
+       "op": "sledge",
+       "role": "second",
+       "gear": "Stun Grenade",
+       "also": "Opens the wall between Offices and Fountain",
+       "job": "Trade Blackbeard and open soft walls",
+       "prep": "Drone Fountain and look for a crossfire",
+       "early": "Hold the ground until all are up, then follow",
+       "mid": "Break one low hole into Archives",
+       "late": "Stun Archives, enter and clear the right side",
+       "say": "Hole into Archives, one is moving",
+       "alt": "buck",
+       "swap": "Buck does it from a step behind and keeps more distance"
+      },
+      {
+       "op": "lion",
+       "role": "intel",
+       "gear": "Frag Grenade",
+       "also": "Holds the Fountain door with Jackal",
+       "job": "Scan for Offices and for Archives",
+       "prep": "Count how many defenders leave the site",
+       "early": "Scan when the group reaches the balcony",
+       "mid": "Scan again before the Archives entry",
+       "late": "Frag the way from Armory Lockers",
+       "say": "Scan is out, hold them still",
+       "alt": "solid-snake",
+       "swap": "Snake reads Archives by radar and gives no reason to stand still"
+      },
+      {
+       "op": "jackal",
+       "role": "flank",
+       "gear": "Smoke Grenade",
+       "also": "Second drone for the Offices entry",
+       "job": "Guard the back and find the roamer",
+       "prep": "Drone the Security Room and Break Room",
+       "early": "Watch the foot of the outside stairs",
+       "mid": "Scan prints in Offices or Fountain",
+       "late": "Hold Fountain until the defuser is down",
+       "say": "Prints lead to Break Room",
+       "alt": "nomad",
+       "swap": "Airjabs hold Fountain alone and free her gun for Archives"
+      },
+      {
+       "op": "finka",
+       "role": "support",
+       "gear": "Smoke Grenade",
+       "also": "Revives a downed teammate with a boost",
+       "job": "Boost the push and plant the defuser",
+       "prep": "Drone Archives and leave the drone under a shelf",
+       "early": "Boost the group at the Offices door",
+       "mid": "Stay behind the wall with the defuser",
+       "late": "Smoke the Armory side and plant by Offices",
+       "say": "Boost, plant in five",
+       "alt": "thermite",
+       "swap": "Thermite opens a reinforced Fountain wall but gives no health"
+      }
+     ],
+     "basis": "Our own plan. It uses the outside stairs to the East Balcony, which Ubisoft added in 2021.",
+     "summary": "Five players climb the same stairs, clear Offices, enter Archives and plant there. No hard breach is needed.",
+     "needs": "A drone in front of the group at every door.",
+     "prep": "Drone Offices and Archives. Ignore the Armory side.",
+     "early": "Spawn together and take the East Balcony. One watches the ground behind you.",
+     "mid": "Clear Offices, then hold Fountain with two.",
+     "late": "Enter Archives, close the door to Armory Lockers with a gun and plant near Offices.",
+     "beat": "Hold the Offices door from Archives and break the group with one grenade or mine.",
+     "planb": "Go down the outside stairs, enter 1F and come up Central Stairs with a scan.",
+     "why": "Sledge clears walls and gadgets, Blackbeard takes the first shot, Lion and Jackal find people and Finka helps the push.",
+     "weak": "Defenders who hear all five on one side can stack Archives.",
+     "good": "Good against teams that reinforce the west and leave Offices to one player."
+    },
+    {
+     "id": "border-armory-archives-a-zero-on-the-clock",
+     "name": "Zero on the Clock",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "coordinated",
+     "level": 3,
+     "evidence": "adaptation",
+     "refs": [
+      "m6141-1-6"
+     ],
+     "turns": [
+      {
+       "if": "They push out at 1:00 because nothing happens",
+       "do": "Hold angles and take the free fight."
+      },
+      {
+       "if": "You are down to three",
+       "do": "Attack earlier, at one minute, from two sides only."
+      }
+     ],
+     "say": [
+      "Nobody goes in before thirty five.",
+      "Wall, Offices, Fountain, now."
+     ],
+     "mistakes": [
+      "Somebody getting bored and peeking Archives at 1:20.",
+      "Starting the plant without a player in Fountain."
+     ],
+     "bans": [
+      {
+       "op": "twitch",
+       "swap": "flores",
+       "change": "Flores clears with explosive drones, so send them before 1:00."
+      },
+      {
+       "op": "kali",
+       "swap": "ace",
+       "change": "Ace opens the wall loudly and does not shoot gadgets from far away."
+      }
+     ],
+     "team": [
+      {
+       "op": "twitch",
+       "role": "support",
+       "gear": "Smoke Grenade",
+       "also": "Planter for the last fifteen seconds",
+       "job": "Remove gadgets and carry the defuser",
+       "prep": "Hide a shock drone in Archives",
+       "early": "Destroy what slows Offices and Fountain",
+       "mid": "Keep the second drone near the Armory wall",
+       "late": "Smoke the opening and plant inside it",
+       "say": "Fountain is clean, no gadgets left",
+       "alt": "flores",
+       "swap": "Flores has few drones, so choose the Fountain gadget first"
+      },
+      {
+       "op": "kali",
+       "role": "flex",
+       "gear": "Smoke Grenade",
+       "also": "Holds the West Balcony against runouts",
+       "job": "Break the denial on the Armory wall",
+       "prep": "Look for the gadget line from a drone",
+       "early": "Take a long line over the West Balcony",
+       "mid": "Fire a lance at the wall when the denial shows",
+       "late": "Hold the opening from distance during the plant",
+       "say": "Lance through, denial is down",
+       "alt": "thatcher",
+       "swap": "Thatcher switches it off for a short time, so breach at once"
+      },
+      {
+       "op": "maverick",
+       "role": "breach",
+       "gear": "Claymore",
+       "also": "Watches the outside stairs with a claymore",
+       "job": "Open the wall late and quietly",
+       "prep": "Check which wall panels are doubled",
+       "early": "Stay under the West Balcony until 1:15",
+       "mid": "Cut the top line, then stop",
+       "late": "Finish the opening on the call",
+       "say": "Top line is cut, waiting",
+       "alt": "hibana",
+       "swap": "Hibana needs only seconds, so keep her away until 0:40"
+      },
+      {
+       "op": "nokk",
+       "role": "clear",
+       "gear": "Frag Grenade",
+       "also": "Finds the roamer in Break Room",
+       "job": "Attack Fountain from the Security Room",
+       "prep": "Drone the Interior Balcony and Break Room",
+       "early": "Enter from the South Balcony without noise",
+       "mid": "Clear Break Room and hold the hallway",
+       "late": "Frag Fountain and enter behind the wall breach",
+       "say": "Security is empty, I am behind them",
+       "alt": "iq",
+       "swap": "IQ finds the gadget in the next room but walks with normal noise"
+      },
+      {
+       "op": "iana",
+       "role": "entry",
+       "gear": "Impact EMP Grenade",
+       "also": "Holds Offices during the slow part",
+       "job": "Enter Archives from Offices at the end",
+       "prep": "Drone Offices once and save the other drone",
+       "early": "Send the first hologram into Offices",
+       "mid": "Hold the door and send another for information",
+       "late": "Send the hologram first, then follow it into Archives",
+       "say": "Two in Archives, one desk",
+       "alt": "striker",
+       "swap": "Striker can bring stun and frag but must drone for herself"
+      }
+     ],
+     "basis": "The round shows Fnatic planting with four seconds left through Twitch, with Nomad also taking two kills. How they moved is not in the log. The plan is ours.",
+     "summary": "Spend the round removing gadgets and roamers, then attack from three sides in the last thirty seconds.",
+     "needs": "Discipline. At least four players alive at 0:40.",
+     "prep": "Mark every gadget you can. Keep two drones alive for the end.",
+     "early": "Take the Security Room and Break Room first, away from the site.",
+     "mid": "Kali and Twitch remove devices. Nøkk waits in the Security Room side.",
+     "late": "At 0:35 open the wall, enter from Offices and push Fountain. Plant in Armory Lockers.",
+     "beat": "Keep one gadget for the last twenty seconds and hold the planter, not the doors.",
+     "planb": "If the wall is denied, use the last charge on it as noise and plant in Archives.",
+     "why": "Twitch and Kali clear gadgets for free, Maverick opens the wall in silence, Nøkk hits from inside and Iana checks rooms without risk.",
+     "weak": "No time for a second try.",
+     "good": "Good against setups full of gadgets that need a fast attack to be useful."
+    },
+    {
+     "id": "border-armory-archives-d-east-toll",
+     "name": "Pay at Offices",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "ranked",
+     "level": 2,
+     "evidence": "ranked",
+     "refs": [
+      "bp-border",
+      "alviran-border"
+     ],
+     "turns": [
+      {
+       "if": "They open the wall first",
+       "do": "Rook goes to Armory Desk and Melusi stays east."
+      },
+      {
+       "if": "Vigil is found early",
+       "do": "He goes down to 1F and comes back by Central Stairs."
+      }
+     ],
+     "say": [
+      "Offices, three of them, falling to Archives.",
+      "Desk is mine, watch Fountain."
+     ],
+     "mistakes": [
+      "Holding the East Balcony window from inside Offices.",
+      "Vigil starting a fight in Break Room at 2:30."
+     ],
+     "bans": [
+      {
+       "op": "bandit",
+       "swap": "kaid",
+       "change": "A claw protects the wall alone, so Kaid can help in Archives."
+      },
+      {
+       "op": "melusi",
+       "swap": "ela",
+       "change": "Ela's mines give one easy fight each and no warning after that."
+      }
+     ],
+     "team": [
+      {
+       "op": "bandit",
+       "role": "deny",
+       "gear": "Nitro Cell",
+       "also": "Rotates to Fountain after two tricks",
+       "job": "Keep the Armory wall closed until 1:00",
+       "prep": "Reinforce the wall and wire both panels",
+       "early": "Stand beside the wall, not in front",
+       "mid": "Trick once, then move to Armory Desk",
+       "late": "Nitro the inside of the opening",
+       "say": "They used two charges, wall still up",
+       "alt": "mute",
+       "swap": "Mute needs no timing, so he can stay in Armory Desk"
+      },
+      {
+       "op": "melusi",
+       "role": "area",
+       "gear": "Impact Grenade",
+       "also": "Second gun on the Offices door",
+       "job": "Slow Offices and the Fountain hallway",
+       "prep": "Banshees in Offices, Fountain and by the stairs",
+       "early": "Hold Archives and watch who slows down",
+       "mid": "Fall back and close the hole between the rooms",
+       "late": "Hold Archives against the Offices door",
+       "say": "Banshee in Offices, two of them",
+       "alt": "thunderbird",
+       "swap": "A station in Archives heals the first trade instead of slowing them"
+      },
+      {
+       "op": "rook",
+       "role": "anchor",
+       "gear": "Impact Grenade",
+       "also": "Opens the hole between the bomb rooms",
+       "job": "Trade in Offices, then anchor Armory Desk",
+       "prep": "Drop armour and make the rotation hole",
+       "early": "Hold Offices from the Archives door",
+       "mid": "Back up to Armory Desk after one fight",
+       "late": "Watch the open wall from the side",
+       "say": "I am hurt, desk is held",
+       "alt": "doc",
+       "swap": "Doc heals the one who traded and starts further back"
+      },
+      {
+       "op": "goyo",
+       "role": "flex",
+       "gear": "Bulletproof Camera",
+       "also": "Watches the outside stairs on camera",
+       "job": "Burn the plant and the Offices door",
+       "prep": "Canisters inside the Armory wall and near Offices",
+       "early": "Watch the camera on the East Balcony",
+       "mid": "Burn Offices when they step over the door",
+       "late": "Shoot the Armory canister as they plant",
+       "say": "Offices burning for ten seconds",
+       "alt": "smoke",
+       "swap": "Smoke needs to be close to the wall when the plant starts"
+      },
+      {
+       "op": "vigil",
+       "role": "roam",
+       "gear": "Bulletproof Camera",
+       "also": "Watches the Security Room on a camera",
+       "job": "Come back into Fountain at the end",
+       "prep": "Reinforce Fountain and leave by the hallway",
+       "early": "Stay in Break Room and break drones",
+       "mid": "Move to the Security Room when they take Offices",
+       "late": "Enter Fountain on the plant call",
+       "say": "One guards the hallway, taking him",
+       "alt": "alibi",
+       "swap": "Alibi leaves holograms in the hallway and is seen by drones"
+      }
+     ],
+     "basis": "The guides warn about the outside stairs and advise holding the wider floor. The five and the roles are ours.",
+     "summary": "Two defenders make Offices expensive, one protects the wall and one waits in the hallway behind.",
+     "needs": "A trade in Offices. Nobody fights there alone.",
+     "prep": "Reinforce the Armory wall and Archives to Fountain. Open a hole between the bomb rooms.",
+     "early": "Melusi and Rook hold Offices from Archives. Bandit sits at the wall.",
+     "mid": "Leave Offices after one trade and hold its door.",
+     "late": "Goyo burns the plant spot. Vigil arrives in Fountain.",
+     "beat": "Clear the Security loop first, then hit Offices with stun and smoke.",
+     "planb": "Leave both bomb rooms, hold Armory Desk and Fountain and retake.",
+     "why": "Melusi gives time, Rook survives trades, Bandit stops the wall, Goyo stops the plant and Vigil hits from behind.",
+     "weak": "Little intel beyond sound. Bandit must be alive for the breach.",
+     "good": "Good against balanced attacks from both balconies."
+    },
+    {
+     "id": "border-armory-archives-d-inside-voices",
+     "name": "Inside Voices",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "beginner",
+     "level": 1,
+     "evidence": "original",
+     "refs": [],
+     "turns": [
+      {
+       "if": "The wall opens",
+       "do": "The wall player goes to Armory Desk and calls who enters."
+      },
+      {
+       "if": "Traps in Offices are gone by 2:00",
+       "do": "Both Offices players step back into Archives."
+      }
+     ],
+     "say": [
+      "Trap hit in Offices, hold the door.",
+      "Wall open, do not cross it."
+     ],
+     "mistakes": [
+      "Everyone running toward the first sound.",
+      "Walking in front of the opened wall to reach a teammate."
+     ],
+     "bans": [
+      {
+       "op": "kapkan",
+       "swap": "lesion",
+       "change": "Mines go on the floor behind the door and return over time."
+      },
+      {
+       "op": "wamai",
+       "swap": "jager",
+       "change": "Jäger destroys the throw and has a limited number of uses each time."
+      }
+     ],
+     "team": [
+      {
+       "op": "kapkan",
+       "role": "area",
+       "gear": "Barbed Wire",
+       "also": "Holds Fountain together with Doc later on",
+       "job": "Trap the doors in and around Offices",
+       "prep": "Traps on the East Balcony door and the Archives door",
+       "early": "Wait in Archives for the sound",
+       "mid": "Move a trap to the Fountain door",
+       "late": "Hold Fountain from inside the site",
+       "say": "First trap gone, he is weak",
+       "alt": "frost",
+       "swap": "Mats go under a window or behind a door and hold one player"
+      },
+      {
+       "op": "thorn",
+       "role": "anchor2",
+       "gear": "Deployable Shield",
+       "also": "Watches the door between both bombs",
+       "job": "Deny the ground behind the Armory wall",
+       "prep": "Set the shield in Archives facing the Offices door",
+       "early": "Hold Offices from the wall of Archives",
+       "mid": "Throw a shell in the doorway after the trap",
+       "late": "Leave the last shell where they plant",
+       "say": "Shell by the wall, stay out",
+       "alt": "tachanka",
+       "swap": "Tachanka burns the plant spot from Armory Desk instead"
+      },
+      {
+       "op": "mute",
+       "role": "deny",
+       "gear": "Bulletproof Camera",
+       "also": "Looks after the Security side door",
+       "job": "Keep drones out and slow the breach",
+       "prep": "Jam the wall twice and the Fountain door once",
+       "early": "Stay in Armory Lockers away from the wall",
+       "mid": "Go to Armory Desk before the wall opens",
+       "late": "Shoot across the opening from the desk",
+       "say": "Drone stuck in Fountain",
+       "alt": "kaid",
+       "swap": "Kaid stops the wall better and lets every drone in"
+      },
+      {
+       "op": "wamai",
+       "role": "projectile",
+       "gear": "Deployable Shield",
+       "also": "Uses the shield to watch Fountain",
+       "job": "Catch grenades thrown at the desk",
+       "prep": "One disc near the wall, one at Armory Desk",
+       "early": "Sit behind the shield in Archives",
+       "mid": "Add a disc on the side that is loud",
+       "late": "Catch the plant smoke if you still can",
+       "say": "Disc took the grenade",
+       "alt": "solis",
+       "swap": "Solis tells you what they hold but stops no grenade"
+      },
+      {
+       "op": "doc",
+       "role": "anchor",
+       "gear": "Bulletproof Camera",
+       "also": "Fifth gun wherever two are fighting",
+       "job": "Heal teammates and hold the Fountain door",
+       "prep": "Set a camera that sees the outside stairs",
+       "early": "Hold Fountain and keep the monitor ready",
+       "mid": "Heal whoever the wall group loses first",
+       "late": "Bring back one player if he is down",
+       "say": "You are healed, stay in cover",
+       "alt": "rook",
+       "swap": "Rook gives his help before the round and can look at his door"
+      }
+     ],
+     "basis": "Our own plan. It uses short distances inside the site and no difficult roam.",
+     "summary": "All five stay between Armory Desk, the bomb rooms and Fountain. Traps speak first, players shoot second.",
+     "needs": "Clear calls about which side is loud.",
+     "prep": "Reinforce the Armory wall, Fountain and the Security side. Put traps in Offices.",
+     "early": "Watch traps and cameras. No one looks out of a window.",
+     "mid": "Hold doors in pairs: two for Offices, two for Fountain, one for the wall.",
+     "late": "Wamai and Thorn protect the plant spot. Stay two and two.",
+     "beat": "Destroy the traps from the East Balcony and wait until they lose patience.",
+     "planb": "Leave Archives, hold Armory Lockers from the desk and both sides of the door.",
+     "why": "Kapkan and Thorn slow the doors, Mute keeps drones out, Wamai saves gadgets and Doc heals anyone.",
+     "weak": "No pressure behind the attackers, so they can take their time.",
+     "good": "Good for groups that are still learning the map or play without voice."
+    },
+    {
+     "id": "border-armory-archives-d-empty-seconds",
+     "name": "Empty Seconds",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "coordinated",
+     "level": 3,
+     "evidence": "adaptation",
+     "refs": [
+      "m6157-2-5"
+     ],
+     "turns": [
+      {
+       "if": "They rush one room",
+       "do": "That player leaves early and the next room gets a second gun."
+      },
+      {
+       "if": "They stand outside until 1:00",
+       "do": "Stay where you are. You are winning."
+      }
+     ],
+     "say": [
+      "Leaving Break, thirty seconds paid.",
+      "Time is ours, nobody swings."
+     ],
+     "mistakes": [
+      "Swinging for a kill with twenty seconds left.",
+      "Leaving a room before anyone has even droned it."
+     ],
+     "bans": [
+      {
+       "op": "ela",
+       "swap": "fenrir",
+       "change": "Fenrir's mines can be switched on for the last thirty seconds."
+      },
+      {
+       "op": "castle",
+       "swap": "aruni",
+       "change": "Gates delay the same doors and do not block your own return."
+      }
+     ],
+     "team": [
+      {
+       "op": "ela",
+       "role": "roam",
+       "gear": "Barbed Wire",
+       "also": "Trades with Castle in Offices if needed",
+       "job": "Delay Break Room and the Security Room",
+       "prep": "Mines at Break Room, Interior Balcony and the hallway",
+       "early": "Hold Break Room from the Security side",
+       "mid": "Walk back to Fountain and leave a mine",
+       "late": "Hold Fountain and do not swing",
+       "say": "Mine in Break, leaving now",
+       "alt": "skopos",
+       "swap": "Skopós can leave one shell in Break Room and return to the other"
+      },
+      {
+       "op": "lesion",
+       "role": "shallow",
+       "gear": "Bulletproof Camera",
+       "also": "Covers Ela's way back to Fountain",
+       "job": "Delay the Security Room and stairs",
+       "prep": "Mines at Central Stairs and the South Balcony door",
+       "early": "Hold the Security Room without peeking",
+       "mid": "Add mines in the hallway as you leave",
+       "late": "Hold Central Stairs from the hallway above",
+       "say": "Mine on Central, one coming up",
+       "alt": "melusi",
+       "swap": "Banshees slow a whole group and make a sound you can use"
+      },
+      {
+       "op": "mute",
+       "role": "anchor",
+       "gear": "Nitro Cell",
+       "also": "Last gun on the opened wall",
+       "job": "Hold Armory Desk to the last second",
+       "prep": "Jam the wall and one Offices door",
+       "early": "Stay out of sight at Armory Desk",
+       "mid": "Do not move when the wall opens",
+       "late": "Nitro the plant only when it starts",
+       "say": "I am still at the desk, twenty seconds",
+       "alt": "bandit",
+       "swap": "Bandit holds the wall longer but must stand nearer to it"
+      },
+      {
+       "op": "castle",
+       "role": "flex",
+       "gear": "Proximity Alarm",
+       "also": "Listens to the East Balcony door",
+       "job": "Close Offices and Fountain in turn",
+       "prep": "Panel the Offices door and one Fountain door",
+       "early": "Hold Offices from behind the panel",
+       "mid": "Close Archives when Offices is given up",
+       "late": "Hold the last panel from the side",
+       "say": "Offices panel broken, going back",
+       "alt": "azami",
+       "swap": "Barriers can be placed later, one for each room you leave"
+      },
+      {
+       "op": "valkyrie",
+       "role": "intel",
+       "gear": "Impact Grenade",
+       "also": "Free player for the loud side",
+       "job": "Say when each room should be left",
+       "prep": "Cameras outside, in Fountain and in the Security Room",
+       "early": "Stay in Archives and use the cameras",
+       "mid": "Move to the side with fewer cameras",
+       "late": "Call the planter and stop watching",
+       "say": "They are three east, hold ten more",
+       "alt": "echo",
+       "swap": "Echo sees fewer rooms, and Yokai can interrupt the last plant"
+      }
+     ],
+     "basis": "The round shows FURIA defending here until time ran out, with Mute winning a one against one and Ela taking two kills. Positions are ours.",
+     "summary": "Never lose more than one room every thirty seconds, and make every fight about time and not kills.",
+     "needs": "Players who give ground on command.",
+     "prep": "Reinforce the Armory wall and Fountain. Prepare exits from each room.",
+     "early": "Hold the Security Room, Break Room and Offices with one player each.",
+     "mid": "At 2:00 leave Break Room, at 1:30 the Security Room and at 1:00 Offices.",
+     "late": "Four in the site and one on Central Stairs. Do not leave cover.",
+     "beat": "Ignore the outer rooms, close them with traps and enter Offices at once.",
+     "planb": "If you lose two rooms at once, pull everyone inside and play the crossfire on the wall.",
+     "why": "Ela and Lesion delay rooms, Mute and Castle close doors and Valkyrie tells you when to move.",
+     "weak": "Fast hits that skip the outer rooms.",
+     "good": "Good against slow, careful teams and late in close matches."
+    }
+   ]
+  },
+  {
+   "id": "border-workshop-vent",
+   "name": "Workshop / Ventilation Room",
+   "floor": "1F",
+   "rooms": [
+    "Workshop",
+    "Ventilation Room"
+   ],
+   "overview": "A first floor site with a soft ceiling over much of it and an outside wall behind it. Attackers want the Armory side of 2F, then a breach at ground level. Our pro sample is close to even, with attackers winning 10 of the 22 rounds, and most rounds turn on whether the defence keeps a player upstairs.",
+   "key": [
+    "The Armory, Archives and Offices side of 2F. From there attackers open the ceiling and defenders shoot whoever tries.",
+    "The Workshop outer wall. It is the breach that turns pressure from above into a plant.",
+    "Server Room. It sits beside Workshop, so it is both an extra entry and a safe corner for an anchor.",
+    "Main Lobby. It joins the site, Tellers and the Central Stairs, and every defender coming back crosses it.",
+    "Central Stairs. Whoever holds them decides if the upstairs player can still help."
+   ],
+   "attack": {
+    "mistakes": [
+     "Opening the ceiling with nobody at the wall. The defenders step aside and step back.",
+     "Waiting beside the outer wall for two minutes where a runout can catch you.",
+     "Planting in the Ventilation Room when only Workshop is covered from above."
+    ],
+    "counter": [
+     {
+      "if": "Three defenders fight for 2F",
+      "do": "Hit the site at once with three. Two anchors cannot watch the wall, the windows and the lobby."
+     },
+     {
+      "if": "They hide in Server Room",
+      "do": "Burn or frag that corner through the wall opening before anyone steps in."
+     },
+     {
+      "if": "The Ventilation Room is empty",
+      "do": "Take it quietly and use the door between the two bombs as your breach."
+     }
+    ],
+    "plan": "Take 2F first, open the ceiling, and breach Workshop from outside when the anchors have moved. Keep one player on each staircase side.",
+    "intel": "Drone Archives and Offices before the site. An empty second floor means five defenders under a soft ceiling, and you should use that.",
+    "entry": "Climb the East Balcony stairs or use the West Balcony. At ground level, stay near the Workshop wall and the Ventilation windows without entering early.",
+    "utility": "The outer wall is often denied and the windows trapped. Clear gadgets from above through the holes you make.",
+    "breach": "Open the Workshop outer wall. If you cannot tell which panel is best, drone the inside first, because benches block part of the view.",
+    "vertical": "Open a line over each door of the site, not over the middle. Check the exact spots in a custom game, since guides do not agree on which room is above which.",
+    "flank": "The defence returns by Central Stairs into Main Lobby or by East Stairs. One trap upstairs and one in the lobby is enough.",
+    "time": "2F should be yours at 1:45. If it is not, switch to the ground plan and stop paying upstairs.",
+    "plant": "Plant in Workshop just behind the opened wall, covered from outside and from the ceiling.",
+    "post": "Stay outside the wall and above. The retake enters from Main Lobby and Server Room, and both are visible from the holes.",
+    "switch": "If the wall is denied for good, go through the Ventilation Room windows while the ceiling group keeps Workshop busy.",
+    "solo": "Take the East Balcony and stay in Offices. You pull defenders upstairs, find the roam and can shoot down later."
+   },
+   "defend": {
+    "walls": [
+     {
+      "what": "The Workshop outer wall",
+      "why": "It turns a ceiling attack into a plant",
+      "who": "Bandit, Kaid or Mute"
+     },
+     {
+      "what": "The Ventilation Room outer side",
+      "why": "It has windows already and should not get a second opening",
+      "who": "The Ventilation anchor"
+     },
+     {
+      "what": "The Main Lobby side, where a panel allows it",
+      "why": "It protects the bombs from an attack through the building",
+      "who": "The flexible player"
+     }
+    ],
+    "mistakes": [
+     "Holding the outer wall from inside a runout position and dying before the attack begins.",
+     "Leaving 2F without closing the way down, so they follow you to Main Lobby.",
+     "Standing still to shoot at a hole in the ceiling."
+    ],
+    "adapt": [
+     {
+      "if": "They skip 2F",
+      "do": "Bring the upstairs players down behind them through the lobby."
+     },
+     {
+      "if": "The ceiling opens over Workshop",
+      "do": "Move to the Ventilation Room and hold Workshop through the hole."
+     },
+     {
+      "if": "They come through the windows",
+      "do": "Hold them from the door between the rooms and keep Server Room for the retake."
+     },
+     {
+      "if": "Central Stairs is trapped",
+      "do": "Use the East Stairs, call it, and add ten seconds to your plan."
+     }
+    ],
+    "plan": "Contest the floor above for a minute, deny the outer wall and hold the site from its edges: Server Room, Main Lobby and the door between the bombs.",
+    "openings": "Join the two bomb rooms with a hole beside the door. Keep the way to Server Room clear so the anchor can leave Workshop.",
+    "hatches": "Guides mention a hatch above this site. Find it in a custom game and close it before you spend anything on the Security Room.",
+    "vertical": "Your best defence is a player in Archives or the Armory. If he is gone, shoot back up at the noise and move at once.",
+    "intel": "One camera on the outside of the Workshop wall and one near Offices show both halves of the attack.",
+    "deny": "Keep the wall shut until about 1:00. A breach later than that gives them one try only.",
+    "area": "Use fire or gas just inside the outer wall. Use mines or slows at the Ventilation windows, where feet land in the same place.",
+    "roam": "Hold Offices and Archives, then walk down Central Stairs before the last minute. East Stairs are the longer way round.",
+    "anchor": "Stand in Server Room or on the Main Lobby side of the Ventilation Room. The middle of both rooms belongs to the ceiling.",
+    "late": "With thirty seconds left, one player must be able to throw at the wall opening. The others should not look outside.",
+    "retake": "Enter Workshop from Server Room and from the Ventilation door together. Check the ceiling before you touch the defuser.",
+    "solo": "Hold Server Room. You are off the main line, near the plant and beside the lobby."
+   },
+   "ops": {
+    "attack": [
+     {
+      "op": "ram",
+      "why": "One machine opens a strip above the benches and breaks gadgets below."
+     },
+     {
+      "op": "ace",
+      "why": "He opens the outer wall from the open ground without standing at it."
+     },
+     {
+      "op": "twitch",
+      "why": "Her drone removes batteries behind the wall."
+     },
+     {
+      "op": "jackal",
+      "why": "He clears the upstairs defender this site depends on."
+     },
+     {
+      "op": "solid-snake",
+      "why": "From above he can tell which of the two rooms is empty."
+     },
+     {
+      "op": "fuze",
+      "why": "Cluster charges above the anchor force him out into Main Lobby."
+     }
+    ],
+    "defend": [
+     {
+      "op": "bandit",
+      "why": "He denies the outer wall and is steps from Server Room."
+     },
+     {
+      "op": "mute",
+      "why": "One jammer on the wall and one on a window door cover two problems."
+     },
+     {
+      "op": "smoke",
+      "why": "Gas stops the plant inside the wall opening."
+     },
+     {
+      "op": "azami",
+      "why": "She can close a window or a hole in the wall for a while."
+     },
+     {
+      "op": "pulse",
+      "why": "Below or above, he finds the players who stand on the soft floor."
+     },
+     {
+      "op": "thunderbird",
+      "why": "A station in Server Room heals the anchors who live under fire."
+     }
+    ]
+   },
+   "audio": [
+    {
+     "hear": "Heavy blows on the floor above",
+     "means": "A soft breacher is opening the ceiling",
+     "do": "Leave the middle of the room and warn who is upstairs."
+    },
+    {
+     "hear": "Glass on the Ventilation side",
+     "means": "Someone wants the windows, or wants you to look",
+     "do": "Hold from the door between the bombs and do not turn both guns."
+    },
+    {
+     "hear": "Steps in Main Lobby while your roamer is upstairs",
+     "means": "An attacker is already between you and Central Stairs",
+     "do": "Close Server Room and call for help from above."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What makes an attack from above dangerous here only if someone stands outside?",
+     "options": [
+      "The ceiling cannot be opened alone",
+      "Defenders can leave the holes unless the outer wall opens too",
+      "The hatch is outside",
+      "Nobody can plant from upstairs"
+     ],
+     "right": 1,
+     "why": "Vertical pressure moves people. The breach is what uses the space they leave."
+    },
+    {
+     "q": "Your 2F player wants to come down quickly. Which route puts him closest to the site?",
+     "options": [
+      "East Stairs and the Waiting Room",
+      "The Security hatch to Customs",
+      "Central Stairs and Main Lobby",
+      "The East Balcony stairs"
+     ],
+     "right": 2,
+     "why": "Central Stairs come out by Main Lobby, right next to the site."
+    },
+    {
+     "q": "Which room gives an anchor a corner outside both bomb rooms but beside Workshop?",
+     "options": [
+      "Detention",
+      "Waiting Room",
+      "Passport Check",
+      "Server Room"
+     ],
+     "right": 3,
+     "why": "Server Room is next to Workshop, so you are close to the plant and off the main line."
+    },
+    {
+     "q": "The outer wall is electrified and both disablers are dead. What next?",
+     "options": [
+      "Use the Ventilation windows while the ceiling group holds Workshop",
+      "Stand at the wall and wait for a mistake",
+      "Go to the Security Room and open its hatch",
+      "Give up 2F to attack the lobby with five"
+     ],
+     "right": 0,
+     "why": "You already own the ceiling. Another opening on the same site uses it, the others waste it."
+    }
+   ],
+   "sense": [
+    {
+     "side": "attack",
+     "state": "1:35 left, 5 v 4. You hold Archives and Offices. The ceiling is open. The outer wall is reinforced and your hard breacher is upstairs with you.",
+     "ask": "What do you do with the hard breacher?",
+     "options": [
+      {
+       "do": "Send him down outside with one cover player now",
+       "good": "The wall and ceiling will work together in time",
+       "bad": "Upstairs is left with three",
+       "mark": 3
+      },
+      {
+       "do": "Let him open a hatch or floor above and drop the site",
+       "good": "No walk and no wall",
+       "bad": "Dropping under defender guns is risky",
+       "mark": 2
+      },
+      {
+       "do": "Keep him upstairs and shoot until they move",
+       "good": "You take no risk",
+       "bad": "Nobody uses the space you make",
+       "mark": 1
+      },
+      {
+       "do": "Send him through the building to Main Lobby",
+       "good": "He may find a flank",
+       "bad": "He walks alone toward three defenders",
+       "mark": 0
+      }
+     ],
+     "more": "Whether the outer wall has electricity on it.",
+     "flip": "With 0:50 left, dropping from above is the only thing fast enough."
+    },
+    {
+     "side": "defend",
+     "state": "1:10 left, 4 v 4. You hold Server Room. The ceiling over Workshop is open and a charge is being placed on the outer wall. Bandit is in the Ventilation Room.",
+     "ask": "Which action helps most?",
+     "options": [
+      {
+       "do": "Stay in Server Room and call the moment they enter",
+       "good": "You keep the best retake angle",
+       "bad": "The wall will open",
+       "mark": 3
+      },
+      {
+       "do": "Bandit tries one trick at the wall",
+       "good": "It may cost their only charge",
+       "bad": "He is under the open ceiling while he does it",
+       "mark": 2
+      },
+      {
+       "do": "Smoke or fire just inside the wall as it opens",
+       "good": "It costs them ten seconds",
+       "bad": "You do not have it for the plant",
+       "mark": 2
+      },
+      {
+       "do": "Swing outside at the breacher",
+       "good": "He is busy and might die",
+       "bad": "Somebody is surely covering him",
+       "mark": 0
+      }
+     ],
+     "more": "How many attackers are upstairs and how many are outside.",
+     "flip": "If only one attacker is above, Bandit's trick becomes the best choice."
+    }
+   ],
+   "strategies": [
+    {
+     "id": "border-workshop-vent-a-ceiling-first",
+     "name": "Ceiling, Then Wall",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "ranked",
+     "level": 2,
+     "evidence": "ranked",
+     "refs": [
+      "ss-shop",
+      "alviran-border"
+     ],
+     "turns": [
+      {
+       "if": "The roam is bigger than two",
+       "do": "Ace fakes the wall early to pull one of them down."
+      },
+      {
+       "if": "Gridlock hears the lobby",
+       "do": "Hold Central Stairs with two and let Buck work alone."
+      }
+     ],
+     "say": [
+      "Second floor is ours, opening now.",
+      "Workshop is empty, blow the wall."
+     ],
+     "mistakes": [
+      "Buck opening the floor before Offices is safe.",
+      "Thatcher planting deep between the benches."
+     ],
+     "bans": [
+      {
+       "op": "buck",
+       "swap": "sledge",
+       "change": "Sledge makes larger holes, so watch that they do not see you."
+      },
+      {
+       "op": "jackal",
+       "swap": "lion",
+       "change": "Lion's scan freezes the roam but cannot follow it."
+      }
+     ],
+     "team": [
+      {
+       "op": "jackal",
+       "role": "clear",
+       "gear": "Smoke Grenade",
+       "also": "First player through the Offices door",
+       "job": "Find and remove the upstairs defender",
+       "prep": "Drone Offices, then the way to Fountain",
+       "early": "Climb the East Balcony stairs with Buck",
+       "mid": "Scan prints in Fountain and follow them",
+       "late": "Watch Central Stairs from the hallway above",
+       "say": "Prints go to the Armory",
+       "alt": "deimos",
+       "swap": "Deimos marks one player and hunts him, and others may slip away"
+      },
+      {
+       "op": "buck",
+       "role": "vertical",
+       "gear": "Stun Grenade",
+       "also": "Trades Jackal at the first door",
+       "job": "Open the floor above Workshop and its doors",
+       "prep": "Drone the Workshop to learn where people stand",
+       "early": "Hold the balcony door while Jackal enters",
+       "mid": "Shoot a line over the door to Main Lobby",
+       "late": "Hold the line above the plant",
+       "say": "Line open over the lobby door",
+       "alt": "sledge",
+       "swap": "Sledge opens by hand and can drop grenades through the hole"
+      },
+      {
+       "op": "gridlock",
+       "role": "flank",
+       "gear": "Frag Grenade",
+       "also": "Holds the second floor when others go down",
+       "job": "Cover Fountain and Central Stairs with Trax",
+       "prep": "Drone the Security Room for a flanker",
+       "early": "Follow the first pair into Offices",
+       "mid": "Trax the hallway from Security Room",
+       "late": "Hold the stairs and frag Main Lobby",
+       "say": "Trax are out, stairs are closed",
+       "alt": "nomad",
+       "swap": "Airjabs are single use, so put one lower on the stairs"
+      },
+      {
+       "op": "ace",
+       "role": "breach",
+       "gear": "Claymore",
+       "also": "Protects the outside pair against runouts",
+       "job": "Open the Workshop outer wall on Buck's call",
+       "prep": "Look for batteries behind the wall",
+       "early": "Put a claymore on the likely runout side",
+       "mid": "Move to the wall when the floor opens",
+       "late": "Throw at the wall and hold the left side",
+       "say": "Wall is open, left is clear",
+       "alt": "thermite",
+       "swap": "Thermite opens the whole panel but has to walk up to it"
+      },
+      {
+       "op": "thatcher",
+       "role": "support",
+       "gear": "Breach Charge",
+       "also": "Second gun for the outside pair",
+       "job": "Clear the wall and plant the defuser",
+       "prep": "Drone the Ventilation windows for traps",
+       "early": "Scan the wall from outside and count gadgets",
+       "mid": "Pulse the wall when Buck calls the room empty",
+       "late": "Enter and plant right behind the opening",
+       "say": "Two gadgets on it, pulsing now",
+       "alt": "brava",
+       "swap": "Brava must send a drone inside to turn the gadget"
+      }
+     ],
+     "basis": "The guides support 2F control, an open ceiling and then ground pressure. The five and the timings are ours.",
+     "summary": "Take the second floor with three, open lines above the site and breach Workshop from outside with two.",
+     "needs": "2F by 1:45 and a quiet pair outside.",
+     "prep": "Drone Archives, Offices and the inside of the Workshop wall.",
+     "early": "Jackal, Buck and Gridlock climb the East Balcony. Ace and Thatcher stay in cover on the ground.",
+     "mid": "Buck opens the floor. Jackal clears toward Central Stairs.",
+     "late": "Ace opens the wall. Thatcher plants under Buck's eyes.",
+     "beat": "Send two down early and hit the outside pair with a runout.",
+     "planb": "Drop into the Ventilation Room through a hole or hatch and plant there.",
+     "why": "Buck and Jackal win the top, Gridlock keeps it, and Ace with Thatcher makes the wall safe.",
+     "weak": "The ground pair is only two people for half the round.",
+     "good": "Best when defenders send one player upstairs and leave three on site."
+    },
+    {
+     "id": "border-workshop-vent-a-window-and-wall",
+     "name": "Window and Wall",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "beginner",
+     "level": 1,
+     "evidence": "original",
+     "refs": [],
+     "turns": [
+      {
+       "if": "The wall is denied",
+       "do": "The wall group stays noisy and the window group enters with smoke."
+      },
+      {
+       "if": "Someone shoots down from 2F windows",
+       "do": "Finka's group moves under the balcony and Blitz enters early."
+      }
+     ],
+     "say": [
+      "Windows ready. Wall ready. Go.",
+      "I hold the door between, plant."
+     ],
+     "mistakes": [
+      "Entering a window with a trap under it because the drone was skipped.",
+      "Stopping in the Ventilation Room with five players."
+     ],
+     "bans": [
+      {
+       "op": "ying",
+       "swap": "glaz",
+       "change": "Glaz enters with smoke and holds the lobby door from outside."
+      },
+      {
+       "op": "blitz",
+       "swap": "blackbeard",
+       "change": "Blackbeard walks in with the shield and can break the wall beside the window."
+      }
+     ],
+     "team": [
+      {
+       "op": "blitz",
+       "role": "entry",
+       "gear": "Breach Charge",
+       "also": "Holds the lobby door with the shield",
+       "job": "Enter first on the window side",
+       "prep": "Drone the floor below each Ventilation window",
+       "early": "Wait under the windows with Ying",
+       "mid": "Break the glass and draw the first shots",
+       "late": "Enter and flash the player at the door",
+       "say": "Door player is flashed",
+       "alt": "montagne",
+       "swap": "Montagne is safer in the window but blinds nobody"
+      },
+      {
+       "op": "ying",
+       "role": "second",
+       "gear": "Smoke Grenade",
+       "also": "Plants when Blitz has the door",
+       "job": "Blind the Ventilation Room for the entry",
+       "prep": "Drone the space behind the shelves",
+       "early": "Stay behind Blitz and count your candelas",
+       "mid": "Roll one candela through the window",
+       "late": "Follow the flash and clear the right side",
+       "say": "Candela in, two seconds",
+       "alt": "fuze",
+       "swap": "Fuze sends charges through the barricade and you wait until they end"
+      },
+      {
+       "op": "hibana",
+       "role": "breach",
+       "gear": "Claymore",
+       "also": "Shoots at runouts beside the wall",
+       "job": "Open the Workshop wall as the windows break",
+       "prep": "Drone Workshop and look for a jammer or battery",
+       "early": "Put a claymore near the runout side",
+       "mid": "Fire the pellets when the windows break",
+       "late": "Hold the opening and shoot into the site",
+       "say": "Wall open, bench side is clear",
+       "alt": "thermite",
+       "swap": "Thermite makes a full door, so the group can enter that way"
+      },
+      {
+       "op": "finka",
+       "role": "support",
+       "gear": "Stun Grenade",
+       "also": "Moves to the wall group if it loses someone",
+       "job": "Boost both groups for the entry",
+       "prep": "Drone Server Room and leave it there",
+       "early": "Watch the balcony windows above the wall group",
+       "mid": "Boost on the count of one",
+       "late": "Stun Server Room and hold its door",
+       "say": "Boost, everybody go",
+       "alt": "lion",
+       "swap": "Lion scans on the count, so defenders cannot turn"
+      },
+      {
+       "op": "zero",
+       "role": "intel",
+       "gear": "Claymore",
+       "also": "Watches the windows after the plant",
+       "job": "Look through the wall before the breach",
+       "prep": "Pick a wall for the first camera",
+       "early": "Fire a camera into Workshop from outside",
+       "mid": "Tell Hibana where the anchors stand",
+       "late": "Fire another camera toward Main Lobby",
+       "say": "One behind the bench, one in Server",
+       "alt": "iq",
+       "swap": "IQ sees gadgets through the wall and not people"
+      }
+     ],
+     "basis": "Our own plan. It stays outside and uses the Ventilation windows and the Workshop wall named in the guides.",
+     "summary": "Two groups press the window side and the wall side from the ground, and enter on one count.",
+     "needs": "Simple timing. Nobody enters alone.",
+     "prep": "Drone both bomb rooms and note who watches the windows.",
+     "early": "Split three and two outside. Stay low and watch for runouts.",
+     "mid": "Break the windows, open the wall and wait two seconds.",
+     "late": "Enter together. Plant in Workshop with one player holding the door between the rooms.",
+     "beat": "Runouts at the start, or a player upstairs shooting down at the outside groups.",
+     "planb": "Move both groups to Main Lobby and enter through the building.",
+     "why": "Hibana opens the wall, Ying and Blitz win the first second, Finka makes the push sturdy and Zero sees behind walls.",
+     "weak": "It ignores the second floor, so a defender above can hurt it.",
+     "good": "Good as a fast change after two slow rounds."
+    },
+    {
+     "id": "border-workshop-vent-a-bench-press",
+     "name": "Bench Press",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "coordinated",
+     "level": 3,
+     "evidence": "adaptation",
+     "refs": [
+      "m6157-2-10"
+     ],
+     "turns": [
+      {
+       "if": "The hunted player runs to the site",
+       "do": "Follow him down Central Stairs and attack from Main Lobby."
+      },
+      {
+       "if": "Noor or a nitro waits for the shield",
+       "do": "Send bees and a payload first."
+      }
+     ],
+     "say": [
+      "Tracking him, he is near Fountain.",
+      "Shield in, plant behind me."
+     ],
+     "mistakes": [
+      "Deimos hunting so far away that nobody can trade him.",
+      "Blackbeard planting while the ceiling is still held by a defender."
+     ],
+     "bans": [
+      {
+       "op": "blackbeard",
+       "swap": "osa",
+       "change": "Osa sets the shield down and is free to shoot from beside it."
+      },
+      {
+       "op": "deimos",
+       "swap": "jackal",
+       "change": "Jackal needs prints first, so the hunt starts later."
+      }
+     ],
+     "team": [
+      {
+       "op": "deimos",
+       "role": "clear",
+       "gear": "Frag Grenade",
+       "also": "Comes down behind the site at the end",
+       "job": "Kill or push away the 2F defender",
+       "prep": "Send a drone to Archives to identify a target",
+       "early": "Enter through Offices and send the tracker",
+       "mid": "Hunt with Grim one room behind you",
+       "late": "Go down Central Stairs and frag Main Lobby",
+       "say": "He is running toward the stairs",
+       "alt": "nokk",
+       "swap": "Nøkk gets close without noise but must find him by herself"
+      },
+      {
+       "op": "grim",
+       "role": "flank",
+       "gear": "Impact EMP Grenade",
+       "also": "EMPs the outer wall from above or outside",
+       "job": "Close the ways out of 2F",
+       "prep": "Drone Fountain and the Central Stairs door",
+       "early": "Enter by the West Balcony side",
+       "mid": "Fire bees at the top of Central Stairs",
+       "late": "Hold the lobby door from the ceiling hole",
+       "say": "Bees on the stairs, one marked",
+       "alt": "capitao",
+       "swap": "Capitão blocks the stairs with fire, which stops and does not track"
+      },
+      {
+       "op": "dokkaebi",
+       "role": "intel",
+       "gear": "Breach Charge",
+       "also": "Shoots down through soft floor after the clear",
+       "job": "Move the anchors and cut their cameras",
+       "prep": "Count roamers in the last seconds of prep",
+       "early": "Send a payload when Deimos meets his target",
+       "mid": "Open a small hole with the charge near the stairs",
+       "late": "Send the next one as the wall opens",
+       "say": "Two phones burning in site",
+       "alt": "lion",
+       "swap": "Lion's scan stops the anchors, which suits the shield too"
+      },
+      {
+       "op": "thermite",
+       "role": "breach",
+       "gear": "Smoke Grenade",
+       "also": "Follows close behind Blackbeard into Workshop",
+       "job": "Open the Workshop wall in one try",
+       "prep": "Look for jammers or batteries from a drone",
+       "early": "Stay with Blackbeard in outside cover",
+       "mid": "Place the charge when the EMP or payload is out",
+       "late": "Smoke the lobby door behind the shield",
+       "say": "Charge on, shield ready",
+       "alt": "ace",
+       "swap": "Ace throws from cover and may need two devices for a wide opening"
+      },
+      {
+       "op": "blackbeard",
+       "role": "entry",
+       "gear": "Claymore",
+       "also": "Breaks a soft inner wall for a new angle",
+       "job": "Enter first and plant behind the shield",
+       "prep": "Drone the path from the wall to the bench",
+       "early": "Guard Thermite outside against a runout",
+       "mid": "Put the claymore on the outside flank",
+       "late": "Walk in, turn to Server Room and plant",
+       "say": "I am in, holding Server side",
+       "alt": "blitz",
+       "swap": "Blitz enters faster, then Thermite should plant"
+      }
+     ],
+     "basis": "The round shows FURIA planting through Blackbeard with 50 seconds left, Deimos taking three kills and Dokkaebi two. The route and order are ours.",
+     "summary": "Hunt the roam with Deimos and payloads, then walk the shield through the wall and plant with time left.",
+     "needs": "Trust in the shield and a hunter who trades.",
+     "prep": "Mark the upstairs player on a drone. Find denial on the wall.",
+     "early": "Deimos, Dokkaebi and Grim take 2F by both balconies.",
+     "mid": "Deimos hunts, Grim holds the hallway, and the wall group prepares.",
+     "late": "Thermite opens the wall, Blackbeard enters first and plants behind the shield.",
+     "beat": "Keep the roamer near a teammate and answer the hunt with two guns.",
+     "planb": "Plant in the Ventilation Room with Grim's bees covering Main Lobby.",
+     "why": "Deimos and Grim remove the roam, Dokkaebi moves anchors, Thermite opens and the shield holds the plant.",
+     "weak": "Only one hard breacher and no disabler. Dokkaebi or a grenade must deal with denial.",
+     "good": "Good against teams built around one strong player on 2F."
+    },
+    {
+     "id": "border-workshop-vent-d-upstairs-first",
+     "name": "Upstairs First",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "ranked",
+     "level": 2,
+     "evidence": "ranked",
+     "refs": [
+      "ss-hold",
+      "alviran-border"
+     ],
+     "turns": [
+      {
+       "if": "They stay outside",
+       "do": "Oryx comes down early and holds Server Room."
+      },
+      {
+       "if": "The upstairs pair is split",
+       "do": "The one closer to Central Stairs leaves at once."
+      }
+     ],
+     "say": [
+      "Offices lost, coming down Central.",
+      "Pulse has one above the bench."
+     ],
+     "mistakes": [
+      "The pair leaving by different stairs.",
+      "Smoke using gas for the ceiling."
+     ],
+     "bans": [
+      {
+       "op": "bandit",
+       "swap": "kaid",
+       "change": "The claw needs no presence, so Kaid can hold Server Room."
+      },
+      {
+       "op": "smoke",
+       "swap": "goyo",
+       "change": "The canister sits by the wall and can be found by drones."
+      }
+     ],
+     "team": [
+      {
+       "op": "oryx",
+       "role": "roam",
+       "gear": "Barbed Wire",
+       "also": "Holds Server Room if they skip upstairs",
+       "job": "Fight for Offices and leave alive",
+       "prep": "Wire the Offices door and open Archives",
+       "early": "Hold Offices with Alibi in Archives",
+       "mid": "Dash across Fountain to Central Stairs",
+       "late": "Enter Workshop from the Main Lobby side",
+       "say": "One hurt in Offices, leaving",
+       "alt": "vigil",
+       "swap": "Vigil hides from drones and walks, so he should start leaving earlier"
+      },
+      {
+       "op": "alibi",
+       "role": "shallow",
+       "gear": "Observation Blocker",
+       "also": "Trades whoever chases Oryx into Fountain",
+       "job": "Confuse attackers entering from the East Balcony",
+       "prep": "Holograms in Offices and near the Archives door",
+       "early": "Hold Archives and watch who shoots a hologram",
+       "mid": "Go down with Oryx, not after him",
+       "late": "Hold Main Lobby behind a hologram",
+       "say": "They shot the one in Offices",
+       "alt": "ela",
+       "swap": "Ela's mines give Oryx an easy fight and are used up quickly"
+      },
+      {
+       "op": "pulse",
+       "role": "intel",
+       "gear": "Nitro Cell",
+       "also": "Third gun in Main Lobby when needed",
+       "job": "Find people above and at the wall",
+       "prep": "Reinforce the lobby side and open the wall between the bombs",
+       "early": "Stay in the Ventilation Room and scan up",
+       "mid": "Tell the pair how many are around them",
+       "late": "Nitro the ceiling or the planter",
+       "say": "Three above me near Archives",
+       "alt": "solis",
+       "swap": "Solis shows gadgets and drones above but not players"
+      },
+      {
+       "op": "bandit",
+       "role": "deny",
+       "gear": "Barbed Wire",
+       "also": "Last gun in Workshop before it falls",
+       "job": "Keep the Workshop outer wall shut",
+       "prep": "Battery the outer wall and keep one spare",
+       "early": "Listen for the charge from Server Room",
+       "mid": "Trick once if the ceiling is still closed",
+       "late": "Hold the opening from Server Room",
+       "say": "Charge gone, they need another",
+       "alt": "mute",
+       "swap": "A jammer holds the wall and lets him stay in Server Room"
+      },
+      {
+       "op": "smoke",
+       "role": "area",
+       "gear": "Proximity Alarm",
+       "also": "Watches the Ventilation windows by alarm",
+       "job": "Gas the plant behind the wall",
+       "prep": "Put alarms under the Ventilation windows",
+       "early": "Hold the door between the rooms",
+       "mid": "Fall back to the Ventilation Room when it is loud above",
+       "late": "Gas the opening, then the bench",
+       "say": "Gas on the opening, wait",
+       "alt": "tachanka",
+       "swap": "Tachanka burns the same floor and needs to see it"
+      }
+     ],
+     "basis": "The guides say vertical control decides this site. The five and when to leave are ours.",
+     "summary": "Keep two defenders on the Armory side of 2F until 1:15, and make the outer wall slow.",
+     "needs": "The upstairs pair must cover each other and leave together.",
+     "prep": "Reinforce the Workshop outer wall and the Main Lobby side. Close the hatch above if there is one.",
+     "early": "Oryx and Alibi hold Archives and Offices. Bandit, Smoke and Pulse stay below.",
+     "mid": "Trade once upstairs, then go down Central Stairs.",
+     "late": "Smoke denies the opening and Pulse looks through the ceiling.",
+     "beat": "Close Central Stairs early and make the pair fight without an exit.",
+     "planb": "Keep Pulse in Main Lobby and turn the round into a retake.",
+     "why": "Oryx and Alibi slow the top, Pulse takes over from below, Bandit holds the wall and Smoke the plant.",
+     "weak": "If the pair dies fast, the site is open from above.",
+     "good": "Good against slow teams that always start on 2F."
+    },
+    {
+     "id": "border-workshop-vent-d-quiet-corners",
+     "name": "Quiet Corners",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "beginner",
+     "level": 1,
+     "evidence": "original",
+     "refs": [],
+     "turns": [
+      {
+       "if": "Main Lobby is attacked",
+       "do": "The lobby player goes into the Ventilation Room and calls it."
+      },
+      {
+       "if": "No one is above",
+       "do": "One player goes up Central Stairs to look, then returns."
+      }
+     ],
+     "say": [
+      "Window trap hit, one inside.",
+      "Plant in Workshop, burn it."
+     ],
+     "mistakes": [
+      "Crossing Workshop to help a friend in the lobby.",
+      "Two players sharing Server Room."
+     ],
+     "bans": [
+      {
+       "op": "frost",
+       "swap": "kapkan",
+       "change": "Traps on the window frames hurt at once but hold nobody."
+      },
+      {
+       "op": "tachanka",
+       "swap": "smoke",
+       "change": "Smoke must be nearer to the opening when it matters."
+      }
+     ],
+     "team": [
+      {
+       "op": "frost",
+       "role": "area",
+       "gear": "Bulletproof Camera",
+       "also": "Watches the outer wall on camera",
+       "job": "Trap the windows of the Ventilation Room",
+       "prep": "Mats under two windows, one kept back",
+       "early": "Hold the door between the bombs",
+       "mid": "Move the spare mat to the Main Lobby door",
+       "late": "Finish trapped players and hold the door",
+       "say": "One in the mat, left window",
+       "alt": "kapkan",
+       "swap": "Traps on the frames hurt at once, so be close to finish it"
+      },
+      {
+       "op": "lesion",
+       "role": "intel",
+       "gear": "Observation Blocker",
+       "also": "Second check on the Main Lobby door",
+       "job": "Tell the team where feet land",
+       "prep": "Mines at the lobby door and below the third window",
+       "early": "Hold Main Lobby from the site side",
+       "mid": "Add mines at Central Stairs as they return",
+       "late": "Fall back to the Ventilation Room",
+       "say": "Mine in the lobby, one",
+       "alt": "melusi",
+       "swap": "Banshees slow the lobby door and also tell you when they are shot"
+      },
+      {
+       "op": "rook",
+       "role": "anchor",
+       "gear": "Nitro Cell",
+       "also": "Opens the wall between the two bombs",
+       "job": "Hold Server Room until the end",
+       "prep": "Drop armour and make the rotation hole",
+       "early": "Stay low in a Server Room corner",
+       "mid": "Listen for the wall and call it",
+       "late": "Throw the nitro behind the opened wall",
+       "say": "Server is safe, wall is loud",
+       "alt": "doc",
+       "swap": "Doc heals from Server Room and brings no blast for the plant"
+      },
+      {
+       "op": "mute",
+       "role": "deny",
+       "gear": "Bulletproof Camera",
+       "also": "Helps Lesion when the lobby is loud",
+       "job": "Slow the wall and the drones",
+       "prep": "Two jammers on the wall, one on the lobby door",
+       "early": "Hold the Ventilation Room side of the door",
+       "mid": "Leave Workshop alone when the wall opens",
+       "late": "Hold the plant from the doorway",
+       "say": "They are at the wall, jammed",
+       "alt": "bandit",
+       "swap": "Bandit's wire protects the wall and nothing stops drones"
+      },
+      {
+       "op": "tachanka",
+       "role": "flex",
+       "gear": "Deployable Shield",
+       "also": "Protects the door into the Ventilation Room",
+       "job": "Burn anyone who plants in Workshop",
+       "prep": "Shield in the Ventilation Room facing the hole",
+       "early": "Sit behind the shield and save fire",
+       "mid": "Watch Workshop through the rotation hole",
+       "late": "Fire at the opening when the plant starts",
+       "say": "Fire out, do not enter",
+       "alt": "goyo",
+       "swap": "Goyo decides the spot in prep, so choose inside the wall"
+      }
+     ],
+     "basis": "Our own plan. It uses the rooms beside the site so that players do not stand under the soft ceiling.",
+     "summary": "Nobody anchors in the middle. Hold Server Room, Main Lobby and the door between the bombs, and let traps guard the windows.",
+     "needs": "Everyone knows their corner and stays there.",
+     "prep": "Reinforce the outer wall. Open the wall between the bombs and trap the windows.",
+     "early": "Go to your corner. Use cameras for information.",
+     "mid": "When the ceiling opens, do not move into the rooms.",
+     "late": "Fire at the plant, then two enter together.",
+     "beat": "Clear Server Room first from the wall opening with a grenade.",
+     "planb": "Give up Workshop, keep the Ventilation Room and hold its two doors.",
+     "why": "Frost and Lesion watch the windows, Rook helps weak fights, Tachanka burns the plant and Mute slows the wall.",
+     "weak": "Passive. A careful team gets to 0:45 with five players.",
+     "good": "Good against windows and rushes from the ground."
+    },
+    {
+     "id": "border-workshop-vent-d-come-back-down",
+     "name": "Come Back Down",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "coordinated",
+     "level": 3,
+     "evidence": "adaptation",
+     "refs": [
+      "m9105-1-8"
+     ],
+     "turns": [
+      {
+       "if": "They wait and only plant at the end",
+       "do": "Group outside before the plant. The defuser timer is the same."
+      },
+      {
+       "if": "They leave a player on 2F",
+       "do": "Caveira deals with him before the push starts."
+      }
+     ],
+     "say": [
+      "They planted Workshop, all to the lobby.",
+      "Barrier down, disable now."
+     ],
+     "mistakes": [
+      "Fighting for the wall with three and having nobody to retake.",
+      "Starting the disable while a hole above is still watched."
+     ],
+     "bans": [
+      {
+       "op": "ela",
+       "swap": "thorn",
+       "change": "Shells hold the lobby during the retake and stun nobody."
+      },
+      {
+       "op": "azami",
+       "swap": "castle",
+       "change": "Castle cannot make cover beside the defuser, so use a shield from a teammate."
+      }
+     ],
+     "team": [
+      {
+       "op": "ela",
+       "role": "roam",
+       "gear": "Impact Grenade",
+       "also": "Clears Main Lobby for the retake",
+       "job": "Win the lobby door with mines",
+       "prep": "One mine in Offices, keep two",
+       "early": "Hold Offices and leave by Central Stairs",
+       "mid": "Put a mine at the lobby door after the plant",
+       "late": "Enter Workshop when the mine goes off",
+       "say": "Lobby is clear, mine ready",
+       "alt": "skopos",
+       "swap": "Skopós can leave a shell near the lobby and arrive by the other"
+      },
+      {
+       "op": "caveira",
+       "role": "roam",
+       "gear": "Proximity Alarm",
+       "also": "Finds the attacker who stayed upstairs",
+       "job": "Hunt attackers who are alone on 2F",
+       "prep": "Alarm at the top of Central Stairs",
+       "early": "Hide near Break Room and wait",
+       "mid": "Move to Archives when the site is breached",
+       "late": "Clear above the plant and call it safe",
+       "say": "Nobody above the bench now",
+       "alt": "vigil",
+       "swap": "Vigil can also hide from drones and gives no interrogation"
+      },
+      {
+       "op": "azami",
+       "role": "flex",
+       "gear": "Impact Grenade",
+       "also": "Holds Server Room for the retake",
+       "job": "Make bulletproof cover for the retake",
+       "prep": "Block one Ventilation window with a barrier",
+       "early": "Hold the door of the Ventilation Room",
+       "mid": "Fall back to Server Room after the breach",
+       "late": "Place a barrier between the opening and the defuser",
+       "say": "Barrier is up on the wall side",
+       "alt": "aruni",
+       "swap": "Gates slow the outside player but do not cover the disabler"
+      },
+      {
+       "op": "mute",
+       "role": "deny",
+       "gear": "Nitro Cell",
+       "also": "Disables the defuser when the room is clear",
+       "job": "Block drones that look for the retake",
+       "prep": "Jam the outer wall and Server Room door",
+       "early": "Stay in the site until the breach",
+       "mid": "Leave to the lobby and keep one jammer there",
+       "late": "Follow Azami in and start the disable",
+       "say": "Disabling, watch the wall",
+       "alt": "solis",
+       "swap": "Solis finds who still holds a drone, then he can disable"
+      },
+      {
+       "op": "maestro",
+       "role": "intel",
+       "gear": "Barbed Wire",
+       "also": "Hurts the planter with an eye",
+       "job": "See the plant and count who stays",
+       "prep": "Eyes in Workshop and the Ventilation Room",
+       "early": "Stay in Main Lobby near Central Stairs",
+       "mid": "Read the plant spot and call it",
+       "late": "Shock the wall side as the push begins",
+       "say": "Three left, one is outside",
+       "alt": "echo",
+       "swap": "Echo can delay the plant from the lobby and still call it"
+      }
+     ],
+     "basis": "The round shows FaZe losing the plant at 1:09, retaking the site and Mute disabling, with Ela taking three kills. The routes here are ours.",
+     "summary": "Play with three outside the site, let them plant early and retake from Central Stairs, Server Room and the lobby.",
+     "needs": "Three players alive and grouped within a few seconds of the plant.",
+     "prep": "Reinforce the outer wall, and the hatch above if there is one. Leave clear ways from Server Room and Main Lobby.",
+     "early": "Ela and Caveira hold 2F. Azami, Mute and Maestro delay the site.",
+     "mid": "Give up the site once they breach. No one dies for it.",
+     "late": "Azami covers the crossing, Ela comes from the lobby and Mute disables.",
+     "beat": "Clear the roam before you plant, with a trap at Central Stairs and one in the lobby.",
+     "planb": "If two roamers are cut off, hold Server Room and play for time.",
+     "why": "Ela wins doors, Caveira finds the player who watches from above, Azami makes cover for the disable, and Maestro and Mute give information.",
+     "weak": "If the group is late, the defuser finishes before the room is clear.",
+     "good": "Good against fast attacks that plant before they have cleared the roam."
+    }
+   ]
+  },
+  {
+   "id": "border-customs-supply",
+   "name": "Customs Inspection / Supply Room",
+   "floor": "1F",
+   "rooms": [
+    "Customs Inspection",
+    "Supply Room"
+   ],
+   "overview": "The site at the south of the first floor, right under the Security Room. Two hatches and two soft walls from Passport Check make Customs Inspection easy to look into, while the Supply Room stays more closed. It appears rarely in our pro sample, with attackers winning 1 of 5 rounds, so nobody should call it lost for the defence.",
+   "key": [
+    "The Security Room above. Its two hatches open into Customs Inspection and Customs Desk, so whoever holds it controls half the site.",
+    "The two soft walls from Passport Check. They give attackers the shortest breach and the best plant cover.",
+    "Customs Desk. It joins the bomb room to the hallway and has its own hatch, so it is never a safe corner.",
+    "Detention. It lies between Tellers and this site and is the quiet way in from the north.",
+    "East Stairs and the Interior Balcony. They link the Security side of 2F to the Waiting Room and are used by both teams to flank."
+   ],
+   "attack": {
+    "mistakes": [
+     "Dropping a hatch alone because the room below looks empty.",
+     "All five south of the site, so defenders walk back freely from Tellers.",
+     "Opening both Passport walls and losing the only cover the planter had."
+    ],
+    "counter": [
+     {
+      "if": "The Security Room is held by three",
+      "do": "Leave it, open Passport early and attack the two players below."
+     },
+     {
+      "if": "They sit in the Supply Room",
+      "do": "Plant against the Passport wall and hold the Supply door. They must come out to you."
+     },
+     {
+      "if": "Both hatches are electrified",
+      "do": "Shoot through the soft floor nearby if you find it, or breach at ground level first."
+     }
+    ],
+    "plan": "Take the Security Room, open the hatches or the Passport walls, and stop defenders from returning past Tellers and the East Stairs.",
+    "intel": "Drone the Security Room, Detention and Customs Desk. A defender in Detention can see your plant without anybody noticing him.",
+    "entry": "Climb to the South Balcony for the Security Room, and use the outside entrance by Passport Check. Hold the Tellers side with one player from the start.",
+    "utility": "Look for electricity on the Passport walls and hatches, and for traps in Customs Desk. Break what faces the Passport side first.",
+    "breach": "Open a Passport wall into Customs Inspection. If it is denied, the Security hatch over the same room is your second breach.",
+    "vertical": "From the Security Room, the two hatches give straight lines onto the site. Bullets alone do not take the Supply Room, so somebody must push it.",
+    "flank": "East Stairs, the Interior Balcony and Detention are the three ways back. Trap two and watch the third.",
+    "time": "The Security Room should be yours at 1:50. Open the Passport wall near 1:10 and plant before 0:35.",
+    "plant": "Plant in Customs Inspection against the opened Passport wall, away from the Supply Room door.",
+    "post": "Hold from Passport Check and the Security Room. Do not stay in Customs Desk, because the retake runs through it.",
+    "switch": "If the Security Room costs too much, go to Detention and Customs Desk from the north and use the Passport wall as a distraction.",
+    "solo": "Take the Security Room from the South Balcony and stay above the hatch. You are useful for the whole round without any call."
+   },
+   "defend": {
+    "walls": [
+     {
+      "what": "The two Passport Check walls",
+      "why": "They are the closest breach and the plant spot is right behind them",
+      "who": "Bandit, Kaid or Mute"
+     },
+     {
+      "what": "The Security hatch over Customs Inspection",
+      "why": "It opens straight above the bomb",
+      "who": "Whoever plays the Security Room"
+     },
+     {
+      "what": "The Security hatch over Customs Desk",
+      "why": "It lets attackers cut the bomb room from the hallway",
+      "who": "The Customs Desk anchor"
+     },
+     {
+      "what": "The Detention walls",
+      "why": "They stop an attack through Tellers from seeing the site",
+      "who": "The player in Detention"
+     }
+    ],
+    "mistakes": [
+     "Standing in the middle of Customs Inspection under a closed hatch and thinking it will stay closed.",
+     "Losing the Security Room and not telling the anchors.",
+     "Closing every part of the wall between Detention and the site, which ends your own return."
+    ],
+    "adapt": [
+     {
+      "if": "They take the Security Room fast",
+      "do": "Play the Supply Room, Detention and Waiting Room. Leave Customs Desk to mines."
+     },
+     {
+      "if": "They never go upstairs",
+      "do": "Bring the Security players down the East Stairs behind Passport Check."
+     },
+     {
+      "if": "They come from Tellers",
+      "do": "Hold Detention with two and keep the Passport walls closed."
+     },
+     {
+      "if": "A hatch opens but nobody drops",
+      "do": "Expect the wall next and get your denial ready."
+     }
+    ],
+    "plan": "Hold the Security Room or close its hatches, deny the Passport walls and keep one player in Detention who can come from behind.",
+    "openings": "Keep the door between Customs Inspection and the Supply Room usable. Leave one low hole in the Detention wall as your second way.",
+    "hatches": "Close both Security hatches in the first seconds if nobody will play above. If you do play above, one can stay open as your exit.",
+    "vertical": "Two players in the Security Room can defend the site through the hatches. If they lose it, do not stand under either hatch again.",
+    "intel": "Put one camera on the South Balcony side and another by Passport Check. Those are the two ways the attack always starts.",
+    "deny": "Electricity on the Passport walls comes first. A hatch can be watched with a gun, a wide open wall cannot.",
+    "area": "Use gas or fire against the Passport wall and mines in Customs Desk. The Supply Room rarely needs gadgets.",
+    "roam": "The loop is Break Room, Interior Balcony, East Stairs and Waiting Room. It leads back to the site without using the Central Stairs.",
+    "anchor": "The Supply Room door and Detention are better than the bomb room itself. From both you see the plant and no hatch sees you.",
+    "late": "At thirty seconds, look at the Passport wall only. Every good plant here needs it.",
+    "retake": "Come from the Supply Room and Detention together while someone keeps the Security hatch busy.",
+    "solo": "Hold Detention. You see one side of the site, can fall back to Tellers and are often forgotten."
+   },
+   "ops": {
+    "attack": [
+     {
+      "op": "thermite",
+      "why": "He opens a full Passport wall and gives the planter a wide view."
+     },
+     {
+      "op": "hibana",
+      "why": "One operator can open a hatch and still have pellets for a wall."
+     },
+     {
+      "op": "capitao",
+      "why": "Fire in Customs Desk and smoke at the Supply door protect the plant."
+     },
+     {
+      "op": "gridlock",
+      "why": "Trax on the East Stairs and in Detention slow both returns."
+     },
+     {
+      "op": "rauora",
+      "why": "A panel in the Supply Room door separates the bombs."
+     },
+     {
+      "op": "maverick",
+      "why": "He opens the Passport wall even when it is electrified."
+     }
+    ],
+    "defend": [
+     {
+      "op": "kaid",
+      "why": "One claw for the Passport walls and one for a hatch."
+     },
+     {
+      "op": "goyo",
+      "why": "A canister behind the Passport wall burns the usual plant."
+     },
+     {
+      "op": "mira",
+      "why": "A mirror in the Detention wall watches the site from outside it."
+     },
+     {
+      "op": "oryx",
+      "why": "He can climb back up through an open Security hatch."
+     },
+     {
+      "op": "valkyrie",
+      "why": "Cameras in Passport Check and on the balcony show the whole start."
+     },
+     {
+      "op": "clash",
+      "why": "She slows Customs Desk alone while the others hold the walls."
+     }
+    ]
+   },
+   "audio": [
+    {
+     "hear": "Steps above the bomb room",
+     "means": "Someone is in the Security Room and close to a hatch",
+     "do": "Go to the Supply Room door and look at the hatch from the side."
+    },
+    {
+     "hear": "Barricades breaking to the south",
+     "means": "They enter Passport Check",
+     "do": "Protect the walls and expect the breach there within a minute."
+    },
+    {
+     "hear": "Someone running through the Waiting Room",
+     "means": "A flank from the East Stairs, by either team",
+     "do": "Hold Customs Desk from a corner and ask for a call."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "How many confirmed hatches lead from the Security Room to this side of 1F?",
+     "options": [
+      "One, into the Supply Room",
+      "Two, into Customs Inspection and Customs Desk",
+      "One, into Detention",
+      "Two, into the Supply Room and Waiting Room"
+     ],
+     "right": 1,
+     "why": "Both are named in the map sources. The Supply Room is not directly under them."
+    },
+    {
+     "q": "What did the 2021 update do to the walls between Passport Check and Customs Inspection?",
+     "options": [
+      "It removed all soft walls",
+      "It doubled the soft walls",
+      "It cut the soft walls from four to two",
+      "It moved them to Detention"
+     ],
+     "right": 2,
+     "why": "With only two left, both teams know where the breach will come."
+    },
+    {
+     "q": "The Security Room is lost. Which spot is still good for an anchor?",
+     "options": [
+      "Customs Desk",
+      "The middle of Customs Inspection",
+      "Beside the Passport wall",
+      "The Supply Room door"
+     ],
+     "right": 3,
+     "why": "Both hatches look into other rooms, and from the door you still see the plant."
+    },
+    {
+     "q": "Which way back do attackers most often forget when they watch only the south?",
+     "options": [
+      "The South Balcony",
+      "Detention from the Tellers side",
+      "The ground outside Passport Check",
+      "The Security hatch"
+     ],
+     "right": 1,
+     "why": "Detention connects the site to the north part of the floor and looks harmless on a drone."
+    }
+   ],
+   "sense": [
+    {
+     "side": "attack",
+     "state": "1:05 left, 4 v 4. You own the Security Room and the Passport wall is open. One defender is in the Supply Room, one in Detention, two are missing.",
+     "ask": "Where does the defuser go?",
+     "options": [
+      {
+       "do": "Against the Passport wall, with one gun above and one on Detention",
+       "good": "Both known defenders are watched",
+       "bad": "The missing two may come up the East Stairs",
+       "mark": 3
+      },
+      {
+       "do": "Clear Detention first, then plant",
+       "good": "One less angle on the planter",
+       "bad": "It costs about fifteen seconds and warns the others",
+       "mark": 2
+      },
+      {
+       "do": "Clear the Supply Room first",
+       "good": "The bomb rooms are empty for the plant",
+       "bad": "He has a strong door and may win",
+       "mark": 1
+      },
+      {
+       "do": "Plant in Customs Desk by the hatch",
+       "good": "It is under your gun",
+       "bad": "It is not a bomb room, so the defuser cannot go there",
+       "mark": 0
+      }
+     ],
+     "more": "Whether the trap on the East Stairs has been triggered.",
+     "flip": "If the trap there has just gone off, plant at once."
+    },
+    {
+     "side": "defend",
+     "state": "1:30 left, 5 v 5. You and a teammate hold the Security Room. You hear two on the South Balcony and one breaking into Break Room.",
+     "ask": "Stay or leave?",
+     "options": [
+      {
+       "do": "One drops the open hatch now, one holds the door for ten seconds",
+       "good": "The site gets a gun and they still have to clear",
+       "bad": "The last one may be trapped",
+       "mark": 3
+      },
+      {
+       "do": "Both hold the room together",
+       "good": "A won fight here usually saves the site",
+       "bad": "You face three from two sides",
+       "mark": 2
+      },
+      {
+       "do": "Both leave by the hallway toward Central Stairs",
+       "good": "Both survive and can flank later",
+       "bad": "They get the hatches for free",
+       "mark": 2
+      },
+      {
+       "do": "Swing the South Balcony together",
+       "good": "You may catch them on ropes",
+       "bad": "The one in Break Room is behind you",
+       "mark": 0
+      }
+     ],
+     "more": "Whether the hatch is open and safe to use.",
+     "flip": "If all five were heard at Passport Check, hold the room and shoot down."
+    }
+   ],
+   "strategies": [
+    {
+     "id": "border-customs-supply-a-security-then-passport",
+     "name": "Security, Then Passport",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "ranked",
+     "level": 2,
+     "evidence": "ranked",
+     "refs": [
+      "ss-cc",
+      "alviran-border"
+     ],
+     "turns": [
+      {
+       "if": "The Security Room resists past 1:40",
+       "do": "Thermite opens early to pull a defender down."
+      },
+      {
+       "if": "Detention is active",
+       "do": "Finka comes down through the hatch and holds it."
+      }
+     ],
+     "say": [
+      "Security is ours, hatch next.",
+      "Passport is open, planting on the wall."
+     ],
+     "mistakes": [
+      "Ram opening the hatch and then leaving it to look for a fight.",
+      "Thermite standing in Passport Check in view of the Waiting Room."
+     ],
+     "bans": [
+      {
+       "op": "ram",
+       "swap": "buck",
+       "change": "Buck shoots through and around the hatch but needs a charge or teammate if it is reinforced."
+      },
+      {
+       "op": "thermite",
+       "swap": "ace",
+       "change": "Ace stays further from the wall and can open a hatch too."
+      }
+     ],
+     "team": [
+      {
+       "op": "ram",
+       "role": "vertical",
+       "gear": "Stun Grenade",
+       "also": "Second gun for the Security entry",
+       "job": "Break the Security floor and hold the hatch line",
+       "prep": "Drone the Security Room from the balcony door",
+       "early": "Climb to the South Balcony behind Finka",
+       "mid": "Send a machine over Customs Desk",
+       "late": "Watch the way from the Supply Room to the plant",
+       "say": "Machine is on the desk side",
+       "alt": "sledge",
+       "swap": "Sledge opens soft floor by hand and leaves hatches to the hard breach"
+      },
+      {
+       "op": "finka",
+       "role": "entry",
+       "gear": "Stun Grenade",
+       "also": "Drops the hatch if Detention is a problem",
+       "job": "Lead the entry into the Security Room",
+       "prep": "Drone Break Room for a crossfire",
+       "early": "Boost and stun before the door",
+       "mid": "Hold the hallway toward Central Stairs",
+       "late": "Drop or stay, whichever side is short",
+       "say": "Boost, going through the door",
+       "alt": "iana",
+       "swap": "Iana looks first with a hologram and enters slower"
+      },
+      {
+       "op": "gridlock",
+       "role": "flank",
+       "gear": "Impact EMP Grenade",
+       "also": "Throws an EMP at an electrified hatch",
+       "job": "Close the East Stairs and Interior Balcony",
+       "prep": "Drone the Interior Balcony for a roamer",
+       "early": "Enter through Break Room and clear it",
+       "mid": "Trax the top of the East Stairs",
+       "late": "Hold Break Room and listen to the Waiting Room",
+       "say": "East Stairs are full of Trax",
+       "alt": "nomad",
+       "swap": "Airjabs work on the balcony where the way is narrow"
+      },
+      {
+       "op": "thermite",
+       "role": "breach",
+       "gear": "Smoke Grenade",
+       "also": "Holds the Passport opening after the breach",
+       "job": "Open one Passport wall for the plant",
+       "prep": "Drone Passport and the inside of the wall",
+       "early": "Clear Passport Check together with Thatcher",
+       "mid": "Place on the panel further from the Supply Room",
+       "late": "Smoke the Supply door and hold Customs Desk",
+       "say": "One wall open, keep the other shut",
+       "alt": "hibana",
+       "swap": "Hibana can open the wall and still have pellets for a hatch"
+      },
+      {
+       "op": "thatcher",
+       "role": "support",
+       "gear": "Claymore",
+       "also": "Covers Thermite from the Waiting Room side",
+       "job": "Clear the wall gadgets and then plant",
+       "prep": "Look for claws on the Passport walls",
+       "early": "Put the claymore toward the Waiting Room",
+       "mid": "Scan both walls and pulse the claw",
+       "late": "Plant tight against the opened wall",
+       "say": "Claw is off, plant is mine",
+       "alt": "twitch",
+       "swap": "Twitch clears the claw by drone from Passport Check"
+      }
+     ],
+     "basis": "The guides back the Security Room above and a breach from Passport Check. The five, posts and timings are ours.",
+     "summary": "Take the Security Room with three, open the wall from Passport with two and plant right beside it.",
+     "needs": "The Security Room by 1:50 and somebody on the East Stairs.",
+     "prep": "Drone the Security Room, Customs Desk and the Passport walls.",
+     "early": "Ram, Finka and Gridlock climb to the South Balcony. Thermite and Thatcher wait near Passport Check.",
+     "mid": "Clear the Security Room. Ram works on the hatches, Gridlock on the stairs.",
+     "late": "Thermite opens the wall, Thatcher plants, Ram watches the Supply door side from above.",
+     "beat": "Fight in the Security Room with a second player on the Interior Balcony.",
+     "planb": "Drop three through the hatches together while Passport makes noise.",
+     "why": "Ram and Finka win the room above, Gridlock closes the way back, Thermite and Thatcher solve the wall.",
+     "weak": "Detention is only watched late.",
+     "good": "Best when the defence keeps one or two above."
+    },
+    {
+     "id": "border-customs-supply-a-detention-break",
+     "name": "Detention Break",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "aggressive",
+     "level": 2,
+     "evidence": "original",
+     "refs": [],
+     "turns": [
+      {
+       "if": "Detention is full",
+       "do": "Hold it from Tellers and let Maverick finish his wall."
+      },
+      {
+       "if": "They leave the Security Room to help",
+       "do": "Kali covers the hatch line from the south door."
+      }
+     ],
+     "say": [
+      "Tellers done, breaking Detention.",
+      "We are in the desk, open Passport."
+     ],
+     "mistakes": [
+      "Stopping in Tellers to clear Bathroom for no reason.",
+      "Maverick finishing his hole before the north group is close."
+     ],
+     "bans": [
+      {
+       "op": "sledge",
+       "swap": "ash",
+       "change": "Ash opens the walls from range, so stand further back."
+      },
+      {
+       "op": "maverick",
+       "swap": "hibana",
+       "change": "Hibana can open the south in a second, so she can wait for the call."
+      }
+     ],
+     "team": [
+      {
+       "op": "sledge",
+       "role": "breach",
+       "gear": "Frag Grenade",
+       "also": "Second gun behind Blitz in tight rooms",
+       "job": "Open the walls into and out of Detention",
+       "prep": "Drone Detention for a shield or mine",
+       "early": "Enter Tellers through its outside window",
+       "mid": "Break the Detention wall low and high",
+       "late": "Frag Customs Desk and break the last wall",
+       "say": "Detention is open, frag out",
+       "alt": "buck",
+       "swap": "Buck does it with shells and is safer from traps behind the wall"
+      },
+      {
+       "op": "blitz",
+       "role": "entry",
+       "gear": "Smoke Grenade",
+       "also": "Holds the Supply door for the plant",
+       "job": "Go first through Detention and the desk",
+       "prep": "Drone Customs Desk for wire and mines",
+       "early": "Walk into Tellers with the shield up",
+       "mid": "Flash the player who holds Detention",
+       "late": "Rush Customs Desk and turn to the Supply Room",
+       "say": "Desk is flashed, come in",
+       "alt": "blackbeard",
+       "swap": "Blackbeard breaks the wall himself and enters behind his shield"
+      },
+      {
+       "op": "jackal",
+       "role": "flank",
+       "gear": "Smoke Grenade",
+       "also": "Carries the defuser a room behind Blitz",
+       "job": "Watch Main Lobby and Central Stairs",
+       "prep": "Drone Main Lobby and the Bathroom",
+       "early": "Scan any prints you find near Tellers",
+       "mid": "Hold Tellers against a returning roamer",
+       "late": "Plant when Sledge holds the desk",
+       "say": "Nobody behind us, planting",
+       "alt": "lion",
+       "swap": "Lion's scan tells you if someone comes and does not follow him"
+      },
+      {
+       "op": "kali",
+       "role": "flex",
+       "gear": "Claymore",
+       "also": "Destroys gadgets on the Passport walls",
+       "job": "Hold the south and look dangerous",
+       "prep": "Drone Passport Check for a hidden defender",
+       "early": "Hold the Waiting Room side from Passport",
+       "mid": "Fire a lance at the wall gadget",
+       "late": "Hold the opened wall from distance",
+       "say": "Wall gadget is gone",
+       "alt": "glaz",
+       "swap": "Glaz holds the south through smoke but clears no gadget"
+      },
+      {
+       "op": "maverick",
+       "role": "second",
+       "gear": "Stun Grenade",
+       "also": "Takes the plant if Jackal is lost",
+       "job": "Open the Passport wall on the call",
+       "prep": "Look at both walls for wire",
+       "early": "Stay by the wall and listen",
+       "mid": "Burn two small holes for shooting",
+       "late": "Finish the wall when Blitz is in the desk",
+       "say": "Two holes ready, waiting for you",
+       "alt": "ace",
+       "swap": "Ace opens it at once, so keep him silent until the call"
+      }
+     ],
+     "basis": "Our own plan. It uses the walls between Tellers, Detention and Customs that the guides name for defence.",
+     "summary": "Enter Tellers first, break into Detention and hit the site from the north while a few guns hold Passport.",
+     "needs": "Speed through Tellers and a real distraction in the south.",
+     "prep": "Drone Tellers, Detention and the Supply Room.",
+     "early": "Sledge, Blitz and Jackal enter Tellers. Kali and Maverick stay at Passport Check.",
+     "mid": "Break into Detention and clear it. Maverick starts small holes in the south.",
+     "late": "Go through Customs Desk into the bomb room and plant at the Passport wall.",
+     "beat": "Hold Detention from the site with a mine or shield and never from inside.",
+     "planb": "Go back to Main Lobby, take Central Stairs and enter the Security Room late.",
+     "why": "Sledge opens each wall, Blitz takes tight rooms, Jackal protects the back, and Kali and Maverick keep the south alive.",
+     "weak": "The Security Room stays with the defenders.",
+     "good": "Good against teams that point everything at Passport and the hatches."
+    },
+    {
+     "id": "border-customs-supply-a-drone-parade",
+     "name": "Drone Parade",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "beginner",
+     "level": 1,
+     "evidence": "adaptation",
+     "refs": [
+      "m6141-1-5"
+     ],
+     "turns": [
+      {
+       "if": "Buck meets two defenders",
+       "do": "He leaves and holds the balcony door so they cannot come down."
+      },
+      {
+       "if": "The Waiting Room is noisy",
+       "do": "Two turn to it and the breach waits."
+      }
+     ],
+     "say": [
+      "Drone in the desk, two gadgets.",
+      "Scan, then plant behind me."
+     ],
+     "mistakes": [
+      "Everyone on drones and nobody watching the Waiting Room.",
+      "Breaking the wall before Lion's scan is ready."
+     ],
+     "bans": [
+      {
+       "op": "flores",
+       "swap": "twitch",
+       "change": "Twitch clears more small gadgets and nothing that needs an explosion."
+      },
+      {
+       "op": "buck",
+       "swap": "zofia",
+       "change": "Zofia stays on the ground, so nobody threatens the floor."
+      }
+     ],
+     "team": [
+      {
+       "op": "flores",
+       "role": "support",
+       "gear": "Claymore",
+       "also": "Holds the Waiting Room door with a claymore",
+       "job": "Clear shields and gadgets with explosive drones",
+       "prep": "Mark the shield or canister near the wall",
+       "early": "Send one charge into Customs Desk",
+       "mid": "Send another at the gadget behind the wall",
+       "late": "Keep the last one for the Supply Room",
+       "say": "Shield is gone behind the wall",
+       "alt": "zofia",
+       "swap": "Zofia clears with grenades and must see the gadget"
+      },
+      {
+       "op": "iq",
+       "role": "intel",
+       "gear": "Claymore",
+       "also": "Second player through the opened wall",
+       "job": "Find gadgets through the Passport walls",
+       "prep": "Drone the Supply Room behind the bombs",
+       "early": "Scan both walls and tell Ace",
+       "mid": "Shoot what you see through the wall",
+       "late": "Scan for a hidden trap where the plant goes",
+       "say": "Nothing behind the left wall",
+       "alt": "solid-snake",
+       "swap": "Snake reads people instead, so check for wire by drone"
+      },
+      {
+       "op": "lion",
+       "role": "entry",
+       "gear": "Stun Grenade",
+       "also": "Guards Passport Check while others drone",
+       "job": "Scan for the breach and go in",
+       "prep": "Count how many defenders run upstairs",
+       "early": "Scan when Flores clears the desk",
+       "mid": "Get ready beside Ace at the wall",
+       "late": "Scan, stun and enter to the left",
+       "say": "Scan now, one in Supply",
+       "alt": "finka",
+       "swap": "Finka helps the entry with health and shows nobody"
+      },
+      {
+       "op": "ace",
+       "role": "breach",
+       "gear": "Stun Grenade",
+       "also": "Opens the Security hatch in the second plan",
+       "job": "Open the wall IQ calls clean",
+       "prep": "Drone Detention and leave it there",
+       "early": "Watch the outside behind the group",
+       "mid": "Throw when IQ says the wall is clean",
+       "late": "Plant beside the hole you made",
+       "say": "Hole is ready, planting",
+       "alt": "thermite",
+       "swap": "Thermite makes a larger opening and stands at the wall"
+      },
+      {
+       "op": "buck",
+       "role": "vertical",
+       "gear": "Claymore",
+       "also": "Keeps at least one defender busy upstairs",
+       "job": "Hold or threaten the Security Room",
+       "prep": "Drone the Security Room and Break Room",
+       "early": "Climb the South Balcony and listen",
+       "mid": "Enter if it is empty and open the floor",
+       "late": "Shoot near the Supply side of the hole",
+       "say": "Security is empty, I am above",
+       "alt": "sledge",
+       "swap": "Sledge must stand over the hole and can use it for a grenade"
+      }
+     ],
+     "basis": "The round shows Fnatic winning here with Flores taking two kills. The simple plan and rooms are ours.",
+     "summary": "Use drones and scans to clear one room at a time from Passport Check, with one player above.",
+     "needs": "Patience and one drone per room.",
+     "prep": "Everybody saves one drone. Mark gadgets in Customs Inspection and the desk.",
+     "early": "Four enter Passport Check. Buck goes up to the South Balcony.",
+     "mid": "Flores and IQ clear gadgets through the south side. Buck takes the Security Room when it is empty.",
+     "late": "Ace opens a wall, Lion scans and the team plants at the wall.",
+     "beat": "Hit Passport Check from the Waiting Room while they use drones.",
+     "planb": "Join Buck in the Security Room and open the hatch with Ace.",
+     "why": "Flores and IQ clear gadgets, Lion makes the entry fair, Ace opens and Buck uses the soft floor.",
+     "weak": "Slow and loud, so defenders have time to move.",
+     "good": "Good against gadget setups with little roam."
+    },
+    {
+     "id": "border-customs-supply-d-roof-lease",
+     "name": "Rent the Roof",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "ranked",
+     "level": 2,
+     "evidence": "ranked",
+     "refs": [
+      "ss-passport",
+      "bp-border"
+     ],
+     "turns": [
+      {
+       "if": "Nobody comes up",
+       "do": "Jäger goes down the East Stairs behind Passport Check."
+      },
+      {
+       "if": "The open hatch is watched",
+       "do": "Leave by the hallway and Central Stairs."
+      }
+     ],
+     "say": [
+      "Two sides on Security, dropping.",
+      "Wall is burning, hold Supply."
+     ],
+     "mistakes": [
+      "Doc staying above to heal himself while the wall opens.",
+      "Leaving the return hatch open after both have come down with nobody watching it."
+     ],
+     "bans": [
+      {
+       "op": "kaid",
+       "swap": "bandit",
+       "change": "Bandit stands at the wall, so another player takes his place in Detention."
+      },
+      {
+       "op": "goyo",
+       "swap": "tachanka",
+       "change": "Tachanka must live until the plant and can then burn it anywhere."
+      }
+     ],
+     "team": [
+      {
+       "op": "jager",
+       "role": "projectile",
+       "gear": "Observation Blocker",
+       "also": "Flanks by the East Stairs if they stay low",
+       "job": "Protect the Security Room from grenades",
+       "prep": "One device in the Security Room, one by the wall",
+       "early": "Hold the balcony door side with Doc",
+       "mid": "Drop the desk hatch when called",
+       "late": "Hold Detention and shoot at the plant",
+       "say": "Dropping, Doc is behind me",
+       "alt": "wamai",
+       "swap": "Wamai's discs also catch breach devices at the Passport walls"
+      },
+      {
+       "op": "doc",
+       "role": "roam",
+       "gear": "Bulletproof Camera",
+       "also": "Heals an anchor through the monitor",
+       "job": "Hold the Security Room beside Jäger",
+       "prep": "Place a camera on the Interior Balcony",
+       "early": "Hold the hallway door toward Break Room",
+       "mid": "Heal the one who was hit, then leave",
+       "late": "Hold the hatch from the Supply Room",
+       "say": "Healing you, hold the door",
+       "alt": "rook",
+       "swap": "Rook gives armour at the start and has an impact grenade for a new hole"
+      },
+      {
+       "op": "kaid",
+       "role": "deny",
+       "gear": "Nitro Cell",
+       "also": "Holds the Supply Room door at the end",
+       "job": "Electrify both of the Passport walls",
+       "prep": "Claw between the two walls and one at a hatch",
+       "early": "Sit in the Supply Room doorway",
+       "mid": "Listen for the claw being hit",
+       "late": "Nitro the plant spot from the door",
+       "say": "Both walls are live",
+       "alt": "mute",
+       "swap": "Mute needs two jammers for the walls and still stops drones"
+      },
+      {
+       "op": "goyo",
+       "role": "area",
+       "gear": "Bulletproof Camera",
+       "also": "Watches Passport Check on a camera",
+       "job": "Burn the breach and the plant",
+       "prep": "Canisters behind the wall and in Customs Desk",
+       "early": "Hold Customs Inspection from the corner",
+       "mid": "Go to the Supply Room before the hatch opens",
+       "late": "Shoot the canister as the planter stops",
+       "say": "Passport is burning",
+       "alt": "smoke",
+       "swap": "Smoke throws from the Supply door and can repeat it"
+      },
+      {
+       "op": "aruni",
+       "role": "anchor",
+       "gear": "Barbed Wire",
+       "also": "Calls who tries the north side",
+       "job": "Hold Detention and slow the desk",
+       "prep": "Gates at Customs Desk, Detention and the Supply door",
+       "early": "Stay in Detention with a low hole",
+       "mid": "Restart the desk gate when it is down",
+       "late": "Shoot across at the Passport wall",
+       "say": "Desk gate used, one coming",
+       "alt": "melusi",
+       "swap": "Banshees slow the same doors and need no restart"
+      }
+     ],
+     "basis": "The guides support denial on the Passport walls and holding or closing the Security Room. The five and the timing are ours.",
+     "summary": "Two players own the Security Room for a minute while the walls below stay electrified.",
+     "needs": "A clear moment when the upper pair comes down.",
+     "prep": "Reinforce both Passport walls and one hatch. Leave the hatch over Customs Desk for the return.",
+     "early": "Jäger and Doc hold the Security Room. Kaid, Goyo and Aruni stay below.",
+     "mid": "Drop when Break Room and the balcony are both attacked.",
+     "late": "When the wall opens, burn it and hold the gap from the Supply Room and Detention.",
+     "beat": "Attack the Security Room from Break Room and balcony in the same second.",
+     "planb": "Close the desk with a gate, group in the Supply Room and retake.",
+     "why": "Jäger and Doc last long upstairs, Kaid holds the walls, Goyo denies the plant and Aruni slows the hallway.",
+     "weak": "Detention has only one player.",
+     "good": "Good against single-file attacks through the balcony."
+    },
+    {
+     "id": "border-customs-supply-d-closed-counter",
+     "name": "Closed Counter",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "beginner",
+     "level": 1,
+     "evidence": "original",
+     "refs": [],
+     "turns": [
+      {
+       "if": "A hatch opens",
+       "do": "Everyone keeps the wall side in view and nobody looks up alone."
+      },
+      {
+       "if": "They only push Tellers",
+       "do": "The Supply pair moves to Customs Desk."
+      }
+     ],
+     "say": [
+      "Hatch over the desk is open.",
+      "Wall side is clear, keep waiting."
+     ],
+     "mistakes": [
+      "Forgetting one hatch because you ran out of time.",
+      "Two players standing in the Supply Room corner with one door."
+     ],
+     "bans": [
+      {
+       "op": "clash",
+       "swap": "echo",
+       "change": "Echo watches the desk from the Supply Room and can stop the plant."
+      },
+      {
+       "op": "smoke",
+       "swap": "thorn",
+       "change": "A shell goes behind the wall and waits there."
+      }
+     ],
+     "team": [
+      {
+       "op": "clash",
+       "role": "shallow",
+       "gear": "Barbed Wire",
+       "also": "Plants her shield in the desk door to leave",
+       "job": "Slow anyone who enters Customs Desk",
+       "prep": "Wire the desk door and reinforce its hatch",
+       "early": "Hold the desk with the shield",
+       "mid": "Leave the shield working and go to the Supply Room",
+       "late": "Help Smoke hold the door with her gun",
+       "say": "Shield is holding the desk",
+       "alt": "melusi",
+       "swap": "Banshees slow the desk while you stay in the Supply Room"
+      },
+      {
+       "op": "smoke",
+       "role": "area",
+       "gear": "Deployable Shield",
+       "also": "Watches the door to Customs Inspection",
+       "job": "Gas the plant spot by Passport",
+       "prep": "Shield in the Supply Room facing the site",
+       "early": "Stay behind the shield and listen",
+       "mid": "Hold gas when the wall opens",
+       "late": "Gas the wall side twice in a row",
+       "say": "First gas on the wall",
+       "alt": "goyo",
+       "swap": "Goyo's fire starts from a canister you must be able to shoot"
+      },
+      {
+       "op": "rook",
+       "role": "anchor",
+       "gear": "Impact Grenade",
+       "also": "Makes the low hole in the Detention wall",
+       "job": "Hold Detention from its far corner",
+       "prep": "Drop armour, then open the hole",
+       "early": "Watch the Tellers side from Detention",
+       "mid": "Turn to the desk when it is lost",
+       "late": "Hold the wall side from Detention",
+       "say": "Detention is still mine",
+       "alt": "doc",
+       "swap": "Doc can help the Supply pair from Detention with his monitor"
+      },
+      {
+       "op": "lesion",
+       "role": "intel",
+       "gear": "Bulletproof Camera",
+       "also": "Watches the Waiting Room by camera",
+       "job": "Tell the team who enters the desk",
+       "prep": "Mines at the desk and Detention doors",
+       "early": "Hold Detention with Rook, facing the desk",
+       "mid": "Add mines near the Waiting Room door",
+       "late": "Fall back toward Tellers and look south",
+       "say": "Mine in the Waiting Room door",
+       "alt": "kapkan",
+       "swap": "Traps on those doors hurt more and warn only once"
+      },
+      {
+       "op": "fenrir",
+       "role": "flex",
+       "gear": "Observation Blocker",
+       "also": "Second gun in the Supply Room",
+       "job": "Blind the first players through the wall",
+       "prep": "Mines behind each Passport wall and in the desk",
+       "early": "Keep the mines off and listen",
+       "mid": "Switch on the one behind the open wall",
+       "late": "Hold with Smoke while they cannot see",
+       "say": "Passport mine on, push them",
+       "alt": "ela",
+       "swap": "Ela's mines stun without a signal and could be wasted on a drone"
+      }
+     ],
+     "basis": "Our own plan. It uses only the two hatches, the Passport walls and the rooms around the site.",
+     "summary": "Close everything first, stay away from the hatches and defend the plant spot from two doors.",
+     "needs": "All reinforcements go to the right places in the first twenty seconds.",
+     "prep": "Reinforce both hatches and both Passport walls. Leave one low hole in the Detention wall.",
+     "early": "Two in the Supply Room, two in Detention and one in Customs Desk.",
+     "mid": "Leave Customs Desk when the ceiling above it is attacked.",
+     "late": "Watch the plant spot and use gas on it.",
+     "beat": "Ignore the hatches, take Detention and open Passport together.",
+     "planb": "Leave the bomb rooms, hold Waiting Room and Detention and retake.",
+     "why": "Clash and Lesion slow the desk, Smoke holds the plant, Rook helps fights and Fenrir blinds the breach.",
+     "weak": "Attackers get the whole second floor.",
+     "good": "Good for players who do not want to roam."
+    },
+    {
+     "id": "border-customs-supply-d-balcony-loop",
+     "name": "The Long Loop",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "coordinated",
+     "level": 3,
+     "evidence": "adaptation",
+     "refs": [
+      "m9105-1-6"
+     ],
+     "turns": [
+      {
+       "if": "They clear Break Room first",
+       "do": "Skopós changes shell and the loop starts from the Waiting Room."
+      },
+      {
+       "if": "They split in two equal groups",
+       "do": "Hit the group in Passport Check and ignore the one above."
+      }
+     ],
+     "say": [
+      "They are all in Security, wait.",
+      "Wall is open, everybody now."
+     ],
+     "mistakes": [
+      "One roamer attacking at 1:40 for a kill.",
+      "Using Tubarão's canisters on the hatch before the wall is touched."
+     ],
+     "bans": [
+      {
+       "op": "tubarao",
+       "swap": "smoke",
+       "change": "Smoke cannot stop the breach device, so keep all gas for the plant."
+      },
+      {
+       "op": "skopos",
+       "swap": "vigil",
+       "change": "Vigil hides from drones and has no second place to return to."
+      }
+     ],
+     "team": [
+      {
+       "op": "skopos",
+       "role": "roam",
+       "gear": "Impact Grenade",
+       "also": "Leaves the second shell as a camera",
+       "job": "Start the attack from Break Room",
+       "prep": "One shell in Break Room, one in the Waiting Room",
+       "early": "Stay hidden and look through the other shell",
+       "mid": "Change shell if the first is found",
+       "late": "Come up the East Stairs side behind them",
+       "say": "Shell sees three in Security",
+       "alt": "oryx",
+       "swap": "Oryx reaches the same places by speed and has no eyes elsewhere"
+      },
+      {
+       "op": "mozzie",
+       "role": "shallow",
+       "gear": "Nitro Cell",
+       "also": "Drives stolen drones to Passport Check",
+       "job": "Hold the Waiting Room without being seen",
+       "prep": "Pests in the Waiting Room and by Passport",
+       "early": "Shoot no one, steal one drone",
+       "mid": "Look for the breacher with a stolen drone",
+       "late": "Nitro Passport Check from the Waiting Room",
+       "say": "I see the breacher at the wall",
+       "alt": "valkyrie",
+       "swap": "Valkyrie's cameras must be thrown early and can be shot"
+      },
+      {
+       "op": "tubarao",
+       "role": "deny",
+       "gear": "Proximity Alarm",
+       "also": "Second player to push out of Detention",
+       "job": "Freeze the breach and the entry",
+       "prep": "Stick an alarm at the desk door",
+       "early": "Hold the Supply Room door quietly",
+       "mid": "Freeze the wall when a charge is placed",
+       "late": "Freeze the entry and shoot them",
+       "say": "Charge is frozen, ten seconds",
+       "alt": "bandit",
+       "swap": "Bandit destroys the charge and does nothing about the entry"
+      },
+      {
+       "op": "mute",
+       "role": "anchor",
+       "gear": "Nitro Cell",
+       "also": "Holds the site when others go out",
+       "job": "Jam the walls and stay on site",
+       "prep": "One jammer on each Passport wall",
+       "early": "Stay near the Supply Room door",
+       "mid": "Move a jammer to the desk door",
+       "late": "Nitro the plant or hold the desk",
+       "say": "Walls are jammed, still quiet",
+       "alt": "kaid",
+       "swap": "Kaid protects one hatch as well and lets drones in"
+      },
+      {
+       "op": "solis",
+       "role": "intel",
+       "gear": "Proximity Alarm",
+       "also": "Attacks from Detention at the end",
+       "job": "Say when breachers reach the wall",
+       "prep": "Open Detention and leave an alarm in Tellers",
+       "early": "Scan up at the Security Room",
+       "mid": "Scan south through the Passport walls",
+       "late": "Give the start signal when the wall opens",
+       "say": "Two gadgets at the left wall",
+       "alt": "pulse",
+       "swap": "Pulse counts bodies at the wall and does not know who breaches"
+      }
+     ],
+     "basis": "The round shows DarkZero defending this site by elimination, with Tubarão taking three kills and Mute two. The loop and roles are ours.",
+     "summary": "Give attackers the Security Room, then hit them from Break Room, East Stairs and Detention at the same time.",
+     "needs": "Roamers who stay hidden for ninety seconds.",
+     "prep": "Reinforce both hatches and the Passport walls. Open Detention toward the site.",
+     "early": "Skopós and Mozzie hide around Break Room and the Waiting Room. Three hold below.",
+     "mid": "Let the Security Room go. Freeze or jam the first breach.",
+     "late": "When the wall opens, everyone attacks at once.",
+     "beat": "Trap the East Stairs and Interior Balcony before you enter the Security Room.",
+     "planb": "If a roamer dies, the other returns through the Waiting Room and the site plays four.",
+     "why": "Skopós and Mozzie hide and watch, Tubarão and Mute stop the first breach, Solis says when it starts.",
+     "weak": "Good drones break the surprise.",
+     "good": "Good against teams that put everyone south and above."
+    }
+   ]
+  },
+  {
+   "id": "border-bathroom-tellers",
+   "name": "Bathroom / Tellers",
+   "floor": "1F",
+   "rooms": [
+    "Bathroom",
+    "Tellers"
+   ],
+   "overview": "Two rooms joined by one soft wall. Both have a window to the outside and the Archives side of 2F is above, so attackers can press from three sides. Our pro sample is close to even, with attackers winning 7 of the 15 rounds, and the round usually depends on the soft wall and on who owns the stairs.",
+   "key": [
+    "The soft wall between Bathroom and Tellers. Open, it helps defenders move. It also gives attackers one long line through both bombs.",
+    "The outside windows of Bathroom and Tellers. They allow a very early entry or a player who pins the room for the whole round.",
+    "The wall by the Bathroom window. It can be broken since 2021, so the window is not the only opening there.",
+    "Archives and Offices. Attackers go there first to press from above and to stop the return down Central Stairs.",
+    "Main Lobby and Detention. Defenders who leave the site play here, and it is where the retake begins."
+   ],
+   "attack": {
+    "mistakes": [
+     "Both windows rushed in the first twenty seconds with traps still under them.",
+     "Shooting through the soft wall while a teammate is entering the other room.",
+     "Planting in Tellers in front of the lobby with nobody watching Detention."
+    ],
+    "counter": [
+     {
+      "if": "The soft wall is reinforced",
+      "do": "The bombs are separated for them too. Attack one room with everything."
+     },
+     {
+      "if": "They hold Archives with two",
+      "do": "Enter Tellers at ground level and use the time they need to come down."
+     },
+     {
+      "if": "Shields block the line through the wall",
+      "do": "Shoot low from the window or throw a grenade through the opening."
+     }
+    ],
+    "plan": "Take Archives and Offices, pin both windows and use the soft wall between the bombs as a line of fire. Plant when the room you want is seen from two places.",
+    "intel": "Drone both sides of the soft wall in prep and see how it was opened. A small hole low down tells you where the anchor will lie.",
+    "entry": "Start with ropes on neither window. Send a group up the East Balcony, leave one outside each window and enter later.",
+    "utility": "The windows collect mats, mines and gas. Clear those before you clear the lobby, since you will need a window for the plant.",
+    "breach": "Break the soft wall if they left it closed. The wall facing Detention is the second choice for a hard breacher.",
+    "vertical": "Guides describe a hatch and soft floor above the Bathroom side. Find both in a custom game, then use them to empty Bathroom.",
+    "flank": "Main Lobby is the crossing for every return. A trap at the foot of the Central Stairs protects windows, plant and lobby.",
+    "time": "Upstairs by 1:50, both windows ready by 1:20, enter by 0:50.",
+    "plant": "Plant in Bathroom near the outside window, where the window player and the soft wall line both cover you.",
+    "post": "One player stays outside the window and one looks through the soft wall from Tellers or the lobby. Do not hold from inside Bathroom.",
+    "switch": "If 2F is packed with defenders, forget it and enter Tellers from its window while another group holds Main Lobby.",
+    "solo": "Pin the Tellers window from outside at an angle. One defender must watch you, and you can enter when the lobby is loud."
+   },
+   "defend": {
+    "walls": [
+     {
+      "what": "The Tellers wall facing Detention",
+      "why": "It lets attackers use the quiet side of the floor",
+      "who": "The Tellers anchor"
+     },
+     {
+      "what": "The Bathroom outer wall by the window",
+      "why": "Together with the window it makes one very wide entry",
+      "who": "The Bathroom anchor"
+     },
+     {
+      "what": "The Main Lobby side, where a panel allows it",
+      "why": "It keeps the lobby from seeing the bombs",
+      "who": "The flexible player"
+     },
+     {
+      "what": "Fountain and Armory walls on 2F",
+      "why": "They help the players who hold above the site",
+      "who": "The upstairs pair"
+     }
+    ],
+    "mistakes": [
+     "Looking out of the Bathroom window at the start of the round.",
+     "Opening the soft wall fully and standing in the opening.",
+     "Both upstairs players returning by the same stairs after the lobby has been trapped."
+    ],
+    "adapt": [
+     {
+      "if": "Two attackers stay at the windows",
+      "do": "They are three inside. Send the upstairs pair at the group and leave the windows to traps."
+     },
+     {
+      "if": "The hatch or ceiling opens above Bathroom",
+      "do": "Hold Bathroom from Tellers through the wall."
+     },
+     {
+      "if": "They clear Main Lobby first",
+      "do": "Move one player to Detention, so they have to look two ways."
+     },
+     {
+      "if": "They plant by the window",
+      "do": "Use gas or fire at once and push from Tellers, not from the lobby door."
+     }
+    ],
+    "plan": "Decide the soft wall first. Then hold Archives for a minute, guard the lobby and come back to the site with every gadget for the windows still active.",
+    "openings": "Two clear options for the wall between the bombs: a wide way to run through, or a closed wall with one low hole. Agree on it, because half of each is the worst choice.",
+    "hatches": "Guides name a hatch over the Bathroom side. Close it, or have the upstairs pair use it as their way home.",
+    "vertical": "Archives and Offices are the rooms to hold. When you lose them, leave the middle of Bathroom.",
+    "intel": "Cameras outside the windows show which one is real. A second in Fountain tells the upstairs pair when to leave.",
+    "deny": "No single breach wins this site, so spread your denial. Cover the Bathroom outer wall before the inner walls.",
+    "area": "Put traps under the windows and slow gadgets at the lobby door. Keep gas or fire for the plant near the Bathroom window.",
+    "roam": "Stay close: Offices, Fountain and Main Lobby. A roamer at Break Room is too far away for a site this easy to enter.",
+    "anchor": "Lie or sit off the line of the soft wall. A shield turned to the lobby in Tellers covers both the door and the hole.",
+    "late": "At thirty seconds you need someone in Main Lobby and someone in the site. Five players in the two rooms can be shot through one wall.",
+    "retake": "Go through Main Lobby and Detention into Tellers, then use the soft wall to clear Bathroom. Do not enter Bathroom through its own door first.",
+    "solo": "Hold Detention and the lobby side. You help Tellers, delay the flank and are free to retake."
+   },
+   "ops": {
+    "attack": [
+     {
+      "op": "ash",
+      "why": "She opens the soft wall from a window without entering."
+     },
+     {
+      "op": "glaz",
+      "why": "Outside a window with smoke in the room, he holds the plant alone."
+     },
+     {
+      "op": "capitao",
+      "why": "Fire in Bathroom leaves only Tellers to stand in."
+     },
+     {
+      "op": "buck",
+      "why": "He clears Bathroom from Archives after he helps take it."
+     },
+     {
+      "op": "nomad",
+      "why": "One airjab at the bottom of the Central Stairs covers the whole return."
+     },
+     {
+      "op": "iq",
+      "why": "From a window she can read every trap under the other one."
+     }
+    ],
+    "defend": [
+     {
+      "op": "smoke",
+      "why": "With a shield in Tellers he can gas both plant spots."
+     },
+     {
+      "op": "frost",
+      "why": "Mats under two windows ask for care from the first second."
+     },
+     {
+      "op": "castle",
+      "why": "Panels at Fountain and the lobby door delay two groups."
+     },
+     {
+      "op": "kaid",
+      "why": "A claw protects the Bathroom outer wall while he helps hold 2F."
+     },
+     {
+      "op": "noor",
+      "why": "Her shots go through the soft wall and the ceiling, then burn."
+     },
+     {
+      "op": "ela",
+      "why": "Mines at the lobby door and Offices suit a short roam."
+     }
+    ]
+   },
+   "audio": [
+    {
+     "hear": "Ropes or steps beside a window",
+     "means": "An attacker is pinning the room, not always entering",
+     "do": "Stay off the line, call which room and trust the trap."
+    },
+    {
+     "hear": "Fast steps above Bathroom",
+     "means": "They have taken Archives or your pair is running",
+     "do": "Ask once. If nobody answers, leave the middle of the room."
+    },
+    {
+     "hear": "A barricade in Main Lobby",
+     "means": "The return path is about to close",
+     "do": "Tell the upstairs pair to come down now."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Why is a fully open wall between the bombs risky for defenders?",
+     "options": [
+      "It removes the reinforcement on the lobby side",
+      "A player at one window can then shoot across both rooms",
+      "It opens the hatch above",
+      "It cannot be crossed quietly"
+     ],
+     "right": 1,
+     "why": "The 2021 update joined the rooms with a soft wall. Opened wide, it is also a long line of fire."
+    },
+    {
+     "q": "Which outside feature did the 2021 update add to Bathroom?",
+     "options": [
+      "A balcony",
+      "A second door",
+      "A hatch to the roof",
+      "A breakable wall near the window"
+     ],
+     "right": 3,
+     "why": "Attackers can widen the entry there, so the Bathroom anchor should not rely on the window alone."
+    },
+    {
+     "q": "The retake starts from Main Lobby. Why go through Tellers first?",
+     "options": [
+      "You can clear Bathroom through the soft wall without entering its door",
+      "Tellers is closer to the usual plant",
+      "Tellers has no window",
+      "The Bathroom door is always reinforced"
+     ],
+     "right": 0,
+     "why": "Tellers gives you a second angle on Bathroom. The Bathroom door leads straight into guns at the window."
+    },
+    {
+     "q": "Which roam is best for this site?",
+     "options": [
+      "Break Room and Security Room",
+      "Passport Check",
+      "Offices, Fountain and Main Lobby",
+      "The Supply Room"
+     ],
+     "right": 2,
+     "why": "The windows allow fast entries, so roamers need to be able to return in seconds."
+    }
+   ],
+   "sense": [
+    {
+     "side": "attack",
+     "state": "0:58 left, 4 v 4. You hold Archives with two, one player pins the Bathroom window and one the Tellers window. The soft wall is open. Main Lobby is not clear.",
+     "ask": "How do you start the final hit?",
+     "options": [
+      {
+       "do": "The upstairs pair comes down into Main Lobby while both windows shoot",
+       "good": "The return path and the site are pressed together",
+       "bad": "You give up the fire from above",
+       "mark": 3
+      },
+      {
+       "do": "Enter Bathroom by the window with cover from above and from Tellers",
+       "good": "You reach the plant spot at once",
+       "bad": "The lobby can come in behind the smoke",
+       "mark": 3
+      },
+      {
+       "do": "Wait for a kill from a window first",
+       "good": "Costs nothing at first",
+       "bad": "At 0:35 you have to go anyway, and they know it",
+       "mark": 1
+      },
+      {
+       "do": "Send everybody to one window",
+       "good": "Easy to call",
+       "bad": "The defence has traps there and you lose every other angle",
+       "mark": 0
+      }
+     ],
+     "more": "Whether the trap under the Bathroom window is gone.",
+     "flip": "With an unused trap at the lobby door, enter by the window and ignore the lobby."
+    },
+    {
+     "side": "defend",
+     "state": "1:45 left, 5 v 5. You and a partner hold Archives. Offices has just been taken by three. The site below says both windows are quiet.",
+     "ask": "What should the pair do?",
+     "options": [
+      {
+       "do": "Leave to Fountain and go down Central Stairs together",
+       "good": "Five defenders hold the site and lobby with plenty of time",
+       "bad": "They own the floor above",
+       "mark": 3
+      },
+      {
+       "do": "Hold Archives from Fountain and trade once more",
+       "good": "You may stop the attack upstairs",
+       "bad": "If you lose, three hold a site with two windows",
+       "mark": 2
+      },
+      {
+       "do": "One stays and one goes down",
+       "good": "The site gets help and the noise above continues",
+       "bad": "The one who stays cannot be traded",
+       "mark": 1
+      },
+      {
+       "do": "Drop outside from the balcony to surprise them",
+       "good": "They will not expect it",
+       "bad": "The window players are outside",
+       "mark": 0
+      }
+     ],
+     "more": "Whether Main Lobby is still clear for the way home.",
+     "flip": "If someone already heard steps in the lobby, holding in Fountain is safer."
+    }
+   ],
+   "strategies": [
+    {
+     "id": "border-bathroom-tellers-a-drop-pressure",
+     "name": "Pressure From Archives",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "ranked",
+     "level": 2,
+     "evidence": "ranked",
+     "refs": [
+      "ss-cut",
+      "alviran-border"
+     ],
+     "turns": [
+      {
+       "if": "They stay in Tellers",
+       "do": "Plant in Bathroom at once and shoot through the soft wall."
+      },
+      {
+       "if": "You cannot find a line from above",
+       "do": "Buck comes down the stairs and breaks the inner wall from the lobby."
+      }
+     ],
+     "say": [
+      "Bathroom is empty, smoke is coming.",
+      "Lobby is ours, stairs are safe."
+     ],
+     "mistakes": [
+      "Buck shooting while Nomad is already on the window.",
+      "Capitão using fire when nobody can use the room it empties."
+     ],
+     "bans": [
+      {
+       "op": "buck",
+       "swap": "ram",
+       "change": "Ram opens a wide strip and cannot choose a thin line."
+      },
+      {
+       "op": "capitao",
+       "swap": "sens",
+       "change": "A light wall covers the plant and nothing forces them out."
+      }
+     ],
+     "team": [
+      {
+       "op": "zofia",
+       "role": "entry",
+       "gear": "Hard Breach Charge",
+       "also": "Opens one reinforced wall or hatch if needed",
+       "job": "Lead into Offices and then the stairs",
+       "prep": "Drone Offices for shields and mines",
+       "early": "Stun Offices from the East Balcony",
+       "mid": "Clear Fountain and take Central Stairs",
+       "late": "Hold Main Lobby from the stairs",
+       "say": "Offices clear, taking the stairs",
+       "alt": "ash",
+       "swap": "Ash clears gadgets from range and has no hard breach charge"
+      },
+      {
+       "op": "jackal",
+       "role": "clear",
+       "gear": "Claymore",
+       "also": "Watches the lobby during the plant",
+       "job": "Find the pair that holds upstairs",
+       "prep": "Drone Archives and the Fountain hallway",
+       "early": "Follow Zofia and look for prints",
+       "mid": "Track the one who leaves by Central Stairs",
+       "late": "Put the claymore at the lobby door",
+       "say": "He went down Central, prints are fresh",
+       "alt": "grim",
+       "swap": "Grim needs to know the room, so ask for a drone first"
+      },
+      {
+       "op": "buck",
+       "role": "vertical",
+       "gear": "Stun Grenade",
+       "also": "Second gun when Archives is entered",
+       "job": "Open the floor above the Bathroom side",
+       "prep": "Drone Bathroom to learn where the anchor sits",
+       "early": "Clear Archives once Offices is safe",
+       "mid": "Open one line, then a second one near the window",
+       "late": "Keep the anchor away from the defuser",
+       "say": "I see the Bathroom door, he moved",
+       "alt": "ram",
+       "swap": "Ram's machine opens more floor and also breaks gadgets under it"
+      },
+      {
+       "op": "capitao",
+       "role": "support",
+       "gear": "Claymore",
+       "also": "Pins the Tellers window at first",
+       "job": "Burn Bathroom and smoke the plant",
+       "prep": "Drone Tellers and the inner wall",
+       "early": "Hold the Tellers window from the side",
+       "mid": "Fire bolt behind the Bathroom cover",
+       "late": "Smoke the hole between the bombs",
+       "say": "Bathroom is burning now",
+       "alt": "sens",
+       "swap": "Sens hides the plant with light and cannot burn anyone out"
+      },
+      {
+       "op": "nomad",
+       "role": "flank",
+       "gear": "Breach Charge",
+       "also": "Enters by the Bathroom window with the defuser",
+       "job": "Hold the outside, then climb in and plant",
+       "prep": "Drone the floor below the Bathroom window",
+       "early": "Airjab the ground behind you outside",
+       "mid": "Break the barricade and the trap below it",
+       "late": "Airjab the door inside, then plant",
+       "say": "Window clear, going in to plant",
+       "alt": "gridlock",
+       "swap": "Trax inside the door slow the retake while you plant"
+      }
+     ],
+     "basis": "The guides support taking the Armory and Archives side and pressing Bathroom from above. The five and the window plant are ours.",
+     "summary": "Clear the rooms above, empty Bathroom from there, and plant by its window with a gun in Main Lobby.",
+     "needs": "Knowledge of the soft floor above Bathroom. Practise it once in a custom game.",
+     "prep": "Drone Offices, Archives and Bathroom. See if the wall between the bombs is open.",
+     "early": "Buck, Zofia and Jackal take Offices. Nomad and Capitão stay outside the windows.",
+     "mid": "Buck opens the floor. Jackal goes to Central Stairs with Zofia.",
+     "late": "Capitão burns Bathroom, then covers it in smoke. Nomad enters by the window and plants.",
+     "beat": "Hold Bathroom from Tellers behind a shield and gas the window.",
+     "planb": "Enter Tellers from the lobby with three while Capitão keeps Bathroom burning.",
+     "why": "Zofia and Jackal clear above, Buck and Capitão empty the room, and Nomad covers and plants.",
+     "weak": "The only hard breach is the charge Zofia carries.",
+     "good": "Best when the defence leaves one or two above the site."
+    },
+    {
+     "id": "border-bathroom-tellers-a-window-lesson",
+     "name": "Two Windows, One Plan",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "beginner",
+     "level": 1,
+     "evidence": "original",
+     "refs": [],
+     "turns": [
+      {
+       "if": "A gas or fire gadget lands at the window",
+       "do": "Wait. Enter when it ends."
+      },
+      {
+       "if": "They go to the lobby",
+       "do": "Enter Tellers at the same time and hold its door."
+      }
+     ],
+     "say": [
+      "Mat is broken, window is safe.",
+      "Three in Bathroom, stop shooting Tellers."
+     ],
+     "mistakes": [
+      "Standing right in front of a window to look inside.",
+      "Entering one at a time."
+     ],
+     "bans": [
+      {
+       "op": "ash",
+       "swap": "sledge",
+       "change": "Sledge must be inside to break the wall, so enter through Tellers first."
+      },
+      {
+       "op": "glaz",
+       "swap": "kali",
+       "change": "Kali holds the window line and cannot see through smoke."
+      }
+     ],
+     "team": [
+      {
+       "op": "ash",
+       "role": "breach",
+       "gear": "Claymore",
+       "also": "Watches for runouts between the windows",
+       "job": "Open the wall between the bombs",
+       "prep": "Look at the inner wall by drone",
+       "early": "Place a claymore where a runout would land",
+       "mid": "Shoot the wall from the Tellers window",
+       "late": "Enter Tellers when Bathroom is clear",
+       "say": "Inner wall is open",
+       "alt": "buck",
+       "swap": "Buck has to be closer and can also open the breakable outer wall"
+      },
+      {
+       "op": "iq",
+       "role": "entry",
+       "gear": "Frag Grenade",
+       "also": "Second player into Bathroom after Amaru",
+       "job": "Find the traps below both windows",
+       "prep": "Drone the lobby door of Tellers",
+       "early": "Scan the room through the Bathroom window",
+       "mid": "Tell Thatcher what is still active",
+       "late": "Frag the Tellers corner and enter",
+       "say": "One gadget left, under the window",
+       "alt": "jackal",
+       "swap": "Jackal cannot see traps, so spend another drone on each window"
+      },
+      {
+       "op": "thatcher",
+       "role": "support",
+       "gear": "Breach Charge",
+       "also": "Carries the defuser and plants it",
+       "job": "Switch off electronics near the windows",
+       "prep": "Mark the devices in both rooms",
+       "early": "Hold the Bathroom window from the side",
+       "mid": "Pulse the room before anybody climbs in",
+       "late": "Climb in third and plant by the window",
+       "say": "Bathroom gadgets are off, go",
+       "alt": "twitch",
+       "swap": "Twitch removes gadgets for good but needs a clear drone path"
+      },
+      {
+       "op": "amaru",
+       "role": "second",
+       "gear": "Stun Grenade",
+       "also": "Tests the 2F window if Bathroom is held",
+       "job": "Be the first body in Bathroom",
+       "prep": "Drone Bathroom for a shield or mat",
+       "early": "Wait under the window with the hook ready",
+       "mid": "Stun Bathroom, then count to two",
+       "late": "Hook in and hold the lobby door",
+       "say": "I am in, door is held",
+       "alt": "blitz",
+       "swap": "Blitz climbs in slower and can flash the door player"
+      },
+      {
+       "op": "glaz",
+       "role": "flex",
+       "gear": "Smoke Grenade",
+       "also": "Holds the Tellers window all round",
+       "job": "Cover the Bathroom plant from outside",
+       "prep": "Drone Main Lobby for the retake path",
+       "early": "Watch Tellers from the longest angle",
+       "mid": "Smoke the hole between the rooms",
+       "late": "Watch the smoke and shoot who crosses",
+       "say": "Nobody crosses, plant",
+       "alt": "capitao",
+       "swap": "Capitão makes the same smoke and cannot see through it"
+      }
+     ],
+     "basis": "Our own plan. It uses the two outside windows and the soft wall that Ubisoft and the guides describe.",
+     "summary": "Clear the traps, pin both rooms and enter through one window while the other keeps shooting.",
+     "needs": "Everyone waits until the traps are gone.",
+     "prep": "Drone below both windows and count the traps.",
+     "early": "Three at the Bathroom side and two at Tellers. Stay beside the windows.",
+     "mid": "IQ and Thatcher clear gadgets. Ash breaks the soft wall.",
+     "late": "Enter Bathroom with three under fire from Tellers. Plant by the window.",
+     "beat": "Hold back a shield and gas, and shoot through the soft wall when they enter.",
+     "planb": "Leave the windows and walk through Main Lobby as five.",
+     "why": "Ash and IQ clear, Thatcher disables, Amaru enters fast and Glaz covers the plant.",
+     "weak": "Nobody above, so the pair upstairs is free.",
+     "good": "Good for a team that has little practice with vertical play."
+    },
+    {
+     "id": "border-bathroom-tellers-a-last-second-window",
+     "name": "Buzzer Window",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "coordinated",
+     "level": 3,
+     "evidence": "adaptation",
+     "refs": [
+      "m6157-2-9"
+     ],
+     "turns": [
+      {
+       "if": "They leave the site to fight in the lobby",
+       "do": "Fall back to the stairs and take the free fights."
+      },
+      {
+       "if": "0:40 and the lobby is not yours",
+       "do": "Use the windows and skip the lobby."
+      }
+     ],
+     "say": [
+      "Lobby is closed, wait for thirty.",
+      "Planting now, no time to clear."
+     ],
+     "mistakes": [
+      "Starting at 0:12 with the defuser still upstairs.",
+      "Hunting a last roamer after 0:45."
+     ],
+     "bans": [
+      {
+       "op": "solid-snake",
+       "swap": "lion",
+       "change": "Lion scans three times, so save one for 0:30."
+      },
+      {
+       "op": "ace",
+       "swap": "hibana",
+       "change": "Hibana makes smaller openings from further back in Detention."
+      }
+     ],
+     "team": [
+      {
+       "op": "solid-snake",
+       "role": "intel",
+       "gear": "Smoke Grenade",
+       "also": "Planter for the last ten seconds",
+       "job": "Read each room before you enter it",
+       "prep": "Send a drone to Fountain and wait",
+       "early": "Sweep Offices and Archives by radar",
+       "mid": "Tell the team who waits behind the Tellers walls",
+       "late": "Smoke the soft wall and plant by the window",
+       "say": "One in Tellers, Bathroom is empty",
+       "alt": "dokkaebi",
+       "swap": "Payloads move people late in the round and show no positions"
+      },
+      {
+       "op": "iana",
+       "role": "entry",
+       "gear": "Smoke Grenade",
+       "also": "Trades whoever swings at the planter",
+       "job": "Clear rooms with a hologram first",
+       "prep": "Hide one drone in Bathroom for later",
+       "early": "Send a hologram through Offices first",
+       "mid": "Check Detention before Gridlock goes there",
+       "late": "Hologram into Tellers, body into Bathroom",
+       "say": "They shot my hologram in Tellers",
+       "alt": "nokk",
+       "swap": "Nøkk enters quietly at the end and gives no information earlier"
+      },
+      {
+       "op": "ace",
+       "role": "breach",
+       "gear": "Claymore",
+       "also": "Last gun left outside the site",
+       "job": "Open the Tellers wall that faces Detention",
+       "prep": "Check which site walls are reinforced",
+       "early": "Claymore at Central Stairs on the way down",
+       "mid": "Place the first device at 0:30",
+       "late": "Hold the opening from the Detention side",
+       "say": "Detention wall opening at thirty",
+       "alt": "maverick",
+       "swap": "Maverick needs to start at one minute and stays silent"
+      },
+      {
+       "op": "gridlock",
+       "role": "flank",
+       "gear": "Frag Grenade",
+       "also": "Helps clear 2F in second place",
+       "job": "Close Detention and the stairs behind the team",
+       "prep": "Drone Detention and the Waiting Room",
+       "early": "Follow Iana from Offices into Archives",
+       "mid": "Trax Detention from the lobby side",
+       "late": "Frag Tellers when the smoke lands",
+       "say": "Detention is full of Trax",
+       "alt": "nomad",
+       "swap": "Airjabs in the narrow doors do it if nobody triggers them early"
+      },
+      {
+       "op": "thermite",
+       "role": "second",
+       "gear": "Stun Grenade",
+       "also": "Second gun in Main Lobby at the hit",
+       "job": "Threaten a second opening at the Bathroom outer wall",
+       "prep": "Look at the Bathroom outer wall by drone",
+       "early": "Stay outside and make noise at the window",
+       "mid": "Join the lobby when the stairs are safe",
+       "late": "Open the second wall five seconds after Ace",
+       "say": "Second wall ready, on your sound",
+       "alt": "striker",
+       "swap": "Striker brings one Hard Breach Charge and one more gadget"
+      }
+     ],
+     "basis": "The round shows FURIA planting through Solid Snake as the timer reached zero, with Ace winning a one against one. The way there is not in the log. The plan is ours.",
+     "summary": "Clear 2F and the lobby slowly, keep the windows as a threat, and plant in the last ten seconds.",
+     "needs": "Control of Central Stairs and Main Lobby before the hit.",
+     "prep": "Hide a drone in Bathroom and one in Tellers. Keep both.",
+     "early": "Take the 2F rooms one after another with radar and holograms.",
+     "mid": "Go down to Main Lobby. Gridlock closes Detention.",
+     "late": "Open the Detention side at 0:30, flood Bathroom and plant.",
+     "beat": "Save gas, fire or a freeze for the last fifteen seconds.",
+     "planb": "Plant in Tellers behind the opened wall if Bathroom is covered in gas.",
+     "why": "Snake and Iana find people, Ace opens the Detention side, Gridlock closes the back and Thermite gives a second breach.",
+     "weak": "One gadget at the end can beat it.",
+     "good": "Good against teams that spend their gadgets early."
+    },
+    {
+     "id": "border-bathroom-tellers-d-gun-upstairs",
+     "name": "Lease on Archives",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "ranked",
+     "level": 2,
+     "evidence": "ranked",
+     "refs": [
+      "ss-hold",
+      "bp-border"
+     ],
+     "turns": [
+      {
+       "if": "They hit the windows at once",
+       "do": "Two come down immediately and one stays in Fountain."
+      },
+      {
+       "if": "The Bathroom outer wall is attacked early",
+       "do": "Kaid goes down and holds Bathroom from Tellers."
+      }
+     ],
+     "say": [
+      "Trade in Offices, leaving now.",
+      "Bathroom gas is out, hold the lobby."
+     ],
+     "mistakes": [
+      "Three players upstairs watching the same door.",
+      "Smoke answering every noise with gas."
+     ],
+     "bans": [
+      {
+       "op": "smoke",
+       "swap": "tachanka",
+       "change": "Tachanka holds the same shield position and burns the window side."
+      },
+      {
+       "op": "kaid",
+       "swap": "bandit",
+       "change": "Bandit must stay near the outer wall, so only two hold upstairs."
+      }
+     ],
+     "team": [
+      {
+       "op": "smoke",
+       "role": "anchor",
+       "gear": "Deployable Shield",
+       "also": "Watches the lobby door of Tellers",
+       "job": "Hold the site alone for the first minute",
+       "prep": "Shield in Tellers facing the lobby",
+       "early": "Stay behind it and listen to both windows",
+       "mid": "Swap to the hole if Bathroom is entered",
+       "late": "Gas the Bathroom window during the plant",
+       "say": "One gas used, two left",
+       "alt": "goyo",
+       "swap": "Goyo hides fire at the window and still needs a place to survive"
+      },
+      {
+       "op": "frost",
+       "role": "area",
+       "gear": "Bulletproof Camera",
+       "also": "Holds Detention when the team returns",
+       "job": "Trap the Bathroom and Tellers windows",
+       "prep": "Mats under both windows and one at the lobby door",
+       "early": "Hold Bathroom from the corner behind the wall",
+       "mid": "Finish whoever lands and stay hidden",
+       "late": "Move to Detention and watch Tellers",
+       "say": "Mat at Bathroom, he is down",
+       "alt": "lesion",
+       "swap": "Mines under the windows hurt but do not hold anybody"
+      },
+      {
+       "op": "kaid",
+       "role": "deny",
+       "gear": "Nitro Cell",
+       "also": "Uses the nitro from above on the lobby",
+       "job": "Protect the Bathroom outer wall and hold Archives",
+       "prep": "Reinforce and claw the Bathroom outer wall, then go up",
+       "early": "Hold Archives with a view to Offices",
+       "mid": "Leave last and use Central Stairs",
+       "late": "Nitro the window plant from Tellers",
+       "say": "Outer wall is live, they are testing it",
+       "alt": "mute",
+       "swap": "Mute jams the outer wall and uses his other jammers on 2F doors"
+      },
+      {
+       "op": "melusi",
+       "role": "roam",
+       "gear": "Impact Grenade",
+       "also": "First player back to Main Lobby",
+       "job": "Slow the Offices and Fountain doors",
+       "prep": "Banshees in Offices, Fountain and Main Lobby",
+       "early": "Shoot slowed players from the Fountain side",
+       "mid": "Go down when Offices is lost",
+       "late": "Hold the lobby by the last Banshee",
+       "say": "Two slowed in Offices",
+       "alt": "thorn",
+       "swap": "Shells in the same doors hurt and give only one use each"
+      },
+      {
+       "op": "wamai",
+       "role": "projectile",
+       "gear": "Proximity Alarm",
+       "also": "Trades for Melusi if Fountain is hit",
+       "job": "Stop stuns and grenades in Archives",
+       "prep": "Disc in Archives, alarm at the stairs",
+       "early": "Hold Fountain a step behind Melusi",
+       "mid": "Place a new disc in Tellers",
+       "late": "Catch smoke grenades at the window",
+       "say": "Disc caught the stun",
+       "alt": "jager",
+       "swap": "Jäger stops the same throws and has to choose the places early"
+      }
+     ],
+     "basis": "The guides tell defenders to hold 2F above this site and to agree on the wall between the bombs. The five and the fall-back are ours.",
+     "summary": "Keep three upstairs for a minute, with Smoke and Frost alone below, then return through the lobby.",
+     "needs": "The three upstairs must watch Central Stairs for each other.",
+     "prep": "Reinforce the Detention side of Tellers, Fountain and the Bathroom outer wall. Leave a low hole in the inner wall.",
+     "early": "Kaid, Melusi and Wamai hold Archives and Fountain.",
+     "mid": "Leave after the first trade or at 1:20.",
+     "late": "Smoke gases the window plant and the others hold the lobby.",
+     "beat": "Close Central Stairs first and trap the three above.",
+     "planb": "Hold Detention and the lobby, let them plant and retake through Tellers.",
+     "why": "Melusi and Wamai make 2F slow, Kaid protects the outer wall, Frost keeps windows honest and Smoke anchors alone.",
+     "weak": "Below is thin for the first minute.",
+     "good": "Good against teams that always climb the East Balcony."
+    },
+    {
+     "id": "border-bathroom-tellers-d-thin-wall",
+     "name": "Thin Wall",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "beginner",
+     "level": 1,
+     "evidence": "original",
+     "refs": [],
+     "turns": [
+      {
+       "if": "Bathroom falls",
+       "do": "Those players go to the lobby and hold its door."
+      },
+      {
+       "if": "The attack comes from the lobby",
+       "do": "Doc steps back to Detention and both rooms turn."
+      }
+     ],
+     "say": [
+      "Bathroom window, one inside.",
+      "I see him through the hole."
+     ],
+     "mistakes": [
+      "Running into the other room to help.",
+      "Doc chasing a player up Central Stairs."
+     ],
+     "bans": [
+      {
+       "op": "mira",
+       "swap": "maestro",
+       "change": "An Evil Eye in Bathroom gives the view without the window in the wall."
+      },
+      {
+       "op": "warden",
+       "swap": "thunderbird",
+       "change": "A station in Tellers replaces the smoke vision with health."
+      }
+     ],
+     "team": [
+      {
+       "op": "mira",
+       "role": "anchor",
+       "gear": "Nitro Cell",
+       "also": "Reinforces the wall around her mirror",
+       "job": "Watch Bathroom from Tellers through a mirror",
+       "prep": "Mirror in the inner wall next to the hole",
+       "early": "Hold Tellers and watch the mirror",
+       "mid": "Tell the Bathroom pair who is at the window",
+       "late": "Nitro the plant through the hole",
+       "say": "He is on the window, left side",
+       "alt": "echo",
+       "swap": "Echo watches Bathroom by drone and can stop the plant"
+      },
+      {
+       "op": "warden",
+       "role": "anchor2",
+       "gear": "Observation Blocker",
+       "also": "Shoots through smoke when others cannot",
+       "job": "Hold Bathroom even when smoke covers it",
+       "prep": "Put a blocker near the Bathroom window",
+       "early": "Sit away from the window line",
+       "mid": "Use the glasses when the first smoke lands",
+       "late": "Shoot the planter from the lobby side",
+       "say": "Smoke in Bathroom, I see one",
+       "alt": "rook",
+       "swap": "Rook helps the whole team with armour but is blind in smoke"
+      },
+      {
+       "op": "aruni",
+       "role": "area",
+       "gear": "Barbed Wire",
+       "also": "Second player in Bathroom beside Warden",
+       "job": "Slow entries at both outside windows",
+       "prep": "Gates on both windows and wire at the lobby door",
+       "early": "Hold Bathroom low, on the opposite side from Warden",
+       "mid": "Restart a gate after a drone or grenade",
+       "late": "Hold the lobby door from Bathroom",
+       "say": "Tellers gate is down",
+       "alt": "frost",
+       "swap": "Mats catch a careless player and need no restart"
+      },
+      {
+       "op": "lesion",
+       "role": "flex",
+       "gear": "Observation Blocker",
+       "also": "Calls the count of players at Tellers",
+       "job": "Mine both windows and the Detention side",
+       "prep": "Put the first mines under each window",
+       "early": "Stay in Tellers a step behind Mira",
+       "mid": "Add mines in Detention as they recharge",
+       "late": "Hold the lobby door of Tellers",
+       "say": "Mine in Detention, one coming",
+       "alt": "kapkan",
+       "swap": "Traps go on the window frames and Detention's door frame"
+      },
+      {
+       "op": "doc",
+       "role": "support",
+       "gear": "Barbed Wire",
+       "also": "Comes back to Detention under pressure",
+       "job": "Hold Main Lobby and heal the pairs",
+       "prep": "Wire the bottom of Central Stairs",
+       "early": "Hold the lobby close to Tellers",
+       "mid": "Heal the room that is attacked",
+       "late": "Bring back whoever falls near the door",
+       "say": "Healing Bathroom, stay down",
+       "alt": "thunderbird",
+       "swap": "A station works without him looking away, so put one in Tellers"
+      }
+     ],
+     "basis": "Our own plan. It uses the soft wall between the bombs and the rooms next to them.",
+     "summary": "Close the wall between the bombs except for one low hole. Two players hold each room and one holds the lobby.",
+     "needs": "Everyone knows the hole and nobody makes a second one.",
+     "prep": "Reinforce the inner wall around the hole, the Detention side and the Bathroom outer wall. Mine the windows.",
+     "early": "Stay off the windows. Lesion and Aruni call the sides.",
+     "mid": "Two in Tellers, two in Bathroom, Doc in the lobby.",
+     "late": "The room that is not attacked helps through the hole.",
+     "beat": "Attack one room with four. The reinforced wall keeps the others out.",
+     "planb": "Give up one room and use the hole to deny the plant.",
+     "why": "Aruni and Lesion slow the windows, Warden sees through smoke, Mira watches the other room and Doc keeps the lobby.",
+     "weak": "Slow to change sides.",
+     "good": "Good against window players and split attacks."
+    },
+    {
+     "id": "border-bathroom-tellers-d-short-roam",
+     "name": "Short Lead",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "coordinated",
+     "level": 3,
+     "evidence": "adaptation",
+     "refs": [
+      "m6141-1-8"
+     ],
+     "turns": [
+      {
+       "if": "One pair is lost",
+       "do": "The other goes into the site and Castle closes the lobby door."
+      },
+      {
+       "if": "They only stay outside",
+       "do": "Noor and Pulse hold the soft walls and nobody peeks."
+      }
+     ],
+     "say": [
+      "Three in Offices, hit them now.",
+      "Back to the lobby, do not chase."
+     ],
+     "mistakes": [
+      "Ela following a hurt player onto the balcony.",
+      "Noor shooting through the wall between the bombs when a friend is behind it."
+     ],
+     "bans": [
+      {
+       "op": "pulse",
+       "swap": "solis",
+       "change": "Solis finds drones and gadgets, so wait for the breacher."
+      },
+      {
+       "op": "ela",
+       "swap": "oryx",
+       "change": "Oryx breaks into the fight through a soft wall and has no stun."
+      }
+     ],
+     "team": [
+      {
+       "op": "ela",
+       "role": "roam",
+       "gear": "Deployable Shield",
+       "also": "Returns first when Offices is full",
+       "job": "Start the first fight in Offices",
+       "prep": "Mines at Offices, Fountain and the lobby door",
+       "early": "Hold Fountain with Mozzie beside you",
+       "mid": "Hit the stunned player and go back",
+       "late": "Hold Main Lobby with the last mine",
+       "say": "Mine in Offices, hitting him",
+       "alt": "thorn",
+       "swap": "A shell needs a little time, so fight after it and not with it"
+      },
+      {
+       "op": "mozzie",
+       "role": "intel",
+       "gear": "Impact Grenade",
+       "also": "Trades for Ela when she swings Fountain",
+       "job": "Take drones and give her targets",
+       "prep": "Pests in Offices, Fountain and Main Lobby",
+       "early": "Hold the way from Fountain to the stairs",
+       "mid": "Drive a stolen drone behind them",
+       "late": "Go down and stay in Detention",
+       "say": "Drone is mine, three in Offices",
+       "alt": "mute",
+       "swap": "Mute blocks drones in the same doors and sees nothing"
+      },
+      {
+       "op": "pulse",
+       "role": "flex",
+       "gear": "Nitro Cell",
+       "also": "Reads the floor above Main Lobby",
+       "job": "Find attackers for both roaming pairs",
+       "prep": "Make a small hole from the lobby to Tellers",
+       "early": "Stay in Main Lobby and look up",
+       "mid": "Call when one attacker is alone",
+       "late": "Nitro whoever plants by the window",
+       "say": "One alone above the lobby",
+       "alt": "solis",
+       "swap": "Solis tells you where the breacher is and you miss the others"
+      },
+      {
+       "op": "noor",
+       "role": "shallow",
+       "gear": "Barbed Wire",
+       "also": "Holds the plant from Tellers late",
+       "job": "Shoot through soft walls and floor",
+       "prep": "Wire the lobby door of Tellers",
+       "early": "Hold Main Lobby close to Pulse",
+       "mid": "Shoot where Pulse finds a target",
+       "late": "Shoot the window corner through the inner wall",
+       "say": "Shooting up, stay off Archives",
+       "alt": "smoke",
+       "swap": "Smoke stops the plant and cannot reach the floor above"
+      },
+      {
+       "op": "castle",
+       "role": "anchor",
+       "gear": "Proximity Alarm",
+       "also": "Opens the wall between the bombs",
+       "job": "Hold the site alone at first",
+       "prep": "Panels on both windows and one site door",
+       "early": "Stay in Tellers beside the hole",
+       "mid": "Hold the panel that is attacked from the side",
+       "late": "Close the lobby door when all are back",
+       "say": "They are on the Bathroom panel",
+       "alt": "azami",
+       "swap": "Barriers can close the windows later and leave less for the doors"
+      }
+     ],
+     "basis": "The round shows Fnatic defending here by elimination, with Ela and Pulse taking two kills each. The rooms and timing are ours.",
+     "summary": "Roam only one room away from the site, hit each entry from the side and return at once.",
+     "needs": "Pairs. No one fights without a partner in the next room.",
+     "prep": "Open the wall between the bombs wide enough to run through. Reinforce the side facing Detention.",
+     "early": "Ela and Mozzie in Offices and Fountain. Pulse and Noor in Main Lobby. Castle on site.",
+     "mid": "Pulse tells the pairs where the attackers are. Hit them once and go back.",
+     "late": "Four in the lobby and Tellers, one in Bathroom.",
+     "beat": "Clear with two drones and never let a pair fight one player.",
+     "planb": "Everyone in Tellers and Detention, ready to retake Bathroom.",
+     "why": "Pulse and Mozzie see first, Ela wins the fight, Noor shoots through walls and Castle keeps the site closed.",
+     "weak": "The site itself has one player for the first minute.",
+     "good": "Good against slow teams that enter one room at a time."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "ubi-border",
+   "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/maps/border",
+   "kind": "official",
+   "claim": "Border is a current map and has a Siege X version.",
+   "accessed": "2026-12-31"
+  },
+  {
+   "id": "ubi-heist",
+   "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/seasons/crimsonheist",
+   "kind": "official",
+   "claim": "The 2021 update enlarged the Bathroom, joined Archives with Offices and added the balcony over the Waiting Room and outside stairs.",
+   "accessed": "2026-12-31"
+  },
+  {
+   "id": "ubi-heist-guide",
+   "url": "https://news.ubisoft.com/en-us/article/4Y9shWMBghIUR7MTmnm71w/rainbow-six-siege-crimson-heist-operator-and-map-guide",
+   "kind": "official",
+   "claim": "Describes the soft wall between Bathroom and Tellers and the other 2021 changes.",
+   "accessed": "2026-12-31"
+  },
+  {
+   "id": "wiki-border",
+   "url": "https://rainbowsix.fandom.com/wiki/Border",
+   "kind": "community",
+   "claim": "Rooms, spawns and the two Security Room hatches.",
+   "accessed": "2026-12-31"
+  },
+  {
+   "id": "ranks-border",
+   "url": "https://siegeranks.com/guides/r6-border-callouts/",
+   "kind": "guide",
+   "claim": "The four bomb sites, room names and history, updated November 2026.",
+   "accessed": "2026-12-31"
+  },
+  {
+   "id": "bp-border",
+   "url": "https://boostpirate.com/guides/r6-border-guide",
+   "kind": "guide",
+   "claim": "A default attack and defence for each site, checked in December 2026.",
+   "accessed": "2026-12-31"
+  },
+  {
+   "id": "alviran-border",
+   "url": "https://alviran.net/?p=37216",
+   "kind": "guide",
+   "claim": "Callouts and general plans for the four sites in 2026.",
+   "accessed": "2026-12-31"
+  },
+  {
+   "id": "ss-shop",
+   "url": "https://siegestrats.com/strats/border-top-floor-control-into-vertical-workshop-hit",
+   "kind": "community",
+   "claim": "Community plan that takes the second floor before opening Workshop.",
+   "accessed": "2026-12-31"
+  },
+  {
+   "id": "ss-cc",
+   "url": "https://siegestrats.com/strats/border-security-room-vertical-into-passport-wall-plant",
+   "kind": "community",
+   "claim": "Community plan that uses the Security Room above the Customs plant.",
+   "accessed": "2026-12-31"
+  },
+  {
+   "id": "ss-west",
+   "url": "https://siegestrats.com/strats/border-west-balcony-breach-with-east-balcony-pinch",
+   "kind": "community",
+   "claim": "Community plan that opens the Armory wall while East Balcony is pressed.",
+   "accessed": "2026-12-31"
+  },
+  {
+   "id": "ss-cut",
+   "url": "https://siegestrats.com/strats/border-cut-2f-in-half-armory-archives-offices-then-drop",
+   "kind": "community",
+   "claim": "Community plan that takes the Armory side of 2F, then attacks the Bathroom from above.",
+   "accessed": "2026-12-31"
+  },
+  {
+   "id": "ss-hold",
+   "url": "https://siegestrats.com/strats/border-vertical-is-the-win-condition-2f-hold-over",
+   "kind": "community",
+   "claim": "Community plan that defends a first floor site by holding 2F.",
+   "accessed": "2026-12-31"
+  },
+  {
+   "id": "ss-passport",
+   "url": "https://siegestrats.com/strats/border-passport-walls-tricked-cc-held-over-open-hatches",
+   "kind": "community",
+   "claim": "Community plan that denies the Passport walls and holds the Security Room.",
+   "accessed": "2026-12-31"
+  }
+ ],
+ "unsure": [
+  "Which second floor room is exactly above Workshop, the Ventilation Room, Tellers and the Bathroom. Guides agree that the Armory, Archives and Offices side is above the north side of the first floor. Check the exact lines in a custom game.",
+  "Three of the five hatches. The two Security Room hatches are confirmed. Guides also mention hatches on the Archives side and over the Bathroom and Workshop, without an exact position we could check.",
+  "Which panels of the Workshop outer wall can be opened, and where each Ventilation Room window is.",
+  "Which doors and windows open from the South Balcony into the Security Room and Break Room, and the exact doors between Passport Check and the Waiting Room.",
+  "Whether the walls between Workshop and the Server Room, between Customs Inspection and the Supply Room, and on the Main Lobby side of Tellers can be opened. The plans use the doors there.",
+  "Guides use the name Metal Stairs for different staircases, so this guide says Central Stairs and East Stairs.",
+  "Where gas pipes, fire extinguishers and metal detectors stand on Border. We found no list of positions."
+ ],
+ "checked": "2026-12-31"
+}

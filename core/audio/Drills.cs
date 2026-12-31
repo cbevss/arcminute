@@ -17,7 +17,13 @@ public sealed class AudioTune
 
 public sealed record NumDef(string Id, string Name, string Unit, double Min, double Max, double Step);
 /// <summary>One audio exercise. Numbers run from the first value at the easiest setting to the second at the hardest.</summary>
-public sealed record AudioDrill(string Id, string Name, string Line, string About, string Skill, string[] Steps, int Trials, int Bench, Dictionary<string, (double Lo, double Hi)> Num, string[] Envs, string[] Moves, string[] Sounds, bool Choice, bool Vertical, bool Rear, string Scoring) { public int V { get; init; } = 1; }
+public sealed record AudioDrill(string Id, string Name, string Line, string About, string Skill, string[] Steps, int Trials, int Bench, Dictionary<string, (double Lo, double Hi)> Num, string[] Envs, string[] Moves, string[] Sounds, bool Choice, bool Vertical, bool Rear, string Scoring) 
+{
+    public int V { get; init; } = 1; /// <summary>The drill whose scoring this one shares, and which kind of round it builds. Both empty for the twelve main drills.</summary>
+    public string Base { get; init; } = ""; public string Kind { get; init; } = ""; /// <summary>Where on a map it is played.</summary>
+    public string Stand { get; init; } = ""; public string Map { get; init; } = ""; public string Game { get; init; } = ""; /// <summary>Whether it ends with a shot at a visible target.</summary>
+    public bool Both { get; init; } public string Scores => Base != "" ? Base : Id;
+}
 
 public static class AudioDrills
 {
@@ -70,7 +76,7 @@ public static class AudioDrills
             new[] { "Listen to every sound in the row. Do not shoot yet.", "When the text says so, shoot where the first one was, then the second, and so on.", "The row gets longer as you get further." }, 10, 12,
             N(("near", 4, 3), ("far", 8, 16), ("elev", 0, 35), ("seq", 2, 5), ("similar", 0, 1), ("delay0", .3, 2), ("window", 14, 9), ("noise", 0, 6), ("repeats", 2, 1)), new[] { "ring", "calibration" }, Array.Empty<string>(), new[] { "tone.beep", "eq.reload", "env.glass", "fight.quiet", "eq.deploy", "env.dooropen", "tone.burst", "env.fall" }, true, false, true, "60% places in the right order, 40% direction. A place counts when your shot is nearer to it than to any other in the row."),
     };
-    public static AudioDrill? Find(string id) => Array.Find(All, d => d.Id == id);
+    public static AudioDrill? Find(string id) => id.StartsWith("map.") ? Maps.MapSounds.Find(id) : Array.Find(All, d => d.Id == id);
     public static readonly (string Id, string Name, double D)[] Levels = { ("beginner", "Beginner", .15), ("intermediate", "Intermediate", .4), ("advanced", "Advanced", .65), ("expert", "Expert", .9), ("custom", "Custom", .4) };
     public static double LevelOf(string id) => Levels.FirstOrDefault(l => l.Id == id).D; public static string LevelName(string id) => Levels.FirstOrDefault(l => l.Id == id).Name ?? id;
     /// <summary>The number a drill uses at a difficulty, after presets and custom settings.</summary>

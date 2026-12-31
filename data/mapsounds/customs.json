@@ -1,0 +1,68 @@
+{
+ "env": "customs",
+ "game": "r6siege",
+ "audio": [
+  {
+   "id": "hear-door",
+   "name": "Border Doors",
+   "kind": "door",
+   "stand": "passport"
+  },
+  {
+   "id": "hear-room",
+   "name": "Upstairs Search",
+   "kind": "room",
+   "stand": "ops"
+  },
+  {
+   "id": "hear-ground",
+   "name": "Cargo Footing",
+   "kind": "ground",
+   "stand": "cargo"
+  },
+  {
+   "id": "hear-levels",
+   "name": "Under the Hall",
+   "kind": "levels",
+   "stand": "hallway"
+  },
+  {
+   "id": "hear-routes",
+   "name": "Baggage Crowd",
+   "kind": "routes",
+   "stand": "baggage"
+  },
+  {
+   "id": "hear-nearfar",
+   "name": "Tunnel Range",
+   "kind": "nearfar",
+   "stand": "tunnel"
+  }
+ ],
+ "both": [
+  {
+   "id": "hear-compete",
+   "name": "Cargo Clues",
+   "kind": "compete",
+   "stand": "cargo"
+  },
+  {
+   "id": "hear-knock",
+   "name": "Passport Knock",
+   "kind": "knock",
+   "stand": "passport"
+  },
+  {
+   "id": "hear-enter",
+   "name": "Walkway Read",
+   "kind": "enter",
+   "stand": "walk"
+  },
+  {
+   "id": "hear-trail",
+   "name": "Lane Shadow",
+   "kind": "trail",
+   "stand": "lanes"
+  }
+ ]
+}

@@ -1,0 +1,4672 @@
+{
+ "schema": "arcminute.siege-map/1",
+ "id": "lair",
+ "name": "Lair",
+ "about": "Lair is a three floor base with long hallways, several outside doors and stairs in every corner. Two sites on the lower floors have hatches and rooms above them, so rounds often start on another floor. The top site is won sideways, through Mask Room, Mezzanine and the Storage side.",
+ "version": "Y10S3 modernisation of September 2025, still current in Y11S4",
+ "floors": [
+  {
+   "id": "B",
+   "name": "Basement",
+   "rooms": [
+    {
+     "name": "Lab",
+     "alt": [],
+     "note": "Bomb site. Touches Lockers, Toxin, Lab Exit and Lab Support."
+    },
+    {
+     "name": "Lab Support",
+     "alt": [
+      "Support"
+     ],
+     "note": "Bomb site. Doors to Stock Room, Lab Exit and Filtration."
+    },
+    {
+     "name": "Lab Exit",
+     "alt": [
+      "Connector"
+     ],
+     "note": "Small room behind both bomb rooms, with a soft wall to Filtration."
+    },
+    {
+     "name": "Filtration",
+     "alt": [
+      "Filter"
+     ],
+     "note": "Corner room with an outside door and stairs up to the Armory side."
+    },
+    {
+     "name": "Stock Room",
+     "alt": [
+      "Stock"
+     ],
+     "note": "Outside door on one end, Lab Support and Toxin on the other."
+    },
+    {
+     "name": "Toxin",
+     "alt": [],
+     "note": "Room beside Lab with a door and a soft wall into it."
+    },
+    {
+     "name": "Missile",
+     "alt": [
+      "Rocket Room"
+     ],
+     "note": "Between Toxin and Warehouse."
+    },
+    {
+     "name": "Lockers",
+     "alt": [],
+     "note": "Beside Lab, with a door and a soft wall."
+    },
+    {
+     "name": "Service Hallway",
+     "alt": [
+      "Missile Hallway"
+     ],
+     "note": "Short hall between Lockers and Warehouse."
+    },
+    {
+     "name": "Electrical",
+     "alt": [
+      "Ebox"
+     ],
+     "note": "Outside door, soft wall into Lockers."
+    },
+    {
+     "name": "Barrels",
+     "alt": [],
+     "note": "Outside door, doors to Electrical, Lockers and Warehouse."
+    },
+    {
+     "name": "Warehouse",
+     "alt": [
+      "Garage"
+     ],
+     "note": "Large outer room with a soft outer wall and an outside door."
+    }
+   ]
+  },
+  {
+   "id": "1F",
+   "name": "First floor",
+   "rooms": [
+    {
+     "name": "Bunks",
+     "alt": [],
+     "note": "Bomb site. Soft outer wall toward the terrace."
+    },
+    {
+     "name": "Briefing",
+     "alt": [],
+     "note": "Bomb site. Soft walls to Bunk Corridor and Security."
+    },
+    {
+     "name": "Bunk Corridor",
+     "alt": [
+      "Green Hallway"
+     ],
+     "note": "Hall behind Bunks and Briefing, at Green Stairs."
+    },
+    {
+     "name": "Security",
+     "alt": [
+      "CCTV"
+     ],
+     "note": "Next to Briefing, with an outside opening."
+    },
+    {
+     "name": "Security Hallway",
+     "alt": [
+      "Yellow Hallway"
+     ],
+     "note": "Between Security, Reception and Yellow Stairs."
+    },
+    {
+     "name": "Reception",
+     "alt": [
+      "Lobby",
+      "Main Entrance"
+     ],
+     "note": "Middle room between both first floor sites."
+    },
+    {
+     "name": "Medical",
+     "alt": [
+      "Med"
+     ],
+     "note": "Soft wall to Armory, doors to Reception and Medical Hallway."
+    },
+    {
+     "name": "Medical Hallway",
+     "alt": [],
+     "note": "Hall between the courtyard side, Medical and Bunk Corridor."
+    },
+    {
+     "name": "Armory",
+     "alt": [],
+     "note": "Bomb site."
+    },
+    {
+     "name": "Weapon Maintenance",
+     "alt": [
+      "Maintenance",
+      "Weapon"
+     ],
+     "note": "Bomb site."
+    },
+    {
+     "name": "Armory Hallway",
+     "alt": [
+      "Blue Hallway",
+      "Armory Hall"
+     ],
+     "note": "Flank route around Armory, with outside doors and two sets of stairs."
+    },
+    {
+     "name": "Range Booth",
+     "alt": [
+      "Booth"
+     ],
+     "note": "Small room beside Armory with an outside door."
+    },
+    {
+     "name": "Range Exit",
+     "alt": [
+      "Range"
+     ],
+     "note": "Outside room with a door and a soft wall into Weapon Maintenance."
+    },
+    {
+     "name": "Main Stairs",
+     "alt": [
+      "Rocket Stairs"
+     ],
+     "note": "Between the first floor and Mezzanine."
+    },
+    {
+     "name": "Green Stairs",
+     "alt": [
+      "North Stairs"
+     ],
+     "note": "From Bunk Corridor to the Storage and R6 side."
+    },
+    {
+     "name": "Yellow Stairs",
+     "alt": [
+      "Security Stairs"
+     ],
+     "note": "From Security Hallway down toward Missile and Warehouse."
+    },
+    {
+     "name": "Blue Stairs",
+     "alt": [
+      "Filtration Stairs"
+     ],
+     "note": "From Armory Hallway down to Filtration."
+    },
+    {
+     "name": "Armory Stairs",
+     "alt": [],
+     "note": "From Armory Hallway up to Sky Bridge."
+    }
+   ]
+  },
+  {
+   "id": "2F",
+   "name": "Second floor",
+   "rooms": [
+    {
+     "name": "Master Office",
+     "alt": [
+      "Master"
+     ],
+     "note": "Bomb site."
+    },
+    {
+     "name": "R6 Room",
+     "alt": [
+      "Six"
+     ],
+     "note": "Bomb site."
+    },
+    {
+     "name": "Mask Room",
+     "alt": [
+      "Masks"
+     ],
+     "note": "Small room with one soft outer wall and one toward Mezzanine."
+    },
+    {
+     "name": "Mezzanine",
+     "alt": [
+      "Mezz"
+     ],
+     "note": "Hall outside Master Office, at the top of Main Stairs."
+    },
+    {
+     "name": "Operational",
+     "alt": [
+      "Ops",
+      "Operations"
+     ],
+     "note": "Corner room above Weapon Maintenance."
+    },
+    {
+     "name": "Storage",
+     "alt": [],
+     "note": "Soft walls to R6 Room and R6 Room Hallway."
+    },
+    {
+     "name": "Storage Hall",
+     "alt": [],
+     "note": "Between Sky Bridge, Green Stairs and Storage."
+    },
+    {
+     "name": "Sky Bridge",
+     "alt": [
+      "Bridge"
+     ],
+     "note": "Walkway from Armory Stairs to Storage Hall."
+    },
+    {
+     "name": "R6 Room Hallway",
+     "alt": [
+      "Six Hallway"
+     ],
+     "note": "Side hall with an outside opening."
+    },
+    {
+     "name": "Server",
+     "alt": [
+      "Servers"
+     ],
+     "note": "Soft walls to R6 Room, Master Office's hall and Display Room."
+    },
+    {
+     "name": "Server Hallway",
+     "alt": [],
+     "note": "Between Mezzanine, Server and Bathroom."
+    },
+    {
+     "name": "Display Room",
+     "alt": [
+      "Display"
+     ],
+     "note": "Door to R6 Room and an outside opening."
+    },
+    {
+     "name": "Bathroom",
+     "alt": [],
+     "note": "Beside Main Stairs, with two outside openings."
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": "Lab Support",
+   "to": "Armory",
+   "kind": "hatch",
+   "note": "The Armory hatch opens over Lab Support."
+  },
+  {
+   "from": "Toxin",
+   "to": "Reception",
+   "kind": "hatch",
+   "note": "The Reception hatch opens over Toxin."
+  },
+  {
+   "from": "Lab",
+   "to": "Medical",
+   "kind": "above",
+   "note": "Medical and the edge of Reception lie above Lab."
+  },
+  {
+   "from": "Stock Room",
+   "to": "Weapon Maintenance",
+   "kind": "above",
+   "note": "Weapon Maintenance lies above Stock Room."
+  },
+  {
+   "from": "Lockers",
+   "to": "Security",
+   "kind": "above",
+   "note": "Security lies above part of Lockers and Service Hallway."
+  },
+  {
+   "from": "Weapon Maintenance",
+   "to": "Operational",
+   "kind": "hatch",
+   "note": "The Operational hatch opens over Weapon Maintenance, and the floor around it is soft."
+  },
+  {
+   "from": "Security",
+   "to": "Server",
+   "kind": "hatch",
+   "note": "The Server hatch opens over Security."
+  },
+  {
+   "from": "Bunks",
+   "to": "R6 Room",
+   "kind": "hatch",
+   "note": "R6 Room lies above Bunks, with a hatch into the site."
+  },
+  {
+   "from": "Briefing",
+   "to": "Storage",
+   "kind": "above",
+   "note": "Storage covers the Bunk Corridor side of Briefing."
+  },
+  {
+   "from": "Medical",
+   "to": "Master Office",
+   "kind": "above",
+   "note": "Master Office lies above Medical and the near part of Briefing."
+  },
+  {
+   "from": "Filtration",
+   "to": "Blue Stairs",
+   "kind": "stairs",
+   "note": "Blue Stairs."
+  },
+  {
+   "from": "Warehouse",
+   "to": "Yellow Stairs",
+   "kind": "stairs",
+   "note": "Yellow Stairs come down between Missile and Warehouse."
+  },
+  {
+   "from": "Main Stairs",
+   "to": "Mezzanine",
+   "kind": "stairs",
+   "note": "Main Stairs."
+  },
+  {
+   "from": "Green Stairs",
+   "to": "Storage Hall",
+   "kind": "stairs",
+   "note": "Green Stairs."
+  },
+  {
+   "from": "Armory Stairs",
+   "to": "Sky Bridge",
+   "kind": "stairs",
+   "note": "Armory Stairs."
+  }
+ ],
+ "spawns": [
+  "Lift",
+  "Shooting Range"
+ ],
+ "sites": [
+  {
+   "id": "lair-master-r6",
+   "name": "Master Office / R6 Room",
+   "floor": "2F",
+   "rooms": [
+    "Master Office",
+    "R6 Room"
+   ],
+   "overview": "The top site stretches from Mask Room to Display Room, with a short hall joining the bombs. Attackers either break in on the Mezzanine and Mask side or squeeze R6 Room from Storage and Display Room. Defenders can fight in Operational first, but they need a clean road back.",
+   "key": [
+    "The hall between Master Office and R6 Room is the only short swap. Server and Storage both look into its ends.",
+    "Mask Room has a soft outer wall and a soft wall toward Mezzanine. If both open, Master Office has no quiet corner.",
+    "Mezzanine carries the main door into Master Office and the top of Main Stairs. Players on both sides die here often.",
+    "Server shares soft walls with R6 Room, Display Room and the hall between the bombs. It is the pocket defenders fall into.",
+    "Storage touches R6 Room through a soft wall. Green Stairs and Sky Bridge both feed it.",
+    "Operational is outside the site, yet it covers Mezzanine through a soft wall. It is the usual first fight."
+   ],
+   "attack": {
+    "mistakes": [
+     "Clearing Bathroom, Display Room and Operational one by one until the clock is gone.",
+     "Breaking the Mask Room walls with no player ready at the Mezzanine door.",
+     "Planting in Master Office while someone still sits in Server."
+    ],
+    "counter": [
+     {
+      "if": "They hold Operational with two",
+      "do": "Open its Mezzanine wall and cut the road home before you clear it."
+     },
+     {
+      "if": "Mask Room is reinforced and electrified",
+      "do": "Leave it alone and open Storage into R6 Room."
+     },
+     {
+      "if": "They wait in Server with a shield",
+      "do": "Take it from Display Room and the hall together, or throw explosives from both sides."
+     }
+    ],
+    "plan": "Pick a side. Operational, Mezzanine and Mask Room lead to Master Office. Storage and Display Room lead to R6 Room. Put three on one side and two on the other, then meet in the hall.",
+    "intel": "Drone Operational, Server and Storage before the round starts. Those three answers show whether the defence is stretched or folded.",
+    "entry": "Operational has two outside openings, and Display Room and Bathroom have their own. Enter where the first drone saw nobody and keep a gun on Mezzanine.",
+    "utility": "Expect shields or barriers in Mezzanine and Server. Two explosives and one tool against electronics are the minimum here.",
+    "breach": "The Mask Room walls and the Storage wall are the two openings worth a hard breach. Opening only the outer Mask wall gives a view, not a way in.",
+    "vertical": "No floor sits above. From below, Medical looks up at Master Office and Security at Server, which can clear a corner for you.",
+    "flank": "Main Stairs, Green Stairs and Armory Stairs all arrive near the site. Cover the one on your side and leave drones on the other two.",
+    "time": "Operational or Storage by 1:45, Mezzanine or Server by 1:10, walls open by 0:45.",
+    "plant": "Master Office can be held from Mask Room and Mezzanine. R6 Room can be held from Storage and Display Room. Do not plant on the side your team is not on.",
+    "post": "Watch the hall between the bombs and the stairs behind you. A teammate outside Display Room or Mask Room keeps a safe line.",
+    "switch": "If Mezzanine is a wall of gadgets, leave one player there and send the rest by Sky Bridge to Storage.",
+    "solo": "Take the Display Room side with a claymore for Server Hallway. It forces one anchor to look away from the main push."
+   },
+   "defend": {
+    "walls": [
+     {
+      "what": "Mask Room to Mezzanine",
+      "why": "It guards Master Office's side even after the outer wall is open",
+      "who": "The Master Office anchor"
+     },
+     {
+      "what": "Storage to R6 Room",
+      "why": "It stops a push from Sky Bridge and Green Stairs from shooting the bomb",
+      "who": "The R6 Room anchor"
+     },
+     {
+      "what": "Server to Display Room",
+      "why": "It gives the fallback room a solid back",
+      "who": "The Server player"
+     }
+    ],
+    "mistakes": [
+     "Staying in Operational when its wall to Mezzanine is already open.",
+     "Sending everyone to the Mask side and leaving R6 Room to one player with no view of Storage.",
+     "Turning Server into a dead end by reinforcing its hall side."
+    ],
+    "adapt": [
+     {
+      "if": "They take Operational for free",
+      "do": "Shorten the setup. Put two players in Server and Mask Room from the start."
+     },
+     {
+      "if": "They squeeze from Display Room and Storage",
+      "do": "Move the extra gun to R6 Room and trust the Mezzanine gadgets."
+     },
+     {
+      "if": "They smoke Mezzanine for the plant",
+      "do": "Leave the smoke, hold the hall and act on the sound."
+     },
+     {
+      "if": "They keep drones in Server",
+      "do": "Swap your fallback to Storage for a round."
+     }
+    ],
+    "plan": "Spend the first minute in Operational and around Mezzanine, then fold through Master Office. Keep Server and Storage linked to the hall to the very end.",
+    "openings": "Open Server toward the hall and cut one hole between Server and R6 Room. Leave Master Office itself mostly whole.",
+    "hatches": "Close the Server and Operational hatches unless a roamer has asked for one as his exit.",
+    "vertical": "Attackers may shoot up from Medical or Security. Change corners once a line appears and send no one down for it.",
+    "intel": "Watch Mezzanine, Storage Hall and Display Room. These three show which half of the site needs the extra gun.",
+    "deny": "Put denial on the Mask Room walls first. The Storage wall can be saved by an anchor with a nitro cell.",
+    "area": "Slow the Mezzanine door and Storage door. The hall between the bombs should stay clean, because you need it.",
+    "roam": "Work Operational, Mezzanine and Bathroom, then return by Server Hallway. Do not get caught on the far side of Main Stairs.",
+    "anchor": "One plays Master Office near the hall, one plays R6 Room near Server. Both must be able to see the same doorway.",
+    "late": "The attack will come through its opened wall and one door. Stay in Server or Storage and keep denial for the exact plant side.",
+    "retake": "Use Server for both bombs. Add Mezzanine for Master Office or Storage Hall for R6 Room.",
+    "solo": "Play Server with a gadget on Mezzanine. You are close to both bombs and can choose your fight late."
+   },
+   "ops": {
+    "attack": [
+     {
+      "op": "thermite",
+      "why": "One charge opens a Mask Room wall wide enough for two."
+     },
+     {
+      "op": "deimos",
+      "why": "Tracks the player who hides in Server Hallway or Bathroom."
+     },
+     {
+      "op": "glaz",
+      "why": "Watches the hall through his own smoke after the Mask Room walls open."
+     },
+     {
+      "op": "blackbeard",
+      "why": "His shield survives the first step into Mezzanine and breaks a soft wall."
+     },
+     {
+      "op": "buck",
+      "why": "Breaks lines from Medical up into Master Office or opens Server from the side."
+     }
+    ],
+    "defend": [
+     {
+      "op": "azami",
+      "why": "Barriers cut the long Mezzanine view and close a broken Mask Room wall."
+     },
+     {
+      "op": "smoke",
+      "why": "Holds the Mezzanine door or a plant from the safety of Server."
+     },
+     {
+      "op": "mira",
+      "why": "A mirror between Server and Display Room protects the fallback."
+     },
+     {
+      "op": "aruni",
+      "why": "Gates on the Mezzanine and Storage doors charge every entry."
+     },
+     {
+      "op": "vigil",
+      "why": "Wastes time in Operational and returns unseen by Server Hallway."
+     }
+    ]
+   },
+   "audio": [
+    {
+     "hear": "Glass or wood breaking in Operational",
+     "means": "They want Mezzanine and the Mask Room side",
+     "do": "Pull the Operational player back before the wall behind him opens"
+    },
+    {
+     "hear": "Feet on the stairs behind Storage Hall",
+     "means": "A push or flank is coming up Green Stairs",
+     "do": "Turn the R6 Room anchor to Storage and call Server for help"
+    },
+    {
+     "hear": "A charge starting on the outer Mask Room wall",
+     "means": "A view into Mask Room opens, but the Mezzanine wall still stands",
+     "do": "Leave the small room and hold the second wall"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Which room links Display Room, R6 Room and the hall between the bombs?",
+     "options": [
+      "Server",
+      "Mask Room",
+      "Storage Hall",
+      "Bathroom"
+     ],
+     "right": 0,
+     "why": "Server shares soft walls with all three, so it is the natural fallback."
+    },
+    {
+     "q": "You open only the outer Mask Room wall. What still protects Master Office from Mezzanine?",
+     "options": [
+      "The Server hatch",
+      "The Storage wall",
+      "The Mask Room wall toward Mezzanine",
+      "The Display Room door"
+     ],
+     "right": 2,
+     "why": "Mask Room has a second soft wall facing Mezzanine that must be opened too."
+    },
+    {
+     "q": "Which stairs bring a flank close to Storage?",
+     "options": [
+      "Yellow Stairs",
+      "Green Stairs",
+      "Blue Stairs",
+      "Main Stairs"
+     ],
+     "right": 1,
+     "why": "Green Stairs come up beside Storage Hall, on the R6 Room side."
+    },
+    {
+     "q": "Which room is directly useful for shooting up into Master Office?",
+     "options": [
+      "Weapon Maintenance",
+      "Range Exit",
+      "Bunk Corridor",
+      "Medical"
+     ],
+     "right": 3,
+     "why": "Medical lies under Master Office."
+    }
+   ],
+   "sense": [
+    {
+     "side": "attack",
+     "state": "0:55 left, four against three. You hold Operational and the outer Mask Room wall is open. The Mezzanine wall still stands. Two defenders are in Master Office, one in Server.",
+     "ask": "How do you use the last charge?",
+     "options": [
+      {
+       "do": "Open Mask Room to Mezzanine and push both sides",
+       "good": "It takes away the last solid side of Master Office",
+       "bad": "The Server player can hit the push from the hall",
+       "mark": 3
+      },
+      {
+       "do": "Hold the charge and rush the Mezzanine door with smoke",
+       "good": "It is fast and hides the count",
+       "bad": "The door is where they expect you",
+       "mark": 2
+      },
+      {
+       "do": "Rotate to Storage and open R6 Room",
+       "good": "It hits the thin side",
+       "bad": "The walk eats twenty seconds or more",
+       "mark": 1
+      },
+      {
+       "do": "Leave the walls and hunt Server through Bathroom",
+       "good": "It removes the link between the bombs",
+       "bad": "Two anchors can move freely meanwhile",
+       "mark": 2
+      }
+     ],
+     "more": "Who carries the last denial gadget.",
+     "flip": "If the Server player moves to Master Office, the Mezzanine door becomes too crowded and the wall is clearly better."
+    },
+    {
+     "side": "defend",
+     "state": "1:25 left, five against four. Your Operational player has a kill but the Mezzanine wall beside him is being opened. You are in Server.",
+     "ask": "What should happen now?",
+     "options": [
+      {
+       "do": "Call him back through Mezzanine and cover him",
+       "good": "You keep the lead and a full site",
+       "bad": "They get Operational for free",
+       "mark": 3
+      },
+      {
+       "do": "Send a second player to win Operational",
+       "good": "A second kill could end the round",
+       "bad": "You risk the lead in the room that matters least",
+       "mark": 1
+      },
+      {
+       "do": "Let him leave by the hatch and return from below",
+       "good": "He becomes a flank below Mezzanine",
+       "bad": "He needs time and a clear first floor",
+       "mark": 2
+      },
+      {
+       "do": "Tell him to hold and trade",
+       "good": "It may cost them two more grenades",
+       "bad": "You throw away the advantage",
+       "mark": 1
+      }
+     ],
+     "more": "Whether Main Stairs are already watched by a drone.",
+     "flip": "If no one is on Mezzanine yet, staying in Operational is worth another ten seconds."
+    }
+   ],
+   "strategies": [
+    {
+     "id": "lair-master-r6-a-ops-door",
+     "name": "Operational Door",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "beginner",
+     "level": 1,
+     "evidence": "ranked",
+     "refs": [
+      "sr-lair",
+      "ss-split"
+     ],
+     "basis": "The guides name Operational and Mezzanine as the rooms to clear on the way to Mask Room. The team and the order are our own.",
+     "turns": [
+      {
+       "if": "Operational is empty",
+       "do": "Take the free time and clear Bathroom too, so Mezzanine has one side."
+      },
+      {
+       "if": "The Server player keeps peeking",
+       "do": "Throw a grenade through Server Hallway and hold that door with Nomad."
+      }
+     ],
+     "say": [
+      "Ops clear, opening Mezz",
+      "Mask wall next, watch the hall"
+     ],
+     "mistakes": [
+      "The breacher starts Mask Room while Mezzanine is still contested.",
+      "Everyone looks at Master Office and nobody at Server Hallway."
+     ],
+     "bans": [
+      {
+       "op": "thermite",
+       "swap": "ace",
+       "change": "Ace opens smaller holes, so do both Mask Room walls in order."
+      },
+      {
+       "op": "nomad",
+       "swap": "gridlock",
+       "change": "Trax cover the top of Main Stairs and stay there."
+      }
+     ],
+     "team": [
+      {
+       "op": "lion",
+       "role": "second",
+       "gear": "Stun Grenade",
+       "also": "Stuns Server Hallway if the push stalls there.",
+       "job": "Stop the Operational defender from slipping back to Mezzanine.",
+       "prep": "Drone Operational and see which wall he hides behind.",
+       "early": "Scan as the first window of Operational breaks.",
+       "mid": "Clear the far corner of Operational behind Sledge.",
+       "late": "Scan again when the team enters Master Office.",
+       "say": "Scan is up, two moved in Mezzanine",
+       "alt": "jackal",
+       "swap": "Tracks tell you where they went, not where they go."
+      },
+      {
+       "op": "sledge",
+       "role": "entry",
+       "gear": "Frag Grenade",
+       "also": "Trades whoever enters Master Office first.",
+       "job": "Lead the team through Operational and into Mezzanine.",
+       "prep": "Find the shield or barrier that holds Mezzanine.",
+       "early": "Climb into Operational together with Lion.",
+       "mid": "Hammer a hole in the wall between Operational and Mezzanine.",
+       "late": "Throw a grenade into Server Hallway, then take the door.",
+       "say": "Wall is open, one behind a shield",
+       "alt": "buck",
+       "swap": "Opens lines from range but swings slower."
+      },
+      {
+       "op": "thermite",
+       "role": "breach",
+       "gear": "Smoke Grenade",
+       "also": "Takes the Mezzanine door with Sledge if the wall is denied.",
+       "job": "Open Mask Room from the Mezzanine side.",
+       "prep": "Check the inner Mask Room wall for claws or batteries.",
+       "early": "Stay outside Operational until it is called clear.",
+       "mid": "Wait beside the inner Mask Room wall with cover.",
+       "late": "Set the charge, then smoke the hall between the bombs.",
+       "say": "Mask wall is burning, watch the hall",
+       "alt": "maverick",
+       "swap": "He cuts a door slowly, so start much earlier."
+      },
+      {
+       "op": "thatcher",
+       "role": "support",
+       "gear": "Claymore",
+       "also": "Claymore on the Operational window behind the team.",
+       "job": "Clean the Mask Room wall and plant in Master Office.",
+       "prep": "Drone Mask Room and look at both of its soft walls.",
+       "early": "Enter Operational last with the defuser.",
+       "mid": "Scan Mask Room from Mezzanine and call the gadget.",
+       "late": "Switch it off for Thermite, then plant in Master Office.",
+       "say": "Battery is asleep, burn it now",
+       "alt": "iq",
+       "swap": "She must find a line to shoot the battery."
+      },
+      {
+       "op": "nomad",
+       "role": "flank",
+       "gear": "Stun Grenade",
+       "also": "Clears Bathroom if the first drone saw someone there.",
+       "job": "Guard Main Stairs and Server Hallway behind the push.",
+       "prep": "Leave a drone that looks down Main Stairs.",
+       "early": "Hold the lower end of Main Stairs near Reception.",
+       "mid": "Airjab the top of Main Stairs as you come up.",
+       "late": "Airjab Server Hallway and stand beside it.",
+       "say": "Stairs are trapped, nobody is behind us",
+       "alt": "zero",
+       "swap": "A camera helps late but does not slow a runner."
+      }
+     ],
+     "summary": "Take Operational, walk into Mezzanine as a group and open Mask Room for the final push into Master Office.",
+     "needs": "Stay together in Mezzanine. This plan has no second front.",
+     "prep": "Drone Operational and Bathroom. Leave one drone on Main Stairs.",
+     "early": "Lion and Sledge enter Operational from two openings. Nomad covers the stairs below.",
+     "mid": "Sledge opens the wall to Mezzanine. Thatcher checks Mask Room while Nomad traps Main Stairs.",
+     "late": "Thermite opens Mask Room from Mezzanine, Sledge clears the door and Thatcher plants in Master Office.",
+     "beat": "Leave Operational, shield Mezzanine from Server and make the long hall a trap.",
+     "planb": "Plant just inside the Mezzanine door with smoke if the wall does not open.",
+     "why": "One hard breach, one soft breach and one flank gadget in a straight path.",
+     "weak": "Predictable once Operational falls.",
+     "good": "Defenders who trade in Operational early."
+    },
+    {
+     "id": "lair-master-r6-a-glass-finish",
+     "name": "Glass Finish",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "ranked",
+     "level": 2,
+     "evidence": "adaptation",
+     "refs": [
+      "m6157-4-10"
+     ],
+     "basis": "In the Esports World Cup final FURIA won this site after Glaz planted with 0:23 left and won the last duel. Deimos had three kills. Our plan borrows that pair only.",
+     "turns": [
+      {
+       "if": "Warden is alive",
+       "do": "Smoke no longer hides you. Kill him first or plant behind a wall."
+      },
+      {
+       "if": "Deimos finds his target in Storage",
+       "do": "Move the push to the Mezzanine side at once, since R6 Room's helper is far away."
+      }
+     ],
+     "say": [
+      "Smoke on the hall, planting now",
+      "Marked in Server, he is stuck"
+     ],
+     "mistakes": [
+      "Using the smoke to clear Mezzanine instead of covering the plant.",
+      "Deimos follows his mark down the stairs."
+     ],
+     "bans": [
+      {
+       "op": "glaz",
+       "swap": "capitao",
+       "change": "His smoke is quiet, but nobody sees through it, so plant faster."
+      },
+      {
+       "op": "deimos",
+       "swap": "jackal",
+       "change": "Tracks replace the mark, and Gridlock should follow him closely."
+      }
+     ],
+     "team": [
+      {
+       "op": "glaz",
+       "role": "second",
+       "gear": "Smoke Grenade",
+       "also": "Watches the hall between the bombs after the plant.",
+       "job": "Win the long views, then plant through your own smoke.",
+       "prep": "Drone Bathroom and the hallway next to it.",
+       "early": "Hold the Bathroom windows from outside.",
+       "mid": "Enter through Operational once Main Stairs are locked.",
+       "late": "Smoke Master Office, look through the scope and plant.",
+       "say": "I can see him, the plant is safe",
+       "alt": "ying",
+       "swap": "Flashes instead of vision, so enter right behind them."
+      },
+      {
+       "op": "deimos",
+       "role": "intel",
+       "gear": "Frag Grenade",
+       "also": "His grenade opens the fight in Server Hallway.",
+       "job": "Remove the defender who floats around Server.",
+       "prep": "Learn who plays Server and mark that player.",
+       "early": "Track him as soon as Operational is clear.",
+       "mid": "Chase him on this floor only, never down the stairs.",
+       "late": "Track the last anchor while Glaz plants.",
+       "say": "I am tracking, he runs toward Storage",
+       "alt": "solid-snake",
+       "swap": "The radar shows several people, but he keeps no mark."
+      },
+      {
+       "op": "ace",
+       "role": "breach",
+       "gear": "Stun Grenade",
+       "also": "Plants if Glaz falls before the smoke is out.",
+       "job": "Open the outer and inner Mask Room walls.",
+       "prep": "Check the outer Mask Room wall from the terrace.",
+       "early": "Throw on the outer wall from the Shooting Range side.",
+       "mid": "Go inside and open the wall toward Mezzanine.",
+       "late": "Stun the hall between the bombs before the smoke lands.",
+       "say": "The second Mask wall is open",
+       "alt": "thermite",
+       "swap": "One charge per wall and no spare."
+      },
+      {
+       "op": "twitch",
+       "role": "clear",
+       "gear": "Smoke Grenade",
+       "also": "Drones the hall again just before the plant.",
+       "job": "Remove the traps and batteries on the way to Mask Room.",
+       "prep": "Hide one shock drone in Mezzanine for later.",
+       "early": "Shock the gadgets inside Operational before the entry.",
+       "mid": "Clear the wall denial in Mask Room for Ace.",
+       "late": "Smoke Server Hallway so nobody swings the planter.",
+       "say": "Wall is clean, the last trap is gone",
+       "alt": "flores",
+       "swap": "Louder, but it breaks shields too."
+      },
+      {
+       "op": "gridlock",
+       "role": "flank",
+       "gear": "Smoke Grenade",
+       "also": "Smokes the Mezzanine door if Glaz runs out.",
+       "job": "Lock Main Stairs so nobody comes back behind you.",
+       "prep": "Drone Main Stairs from Reception upward.",
+       "early": "Clear Operational with Ace and take the inner door.",
+       "mid": "Spread Trax at the top of Main Stairs.",
+       "late": "Hold Mezzanine during the plant in Master Office.",
+       "say": "Stairs are locked, nobody is behind us",
+       "alt": "nomad",
+       "swap": "Airjabs hit once, so listen after they pop."
+      }
+     ],
+     "summary": "Let Deimos and Gridlock empty the outer rooms, then finish through smoke with Glaz as the planter.",
+     "needs": "Three smokes for the last forty seconds and a hall nobody can cross.",
+     "prep": "Find the likely Server player and mark him for Deimos.",
+     "early": "Twitch disables gadgets in Operational. Glaz holds Bathroom from outside.",
+     "mid": "Deimos hunts the marked player while Gridlock locks Main Stairs. Ace opens both Mask Room walls.",
+     "late": "Smoke lands on the hall and the Mezzanine door. Glaz walks through it and plants in Master Office.",
+     "beat": "Give up Mask Room, keep Warden or gas for the plant and hold from Server.",
+     "planb": "Plant without the kill and hold the smoke edge from Mask Room.",
+     "why": "A hunter removes the free defender and a thermal scope wins the smoke.",
+     "weak": "Little health and no real shield for the first door.",
+     "good": "Defenders who fold into Server late."
+    },
+    {
+     "id": "lair-master-r6-a-display-squeeze",
+     "name": "Display Squeeze",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "coordinated",
+     "level": 3,
+     "evidence": "ranked",
+     "refs": [
+      "ss-split",
+      "rr-lair"
+     ],
+     "basis": "The guide breaches Mask Room from Operational while two others squeeze R6 Room. Our version turns that around and puts the real weight on R6 Room.",
+     "turns": [
+      {
+       "if": "Two defenders wait in Storage",
+       "do": "Stop there and send Blackbeard in for real. The hall is empty."
+      },
+      {
+       "if": "Server is reinforced on both sides",
+       "do": "Ignore it, block its hall and plant on the far side of R6 Room."
+      }
+     ],
+     "say": [
+      "Storage wall and Display on one",
+      "Mezz is fake, keep them there"
+     ],
+     "mistakes": [
+      "Blackbeard stops making noise after ten seconds.",
+      "Flores enters before the Storage wall opens."
+     ],
+     "bans": [
+      {
+       "op": "hibana",
+       "swap": "maverick",
+       "change": "He opens a crouch gap in Storage, so begin at 1:20."
+      },
+      {
+       "op": "flores",
+       "swap": "ash",
+       "change": "Two rounds from the Display Room opening do the same job without a drone."
+      }
+     ],
+     "team": [
+      {
+       "op": "blackbeard",
+       "role": "entry",
+       "gear": "Claymore",
+       "also": "Claymore at the top of Main Stairs behind him.",
+       "job": "Pretend to take Mezzanine, then really press it late.",
+       "prep": "Find out who holds Mezzanine and from which side.",
+       "early": "Show the shield in Operational and trade a few shots.",
+       "mid": "Break a soft wall loudly so they keep looking.",
+       "late": "Pin the Master Office door while R6 Room is hit.",
+       "say": "Two are looking at me in Mezzanine",
+       "alt": "montagne",
+       "swap": "He holds attention longer and kills less."
+      },
+      {
+       "op": "hibana",
+       "role": "breach",
+       "gear": "Breach Charge",
+       "also": "Her breach charge opens Storage to the side hall.",
+       "job": "Open the wall between Storage and R6 Room.",
+       "prep": "Check that wall for a claw or battery.",
+       "early": "Climb by Armory Stairs and cross Sky Bridge.",
+       "mid": "Wait in Storage behind Zofia and stay quiet.",
+       "late": "Fire on the count and hold the opened wall.",
+       "say": "Storage is open, one by the Server wall",
+       "alt": "thermite",
+       "swap": "He must set the charge early and guard it."
+      },
+      {
+       "op": "flores",
+       "role": "clear",
+       "gear": "Stun Grenade",
+       "also": "Stuns R6 Room if he has no charges left.",
+       "job": "Clear Display Room and the near corner of R6 Room.",
+       "prep": "Drone Display Room and the hole into Server.",
+       "early": "Hold the outside opening of Display Room.",
+       "mid": "Roll one charge under the shield or trap inside.",
+       "late": "Enter R6 Room by the Display Room door on the count.",
+       "say": "Display is clear, going into Six",
+       "alt": "brava",
+       "swap": "She turns gadgets around but needs more time."
+      },
+      {
+       "op": "zofia",
+       "role": "second",
+       "gear": "Claymore",
+       "also": "Claymore on Green Stairs before the count.",
+       "job": "Take Storage and Storage Hall for Hibana.",
+       "prep": "Find the anchor who guards the Storage wall.",
+       "early": "Lead across Sky Bridge with a drone in front.",
+       "mid": "Fire an impact round into the cover in Storage.",
+       "late": "Concuss R6 Room as the wall opens.",
+       "say": "Storage is mine, open the wall",
+       "alt": "ash",
+       "swap": "No concussion, but she moves faster."
+      },
+      {
+       "op": "zero",
+       "role": "intel",
+       "gear": "Claymore",
+       "also": "Claymore in Storage Hall protects the planter.",
+       "job": "Watch Server and the stairs, then plant.",
+       "prep": "Send a drone to Server Hallway and stay out of sight.",
+       "early": "Shoot a camera into the hall between the bombs.",
+       "mid": "Put another one on Green Stairs for the flank.",
+       "late": "Plant in R6 Room on the Storage side.",
+       "say": "He left Server, now he is in the hall",
+       "alt": "dokkaebi",
+       "swap": "Payloads move the anchor but give no picture."
+      }
+     ],
+     "summary": "Hold Mezzanine with noise while Storage and Display Room open together onto R6 Room.",
+     "needs": "The Storage and Display Room players count down in one voice.",
+     "prep": "One drone in Storage, one in Display Room, one in Mezzanine.",
+     "early": "Blackbeard shows on the Operational side. Hibana and Zofia climb Sky Bridge. Flores waits outside Display Room.",
+     "mid": "Blackbeard takes Mezzanine slowly. Zofia clears Storage while Zero watches Server by camera.",
+     "late": "Hibana opens Storage, Flores rolls through Display Room and Zero plants in R6 Room.",
+     "beat": "Read the quiet Mezzanine, move three guns to R6 Room and hit Storage Hall.",
+     "planb": "Trade the plan around. Hold R6 Room's doors and plant in Master Office with Blackbeard.",
+     "why": "Each entry tool works from a doorway, so the two fronts can stay small.",
+     "weak": "Green Stairs and Main Stairs are watched only by cameras.",
+     "good": "Defences that stack Mask Room and Mezzanine."
+    },
+    {
+     "id": "lair-master-r6-d-mask-shut",
+     "name": "Masks Stay Shut",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "beginner",
+     "level": 1,
+     "evidence": "ranked",
+     "refs": [
+      "ss-layers",
+      "sr-lair"
+     ],
+     "basis": "One guide folds behind reinforced Mask Room walls, the other lists Mask Room and Storage as the walls to close. We drop the forward hold and use fixed posts.",
+     "turns": [
+      {
+       "if": "They appear at Display Room",
+       "do": "Castle calls it and Smoke moves to Server."
+      },
+      {
+       "if": "The outer Mask Room wall opens",
+       "do": "Do nothing. The second wall is the one that matters."
+      }
+     ],
+     "say": [
+      "Outer Mask open, inner is live",
+      "Display one, Mezz three"
+     ],
+     "mistakes": [
+      "Walking out to Mezzanine because it sounds quiet.",
+      "Smoke spends gas on the outer Mask Room wall."
+     ],
+     "bans": [
+      {
+       "op": "kaid",
+       "swap": "mute",
+       "change": "A jammer on the inner wall works, and one on Mezzanine stops drones."
+      },
+      {
+       "op": "smoke",
+       "swap": "goyo",
+       "change": "Set Volcáns behind the Mezzanine door and in R6 Room."
+      }
+     ],
+     "team": [
+      {
+       "op": "kaid",
+       "role": "deny",
+       "gear": "Barbed Wire",
+       "also": "Wires the hall side of Master Office.",
+       "job": "Keep the inner Mask Room wall electrified.",
+       "prep": "Throw a claw above that wall from Master Office.",
+       "early": "Hold the back corner of Master Office.",
+       "mid": "Reset the claw after an EMP and call it.",
+       "late": "Watch the Mezzanine door once the wall is quiet.",
+       "say": "The inner Mask wall is live again",
+       "alt": "bandit",
+       "swap": "He protects the same wall but must stay in Mask Room's reach."
+      },
+      {
+       "op": "valkyrie",
+       "role": "intel",
+       "gear": "Impact Grenade",
+       "also": "Uses an impact to open Server toward the hall.",
+       "job": "Count the attackers on each side of the top floor.",
+       "prep": "Hide cameras in Mezzanine, Storage Hall and Display Room.",
+       "early": "Sit in Server where both bombs are close.",
+       "mid": "Send the free player to the busier side.",
+       "late": "Hold the hall between Master Office and R6 Room.",
+       "say": "Two on Bridge, three in Operational",
+       "alt": "maestro",
+       "swap": "His eyes also shoot but are easier to notice."
+      },
+      {
+       "op": "smoke",
+       "role": "area",
+       "gear": "Barbed Wire",
+       "also": "Moves into Server if Display Room is broken.",
+       "job": "Stop the plant from the hall between the bombs.",
+       "prep": "Wire the Mezzanine door of Master Office.",
+       "early": "Hold the hall side of Master Office, not the door.",
+       "mid": "Keep the gas until a wall really opens.",
+       "late": "Gas the side where the defuser is heard.",
+       "say": "Gas on the Mezzanine door, stay back",
+       "alt": "echo",
+       "swap": "Yokai stops a planter without a clear throw."
+      },
+      {
+       "op": "castle",
+       "role": "support",
+       "gear": "Proximity Alarm",
+       "also": "His alarm sits under the Display Room opening.",
+       "job": "Slow Display Room and Storage with panels.",
+       "prep": "Put panels on the Display Room door and the Storage door.",
+       "early": "Hold R6 Room from the Server side.",
+       "mid": "Fall back to Server when one panel breaks.",
+       "late": "Guard the plant spot in R6 Room.",
+       "say": "Display panel is going down now",
+       "alt": "azami",
+       "swap": "Barriers also cover the hall if a wall opens."
+      },
+      {
+       "op": "rook",
+       "role": "anchor",
+       "gear": "Impact Grenade",
+       "also": "Trades Castle if Display Room is rushed.",
+       "job": "Hold R6 Room to the very end.",
+       "prep": "Drop armour, then open the hole into Server.",
+       "early": "Watch the reinforced Storage wall from the far side.",
+       "mid": "Stay close to the hall so Smoke can reach you.",
+       "late": "Swing with Smoke when the plant starts.",
+       "say": "Six is quiet, I am still here",
+       "alt": "thunderbird",
+       "swap": "Stations heal more than once but need a safe place."
+      }
+     ],
+     "summary": "Close Mask Room and Storage, play five close posts and let gadgets guard Mezzanine.",
+     "needs": "Everyone keeps the hall between the bombs open.",
+     "prep": "Reinforce Mask Room to Mezzanine, Storage to R6 Room and Server to Display Room. Open Server to the hall.",
+     "early": "Valkyrie watches Mezzanine. Kaid protects Mask Room from Master Office.",
+     "mid": "Give up Mezzanine and hold the door from deep inside Master Office.",
+     "late": "Smoke and Castle guard the side they chose, and Rook stays on the other.",
+     "beat": "Open Storage, where the setup has only a wall and no denial.",
+     "planb": "If both bomb rooms are attacked, hold Server together and retake.",
+     "why": "A claw, a camera player and gas need little timing.",
+     "weak": "No pressure outside, so attackers arrive with full pockets.",
+     "good": "Straight pushes from Operational."
+    },
+    {
+     "id": "lair-master-r6-d-gas-and-jam",
+     "name": "Gas and Jam",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "ranked",
+     "level": 2,
+     "evidence": "adaptation",
+     "refs": [
+      "m9105-3-7"
+     ],
+     "basis": "In the Osaka Major final FaZe Clan retook this site and Smoke disabled the defuser. Smoke and Mute had two kills each. The retake setup is our own.",
+     "turns": [
+      {
+       "if": "They plant before 1:00",
+       "do": "Do not rush. Meet in Server and enter with gas and one flank."
+      },
+      {
+       "if": "Smoke dies early",
+       "do": "Mute takes his place in Server and the team fights before the plant."
+      }
+     ],
+     "say": [
+      "Let them plant, Smoke has two",
+      "Going on the gas, count three"
+     ],
+     "mistakes": [
+      "Peeking the plant alone because the timer is loud.",
+      "Throwing gas on an empty doorway at 1:30."
+     ],
+     "bans": [
+      {
+       "op": "smoke",
+       "swap": "tachanka",
+       "change": "Fire stops a post-plant peek, but clear it before you defuse."
+      },
+      {
+       "op": "mute",
+       "swap": "solis",
+       "change": "She calls drones near Server instead of blocking them."
+      }
+     ],
+     "team": [
+      {
+       "op": "smoke",
+       "role": "anchor",
+       "gear": "Barbed Wire",
+       "also": "Gives his spot to Mute if he is hurt early.",
+       "job": "Stay alive in Server and win the last minute.",
+       "prep": "Wire Server Hallway so you hear every visitor.",
+       "early": "Sit in Server and do not answer noise.",
+       "mid": "Keep at least two canisters for the retake.",
+       "late": "Gas the angle that watches the bomb, then disable it.",
+       "say": "Gas on the left side, I disable",
+       "alt": "noor",
+       "swap": "Lances burn cover and go through shields, but not for long."
+      },
+      {
+       "op": "mute",
+       "role": "deny",
+       "gear": "Nitro Cell",
+       "also": "Leads the retake if Smoke is dead.",
+       "job": "Hide the Server group from drones.",
+       "prep": "Put jammers in Mask Room and Server Hallway.",
+       "early": "Hold Master Office until Mezzanine is lost.",
+       "mid": "Move behind the hall and join Server.",
+       "late": "Throw the nitro at the opened Mask Room wall.",
+       "say": "No drone got through to Server",
+       "alt": "bandit",
+       "swap": "Batteries hold walls, but drones will find Server."
+      },
+      {
+       "op": "goyo",
+       "role": "area",
+       "gear": "Impact Grenade",
+       "also": "His impact opens Server toward both bombs.",
+       "job": "Make the Mezzanine door cost health or time.",
+       "prep": "Set Volcáns by Mezzanine and in Storage.",
+       "early": "Watch the Mezzanine door from Master Office.",
+       "mid": "Light the canister when two players arrive.",
+       "late": "Clear the bomb room with Smoke in the retake.",
+       "say": "Mezzanine is burning, fall back now",
+       "alt": "lesion",
+       "swap": "Mines slow the same door without a big moment."
+      },
+      {
+       "op": "azami",
+       "role": "anchor2",
+       "gear": "Barbed Wire",
+       "also": "Wires Storage so the second side stays slow.",
+       "job": "Build cover for the walk back to Server.",
+       "prep": "Put a barrier in Mezzanine against the Operational view.",
+       "early": "Hold Master Office beside Goyo's first canister.",
+       "mid": "Close the Mezzanine door as you both leave.",
+       "late": "Block the shooter's line while Smoke disables.",
+       "say": "Door is shut, everybody into Server",
+       "alt": "aruni",
+       "swap": "Gates punish the crossing, not the view."
+      },
+      {
+       "op": "vigil",
+       "role": "roam",
+       "gear": "Impact Grenade",
+       "also": "Calls how many attackers stay near Bathroom.",
+       "job": "Delay Operational and come back for the retake.",
+       "prep": "Open one exit from Operational with an impact.",
+       "early": "Show yourself once and make them drone.",
+       "mid": "Leave by Mezzanine and Main Stairs before the trade.",
+       "late": "Return through Bathroom or Storage Hall.",
+       "say": "I am leaving Operational and going below",
+       "alt": "alibi",
+       "swap": "Copies buy time there but drones still see her."
+      }
+     ],
+     "summary": "Give the plant away on purpose, keep gas alive in Server and win the retake in the last minute.",
+     "needs": "Smoke must survive. Everyone else may trade, but he may not.",
+     "prep": "Jam Mask Room and Mezzanine. Open Server to both bombs and leave Storage reinforced.",
+     "early": "Goyo and Azami delay Mezzanine. Vigil plays Operational for forty seconds.",
+     "mid": "Fold into Server and Storage. Mute listens for breach noise.",
+     "late": "When the plant starts, Smoke gasses it or saves the canister for the defuse. Vigil returns from below.",
+     "beat": "Kill the Server pocket before planting and hold it from Display Room.",
+     "planb": "Turn it into a normal hold with Goyo's fire on the Mezzanine door.",
+     "why": "Jammers hide the pocket, barriers protect it and gas wins the end.",
+     "weak": "The plan accepts a plant, which is risky when two defenders are down.",
+     "good": "Late plants and teams that hold from Mask Room only."
+    },
+    {
+     "id": "lair-master-r6-d-server-pocket",
+     "name": "Server Pocket",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "coordinated",
+     "level": 3,
+     "evidence": "adaptation",
+     "refs": [
+      "m6153-1-12",
+      "ss-layers"
+     ],
+     "basis": "Geekay retook this site in one listed round, and Sentry had two kills and disabled the defuser. The guide supports the forward delay. The pocket idea and the team are ours.",
+     "turns": [
+      {
+       "if": "Display Room is taken early",
+       "do": "Mira breaks her glass only for a nitro cell, then leaves for the hall."
+      },
+      {
+       "if": "Operational and Storage are hit together",
+       "do": "Drop both. The pocket works only with five."
+      }
+     ],
+     "say": [
+      "Pocket is full, who is missing",
+      "Display one, he cannot see me"
+     ],
+     "mistakes": [
+      "Reinforcing the hall side of Server.",
+      "Three players in the pocket when an explosive comes in."
+     ],
+     "bans": [
+      {
+       "op": "mira",
+       "swap": "warden",
+       "change": "No glass, but he handles smoke in the hall."
+      },
+      {
+       "op": "bandit",
+       "swap": "kaid",
+       "change": "The claw works from Master Office, so the outer pair leaves alone."
+      }
+     ],
+     "team": [
+      {
+       "op": "mira",
+       "role": "anchor",
+       "gear": "Nitro Cell",
+       "also": "Warns R6 Room when Display Room is entered.",
+       "job": "Run the Server group and watch Display Room.",
+       "prep": "Put a mirror in the wall from Server into Display Room.",
+       "early": "Sit beside it and count the bodies outside.",
+       "mid": "Call the outer three home when Operational falls.",
+       "late": "Throw the nitro at the plant or through the glass.",
+       "say": "Come home, we close Server now",
+       "alt": "maestro",
+       "swap": "An eye shows Display Room without weakening the wall."
+      },
+      {
+       "op": "fenrir",
+       "role": "intel",
+       "gear": "Bulletproof Camera",
+       "also": "His camera shows Mezzanine after he falls back.",
+       "job": "Blind the first entries in Operational and Mezzanine.",
+       "prep": "Hide mines in Operational, Mezzanine and Storage.",
+       "early": "Hold the inner wall of Operational.",
+       "mid": "Leave when the first mine has fired.",
+       "late": "Turn on the mine closest to the plant.",
+       "say": "Two are blind in Operational, I leave",
+       "alt": "ela",
+       "swap": "Her mines need no switch but also pick no moment."
+      },
+      {
+       "op": "sentry",
+       "role": "shallow",
+       "gear": "Deployable Shield",
+       "also": "Second gun beside Mira if the pocket is rushed.",
+       "job": "Trade Fenrir early and lead the retake late.",
+       "prep": "Put a shield in Mezzanine that faces Operational.",
+       "early": "Hold that shield while Fenrir is in front.",
+       "mid": "Return through Master Office, not through Bathroom.",
+       "late": "Take the hall and disable the defuser.",
+       "say": "Shield is broken, I am in the hall",
+       "alt": "wamai",
+       "swap": "Magnets save the shield, but he has fewer choices."
+      },
+      {
+       "op": "aruni",
+       "role": "area",
+       "gear": "Barbed Wire",
+       "also": "Wires Storage Hall against a run from Green Stairs.",
+       "job": "Make every door around Storage cost something.",
+       "prep": "Put gates on the Storage door and on Mezzanine.",
+       "early": "Hold Storage and punch a foot hole toward R6 Room.",
+       "mid": "Leave when both of her gates are down.",
+       "late": "Gate the hall between the bombs at the end.",
+       "say": "Gate burned one, Storage is under attack",
+       "alt": "thorn",
+       "swap": "Shells hurt more but do not come back."
+      },
+      {
+       "op": "bandit",
+       "role": "deny",
+       "gear": "Nitro Cell",
+       "also": "His nitro waits for a plant in Master Office.",
+       "job": "Save the inner Mask Room wall for the first minute.",
+       "prep": "Put batteries on the inner Mask Room wall.",
+       "early": "Stand in Master Office and listen for a charge.",
+       "mid": "Touch the wall, then move if a grenade comes.",
+       "late": "Fall back to the far corner of R6 Room.",
+       "say": "They have stopped breaching Mask Room",
+       "alt": "mute",
+       "swap": "He can walk away because jammers do not need him."
+      }
+     ],
+     "summary": "Fight in Operational and Storage, then shrink into Server with a mirror on Display Room.",
+     "needs": "Two outer players who leave on time and one anchor who controls the pocket.",
+     "prep": "Reinforce Server to Display Room and place the mirror there. Open Server into R6 Room and the hall.",
+     "early": "Fenrir and Sentry hold Operational. Aruni stands in Storage with gates on both ends.",
+     "mid": "The outer three return by the hall. Bandit protects Mask Room until the first grenade.",
+     "late": "Three hold Server and two hold the far corner of the attacked bomb room.",
+     "beat": "Bring two grenades and open Server from R6 Room and Display Room at once.",
+     "planb": "Split the pocket. Two go to Storage, three stay near Master Office.",
+     "why": "Two delay fronts feed one central room.",
+     "weak": "A single good explosive can end it.",
+     "good": "Teams that commit to one side late."
+    }
+   ]
+  },
+  {
+   "id": "lair-bunks-briefing",
+   "name": "Bunks / Briefing",
+   "floor": "1F",
+   "rooms": [
+    "Bunks",
+    "Briefing"
+   ],
+   "overview": "A first floor site with R6 Room and Storage overhead. The rooms touch each other through a door and a soft wall, and each has its own weak side. Bunks faces the terrace, Briefing faces Bunk Corridor and Security. Most rounds turn on who owns R6 Room at the one minute mark.",
+   "key": [
+    "R6 Room lies above Bunks and part of Briefing and has a hatch into the site. Whoever stands there can attack or save a plant.",
+    "The outer wall of Bunks is soft and faces the terrace, so a charge there opens a bomb room straight to the outside.",
+    "The soft wall between Briefing and Bunk Corridor gives a long view across Briefing. It sits right beside Green Stairs.",
+    "Security joins Briefing by a door and a soft wall and has its own outside opening. It is the shortest entry on the far side.",
+    "Server has a hatch over Security. It is the defenders' quick way down and an attacker's quiet way in.",
+    "Green Stairs link Bunk Corridor with Storage Hall. They connect the fight above with the site below."
+   ],
+   "attack": {
+    "mistakes": [
+     "Planting in Bunks while R6 Room is unchecked.",
+     "Standing on the terrace as five players and waiting for one charge.",
+     "Clearing all of the second floor, including Operational, which does not touch this site."
+    ],
+    "counter": [
+     {
+      "if": "They play four on the second floor",
+      "do": "Leave two to hold them in place and plant with the other three from Security."
+     },
+     {
+      "if": "A mirror or shield faces the terrace",
+      "do": "Break it from the R6 Room hatch side, where it gives no cover."
+     },
+     {
+      "if": "They drop through the Server hatch behind you",
+      "do": "Put a claymore under it before anyone enters Briefing."
+     }
+    ],
+    "plan": "Take R6 Room or the terrace, not half of each. Then add Security or Bunk Corridor as the second angle and plant in the bomb room your first angle covers.",
+    "intel": "Drone R6 Room and Storage first. Two or more defenders up there means the site below is thin, and none means the hatch is yours.",
+    "entry": "Display Room and Sky Bridge lead to the floor above. Security and Bunk Corridor have outside openings that put you beside Briefing at once.",
+    "utility": "Bring something for the R6 Room hatch and something for the terrace wall. Grenades should be saved for the corners of Bunks that the hatch cannot see.",
+    "breach": "The terrace wall into Bunks is the cleanest breach on the map because the breacher never enters the building. Expect wall denial on it.",
+    "vertical": "Buck or Sledge in R6 Room can move everyone in Bunks. Storage covers the Bunk Corridor side of Briefing.",
+    "flank": "Green Stairs are the main return route. If you work above, trap Storage Hall. If you work below, trap Bunk Corridor.",
+    "time": "R6 Room by 1:40, hatch or terrace wall by 1:00, both angles live by 0:45.",
+    "plant": "Bunks can be covered from the terrace and from the hatch. Briefing is better covered from Security and from Bunk Corridor.",
+    "post": "Keep one player in R6 Room even after the plant. Defenders like to finish a defuser from there.",
+    "switch": "If the terrace wall stays shut, use the hatch and Security. If R6 Room stays held, make Security and the corridor the main push.",
+    "solo": "Go through Display Room into R6 Room with a drone and a claymore for Green Stairs. Few random teams defend the floor above for long."
+   },
+   "defend": {
+    "walls": [
+     {
+      "what": "Bunks outer wall toward the terrace",
+      "why": "It is the only breach that skips the whole building",
+      "who": "The wall denial player"
+     },
+     {
+      "what": "Briefing to Bunk Corridor",
+      "why": "It removes the longest view across Briefing and the entry nearest Green Stairs",
+      "who": "The Briefing anchor"
+     },
+     {
+      "what": "Briefing to Security",
+      "why": "It turns the Security side into one doorway",
+      "who": "The player who starts in Security"
+     }
+    ],
+    "mistakes": [
+     "Losing both upstairs players in the same fight at Display Room.",
+     "Leaving Security empty and hearing the shot only when Briefing is open.",
+     "Watching the terrace wall from directly behind it."
+    ],
+    "adapt": [
+     {
+      "if": "They rush Security at the start",
+      "do": "Fall back into Bunks and return from above through Server."
+     },
+     {
+      "if": "They win R6 Room early",
+      "do": "Drop by Green Stairs, close the hatch side with a gadget and hold Briefing."
+     },
+     {
+      "if": "They stay on the terrace for a minute",
+      "do": "Send one upstairs player to Security and take their flank drone."
+     },
+     {
+      "if": "They open the corridor wall first",
+      "do": "Shift the anchor to Bunks and hold the inner door."
+     }
+    ],
+    "plan": "Keep two players in R6 Room and Storage, close the terrace wall and hold Briefing's door from inside. Drop only when the floor above is truly lost.",
+    "openings": "Open the wall between Bunks and Briefing next to the door, so one gun cannot close both ways through.",
+    "hatches": "The R6 Room hatch is above your heads. Shut it if nobody plays upstairs. If you do play there, keep it as a fast drop.",
+    "vertical": "A player in R6 Room can shoot down at a plant in Bunks. That is worth more than a third gun in Briefing.",
+    "intel": "Watch Display Room, the terrace and Security. The first tells you about the hatch, the other two about the walls.",
+    "deny": "Put wall denial on the terrace side. The corridor wall can be left to a mine or a jammer.",
+    "area": "Hold gas or fire for the opened wall. A breach that nobody can walk through buys half a minute.",
+    "roam": "Roam R6 Room, Server and Storage. The Server hatch and Green Stairs give two ways home.",
+    "anchor": "In Bunks, stay out of the terrace line and away from the hatch. In Briefing, play the side near Bunks so you can leave.",
+    "late": "With forty seconds left, one player above and three below is the strongest shape. Do not pull everyone down.",
+    "retake": "Shoot from R6 Room first, then enter Briefing from Security or Bunks from the inner door.",
+    "solo": "Play in Storage with a small hole in its wall to R6 Room. You can hear the hatch and return by Green Stairs."
+   },
+   "ops": {
+    "attack": [
+     {
+      "op": "buck",
+      "why": "Shoots down from R6 Room without leaving cover for a hammer swing."
+     },
+     {
+      "op": "ace",
+      "why": "Opens the terrace wall from outside in two throws."
+     },
+     {
+      "op": "kali",
+      "why": "Removes the claw behind the terrace wall and opens an unreinforced hatch with one shot."
+     },
+     {
+      "op": "jackal",
+      "why": "Finds the pair that moves between Storage and Server."
+     },
+     {
+      "op": "blitz",
+      "why": "Shortens the walk from Security into Briefing."
+     }
+    ],
+    "defend": [
+     {
+      "op": "thorn",
+      "why": "Shells in R6 Room and at the Security door punish the fast entries."
+     },
+     {
+      "op": "clash",
+      "why": "Can stand in the inner door and keep a planter from working."
+     },
+     {
+      "op": "bandit",
+      "why": "Keeps the terrace wall closed if someone covers his back."
+     },
+     {
+      "op": "warden",
+      "why": "Reads the smoke that usually covers a terrace plant."
+     },
+     {
+      "op": "jager",
+      "why": "Protects the shield in R6 Room that holds the hatch."
+     }
+    ]
+   },
+   "audio": [
+    {
+     "hear": "Boots on the floor over Bunks",
+     "means": "Someone is in R6 Room and near the hatch",
+     "do": "Step off the hatch line and ask your upstairs player to turn"
+    },
+    {
+     "hear": "Glass or wood breaking at Security",
+     "means": "An entry beside Briefing with no hallway to cross",
+     "do": "The Briefing anchor takes the door and calls for Server to drop"
+    },
+    {
+     "hear": "Steady burning on the outer wall of Bunks",
+     "means": "The terrace breach is a few seconds away",
+     "do": "Trigger denial, then leave the straight line behind the wall"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Which room gives direct shots down into Bunks?",
+     "options": [
+      "Operational",
+      "R6 Room",
+      "Mask Room",
+      "Bathroom"
+     ],
+     "right": 1,
+     "why": "R6 Room is above Bunks and part of Briefing, and it has a hatch."
+    },
+    {
+     "q": "What makes the terrace breach different from the corridor breach?",
+     "options": [
+      "It opens Security",
+      "It cannot be denied",
+      "It shows Green Stairs",
+      "It is reached from outside the building"
+     ],
+     "right": 3,
+     "why": "The terrace side is outside, so the breacher skips every hallway."
+    },
+    {
+     "q": "You hold Security as an attacker. Where can a defender drop behind you?",
+     "options": [
+      "From the Server hatch",
+      "From the Armory hatch",
+      "From Mask Room",
+      "From Range Booth"
+     ],
+     "right": 0,
+     "why": "The Server hatch opens over Security."
+    },
+    {
+     "q": "The defence is short one player. Which room should still keep someone?",
+     "options": [
+      "Reception",
+      "Operational",
+      "R6 Room",
+      "Medical"
+     ],
+     "right": 2,
+     "why": "R6 Room allows shots on a plant below and controls the hatch."
+    }
+   ],
+   "sense": [
+    {
+     "side": "attack",
+     "state": "1:00 left, four against four. R6 Room is yours with the hatch open. The terrace wall is shut and denied. One attacker waits at Security. Two defenders are in Briefing, two unknown.",
+     "ask": "What is the best use of the last minute?",
+     "options": [
+      {
+       "do": "Shoot down from R6 Room and enter through Security",
+       "good": "Two angles hit Briefing from different sides",
+       "bad": "The unknown pair can reach R6 Room",
+       "mark": 3
+      },
+      {
+       "do": "Drop two through the hatch into the site",
+       "good": "It ends the wait and starts the plant",
+       "bad": "Both land in a small space one by one",
+       "mark": 2
+      },
+      {
+       "do": "Try the terrace wall once more",
+       "good": "It would add a third angle",
+       "bad": "It spends time on their strongest gadget",
+       "mark": 1
+      },
+      {
+       "do": "Clear Storage before anything else",
+       "good": "It protects the player above",
+       "bad": "It may cost the whole minute",
+       "mark": 2
+      }
+     ],
+     "more": "A quick drone in Storage.",
+     "flip": "If the unknown pair is in Storage, holding upstairs matters more and the plant has to come from Security."
+    },
+    {
+     "side": "defend",
+     "state": "1:20 left, four against five. You are alone in R6 Room. Two attackers are in Display Room. Your team holds both bomb rooms.",
+     "ask": "Do you hold, drop or move?",
+     "options": [
+      {
+       "do": "Move to Storage and hold the wall into R6 Room",
+       "good": "You keep a claim on the floor above",
+       "bad": "They get the hatch",
+       "mark": 3
+      },
+      {
+       "do": "Drop to site through Green Stairs",
+       "good": "You make it four guns below",
+       "bad": "The floor above is gone",
+       "mark": 2
+      },
+      {
+       "do": "Fight both at the Display Room door",
+       "good": "A kill evens the round",
+       "bad": "A loss makes it three against five",
+       "mark": 1
+      },
+      {
+       "do": "Jump down the hatch at the last second",
+       "good": "It is the fastest way home",
+       "bad": "You land in the open with noise",
+       "mark": 1
+      }
+     ],
+     "more": "Whether Green Stairs are still free.",
+     "flip": "If the hatch is reinforced and the stairs are trapped, holding with your last gadget becomes the only useful choice."
+    }
+   ],
+   "strategies": [
+    {
+     "id": "lair-bunks-briefing-a-corridor-terrace",
+     "name": "Corridor and Terrace",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "beginner",
+     "level": 1,
+     "evidence": "ranked",
+     "refs": [
+      "sr-lair",
+      "ss-topdown"
+     ],
+     "basis": "The guides name the outer wall and the corridor wall as the ones teams reinforce, and R6 Room as the vertical room. The two sided push is our own.",
+     "turns": [
+      {
+       "if": "R6 Room has two defenders",
+       "do": "Jackal and Finka climb Green Stairs and hold them there."
+      },
+      {
+       "if": "The corridor wall is reinforced",
+       "do": "Do not waste time. Hold the corridor door of Bunks as the second angle."
+      }
+     ],
+     "say": [
+      "Corridor ready, open the terrace",
+      "Green closed, one above us"
+     ],
+     "mistakes": [
+      "Ace opens the wall while the corridor group still fights.",
+      "The planter stands under the hatch."
+     ],
+     "bans": [
+      {
+       "op": "ace",
+       "swap": "hibana",
+       "change": "Hibana opens the terrace wall from farther back and saves pellets for the hatch."
+      },
+      {
+       "op": "jackal",
+       "swap": "nomad",
+       "change": "Nomad traps the bottom of Green Stairs but cannot find the roamers first."
+      }
+     ],
+     "team": [
+      {
+       "op": "ace",
+       "role": "breach",
+       "gear": "Stun Grenade",
+       "also": "Stuns Bunks if the wall stays shut.",
+       "job": "Open the outer wall of Bunks from the terrace.",
+       "prep": "Drone behind the wall and look for denial.",
+       "early": "Hold the corner of the terrace beside Thatcher.",
+       "mid": "Wait until the corridor group calls ready.",
+       "late": "Throw low on the wall and hold the opening.",
+       "say": "Terrace wall opens in three seconds",
+       "alt": "thermite",
+       "swap": "One large hole but he must stand at the wall."
+      },
+      {
+       "op": "thatcher",
+       "role": "support",
+       "gear": "Claymore",
+       "also": "His claymore guards the terrace against a run-out.",
+       "job": "Remove the wall denial and plant in Bunks.",
+       "prep": "Look for claws and batteries on the terrace wall.",
+       "early": "Stay beside Ace and watch the terrace windows.",
+       "mid": "Scan the wall and tell Ace what is behind it.",
+       "late": "Switch it off, then plant away from the hatch.",
+       "say": "One battery left, it goes off now",
+       "alt": "twitch",
+       "swap": "Her drone needs a way in, so start from Bunk Corridor."
+      },
+      {
+       "op": "ash",
+       "role": "entry",
+       "gear": "Breach Charge",
+       "also": "Breaks a shield inside Briefing with her second round.",
+       "job": "Lead the group inside through Bunk Corridor.",
+       "prep": "Check both corners of Bunk Corridor by drone.",
+       "early": "Break the outside barricade and enter first.",
+       "mid": "Hold the corridor door into Bunks.",
+       "late": "Fire at the Briefing wall and swing with it.",
+       "say": "Corridor is clear, I am on the door",
+       "alt": "sledge",
+       "swap": "He opens the same wall by hand and carries grenades."
+      },
+      {
+       "op": "finka",
+       "role": "second",
+       "gear": "Stun Grenade",
+       "also": "Lifts a teammate from the corridor without leaving cover.",
+       "job": "Keep the corridor push alive beside Green Stairs.",
+       "prep": "Drone Security to see who can help Briefing.",
+       "early": "Boost as Ash enters the corridor.",
+       "mid": "Watch the Briefing side while Jackal traps the stairs.",
+       "late": "Boost again when the terrace wall opens.",
+       "say": "Boost is in, go in two seconds",
+       "alt": "lion",
+       "swap": "A scan replaces the health and warns about drops."
+      },
+      {
+       "op": "jackal",
+       "role": "flank",
+       "gear": "Claymore",
+       "also": "Tells Finka when a second set of prints is fresh.",
+       "job": "Close Green Stairs behind the corridor group.",
+       "prep": "Drone Storage and Storage Hall above the stairs.",
+       "early": "Scan the first prints you see in Bunk Corridor.",
+       "mid": "Trap the bottom of Green Stairs and stay close.",
+       "late": "Hold the stairs until the defuser is safe.",
+       "say": "Prints go up Green Stairs, one roamer",
+       "alt": "gridlock",
+       "swap": "Trax hold the stairs without telling you who used them."
+      }
+     ],
+     "summary": "Two players open the terrace wall while three clear Bunk Corridor, so Bunks and Briefing are hit together.",
+     "needs": "The corridor group has to be in place before the wall opens.",
+     "prep": "One drone goes to R6 Room to count roamers. The others check Security and Bunk Corridor.",
+     "early": "Finka, Ash and Jackal enter Bunk Corridor. Ace and Thatcher stay on the terrace.",
+     "mid": "Jackal clears the bottom of Green Stairs and closes it. Thatcher looks for the gadget behind the wall.",
+     "late": "Ace opens Bunks, Ash breaks the corridor wall into Briefing if it is soft, and Thatcher plants in Bunks.",
+     "beat": "Hold R6 Room with two and shoot the planter from above.",
+     "planb": "Plant in Briefing from Security if Bunks is covered from above.",
+     "why": "One outside breach and one inside push need little timing.",
+     "weak": "Nobody controls the second floor.",
+     "good": "Defences with five players on the ground floor."
+    },
+    {
+     "id": "lair-bunks-briefing-a-top-floor-drop",
+     "name": "Top Floor Drop",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "ranked",
+     "level": 2,
+     "evidence": "adaptation",
+     "refs": [
+      "m9105-3-5",
+      "ss-topdown"
+     ],
+     "basis": "In the Osaka Major final FaZe Clan planted here with Striker at 0:25 and Gridlock had three kills. The guide takes the floor above first. Our plan joins that idea with our own five.",
+     "turns": [
+      {
+       "if": "The hatch is reinforced and denied",
+       "do": "Forget it. Soft floor lines are enough for Buck, so bring Maverick to the terrace wall."
+      },
+      {
+       "if": "The defenders drop early",
+       "do": "Leave only Buck above and send four to the ground floor."
+      }
+     ],
+     "say": [
+      "Six is ours, Green has Trax",
+      "Left side of Bunks clear, plant on the right"
+     ],
+     "mistakes": [
+      "Shooting every board until defenders can shoot back.",
+      "Losing track of the Server hatch behind the team."
+     ],
+     "bans": [
+      {
+       "op": "buck",
+       "swap": "sledge",
+       "change": "Sledge makes bigger holes, so agree which part of the floor stays whole."
+      },
+      {
+       "op": "kali",
+       "swap": "hibana",
+       "change": "Hibana opens the hatch from the doorway, and Maverick can go straight to the terrace."
+      }
+     ],
+     "team": [
+      {
+       "op": "buck",
+       "role": "vertical",
+       "gear": "Stun Grenade",
+       "also": "Stuns Server if someone comes back that way.",
+       "job": "Break the floor of R6 Room over Bunks.",
+       "prep": "Drone R6 Room and the door from Display Room.",
+       "early": "Enter through Display Room with Gridlock.",
+       "mid": "Open thin lines near the outer walls of Bunks.",
+       "late": "Stay above and cover the plant through the holes.",
+       "say": "He left the wall, now open the middle",
+       "alt": "sledge",
+       "swap": "Bigger holes, less range, one grenade more."
+      },
+      {
+       "op": "kali",
+       "role": "support",
+       "gear": "Smoke Grenade",
+       "also": "Smokes the terrace side when Striker plants.",
+       "job": "Win the long view into Server, then open the hatch.",
+       "prep": "Look from Display Room toward Server for a shield.",
+       "early": "Hold Server from the Display Room side.",
+       "mid": "Lance the gadget that guards the R6 Room hatch.",
+       "late": "Shoot the hatch open or watch the Storage wall.",
+       "say": "Hatch gadget is gone, drop is close",
+       "alt": "thatcher",
+       "swap": "His pulse silences the claw, and Maverick opens the hatch."
+      },
+      {
+       "op": "gridlock",
+       "role": "flank",
+       "gear": "Smoke Grenade",
+       "also": "Watches the Server hatch if Kali moves away.",
+       "job": "Hold Storage Hall and Green Stairs for the pair above.",
+       "prep": "Drone Storage and the top of Green Stairs.",
+       "early": "Clear R6 Room with Buck and trade him.",
+       "mid": "Spread Trax at the top of Green Stairs.",
+       "late": "Hold the Storage wall until the defuser is down.",
+       "say": "Someone is walking on my Trax",
+       "alt": "nomad",
+       "swap": "Airjabs warn once and must be watched."
+      },
+      {
+       "op": "maverick",
+       "role": "breach",
+       "gear": "Frag Grenade",
+       "also": "Plants if Striker falls beside the wall.",
+       "job": "Open whichever surface the defence kept closed.",
+       "prep": "Check the terrace wall and the hatch for denial.",
+       "early": "Hold the terrace so nobody runs out of Bunks.",
+       "mid": "Cut a hole in the terrace wall for Striker.",
+       "late": "Throw a grenade into the corner, then follow.",
+       "say": "Hole is open, my grenade goes in",
+       "alt": "thermite",
+       "swap": "Loud and quick, so wait for Buck's line first."
+      },
+      {
+       "op": "striker",
+       "role": "flex",
+       "gear": "Smoke Grenade",
+       "also": "A Hard Breach Charge opens the wall if Maverick dies.",
+       "job": "Plant in Bunks under the two guns above.",
+       "prep": "Drone the corners of Bunks that the hatch cannot see.",
+       "early": "Hold Bunk Corridor from its outside opening.",
+       "mid": "Come around to the terrace when Maverick cuts.",
+       "late": "Smoke the inner door to Briefing and plant.",
+       "say": "I am planting right under Buck",
+       "alt": "osa",
+       "swap": "Her shield covers the planter when smoke is gone."
+      }
+     ],
+     "summary": "Take R6 Room, open the floor and the hatch, and plant in Bunks under your own guns.",
+     "needs": "Two players remain upstairs all round. A third drop leaves the plant without cover.",
+     "prep": "Drone R6 Room, Storage and Server. Count who runs.",
+     "early": "Buck and Gridlock enter Display Room. Kali holds the long view into Server.",
+     "mid": "Clear Storage and lock Green Stairs. Buck opens lines along the walls of Bunks.",
+     "late": "Maverick or Kali opens the hatch, Buck clears the landing and Striker plants in Bunks from the terrace or the corridor.",
+     "beat": "Hold Storage instead of R6 Room and return when Buck looks down.",
+     "planb": "Use the floor as a distraction and enter Briefing from Security with three.",
+     "why": "The plant is covered from a place the defence cannot easily retake.",
+     "weak": "It needs time, so an early death upstairs hurts twice.",
+     "good": "Teams that fall back after the first contact above."
+    },
+    {
+     "id": "lair-bunks-briefing-a-shield-security",
+     "name": "Shield Through Security",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "aggressive",
+     "level": 2,
+     "evidence": "adaptation",
+     "refs": [
+      "m6153-1-10"
+     ],
+     "basis": "Team Secret won this attack after Blitz planted with 1:45 left, and Thatcher later won a one against two. We copy only the early shield plant. The Security route is our own.",
+     "turns": [
+      {
+       "if": "Security is full of traps",
+       "do": "Zofia clears them with two rounds, and the rush starts ten seconds later."
+      },
+      {
+       "if": "The first shield fight fails",
+       "do": "Take Security as a room and play for the wall into Briefing."
+      }
+     ],
+     "say": [
+      "Security open, flash out, go",
+      "Plant at the wall, back to Security"
+     ],
+     "mistakes": [
+      "Blitz runs into Bunks and leaves the planter alone.",
+      "No one looks at the Server hatch during the plant."
+     ],
+     "bans": [
+      {
+       "op": "blitz",
+       "swap": "montagne",
+       "change": "The entry slows, but the plant behind the shield gets safer."
+      },
+      {
+       "op": "ying",
+       "swap": "nomad",
+       "change": "Nomad cannot blind anyone, so Zofia's concussions start the push."
+      }
+     ],
+     "team": [
+      {
+       "op": "blitz",
+       "role": "entry",
+       "gear": "Smoke Grenade",
+       "also": "Smokes the door to Bunks when the plant starts.",
+       "job": "Take Briefing by force from the Security door.",
+       "prep": "Look for shotguns beside that door with a drone.",
+       "early": "Wait behind Zofia until Security is clean.",
+       "mid": "Flash, enter Briefing and turn toward Bunks.",
+       "late": "Hold the inner door with the shield.",
+       "say": "Blitz is going, follow on the left",
+       "alt": "blackbeard",
+       "swap": "More gun, less close power, so wait for both flashes."
+      },
+      {
+       "op": "ying",
+       "role": "second",
+       "gear": "Smoke Grenade",
+       "also": "Plants if Thermite cannot reach the wall.",
+       "job": "Blind Briefing before Blitz steps in.",
+       "prep": "Drone the two corners beside the Security door.",
+       "early": "Roll the first Candela through the door on the count.",
+       "mid": "Enter right behind Blitz and clear the other side.",
+       "late": "Keep one Candela for the first retake.",
+       "say": "Flash goes in two, one, now",
+       "alt": "striker",
+       "swap": "Stuns must be thrown by hand from the doorway."
+      },
+      {
+       "op": "zofia",
+       "role": "clear",
+       "gear": "Claymore",
+       "also": "Covers the run from outside if the rush fails.",
+       "job": "Open Security and clear its traps in seconds.",
+       "prep": "Look for shields and mines behind the outside opening.",
+       "early": "Fire an impact at the shield, then concuss the door.",
+       "mid": "Trap the landing under the Server hatch.",
+       "late": "Watch Security Hallway for a push from Reception.",
+       "say": "Security is clean, the hatch is trapped",
+       "alt": "flores",
+       "swap": "He clears traps more surely but arrives slower."
+      },
+      {
+       "op": "fuze",
+       "role": "support",
+       "gear": "Breach Charge",
+       "also": "His breach charges open more of that wall.",
+       "job": "Push anchors away from the Security side.",
+       "prep": "Find the anchor who covers the door from Bunks.",
+       "early": "Follow Zofia into Security and stay on the wall.",
+       "mid": "Put a cluster on the wall into Briefing.",
+       "late": "Cover the plant from inside Security.",
+       "say": "Cluster is on the wall, wait for it",
+       "alt": "grim",
+       "swap": "Bees show the anchor instead of moving him."
+      },
+      {
+       "op": "thermite",
+       "role": "breach",
+       "gear": "Smoke Grenade",
+       "also": "Opens the reinforced wall when the rush is stopped.",
+       "job": "Plant near Security, or open the wall if they hold.",
+       "prep": "Check if the Security wall is reinforced.",
+       "early": "Enter Security last with the defuser.",
+       "mid": "Plant beside the wall that Security can see.",
+       "late": "Smoke the plant again and step back out.",
+       "say": "I am planting, need three more seconds",
+       "alt": "ace",
+       "swap": "He can open the wall from the middle of Security."
+      }
+     ],
+     "summary": "Break Security open, flash Briefing and plant before the upstairs players can come down.",
+     "needs": "Speed and one claymore for the Server hatch. All five commit.",
+     "prep": "Check Security for mines or a shield. Leave drones at Bunk Corridor and Reception.",
+     "early": "Zofia opens Security. Ying flashes the door, Blitz enters Briefing and turns to Bunks.",
+     "mid": "Fuze clears the inner corner from the wall. Thermite plants near the Security side of Briefing.",
+     "late": "Hold from Security and outside it. Do not stay under Storage.",
+     "beat": "Leave a shield and a trap in Security, then hit the plant from both R6 Room and Bunks.",
+     "planb": "Slow down, open the Briefing wall with Thermite and hold that line.",
+     "why": "It attacks before the defenders above can use Green Stairs.",
+     "weak": "The plan has no way to watch the second floor.",
+     "good": "Setups with two or three players upstairs."
+    },
+    {
+     "id": "lair-bunks-briefing-d-shut-terrace",
+     "name": "Shut the Terrace",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "beginner",
+     "level": 1,
+     "evidence": "ranked",
+     "refs": [
+      "sr-lair"
+     ],
+     "basis": "The guide lists the outer Bunks wall and the corridor wall among the walls to reinforce. The team and posts are our own.",
+     "turns": [
+      {
+       "if": "Boards break above you",
+       "do": "Move along the walls, and Maestro watches who is up there."
+      },
+      {
+       "if": "Bandit's battery is shot",
+       "do": "He leaves the wall and Smoke takes the hole."
+      }
+     ],
+     "say": [
+      "Terrace charge failed, one more",
+      "Three above, watch the floor"
+     ],
+     "mistakes": [
+      "Bandit stands at the wall with no one on the inner door.",
+      "Smoke uses gas in Security, where nobody will plant."
+     ],
+     "bans": [
+      {
+       "op": "bandit",
+       "swap": "kaid",
+       "change": "The claw works from the other side of Bunks, so he can hold the inner door too."
+      },
+      {
+       "op": "smoke",
+       "swap": "goyo",
+       "change": "Volcáns behind the two reinforced walls do the late work."
+      }
+     ],
+     "team": [
+      {
+       "op": "bandit",
+       "role": "deny",
+       "gear": "Barbed Wire",
+       "also": "Wires the inner door between the bomb rooms.",
+       "job": "Keep the outer wall of Bunks electrified.",
+       "prep": "Put batteries on two sections of that wall.",
+       "early": "Listen from beside the wall, not behind it.",
+       "mid": "Move a battery to the section they try.",
+       "late": "Hold the corner of Bunks away from the terrace.",
+       "say": "Charge is on the left, I am moving",
+       "alt": "mute",
+       "swap": "He needs no timing and can hold another door."
+      },
+      {
+       "op": "doc",
+       "role": "anchor",
+       "gear": "Bulletproof Camera",
+       "also": "His camera tells Bandit which section is next.",
+       "job": "Hold Briefing and heal anyone who falls back.",
+       "prep": "Point a camera at the terrace wall from inside.",
+       "early": "Watch the Security door from the Bunks side.",
+       "mid": "Heal the player who returns from Security.",
+       "late": "Hold the hole between Briefing and Bunks.",
+       "say": "Healing Lesion, somebody take his door",
+       "alt": "thunderbird",
+       "swap": "Her stations heal without her looking."
+      },
+      {
+       "op": "lesion",
+       "role": "intel",
+       "gear": "Observation Blocker",
+       "also": "His blocker hides the first mines from drones.",
+       "job": "Slow Security and Bunk Corridor with hidden mines.",
+       "prep": "Mine the Security opening and the corridor door.",
+       "early": "Hold Security from the Briefing doorway.",
+       "mid": "Fall back and put a new mine in that door.",
+       "late": "Guard the corridor door of Bunks.",
+       "say": "Two mines were hit in Security",
+       "alt": "kapkan",
+       "swap": "Charges hit harder but only on frames."
+      },
+      {
+       "op": "maestro",
+       "role": "support",
+       "gear": "Barbed Wire",
+       "also": "Wires the Briefing side of the crouch hole.",
+       "job": "Watch R6 Room and the corridor from inside Bunks.",
+       "prep": "Put one eye in R6 Room and one in Bunk Corridor.",
+       "early": "Sit in Bunks away from the outer wall.",
+       "mid": "Call how many players stand upstairs.",
+       "late": "Turn an eye on the planter and shoot.",
+       "say": "Two in Six, both on the hatch side",
+       "alt": "valkyrie",
+       "swap": "Cameras are hidden better but cannot shoot."
+      },
+      {
+       "op": "smoke",
+       "role": "area",
+       "gear": "Proximity Alarm",
+       "also": "Takes Bandit's place at the wall if he dies.",
+       "job": "Close the wall that opens and the plant behind it.",
+       "prep": "Put an alarm in Security Hallway for the slow push.",
+       "early": "Hold Briefing near the door to Bunks.",
+       "mid": "Save the gas until a real breach starts.",
+       "late": "Gas the opened wall first and the plant second.",
+       "say": "Gas is on the terrace hole",
+       "alt": "tachanka",
+       "swap": "Fire reaches farther but shows his place."
+      }
+     ],
+     "summary": "Lock the outer wall and the corridor wall, then hold Security and the inner door with simple jobs.",
+     "needs": "Bandit stays alive until the first charge has failed.",
+     "prep": "Reinforce the terrace wall, the corridor wall and the R6 Room hatch. Open one hole between the bomb rooms.",
+     "early": "Lesion holds Security. Maestro's eyes watch R6 Room and the terrace side.",
+     "mid": "Leave Security at the first grenade. Doc and Smoke stay in Briefing.",
+     "late": "Two hold Bunks, two hold Briefing, and Lesion covers Bunk Corridor's door.",
+     "beat": "Win R6 Room without a fight and open the floor.",
+     "planb": "If R6 Room falls, move everybody to Briefing and defend Bunks with gas.",
+     "why": "It protects the two walls that hurt most and keeps the team close.",
+     "weak": "The floor above is free.",
+     "good": "Teams that go straight for the terrace."
+    },
+    {
+     "id": "lair-bunks-briefing-d-clash-door",
+     "name": "Clash at the Door",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "utility",
+     "level": 2,
+     "evidence": "adaptation",
+     "refs": [
+      "m6154-1-2"
+     ],
+     "basis": "In this round DarkZero gave up a Montagne plant at 1:42, retook the site and Clash disabled the defuser. Smoke had three kills. The post positions here are our own.",
+     "turns": [
+      {
+       "if": "Fire or explosives hit Clash",
+       "do": "She drops back at once and leaves the shield as cover if she can."
+      },
+      {
+       "if": "They plant before 1:20",
+       "do": "Good clock for you. Gather first and go in with gas on their view."
+      }
+     ],
+     "say": [
+      "He is slowed, swing him now",
+      "They planted fast, wait for five"
+     ],
+     "mistakes": [
+      "Clash walks forward to keep the shock on.",
+      "Retaking one by one because there is still time."
+     ],
+     "bans": [
+      {
+       "op": "clash",
+       "swap": "castle",
+       "change": "A panel holds the inner door but cannot walk or push anyone."
+      },
+      {
+       "op": "mira",
+       "swap": "maestro",
+       "change": "An eye watches the corridor, but the wall no longer gives you a window."
+      }
+     ],
+     "team": [
+      {
+       "op": "clash",
+       "role": "anchor2",
+       "gear": "Impact Grenade",
+       "also": "Her impact breaks a barricade for the retake.",
+       "job": "Hold one door with the shield, then disable the defuser.",
+       "prep": "Agree which teammate shoots the players you slow.",
+       "early": "Stand in the doorway between Security and Briefing.",
+       "mid": "Walk back slowly to the door into Bunks.",
+       "late": "Stand over the bomb while Smoke gasses the view.",
+       "say": "Two are slowed, I am moving back",
+       "alt": "castle",
+       "swap": "A panel holds the door while he shoots, but it stays where he put it."
+      },
+      {
+       "op": "mira",
+       "role": "anchor",
+       "gear": "Nitro Cell",
+       "also": "Trades Clash when the shield comes back past her.",
+       "job": "See Bunk Corridor from inside Briefing.",
+       "prep": "Put a mirror in the reinforced corridor wall.",
+       "early": "Hold beside it and ignore Security.",
+       "mid": "Call bodies, charges and grenades in the corridor.",
+       "late": "Throw the nitro at a plant in Bunks.",
+       "say": "Three in the corridor, no charge yet",
+       "alt": "warden",
+       "swap": "He has no window but sees through terrace smoke."
+      },
+      {
+       "op": "smoke",
+       "role": "area",
+       "gear": "Barbed Wire",
+       "also": "Holds Briefing alone if Clash has to run.",
+       "job": "Shoot what Clash slows and win the retake.",
+       "prep": "Wire the Security door before Clash takes it.",
+       "early": "Stand behind her and fire past the shield.",
+       "mid": "Move with her toward the door into Bunks.",
+       "late": "Gas the angle that looks at the defuser.",
+       "say": "Gas is on Security, disable it now",
+       "alt": "echo",
+       "swap": "Yokai interrupts the plant, so the retake may not be needed."
+      },
+      {
+       "op": "pulse",
+       "role": "intel",
+       "gear": "Nitro Cell",
+       "also": "His nitro answers a drop through the hatch.",
+       "job": "Find the bodies above and on the terrace.",
+       "prep": "Pick a spot in Bunks below R6 Room.",
+       "early": "Count who walks above before the push starts.",
+       "mid": "Check the terrace wall for a planter or breacher.",
+       "late": "Call the last positions as the retake begins.",
+       "say": "One above us, two on the terrace",
+       "alt": "solis",
+       "swap": "She finds their devices rather than their bodies."
+      },
+      {
+       "op": "kaid",
+       "role": "deny",
+       "gear": "Barbed Wire",
+       "also": "Wires the corridor door of Bunks.",
+       "job": "Keep the terrace wall shut without standing near it.",
+       "prep": "Throw a claw high on the outer wall of Bunks.",
+       "early": "Stay in the inner corner of Bunks.",
+       "mid": "Reset the claw after Thatcher's EMP blast.",
+       "late": "Hold Bunks while the others retake Briefing.",
+       "say": "The claw is back on, wall is live",
+       "alt": "bandit",
+       "swap": "He must stand near the wall, so Smoke covers him."
+      }
+     ],
+     "summary": "Block the inner door with Clash, see the outside walls through Mira and win the retake with gas.",
+     "needs": "Clash never fights alone. Somebody must be ready to shoot the player she slows.",
+     "prep": "Put the mirror in the corridor wall of Briefing. Reinforce the terrace wall and the corridor wall.",
+     "early": "Clash stands in Security's door. Pulse listens below R6 Room.",
+     "mid": "Clash walks back to the inner door. Mira calls the corridor.",
+     "late": "If they plant early, all five meet in one room. Smoke covers Clash while she disables.",
+     "beat": "Attack from above, where a shield at a door does nothing.",
+     "planb": "Without Clash, hold Briefing with gas and use Pulse for shots at the ceiling.",
+     "why": "A moving wall, a mirror and gas slow a rush without needing kills.",
+     "weak": "Fire bolts, grenades from above and patient teams.",
+     "good": "Shield plays and rushes through Security."
+    },
+    {
+     "id": "lair-bunks-briefing-d-shoot-down",
+     "name": "Shoot Down",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "coordinated",
+     "level": 3,
+     "evidence": "ranked",
+     "refs": [
+      "ss-fourup"
+     ],
+     "basis": "The guide plays most of the team upstairs and wins the round through the floor of R6 Room. Our five keeps two below and uses different gadgets.",
+     "turns": [
+      {
+       "if": "They attack only upstairs",
+       "do": "Thorn comes up Green Stairs behind them."
+      },
+      {
+       "if": "They ignore upstairs",
+       "do": "Two go down through Server and pinch from Security."
+      }
+     ],
+     "say": [
+      "Plant left side, fire through the floor",
+      "Server gone, hold Six door"
+     ],
+     "mistakes": [
+      "Thorn stays to duel three attackers.",
+      "Large floor holes that let them shoot up first."
+     ],
+     "bans": [
+      {
+       "op": "tachanka",
+       "swap": "smoke",
+       "change": "Gas reaches the plant through a hole but does not burn time as long."
+      },
+      {
+       "op": "jager",
+       "swap": "wamai",
+       "change": "Magnets protect R6 Room's shield and can be placed again in Storage."
+      }
+     ],
+     "team": [
+      {
+       "op": "warden",
+       "role": "anchor",
+       "gear": "Deployable Shield",
+       "also": "Leads the drop if the room cannot be held.",
+       "job": "Hold R6 Room and shoot planters through smoke below.",
+       "prep": "Put a shield in R6 Room toward Display Room.",
+       "early": "Hold the Display Room door from behind it.",
+       "mid": "Move to the hatch side when the site is entered.",
+       "late": "Shoot down at the planter through the floor lines.",
+       "say": "I see the planter, left of the door",
+       "alt": "mira",
+       "swap": "A mirror replaces the shield but not the smoke vision."
+      },
+      {
+       "op": "jager",
+       "role": "projectile",
+       "gear": "Bulletproof Camera",
+       "also": "His camera watches Server Hallway behind him.",
+       "job": "Protect the shield that keeps R6 Room.",
+       "prep": "Put devices over the shield and by the hall.",
+       "early": "Hold the hall that leads to Master Office.",
+       "mid": "Fall back beside Warden when Server is lost.",
+       "late": "Trade the first player who swings R6 Room.",
+       "say": "One device left, the shield still stands",
+       "alt": "wamai",
+       "swap": "He can throw a new magnet when the push comes."
+      },
+      {
+       "op": "tachanka",
+       "role": "area",
+       "gear": "Barbed Wire",
+       "also": "Holds the Storage wall when his fire is gone.",
+       "job": "Burn the doors upstairs, then the plant downstairs.",
+       "prep": "Wire the inner door of Display Room.",
+       "early": "Save two grenades for the end of the round.",
+       "mid": "Burn the Display Room door once, on contact.",
+       "late": "Fire down through the holes at the planter.",
+       "say": "Fire is coming through the floor",
+       "alt": "goyo",
+       "swap": "Volcáns must sit in Bunks before the round."
+      },
+      {
+       "op": "solis",
+       "role": "roam",
+       "gear": "Impact Grenade",
+       "also": "Watches the top of Green Stairs between two scans.",
+       "job": "Read the devices around Server and Storage.",
+       "prep": "Open thin lines in R6 Room's floor with an impact.",
+       "early": "Move between Server and Storage and keep scanning.",
+       "mid": "Say where each breach charge is being placed.",
+       "late": "Drop through the Server hatch and pinch from Security.",
+       "say": "Defuser is below Six, corridor side",
+       "alt": "pulse",
+       "swap": "Hearts tell you the planter without a gadget."
+      },
+      {
+       "op": "thorn",
+       "role": "support",
+       "gear": "Observation Blocker",
+       "also": "Her blocker hides the shells in Security from drones.",
+       "job": "Slow the site below and leave alive.",
+       "prep": "Put shells at Security and behind the terrace wall.",
+       "early": "Hold Briefing alone and give up no angle early.",
+       "mid": "Fall back when both doors are open.",
+       "late": "Leave by Security Hallway and call the plant.",
+       "say": "Two are in Bunks, I am out",
+       "alt": "frost",
+       "swap": "Mats slow one player, and she must then leave earlier."
+      }
+     ],
+     "summary": "Own R6 Room and Storage, let the attack enter the site and shoot the planter from above.",
+     "needs": "The upper three must hold two entrances at once and still hear the plant below.",
+     "prep": "Reinforce the terrace wall and the corridor wall. Open thin floor lines over the best plant spots.",
+     "early": "Warden, Jäger and Tachanka hold R6 Room. Solis moves between Server and Storage. Thorn plays Briefing alone.",
+     "mid": "Give up Server first, then Display Room's door. R6 Room is the last room to lose.",
+     "late": "Thorn calls the plant and leaves the room. The upper three shoot and burn through the floor lines.",
+     "beat": "Take R6 Room with grenades before anyone touches the site.",
+     "planb": "Drop together at 1:00 and hold Briefing if R6 Room starts to fall.",
+     "why": "The attack must plant under a floor you control.",
+     "weak": "A strong push through Display Room with explosives.",
+     "good": "Teams that rush Bunks from the terrace."
+    }
+   ]
+  },
+  {
+   "id": "lair-armory-weapon",
+   "name": "Armory / Weapon Maintenance",
+   "floor": "1F",
+   "rooms": [
+    "Armory",
+    "Weapon Maintenance"
+   ],
+   "overview": "The two rooms sit in the corner of the first floor, joined by a door and a soft wall. Operational lies above Weapon Maintenance, and Armory Hallway wraps around the far side of Armory. Attackers pick between shooting down, opening Range Exit or squeezing from Medical. Defenders have a basement below them for quick exits.",
+   "key": [
+    "Operational sits over Weapon Maintenance and has a hatch into it. The floor around it is soft, so that room is never safe while attackers are above.",
+    "Range Exit is an outside room with a door and a soft wall into Weapon Maintenance. It gives a plant with the shortest walk on the map.",
+    "Armory Hallway runs behind Armory and shares a soft wall with it. Sky Bridge, Filtration and two outside doors all feed that hall.",
+    "Medical shares a soft wall with Armory. Few attacks start there, so an opening on that side often finds an anchor's back.",
+    "The door and the soft wall between Armory and Weapon Maintenance are the only direct swap. Range Booth is a second, longer one.",
+    "The Armory hatch drops into Lab Support. It is a way out for defenders if they left it open, not a way back in."
+   ],
+   "attack": {
+    "mistakes": [
+     "Walking into Weapon Maintenance while a friend is still opening the floor above it.",
+     "Leaving Reception open, which gives defenders a door behind the planter.",
+     "Charging the Armory Hallway wall with Armory Stairs unwatched."
+    ],
+    "counter": [
+     {
+      "if": "Two defenders live in Operational",
+      "do": "Open the Mezzanine side and hit them from two doors before the ground push starts."
+     },
+     {
+      "if": "The Range Exit wall is electrified",
+      "do": "Shoot the denial through the floor holes, then fire the charge at once."
+     },
+     {
+      "if": "A hunter waits in Armory Hallway",
+      "do": "Go in as a pair with a drone ahead and leave the hall trapped."
+     }
+    ],
+    "plan": "Decide which bomb you want. Weapon Maintenance falls to Operational and Range Exit. Armory falls to Armory Hallway and Medical. Mixing them needs all five in place.",
+    "intel": "Drone Operational first, then Armory Hallway. The number of defenders outside the two bomb rooms tells you which wall has no guard.",
+    "entry": "Range Exit and Armory Hallway open straight to the outside. Break those barricades early even if you plan to come from above.",
+    "utility": "Bring a soft breach for Operational and a hard breach for one wall. Clear gadgets at the Weapon Maintenance door before you smoke it.",
+    "breach": "The Range Exit wall is the safest charge, since you stand in an outer room. The Armory Hallway wall shows more of the site but has stairs on both ends.",
+    "vertical": "From Operational you can move anyone in Weapon Maintenance. It gives almost nothing over Armory.",
+    "flank": "Armory Stairs, Blue Stairs and Reception are the three ways round. Trap one, drone one and accept the third.",
+    "time": "Operational by 1:45, floor open by 1:15, wall open by 0:45.",
+    "plant": "Weapon Maintenance near the Range Exit wall is covered from outside and from above. Armory works if you hold Armory Hallway.",
+    "post": "Stay in Range Exit and Operational. Defenders must cross open floor to reach the plant from Reception or Armory.",
+    "switch": "If Operational costs too much, leave a drone there and move three players to Medical and Reception.",
+    "solo": "Enter by Armory Hallway and close Blue Stairs. The defender who left for the basement will come back that way."
+   },
+   "defend": {
+    "walls": [
+     {
+      "what": "Range Exit to Weapon Maintenance",
+      "why": "It is the easiest breach to cover and points at a common plant",
+      "who": "The wall denial player"
+     },
+     {
+      "what": "Armory Hallway to Armory",
+      "why": "It hides the whole room from three outside routes",
+      "who": "The Armory anchor"
+     },
+     {
+      "what": "Medical to Armory",
+      "why": "It stops the quiet breach in the back of the site",
+      "who": "Whoever starts nearest to Reception"
+     }
+    ],
+    "mistakes": [
+     "Holding Weapon Maintenance under an open floor out of habit.",
+     "Three defenders in Operational when the attack is already in Range Exit.",
+     "Leaving Medical unreinforced and with no sound trap."
+    ],
+    "adapt": [
+     {
+      "if": "They take Operational with four",
+      "do": "Skip the retake. Push Range Exit from Weapon Maintenance while it is thin."
+     },
+     {
+      "if": "They wait in Armory Hallway",
+      "do": "Send the roamer around by Reception and hit the stairs end."
+     },
+     {
+      "if": "They open Medical",
+      "do": "Turn the Armory anchor to the new wall and hold the shared hole from the other room."
+     },
+     {
+      "if": "They plant early by Range Exit",
+      "do": "Clear Operational's corner first by shooting up, then enter through the shared wall."
+     }
+    ],
+    "plan": "Hold Operational for the first half and keep one player around Armory Hallway. When both are lost, defend the shared wall between the bomb rooms.",
+    "openings": "Open a wide foot hole in the shared soft wall. Keep the shared door as well, so gas on one does not end the swap.",
+    "hatches": "Reinforce the Operational hatch if nobody plays upstairs. The Armory hatch can stay open as an exit when a roamer uses the basement.",
+    "vertical": "The danger is one sided. Armory is the calm room, so plant denial belongs there when Operational falls.",
+    "intel": "Watch Operational, Range Exit and Armory Hallway. A sound trap in Medical is enough for the back wall.",
+    "deny": "Deny Range Exit from a spot that cannot be hit through the floor. A claw out of sight of the ceiling lasts longer than a battery at the wall.",
+    "area": "Fire and gas work well on the door to Range Exit. Keep one for the Armory door, because the plant can move.",
+    "roam": "Use Armory Hallway, Blue Stairs and the hatch as one loop. Return before 1:00, since all three can be shut.",
+    "anchor": "The Weapon Maintenance anchor stands along the Armory wall. The Armory anchor watches the shared door and the hallway corner.",
+    "late": "Bring everyone to Armory if the floor above is lost. From there you can fire through the shared wall at a plant.",
+    "retake": "Enter Weapon Maintenance from Reception and through the shared wall together. Operational helps if anyone is alive there.",
+    "solo": "Hold Operational with a shield or trap for forty seconds, then drop. Most random attacks need that room."
+   },
+   "ops": {
+    "attack": [
+     {
+      "op": "buck",
+      "why": "Opens lines in Operational and still holds the Mezzanine door with a rifle."
+     },
+     {
+      "op": "sens",
+      "why": "A wall of light across Weapon Maintenance hides a plant from Reception."
+     },
+     {
+      "op": "ram",
+      "why": "Her tank opens the floor of Operational without anyone standing in view."
+     },
+     {
+      "op": "montagne",
+      "why": "Holds the Reception door while the team plants behind him."
+     },
+     {
+      "op": "grim",
+      "why": "Bees in Armory tell the wall breacher where not to stand."
+     }
+    ],
+    "defend": [
+     {
+      "op": "tachanka",
+      "why": "Fire from Operational or Armory stops a Range Exit plant."
+     },
+     {
+      "op": "caveira",
+      "why": "Armory Hallway has long corners and few exits, which suits a hunter."
+     },
+     {
+      "op": "kaid",
+      "why": "Keeps the Range Exit wall shut without having to stand under the open floor."
+     },
+     {
+      "op": "denari",
+      "why": "Lasers across the Range Exit door catch the second player through."
+     },
+     {
+      "op": "oryx",
+      "why": "Climbs the Operational hatch again after a drop."
+     }
+    ]
+   },
+   "audio": [
+    {
+     "hear": "Heavy steps and breaking boards over Weapon Maintenance",
+     "means": "The floor of Operational is being opened",
+     "do": "Step to the Armory wall and tell the upstairs player to swing"
+    },
+    {
+     "hear": "Feet and a breaking barricade in Range Exit",
+     "means": "The wall breach is starting, often with a planter behind it",
+     "do": "Trigger denial and keep one gun off the line of the wall"
+    },
+    {
+     "hear": "A quiet door from Medical Hallway",
+     "means": "Someone wants the back wall of Armory",
+     "do": "Turn one anchor and ask Reception for help"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Which bomb room lies under Operational?",
+     "options": [
+      "Weapon Maintenance",
+      "Armory",
+      "Both equally",
+      "Neither"
+     ],
+     "right": 0,
+     "why": "Operational is above Weapon Maintenance and has a hatch into it."
+    },
+    {
+     "q": "Where does the Armory hatch lead?",
+     "options": [
+      "Toxin",
+      "Security",
+      "Lab Support",
+      "Warehouse"
+     ],
+     "right": 2,
+     "why": "It opens over Lab Support in the basement."
+    },
+    {
+     "q": "You planted beside the Range Exit wall. Which door brings most retakes?",
+     "options": [
+      "Bathroom",
+      "Yellow Stairs",
+      "Bunk Corridor",
+      "Reception"
+     ],
+     "right": 3,
+     "why": "Reception has a door straight into Weapon Maintenance."
+    },
+    {
+     "q": "Why is Armory the better fallback when Operational is lost?",
+     "options": [
+      "It has no doors",
+      "Attackers above cannot shoot down into it from Operational",
+      "It touches the main stairs",
+      "It is farther from Medical"
+     ],
+     "right": 1,
+     "why": "The open floor covers Weapon Maintenance, while Armory stays closed above."
+    }
+   ],
+   "sense": [
+    {
+     "side": "attack",
+     "state": "1:00 left, four against four. Operational is yours and the floor is open. The Range Exit wall is electrified. Two defenders moved to Armory, one is in Reception, one is missing.",
+     "ask": "How do you finish?",
+     "options": [
+      {
+       "do": "Plant in Weapon Maintenance through the Range Exit door",
+       "good": "The room is empty and covered from above",
+       "bad": "The planter can be shot from Reception",
+       "mark": 3
+      },
+      {
+       "do": "Move to Armory Hallway and attack both anchors",
+       "good": "It hits where they are",
+       "bad": "You leave the floor you own",
+       "mark": 1
+      },
+      {
+       "do": "Use the last charge on the wall with cover from above",
+       "good": "It opens a second line for the post-plant",
+       "bad": "The denial may eat it",
+       "mark": 2
+      },
+      {
+       "do": "Block Reception first with a gadget and smoke",
+       "good": "It protects the plant",
+       "bad": "It uses ten seconds and a smoke",
+       "mark": 2
+      }
+     ],
+     "more": "Whether the missing player went to the basement.",
+     "flip": "If the denial gadget can be seen through the floor, shoot it and the breach becomes clearly best."
+    },
+    {
+     "side": "defend",
+     "state": "1:10 left, five against five. Operational has just fallen without a death. Two attackers are above, one in Range Exit.",
+     "ask": "Where do you put your five?",
+     "options": [
+      {
+       "do": "Four in Armory and one in Reception",
+       "good": "You fight away from the open floor",
+       "bad": "Weapon Maintenance is given up",
+       "mark": 3
+      },
+      {
+       "do": "Send two back up Main Stairs",
+       "good": "It can win Operational again",
+       "bad": "A failed swing leaves three",
+       "mark": 2
+      },
+      {
+       "do": "Hold both bomb rooms as before",
+       "good": "No one has to move",
+       "bad": "The players under the floor will be shot",
+       "mark": 0
+      },
+      {
+       "do": "Push Range Exit with two",
+       "good": "It can kill the breacher early",
+       "bad": "It opens them to shots from outside",
+       "mark": 2
+      }
+     ],
+     "more": "Whether Armory Hallway is empty.",
+     "flip": "If the two above are alone, a quick swing up Main Stairs is worth much more."
+    }
+   ],
+   "strategies": [
+    {
+     "id": "lair-armory-weapon-a-range-exit",
+     "name": "Range Exit Breach",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "beginner",
+     "level": 1,
+     "evidence": "ranked",
+     "refs": [
+      "ss-opsvert",
+      "sr-lair"
+     ],
+     "basis": "The first guide opens this wall and plants near it with help from above. The second names Operational as the vertical room. The order and team are ours.",
+     "turns": [
+      {
+       "if": "Operational is held by two",
+       "do": "Send Montagne up as well and delay the breach."
+      },
+      {
+       "if": "The wall stays live",
+       "do": "Go through the Range Exit door behind the shield and plant to its side."
+      }
+     ],
+     "say": [
+      "Weapon is empty, open Range",
+      "Shield on Reception, plant now"
+     ],
+     "mistakes": [
+      "Sledge opens the floor exactly where the team wants to plant.",
+      "The team below pushes on noise instead of the call."
+     ],
+     "bans": [
+      {
+       "op": "thermite",
+       "swap": "hibana",
+       "change": "Her pellets fit the wall from outside the room, so she needs no guard."
+      },
+      {
+       "op": "montagne",
+       "swap": "capitao",
+       "change": "Smoke bolts and fire hold the Reception door instead of a body."
+      }
+     ],
+     "team": [
+      {
+       "op": "sledge",
+       "role": "vertical",
+       "gear": "Frag Grenade",
+       "also": "Hammers the Operational wall if Mezzanine is held.",
+       "job": "Break the floor of Operational over Weapon Maintenance.",
+       "prep": "Drone the corners of Operational beside the outside openings.",
+       "early": "Enter behind Nomad's stun and clear the room.",
+       "mid": "Open the floor near the Armory wall first.",
+       "late": "Drop a grenade through when someone walks back in.",
+       "say": "The room is empty, open Range now",
+       "alt": "buck",
+       "swap": "He works from range but cannot clear with one swing."
+      },
+      {
+       "op": "nomad",
+       "role": "flank",
+       "gear": "Stun Grenade",
+       "also": "Shoots down through the holes if Sledge falls.",
+       "job": "Guard Sledge while he looks at the floor.",
+       "prep": "Drone Main Stairs and the Mezzanine door.",
+       "early": "Stun Operational and clear the Mezzanine side.",
+       "mid": "Airjab the door between Operational and Mezzanine.",
+       "late": "Watch Mezzanine for anyone who comes back up.",
+       "say": "Mezzanine door has an Airjab on it",
+       "alt": "zero",
+       "swap": "His camera sees Mezzanine from inside the wall."
+      },
+      {
+       "op": "thermite",
+       "role": "breach",
+       "gear": "Smoke Grenade",
+       "also": "Smokes the door into Armory for the planter.",
+       "job": "Open the wall from Range Exit into Weapon Maintenance.",
+       "prep": "Look for a claw or battery on that wall.",
+       "early": "Break the outside barricade of Range Exit.",
+       "mid": "Stay out of line with the Weapon Maintenance door.",
+       "late": "Set the charge as soon as Sledge calls.",
+       "say": "The wall is burning, step back",
+       "alt": "ace",
+       "swap": "He can throw twice and saves the smoke for nobody."
+      },
+      {
+       "op": "thatcher",
+       "role": "support",
+       "gear": "Claymore",
+       "also": "His claymore covers the Range Booth door.",
+       "job": "Clean the Range Exit wall and plant beside it.",
+       "prep": "Check the wall from outside with a drone.",
+       "early": "Enter Range Exit last with the defuser.",
+       "mid": "Scan the wall and call what protects it.",
+       "late": "Switch it off, then plant just inside the opening.",
+       "say": "The claw is off, open it now",
+       "alt": "brava",
+       "swap": "She can turn the denial but her drone may be shot."
+      },
+      {
+       "op": "montagne",
+       "role": "second",
+       "gear": "Smoke Grenade",
+       "also": "His smoke hides the door into Armory.",
+       "job": "Block the Reception door while Thatcher plants.",
+       "prep": "Drone Reception and count who waits there.",
+       "early": "Hold the Range Exit door with the shield up.",
+       "mid": "Show the shield at the door and draw shots.",
+       "late": "Extend in front of the Reception door.",
+       "say": "Reception is shut, plant behind me",
+       "alt": "blackbeard",
+       "swap": "He shoots back but does not cover the planter."
+      }
+     ],
+     "summary": "One player opens the floor of Operational while the rest breach Range Exit and plant just inside.",
+     "needs": "The player above calls when the room is empty. The team below waits for it.",
+     "prep": "Drone Operational and Weapon Maintenance. Leave one drone in Reception.",
+     "early": "Sledge and Nomad take Operational. Thermite, Thatcher and Montagne hold Range Exit.",
+     "mid": "Sledge opens lines along the Armory side of the floor. Nomad closes Main Stairs.",
+     "late": "Thermite opens the wall, Montagne blocks the Reception door and Thatcher plants by the wall.",
+     "beat": "Swing Operational from Mezzanine as the wall opens.",
+     "planb": "Stay in Range Exit and let Sledge do the work until a defender moves.",
+     "why": "Two angles and a shield make an easy plant to hold.",
+     "weak": "Nothing watches Armory Hallway.",
+     "good": "Anchors who refuse to leave Weapon Maintenance."
+    },
+    {
+     "id": "lair-armory-weapon-a-ops-over-weapons",
+     "name": "Operational Over Weapons",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "ranked",
+     "level": 2,
+     "evidence": "ranked",
+     "refs": [
+      "ss-opsvert"
+     ],
+     "basis": "The guide uses Operational for vertical play and burns a Range Exit wall. Our plan puts more people upstairs and hides the plant with a screen.",
+     "turns": [
+      {
+       "if": "Operational falls in twenty seconds",
+       "do": "Go early. The denial player will still be at the wrong wall."
+      },
+      {
+       "if": "The denial comes from Armory",
+       "do": "Use bees on Armory and throw through the shared hole."
+      }
+     ],
+     "say": [
+      "Floor is open, two went Armory",
+      "Screen up, planting right of it"
+     ],
+     "mistakes": [
+      "Rolling the screen before the wall is open.",
+      "Gridlock drops with the planter and leaves Mezzanine empty."
+     ],
+     "bans": [
+      {
+       "op": "sens",
+       "swap": "capitao",
+       "change": "Smoke bolts are quieter and thinner, and fire can hold Reception."
+      },
+      {
+       "op": "grim",
+       "swap": "lion",
+       "change": "Scans stop the first swing but cover less time."
+      }
+     ],
+     "team": [
+      {
+       "op": "grim",
+       "role": "intel",
+       "gear": "Hard Breach Charge",
+       "also": "His Hard Breach Charge opens the hatch.",
+       "job": "Mark who holds Operational before anyone enters.",
+       "prep": "Leave your drone alive inside Operational.",
+       "early": "Send bees through the outside opening of Operational.",
+       "mid": "Send more down to mark the Armory anchors.",
+       "late": "Cover Reception with bees during the plant.",
+       "say": "One on the left, one by the door",
+       "alt": "solid-snake",
+       "swap": "Radar shows both rooms, but he must stand close."
+      },
+      {
+       "op": "buck",
+       "role": "vertical",
+       "gear": "Stun Grenade",
+       "also": "Stuns Mezzanine if they try to return.",
+       "job": "Open the floor of Operational over the plant.",
+       "prep": "Find the shield that faces the outside openings.",
+       "early": "Enter right after the bees with Gridlock.",
+       "mid": "Open lines over the Armory side and the plant spot.",
+       "late": "Hold the door into Armory from above.",
+       "say": "I have the Armory door from above",
+       "alt": "sledge",
+       "swap": "He leaves larger holes for return fire."
+      },
+      {
+       "op": "gridlock",
+       "role": "flank",
+       "gear": "Smoke Grenade",
+       "also": "Smokes the outer opening if Buck must back out.",
+       "job": "Close Mezzanine so the floor above stays yours.",
+       "prep": "Drone Mezzanine and the top of Main Stairs.",
+       "early": "Clear Operational with Buck and face Mezzanine.",
+       "mid": "Spread Trax at the Mezzanine door.",
+       "late": "Stay above and listen for feet on the stairs.",
+       "say": "Mezzanine is locked, you can keep digging",
+       "alt": "jackal",
+       "swap": "He hunts the player instead of closing the door."
+      },
+      {
+       "op": "hibana",
+       "role": "breach",
+       "gear": "Claymore",
+       "also": "Her claymore stops a run from Armory Hallway.",
+       "job": "Open the Range Exit wall from a safe distance.",
+       "prep": "Check the wall from Range Exit for denial.",
+       "early": "Hold Range Exit from outside the building.",
+       "mid": "Wait for Buck to say the room is empty.",
+       "late": "Fire low on the wall, then watch the door.",
+       "say": "Range wall is open at the bottom",
+       "alt": "maverick",
+       "swap": "Slower, quiet and hard to deny."
+      },
+      {
+       "op": "sens",
+       "role": "second",
+       "gear": "Frag Grenade",
+       "also": "A second screen covers the door to Armory.",
+       "job": "Hide the plant from Reception with a wall of light.",
+       "prep": "Learn which way the projector will roll.",
+       "early": "Guard Hibana while she waits outside.",
+       "mid": "Throw a grenade at the hole between the bomb rooms.",
+       "late": "Roll the screen toward Reception and plant.",
+       "say": "Light is up, I am planting now",
+       "alt": "glaz",
+       "swap": "He uses normal smoke and shoots through it."
+      }
+     ],
+     "summary": "Own the second floor above the site, then plant under a wall of light with two guns overhead.",
+     "needs": "Three players stay alive upstairs until 1:00.",
+     "prep": "Look for shields in Operational and a trap on Main Stairs.",
+     "early": "Grim marks Operational. Buck and Gridlock enter from two outside openings.",
+     "mid": "Buck opens the floor. Gridlock locks Mezzanine. Hibana waits for the wall.",
+     "late": "Hibana opens Range Exit, Sens rolls a screen toward Reception and plants.",
+     "beat": "Leave Operational and hold Range Exit hard from outside or Armory.",
+     "planb": "Plant with no wall. Drop smoke through the floor and use the Range Exit door.",
+     "why": "Defenders cannot see the plant and cannot walk under it.",
+     "weak": "Gas or fire thrown at the plant still works, because the screen only blocks the view.",
+     "good": "Teams that fall back to Reception."
+    },
+    {
+     "id": "lair-armory-weapon-a-medical-pincer",
+     "name": "Medical Pincer",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "coordinated",
+     "level": 3,
+     "evidence": "original",
+     "refs": [],
+     "basis": "Our own plan. It uses the soft walls that Armory shares with Medical and Armory Hallway.",
+     "turns": [
+      {
+       "if": "No one believes the fake",
+       "do": "Ram has the floor for free, so make it real and plant in Weapon Maintenance."
+      },
+      {
+       "if": "Armory Hallway holds a hunter",
+       "do": "Osa blocks the hall and Ace goes alone on his wall."
+      }
+     ],
+     "say": [
+      "Both walls ready, on two",
+      "Fake is working, two above"
+     ],
+     "mistakes": [
+      "Ace opens Medical while Osa still fights on the stairs.",
+      "Everyone enters Armory and Reception is left empty."
+     ],
+     "bans": [
+      {
+       "op": "ace",
+       "swap": "thermite",
+       "change": "Thermite needs a guard on the Medical door during his charge."
+      },
+      {
+       "op": "osa",
+       "swap": "blackbeard",
+       "change": "He holds the hallway with his own body, so he cannot plant."
+      }
+     ],
+     "team": [
+      {
+       "op": "ram",
+       "role": "support",
+       "gear": "Smoke Grenade",
+       "also": "Smokes Mezzanine so nobody counts the team.",
+       "job": "Sell a push from above that never comes.",
+       "prep": "Drone Operational to see who believes it.",
+       "early": "Send one machine across the Operational floor.",
+       "mid": "Shoot, move and keep breaking boards.",
+       "late": "Hold the open floor over Weapon Maintenance.",
+       "say": "They believe it, two are up here",
+       "alt": "fuze",
+       "swap": "Clusters make the same panic for a shorter time."
+      },
+      {
+       "op": "ace",
+       "role": "breach",
+       "gear": "Claymore",
+       "also": "His claymore covers the Medical door to Reception.",
+       "job": "Open the wall from Medical into Armory.",
+       "prep": "Check that wall for denial from Medical.",
+       "early": "Enter through Medical Hallway behind Nøkk.",
+       "mid": "Stay hidden in Medical until the call.",
+       "late": "Throw on two and hold the gap.",
+       "say": "Medical wall is going down now",
+       "alt": "hibana",
+       "swap": "Quieter to set up and just as fast."
+      },
+      {
+       "op": "nokk",
+       "role": "entry",
+       "gear": "Frag Grenade",
+       "also": "Her grenade opens the corner beside the site door.",
+       "job": "Clear Medical and Reception without being seen.",
+       "prep": "Look for cameras around Medical and Reception.",
+       "early": "Walk past the cameras into Medical first.",
+       "mid": "Remove the player who stands in Reception.",
+       "late": "Enter Weapon Maintenance through the Reception door.",
+       "say": "Reception is clear, he is dead",
+       "alt": "iana",
+       "swap": "The copy checks the door, but cameras see her."
+      },
+      {
+       "op": "osa",
+       "role": "second",
+       "gear": "Claymore",
+       "also": "Holds the hallway alone while Brava plants.",
+       "job": "Lock Armory Hallway and the door into Armory.",
+       "prep": "Drone Armory Stairs and Blue Stairs.",
+       "early": "Enter Armory Hallway together with Brava.",
+       "mid": "Trap the top of Blue Stairs with a claymore.",
+       "late": "Set the shield in the Armory door on two.",
+       "say": "Shield is in the door, go now",
+       "alt": "montagne",
+       "swap": "He can move with the planter but cannot shoot."
+      },
+      {
+       "op": "brava",
+       "role": "clear",
+       "gear": "Smoke Grenade",
+       "also": "Watches Armory Stairs from the hallway after the plant.",
+       "job": "Take over the denial, then plant in Armory.",
+       "prep": "Hide the Kludge Drone in Armory Hallway.",
+       "early": "Follow Osa and stay behind her shield.",
+       "mid": "Turn the gadget that guards the hallway wall.",
+       "late": "Smoke the hole to Weapon Maintenance and plant.",
+       "say": "Their claw works for us now",
+       "alt": "twitch",
+       "swap": "She destroys it and saves the time to steal it."
+      }
+     ],
+     "summary": "Fake Operational, then open Armory from Medical and Armory Hallway in the same second.",
+     "needs": "Both wall players start together. The fake must be loud enough to hold two defenders.",
+     "prep": "One drone in Medical, one in Armory Hallway and one in Reception. Find the reinforced walls.",
+     "early": "Ram sends a tank into Operational and shoots. Ace and Nøkk clear Medical. Osa and Brava take Armory Hallway.",
+     "mid": "Brava takes over the denial gadget. Nøkk finds who leaves Reception.",
+     "late": "Ace opens the Medical wall, Osa sets her shield in the hallway door and Brava plants in Armory.",
+     "beat": "Keep one gun in Reception, where it sees both the Medical door and the site.",
+     "planb": "Hold both openings and wait for a panic swing.",
+     "why": "It strikes the calm room where anchors go to hide.",
+     "weak": "Players are far apart, and a loss in Medical ends the pincer.",
+     "good": "Defences that pull into Armory after losing Operational."
+    },
+    {
+     "id": "lair-armory-weapon-d-one-big-hole",
+     "name": "Two Rooms, One Hole",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "beginner",
+     "level": 1,
+     "evidence": "ranked",
+     "refs": [
+      "ss-opsrange",
+      "sr-lair"
+     ],
+     "basis": "One guide reinforces Range Exit, Medical and the Operational hatch. The other warns that a soft hatch opens onto a plant spot. The shared hole, the move to Armory and the five are ours.",
+     "turns": [
+      {
+       "if": "They open Armory Hallway",
+       "do": "Stay in Weapon Maintenance if the floor is still whole."
+      },
+      {
+       "if": "They wait above without breaking anything",
+       "do": "Do not leave early. Ask Valkyrie for the count."
+      }
+     ],
+     "say": [
+      "Floor is going, everybody Armory",
+      "Range two, hallway empty"
+     ],
+     "mistakes": [
+      "One player stays behind and dies alone.",
+      "Mute stays under the hatch to guard his jammer."
+     ],
+     "bans": [
+      {
+       "op": "mute",
+       "swap": "kaid",
+       "change": "His claw can sit out of sight of the floor, but it does not stop drones."
+      },
+      {
+       "op": "smoke",
+       "swap": "goyo",
+       "change": "A Volcán by Range Exit must be placed before the floor is watched."
+      }
+     ],
+     "team": [
+      {
+       "op": "mute",
+       "role": "deny",
+       "gear": "Nitro Cell",
+       "also": "A second jammer guards the Reception door.",
+       "job": "Keep the Range Exit wall shut and stop drones.",
+       "prep": "Put a jammer on that wall behind solid cover.",
+       "early": "Hold Weapon Maintenance beside the shared wall.",
+       "mid": "Move into Armory on Valkyrie's call.",
+       "late": "Throw the nitro through the hole at the plant.",
+       "say": "Range wall is jammed, one drone dead",
+       "alt": "bandit",
+       "swap": "His battery sits under the floor, so expect to lose it."
+      },
+      {
+       "op": "rook",
+       "role": "anchor",
+       "gear": "Impact Grenade",
+       "also": "Uses an impact for a second foot hole.",
+       "job": "Hold Armory and keep it free for the others.",
+       "prep": "Drop armour, then open the shared soft wall.",
+       "early": "Watch the Armory Hallway side of the room.",
+       "mid": "Make space when the others leave Weapon Maintenance.",
+       "late": "Guard the Medical wall until the end.",
+       "say": "Armory is free, everybody come in",
+       "alt": "doc",
+       "swap": "He can bring back the one who moved late."
+      },
+      {
+       "op": "frost",
+       "role": "anchor2",
+       "gear": "Bulletproof Camera",
+       "also": "Her camera in Reception shows who comes next.",
+       "job": "Trap the doors behind the two bomb rooms.",
+       "prep": "Put mats at the Reception door and near Medical.",
+       "early": "Hold Weapon Maintenance along the Armory wall.",
+       "mid": "Leave first when the floor is opened.",
+       "late": "Watch the door between the bomb rooms.",
+       "say": "Someone is stuck by the Reception door",
+       "alt": "kapkan",
+       "swap": "Frame traps hurt but do not hold anyone."
+      },
+      {
+       "op": "smoke",
+       "role": "area",
+       "gear": "Deployable Shield",
+       "also": "Covers the hallway wall if Rook is hurt.",
+       "job": "Stop the plant beside Range Exit from Armory.",
+       "prep": "Put a shield in Armory facing the shared hole.",
+       "early": "Stay in Armory from the first second.",
+       "mid": "Keep every canister through the fight above.",
+       "late": "Throw through the hole at the planted side.",
+       "say": "Gas is on the Range Exit side",
+       "alt": "tachanka",
+       "swap": "Fire bounces in from Armory and lasts long enough."
+      },
+      {
+       "op": "valkyrie",
+       "role": "intel",
+       "gear": "Impact Grenade",
+       "also": "Her impact gives Armory one more low hole.",
+       "job": "Watch Operational and give the call to move.",
+       "prep": "Hide cameras in Operational, Range Exit and Armory Hallway.",
+       "early": "Sit in Armory where you can watch in peace.",
+       "mid": "Tell everyone to move when boards break.",
+       "late": "Name the exact place of the planter.",
+       "say": "They break the floor next, move now",
+       "alt": "echo",
+       "swap": "One Yokai can watch and also stop the plant."
+      }
+     ],
+     "summary": "Close every outer wall, join the two bomb rooms and shift to Armory when the floor breaks.",
+     "needs": "Everybody leaves Weapon Maintenance on the same call.",
+     "prep": "Reinforce Range Exit, Armory Hallway and Medical. Open the shared soft wall and shut the Operational hatch.",
+     "early": "Valkyrie watches Operational and Range Exit. Everyone plays on site.",
+     "mid": "On the first broken board, move along the wall into Armory.",
+     "late": "Smoke holds the Range Exit side through the shared hole. Rook watches Armory Hallway.",
+     "beat": "Hit Armory Hallway and Operational in the same moment.",
+     "planb": "If Armory is opened too, take Reception and retake with gas.",
+     "why": "One simple rule solves the vertical problem.",
+     "weak": "No one contests the second floor.",
+     "good": "Slow vertical play."
+    },
+    {
+     "id": "lair-armory-weapon-d-hold-operational",
+     "name": "Hold Operational",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "ranked",
+     "level": 2,
+     "evidence": "ranked",
+     "refs": [
+      "ss-opsrange"
+     ],
+     "basis": "The guide keeps two players in Operational and Mezzanine and three below. We change who goes upstairs and use the open hatch as their way home.",
+     "turns": [
+      {
+       "if": "Two attackers come from Mezzanine as well",
+       "do": "Drop at once. Do not wait for the second grenade."
+      },
+      {
+       "if": "Nobody attacks Operational",
+       "do": "Bring Tachanka down and leave Oryx alone up there."
+      }
+     ],
+     "say": [
+      "Fire on the window, dropping next",
+      "Oryx back up, one looking down"
+     ],
+     "mistakes": [
+      "Dropping one after the other into a watched room.",
+      "Leaving the hatch shut and being trapped."
+     ],
+     "bans": [
+      {
+       "op": "oryx",
+       "swap": "alibi",
+       "change": "She holds the room with copies but needs the hatch only as an exit."
+      },
+      {
+       "op": "tachanka",
+       "swap": "smoke",
+       "change": "Gas clears one entry and is better saved for the plant."
+      }
+     ],
+     "team": [
+      {
+       "op": "tachanka",
+       "role": "shallow",
+       "gear": "Deployable Shield",
+       "also": "Holds the hole in the shared wall later.",
+       "job": "Burn the first entry into Operational.",
+       "prep": "Put a shield facing the outside openings.",
+       "early": "Wait for wood to break before you fire.",
+       "mid": "Fire once, call it and drop through the hatch.",
+       "late": "Keep fire for the Range Exit side of the site.",
+       "say": "It is burning, I drop in two",
+       "alt": "goyo",
+       "swap": "A Volcán above needs one shot and then he can leave."
+      },
+      {
+       "op": "oryx",
+       "role": "roam",
+       "gear": "Barbed Wire",
+       "also": "Dashes through the Mezzanine wall if cornered.",
+       "job": "Hold Mezzanine's door, drop and come back up.",
+       "prep": "Wire the door between Operational and Mezzanine.",
+       "early": "Watch Mezzanine while Tachanka faces outside.",
+       "mid": "Drop right after him, not before.",
+       "late": "Climb the hatch when they look at the floor.",
+       "say": "I am up again, his back is open",
+       "alt": "vigil",
+       "swap": "He returns by Main Stairs because he cannot climb the hatch."
+      },
+      {
+       "op": "denari",
+       "role": "intel",
+       "gear": "Observation Blocker",
+       "also": "His blocker hides the lasers from outside drones.",
+       "job": "Close the Range Exit door with lasers.",
+       "prep": "Link lasers across the door and beside the wall.",
+       "early": "Hold Weapon Maintenance away from the hatch.",
+       "mid": "Call it when a beam is broken.",
+       "late": "Move the connectors toward the Armory door.",
+       "say": "Beam was cut at Range Exit",
+       "alt": "lesion",
+       "swap": "Mines are invisible but can be used once each."
+      },
+      {
+       "op": "echo",
+       "role": "support",
+       "gear": "Impact Grenade",
+       "also": "His impact opens the wall between the bomb rooms.",
+       "job": "Interrupt the plant and warn the pair above.",
+       "prep": "Hide one Yokai in Weapon Maintenance, one in Operational.",
+       "early": "Sit in Armory with the feed open.",
+       "mid": "Tell Tachanka and Oryx which opening breaks.",
+       "late": "Burst the planter by the Range Exit wall.",
+       "say": "Yokai is on the planter, swing him",
+       "alt": "maestro",
+       "swap": "He sees the same but only hurts the planter slowly."
+      },
+      {
+       "op": "kaid",
+       "role": "deny",
+       "gear": "Barbed Wire",
+       "also": "Wires Armory Hallway against a run from Blue Stairs.",
+       "job": "Hold the Range Exit wall and watch Armory.",
+       "prep": "Put a claw where the floor holes cannot see it.",
+       "early": "Watch the Armory Hallway side of the room.",
+       "mid": "Replace the claw when the first one is shot.",
+       "late": "Hold the hole between the two bomb rooms.",
+       "say": "Range Exit wall is live again",
+       "alt": "mute",
+       "swap": "He also keeps drones out of Armory."
+      }
+     ],
+     "summary": "Two defenders make Operational cost a minute while three guard Range Exit and Armory.",
+     "needs": "The pair above has a way out by the hatch and uses it.",
+     "prep": "Leave the Operational hatch open. Shield the room toward its outside openings and reinforce Range Exit.",
+     "early": "Oryx and Tachanka hold Operational. Denari guards Range Exit. Echo watches both levels.",
+     "mid": "Tachanka burns the entry once, then they drop. Oryx can climb back for a late hit.",
+     "late": "Echo stops the plant while Kaid and Denari hold the shared wall.",
+     "beat": "Open the Mezzanine wall first, so the hatch route is under fire.",
+     "planb": "If the pair dies, treat Weapon Maintenance as lost and hold Armory.",
+     "why": "It takes away the attackers' favourite minute.",
+     "weak": "Armory Hallway is lightly watched.",
+     "good": "Attacks with Buck or Sledge that need Operational."
+    },
+    {
+     "id": "lair-armory-weapon-d-hall-hunters",
+     "name": "Armory Hall Hunters",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "intel",
+     "level": 3,
+     "evidence": "original",
+     "refs": [],
+     "basis": "Our own plan. It treats Armory Hallway and its stairs as a hunting ground.",
+     "turns": [
+      {
+       "if": "They come in pairs",
+       "do": "Stop hunting and use the captured drone to delay from site."
+      },
+      {
+       "if": "Caveira gets a safe interrogation",
+       "do": "Everyone moves to the thinnest entry at once."
+      }
+     ],
+     "say": [
+      "One alone at Blue, going",
+      "Nothing in the hall, coming home"
+     ],
+     "mistakes": [
+      "Caveira follows a target toward Sky Bridge.",
+      "Pulse stands so close to the wall that a charge kills him."
+     ],
+     "bans": [
+      {
+       "op": "caveira",
+       "swap": "vigil",
+       "change": "He avoids drones and trades shots, but he cannot interrogate."
+      },
+      {
+       "op": "mozzie",
+       "swap": "solis",
+       "change": "She sees drones without owning them, so shoot them after the call."
+      }
+     ],
+     "team": [
+      {
+       "op": "caveira",
+       "role": "roam",
+       "gear": "Impact Grenade",
+       "also": "An impact opens her a second way into Armory.",
+       "job": "Hunt a lone attacker in Armory Hallway.",
+       "prep": "Learn both ends of the hall and the outside doors.",
+       "early": "Wait near the top of Blue Stairs, not in the open.",
+       "mid": "Strike once when Pulse says he is alone.",
+       "late": "Come home through Reception before the plant.",
+       "say": "He is alone, I am taking him",
+       "alt": "alibi",
+       "swap": "Copies fool the lone attacker, then she shoots."
+      },
+      {
+       "op": "mozzie",
+       "role": "intel",
+       "gear": "Nitro Cell",
+       "also": "His nitro stays for the Range Exit wall.",
+       "job": "Turn attacker drones into your own eyes.",
+       "prep": "Put pests in Armory Hallway and Range Exit.",
+       "early": "Stay near the Armory door and wait.",
+       "mid": "Drive one stolen drone up to Operational.",
+       "late": "Watch the plant with whichever drone is left.",
+       "say": "That drone is ours, two are above",
+       "alt": "mute",
+       "swap": "Jammers stop drones, so nobody gets to use them."
+      },
+      {
+       "op": "pulse",
+       "role": "support",
+       "gear": "Nitro Cell",
+       "also": "Watches the Medical wall when the hall is quiet.",
+       "job": "Read Armory Hallway through the Armory wall.",
+       "prep": "Pick a spot in Armory a few steps off the wall.",
+       "early": "Scan the hall and the foot of Armory Stairs.",
+       "mid": "Send Caveira in, or tell her to wait.",
+       "late": "Throw the nitro through the shared hole at the planter.",
+       "say": "Two are together, do not go",
+       "alt": "valkyrie",
+       "swap": "Fixed cameras watch the stairs without her standing there."
+      },
+      {
+       "op": "melusi",
+       "role": "anchor",
+       "gear": "Bulletproof Camera",
+       "also": "Her camera watches the wall from Medical.",
+       "job": "Slow Range Exit and Reception from the site.",
+       "prep": "Put Banshees at the Range Exit and Reception doors.",
+       "early": "Hold Weapon Maintenance until the floor breaks.",
+       "mid": "Leave for Armory when Operational opens the floor.",
+       "late": "Guard the door between the bomb rooms.",
+       "say": "The Range Exit Banshee is screaming",
+       "alt": "clash",
+       "swap": "She blocks one door herself and ignores the other."
+      },
+      {
+       "op": "goyo",
+       "role": "area",
+       "gear": "Proximity Alarm",
+       "also": "His alarm in Medical guards the back wall.",
+       "job": "Burn a drop from Operational and the late plant.",
+       "prep": "Set Volcáns below the hatch and by Range Exit.",
+       "early": "Hold Armory and keep both canisters covered.",
+       "mid": "Light the first one when someone drops.",
+       "late": "Keep the second one for the last plant.",
+       "say": "Fire below the hatch is ready",
+       "alt": "smoke",
+       "swap": "He covers any plant spot but has nothing for the hatch."
+      }
+     ],
+     "summary": "Steal a drone, trap the stairs and hunt the attackers who come through Armory Hallway.",
+     "needs": "Good reports. Caveira moves only when Mozzie or Pulse knows where a player is alone.",
+     "prep": "Reinforce Range Exit and Medical. Reinforce the hallway wall of Armory too, since the sensor reads through it.",
+     "early": "Mozzie takes two drones. Caveira waits near Blue Stairs. Melusi slows Range Exit.",
+     "mid": "Pulse reads the hallway from Armory. Caveira hits a single target and leaves.",
+     "late": "Hunters return through Armory or Reception. Goyo covers the plant with fire.",
+     "beat": "Enter only in pairs and leave a drone behind you.",
+     "planb": "Hold the site with four and let Caveira wait for the post-plant.",
+     "why": "The most used flank road turns into a risk for the attack.",
+     "weak": "Operational is left almost free.",
+     "good": "Lone flankers and teams that split in five directions."
+    }
+   ]
+  },
+  {
+   "id": "lair-lab-support",
+   "name": "Lab / Lab Support",
+   "floor": "B",
+   "rooms": [
+    "Lab",
+    "Lab Support"
+   ],
+   "overview": "A basement site wrapped in small rooms. Lab leans toward Lockers and Toxin, Lab Support toward Stock Room and Filtration, and Lab Exit joins them at the back. Hatches in Armory and Reception give attackers a lever from above. Defenders who prepare a good swap can fold and unfold all round.",
+   "key": [
+    "No door joins Lab and Lab Support directly. You use the soft wall between them or walk through Lab Exit.",
+    "The Armory hatch drops onto Lab Support, and the Reception hatch drops onto Toxin. They split the site into two sides.",
+    "Lockers has a door and a soft wall into Lab. It is reached from Electrical and Barrels, which both open to the outside.",
+    "Filtration has an outside door, Blue Stairs above it and a soft wall into Lab Exit. Many paths meet there.",
+    "Stock Room also opens to the outside and leads to both Lab Support and Toxin.",
+    "Toxin has a door and a soft wall into Lab. It is the shortest line to the bomb from the Missile side."
+   ],
+   "attack": {
+    "mistakes": [
+     "Entering through all five outside doors and meeting nobody in the middle.",
+     "Dropping through a hatch before anyone below has made contact.",
+     "Planting in Lab with Toxin and Lockers both unclear."
+    ],
+    "counter": [
+     {
+      "if": "They hold Armory and Reception with roamers",
+      "do": "Clear the first floor as a team. The basement can wait until 1:30."
+     },
+     {
+      "if": "Both hatches are denied",
+      "do": "Leave one gun above and go through Filtration with a charge for Lab Exit's wall."
+     },
+     {
+      "if": "Jammers and gates hold every inner door",
+      "do": "Open a wall instead, because it skips all of them."
+     }
+    ],
+    "plan": "Take Armory and Reception to threaten the hatches, then press one side below. Lockers and Toxin attack Lab. Filtration and Stock Room attack Lab Support.",
+    "intel": "Drone Lab Exit and the shared wall. If the rotate is open, plan to cut it. If it is closed, you can fight each room alone.",
+    "entry": "The basement has five rooms with outside openings. Open two far apart to stretch the defence, then enter only one.",
+    "utility": "Save explosives for the last two doors. Rooms on the outer ring can be cleared by drones and patience.",
+    "breach": "Hatches come first. After that, the Lockers wall opens Lab, and the soft wall from Filtration opens the back of Lab Exit.",
+    "vertical": "The Armory hatch holds Lab Support, and the Reception hatch holds Toxin. Do not plan on breaking other floors above the site.",
+    "flank": "Yellow Stairs and Blue Stairs come down on opposite sides. Block the one on your side and watch the other with a drone.",
+    "time": "First floor by 1:50, hatches by 1:20, outer ring by 0:55.",
+    "plant": "Lab Support is covered by the Armory hatch and from Filtration. Lab is covered from Lockers if its wall is open.",
+    "post": "Hold from the hatch and from one side room. Watch Lab Exit, since retakes usually pass through it.",
+    "switch": "If one side is full of gadgets, keep the hatch and walk the other two players around through the outside doors.",
+    "solo": "Take Armory and open its hatch. One gun above Lab Support removes a whole bomb room from the defence."
+   },
+   "defend": {
+    "walls": [
+     {
+      "what": "Lockers to Lab",
+      "why": "It protects Lab from the largest outer area",
+      "who": "The Lab anchor"
+     },
+     {
+      "what": "Filtration to Lab Exit",
+      "why": "It keeps the back room safe, which keeps the swap safe",
+      "who": "The Lab Support anchor"
+     },
+     {
+      "what": "Toxin to Lab",
+      "why": "It leaves one door toward the Reception hatch side",
+      "who": "The wall denial player"
+     }
+    ],
+    "mistakes": [
+     "Forgetting to open the wall between the bomb rooms.",
+     "Leaving Lab Support empty because a hatch is above it.",
+     "Sending roamers to the second floor, too far to return."
+    ],
+    "adapt": [
+     {
+      "if": "They open Armory first",
+      "do": "Move the Lab Support anchor into Lab Exit and watch the landing from there."
+     },
+     {
+      "if": "They come by Lockers and Barrels",
+      "do": "Shift a gadget from Filtration and hold Lab from Lab Exit."
+     },
+     {
+      "if": "They rush through Filtration",
+      "do": "Hold the Lab Exit wall and return the roamer down Blue Stairs."
+     },
+     {
+      "if": "They play all five upstairs until one minute",
+      "do": "Let them. Fresh gadgets below beat a late drop."
+     }
+    ],
+    "plan": "Contest Armory and Reception with two, and hold Lab, Lab Support and Lab Exit with three. When the hatches open, slide to the side they do not cover.",
+    "openings": "Make a hole in the wall between Lab and Lab Support. Without it every swap goes through Lab Exit.",
+    "hatches": "Reinforce Armory and Reception unless roamers want a drop. Deny the Armory one first, since it opens onto a bomb room.",
+    "vertical": "You cannot answer much from below. A nitro cell under a hatch or a roamer above are the two real tools.",
+    "intel": "Watch Armory, Lockers and Filtration. Add a sound trap in Stock Room, because its outside door is easy to forget.",
+    "deny": "A claw near the Armory hatch is worth more than one on any wall. The second one goes on the Lockers side.",
+    "area": "Gas and fire suit Lab Exit and the doors around it. Keep one charge for each bomb if you can.",
+    "roam": "Roam Armory, Weapon Maintenance and Reception. Return by the hatches, Blue Stairs or Yellow Stairs.",
+    "anchor": "In Lab, play the Lab Exit side. In Lab Support, stay out of the Armory hatch view and near the hole.",
+    "late": "They need a door in the last half minute. Hold Lab Exit with two and let gadgets hold the outer doors.",
+    "retake": "Use Lab Exit and the shared hole together. If a roamer lives, Blue Stairs brings him behind Filtration.",
+    "solo": "Play Lab Exit with a denial gadget. You can reach both bombs without talking to anyone."
+   },
+   "ops": {
+    "attack": [
+     {
+      "op": "ram",
+      "why": "The auto breacher opens soft walls around Lab while everyone stays in cover."
+     },
+     {
+      "op": "hibana",
+      "why": "Opens the Armory hatch and the Reception hatch with one operator."
+     },
+     {
+      "op": "blackbeard",
+      "why": "Leads the narrow walk from Lockers into Lab."
+     },
+     {
+      "op": "iq",
+      "why": "Finds gates, jammers and claws through the thin walls of the basement."
+     },
+     {
+      "op": "dokkaebi",
+      "why": "Her payloads hit players who sit still in Lab Exit."
+     }
+    ],
+    "defend": [
+     {
+      "op": "aruni",
+      "why": "Gates close the inner doors again after every pause."
+     },
+     {
+      "op": "vigil",
+      "why": "Roams Armory and Weapon Maintenance without showing on drones."
+     },
+     {
+      "op": "kaid",
+      "why": "Protects the Armory hatch from inside Lab Exit."
+     },
+     {
+      "op": "maestro",
+      "why": "An eye in Lockers and one in Filtration watch both flanks."
+     },
+     {
+      "op": "thunderbird",
+      "why": "Healing stations in Lab Exit repair chip damage from the hatches."
+     }
+    ]
+   },
+   "audio": [
+    {
+     "hear": "Steps and a drop of metal on the floor above Lab Support",
+     "means": "A charge is being set on the Armory hatch",
+     "do": "Leave the landing area and tell the roamer Armory is occupied"
+    },
+    {
+     "hear": "Doors and boots in Electrical or Barrels",
+     "means": "The attack comes toward Lockers",
+     "do": "Turn the Lab anchor and expect a wall charge within seconds"
+    },
+    {
+     "hear": "Slow steps in Filtration, close to Lab Exit",
+     "means": "A player may be at the Lab Exit wall",
+     "do": "Check a camera instead of peeking the door"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "How do defenders move between the bombs if the shared wall is closed?",
+     "options": [
+      "Through Toxin and Missile",
+      "Through the Armory hatch",
+      "Through Lab Exit",
+      "Through Lockers"
+     ],
+     "right": 2,
+     "why": "There is no direct door, so the route goes through Lab Exit."
+    },
+    {
+     "q": "Which room above opens onto Lab Support?",
+     "options": [
+      "Armory",
+      "Reception",
+      "Security",
+      "Bunks"
+     ],
+     "right": 0,
+     "why": "The Armory hatch is over Lab Support."
+    },
+    {
+     "q": "You plant in Lab after opening the Lockers wall. Where should a teammate stand to cover it?",
+     "options": [
+      "Filtration",
+      "Lockers",
+      "Stock Room",
+      "Sky Bridge"
+     ],
+     "right": 1,
+     "why": "Lockers looks through the opened wall and lets you stay outside the site."
+    },
+    {
+     "q": "Which wall protects the defenders' swap room from Filtration?",
+     "options": [
+      "Missile to Warehouse",
+      "Toxin to Lab",
+      "Lockers to Electrical",
+      "Filtration to Lab Exit"
+     ],
+     "right": 3,
+     "why": "Lab Exit has a soft wall to Filtration."
+    }
+   ],
+   "sense": [
+    {
+     "side": "attack",
+     "state": "1:10 left, five against four. The Armory hatch is open and held. Two teammates are in Lockers. The shared wall between the bombs has a hole. One defender roams on the first floor.",
+     "ask": "What comes next?",
+     "options": [
+      {
+       "do": "Open the Lockers wall and pin Lab",
+       "good": "It forces defenders into the hatch view or Lab Exit",
+       "bad": "It uses the last hard breach",
+       "mark": 3
+      },
+      {
+       "do": "Send the fifth player to Filtration for the back wall",
+       "good": "It threatens the swap room",
+       "bad": "He walks alone near Blue Stairs",
+       "mark": 2
+      },
+      {
+       "do": "Hunt the roamer with two from Armory",
+       "good": "It protects the hatch",
+       "bad": "It takes away the lever for ten seconds or more",
+       "mark": 1
+      },
+      {
+       "do": "Drop two through the hatch while Lockers makes noise",
+       "good": "It wins Lab Support quickly",
+       "bad": "The landing may be covered from Lab Exit",
+       "mark": 2
+      }
+     ],
+     "more": "Whether the Armory player hears steps nearby.",
+     "flip": "If the roamer dies, bringing the hatch player down becomes a real option."
+    },
+    {
+     "side": "defend",
+     "state": "0:50 left, three against three. The Armory hatch is open. You are in Lab Exit with a nitro cell. A teammate is in Lab, another returns by Blue Stairs.",
+     "ask": "What do you prepare?",
+     "options": [
+      {
+       "do": "Hold the nitro for the Lab Support plant",
+       "good": "It covers the bomb you cannot stand near",
+       "bad": "You are useless against a Lab push",
+       "mark": 2
+      },
+      {
+       "do": "Watch the shared hole and Lab's door",
+       "good": "You help the teammate in Lab at once",
+       "bad": "Lab Support is open to a drop",
+       "mark": 2
+      },
+      {
+       "do": "Call the flank to time with the first contact",
+       "good": "Two directions at once can win the round",
+       "bad": "It depends on both of you surviving",
+       "mark": 3
+      },
+      {
+       "do": "Move into Lab Support to stop the drop",
+       "good": "You contest the landing",
+       "bad": "The hatch gun sees you first",
+       "mark": 0
+      }
+     ],
+     "more": "Whether the defuser was seen in Lockers or above.",
+     "flip": "If your teammate on Blue Stairs is heard and chased, hold the Filtration side for him first."
+    }
+   ],
+   "strategies": [
+    {
+     "id": "lair-lab-support-a-armory-hatch-down",
+     "name": "Armory Hatch Down",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "beginner",
+     "level": 1,
+     "evidence": "ranked",
+     "refs": [
+      "ss-filtration",
+      "sr-lair"
+     ],
+     "basis": "The first guide wins the rooms above and plants near Filtration. The second names the hatches. The operators and the split are ours.",
+     "turns": [
+      {
+       "if": "A roamer sits in Weapon Maintenance",
+       "do": "Clear him first, or Buck will die above the plant."
+      },
+      {
+       "if": "The hatch is denied twice",
+       "do": "Leave Buck and Nomad there as a threat and use Stock Room."
+      }
+     ],
+     "say": [
+      "Hatch open, Support is mine",
+      "Shield on Lab Exit, plant left"
+     ],
+     "mistakes": [
+      "Everyone goes down and the hatch loses its gun.",
+      "Montagne walks into Lab and opens the planter's side."
+     ],
+     "bans": [
+      {
+       "op": "ace",
+       "swap": "hibana",
+       "change": "She opens Reception's hatch as well, so the drop side is a question."
+      },
+      {
+       "op": "buck",
+       "swap": "zofia",
+       "change": "The hatch gun loses nothing, because the other floors are not part of the plan."
+      }
+     ],
+     "team": [
+      {
+       "op": "buck",
+       "role": "entry",
+       "gear": "Stun Grenade",
+       "also": "Stuns the landing before the others enter below.",
+       "job": "Clear Armory and hold its hatch all round.",
+       "prep": "Drone Armory and the door to Weapon Maintenance.",
+       "early": "Enter from Armory Hallway and take the first corner.",
+       "mid": "Clear Weapon Maintenance so nobody hits you later.",
+       "late": "Watch Lab Support through the open hatch.",
+       "say": "Nobody is standing under the hatch",
+       "alt": "ash",
+       "swap": "She clears faster and needs no reason to stay above."
+      },
+      {
+       "op": "twitch",
+       "role": "intel",
+       "gear": "Smoke Grenade",
+       "also": "Finds the denial on the hatch before Ace throws.",
+       "job": "Remove traps on the way and carry the defuser.",
+       "prep": "Keep one shock drone hidden in Filtration.",
+       "early": "Shock the gadgets that hold Armory.",
+       "mid": "Clean the door from Filtration into Lab Support.",
+       "late": "Smoke the swap hole and plant in Lab Support.",
+       "say": "Filtration door is clean, walk in",
+       "alt": "brava",
+       "swap": "She can steal one trap instead of breaking three."
+      },
+      {
+       "op": "ace",
+       "role": "breach",
+       "gear": "Claymore",
+       "also": "Claymore at the Weapon Maintenance door.",
+       "job": "Open the Armory hatch for Buck.",
+       "prep": "Find the hatch and check for a claw below it.",
+       "early": "Follow Buck into Armory and stay behind him.",
+       "mid": "Throw a device on the reinforced hatch.",
+       "late": "Open the Filtration wall of Lab Exit if it helps.",
+       "say": "Hatch opens in three seconds, stay back",
+       "alt": "thermite",
+       "swap": "He needs a safe spot on the hatch itself."
+      },
+      {
+       "op": "nomad",
+       "role": "flank",
+       "gear": "Breach Charge",
+       "also": "Takes over the hatch if Buck goes down.",
+       "job": "Protect Buck first and the stairs second.",
+       "prep": "Drone Blue Stairs down to Filtration.",
+       "early": "Airjab the Reception side of Weapon Maintenance.",
+       "mid": "Airjab Blue Stairs after your team has passed.",
+       "late": "Hold the outside door of Filtration.",
+       "say": "Blue Stairs are trapped behind you",
+       "alt": "gridlock",
+       "swap": "Trax cover the stairs for everyone, so pass first."
+      },
+      {
+       "op": "montagne",
+       "role": "second",
+       "gear": "Impact EMP Grenade",
+       "also": "Leads the walk through Filtration with the shield.",
+       "job": "Block the Lab Exit door while Twitch plants.",
+       "prep": "Drone Lab Exit and the swap hole.",
+       "early": "Wait outside Filtration until the hatch is open.",
+       "mid": "Throw an EMP at the denial near the hatch.",
+       "late": "Extend in the doorway to Lab Exit.",
+       "say": "Lab Exit is closed, plant now",
+       "alt": "osa",
+       "swap": "Her shield stays in the door while she covers the drop."
+      }
+     ],
+     "summary": "Clear Armory, open its hatch, leave one gun there and enter Lab Support from Filtration.",
+     "needs": "The clear of the first floor must end by 1:30.",
+     "prep": "Drones go to Armory, Reception and Filtration.",
+     "early": "Buck and Nomad clear Armory Hallway and Armory. Twitch removes traps. Ace follows.",
+     "mid": "Ace opens the hatch. Buck holds it. The others go down Blue Stairs.",
+     "late": "Montagne enters Lab Support from Filtration and blocks Lab Exit. Twitch plants under Buck's view.",
+     "beat": "Keep a roamer near Reception and hit Buck when the plant starts.",
+     "planb": "Plant just inside Lab Support from Stock Room with Buck still above.",
+     "why": "One gun above, one shield below and a short plant.",
+     "weak": "Lab is ignored, so three defenders can gather there.",
+     "good": "Teams that do not contest Armory."
+    },
+    {
+     "id": "lair-lab-support-a-lockers-lever",
+     "name": "Lockers Lever",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "ranked",
+     "level": 2,
+     "evidence": "adaptation",
+     "refs": [
+      "m9092-2-2"
+     ],
+     "basis": "In this round Virtus.pro won here, Blackbeard planted at 0:14 and took a one against two. Striker had two kills. The Lockers route is our own choice.",
+     "turns": [
+      {
+       "if": "Lab empties when the wall opens",
+       "do": "Do not chase into Lab Support. Plant at once."
+      },
+      {
+       "if": "Lockers is trapped heavily",
+       "do": "Flores comes down and clears it with his last drones."
+      }
+     ],
+     "say": [
+      "Lockers wall open, one in Exit",
+      "Reception hatch is loud, Toxin holds"
+     ],
+     "mistakes": [
+      "Blackbeard peeks both Lab doors at once.",
+      "Planting deep in Lab where Lockers cannot help."
+     ],
+     "bans": [
+      {
+       "op": "blackbeard",
+       "swap": "montagne",
+       "change": "He gives no kill but makes the plant in Lab safer."
+      },
+      {
+       "op": "striker",
+       "swap": "ace",
+       "change": "One gadget less, and the wall opens from cover."
+      }
+     ],
+     "team": [
+      {
+       "op": "blackbeard",
+       "role": "entry",
+       "gear": "Frag Grenade",
+       "also": "His grenade clears Lab Exit before the plant.",
+       "job": "Lead the walk from Barrels through Lockers into Lab.",
+       "prep": "Learn where Lab Exit can see into Lab.",
+       "early": "Enter Barrels with the shield in front.",
+       "mid": "Clear Lockers one corner at a time.",
+       "late": "Enter Lab and plant beside the Lockers wall.",
+       "say": "Lab is clear, one in Lab Exit",
+       "alt": "blitz",
+       "swap": "Flashes win the last door but the walk there is riskier."
+      },
+      {
+       "op": "striker",
+       "role": "breach",
+       "gear": "Hard Breach Charge",
+       "also": "Second planter if the shield goes down.",
+       "job": "Open the wall between Lockers and Lab.",
+       "prep": "Check whether that wall is reinforced.",
+       "early": "Trade Blackbeard through Barrels and Lockers.",
+       "mid": "Place the Hard Breach Charge after Thatcher's scan.",
+       "late": "Stun Lab Exit as Blackbeard steps in.",
+       "say": "Charge is on the Lockers wall",
+       "alt": "hibana",
+       "swap": "She keeps pellets for Reception's hatch as well."
+      },
+      {
+       "op": "thatcher",
+       "role": "support",
+       "gear": "Claymore",
+       "also": "His claymore covers the Service Hallway door.",
+       "job": "Switch off what protects Lockers and Lab.",
+       "prep": "Listen for jammers with a drone near Lockers.",
+       "early": "Enter Barrels third and look back once.",
+       "mid": "Scan the Lockers wall and its door.",
+       "late": "Switch off the gadgets as Striker sets the charge.",
+       "say": "Gate and jammer are both off",
+       "alt": "iq",
+       "swap": "She tells where they are, and someone else shoots."
+      },
+      {
+       "op": "flores",
+       "role": "clear",
+       "gear": "Stun Grenade",
+       "also": "Stuns through the hatch if it gets opened.",
+       "job": "Clear Reception, then help from above or in Lockers.",
+       "prep": "Drone Reception and find the hatch.",
+       "early": "Roll one charge at the roamer in Reception.",
+       "mid": "Make noise at the hatch to hold Toxin's defender.",
+       "late": "Send the last charge toward the Lockers side.",
+       "say": "Toxin still thinks we are dropping",
+       "alt": "fuze",
+       "swap": "His clusters clear the room behind a door, but they make no fake at the hatch."
+      },
+      {
+       "op": "zero",
+       "role": "intel",
+       "gear": "Claymore",
+       "also": "His claymore guards the Reception door.",
+       "job": "Guard the lever upstairs and watch the far stairs.",
+       "prep": "Drone Yellow Stairs and leave the drone there.",
+       "early": "Shoot a camera into Medical from Reception.",
+       "mid": "Put another camera above Yellow Stairs.",
+       "late": "Watch the plant and call the first swing.",
+       "say": "One on Yellow Stairs, thirty seconds left",
+       "alt": "solid-snake",
+       "swap": "His radar finds the flank, but only near him."
+      }
+     ],
+     "summary": "Use Reception's hatch as a lever and push Lab through Lockers with a shield in front.",
+     "needs": "Two teams of two and one flank player who can work alone.",
+     "prep": "Find out if the shared wall is open. Drone Lockers and Barrels.",
+     "early": "Zero and Flores clear Reception. Blackbeard and Striker enter Barrels. Thatcher follows them.",
+     "mid": "The hatch threat holds Toxin. Thatcher clears the Lockers wall and Striker opens it.",
+     "late": "Blackbeard takes Lab, turns to Lab Exit and plants near the Lockers side.",
+     "beat": "Leave Toxin to a gadget and put two guns in Lab Exit.",
+     "planb": "Hold the opened wall and let Zero call the first defender who moves.",
+     "why": "A shield leads the narrow way, and the lever above holds one anchor.",
+     "weak": "Filtration and Blue Stairs stay unwatched.",
+     "good": "Defences that stack Lab Support under the Armory hatch."
+    },
+    {
+     "id": "lair-lab-support-a-breacher-alley",
+     "name": "Auto Breacher Alley",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "coordinated",
+     "level": 3,
+     "evidence": "adaptation",
+     "refs": [
+      "m9094-3-11"
+     ],
+     "basis": "G2 won this round after Hibana planted at the very end, and Ram won a one against two. We keep that pair and build a new route around it.",
+     "turns": [
+      {
+       "if": "All inner walls are reinforced",
+       "do": "Ram opens the Missile side for sight and joins Stock Room."
+      },
+      {
+       "if": "The plant is late",
+       "do": "Commit at twenty seconds. A started plant is worth more than one more pick."
+      }
+     ],
+     "say": [
+      "Machine in Toxin, shoot left of it",
+      "Phones out, dropping now"
+     ],
+     "mistakes": [
+      "Ram sends both machines into one wall.",
+      "Hibana drops before the phones ring."
+     ],
+     "bans": [
+      {
+       "op": "ram",
+       "swap": "buck",
+       "change": "He opens soft walls by hand, so IQ must stay beside him."
+      },
+      {
+       "op": "hibana",
+       "swap": "ace",
+       "change": "Ace follows Sledge and throws on the hatch from close by."
+      }
+     ],
+     "team": [
+      {
+       "op": "hibana",
+       "role": "breach",
+       "gear": "Stun Grenade",
+       "also": "Stuns the landing if Sledge has no grenade left.",
+       "job": "Open the Armory hatch, then drop and plant.",
+       "prep": "Find the claw that protects the hatch.",
+       "early": "Enter Armory behind Sledge and stay covered.",
+       "mid": "Fire on the hatch when Sledge has the room.",
+       "late": "Drop into Lab Support after the phones ring.",
+       "say": "Hatch is open, I drop on phones",
+       "alt": "maverick",
+       "swap": "Cutting a hatch is slow, so start by 1:40."
+      },
+      {
+       "op": "ram",
+       "role": "flex",
+       "gear": "Smoke Grenade",
+       "also": "Smokes Toxin's door if someone swings her.",
+       "job": "Open the soft walls around Lab with her machines.",
+       "prep": "Mark which walls from Toxin and Missile are soft.",
+       "early": "Enter through Warehouse with IQ behind you.",
+       "mid": "Send a machine at the wall from Toxin into Lab.",
+       "late": "Hold the new hole and shoot who crosses.",
+       "say": "Hole in the Toxin wall, one runs",
+       "alt": "fuze",
+       "swap": "Clusters scare people out but leave the wall standing."
+      },
+      {
+       "op": "sledge",
+       "role": "second",
+       "gear": "Frag Grenade",
+       "also": "Stays above until the defuser is planted.",
+       "job": "Hold Armory and the hatch for Hibana.",
+       "prep": "Drone Armory and Weapon Maintenance for roamers.",
+       "early": "Break into Armory and clear it first.",
+       "mid": "Watch Lab Support through the hatch.",
+       "late": "Throw a grenade down just before she drops.",
+       "say": "Grenade is down, drop right after",
+       "alt": "capitao",
+       "swap": "Fire through the hatch keeps the landing empty for longer."
+      },
+      {
+       "op": "iq",
+       "role": "intel",
+       "gear": "Breach Charge",
+       "also": "Her breach charge opens a second soft wall.",
+       "job": "Find the gadgets that guard Toxin and Lab.",
+       "prep": "Drone Missile before you walk into it.",
+       "early": "Follow Ram through Warehouse and Missile.",
+       "mid": "Shoot whatever protects the Toxin wall.",
+       "late": "Watch the foot of Yellow Stairs.",
+       "say": "Jammer sits right behind the door",
+       "alt": "twitch",
+       "swap": "She works from safety but one gadget at a time."
+      },
+      {
+       "op": "dokkaebi",
+       "role": "flank",
+       "gear": "Smoke Grenade",
+       "also": "Holds the Toxin side of Stock Room after the drop.",
+       "job": "Force the players in Lab Exit to move.",
+       "prep": "Learn who anchors in or near Lab Exit.",
+       "early": "Open the outside door of Stock Room.",
+       "mid": "Hold the door from Stock Room into Lab Support.",
+       "late": "Send two Payloads, then smoke Lab Exit's door.",
+       "say": "Phones in Lab Exit are ringing",
+       "alt": "grim",
+       "swap": "He marks them there but they may stay."
+      }
+     ],
+     "summary": "Send Ram's machines through the soft walls near Lab while Hibana opens the hatch side.",
+     "needs": "Every wall charge has a second player who shoots through it.",
+     "prep": "Mark which inner walls are still soft. One drone stays in Lab Exit.",
+     "early": "Hibana and Sledge take Armory. Ram and IQ enter Warehouse and Missile. Dokkaebi waits at Stock Room.",
+     "mid": "IQ removes the gadget near Toxin. Hibana opens the Armory hatch and leaves Sledge there.",
+     "late": "Ram opens Toxin into Lab, phones ring in Lab Exit and Hibana plants in Lab Support.",
+     "beat": "Reinforce Toxin and Lab, and use Lab Exit only as a road.",
+     "planb": "Forget Lab. Sledge guards the hatch and four play for Lab Support.",
+     "why": "Holes appear on two sides, and the last safe room hurts to stand in.",
+     "weak": "Few tools against a shield in Lab Exit.",
+     "good": "Defenders who reinforce only the outer ring."
+    },
+    {
+     "id": "lair-lab-support-d-close-lids",
+     "name": "Close the Lids",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "beginner",
+     "level": 1,
+     "evidence": "ranked",
+     "refs": [
+      "sr-lair"
+     ],
+     "basis": "The guide lists the hatches and the soft walls between Lab, Lab Support and the rooms around them. The jobs are our own.",
+     "turns": [
+      {
+       "if": "The Armory hatch opens",
+       "do": "Lab Support is held from the hole and from Lab Exit, not from inside."
+      },
+      {
+       "if": "They come only from Lockers",
+       "do": "Send Smoke to Lab and leave Lesion near Filtration."
+      }
+     ],
+     "say": [
+      "Armory lid is live",
+      "Swap hole clear, I take Lab"
+     ],
+     "mistakes": [
+      "Standing under the hatch to listen.",
+      "Leaving Lab Exit empty because it is not a bomb room."
+     ],
+     "bans": [
+      {
+       "op": "kaid",
+       "swap": "mute",
+       "change": "A jammer under the hatch does it, but place it before the walls."
+      },
+      {
+       "op": "smoke",
+       "swap": "tachanka",
+       "change": "His fire suits Lab Exit's doors, so give him that room."
+      }
+     ],
+     "team": [
+      {
+       "op": "kaid",
+       "role": "deny",
+       "gear": "Barbed Wire",
+       "also": "Wires the Filtration door of Lab Support.",
+       "job": "Keep the Armory hatch shut from inside Lab Exit.",
+       "prep": "Put one claw at the hatch and one at Lockers.",
+       "early": "Hold Lab Exit so both bombs stay connected.",
+       "mid": "Throw the spare claw when one of them dies.",
+       "late": "Guard the soft wall toward Filtration.",
+       "say": "The claw on the hatch is alive",
+       "alt": "bandit",
+       "swap": "He cannot reach the hatch well, so give him Lockers."
+      },
+      {
+       "op": "smoke",
+       "role": "area",
+       "gear": "Deployable Shield",
+       "also": "Moves to Lab if only Lockers is attacked.",
+       "job": "Deny the plant in Lab Support.",
+       "prep": "Put a shield at the Stock Room door.",
+       "early": "Hold Lab Support away from the hatch.",
+       "mid": "Keep the gas for the last minute.",
+       "late": "Throw it from the swap hole onto the bomb.",
+       "say": "Gas is right below the hatch",
+       "alt": "echo",
+       "swap": "His Yokai stops the plant from Lab without gas."
+      },
+      {
+       "op": "rook",
+       "role": "anchor",
+       "gear": "Impact Grenade",
+       "also": "Opens a second low hole with his last impact.",
+       "job": "Hold Lab and keep the swap hole usable.",
+       "prep": "Drop armour, then open the hole into Lab Support.",
+       "early": "Watch the Toxin door from the Lab Exit side.",
+       "mid": "Move closer to Lab Exit when Lockers breaks.",
+       "late": "Trade the first player through Lockers.",
+       "say": "Toxin is quiet, Lab is safe",
+       "alt": "doc",
+       "swap": "He keeps the hole player alive but cannot make it."
+      },
+      {
+       "op": "lesion",
+       "role": "intel",
+       "gear": "Bulletproof Camera",
+       "also": "His camera sits in Stock Room.",
+       "job": "Warn the team about Filtration and Stock Room.",
+       "prep": "Mine the outside doors of both rooms.",
+       "early": "Stay in the back of Lab Support.",
+       "mid": "Mine the Lab Exit door as you fall back.",
+       "late": "Call which side they have chosen.",
+       "say": "Mine hit in Stock Room, one player",
+       "alt": "fenrir",
+       "swap": "He can choose which door blinds them."
+      },
+      {
+       "op": "maestro",
+       "role": "support",
+       "gear": "Barbed Wire",
+       "also": "Wires the Lab door from Toxin.",
+       "job": "Watch Lockers and Armory through your eyes.",
+       "prep": "Put one Evil Eye in Lockers, one in Armory.",
+       "early": "Sit in Lab Exit near Kaid.",
+       "mid": "Count the bodies around the hatch.",
+       "late": "Turn the closer eye toward the plant.",
+       "say": "One at the hatch, three in Lockers",
+       "alt": "valkyrie",
+       "swap": "More cameras, no damage and less wall."
+      }
+     ],
+     "summary": "Shut both hatches, open one swap hole and keep five defenders around Lab Exit.",
+     "needs": "One person makes the swap hole before the round begins.",
+     "prep": "Reinforce Armory and Reception hatches, the Lockers wall and the Filtration wall. Cut the hole between Lab and Lab Support.",
+     "early": "Lesion and Maestro watch the outer rooms. Kaid protects the Armory hatch.",
+     "mid": "Give up outer rooms for free. Move only when a hatch opens.",
+     "late": "Smoke covers Lab Support, Rook holds Lab and Kaid sits in Lab Exit.",
+     "beat": "Open the back wall from Filtration and take Lab Exit.",
+     "planb": "If Lab Exit falls, defend one bomb room and retake the other.",
+     "why": "Two shut lids and a swap hole keep the shape of the site.",
+     "weak": "The first floor is free from the start.",
+     "good": "Teams without a second hatch tool."
+    },
+    {
+     "id": "lair-lab-support-d-jam-and-burn",
+     "name": "Jam and Burn",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "ranked",
+     "level": 2,
+     "evidence": "adaptation",
+     "refs": [
+      "m6157-4-6"
+     ],
+     "basis": "In this round FURIA held the site, and Goyo and Mute had two kills each. The gates, the healing room and the posts are our own.",
+     "turns": [
+      {
+       "if": "They clear a jammer",
+       "do": "That side is the real one. Move one gun there and no more."
+      },
+      {
+       "if": "Vigil is trapped above",
+       "do": "He stays hidden for the plant instead of running down."
+      }
+     ],
+     "say": [
+      "Lockers jam gone, they come there",
+      "Gate up again, Toxin holds"
+     ],
+     "mistakes": [
+      "Placing fire, a gate and a jammer in one door.",
+      "Goyo lights a Volcán for one explosive drone."
+     ],
+     "bans": [
+      {
+       "op": "goyo",
+       "swap": "noor",
+       "change": "Lances burn the entry from range and do not wait in place."
+      },
+      {
+       "op": "aruni",
+       "swap": "melusi",
+       "change": "Banshees slow the door but do not close it."
+      }
+     ],
+     "team": [
+      {
+       "op": "goyo",
+       "role": "area",
+       "gear": "Impact Grenade",
+       "also": "His impact opens the swap hole in prep.",
+       "job": "Burn the inner door that the attack chooses.",
+       "prep": "Set Volcáns near Stock Room and in Lab Support.",
+       "early": "Hold Lab Support behind solid cover.",
+       "mid": "Wait until two bodies stand in the door.",
+       "late": "Burn the plant with the last canister.",
+       "say": "The Stock Room door is burning",
+       "alt": "tachanka",
+       "swap": "He can burn any door but needs a throwing line."
+      },
+      {
+       "op": "mute",
+       "role": "deny",
+       "gear": "Nitro Cell",
+       "also": "Shoots drones that wait outside the jammers.",
+       "job": "Stop drones and charges on the Lockers side.",
+       "prep": "Put jammers at Lockers and Filtration.",
+       "early": "Hold Lab and listen to both.",
+       "mid": "Say which jammer has fallen, then listen there.",
+       "late": "Throw the nitro at the opened Lockers wall.",
+       "say": "Filtration jammer is dead, they come there",
+       "alt": "solis",
+       "swap": "She sees their devices, but they still get intel."
+      },
+      {
+       "op": "aruni",
+       "role": "support",
+       "gear": "Barbed Wire",
+       "also": "Punches a small hole to watch Toxin.",
+       "job": "Make the inner doors cost health each time.",
+       "prep": "Put gates on the Toxin door and Lab Exit.",
+       "early": "Hold Lab between the two gates.",
+       "mid": "Bring a gate back whenever they pause.",
+       "late": "Close the last open door before the plant.",
+       "say": "Lab Exit gate is back up",
+       "alt": "denari",
+       "swap": "His lasers hurt but do not cover the whole door."
+      },
+      {
+       "op": "vigil",
+       "role": "roam",
+       "gear": "Bulletproof Camera",
+       "also": "Calls when the first floor is empty.",
+       "job": "Hold up the attack around Armory for a while.",
+       "prep": "Point a camera at the Armory hatch.",
+       "early": "Hide in Weapon Maintenance until drones have passed.",
+       "mid": "Hit the player on the hatch once.",
+       "late": "Return by Blue Stairs, or stay for the plant.",
+       "say": "One is down in Armory, I hide",
+       "alt": "caveira",
+       "swap": "She wants a longer hunt, so leave her more time."
+      },
+      {
+       "op": "thunderbird",
+       "role": "flex",
+       "gear": "Deployable Shield",
+       "also": "Trades Aruni when a gate goes down.",
+       "job": "Heal the pair that holds the middle.",
+       "prep": "Put a station and a shield in Lab Exit.",
+       "early": "Hold Lab Exit and watch the Filtration wall.",
+       "mid": "Send hurt players to the station one by one.",
+       "late": "Hold the back wall while Goyo burns.",
+       "say": "Station is ready in Lab Exit",
+       "alt": "doc",
+       "swap": "He heals from far away but one player at a time."
+      }
+     ],
+     "summary": "Blind the drones, charge every inner door and let Lab Exit heal the players who trade.",
+     "needs": "Vigil gives forty seconds upstairs. Then the ring of gadgets must be ready.",
+     "prep": "Jam Lockers and Filtration. Gates go on Toxin and Lab Exit, fire on Stock Room and Lab Support.",
+     "early": "Vigil shows in Armory. Everyone else hides behind the jammers.",
+     "mid": "They come in without drones. Aruni resets gates each time they stop.",
+     "late": "Goyo burns the doorway they chose, and Thunderbird patches the pair in Lab Exit.",
+     "beat": "Take Lab Support with the hatch, where gates and jammers do not matter.",
+     "planb": "If the ring breaks on one side, give that bomb and burn the plant.",
+     "why": "No information, no free doors and quick healing.",
+     "weak": "Thatcher and Twitch weaken two of the layers.",
+     "good": "Attackers who need drones to enter."
+    },
+    {
+     "id": "lair-lab-support-d-upstairs-tax",
+     "name": "Upstairs Tax",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "coordinated",
+     "level": 3,
+     "evidence": "adaptation",
+     "refs": [
+      "m9105-3-4",
+      "ss-armoryroam"
+     ],
+     "basis": "DarkZero won this round on defence, and Tachanka had two kills. The guide roams Armory with three players below. Our five joins both ideas.",
+     "turns": [
+      {
+       "if": "They skip the first floor",
+       "do": "Come down behind them by Blue Stairs and Yellow Stairs."
+      },
+      {
+       "if": "Armory falls in thirty seconds",
+       "do": "Drop and shut the area under the hatch with fire."
+      }
+     ],
+     "say": [
+      "Fire in the hallway, dropping",
+      "Three upstairs still, basement is quiet"
+     ],
+     "mistakes": [
+      "Holding Armory after the hatch is under fire.",
+      "The two below open a fight on their own."
+     ],
+     "bans": [
+      {
+       "op": "tachanka",
+       "swap": "goyo",
+       "change": "Volcáns in Armory burn on command but cannot follow him down."
+      },
+      {
+       "op": "skopos",
+       "swap": "oryx",
+       "change": "Oryx climbs back through the hatch instead of switching bodies."
+      }
+     ],
+     "team": [
+      {
+       "op": "tachanka",
+       "role": "shallow",
+       "gear": "Deployable Shield",
+       "also": "Tells the pair below when he is coming.",
+       "job": "Hold Armory with a shield and two fires.",
+       "prep": "Put a shield facing Armory Hallway.",
+       "early": "Save the first grenade for two players.",
+       "mid": "Burn the hallway door, then drop through the hatch.",
+       "late": "Burn the landing when they follow you.",
+       "say": "One more fire, then I drop down",
+       "alt": "smoke",
+       "swap": "Gas gives less time but works again below."
+      },
+      {
+       "op": "skopos",
+       "role": "roam",
+       "gear": "Impact Grenade",
+       "also": "Opens the wall between Armory and Weapon Maintenance.",
+       "job": "Trade in Armory and switch home in time.",
+       "prep": "Leave the second shell in Lab Exit.",
+       "early": "Hold the Weapon Maintenance side of Armory.",
+       "mid": "Switch shells when Armory cannot be held.",
+       "late": "Hold Lab Exit from the shell you left there.",
+       "say": "I am switching to Lab Exit now",
+       "alt": "vigil",
+       "swap": "No second body, so he must leave by the stairs."
+      },
+      {
+       "op": "solis",
+       "role": "intel",
+       "gear": "Proximity Alarm",
+       "also": "Warns the pair below when nobody is upstairs.",
+       "job": "Read the first floor for charges and drones.",
+       "prep": "Put an alarm in Medical Hallway.",
+       "early": "Scan from Reception toward Armory Hallway.",
+       "mid": "Call the charge that goes on the hatch.",
+       "late": "Go down by Yellow Stairs behind the push.",
+       "say": "A charge is going on the hatch",
+       "alt": "mozzie",
+       "swap": "He takes drones but does not see charges."
+      },
+      {
+       "op": "valkyrie",
+       "role": "support",
+       "gear": "Nitro Cell",
+       "also": "Trades Bandit through the swap hole.",
+       "job": "Watch the basement doors for the three above.",
+       "prep": "Hide cameras in Lockers, Filtration and Stock Room.",
+       "early": "Hold Lab Support and keep checking the views.",
+       "mid": "Tell the others when they must come home.",
+       "late": "Throw the nitro at the plant.",
+       "say": "Two in Lockers, come home now",
+       "alt": "echo",
+       "swap": "Yokai can do half the watching and stop a plant."
+      },
+      {
+       "op": "bandit",
+       "role": "deny",
+       "gear": "Barbed Wire",
+       "also": "Opens fire on Toxin only if the wire sounds.",
+       "job": "Hold Lab and keep the Lockers wall shut.",
+       "prep": "Put batteries on Lockers and wire at Toxin.",
+       "early": "Hold Lab alone without swinging at noise.",
+       "mid": "Touch the wall when you hear a charge.",
+       "late": "Stay on the Lab Exit side for the finish.",
+       "say": "The charge on Lockers has failed",
+       "alt": "kaid",
+       "swap": "His claw does the wall alone, so he can watch Toxin."
+      }
+     ],
+     "summary": "Fight for Armory and Reception with three, so the hatches open late or not at all.",
+     "needs": "The three above know their exits and leave one after another.",
+     "prep": "Leave the Armory hatch open as a drop. Shut Reception's hatch. Cut the swap hole below.",
+     "early": "Tachanka and Skopós hold Armory. Solis moves between Medical and Reception. Two stay below.",
+     "mid": "Solis calls charges and drones. Tachanka burns the Armory Hallway door, then drops.",
+     "late": "Five meet at Lab Exit. Bandit holds the Lockers side and Valkyrie covers the plant.",
+     "beat": "Take Weapon Maintenance first, which cuts Armory from Reception.",
+     "planb": "Bring everyone down at 1:30 and hold as a normal five.",
+     "why": "It delays the one tool the attack needs most.",
+     "weak": "Two players below against an early rush through Lockers.",
+     "good": "Slow teams that always start with hatches."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "ubi-lair",
+   "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/maps/lair",
+   "kind": "official",
+   "claim": "Lair was reworked in September 2025, is in Ranked and has a flank in Armory Hall.",
+   "accessed": "2026-12-31"
+  },
+  {
+   "id": "ubi-highstakes",
+   "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/seasons/highstakes",
+   "kind": "official",
+   "claim": "Y10S3 modernised Lair's textures and lighting and added destructible ingredients.",
+   "accessed": "2026-12-31"
+  },
+  {
+   "id": "rr-lair",
+   "url": "https://rainbowreplays.com/maps/lair/",
+   "kind": "guide",
+   "claim": "Floor plans drawn from the game's map data, with walls, soft walls, doors, spawns and the four sites.",
+   "accessed": "2026-12-31"
+  },
+  {
+   "id": "sr-lair",
+   "url": "https://siegeranks.com/guides/r6-lair-callouts/",
+   "kind": "guide",
+   "claim": "Names the four sites, the walls teams reinforce and the hatches above each site, and says the 2025 update did not move them.",
+   "accessed": "2026-12-31"
+  },
+  {
+   "id": "siegeiq-lair",
+   "url": "https://www.siegeiq.gg/maps/lair",
+   "kind": "guide",
+   "claim": "In-game room names per floor in Y11S4 and the rooms where players die most.",
+   "accessed": "2026-12-31"
+  },
+  {
+   "id": "ss-layers",
+   "url": "https://siegestrats.com/strats/lair-top-floor-layers-bleed-time-in-operations-lock-the",
+   "kind": "guide",
+   "claim": "Defence of Master Office and R6 Room that delays in Operational and falls back behind the Mask Room walls.",
+   "accessed": "2026-12-31"
+  },
+  {
+   "id": "ss-split",
+   "url": "https://siegestrats.com/strats/lair-top-split-breach-masks-from-operations-while",
+   "kind": "guide",
+   "claim": "Attack on Master Office and R6 Room that splits Operational, Display Room and the far side of R6 Room.",
+   "accessed": "2026-12-31"
+  },
+  {
+   "id": "ss-topdown",
+   "url": "https://siegestrats.com/strats/lair-top-floor-first-take-operations-and-the-r6-room",
+   "kind": "guide",
+   "claim": "Attack on Bunks and Briefing that takes the second floor first and uses the R6 Room hatch.",
+   "accessed": "2026-12-31"
+  },
+  {
+   "id": "ss-fourup",
+   "url": "https://siegestrats.com/strats/lair-four-up-one-down-win-bunks-from-the-r6-room-floor",
+   "kind": "guide",
+   "claim": "Defence of Bunks and Briefing with most players on the second floor shooting down at plants.",
+   "accessed": "2026-12-31"
+  },
+  {
+   "id": "ss-opsvert",
+   "url": "https://siegestrats.com/strats/lair-operations-vert-and-a-range-exit-burn-plant-on-the",
+   "kind": "guide",
+   "claim": "Attack on Armory and Weapon Maintenance that shoots down from Operational and opens the Range Exit wall.",
+   "accessed": "2026-12-31"
+  },
+  {
+   "id": "ss-opsrange",
+   "url": "https://siegestrats.com/strats/lair-three-below-two-above-operations-over-the-plants",
+   "kind": "guide",
+   "claim": "Defence of Armory and Weapon Maintenance with three players below, two in Operational and Mezzanine, and the outer walls reinforced.",
+   "accessed": "2026-12-31"
+  },
+  {
+   "id": "ss-filtration",
+   "url": "https://siegestrats.com/strats/lair-top-down-filtration-take-win-armory-and-security",
+   "kind": "guide",
+   "claim": "Attack on Lab and Lab Support that wins the rooms above and plants by the Filtration door.",
+   "accessed": "2026-12-31"
+  },
+  {
+   "id": "ss-armoryroam",
+   "url": "https://siegestrats.com/strats/lair-two-up-three-down-armory-power-spot-plus-the",
+   "kind": "guide",
+   "claim": "Defence of Lab and Lab Support with a roam around Armory and three players below.",
+   "accessed": "2026-12-31"
+  }
+ ],
+ "unsure": [
+  "Whether Main Stairs reach the basement. One guide says they link all three floors, while the floor plan shows them only between the first and second floor.",
+  "One callout guide mentions a door from Medical Hallway into Briefing. The floor plan does not show it, so no plan here uses it.",
+  "Attacker spawns. The floor plan source lists Lift and Shooting Range only, and there may be more.",
+  "The exact spot where the R6 Room hatch lands inside the Bunks and Briefing site.",
+  "Which parts of the floors around Medical and Reception can be broken. The plans rely on the Armory and Reception hatches instead.",
+  "Some teams use other names for Lab Exit and Filtration, such as Connector and Boiler. The match between those names is our reading."
+ ],
+ "checked": "2026-12-31"
+}

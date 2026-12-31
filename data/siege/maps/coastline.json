@@ -1,0 +1,4642 @@
+{
+ "schema": "arcminute.siege-map/1",
+ "id": "coastline",
+ "name": "Coastline",
+ "about": "Coastline is a two-level club in Ibiza built around an open Courtyard. It has no basement, and the outside is lined with windows, decks and balconies, so both sides fight early for the rooms next to the glass. The top floor covers the first floor sites, which makes VIP Lounge, Billiards Room and Hookah Lounge worth fighting for even when the bombs are below them.",
+ "version": "March 2026 update (Y11S1). Layout with the 2021 changes to Service Entrance, VIP Lounge and the Courtyard windows.",
+ "floors": [
+  {
+   "id": "1F",
+   "name": "First floor",
+   "rooms": [
+    {
+     "name": "Kitchen",
+     "alt": [],
+     "note": "Bomb room under VIP Lounge, with a window to the Pool side and a door to 1F Hallway."
+    },
+    {
+     "name": "Service Entrance",
+     "alt": [
+      "Service",
+      "Delivery"
+     ],
+     "note": "Bomb room beside Kitchen, with a barricaded door to the outside."
+    },
+    {
+     "name": "Toilets",
+     "alt": [
+      "Restrooms"
+     ],
+     "note": "Next to Service Entrance, with a door into it."
+    },
+    {
+     "name": "Reception",
+     "alt": [],
+     "note": "Part of the Service Entrance side. Ubisoft moved this bomb here in 2021."
+    },
+    {
+     "name": "Main Lobby",
+     "alt": [
+      "Lobby"
+     ],
+     "note": "Under Theater, with a breakable wall to Service Entrance."
+    },
+    {
+     "name": "Security Room",
+     "alt": [
+      "Security"
+     ],
+     "note": "Between Main Lobby and Sun Room."
+    },
+    {
+     "name": "South Stairs",
+     "alt": [
+      "White Stairs"
+     ],
+     "note": "Stairs on the south side of the club."
+    },
+    {
+     "name": "1F Hallway",
+     "alt": [
+      "Hallway"
+     ],
+     "note": "Runs past Kitchen, Blue Bar and Sunrise Bar."
+    },
+    {
+     "name": "Blue Bar",
+     "alt": [
+      "Private Bar"
+     ],
+     "note": "Bomb room under Billiards Room, with a window seen from Ruins."
+    },
+    {
+     "name": "Sunrise Bar",
+     "alt": [
+      "Main Bar",
+      "Sunrise"
+     ],
+     "note": "Bomb room under Hookah Lounge."
+    },
+    {
+     "name": "Pool Entrance",
+     "alt": [
+      "Sunrise Entrance"
+     ],
+     "note": "Beside Sunrise Bar, with a door into it."
+    },
+    {
+     "name": "Office",
+     "alt": [
+      "Offices"
+     ],
+     "note": "Beside Blue Bar and also under Billiards Room. Its other door leads toward Sun Room and Security Room."
+    },
+    {
+     "name": "North Stairs",
+     "alt": [
+      "Blue Stairs",
+      "Cool Vibes"
+     ],
+     "note": "Stairs on the Hookah Lounge side. They come out near the hallway door of Kitchen."
+    },
+    {
+     "name": "Lounge",
+     "alt": [],
+     "note": "First floor room named by the game."
+    },
+    {
+     "name": "Sun Room",
+     "alt": [],
+     "note": "Between Office and Security Room."
+    },
+    {
+     "name": "Courtyard",
+     "alt": [],
+     "note": "Open yard in the middle, outdoors."
+    },
+    {
+     "name": "DJ Booth",
+     "alt": [],
+     "note": "Attackers can climb from here to the VIP Lounge wall."
+    },
+    {
+     "name": "Garage Roof",
+     "alt": [],
+     "note": "Low roof outside the club."
+    },
+    {
+     "name": "Pool",
+     "alt": [
+      "Pool Side"
+     ],
+     "note": "Outdoor area and attacker spawn side."
+    }
+   ]
+  },
+  {
+   "id": "2F",
+   "name": "Second floor",
+   "rooms": [
+    {
+     "name": "Theater",
+     "alt": [
+      "Private Lounge"
+     ],
+     "note": "Bomb room over Main Lobby."
+    },
+    {
+     "name": "Penthouse",
+     "alt": [
+      "Private Bedroom"
+     ],
+     "note": "Bomb room over Service Entrance and Toilets, with a hatch to Main Lobby."
+    },
+    {
+     "name": "Bathroom",
+     "alt": [
+      "Private Bathroom"
+     ],
+     "note": "Next to Penthouse. Guides list a roof hatch above it."
+    },
+    {
+     "name": "VIP Lounge",
+     "alt": [
+      "VIP",
+      "Backstage Lounge"
+     ],
+     "note": "Over Kitchen, with a door to 2F Hallway, a door to Hall of Fame and a breakable outer wall since 2021."
+    },
+    {
+     "name": "Hall of Fame",
+     "alt": [],
+     "note": "Between VIP Lounge, Penthouse and an outside door."
+    },
+    {
+     "name": "South Hallway",
+     "alt": [
+      "TV Hallway"
+     ],
+     "note": "Hallway along the breakable walls of Theater."
+    },
+    {
+     "name": "2F Hallway",
+     "alt": [
+      "Hallway"
+     ],
+     "note": "Runs along the Courtyard from Hookah Lounge and North Stairs, past the VIP Lounge door, to South Hallway."
+    },
+    {
+     "name": "Hookah Lounge",
+     "alt": [
+      "Hookah"
+     ],
+     "note": "Bomb room over Sunrise Bar, with a hatch down."
+    },
+    {
+     "name": "Billiards Room",
+     "alt": [
+      "Billiards"
+     ],
+     "note": "Bomb room over Blue Bar and Office."
+    },
+    {
+     "name": "Aquarium",
+     "alt": [
+      "Aqua",
+      "Takeaway Bar"
+     ],
+     "note": "Joined to Billiards Room by a door and breakable walls. Its hallway door leads toward South Hallway."
+    },
+    {
+     "name": "Hookah Deck",
+     "alt": [],
+     "note": "Deck outside Hookah Lounge."
+    },
+    {
+     "name": "Balcony",
+     "alt": [
+      "Billiards Balcony"
+     ],
+     "note": "Balcony outside Billiards Room."
+    },
+    {
+     "name": "Rooftop",
+     "alt": [
+      "Roof"
+     ],
+     "note": "Roof over the whole top floor."
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": "Main Lobby",
+   "to": "Theater",
+   "kind": "above",
+   "note": "The whole Theater floor is soft."
+  },
+  {
+   "from": "Main Lobby",
+   "to": "Penthouse",
+   "kind": "hatch",
+   "note": "Hatch in the Penthouse floor."
+  },
+  {
+   "from": "Service Entrance",
+   "to": "Penthouse",
+   "kind": "above",
+   "note": "About a third of the ceiling is soft. It is solid over the bomb."
+  },
+  {
+   "from": "Toilets",
+   "to": "Penthouse",
+   "kind": "above",
+   "note": "Soft floor from Penthouse."
+  },
+  {
+   "from": "Kitchen",
+   "to": "VIP Lounge",
+   "kind": "above",
+   "note": "The VIP Lounge floor is soft over the Kitchen bomb."
+  },
+  {
+   "from": "Sunrise Bar",
+   "to": "Hookah Lounge",
+   "kind": "above",
+   "note": "More than half is soft, but not over the Sunrise Bar bomb."
+  },
+  {
+   "from": "Sunrise Bar",
+   "to": "Hookah Lounge",
+   "kind": "hatch",
+   "note": "Hookah Lounge hatch."
+  },
+  {
+   "from": "Blue Bar",
+   "to": "Billiards Room",
+   "kind": "above",
+   "note": "The whole ceiling is soft, including over the bomb."
+  },
+  {
+   "from": "Office",
+   "to": "Billiards Room",
+   "kind": "above",
+   "note": "Soft floor from Billiards Room."
+  }
+ ],
+ "spawns": [
+  "Main Entrance",
+  "Pool Side",
+  "Ruins"
+ ],
+ "sites": [
+  {
+   "id": "coastline-penthouse-theater",
+   "name": "Penthouse / Theater",
+   "floor": "2F",
+   "rooms": [
+    "Penthouse",
+    "Theater"
+   ],
+   "overview": "Two connected bomb rooms at one end of the top floor. Theater has a completely soft floor over Main Lobby, and Penthouse is soft over Toilets and Service Entrance. The defence is comfortable while it owns VIP Lounge and Main Lobby, and very tight once both are gone.",
+   "key": [
+    "South Hallway. Three soft wall panels here open Theater, so it is the usual hard breach.",
+    "VIP Lounge. It shares a soft wall with Penthouse and has an outer wall attackers can breach from outside.",
+    "Main Lobby. A player below can open the whole Theater floor and one corner of Penthouse.",
+    "Bathroom. It has a door into Penthouse and is the first cover for a retreating defender.",
+    "The wall between Penthouse and Theater. One door and two soft panels keep the two anchors together.",
+    "South Stairs. They are the quickest way back up from Main Lobby."
+   ],
+   "attack": {
+    "mistakes": [
+     "Hanging at the Penthouse window for a whole minute while VIP Lounge is not even droned.",
+     "Opening the Theater floor under the exact spot where your own planter will kneel.",
+     "Taking South Hallway without a trap toward Aquarium and Hookah Lounge."
+    ],
+    "counter": [
+     {
+      "if": "If a defender waits in Main Lobby",
+      "do": "Clear it with two players before the upstairs push. One player alone loses to a hidden shotgun."
+     },
+     {
+      "if": "If the VIP Lounge wall to Penthouse is a mirror",
+      "do": "Do not cross in front of it. Open the floor of Penthouse from Toilets or work on South Hallway."
+     },
+     {
+      "if": "If every wall is closed and quiet",
+      "do": "They are saving gadgets for the breach. Break the floor first and make them spend early."
+     }
+    ],
+    "plan": "Take VIP Lounge or South Hallway first, not both with half a team. Put one player in Main Lobby to move the Theater anchor. Then open the matching wall and plant in the room whose helper is already cut off.",
+    "intel": "Drone VIP Lounge, Bathroom and South Hallway. Send one drone to Main Lobby as well, because a defender hiding below will ruin a clean push later.",
+    "entry": "Climb from DJ Booth to the VIP Lounge wall, or enter near Main Lobby and come up South Stairs. A rope at the Penthouse window is for pressure only. It is a small opening that the bed side watches.",
+    "utility": "Expect denial on the South Hallway wall, a shield or gas near the Theater door and something slowing South Stairs. Clear those before the charge goes on.",
+    "breach": "The panel between South Hallway and Theater is first choice. The VIP Lounge wall to Penthouse is softer if defenders forgot it. A breach on the outer VIP Lounge wall is only a way in, not a way to the bomb.",
+    "vertical": "From Main Lobby you can open every board of the Theater floor. From Toilets and Service Entrance you reach part of Penthouse. Nothing sits above except the roof.",
+    "flank": "Trap South Stairs and watch the point where 2F Hallway meets South Hallway. The hallway from Aquarium is the third way in.",
+    "time": "VIP Lounge or South Hallway by 2:00. Main Lobby quiet by 1:30. Breach at about 1:10 and plant by 0:35.",
+    "plant": "Theater near the breached panel, covered from South Hallway. In Penthouse, plant toward VIP Lounge once that wall is open.",
+    "post": "Keep one player in Main Lobby after a Theater plant. The soft floor lets that player hit whoever comes to disable. The others hold South Hallway.",
+    "switch": "If the Theater wall is denied twice, move through VIP Lounge and open Penthouse. The denial rarely covers both.",
+    "solo": "Play below with a soft breacher and open the Theater floor in lines. Your team gets a moved anchor without any plan."
+   },
+   "defend": {
+    "walls": [
+     {
+      "what": "Theater wall to South Hallway",
+      "why": "It is the main breach. All three panels need metal, and at least one needs denial.",
+      "who": "Breach denial"
+     },
+     {
+      "what": "Penthouse wall to VIP Lounge",
+      "why": "It keeps a lost VIP Lounge from becoming a lost Penthouse.",
+      "who": "Penthouse anchor"
+     },
+     {
+      "what": "VIP Lounge outer wall",
+      "why": "Attackers can climb to it from DJ Booth. Close it only if you want to hold the room.",
+      "who": "VIP Lounge player"
+     }
+    ],
+    "mistakes": [
+     "Sitting in Theater corners while someone shoots boards out from below.",
+     "Losing VIP Lounge and then forgetting that its wall leads to the bed side.",
+     "Reinforcing the shared wall, which splits the site into two lonely anchors."
+    ],
+    "adapt": [
+     {
+      "if": "If attackers climb from DJ Booth",
+      "do": "Shoot the first one from inside, then leave through Hall of Fame before the room fills up."
+     },
+     {
+      "if": "If a shotgun starts in Main Lobby",
+      "do": "Theater anchor moves to the shared wall and the roamer goes down South Stairs."
+     },
+     {
+      "if": "If South Hallway is lost",
+      "do": "Give up the Theater door and hold the panel from Penthouse."
+     },
+     {
+      "if": "If they wait on the ropes",
+      "do": "Ignore the windows and keep people alive. The clock is working for you."
+     }
+    ],
+    "plan": "Close Theater toward South Hallway and Penthouse toward VIP Lounge. Let two players contest VIP Lounge and Main Lobby, then fall back through Bathroom and the hatch side.",
+    "openings": "Open one of the two soft panels between Penthouse and Theater. The door alone is easy to watch, and a second gap lets you swing a plant.",
+    "hatches": "The Penthouse hatch drops into Main Lobby. Reinforce it, or leave it soft for a planned drop behind the lobby player. If the roof hatch over Bathroom is open to you, close that one first.",
+    "vertical": "Your danger is below. A defender in Main Lobby for the first ninety seconds protects the whole Theater floor.",
+    "intel": "Cameras in Main Lobby, VIP Lounge and South Hallway. A fourth look at DJ Booth tells you whether the wall climb is coming.",
+    "deny": "Put the denial on the Theater wall. Keep it near the panel closest to the bomb, since three panels are hard to cover alone.",
+    "area": "Slow South Stairs and the door of VIP Lounge. Save gas or fire for the breached panel.",
+    "roam": "Billiards Room, Aquarium and Main Lobby are the useful places. A roamer in Sunrise Bar is too far away to come back in time.",
+    "anchor": "One player by Bathroom in Penthouse, one in the Theater corner away from the hallway panels.",
+    "late": "Swing the shared wall as one pair. A gun from Main Lobby through the floor is even better if somebody is alive down there.",
+    "retake": "Come from Bathroom and the shared wall while one player returns by South Stairs. Clear VIP Lounge before you kneel.",
+    "solo": "Take Main Lobby with a trap or a hidden angle and stay close to South Stairs. You save the floor for a team that does not talk."
+   },
+   "ops": {
+    "attack": [
+     {
+      "op": "buck",
+      "why": "In Main Lobby he owns the entire Theater floor."
+     },
+     {
+      "op": "thermite",
+      "why": "Three panels in South Hallway give him a second chance if one is denied."
+     },
+     {
+      "op": "kali",
+      "why": "Her lance clears the South Hallway wall from down the corridor."
+     },
+     {
+      "op": "amaru",
+      "why": "She reaches VIP Lounge or the Penthouse window before a roamer settles."
+     },
+     {
+      "op": "capitao",
+      "why": "Fire at the shared wall keeps the two anchors apart."
+     },
+     {
+      "op": "nomad",
+      "why": "Airjabs on South Stairs and toward Aquarium protect the breach."
+     }
+    ],
+    "defend": [
+     {
+      "op": "kaid",
+      "why": "One claw covers a Theater panel, another can sit on the VIP Lounge side."
+     },
+     {
+      "op": "mira",
+      "why": "A mirror from Penthouse into VIP Lounge ends quiet takes of that room."
+     },
+     {
+      "op": "pulse",
+      "why": "From Main Lobby his sensor shows who stands above the soft floor."
+     },
+     {
+      "op": "castle",
+      "why": "Panels at the Theater door and Penthouse window cut the openings to two."
+     },
+     {
+      "op": "smoke",
+      "why": "Gas at the breached panel buys the last fifteen seconds."
+     },
+     {
+      "op": "azami",
+      "why": "Barriers fill the VIP Lounge wall after it is opened."
+     }
+    ]
+   },
+   "audio": [
+    {
+     "hear": "Wood splitting under Theater",
+     "means": "A soft breacher has reached Main Lobby.",
+     "do": "Leave the middle of Theater and send the nearest roamer to South Stairs."
+    },
+    {
+     "hear": "A grapple or rope outside VIP Lounge",
+     "means": "The outer wall or window there is next.",
+     "do": "Penthouse anchor looks at the VIP Lounge wall, not at the window."
+    },
+    {
+     "hear": "Gadgets being shot in South Hallway",
+     "means": "They are clearing for a Theater breach.",
+     "do": "Step off the line of the panels and get gas ready."
+    },
+    {
+     "hear": "Quick steps in Hall of Fame",
+     "means": "Your VIP Lounge player is falling back, or attackers followed him.",
+     "do": "Hold fire until he calls, then close the entrance side of Penthouse."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "You stand in Main Lobby with a soft breacher. Which room above can you open completely?",
+     "options": [
+      "VIP Lounge",
+      "Theater",
+      "Hall of Fame",
+      "Billiards Room"
+     ],
+     "right": 1,
+     "why": "The Theater floor is soft everywhere. Penthouse only gives you other spots, such as over Toilets."
+    },
+    {
+     "q": "Where does the hatch in the Penthouse floor lead?",
+     "options": [
+      "Main Lobby",
+      "Kitchen",
+      "Toilets",
+      "Service Entrance"
+     ],
+     "right": 0,
+     "why": "It drops into Main Lobby. That makes it an escape for defenders and an entrance for nobody else."
+    },
+    {
+     "q": "What did the 2021 changes add to VIP Lounge?",
+     "options": [
+      "A hatch to Kitchen",
+      "A second door to Penthouse",
+      "A breakable outer wall",
+      "A solid floor"
+     ],
+     "right": 2,
+     "why": "Attackers can breach its outer wall after climbing from DJ Booth."
+    },
+    {
+     "q": "Which hallway holds the main hard breach into Theater?",
+     "options": [
+      "1F Hallway",
+      "2F Hallway by Hookah Lounge",
+      "Hall of Fame",
+      "South Hallway"
+     ],
+     "right": 3,
+     "why": "The soft panels of Theater face South Hallway."
+    },
+    {
+     "q": "You planted in Theater. Which seat uses the soft floor best?",
+     "options": [
+      "Garage Roof",
+      "Main Lobby",
+      "Aquarium",
+      "Sunrise Bar"
+     ],
+     "right": 1,
+     "why": "From Main Lobby you can shoot up at the player who disables."
+    }
+   ],
+   "sense": [
+    {
+     "side": "attack",
+     "state": "1:10 left, four against four. VIP Lounge is yours. The Theater wall has denial that you have not found. Your soft breacher is alive in Main Lobby.",
+     "ask": "What is the next step?",
+     "options": [
+      {
+       "do": "Open the VIP Lounge wall and hit Penthouse",
+       "good": "You already stand next to it.",
+       "bad": "Theater can still swing through the shared wall.",
+       "mark": 3
+      },
+      {
+       "do": "Move to South Hallway and look for the denial",
+       "good": "The better plant is there.",
+       "bad": "You leave a won room and walk into a fresh fight.",
+       "mark": 1
+      },
+      {
+       "do": "Open the Theater floor first, then choose",
+       "good": "The anchor moves and shows which side is weak.",
+       "bad": "Uses fifteen seconds and warns them.",
+       "mark": 2
+      },
+      {
+       "do": "Everyone to the Penthouse window",
+       "good": "A quick surprise from outside.",
+       "bad": "A single small opening against two anchors.",
+       "mark": 0
+      }
+     ],
+     "more": "Whether the Penthouse wall to VIP Lounge is reinforced. If it is soft, go there at once.",
+     "flip": "If your soft breacher had died, the hallway breach would be the better main hit."
+    },
+    {
+     "side": "defend",
+     "state": "1:40 left, five against five. You hold VIP Lounge alone. Two attackers climb the outer wall and a drone sits in Hall of Fame.",
+     "ask": "How do you use your position?",
+     "options": [
+      {
+       "do": "Shoot once at the climb and leave through Hall of Fame",
+       "good": "You may win a kill and you keep your life.",
+       "bad": "Leaves the wall to them after one exchange.",
+       "mark": 3
+      },
+      {
+       "do": "Hide deep in VIP Lounge and let them pass",
+       "good": "A late kill near the Penthouse wall is worth a lot.",
+       "bad": "The drone may have already seen you.",
+       "mark": 2
+      },
+      {
+       "do": "Go back to Penthouse now",
+       "good": "The site is at full strength.",
+       "bad": "VIP Lounge is free with 100 seconds left.",
+       "mark": 1
+      },
+      {
+       "do": "Peek out over DJ Booth",
+       "good": "They cannot shoot well while climbing.",
+       "bad": "Others are watching that wall for you.",
+       "mark": 1
+      }
+     ],
+     "more": "Whether the Penthouse wall is reinforced. If not, somebody must close it before you leave.",
+     "flip": "If a teammate were with you, holding the breach together would be best."
+    }
+   ],
+   "strategies": [
+    {
+     "id": "coastline-penthouse-theater-a-lobby-ceiling",
+     "name": "Lobby Ceiling",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "ranked",
+     "level": 2,
+     "evidence": "ranked",
+     "refs": [
+      "gamersdecide-buck",
+      "rr-coast-tactics"
+     ],
+     "turns": [
+      {
+       "if": "If the Penthouse hatch opens above you",
+       "do": "Someone is about to drop behind Buck. Lion watches the landing and Buck keeps working."
+      },
+      {
+       "if": "If the anchor runs to Penthouse at once",
+       "do": "Plant earlier. Theater is empty even if the shared wall is alive."
+      }
+     ],
+     "say": [
+      "Lobby is clear, opening Theater from the stairs side.",
+      "Anchor went to Penthouse, breach now."
+     ],
+     "mistakes": [
+      "Buck using all shells in the first minute without anyone ready to enter.",
+      "Nobody watching 2F Hallway behind the breach pair."
+     ],
+     "bans": [
+      {
+       "op": "buck",
+       "swap": "sledge",
+       "change": "Sledge cannot hammer a ceiling from the floor. He goes to VIP Lounge with grenades instead, and Lion only guards the lobby."
+      },
+      {
+       "op": "lion",
+       "swap": "jackal",
+       "change": "He follows the lobby roamer by prints. The rotation from Theater is then seen by drone only."
+      }
+     ],
+     "team": [
+      {
+       "op": "buck",
+       "role": "vertical",
+       "also": "Theater floor",
+       "gear": "Stun Grenade",
+       "job": "Open the Theater floor from Main Lobby and call where the anchor goes.",
+       "prep": "Learn which boards are near the shared wall.",
+       "early": "Flash and clear Main Lobby with Lion.",
+       "mid": "Shoot a line from the hallway side toward the shared wall.",
+       "late": "Hold the shared wall from below while the plant goes down.",
+       "say": "Hallway side of Theater is open, he moved left.",
+       "alt": "ash",
+       "swap": "Fire a breaching round into the ceiling. You get two good holes, not a line."
+      },
+      {
+       "op": "thermite",
+       "role": "breach",
+       "also": "South Hallway panel and plant",
+       "gear": "Smoke Grenade",
+       "job": "Open one Theater panel and plant behind it.",
+       "prep": "Note which of the three panels sits closest to the bomb.",
+       "early": "Go up South Stairs behind Nomad.",
+       "mid": "Place the charge when Kali has cleared the panel.",
+       "late": "Smoke the shared wall and plant by the hole.",
+       "say": "Middle panel, charge is going on.",
+       "alt": "ace",
+       "swap": "Throw charges on two panels. Defenders must guess which one you enter."
+      },
+      {
+       "op": "kali",
+       "role": "support",
+       "also": "Panel clear and long hallway",
+       "gear": "Claymore",
+       "job": "Clear denial and hold 2F Hallway with the rifle.",
+       "prep": "Find the device behind the panels.",
+       "early": "Watch 2F Hallway from range.",
+       "mid": "Lance the chosen panel, then the one beside it.",
+       "late": "Turn back to 2F Hallway for the plant.",
+       "say": "Both panels are free.",
+       "alt": "thatcher",
+       "swap": "He has to stand near the panels. Nomad must hold the long hallway instead."
+      },
+      {
+       "op": "nomad",
+       "role": "flank",
+       "also": "Stairs and Aquarium side",
+       "gear": "Breach Charge",
+       "job": "Stop flanks from South Stairs and Aquarium.",
+       "prep": "Drone Aquarium and Billiards Room.",
+       "early": "Clear South Hallway with Thermite behind you.",
+       "mid": "One airjab toward Aquarium, one at South Stairs.",
+       "late": "Watch VIP Lounge's door while they plant.",
+       "say": "Airjab popped at the stairs, one coming.",
+       "alt": "gridlock",
+       "swap": "Trax hold the stairs longer. Throw them before you clear, not after."
+      },
+      {
+       "op": "lion",
+       "role": "second",
+       "also": "Lobby partner and scans",
+       "gear": "Claymore",
+       "job": "Keep Buck alive and scan at the breach.",
+       "prep": "Look for the lobby defender with your drone.",
+       "early": "Enter Main Lobby on the other side of Buck.",
+       "mid": "Scan when Thermite places the charge.",
+       "late": "Hold South Stairs from below.",
+       "say": "One runs from Theater to Penthouse.",
+       "alt": "dokkaebi",
+       "swap": "A payload on the lobby defender helps the first fight more. No scan is left for the plant."
+      }
+     ],
+     "basis": "GamersDecide's Buck guide works the top floor sites from below. Our plan adds the South Hallway breach, the team and the clock.",
+     "summary": "Win Main Lobby, open the Theater floor and breach South Hallway when the anchor has moved.",
+     "needs": "Two players who clear Main Lobby together and a breacher who waits for the floor.",
+     "prep": "Spawn Main Entrance. Drone Main Lobby, Security Room and South Stairs. A second drone rests in South Hallway.",
+     "early": "Buck and Lion take Main Lobby. The others go up South Stairs behind them.",
+     "mid": "Buck breaks boards under Theater. Kali clears the wall, Thermite opens the nearest panel.",
+     "late": "Plant just inside Theater. Buck stops opening floor and holds the shared wall from below.",
+     "beat": "Defenders keep two players in Main Lobby and fight Buck instead of protecting the wall.",
+     "planb": "Leave Lion and Buck in the lobby as noise and enter Penthouse from VIP Lounge.",
+     "why": "Buck moves the anchor, Kali and Thermite open the wall, Lion catches rotations and Nomad protects two routes.",
+     "weak": "No smoke screens apart from Thermite's.",
+     "good": "Anchors who hide in Theater corners."
+    },
+    {
+     "id": "coastline-penthouse-theater-a-vip-then-door",
+     "name": "VIP, Then the Door",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "beginner",
+     "level": 1,
+     "evidence": "ranked",
+     "refs": [
+      "siegeranks-coast"
+     ],
+     "turns": [
+      {
+       "if": "If the outer wall is reinforced",
+       "do": "Enter through Hall of Fame from outside and keep Ace's charges for Penthouse."
+      },
+      {
+       "if": "If VIP Lounge is held by two",
+       "do": "Hold them in place from the outer wall and send two through Hall of Fame."
+      }
+     ],
+     "say": [
+      "VIP is ours, hallway door is Traxed.",
+      "Bathroom stunned, plant right side."
+     ],
+     "mistakes": [
+      "Entering VIP Lounge one at a time through the same hole.",
+      "Forgetting that Kitchen is below VIP Lounge and a defender can shoot the floor."
+     ],
+     "bans": [
+      {
+       "op": "ace",
+       "swap": "hibana",
+       "change": "Pellets open the inner wall from the far side of VIP Lounge. Crouch to enter."
+      },
+      {
+       "op": "gridlock",
+       "swap": "nomad",
+       "change": "One airjab at the 2F Hallway door and one at Hall of Fame."
+      }
+     ],
+     "team": [
+      {
+       "op": "ash",
+       "role": "entry",
+       "also": "First into VIP Lounge",
+       "gear": "Breach Charge",
+       "job": "Open the way into VIP Lounge and clear it.",
+       "prep": "Check whether the outer wall is metal.",
+       "early": "Shoot the outer wall from DJ Booth and climb in.",
+       "mid": "Clear the corners toward Hall of Fame.",
+       "late": "Go through the inner wall first and turn to Theater.",
+       "say": "Outer wall is soft, opening it now.",
+       "alt": "sledge",
+       "swap": "He opens the wall only when he stands next to it. Drone the room first."
+      },
+      {
+       "op": "zofia",
+       "role": "second",
+       "also": "Trade and Bathroom clear",
+       "gear": "Claymore",
+       "job": "Trade Ash and stun Bathroom.",
+       "prep": "Put a drone in Bathroom if the door is open.",
+       "early": "Climb in right behind Ash.",
+       "mid": "Hold the Hall of Fame door.",
+       "late": "Concuss Bathroom and hold its door.",
+       "say": "Bathroom player is stunned, go plant.",
+       "alt": "buck",
+       "swap": "He can also open the VIP Lounge floor and hurt a defender in Kitchen. No stuns through walls."
+      },
+      {
+       "op": "thatcher",
+       "role": "support",
+       "also": "Inner wall clear",
+       "gear": "Breach Charge",
+       "job": "Remove denial from the Penthouse wall.",
+       "prep": "Look for claws around the Penthouse side.",
+       "early": "Enter VIP Lounge third.",
+       "mid": "Find the device with the scanner and switch it off.",
+       "late": "Hold the hole while Ace plants.",
+       "say": "Claw is behind the left panel, off now.",
+       "alt": "twitch",
+       "swap": "Send the shock drone through Hall of Fame to reach the back of the wall."
+      },
+      {
+       "op": "ace",
+       "role": "breach",
+       "also": "Inner wall and plant",
+       "gear": "Claymore",
+       "job": "Open the wall to Penthouse and plant behind it.",
+       "prep": "See if anyone stands behind the wall.",
+       "early": "Stay outside until VIP Lounge is called clear.",
+       "mid": "Throw two charges next to each other.",
+       "late": "Plant inside Penthouse close to VIP Lounge.",
+       "say": "Two charges on, everybody left.",
+       "alt": "thermite",
+       "swap": "One charge gives a standing hole. Stay out of the line from Theater."
+      },
+      {
+       "op": "gridlock",
+       "role": "flank",
+       "also": "2F Hallway door",
+       "gear": "Smoke Grenade",
+       "job": "Shut the 2F Hallway door of VIP Lounge for the rest of the round.",
+       "prep": "Drone 2F Hallway and Hall of Fame.",
+       "early": "Enter last and turn to the hallway door.",
+       "mid": "Throw Trax into the hallway doorway.",
+       "late": "Smoke the shared wall side when Ace kneels.",
+       "say": "Somebody steps on Trax at the hallway door.",
+       "alt": "rauora",
+       "swap": "A panel in that doorway holds longer but you must watch it."
+      }
+     ],
+     "basis": "SiegeRanks lists VIP Lounge as the room to take before pushing this site. The simple version here is ours.",
+     "summary": "Go to one room together. Take VIP Lounge, close its door to 2F Hallway, and open Penthouse from there.",
+     "needs": "The whole team on one side, and somebody who looks at Main Lobby once before the plant.",
+     "prep": "Meet at DJ Booth. Drones in VIP Lounge and Hall of Fame. Choose who opens the outer wall and who opens the inner one.",
+     "early": "Ash opens the outer wall from DJ Booth and Zofia follows her in. The rest wait below until it is called clear.",
+     "mid": "Gridlock closes the 2F Hallway door, Zofia holds Hall of Fame. Thatcher and Ace open the wall into Penthouse.",
+     "late": "Zofia clears Bathroom from the hole. Ace plants on the VIP Lounge side of Penthouse.",
+     "beat": "A defender in Kitchen opens the VIP Lounge floor and shoots the group from below.",
+     "planb": "Leave through 2F Hallway and use the last charge on Theater from South Hallway.",
+     "why": "One entry pair, one wall pair and one player who closes the back door. Simple calls.",
+     "weak": "Theater stays free to swing for the whole round.",
+     "good": "Teams that defend the hallway wall and leave VIP Lounge open."
+    },
+    {
+     "id": "coastline-penthouse-theater-a-roof-hatch",
+     "name": "Rooftop Pinch",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "coordinated",
+     "level": 3,
+     "evidence": "ranked",
+     "refs": [
+      "siterep-coast-2f"
+     ],
+     "turns": [
+      {
+       "if": "If the roof hatch cannot be opened",
+       "do": "Keep the noise at the Penthouse window. The plan only needs a threat on that side."
+      },
+      {
+       "if": "If Theater is stacked",
+       "do": "Turn it around. Iana holds South Hallway and the roof group takes Penthouse."
+      }
+     ],
+     "say": [
+      "Window is shielded, he watches Bathroom.",
+      "Shared wall burning, Theater go."
+     ],
+     "mistakes": [
+      "Dropping through the hatch as the first contact.",
+      "Talking about two entries but using only one for a minute."
+     ],
+     "bans": [
+      {
+       "op": "osa",
+       "swap": "montagne",
+       "change": "He cannot sit in the window. Use him at the Theater breach and leave a drone at the window."
+      },
+      {
+       "op": "maverick",
+       "swap": "hibana",
+       "change": "She opens faster but loudly, so skip the quiet phase and start at 1:10."
+      }
+     ],
+     "team": [
+      {
+       "op": "amaru",
+       "role": "entry",
+       "also": "South Hallway and planter",
+       "gear": "Hard Breach Charge",
+       "job": "Take South Hallway early and plant in Theater.",
+       "prep": "Find a window that leads to South Hallway.",
+       "early": "Grapple in and hold South Hallway until Iana is there.",
+       "mid": "Put the hard breach charge on a second panel if needed.",
+       "late": "Enter Theater after the fire and plant.",
+       "say": "I'm in South Hallway, nobody home.",
+       "alt": "ash",
+       "swap": "No grapple, so move with Iana and arrive ten seconds later."
+      },
+      {
+       "op": "maverick",
+       "role": "breach",
+       "also": "Quiet holes in Theater",
+       "gear": "Stun Grenade",
+       "job": "Open Theater without warning anybody.",
+       "prep": "Mark the panel farthest from the denial.",
+       "early": "Reach South Hallway behind Iana.",
+       "mid": "Cut one head-height hole, then a crouch line.",
+       "late": "Flash through the hole for Amaru.",
+       "say": "One hole done, he's at the shared wall.",
+       "alt": "thermite",
+       "swap": "One loud charge. Do it the moment Capitão is ready."
+      },
+      {
+       "op": "iana",
+       "role": "intel",
+       "also": "Corners by hologram",
+       "gear": "Smoke Grenade",
+       "job": "Give a safe look into both bomb rooms.",
+       "prep": "Drone VIP Lounge and leave the drone there.",
+       "early": "Send the hologram ahead into South Hallway.",
+       "mid": "Walk it through the Theater door and call seats.",
+       "late": "Smoke the shared wall and follow Amaru.",
+       "say": "One Theater corner, one Bathroom door.",
+       "alt": "nokk",
+       "swap": "She walks in herself without showing on cameras. One mistake costs you a player."
+      },
+      {
+       "op": "capitao",
+       "role": "flex",
+       "also": "Shared wall and roof threat",
+       "gear": "Hard Breach Charge",
+       "job": "Split the bomb rooms with fire.",
+       "prep": "Use the drone to find an angle to the shared wall.",
+       "early": "Make noise at the roof hatch over Bathroom.",
+       "mid": "Open that hatch if it is there and reinforced.",
+       "late": "Fire a burning bolt at the shared wall.",
+       "say": "Fire on the shared wall, plant now.",
+       "alt": "fuze",
+       "swap": "Clusters through the hatch push the anchor out. You only get one good moment."
+      },
+      {
+       "op": "osa",
+       "role": "second",
+       "also": "Penthouse window",
+       "gear": "Frag Grenade",
+       "job": "Hold Penthouse from the window behind a clear shield.",
+       "prep": "See if the window is barricaded or paneled.",
+       "early": "Wait beside the window until South Hallway is taken.",
+       "mid": "Fix the shield in the window and watch the bed side.",
+       "late": "Shoot anyone who leaves for Theater.",
+       "say": "Penthouse has one, he can't cross.",
+       "alt": "blackbeard",
+       "swap": "He covers only himself. Come and go instead of holding the whole time."
+      }
+     ],
+     "basis": "SiteRep lists the roof hatch over the Penthouse bathroom as a way in. The pinch with the South Hallway breach and the team are ours.",
+     "summary": "Threaten Bathroom from the roof while the real breach happens in South Hallway. The Penthouse anchor has two places to look and no helper.",
+     "needs": "Clear counting. The roof player must not drop before the hallway is open.",
+     "prep": "Drones in Bathroom, Penthouse and South Hallway. Check whether the roof hatch is reinforced.",
+     "early": "Amaru reaches South Hallway fast. Iana and Maverick follow by South Stairs. Capitão stays on the roof with Osa near the window.",
+     "mid": "Maverick cuts sight holes in Theater. Osa's shield fills the Penthouse window so she can watch the bed.",
+     "late": "Capitão burns the shared wall from the roof side or the window. Amaru enters Theater and plants. Nobody drops through the roof while Penthouse is held.",
+     "beat": "Defenders ignore the roof, hold Theater with three and leave Penthouse to gadgets.",
+     "planb": "Give up Theater, open the VIP Lounge wall and pinch Penthouse between that and the window.",
+     "why": "Amaru is fast, Maverick opens quietly, Iana checks corners, Osa gives a safe view and Capitão splits the rooms.",
+     "weak": "Few tools against traps on South Stairs.",
+     "good": "Defences with one anchor in each bomb room."
+    },
+    {
+     "id": "coastline-penthouse-theater-d-close-the-lobby",
+     "name": "Close Every Panel",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "beginner",
+     "level": 1,
+     "evidence": "original",
+     "refs": [],
+     "turns": [
+      {
+       "if": "If the lobby is lost",
+       "do": "Theater keeps only one player, near the shared wall."
+      },
+      {
+       "if": "If they open VIP Lounge",
+       "do": "Castle moves to Bathroom and holds the wall with Kaid."
+      }
+     ],
+     "say": [
+      "Lobby has two, floor is next.",
+      "Left panel is open, gas ready."
+     ],
+     "mistakes": [
+      "Valkyrie fighting three attackers for Main Lobby.",
+      "Castle closing the door your own roamer needs."
+     ],
+     "bans": [
+      {
+       "op": "kaid",
+       "swap": "mute",
+       "change": "Two jammers cover the panels, but a third panel stays open to a charge."
+      },
+      {
+       "op": "smoke",
+       "swap": "tachanka",
+       "change": "Fire at the breached panel. He needs a line to it from the shared wall."
+      }
+     ],
+     "team": [
+      {
+       "op": "kaid",
+       "role": "deny",
+       "also": "Theater panels",
+       "gear": "Barbed Wire",
+       "job": "Keep the South Hallway wall shut.",
+       "prep": "Throw one claw between two panels, keep the second for VIP Lounge.",
+       "early": "Stand by the shared wall, never behind the panels.",
+       "mid": "Replace a lost claw if it is quiet.",
+       "late": "Hold the hole from Penthouse.",
+       "say": "Two panels live, right one is dead.",
+       "alt": "bandit",
+       "swap": "Stand at the wall and answer the noise. Leave when they shoot through the door."
+      },
+      {
+       "op": "castle",
+       "role": "anchor",
+       "also": "Penthouse",
+       "gear": "Bulletproof Camera",
+       "job": "Close the window and hold Bathroom.",
+       "prep": "Panels on the Penthouse window and Theater door.",
+       "early": "Camera in Hall of Fame.",
+       "mid": "Stay between Bathroom and the bed.",
+       "late": "Swing the shared wall with Kaid.",
+       "say": "They break the window panel.",
+       "alt": "mira",
+       "swap": "Use a mirror toward VIP Lounge and let the window stay with a barricade."
+      },
+      {
+       "op": "jager",
+       "role": "projectile",
+       "also": "Theater corner",
+       "gear": "Observation Blocker",
+       "job": "Protect the Theater anchor spot from grenades.",
+       "prep": "Two devices in Theater, one at the shared wall.",
+       "early": "Hold the corner away from the panels.",
+       "mid": "Cross to Penthouse when boards break below.",
+       "late": "Return through the shared wall for the swing.",
+       "say": "Two grenades eaten, I'm crossing.",
+       "alt": "wamai",
+       "swap": "Nets work better after the breach. Hold one for the smokes."
+      },
+      {
+       "op": "smoke",
+       "role": "area",
+       "also": "Breached panel",
+       "gear": "Barbed Wire",
+       "job": "Stop anyone kneeling behind the panel.",
+       "prep": "Wire the top of South Stairs.",
+       "early": "Stay in Penthouse and hold your gas.",
+       "mid": "Throw one canister if they enter in a group.",
+       "late": "Use the rest on the plant.",
+       "say": "Gas on the plant, five seconds.",
+       "alt": "goyo",
+       "swap": "A canister inside the Theater panel burns the same place. Hide it from the floor below."
+      },
+      {
+       "op": "valkyrie",
+       "role": "intel",
+       "also": "Main Lobby delay",
+       "gear": "Nitro Cell",
+       "job": "Protect the floor early and give information.",
+       "prep": "Cameras in Main Lobby, VIP Lounge and South Hallway.",
+       "early": "Hold South Stairs with a view of the lobby.",
+       "mid": "Come up after the first contact.",
+       "late": "Nitro through the shared wall.",
+       "say": "Three through lobby, I'm coming up.",
+       "alt": "skopos",
+       "swap": "A shell stays in the lobby after you leave, but it is one view and not three."
+      }
+     ],
+     "basis": "Our plan. It uses the three soft panels of Theater, the VIP Lounge wall and the Penthouse hatch that RainbowReplays shows.",
+     "summary": "A slow, closed hold. All outer walls get metal, the shared wall stays open and one player keeps an eye on Main Lobby.",
+     "needs": "Five players who reinforce before they run away.",
+     "prep": "Three panels on South Hallway, one on VIP Lounge, one on the hatch. Castle closes the Penthouse window and the Theater door.",
+     "early": "Valkyrie plays Main Lobby with South Stairs at her back. Four are on site.",
+     "mid": "Fight the breach from the side. Jäger's devices save the Theater corner.",
+     "late": "Smoke stops the plant and Penthouse swings through the shared wall.",
+     "beat": "Attackers take their time, open two panels and burn the shared wall.",
+     "planb": "Stay in Penthouse with four and retake Theater through the shared wall.",
+     "why": "Kaid and Castle close the rooms, Jäger covers grenades, Smoke holds the plant, Valkyrie reads the lobby.",
+     "weak": "Gives VIP Lounge away nearly for free.",
+     "good": "Teams that depend on a fast hallway breach."
+    },
+    {
+     "id": "coastline-penthouse-theater-d-vip-handshake",
+     "name": "VIP Handshake",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "ranked",
+     "level": 2,
+     "evidence": "ranked",
+     "refs": [
+      "rr-coast-tactics"
+     ],
+     "turns": [
+      {
+       "if": "If nobody comes to VIP Lounge",
+       "do": "Vigil goes along 2F Hallway and hits the South Hallway group from behind."
+      },
+      {
+       "if": "If the mirror is destroyed",
+       "do": "Everybody treats the VIP Lounge wall as open and Mira moves to Bathroom."
+      }
+     ],
+     "say": [
+      "Two on the outer wall, left one first.",
+      "VIP is gone, mirror still good."
+     ],
+     "mistakes": [
+      "Vigil standing in the mirror's line, so Mira cannot help.",
+      "Bandit working on panels while the lobby floor is open under him."
+     ],
+     "bans": [
+      {
+       "op": "mira",
+       "swap": "maestro",
+       "change": "An Evil Eye in VIP Lounge does the seeing. The wall itself can then be opened."
+      },
+      {
+       "op": "vigil",
+       "swap": "oryx",
+       "change": "He can leave VIP Lounge through a soft wall but shows on drones."
+      }
+     ],
+     "team": [
+      {
+       "op": "mira",
+       "role": "anchor",
+       "also": "Penthouse mirror",
+       "gear": "Proximity Alarm",
+       "job": "See VIP Lounge and call every step in it.",
+       "prep": "Mirror in the wall to VIP Lounge, second one in a Theater panel facing South Hallway.",
+       "early": "Alarm at the Bathroom door.",
+       "mid": "Call the seats while Vigil fights.",
+       "late": "Hold the shared wall after the mirror is gone.",
+       "say": "One by the outer wall, crouched.",
+       "alt": "echo",
+       "swap": "A Yokai in VIP Lounge shows the same room and can stop a breacher."
+      },
+      {
+       "op": "vigil",
+       "role": "roam",
+       "also": "VIP Lounge",
+       "gear": "Bulletproof Camera",
+       "job": "Fight the climb and come back alive.",
+       "prep": "Camera at the outer wall facing DJ Booth.",
+       "early": "Wait in Hall of Fame until Mira calls.",
+       "mid": "Shoot one attacker, then fall back through Hall of Fame.",
+       "late": "Swing from Penthouse on Mira's call.",
+       "say": "One down in VIP, leaving.",
+       "alt": "caveira",
+       "swap": "She can wait closer because she is quiet, but she loses straight fights at the wall."
+      },
+      {
+       "op": "bandit",
+       "role": "deny",
+       "also": "South Hallway panels",
+       "gear": "Barbed Wire",
+       "job": "Stop the Theater breach.",
+       "prep": "One battery per reinforced panel you can reach.",
+       "early": "Watch Main Lobby's sound while you wait.",
+       "mid": "Trick one charge and move away.",
+       "late": "Hold the Theater side of the shared wall.",
+       "say": "Charge on the left panel stopped.",
+       "alt": "kaid",
+       "swap": "Fewer panels, no need to stand there. You can help Azami in the lobby."
+      },
+      {
+       "op": "azami",
+       "role": "flex",
+       "also": "Lobby stairs, then patches",
+       "gear": "Impact Grenade",
+       "job": "Delay the lobby and close openings later.",
+       "prep": "Barrier on South Stairs as cover.",
+       "early": "Hold the lobby from above the stairs.",
+       "mid": "Come up and close the VIP Lounge wall if it opens.",
+       "late": "Block the breach line behind the planter. Keep the shared wall open for your own swing.",
+       "say": "VIP hole is closed, use the shared wall.",
+       "alt": "castle",
+       "swap": "Panels before the round only. Put them on the Hall of Fame door and the Theater door."
+      },
+      {
+       "op": "thunderbird",
+       "role": "support",
+       "also": "Bathroom",
+       "gear": "Deployable Shield",
+       "job": "Keep the Penthouse group healthy.",
+       "prep": "Station in Bathroom, another by the shared wall.",
+       "early": "Shield at the Penthouse entrance side.",
+       "mid": "Hold Hall of Fame's side when Vigil leaves.",
+       "late": "Swing with Mira.",
+       "say": "Station is ready in Bathroom.",
+       "alt": "doc",
+       "swap": "Heal whoever you choose from a distance. Keep out of the first fight."
+      }
+     ],
+     "basis": "RainbowReplays' guide tells defenders to contest VIP Lounge and Main Lobby before falling back. The mirror and the five are ours.",
+     "summary": "Two defenders share VIP Lounge from two rooms. One sits inside, one looks through a mirror from Penthouse.",
+     "needs": "A mirror that is really watched and a VIP Lounge player who knows when to leave.",
+     "prep": "Mirror in the Penthouse wall toward VIP Lounge. Reinforce the outer VIP Lounge wall. Bandit takes South Hallway. A healing station stands in Bathroom.",
+     "early": "Vigil holds VIP Lounge or Hall of Fame. Azami watches Main Lobby from South Stairs.",
+     "mid": "When the climb starts, Mira calls and Vigil shoots. He leaves by Hall of Fame.",
+     "late": "Azami closes one opening. The rest fight around the shared wall.",
+     "beat": "Attackers skip VIP Lounge and use Main Lobby with South Hallway.",
+     "planb": "Swap Vigil to Main Lobby and let the mirror guard VIP Lounge alone.",
+     "why": "Mira and Vigil share one room, Bandit protects the other wall, Azami patches and Thunderbird repairs health.",
+     "weak": "The Theater floor is guarded by only one player.",
+     "good": "Teams that climb from DJ Booth every round."
+    },
+    {
+     "id": "coastline-penthouse-theater-d-lobby-ambush",
+     "name": "Lobby Ambush",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "coordinated",
+     "level": 3,
+     "evidence": "original",
+     "refs": [],
+     "turns": [
+      {
+       "if": "If nobody enters the lobby",
+       "do": "Send Ela up South Stairs behind the hallway group and keep Pulse below."
+      },
+      {
+       "if": "If the ambush kills one and costs one",
+       "do": "Stop hunting. Both sides are equal and the clock is yours."
+      }
+     ],
+     "say": [
+      "Breacher is looking up by the lobby wall, taking him.",
+      "Plant is above me, nitro in two."
+     ],
+     "mistakes": [
+      "Shooting a drone in Main Lobby during preparation.",
+      "The upstairs players sending help down through the hatch too early."
+     ],
+     "bans": [
+      {
+       "op": "pulse",
+       "swap": "valkyrie",
+       "change": "A camera under the Theater floor's edge shows the plant. Throw from Main Lobby in the same way."
+      },
+      {
+       "op": "mozzie",
+       "swap": "mute",
+       "change": "Jammers at the lobby doors stop drones but reveal that you care about the lobby."
+      }
+     ],
+     "team": [
+      {
+       "op": "pulse",
+       "role": "flex",
+       "also": "Main Lobby below Theater",
+       "gear": "Nitro Cell",
+       "job": "Find people through the ceiling and kill the plant.",
+       "prep": "Choose a corner where no drone hole points at you.",
+       "early": "Watch heartbeats at the lobby doors.",
+       "mid": "Read Theater from below and call it.",
+       "late": "Throw the nitro under the planter.",
+       "say": "Two above me by the hallway panels.",
+       "alt": "solis",
+       "swap": "She reads their devices instead. The defuser shows, the player does not."
+      },
+      {
+       "op": "ela",
+       "role": "roam",
+       "also": "Security Room side",
+       "gear": "Deployable Shield",
+       "job": "Kill the soft breacher in the lobby.",
+       "prep": "Mine at the main door and at South Stairs.",
+       "early": "Hide behind a corner and wait for the stun.",
+       "mid": "Push the stunned player, then relocate.",
+       "late": "Use South Stairs for the late swing.",
+       "say": "He's stunned at the main door.",
+       "alt": "fenrir",
+       "swap": "Fear mines must be activated. Agree who is watching the door."
+      },
+      {
+       "op": "mozzie",
+       "role": "intel",
+       "also": "Drones and lobby doors",
+       "gear": "Impact Grenade",
+       "job": "Steal drones before they see the ambush.",
+       "prep": "Pest at the lobby door and on South Stairs.",
+       "early": "Drive a captured drone to DJ Booth or Ruins.",
+       "mid": "Tell the pair which door is used.",
+       "late": "Hold Theater by the shared wall.",
+       "say": "Got one drone, they're all at the front.",
+       "alt": "mute",
+       "swap": "You block drones but no longer see where the group stands."
+      },
+      {
+       "op": "frost",
+       "role": "anchor",
+       "also": "Penthouse",
+       "gear": "Deployable Shield",
+       "job": "Hold Penthouse and punish the window.",
+       "prep": "Mats below the Penthouse window and a lobby window.",
+       "early": "Shield by Bathroom.",
+       "mid": "Watch the VIP Lounge wall.",
+       "late": "Swing the shared wall after the nitro.",
+       "say": "Someone stepped on the lobby mat.",
+       "alt": "thorn",
+       "swap": "A shell gives time to escape, so listen and shoot at once."
+      },
+      {
+       "op": "kapkan",
+       "role": "anchor2",
+       "also": "Theater",
+       "gear": "Barbed Wire",
+       "job": "Hold Theater and tax each lobby door.",
+       "prep": "Traps on the lobby doors and the South Hallway door.",
+       "early": "Wire South Stairs.",
+       "mid": "Move off broken boards and stay near the shared wall.",
+       "late": "Shoot along the panels when they breach.",
+       "say": "Trap went off at the front, he's hurt.",
+       "alt": "lesion",
+       "swap": "Mines can be added later when you see which door they use."
+      }
+     ],
+     "basis": "Our plan. It comes from the soft Theater floor and the Penthouse hatch in RainbowReplays' site data.",
+     "summary": "Attackers need Main Lobby to open the floor. Fill it with traps and wait there with two hidden players.",
+     "needs": "Silence at the start. If the first drone sees the pair, the plan is over.",
+     "prep": "Traps at the lobby doors, a mat below a window, one pest near South Stairs. Leave the Penthouse hatch soft. Reinforce the Theater panels anyway.",
+     "early": "Pulse and Ela hide near Security Room and South Stairs. The other three stay deep upstairs.",
+     "mid": "Hit the soft breacher as he looks up. Leave by South Stairs or trade him and hide again.",
+     "late": "Pulse stays below the plant with a nitro cell. The upstairs trio swings after it.",
+     "beat": "Attackers clear the lobby with a scan and two grenades before anyone walks in.",
+     "planb": "Come up at once and hold a normal site with the nitro saved for the shared wall.",
+     "why": "Kapkan and Frost catch entries, Mozzie controls drones, Ela and Pulse finish the work.",
+     "weak": "No wall denial and nobody in VIP Lounge.",
+     "good": "Teams that send a lone soft breacher below."
+    }
+   ]
+  },
+  {
+   "id": "coastline-hookah-billiards",
+   "name": "Hookah Lounge / Billiards Room",
+   "floor": "2F",
+   "rooms": [
+    "Hookah Lounge",
+    "Billiards Room"
+   ],
+   "overview": "This is the corner site with the most glass on the map. Attackers can look in from Hookah Deck and Balcony at any moment, and the floor below both rooms is nearly all soft. Defenders survive by staying off the outside lines and by keeping a grip on Aquarium, 2F Hallway and the bars below.",
+   "key": [
+    "Aquarium. Its wall and door open Billiards Room, and it is the main hard breach side.",
+    "2F Hallway. Two soft panels of Hookah Lounge face it, and it is where both teams die most often in uploaded replays.",
+    "Hookah Deck. It looks into Hookah Lounge and across to the hallway behind it.",
+    "Balcony. It gives a direct shot into Billiards Room and behind its bar.",
+    "North Stairs. Defenders use them to swing 2F Hallway, and attackers need them closed.",
+    "Blue Bar, Office and Sunrise Bar below. Soft floors make cover on this site unsafe once these rooms are lost."
+   ],
+   "attack": {
+    "mistakes": [
+     "Three players on ropes and nobody in Aquarium.",
+     "Standing in 2F Hallway where Hookah Deck, North Stairs and the site all see the same spot.",
+     "Breaking the Hookah Lounge hatch without somebody holding Sunrise Bar."
+    ],
+    "counter": [
+     {
+      "if": "If a shield covers the bar in Billiards Room",
+      "do": "Open the floor behind it from Office or Blue Bar."
+     },
+     {
+      "if": "If defenders peek the glass at the start",
+      "do": "Wait one metre lower. Let them show themselves twice, then answer from a new spot."
+     },
+     {
+      "if": "If North Stairs is full of gadgets",
+      "do": "Do not pay for it. Close the top with Trax or an airjab and work in Aquarium."
+     }
+    ],
+    "plan": "Win Aquarium and 2F Hallway from inside while one or two players keep the glass busy. Open Billiards Room from Aquarium, or empty Hookah Lounge from below. Plant where the outside player can already see.",
+    "intel": "One drone in Aquarium, one in 2F Hallway. Save a later one for Sunrise Bar, because a defender on North Stairs or below is the usual surprise.",
+    "entry": "Climb to Hookah Deck or Balcony for the outside angle. The inside group enters Aquarium, or takes VIP Lounge and steps into 2F Hallway from there. Never jump through the Hookah Lounge glass first.",
+    "utility": "Defenders put shields and grenade catchers near the bar in Billiards Room and on Hookah Lounge couches. Break them from Balcony or from below before the breach.",
+    "breach": "The Aquarium wall to Billiards Room is the main one. The Hookah Lounge panels in 2F Hallway are second and help cut off North Stairs.",
+    "vertical": "Office and Blue Bar reach the Billiards Room floor. Sunrise Bar reaches most of the Hookah Lounge floor and its hatch. A few boards broken behind the bar change the whole hold.",
+    "flank": "Trap North Stairs first. Aquarium has its own hallway door, and roamers reach it by way of South Hallway.",
+    "time": "Aquarium by 2:05 and 2F Hallway by 1:35. Floor or breach by 1:10. Plant with at least 35 seconds left.",
+    "plant": "Billiards Room behind the breach on the Aquarium side, watched from Balcony. In Hookah Lounge, plant where Hookah Deck can see it.",
+    "post": "Go outside. Hookah Deck and Balcony are strong seats after the plant because a defender must stand in the light to disable.",
+    "switch": "If Aquarium holds after two tries, leave one player there and open the Hookah Lounge panels in the hallway.",
+    "solo": "Watch Billiards Room from Balcony and call who leaves the bar. If you prefer to be inside, trap North Stairs."
+   },
+   "defend": {
+    "walls": [
+     {
+      "what": "Billiards Room wall to Aquarium",
+      "why": "It is the main breach and needs metal plus denial.",
+      "who": "Breach denial"
+     },
+     {
+      "what": "Hookah Lounge walls to 2F Hallway",
+      "why": "They stop a second breach and give a safe back for the Hookah Lounge anchor.",
+      "who": "Hookah Lounge anchor"
+     },
+     {
+      "what": "The soft outer wall on the Courtyard side",
+      "why": "Close it if you anchor beside it, so nobody opens a line from the yard.",
+      "who": "Site support"
+     }
+    ],
+    "mistakes": [
+     "Challenging Balcony and Hookah Deck again and again with a shotgun or from the same place.",
+     "Putting all five on the second floor and hearing the floor go twenty seconds later.",
+     "Holding 2F Hallway without a wall behind you."
+    ],
+    "adapt": [
+     {
+      "if": "If they own both decks",
+      "do": "Barricade again, crouch and play only the shared wall and the bar."
+     },
+     {
+      "if": "If Aquarium falls",
+      "do": "Hallway player steps back to North Stairs and Billiards Room anchor leaves the wall side."
+     },
+     {
+      "if": "If Office or Blue Bar is entered",
+      "do": "Send the bar pair at that player, not one after another."
+     },
+     {
+      "if": "If they breach the hallway side first",
+      "do": "Billiards Room is the safer half. Move the hold there and swing the shared wall."
+     }
+    ],
+    "plan": "Hold the inside, not the glass. Keep Aquarium and 2F Hallway for as long as possible, protect one floor below, and link the two rooms so either anchor can leave.",
+    "openings": "Open the soft wall between Hookah Lounge and Billiards Room. It is the only way to help each other without stepping into the hallway.",
+    "hatches": "The Hookah Lounge hatch drops into Sunrise Bar. Reinforce it if nobody plays downstairs. Keep it soft if you have a pair in the bars.",
+    "vertical": "Nearly every board under you is soft. Furniture is no cover against Blue Bar and Office. Change places when the first board breaks.",
+    "intel": "Cameras in Aquarium, 2F Hallway and Sunrise Bar. Outside, a view over Balcony tells you when it is safe to cross Billiards Room.",
+    "deny": "Denial goes on the Aquarium wall. A device in 2F Hallway is worth it only if the panels are reinforced.",
+    "area": "Slow Aquarium and the top of North Stairs. Do not waste traps on the glass, because attackers rarely enter there first.",
+    "roam": "North Stairs, Sunrise Bar and 2F Hallway form a small loop. It protects the floor and the hallway at once.",
+    "anchor": "Sit at the low side of the bar in Billiards Room or in the Hookah Lounge corner toward the shared wall. Both must be out of the window lines.",
+    "late": "Smoke or fire on the plant, plus a swing from North Stairs. Attackers will be outside, so do not run past the glass.",
+    "retake": "Enter by 2F Hallway and the shared wall. Close or block the outside view first, then disable.",
+    "solo": "Play Aquarium with an exit through Billiards Room. Call the first drone, delay and come home."
+   },
+   "ops": {
+    "attack": [
+     {
+      "op": "thatcher",
+      "why": "He clears the Aquarium wall while the breacher stands ready."
+     },
+     {
+      "op": "hibana",
+      "why": "She opens the Hookah Lounge hatch or a hallway panel from cover."
+     },
+     {
+      "op": "glaz",
+      "why": "From Hookah Deck he sees through smoke into the lounge."
+     },
+     {
+      "op": "buck",
+      "why": "Office below lets him reach players behind the Billiards Room bar."
+     },
+     {
+      "op": "osa",
+      "why": "Clear shields on Balcony turn a weak peek into a seat."
+     },
+     {
+      "op": "jackal",
+      "why": "The roam loop by North Stairs leaves prints everywhere."
+     }
+    ],
+    "defend": [
+     {
+      "op": "bandit",
+      "why": "One battery on the Aquarium wall costs attackers their best minute."
+     },
+     {
+      "op": "mira",
+      "why": "A mirror toward Aquarium lets you shoot without facing the glass."
+     },
+     {
+      "op": "jager",
+      "why": "He keeps the bar shield alive against grenades from Balcony."
+     },
+     {
+      "op": "castle",
+      "why": "Panels on the outside openings take away the sniping lines."
+     },
+     {
+      "op": "melusi",
+      "why": "Banshees in 2F Hallway hold attackers in the crossfire by North Stairs."
+     },
+     {
+      "op": "lesion",
+      "why": "Mines in Sunrise Bar and Office report anyone working below."
+     }
+    ]
+   },
+   "audio": [
+    {
+     "hear": "A barricade breaking on Balcony",
+     "means": "Somebody is looking at Billiards Room from outside.",
+     "do": "Crouch behind the bar and do not cross the room."
+    },
+    {
+     "hear": "Boards breaking below the bar",
+     "means": "Office or Blue Bar is lost and the floor is opening.",
+     "do": "Leave through the shared wall and call the bar pair."
+    },
+    {
+     "hear": "Steps in Aquarium",
+     "means": "The breach side is being cleared.",
+     "do": "Denial player gets ready. Someone checks the hallway door of Aquarium for a late entry."
+    },
+    {
+     "hear": "Someone running up North Stairs",
+     "means": "Your own flanker or an attacker who cleared Sunrise Bar.",
+     "do": "Ask for the flanker's place before you shoot."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Which room holds the main breach into Billiards Room?",
+     "options": [
+      "Aquarium",
+      "Sunrise Bar",
+      "Hall of Fame",
+      "VIP Lounge"
+     ],
+     "right": 0,
+     "why": "Aquarium shares a soft wall and a door with Billiards Room."
+    },
+    {
+     "q": "A defender hides behind the bar in Billiards Room. From where can you open the floor under that spot?",
+     "options": [
+      "Kitchen",
+      "Main Lobby",
+      "Sunrise Bar",
+      "Office or Blue Bar"
+     ],
+     "right": 3,
+     "why": "Office and Blue Bar are below Billiards Room. Sunrise Bar is below Hookah Lounge."
+    },
+    {
+     "q": "Where does the Hookah Lounge hatch land?",
+     "options": [
+      "Blue Bar",
+      "Sunrise Bar",
+      "Pool Entrance",
+      "Courtyard"
+     ],
+     "right": 1,
+     "why": "It drops into Sunrise Bar."
+    },
+    {
+     "q": "Why should the wall between the bomb rooms be open?",
+     "options": [
+      "It gives a view of Ruins",
+      "It protects the hatch",
+      "It is the only link that avoids the outer hallway",
+      "It stops shots from below"
+     ],
+     "right": 2,
+     "why": "Without it the anchors must step out into 2F Hallway to help each other."
+    },
+    {
+     "q": "Across all Coastline sites, where do defenders die most in uploaded replays?",
+     "options": [
+      "Behind the bar in Billiards Room",
+      "2F Hallway",
+      "North Stairs",
+      "Aquarium"
+     ],
+     "right": 1,
+     "why": "SiegeIQ shows 2F Hallway first, mostly shot from Hookah Deck."
+    }
+   ],
+   "sense": [
+    {
+     "side": "attack",
+     "state": "1:15 left, five against four. Aquarium is yours and the wall is open. One defender sits behind the bar, one is in Hookah Lounge, two were last heard on North Stairs.",
+     "ask": "What do you spend next?",
+     "options": [
+      {
+       "do": "Close the Billiards Room door to 2F Hallway, then plant",
+       "good": "The plant faces only the bar and the shared wall.",
+       "bad": "You give the two roamers ten seconds to move.",
+       "mark": 3
+      },
+      {
+       "do": "Send two below to open the floor under the bar",
+       "good": "It removes the best defender on the site.",
+       "bad": "They may run into the North Stairs pair.",
+       "mark": 2
+      },
+      {
+       "do": "Plant at once with cover from Balcony",
+       "good": "You have numbers and an outside gun.",
+       "bad": "The hallway pair reaches you before the plant ends.",
+       "mark": 2
+      },
+      {
+       "do": "Push Hookah Lounge through the glass",
+       "good": "Hits the lone defender there.",
+       "bad": "The entry is exposed and far from your open wall.",
+       "mark": 0
+      }
+     ],
+     "more": "Whether the North Stairs pair is still upstairs or down in Sunrise Bar.",
+     "flip": "If North Stairs was already trapped, the direct plant would be best."
+    },
+    {
+     "side": "defend",
+     "state": "1:50 left, five against five. You hold Aquarium. A drone saw you, one attacker breaks a barricade on Balcony, another is heard on Rooftop.",
+     "ask": "What now?",
+     "options": [
+      {
+       "do": "Change to another corner of Aquarium and stay",
+       "good": "They must use time or a grenade on you.",
+       "bad": "Balcony may cut off your way home.",
+       "mark": 3
+      },
+      {
+       "do": "Return to Billiards Room",
+       "good": "You keep five players near the site.",
+       "bad": "The breach side is free very early.",
+       "mark": 2
+      },
+      {
+       "do": "Leave by South Hallway and come back along 2F Hallway",
+       "good": "You stay hard to find and can flank the breach.",
+       "bad": "A long walk while the site is a player short.",
+       "mark": 2
+      },
+      {
+       "do": "Shoot the Balcony player through the site",
+       "good": "He may be careless.",
+       "bad": "You face the light and he has a teammate on the roof.",
+       "mark": 1
+      }
+     ],
+     "more": "The number of attackers inside. If nobody has entered the building, you have more time.",
+     "flip": "If your denial player was not yet at the wall, staying longer would be worth the risk."
+    }
+   ],
+   "strategies": [
+    {
+     "id": "coastline-hookah-billiards-a-aqua-wall",
+     "name": "Aqua Wall",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "beginner",
+     "level": 1,
+     "evidence": "ranked",
+     "refs": [
+      "siterep-coast-2f"
+     ],
+     "turns": [
+      {
+       "if": "If the wall is a mirror",
+       "do": "Stay out of its view and enter by the hallway panels of Hookah Lounge."
+      },
+      {
+       "if": "If the bar anchor does not move",
+       "do": "Sledge frags the bar from Balcony before the plant."
+      }
+     ],
+     "say": [
+      "Aqua clear, wall in ten.",
+      "Bar is fragged, plant on our side."
+     ],
+     "mistakes": [
+      "Everybody watching the wall while a roamer enters Aquarium from the hallway.",
+      "Planting deep behind the bar where Balcony cannot help."
+     ],
+     "bans": [
+      {
+       "op": "ace",
+       "swap": "thermite",
+       "change": "He must stand at the wall for longer. Thatcher should clear and then guard him."
+      },
+      {
+       "op": "thatcher",
+       "swap": "kali",
+       "change": "Her lance works from across Aquarium. She should not lead into the room."
+      }
+     ],
+     "team": [
+      {
+       "op": "ace",
+       "role": "breach",
+       "also": "Aquarium wall and plant",
+       "gear": "Stun Grenade",
+       "job": "Open the wall and plant behind it.",
+       "prep": "Look for denial on the Billiards Room side.",
+       "early": "Stay two steps behind the entry pair.",
+       "mid": "Throw S.E.L.M.A.s when Thatcher calls it.",
+       "late": "Flash the bar, enter and plant left or right of the hole.",
+       "say": "Wall open, flashing the bar.",
+       "alt": "hibana",
+       "swap": "Two sets of pellets make a hole tall enough to walk through."
+      },
+      {
+       "op": "thatcher",
+       "role": "support",
+       "also": "Wall clear",
+       "gear": "Claymore",
+       "job": "Find and switch off the device on the wall.",
+       "prep": "Mark the anchor behind the wall with a drone.",
+       "early": "Put a claymore at the entrance you used.",
+       "mid": "Scan the wall, shoot the EMP and tell Ace.",
+       "late": "Hold the hole with a rifle.",
+       "say": "Battery is off, throw now.",
+       "alt": "twitch",
+       "swap": "Drive the shock drone through the door between Aquarium and Billiards Room."
+      },
+      {
+       "op": "sledge",
+       "role": "second",
+       "also": "Aquarium fight and grenades",
+       "gear": "Frag Grenade",
+       "job": "Trade for Finka, then clear the bar.",
+       "prep": "Drone the Aquarium corners.",
+       "early": "Open a second entrance in a soft wall.",
+       "mid": "Move to Balcony when the wall is open.",
+       "late": "Frag behind the bar and hold the shared wall.",
+       "say": "Frag behind bar in two.",
+       "alt": "ash",
+       "swap": "One round breaks the shield at the bar. No grenade remains to move the player."
+      },
+      {
+       "op": "nomad",
+       "role": "flank",
+       "also": "Hallway door of Aquarium",
+       "gear": "Stun Grenade",
+       "job": "Keep roamers out of Aquarium during the breach.",
+       "prep": "Check South Hallway and the hallway by Aquarium.",
+       "early": "Set an airjab at the hallway door of Aquarium.",
+       "mid": "Second one where South Hallway arrives.",
+       "late": "Hold that door until the plant is down.",
+       "say": "Both airjabs still there, our back is safe.",
+       "alt": "gridlock",
+       "swap": "Trax cover the whole doorway. Throw them without stepping out."
+      },
+      {
+       "op": "finka",
+       "role": "entry",
+       "also": "First into Aquarium",
+       "gear": "Smoke Grenade",
+       "job": "Start the fight with a boost and win Aquarium.",
+       "prep": "Count the defenders in Aquarium.",
+       "early": "Boost, enter and clear left.",
+       "mid": "Hold the door between Aquarium and Billiards Room.",
+       "late": "Smoke the Billiards Room door to 2F Hallway.",
+       "say": "Boost up, entering Aqua.",
+       "alt": "lion",
+       "swap": "Scan while Sledge enters. He should then go first."
+      }
+     ],
+     "basis": "SiteRep's plan for this site also works from Aquarium. The team, clock and simple jobs are ours.",
+     "summary": "Four players take Aquarium and open the big wall. One player keeps Balcony honest.",
+     "needs": "A trap at the hallway door of Aquarium and enough patience to clear the wall first.",
+     "prep": "Drones in Aquarium and Billiards Room. The breach pair stays behind the entry pair.",
+     "early": "Finka and Sledge clear Aquarium. Nomad holds the hallway door behind them. Ace and Thatcher follow.",
+     "mid": "Thatcher switches off the denial, Ace opens the wall. Sledge goes to Balcony or uses grenades.",
+     "late": "Ace plants on the Aquarium side of Billiards Room. The rest stand in Aquarium and Balcony.",
+     "beat": "Defenders delay for long in Aquarium, then return through its hallway door as the charge goes off.",
+     "planb": "Hold Aquarium with two and go along 2F Hallway to open a Hookah Lounge panel.",
+     "why": "Finka and Sledge win Aquarium, Ace and Thatcher open the wall, Nomad guards their backs.",
+     "weak": "Nobody looks after the floor below.",
+     "good": "Teams that watch the glass more than the inside."
+    },
+    {
+     "id": "coastline-hookah-billiards-a-bars-below",
+     "name": "Bars Below",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "ranked",
+     "level": 2,
+     "evidence": "ranked",
+     "refs": [
+      "rr-coast-tactics",
+      "gamersdecide-buck"
+     ],
+     "turns": [
+      {
+       "if": "If two roamers defend Sunrise Bar",
+       "do": "Fight there with four. The site above cannot help quickly."
+      },
+      {
+       "if": "If the anchors go to Aquarium",
+       "do": "Montagne takes Hookah Lounge at once and the plant goes early."
+      }
+     ],
+     "say": [
+      "Bar floor open, he goes to Hookah.",
+      "Monty on top of North Stairs, come up."
+     ],
+     "mistakes": [
+      "Buck emptying his shells under Billiards Room when the plant is in Hookah Lounge.",
+      "Coming up the stairs in a line behind the shield."
+     ],
+     "bans": [
+      {
+       "op": "buck",
+       "swap": "zofia",
+       "change": "Impact rounds make two holes from below. Spend one under the bar and one under the couches."
+      },
+      {
+       "op": "montagne",
+       "swap": "blackbeard",
+       "change": "He can clear stairs and shoot, but cannot stand still in front of three guns."
+      }
+     ],
+     "team": [
+      {
+       "op": "buck",
+       "role": "vertical",
+       "also": "Boards under both rooms",
+       "gear": "Claymore",
+       "job": "Make the bar and couches unsafe from below.",
+       "prep": "Find the line of the bar with your drone.",
+       "early": "Clear Office with Hibana.",
+       "mid": "Shoot under the bar, then move to Sunrise Bar.",
+       "late": "Cover the plant through the Hookah Lounge floor.",
+       "say": "Under the bar is open, he's running.",
+       "alt": "ash",
+       "swap": "Two rounds, two holes. Choose the bar first and the couches second."
+      },
+      {
+       "op": "hibana",
+       "role": "breach",
+       "also": "Hatch and plant",
+       "gear": "Stun Grenade",
+       "job": "Open the hatch or a panel and plant in Hookah Lounge.",
+       "prep": "See if the hatch is metal.",
+       "early": "Trade for Buck in Office.",
+       "mid": "Open the hatch from Sunrise Bar when called.",
+       "late": "Follow Montagne upstairs and plant.",
+       "say": "Hatch is gone, going up.",
+       "alt": "thermite",
+       "swap": "He needs to come up to the hallway panels. Do that behind Montagne."
+      },
+      {
+       "op": "flores",
+       "role": "support",
+       "also": "Shield and gadget clear",
+       "gear": "Claymore",
+       "job": "Destroy the shield at the bar and catchers in the lounge.",
+       "prep": "Remember where the shields stand.",
+       "early": "Stay outside and send a Ratero through a drone hole.",
+       "mid": "Use the second one when Buck starts.",
+       "late": "Hold Hookah Deck for the plant.",
+       "say": "Shield at the bar is broken.",
+       "alt": "zofia",
+       "swap": "Impact rounds from Balcony do it, but you must show yourself."
+      },
+      {
+       "op": "jackal",
+       "role": "clear",
+       "also": "Sunrise Bar and North Stairs",
+       "gear": "Smoke Grenade",
+       "job": "Find the loop players and stop them.",
+       "prep": "Follow the drone feed from North Stairs.",
+       "early": "Read prints and clear Sunrise Bar before Montagne moves.",
+       "mid": "Stay under North Stairs.",
+       "late": "Smoke 2F Hallway toward VIP Lounge for the plant.",
+       "say": "Prints go up North Stairs, ten seconds old.",
+       "alt": "deimos",
+       "swap": "He sees the target move but gets seen as well. Bring Montagne."
+      },
+      {
+       "op": "montagne",
+       "role": "entry",
+       "also": "North Stairs",
+       "gear": "Impact EMP Grenade",
+       "job": "Take the top of North Stairs and hold it.",
+       "prep": "Drone the last steps for wire and traps.",
+       "early": "Cover the entrance to Sunrise Bar.",
+       "mid": "Go up slowly once the floor opens.",
+       "late": "Extend between the plant and 2F Hallway.",
+       "say": "I'm on top, two in front of me.",
+       "alt": "osa",
+       "swap": "Place a shield at the top step. It holds the place without a player."
+      }
+     ],
+     "basis": "GamersDecide describes shooting up from Office and Sunrise Bar into this site. RainbowReplays gives the same rooms. The team and the plant are ours.",
+     "summary": "Take the bars, make the bar and the couches unsafe, and plant in Hookah Lounge when the anchors leave.",
+     "needs": "Two minutes of calm work downstairs and one shield or gun at the top of North Stairs.",
+     "prep": "Drones in Sunrise Bar, Blue Bar and Office. Note who leaves the site for North Stairs.",
+     "early": "Jackal and Montagne clear Sunrise Bar. Buck and Hibana take Office. Flores stays outside with drones.",
+     "mid": "Buck opens boards under the bar. Hibana opens the hatch from below or shoots the hallway panels later.",
+     "late": "Montagne walks up North Stairs. Hibana plants in Hookah Lounge while Buck covers from Sunrise Bar.",
+     "beat": "Defenders win one duel in Sunrise Bar and take away half the plan.",
+     "planb": "Leave Buck and Jackal below and enter by Hookah Deck with the others.",
+     "why": "Buck and Hibana open floor and hatch, Flores removes shields, Jackal hunts and Montagne leads the stairs.",
+     "weak": "Slow. Aquarium stays with the defenders.",
+     "good": "Teams that keep five upstairs behind furniture."
+    },
+    {
+     "id": "coastline-hookah-billiards-a-deck-and-stairs",
+     "name": "Deck and Hallway",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "coordinated",
+     "level": 3,
+     "evidence": "original",
+     "refs": [],
+     "turns": [
+      {
+       "if": "If defenders shoot the deck shields",
+       "do": "Let them waste time and open the panel ten seconds earlier."
+      },
+      {
+       "if": "If the hallway is lost",
+       "do": "Glaz and Osa hold the glass and the rest climb to Balcony for Billiards Room."
+      }
+     ],
+     "say": [
+      "Hallway clear to North Stairs, panel next.",
+      "Smoke on couches, Glaz only."
+     ],
+     "mistakes": [
+      "Osa entering the room in front of Glaz.",
+      "Throwing smoke where your own hallway group needs to see."
+     ],
+     "bans": [
+      {
+       "op": "glaz",
+       "swap": "kali",
+       "change": "The rifle still holds the deck. Do not smoke the lounge, because she cannot see through it."
+      },
+      {
+       "op": "ying",
+       "swap": "zofia",
+       "change": "She stuns through the panel. Dive in right after, since it lasts a shorter time."
+      }
+     ],
+     "team": [
+      {
+       "op": "osa",
+       "role": "support",
+       "also": "Deck seat",
+       "gear": "Impact EMP Grenade",
+       "job": "Give the deck a safe window into the lounge.",
+       "prep": "Look which barricade opens the best angle.",
+       "early": "Fix a shield at the glass on Hookah Deck.",
+       "mid": "Keep the couches under your gun.",
+       "late": "Throw the EMP into the lounge before Thermite breaches.",
+       "say": "Shield up, couches covered.",
+       "alt": "blackbeard",
+       "swap": "He holds the angle in short peeks and must step back to rest."
+      },
+      {
+       "op": "glaz",
+       "role": "intel",
+       "also": "Smoke seer",
+       "gear": "Frag Grenade",
+       "job": "Shoot anyone who moves in the smoke.",
+       "prep": "Agree on the smoke line.",
+       "early": "Watch 2F Hallway through the lounge glass.",
+       "mid": "Call when nobody holds the couches.",
+       "late": "Fire through the smoke during the plant.",
+       "say": "Couches empty, one at the shared wall.",
+       "alt": "capitao",
+       "swap": "He burns the shared wall from the deck instead. He sees nothing in smoke."
+      },
+      {
+       "op": "thermite",
+       "role": "breach",
+       "also": "Lounge panel in 2F Hallway",
+       "gear": "Stun Grenade",
+       "job": "Open Hookah Lounge from the hallway.",
+       "prep": "Check the panel closest to North Stairs.",
+       "early": "Follow Solid Snake and keep behind him.",
+       "mid": "Put the charge on the farther panel.",
+       "late": "Hold 2F Hallway toward VIP Lounge.",
+       "say": "Panel on the left goes in three.",
+       "alt": "maverick",
+       "swap": "He cuts a low line in silence. Start as soon as North Stairs are closed."
+      },
+      {
+       "op": "ying",
+       "role": "second",
+       "also": "Blind and plant",
+       "gear": "Smoke Grenade",
+       "job": "Blind the lounge and plant near the glass.",
+       "prep": "Look for grenade catchers inside.",
+       "early": "Hold the VIP Lounge door behind the group.",
+       "mid": "Roll candelas through the new hole.",
+       "late": "Smoke, enter and plant in view of the deck.",
+       "say": "Two candelas in, close your eyes.",
+       "alt": "sens",
+       "swap": "A light wall hides the plant from Billiards Room but blinds nobody."
+      },
+      {
+       "op": "solid-snake",
+       "role": "entry",
+       "also": "Hallway lead",
+       "gear": "Stun Grenade",
+       "job": "Lead 2F Hallway with radar.",
+       "prep": "Watch who moves into North Stairs in preparation.",
+       "early": "Clear VIP Lounge and look into 2F Hallway.",
+       "mid": "Use the radar near North Stairs, then the gun.",
+       "late": "Claim the top of North Stairs.",
+       "say": "Two on North Stairs, none in Aqua.",
+       "alt": "jackal",
+       "swap": "Prints tell you where they went, not where they stand. Go slower."
+      }
+     ],
+     "basis": "Our plan. It uses the outside lines and hallway panels shown by RainbowReplays and the death map on SiegeIQ.",
+     "summary": "Two players own Hookah Deck behind clear shields. Three come through the hallway and open the lounge from the back.",
+     "needs": "Strict rules about smoke. Only one player looks through it.",
+     "prep": "Drones in Hookah Lounge and 2F Hallway. Agree on a smoke line inside Hookah Lounge.",
+     "early": "Osa builds a seat on Hookah Deck, Glaz joins. The others enter VIP Lounge from DJ Booth.",
+     "mid": "Solid Snake moves along 2F Hallway with radar. Ying waits in the VIP Lounge door.",
+     "late": "Thermite opens a Hookah Lounge panel. Candelas and smoke enter from two sides. Ying plants.",
+     "beat": "Defenders drop to Sunrise Bar and retake through the floor and North Stairs.",
+     "planb": "Turn the deck pair to Balcony and plant in Billiards Room from the shared wall.",
+     "why": "Osa and Glaz control the glass, Snake reads North Stairs, Thermite opens and Ying blinds.",
+     "weak": "Very little against a floor attack from below.",
+     "good": "Anchors who look at Aquarium only."
+    },
+    {
+     "id": "coastline-hookah-billiards-d-counter-seat",
+     "name": "Counter Seat",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "beginner",
+     "level": 1,
+     "evidence": "original",
+     "refs": [],
+     "turns": [
+      {
+       "if": "If the floor opens",
+       "do": "Bar player goes to Hookah Lounge and Maestro calls the place below."
+      },
+      {
+       "if": "If the hallway side is breached",
+       "do": "Rook and Maestro hold the shared wall and Mira stays with Aquarium."
+      }
+     ],
+     "say": [
+      "Aqua wall still up, one on Balcony.",
+      "Floor under the bar, moving to Hookah."
+     ],
+     "mistakes": [
+      "Repairing a barricade while somebody aims at it.",
+      "Bandit staying at the wall when shots come from Office."
+     ],
+     "bans": [
+      {
+       "op": "mira",
+       "swap": "alibi",
+       "change": "Holograms at the glass draw shots and show the shooter. The Aquarium wall must be held by ear."
+      },
+      {
+       "op": "bandit",
+       "swap": "mute",
+       "change": "Jammers on the wall also stop drones from Aquarium. Pick them up if you move."
+      }
+     ],
+     "team": [
+      {
+       "op": "bandit",
+       "role": "deny",
+       "also": "Aquarium wall",
+       "gear": "Nitro Cell",
+       "job": "Stop the first breach.",
+       "prep": "Reinforce the wall and hide one battery at its edge.",
+       "early": "Stand by the bar side of the wall.",
+       "mid": "Answer the sound of a charge, then leave the line.",
+       "late": "Nitro toward the breach plant.",
+       "say": "One charge burned, one left for them.",
+       "alt": "kaid",
+       "swap": "Claw above the wall. You are free to help in Hookah Lounge."
+      },
+      {
+       "op": "mira",
+       "role": "anchor",
+       "also": "Bar and mirror",
+       "gear": "Proximity Alarm",
+       "job": "Hold Billiards Room through the mirror.",
+       "prep": "Mirror in the Aquarium wall, alarm by the hallway door.",
+       "early": "Call each step in Aquarium.",
+       "mid": "Duck behind the bar when Balcony opens.",
+       "late": "Shoot the planter through the mirror's side.",
+       "say": "Two in Aqua behind the wall.",
+       "alt": "azami",
+       "swap": "Barriers at the bar cover you from Balcony. You see nothing before the breach."
+      },
+      {
+       "op": "jager",
+       "role": "projectile",
+       "also": "Bar protection",
+       "gear": "Observation Blocker",
+       "job": "Keep grenades away from the bar.",
+       "prep": "Two devices by the bar, one by the couches.",
+       "early": "Stay below window height.",
+       "mid": "Hold the shared wall when Mira moves.",
+       "late": "Swing with Maestro on the plant.",
+       "say": "One device left at the bar.",
+       "alt": "wamai",
+       "swap": "Place the first net late, because the first grenades are often only a test."
+      },
+      {
+       "op": "rook",
+       "role": "shallow",
+       "also": "Aquarium delay",
+       "gear": "Proximity Alarm",
+       "job": "Spend a minute in Aquarium, then anchor the lounge.",
+       "prep": "Give out armour and open an exit.",
+       "early": "Hold a corner off the Balcony line.",
+       "mid": "Return through Billiards Room.",
+       "late": "Hold Hookah Lounge's hallway side.",
+       "say": "Leaving Aqua, two behind me.",
+       "alt": "doc",
+       "swap": "Heal the bar anchor and skip the long delay in Aquarium."
+      },
+      {
+       "op": "maestro",
+       "role": "anchor2",
+       "also": "Hookah Lounge and turrets",
+       "gear": "Impact Grenade",
+       "job": "See both plants through smoke.",
+       "prep": "One turret in Hookah Lounge, one above the bar.",
+       "early": "Anchor the lounge corner by the shared wall.",
+       "mid": "Burn drones and gadgets in 2F Hallway.",
+       "late": "Laser the planter, then swing.",
+       "say": "Planting by the breach, he's alone.",
+       "alt": "echo",
+       "swap": "Yokais stop the plant completely. Stay hidden in the lounge."
+      }
+     ],
+     "basis": "Our plan. It is built on the Aquarium wall, the shared wall and the outside lines shown by RainbowReplays and SiegeIQ.",
+     "summary": "A site hold behind the bar. One player denies the Aquarium wall, a mirror watches the breach and nobody plays with the glass.",
+     "needs": "Self-control. The glass stays closed and nobody looks outside.",
+     "prep": "Reinforce the Aquarium wall and both hallway panels. Open the shared wall. Mirror toward Aquarium.",
+     "early": "Bandit works on the wall. Rook delays in Aquarium and returns.",
+     "mid": "Hold the bar and couches with a crossfire on the shared wall.",
+     "late": "Maestro's turret and a nitro cell stop the plant.",
+     "beat": "Attackers take Office and Balcony together and leave the bar without any cover.",
+     "planb": "Move the hold to Hookah Lounge and make them plant in Billiards Room under a turret.",
+     "why": "Bandit and Mira own the wall, Jäger keeps the seat alive, Maestro sees smoke and Rook gives extra health.",
+     "weak": "Nobody protects the bars downstairs.",
+     "good": "Teams that rush glass or a single wall."
+    },
+    {
+     "id": "coastline-hookah-billiards-d-keep-the-bars",
+     "name": "Keep the Bars",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "ranked",
+     "level": 2,
+     "evidence": "ranked",
+     "refs": [
+      "rr-coast-tactics"
+     ],
+     "turns": [
+      {
+       "if": "If four attackers enter below",
+       "do": "Leave by North Stairs and hold its top. They have no strength upstairs."
+      },
+      {
+       "if": "If nobody comes below",
+       "do": "Lesion keeps the bars, Vigil goes to Aquarium."
+      }
+     ],
+     "say": [
+      "Office mine hit, going there together.",
+      "Below is clear, coming up behind them."
+     ],
+     "mistakes": [
+      "Lesion and Vigil splitting between Blue Bar and Sunrise Bar.",
+      "Castle panels blocking 2F Hallway for the returning pair."
+     ],
+     "bans": [
+      {
+       "op": "lesion",
+       "swap": "kapkan",
+       "change": "Traps at the bar doors do the same work once. Check them often."
+      },
+      {
+       "op": "castle",
+       "swap": "aruni",
+       "change": "Laser gates on the outside openings hurt whoever climbs in, but they do not block the view."
+      }
+     ],
+     "team": [
+      {
+       "op": "kaid",
+       "role": "deny",
+       "also": "Aquarium wall",
+       "gear": "Nitro Cell",
+       "job": "Keep the wall shut and watch Aquarium.",
+       "prep": "Claw on the wall, second on the hallway panels.",
+       "early": "Hold the bar's low side.",
+       "mid": "Fall back to the shared wall.",
+       "late": "Nitro at the breach side plant.",
+       "say": "Wall is alive, Aqua has three.",
+       "alt": "bandit",
+       "swap": "You must stay on the wall. Smoke then has to watch the bar."
+      },
+      {
+       "op": "lesion",
+       "role": "intel",
+       "also": "Bars, first player",
+       "gear": "Bulletproof Camera",
+       "job": "Guard the floor with mines.",
+       "prep": "Mines at Office door, Blue Bar and Sunrise Bar.",
+       "early": "Stay next to Vigil and watch the count.",
+       "mid": "Push the player who steps on a mine.",
+       "late": "Last mines on North Stairs.",
+       "say": "Mine in Office, he's under the bar.",
+       "alt": "ela",
+       "swap": "Three mines stun once. Use one at each entrance and keep moving."
+      },
+      {
+       "op": "smoke",
+       "role": "area",
+       "also": "Hookah Lounge and gas",
+       "gear": "Deployable Shield",
+       "job": "Hold the lounge and gas the plant.",
+       "prep": "Shield by the shared wall, away from the glass.",
+       "early": "Do nothing until the wall opens.",
+       "mid": "Block the hole for a few seconds with gas.",
+       "late": "Use the last gas on the defuser.",
+       "say": "Gas on the breach, they back up.",
+       "alt": "goyo",
+       "swap": "One canister by the breach and one near the couches. They can be shot from Balcony."
+      },
+      {
+       "op": "vigil",
+       "role": "roam",
+       "also": "Bars, second player",
+       "gear": "Impact Grenade",
+       "job": "Kill the soft breacher and return.",
+       "prep": "Open a small hole from Office to Blue Bar.",
+       "early": "Hide where drones pass and listen to Lesion.",
+       "mid": "Hit first while the attacker looks up.",
+       "late": "Run up North Stairs behind the breach.",
+       "say": "Breacher down in Office, coming up.",
+       "alt": "solis",
+       "swap": "She sees gadgets carried below. You also have to break line of sight more often."
+      },
+      {
+       "op": "castle",
+       "role": "anchor",
+       "also": "Glass panels",
+       "gear": "Proximity Alarm",
+       "job": "Remove the outside lines for a minute.",
+       "prep": "Panels on Balcony, on the lounge glass and at one hallway door.",
+       "early": "Hold Billiards Room behind the bar.",
+       "mid": "Watch which panel is attacked and call it.",
+       "late": "Hold the shared wall for the swing.",
+       "say": "They're cutting the Balcony panel.",
+       "alt": "azami",
+       "swap": "Save barriers and close the outside view after they open it."
+      }
+     ],
+     "basis": "RainbowReplays tells defenders to keep someone in the rooms under this site. The pairs and traps are ours.",
+     "summary": "Two players hold Sunrise Bar and Office so the floor stays closed. Three hold a small site above.",
+     "needs": "The two below stay together. Alone they lose to a pair of attackers.",
+     "prep": "Mines in Office and at North Stairs. Panels on Balcony and Hookah Deck openings. Claw on the Aquarium wall. Leave the hatch soft.",
+     "early": "Vigil and Lesion own the bars. Castle, Kaid and Smoke stay away from the glass.",
+     "mid": "Kill or scare the soft breacher, then come up North Stairs behind the hallway group.",
+     "late": "Gas in Billiards Room, swing from the stairs.",
+     "beat": "Attackers use only Aquarium and the hallway, so two defenders are out of place.",
+     "planb": "Drop Smoke to the shared wall and bring the pair up inside twenty seconds.",
+     "why": "Vigil and Lesion own the floor, Castle closes the glass, Kaid closes the wall and Smoke ends the round.",
+     "weak": "Three above can be overrun by a very fast hit.",
+     "good": "Soft breach teams and slow hallway clears."
+    },
+    {
+     "id": "coastline-hookah-billiards-d-hallway-loop",
+     "name": "Hallway Loop",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "coordinated",
+     "level": 3,
+     "evidence": "original",
+     "refs": [],
+     "turns": [
+      {
+       "if": "If they stay in Aquarium",
+       "do": "Leave the hallway empty, put Azami's barriers on the breach and wait."
+      },
+      {
+       "if": "If North Stairs is trapped",
+       "do": "Oryx uses the hatch opening instead."
+      }
+     ],
+     "say": [
+      "Banshee in hallway, Noor shoot low.",
+      "Yokai hit him, loop now."
+     ],
+     "mistakes": [
+      "Two players running the loop in opposite directions without a call.",
+      "Noor firing where Oryx is about to enter."
+     ],
+     "bans": [
+      {
+       "op": "oryx",
+       "swap": "caveira",
+       "change": "She walks the loop quietly but cannot use the hatch to come up."
+      },
+      {
+       "op": "noor",
+       "swap": "goyo",
+       "change": "Fire canisters in the hallway do not reach through the wall and can be seen by drones."
+      }
+     ],
+     "team": [
+      {
+       "op": "oryx",
+       "role": "roam",
+       "also": "Loop runner",
+       "gear": "Barbed Wire",
+       "job": "Hit the hallway from a new side each time.",
+       "prep": "Break the hatch and learn the jump from Sunrise Bar.",
+       "early": "Start on North Stairs.",
+       "mid": "Dash through the slowed group and leave.",
+       "late": "Climb the hatch or use the stairs for the swing.",
+       "say": "Under the hatch, ready to climb.",
+       "alt": "vigil",
+       "swap": "He walks in unseen by drones. You need to choose the stairs or Aquarium."
+      },
+      {
+       "op": "noor",
+       "role": "anchor",
+       "also": "Hookah Lounge",
+       "gear": "Deployable Shield",
+       "job": "Shoot through the hallway panels and hold the lounge.",
+       "prep": "Leave one hallway panel soft on purpose.",
+       "early": "Stay by the shared wall behind a shield.",
+       "mid": "Fire at the slowed player through the soft panel.",
+       "late": "Use the rest on a shield or the planter.",
+       "say": "Two shots through the panel, he's burning.",
+       "alt": "tachanka",
+       "swap": "Grenades must go through a door or hole. He can also cover the plant."
+      },
+      {
+       "op": "melusi",
+       "role": "area",
+       "also": "Hallway Banshees",
+       "gear": "Bulletproof Camera",
+       "job": "Tell the team when the hallway is crossed.",
+       "prep": "One by North Stairs, one at the hallway door of Aquarium, one below.",
+       "early": "Hold Billiards Room by the bar.",
+       "mid": "Shoot anyone who stops to destroy a Banshee.",
+       "late": "Move to the shared wall.",
+       "say": "Aquarium Banshee is on.",
+       "alt": "denari",
+       "swap": "Lasers hurt but must be linked. Keep them out of the Hookah Deck view."
+      },
+      {
+       "op": "azami",
+       "role": "flex",
+       "also": "Aquarium and barriers",
+       "gear": "Impact Grenade",
+       "job": "Delay Aquarium, then close the breach.",
+       "prep": "Barrier in Aquarium as cover against Balcony.",
+       "early": "Trade a few shots and leave early.",
+       "mid": "Close the wall if it opens.",
+       "late": "Block the glass before a disable.",
+       "say": "Breach is closed again.",
+       "alt": "castle",
+       "swap": "The breach cannot be closed. Use panels on the outside openings."
+      },
+      {
+       "op": "echo",
+       "role": "anchor2",
+       "also": "Plant control",
+       "gear": "Deployable Shield",
+       "job": "Keep the plant from finishing.",
+       "prep": "One Yokai in each bomb room.",
+       "early": "Sit in the lounge corner off the glass.",
+       "mid": "Use a Yokai to find the breacher in Aquarium.",
+       "late": "Interrupt, call it, then swing.",
+       "say": "Planter stunned behind the breach.",
+       "alt": "maestro",
+       "swap": "You see more and hurt slowly. The loop must arrive sooner."
+      }
+     ],
+     "basis": "Our plan. It uses the loop between North Stairs, 2F Hallway and Sunrise Bar and the hatch listed by RainbowReplays.",
+     "summary": "Attackers who work from inside need 2F Hallway or Aquarium. Slow both, then hit from North Stairs, the site and the hatch side in turn.",
+     "needs": "Good timing and players who move after every shot.",
+     "prep": "Banshees in 2F Hallway and Aquarium. Break the hatch open if you want Oryx to climb. Open the shared wall.",
+     "early": "Oryx and Azami fight around the hallway. Noor stays in Hookah Lounge.",
+     "mid": "A Banshee starts, Noor fires through the panel, Oryx dashes in.",
+     "late": "Echo interrupts the plant while the loop closes.",
+     "beat": "Attackers hold the hallway from Hookah Deck and shoot everyone who crosses.",
+     "planb": "Stop looping. Hold Billiards Room and the shared wall with barriers and Yokai.",
+     "why": "Melusi slows, Noor shoots through walls, Oryx moves through them, Azami shapes cover and Echo stops the plant.",
+     "weak": "The Aquarium wall has no denial.",
+     "good": "Teams that walk the hallway with a long line of players."
+    }
+   ]
+  },
+  {
+   "id": "coastline-blue-sunrise",
+   "name": "Blue Bar / Sunrise Bar",
+   "floor": "1F",
+   "rooms": [
+    "Blue Bar",
+    "Sunrise Bar"
+   ],
+   "overview": "Two bars side by side under the Hookah Lounge and Billiards Room pair. The ceiling is not the same in both. Blue Bar is soft everywhere, even over the bomb, while the Sunrise Bar bomb sits under solid floor. That makes Sunrise Bar the calm bomb and Blue Bar the one attackers open first.",
+   "key": [
+    "Billiards Room. From here attackers can see the Blue Bar bomb through the floor.",
+    "Hookah Lounge. Its hatch and soft boards open most of Sunrise Bar, but not the spot over the bomb.",
+    "Office. It shares a door and the main breach wall with Blue Bar. Its other door leads toward Sun Room and Security Room.",
+    "Courtyard. It touches a soft wall of Blue Bar and gives a long outdoor line.",
+    "Pool Entrance. It has a door and two soft panels into Sunrise Bar.",
+    "1F Hallway. Both bomb rooms have a door here, so every rotation outside the shared wall passes it."
+   ],
+   "attack": {
+    "mistakes": [
+     "Fighting for the whole second floor. You need the two rooms above the bars, not Theater.",
+     "Dropping the hatch while the Sunrise Bar anchor is alive behind his bar.",
+     "Opening the Office wall with nobody watching the Sun Room side behind you."
+    ],
+    "counter": [
+     {
+      "if": "If three defenders hold the rooms above",
+      "do": "Keep two attackers on the glass and send three to Office. Only two people are at the bombs."
+     },
+     {
+      "if": "If fire canisters cover Billiards Room",
+      "do": "Shoot them from Balcony before anyone enters."
+     },
+     {
+      "if": "If Courtyard is watched from the bomb room",
+      "do": "Open that wall only as a distraction and enter from Office."
+     }
+    ],
+    "plan": "Take the two rooms above, then pick the side. Office is best against Blue Bar. Pool Entrance and the Hookah Lounge hatch are best against Sunrise Bar.",
+    "intel": "Drone Billiards Room and Hookah Lounge first. A second drone goes through Office to see whether the anchor sits close to the wall.",
+    "entry": "Hookah Deck and Balcony are quick ways to the top rooms. For the first floor, enter near Office or Pool Entrance. The Blue Bar window is good for pressure from Ruins, not for jumping in.",
+    "utility": "Expect fire or traps upstairs, denial on the Office wall and barbed wire at Pool Entrance. Bring grenades for the shields around the bars.",
+    "breach": "The Office wall into Blue Bar is the main breach. The Courtyard wall is a second line into the same room. The Pool Entrance panels open Sunrise Bar.",
+    "vertical": "Open the Billiards Room floor over Blue Bar. In Hookah Lounge, open boards at the edge and the hatch to watch the shared wall. Do not waste time over the Sunrise Bar bomb, that part is solid.",
+    "flank": "North Stairs lead straight into your back when you stand upstairs. The Office group gets flanked from the Sun Room side.",
+    "time": "Top rooms by 1:50, floor open by 1:20, Office or Pool Entrance held by 1:00.",
+    "plant": "Blue Bar near Office, with a teammate in Billiards Room above. In Sunrise Bar, plant toward Pool Entrance.",
+    "post": "After a Blue Bar plant, stay in Billiards Room and Office. After a Sunrise Bar plant, hold Pool Entrance and the hatch.",
+    "switch": "If the top rooms cost too much time, open Blue Bar from Office and Courtyard together. Two holes in Blue Bar can replace the ceiling.",
+    "solo": "Go to Billiards Room and open the floor over Blue Bar. It is the most useful hole on this site."
+   },
+   "defend": {
+    "walls": [
+     {
+      "what": "Blue Bar wall to Office",
+      "why": "It is the main breach into the softer bomb room.",
+      "who": "Breach denial"
+     },
+     {
+      "what": "Blue Bar wall to Courtyard",
+      "why": "It stops a second line across the bar.",
+      "who": "Blue Bar anchor"
+     },
+     {
+      "what": "Sunrise Bar walls to Pool Entrance",
+      "why": "They keep the calmer bomb room calm.",
+      "who": "Sunrise Bar anchor"
+     }
+    ],
+    "mistakes": [
+     "Keeping a player in Blue Bar after the floor opened.",
+     "Looking out of the Blue Bar window toward Ruins.",
+     "Leaving Pool Entrance unwatched because Sunrise Bar feels safe."
+    ],
+    "adapt": [
+     {
+      "if": "If Billiards Room falls first",
+      "do": "Everyone below moves to Sunrise Bar and the Hookah Lounge player drops the hatch."
+     },
+     {
+      "if": "If Hookah Lounge falls first",
+      "do": "Billiards Room player keeps his room. The Blue Bar ceiling is worth more."
+     },
+     {
+      "if": "If Office is rushed",
+      "do": "Blue Bar anchor leaves by the shared wall and gas closes the hole."
+     },
+     {
+      "if": "If the attack is only outside",
+      "do": "Do not answer. Close barricades and wait for the breach."
+     }
+    ],
+    "plan": "Put two or three players in Billiards Room and Hookah Lounge and give them a safe way down. Below, keep Office and Pool Entrance closed and the shared wall open.",
+    "openings": "Open the two soft panels between Blue Bar and Sunrise Bar, at least one of them fully. It replaces 1F Hallway for your rotations.",
+    "hatches": "Only the Hookah Lounge hatch drops into this site. Leave it soft while you own the lounge, because it is a fast way home.",
+    "vertical": "Sunrise Bar's bomb is safe from above. Blue Bar has no safe corner at all. When Billiards Room is lost, hold Blue Bar from the shared wall.",
+    "intel": "Cameras on Balcony, in Office and at Pool Entrance. You mainly want to know whether they start above or below.",
+    "deny": "Denial belongs on the Office wall. If you have a second device, use it on Pool Entrance.",
+    "area": "Fire and razor shells in Billiards Room, wire at Pool Entrance, gas for Blue Bar.",
+    "roam": "Billiards Room, Hookah Lounge and Aquarium, with North Stairs and the hatch as exits.",
+    "anchor": "One player behind the Sunrise Bar counter toward the shared wall. One in Blue Bar only while Billiards Room is yours.",
+    "late": "Defend Blue Bar plants through the shared wall. For Sunrise Bar plants, come from 1F Hallway and the shared wall.",
+    "retake": "Take Billiards Room or Office back before the disable if the bomb is in Blue Bar.",
+    "solo": "Hold Billiards Room with your back to Aquarium. If you lose it, tell the Blue Bar anchor to leave."
+   },
+   "ops": {
+    "attack": [
+     {
+      "op": "ram",
+      "why": "Her breacher clears a line of Billiards Room floor above the Blue Bar bomb."
+     },
+     {
+      "op": "twitch",
+      "why": "Her drone reaches canisters upstairs and claws behind the Office wall."
+     },
+     {
+      "op": "hibana",
+      "why": "She opens the hatch from the lounge door and keeps a set for Office."
+     },
+     {
+      "op": "grim",
+      "why": "Bees in 1F Hallway show who rotates between the bars."
+     },
+     {
+      "op": "maverick",
+      "why": "A thin cut in the Office wall gives a line without a warning."
+     },
+     {
+      "op": "gridlock",
+      "why": "Trax at North Stairs keep the group above from being hit in the back."
+     }
+    ],
+    "defend": [
+     {
+      "op": "goyo",
+      "why": "Canisters in Billiards Room protect the soft ceiling with fire."
+     },
+     {
+      "op": "thorn",
+      "why": "Shells at the lounge glass punish the climb."
+     },
+     {
+      "op": "bandit",
+      "why": "Battery tricks on the Office wall cost the attackers their Blue Bar plan."
+     },
+     {
+      "op": "skopos",
+      "why": "One shell upstairs, one below. She changes floors without walking."
+     },
+     {
+      "op": "tubarao",
+      "why": "He freezes a charge on the Office wall or a planter in Blue Bar."
+     },
+     {
+      "op": "castle",
+      "why": "Panels on the two bar windows and the Office door shrink the site."
+     }
+    ]
+   },
+   "audio": [
+    {
+     "hear": "Wood breaking over Blue Bar",
+     "means": "Billiards Room is lost or about to be.",
+     "do": "Blue Bar anchor goes through the shared wall at once."
+    },
+    {
+     "hear": "A breach outside in Courtyard",
+     "means": "A second line into Blue Bar is being made.",
+     "do": "Stay below the counter and expect Office next."
+    },
+    {
+     "hear": "Wire being cut at Pool Entrance",
+     "means": "Somebody is preparing Sunrise Bar.",
+     "do": "Aim at the door from the shared wall, not from the counter."
+    },
+    {
+     "hear": "Steps on North Stairs",
+     "means": "A defender returns, or attackers change floors.",
+     "do": "Check with your upstairs pair before you swing 1F Hallway."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Which bomb on this site lies under solid floor?",
+     "options": [
+      "Blue Bar",
+      "Sunrise Bar",
+      "Both",
+      "Neither"
+     ],
+     "right": 1,
+     "why": "Hookah Lounge is partly soft but solid above the Sunrise Bar bomb."
+    },
+    {
+     "q": "Which room above should defenders keep if they can only keep one?",
+     "options": [
+      "Hookah Lounge",
+      "Aquarium",
+      "Billiards Room",
+      "VIP Lounge"
+     ],
+     "right": 2,
+     "why": "Billiards Room covers all of Blue Bar including its bomb."
+    },
+    {
+     "q": "Which wall is the main breach on this site?",
+     "options": [
+      "Blue Bar to Office",
+      "Sunrise Bar to 1F Hallway",
+      "Blue Bar to Courtyard",
+      "Sunrise Bar to the outside"
+     ],
+     "right": 0,
+     "why": "Office opens the full side of Blue Bar."
+    },
+    {
+     "q": "How can the Hookah Lounge player return to the site fastest?",
+     "options": [
+      "North Stairs and Office",
+      "South Stairs and 1F Hallway",
+      "Balcony and Courtyard",
+      "The hatch in Hookah Lounge"
+     ],
+     "right": 3,
+     "why": "The lounge hatch drops into Sunrise Bar."
+    },
+    {
+     "q": "You planted in Blue Bar. Which pair of seats sees the defuser best?",
+     "options": [
+      "Pool Entrance and Hookah Deck",
+      "Billiards Room and Office",
+      "Ruins and Kitchen",
+      "North Stairs and Aquarium"
+     ],
+     "right": 1,
+     "why": "The floor over Blue Bar is soft, and Office has the breach."
+    }
+   ],
+   "sense": [
+    {
+     "side": "attack",
+     "state": "1:05 left, four against four. You own Billiards Room with the floor open over Blue Bar. The Office wall is electrified. Hookah Lounge still has one defender.",
+     "ask": "Where do you put the pressure?",
+     "options": [
+      {
+       "do": "Planter goes through the 1F Hallway door into Blue Bar",
+       "good": "The room is empty under your guns.",
+       "bad": "The hallway door can be hit from the North Stairs side.",
+       "mark": 2
+      },
+      {
+       "do": "Clear the Office denial, breach and plant",
+       "good": "Safest route for the plant.",
+       "bad": "About twenty seconds and one more gadget.",
+       "mark": 3
+      },
+      {
+       "do": "Kill the lounge defender first",
+       "good": "Removes the flank on Billiards Room.",
+       "bad": "He can simply drop the hatch.",
+       "mark": 2
+      },
+      {
+       "do": "Rush Pool Entrance",
+       "good": "They do not expect it.",
+       "bad": "The room has a solid ceiling over the bomb and two anchors.",
+       "mark": 1
+      }
+     ],
+     "more": "A drone at the shared wall. If both anchors are in Sunrise Bar, the hallway door is nearly free.",
+     "flip": "If you had the lounge too, a plant in Sunrise Bar would be worth thinking about."
+    },
+    {
+     "side": "defend",
+     "state": "1:30 left, four against five. Billiards Room was just lost. You are behind the bar in Blue Bar. Your teammates are in Sunrise Bar and Hookah Lounge.",
+     "ask": "What do you do?",
+     "options": [
+      {
+       "do": "Leave through the shared wall and hold it",
+       "good": "You stay alive and still cover Blue Bar.",
+       "bad": "Blue Bar can be entered from Office.",
+       "mark": 3
+      },
+      {
+       "do": "Move to 1F Hallway and watch both doors",
+       "good": "Stops a plant from the hallway.",
+       "bad": "You stand alone between two sides.",
+       "mark": 2
+      },
+      {
+       "do": "Go up North Stairs to retake Billiards Room with the lounge player",
+       "good": "The ceiling matters more than anything.",
+       "bad": "They have just won there and expect it.",
+       "mark": 2
+      },
+      {
+       "do": "Stay down behind the bar",
+       "good": "You cover Office.",
+       "bad": "The boards above you are the first they break.",
+       "mark": 0
+      }
+     ],
+     "more": "The number of attackers in Office. With nobody there, you could wait a few seconds.",
+     "flip": "If the floor were still closed because of fire upstairs, staying would be right."
+    }
+   ],
+   "strategies": [
+    {
+     "id": "coastline-blue-sunrise-a-hookah-hatch",
+     "name": "Hatch and Floor",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "ranked",
+     "level": 2,
+     "evidence": "ranked",
+     "refs": [
+      "rr-coast-tactics"
+     ],
+     "turns": [
+      {
+       "if": "If the lounge player drops the hatch himself",
+       "do": "Leave it open and watch it. You did not need Hibana's pellets."
+      },
+      {
+       "if": "If the Blue Bar floor opens and nobody runs",
+       "do": "They are already in Sunrise Bar. Plant without delay."
+      }
+     ],
+     "say": [
+      "Boards over Blue are open, nobody inside.",
+      "Hatch watched, he can't leave Sunrise."
+     ],
+     "mistakes": [
+      "Opening the lounge floor and expecting to see the Sunrise Bar bomb.",
+      "All five upstairs with forty seconds left."
+     ],
+     "bans": [
+      {
+       "op": "ram",
+       "swap": "sledge",
+       "change": "He opens fewer boards but picks them exactly. Start with the ones over the bomb."
+      },
+      {
+       "op": "twitch",
+       "swap": "brava",
+       "change": "Take over a gadget near Blue Bar instead of shooting it and use it for the plant."
+      }
+     ],
+     "team": [
+      {
+       "op": "hibana",
+       "role": "second",
+       "also": "Lounge and hatch",
+       "gear": "Stun Grenade",
+       "job": "Take Hookah Lounge and open its hatch.",
+       "prep": "See if the hatch is metal.",
+       "early": "Flash the lounge from Hookah Deck and enter.",
+       "mid": "Open the hatch and hold the landing.",
+       "late": "Keep the Sunrise Bar anchor away from the shared wall.",
+       "say": "Hatch is open, Sunrise can't move.",
+       "alt": "ace",
+       "swap": "One S.E.L.M.A. on the hatch does it. Clear the lounge corner first."
+      },
+      {
+       "op": "ram",
+       "role": "vertical",
+       "also": "Billiards Room floor",
+       "gear": "Smoke Grenade",
+       "job": "Open the ceiling of Blue Bar.",
+       "prep": "Choose the line from the Aquarium side to the outside wall.",
+       "early": "Climb Balcony with Twitch.",
+       "mid": "Launch one breacher over the bomb, a second if needed.",
+       "late": "Shoot down at whoever leaves the shared wall.",
+       "say": "Breacher is running, leave the middle.",
+       "alt": "buck",
+       "swap": "You must be in Billiards Room for longer. Let Twitch guard Aquarium."
+      },
+      {
+       "op": "twitch",
+       "role": "support",
+       "also": "Gadget clear and planter",
+       "gear": "Smoke Grenade",
+       "job": "Clear Billiards Room, then plant in Blue Bar.",
+       "prep": "Mark canisters in Billiards Room.",
+       "early": "Shoot them from Balcony with the drone or rifle.",
+       "mid": "Send the drone down through the new hole.",
+       "late": "Go down, smoke the shared wall and plant.",
+       "say": "Claw at Office dead, I'm going down.",
+       "alt": "flores",
+       "swap": "The Ratero clears shields better, but there is no camera for later."
+      },
+      {
+       "op": "gridlock",
+       "role": "flank",
+       "also": "North Stairs",
+       "gear": "Frag Grenade",
+       "job": "Keep North Stairs closed.",
+       "prep": "Drone the stairs and Sunrise Bar's hallway door.",
+       "early": "Reach the stairs from 2F Hallway.",
+       "mid": "Put Trax on the upper flight.",
+       "late": "Go down with Twitch when Iana takes over.",
+       "say": "North is full of Trax.",
+       "alt": "nomad",
+       "swap": "Two airjabs, one at the top and one in 1F Hallway."
+      },
+      {
+       "op": "iana",
+       "role": "intel",
+       "also": "Lounge corners and rotations",
+       "gear": "Impact EMP Grenade",
+       "job": "Check both top rooms before people enter.",
+       "prep": "Drone Aquarium and leave it.",
+       "early": "Send the hologram through the lounge glass.",
+       "mid": "Guard Billiards Room from Aquarium's door.",
+       "late": "Send the hologram down the hatch before the plant.",
+       "say": "Hologram sees one behind the Sunrise counter.",
+       "alt": "zero",
+       "swap": "Put one camera through the lounge floor. It stays for the plant."
+      }
+     ],
+     "basis": "RainbowReplays' guide starts this site from the rooms above. We added the choice of Blue Bar as the bomb, the team and the timing.",
+     "summary": "Take both top rooms, open the floor over Blue Bar and use the hatch to hold Sunrise Bar still. Plant in Blue Bar.",
+     "needs": "Hookah Lounge and Billiards Room taken close together, so the defenders cannot use the shared wall between them.",
+     "prep": "Drones in both top rooms. Find canisters and shells before you climb.",
+     "early": "Ram and Twitch take Balcony, Hibana and Iana take Hookah Deck. Gridlock enters inside toward North Stairs.",
+     "mid": "Ram sends her breacher over Blue Bar. Hibana opens the hatch.",
+     "late": "Twitch comes down North Stairs, enters by the hallway door and plants under Ram.",
+     "beat": "Defenders keep one player in Aquarium who returns when the floor is being opened.",
+     "planb": "Go to Office with three and leave Ram and Iana above.",
+     "why": "Ram and Hibana open both ceilings, Twitch clears fire and plants, Iana checks rooms, Gridlock holds the stairs.",
+     "weak": "No quick answer to a claw on the Office wall except Twitch.",
+     "good": "Defences with two anchors below and loose players above."
+    },
+    {
+     "id": "coastline-blue-sunrise-a-office-wall",
+     "name": "Office Wall",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "beginner",
+     "level": 1,
+     "evidence": "original",
+     "refs": [],
+     "turns": [
+      {
+       "if": "If Billiards Room is lost to you",
+       "do": "Ash holds Balcony and Striker comes to Courtyard for a second hole."
+      },
+      {
+       "if": "If the anchor goes to Sunrise Bar early",
+       "do": "Skip the second gadget and plant."
+      }
+     ],
+     "say": [
+      "Office is ours, Sun Room side trapped.",
+      "Wall open, plant near us."
+     ],
+     "mistakes": [
+      "Standing in Courtyard in a group.",
+      "Thermite kneeling before the Sun Room side is safe."
+     ],
+     "bans": [
+      {
+       "op": "thermite",
+       "swap": "hibana",
+       "change": "Use two sets of pellets low on the Office wall and crouch in."
+      },
+      {
+       "op": "ash",
+       "swap": "zofia",
+       "change": "She opens Balcony and stuns Aquarium. Striker has to break more boards."
+      }
+     ],
+     "team": [
+      {
+       "op": "thermite",
+       "role": "breach",
+       "also": "Office wall and plant",
+       "gear": "Smoke Grenade",
+       "job": "Open Blue Bar from Office and plant.",
+       "prep": "See whether wire or a claw is behind the wall.",
+       "early": "Follow Nomad into Office.",
+       "mid": "Charge on the wall after the EMP.",
+       "late": "Smoke the shared wall and plant near Office.",
+       "say": "Charge ready, waiting for the wall to die.",
+       "alt": "maverick",
+       "swap": "Cut a low door slowly. Tell Striker to make noise above."
+      },
+      {
+       "op": "thatcher",
+       "role": "support",
+       "also": "Wall clear",
+       "gear": "Breach Charge",
+       "job": "Clear the wall and guard Thermite.",
+       "prep": "Drone the back side of the wall.",
+       "early": "Enter third and watch the door to Blue Bar.",
+       "mid": "Scan, shoot and call the wall.",
+       "late": "Hold the hole toward the shared wall.",
+       "say": "Two devices, both dark.",
+       "alt": "kali",
+       "swap": "Stay at the far end of Office and lance from there."
+      },
+      {
+       "op": "ash",
+       "role": "entry",
+       "also": "Billiards Room",
+       "gear": "Breach Charge",
+       "job": "Open Balcony and take Billiards Room.",
+       "prep": "Drone Billiards Room and Aquarium.",
+       "early": "Shoot the barricade from outside and climb in.",
+       "mid": "Hold the Aquarium door for Striker.",
+       "late": "Put a breach charge over Blue Bar if boards remain.",
+       "say": "Billiards clear, watching Aqua.",
+       "alt": "sledge",
+       "swap": "He opens the floor himself. Striker can then join Office."
+      },
+      {
+       "op": "nomad",
+       "role": "clear",
+       "also": "Office and its back door",
+       "gear": "Stun Grenade",
+       "job": "Take Office and close the Sun Room side.",
+       "prep": "Look for a trap at the Office door.",
+       "early": "Flash and enter Office first.",
+       "mid": "Airjab at the door toward Sun Room.",
+       "late": "Second airjab at the door to Blue Bar.",
+       "say": "Back door is closed, start the wall.",
+       "alt": "jackal",
+       "swap": "Read prints toward Security Room. You need to stay there yourself."
+      },
+      {
+       "op": "striker",
+       "role": "vertical",
+       "also": "Floor over Blue Bar",
+       "gear": "Breach Charge",
+       "job": "Open boards above the bomb and carry Frag Grenades as the second gadget.",
+       "prep": "Choose the board line with the drone.",
+       "early": "Follow Ash through Balcony.",
+       "mid": "Use Breach Charges on the floor over the counter.",
+       "late": "Frag the shared wall when the plant starts.",
+       "say": "Boom above the counter, look for him.",
+       "alt": "buck",
+       "swap": "More holes and quicker. You lose the grenades."
+      }
+     ],
+     "basis": "Our plan. It is based on the Office wall and the soft ceiling of Blue Bar in RainbowReplays' data.",
+     "summary": "One main breach in Office with one player above it. Easy to call and easy to repeat.",
+     "needs": "The Office group stays together and somebody looks back toward Sun Room.",
+     "prep": "Drones in Office and Billiards Room. Bring the defuser to the Office side.",
+     "early": "Ash and Striker take Billiards Room from Balcony. Nomad enters Office first.",
+     "mid": "Thatcher clears the wall. Striker opens boards above. Thermite breaches.",
+     "late": "Thermite plants in Blue Bar near Office. Everyone else holds one door each.",
+     "beat": "Gas in the hole and a swing from the shared wall at the same time.",
+     "planb": "Go round through 1F Hallway into Blue Bar and let the opened wall serve as a gun line.",
+     "why": "Thermite and Thatcher breach, Nomad traps, Ash opens the way above and Striker brings the tools you miss.",
+     "weak": "Everything passes Office, so one good defender there costs a lot.",
+     "good": "Teams that play Blue Bar behind the counter."
+    },
+    {
+     "id": "coastline-blue-sunrise-a-pool-fake",
+     "name": "Pool Fake",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "coordinated",
+     "level": 3,
+     "evidence": "original",
+     "refs": [],
+     "turns": [
+      {
+       "if": "If defenders do not react",
+       "do": "Enter Sunrise Bar for real and use Office as the fake."
+      },
+      {
+       "if": "If the ceiling group of defenders comes down North Stairs",
+       "do": "Grim holds them in the hallway and the plant goes ahead."
+      }
+     ],
+     "say": [
+      "Two turned to Pool, keep cutting.",
+      "Panel on the hallway door, plant."
+     ],
+     "mistakes": [
+      "The fake group dying before Maverick is halfway.",
+      "Everyone talking when Maverick needs quiet."
+     ],
+     "bans": [
+      {
+       "op": "maverick",
+       "swap": "ace",
+       "change": "No silence, but faster. Start only when the anchors have already moved."
+      },
+      {
+       "op": "grim",
+       "swap": "lion",
+       "change": "Scan when the cut is done. Between scans the hallway is unknown."
+      }
+     ],
+     "team": [
+      {
+       "op": "maverick",
+       "role": "breach",
+       "also": "Quiet cut in the Office wall",
+       "gear": "Stun Grenade",
+       "job": "Open Blue Bar without a sound and plant.",
+       "prep": "Learn which end of the wall is less watched.",
+       "early": "Wait outside Office until the fake begins.",
+       "mid": "Cut a crouch line near the corner.",
+       "late": "Flash the shared wall, enter behind Blackbeard and plant.",
+       "say": "Line is half done, keep them busy.",
+       "alt": "thermite",
+       "swap": "One loud charge at the end of the fake. Clear the denial first."
+      },
+      {
+       "op": "blackbeard",
+       "role": "entry",
+       "also": "Blue Bar lead",
+       "gear": "Frag Grenade",
+       "job": "Enter Blue Bar first and take the counter.",
+       "prep": "Drone Office for wire.",
+       "early": "Clear Office with the shield up.",
+       "mid": "Stand between Maverick and the Sun Room side.",
+       "late": "Break soft cover with the shield and hold the counter.",
+       "say": "I'm in Blue, nobody behind the counter.",
+       "alt": "blitz",
+       "swap": "He closes the distance faster. The planter needs a second gun beside him."
+      },
+      {
+       "op": "rauora",
+       "role": "second",
+       "also": "Pool Entrance, then blocker",
+       "gear": "Smoke Grenade",
+       "job": "Sell the fake and later close a doorway.",
+       "prep": "See if Pool Entrance is trapped.",
+       "early": "Put a panel in Pool Entrance as cover.",
+       "mid": "Smoke Sunrise Bar's door.",
+       "late": "Move to 1F Hallway and panel Blue Bar's door.",
+       "say": "Smoke out at Pool, leaving now.",
+       "alt": "osa",
+       "swap": "Clear shields do both jobs, but defenders can break them with an explosive."
+      },
+      {
+       "op": "grim",
+       "role": "flank",
+       "also": "1F Hallway",
+       "gear": "Impact EMP Grenade",
+       "job": "See and stop rotations through the hallway.",
+       "prep": "Drone North Stairs.",
+       "early": "Launch a hive into 1F Hallway from Main Lobby.",
+       "mid": "Launch the next when the fake starts.",
+       "late": "Hold 1F Hallway from the lobby end.",
+       "say": "One marked, he goes to Sunrise.",
+       "alt": "gridlock",
+       "swap": "Trax hold the hallway but show nothing. Listen for them."
+      },
+      {
+       "op": "dokkaebi",
+       "role": "intel",
+       "also": "Pin the anchor",
+       "gear": "Breach Charge",
+       "job": "Hold one anchor in place at the right time.",
+       "prep": "Find out who sits in Blue Bar.",
+       "early": "Break a Pool Entrance panel with a charge.",
+       "mid": "Send a payload to the anchor nearest Office.",
+       "late": "Stay at Pool Entrance as a real threat.",
+       "say": "He threw his phone away, he's behind the bar.",
+       "alt": "zofia",
+       "swap": "Stuns at Pool Entrance make a better fake but do not help Office."
+      }
+     ],
+     "basis": "Our plan. It uses the doors and panels of Pool Entrance and the Office wall from RainbowReplays' site data.",
+     "summary": "Make a serious noise at Pool Entrance. When the anchors turn to Sunrise Bar, open Blue Bar quietly from Office.",
+     "needs": "A fake that could become real. Two players must be dangerous there.",
+     "prep": "Drones at the shared wall and Pool Entrance. Watch how fast the anchors react to drones.",
+     "early": "Dokkaebi and Rauora go to Pool Entrance. Grim goes to Main Lobby and looks down 1F Hallway. Blackbeard and Maverick wait near Office.",
+     "mid": "Pool Entrance opens loudly. Maverick starts his cut at the same moment.",
+     "late": "Blackbeard enters Blue Bar and Maverick plants. Rauora panels the hallway door of Blue Bar.",
+     "beat": "Defenders above hear the torch, open the floor on their side and shoot into Office.",
+     "planb": "Combine both groups at Office and use Rauora's last panel toward Sun Room.",
+     "why": "Maverick cuts, Blackbeard enters, Rauora blocks, Grim watches rotations and Dokkaebi pins one anchor.",
+     "weak": "Nobody controls the rooms above. It must be over within a minute.",
+     "good": "Defenders who rotate as soon as they hear glass."
+    },
+    {
+     "id": "coastline-blue-sunrise-d-two-above",
+     "name": "Two Above",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "ranked",
+     "level": 2,
+     "evidence": "ranked",
+     "refs": [
+      "rr-coast-tactics"
+     ],
+     "turns": [
+      {
+       "if": "If only one top room is attacked",
+       "do": "The free one joins the fight from the shared wall upstairs."
+      },
+      {
+       "if": "If they skip upstairs",
+       "do": "Goyo and Thorn go down North Stairs and hold 1F Hallway for the rotation."
+      }
+     ],
+     "say": [
+      "Fire in Billiards, one hurt.",
+      "Dropping hatch, Billiards is theirs."
+     ],
+     "mistakes": [
+      "Both upstairs players using the hatch while someone watches it.",
+      "Smoke spending gas at Office before the wall opens."
+     ],
+     "bans": [
+      {
+       "op": "goyo",
+       "swap": "kapkan",
+       "change": "Traps on the Balcony opening hurt the first climber. They do not burn the room afterwards."
+      },
+      {
+       "op": "thorn",
+       "swap": "frost",
+       "change": "Mats behind the lounge glass catch a careless entry. Nobody needs to shoot."
+      }
+     ],
+     "team": [
+      {
+       "op": "bandit",
+       "role": "deny",
+       "also": "Office wall",
+       "gear": "Barbed Wire",
+       "job": "Keep Blue Bar closed.",
+       "prep": "Battery on the Office wall, wire at the Office door.",
+       "early": "Stay in Blue Bar while Billiards Room is ours.",
+       "mid": "Trick the wall, then leave by the shared wall.",
+       "late": "Hold Sunrise Bar's side of the opening.",
+       "say": "Office charge stopped, floor is still closed.",
+       "alt": "kaid",
+       "swap": "Claw high on the wall. You can leave Blue Bar much earlier."
+      },
+      {
+       "op": "goyo",
+       "role": "area",
+       "also": "Billiards Room",
+       "gear": "Impact Grenade",
+       "job": "Protect the Blue Bar ceiling with fire.",
+       "prep": "Canister near Balcony, another near Aquarium's door.",
+       "early": "Wait by the door to 2F Hallway.",
+       "mid": "Shoot a canister when they stand in the room.",
+       "late": "Leave by North Stairs and hold the hallway.",
+       "say": "Burning Billiards, two inside.",
+       "alt": "denari",
+       "swap": "Lasers between door and Balcony cost health and give a signal. They last until shot."
+      },
+      {
+       "op": "thorn",
+       "role": "roam",
+       "also": "Hookah Lounge",
+       "gear": "Deployable Shield",
+       "job": "Make the lounge entry painful.",
+       "prep": "Shells near the glass and by the hatch.",
+       "early": "Hide by the shared wall upstairs.",
+       "mid": "Shoot after the shell and drop the hatch.",
+       "late": "Last shell at Pool Entrance.",
+       "say": "Shell on the deck side went off.",
+       "alt": "ela",
+       "swap": "Mines at the same spots. The stun lets you fight, so stay a little longer."
+      },
+      {
+       "op": "valkyrie",
+       "role": "intel",
+       "also": "Sunrise Bar and cameras",
+       "gear": "Nitro Cell",
+       "job": "Show both decks and Office, and hold Sunrise Bar.",
+       "prep": "Cameras toward Balcony, in Office and at Pool Entrance.",
+       "early": "Anchor behind the Sunrise Bar counter.",
+       "mid": "Say which top room is entered.",
+       "late": "Nitro through the shared wall into Blue Bar.",
+       "say": "Three on Balcony, none at Office.",
+       "alt": "maestro",
+       "swap": "Turrets survive longer. You see fewer places outside."
+      },
+      {
+       "op": "smoke",
+       "role": "anchor",
+       "also": "Shared wall and gas",
+       "gear": "Proximity Alarm",
+       "job": "Deny the Blue Bar plant from Sunrise Bar.",
+       "prep": "Alarm at the hallway door.",
+       "early": "Sit beside the shared wall.",
+       "mid": "Gas the Office hole after the breach.",
+       "late": "Gas the planter by the counter.",
+       "say": "Gas in Blue, watch the hallway door.",
+       "alt": "tachanka",
+       "swap": "Fire through the shared wall. Reload in time and keep away from the hatch."
+      }
+     ],
+     "basis": "RainbowReplays advises holding the rooms above this site. The number of players, their traps and exits are ours.",
+     "summary": "Goyo and Thorn make the rooms above hot. Two anchors below can then use the whole site for the first minute.",
+     "needs": "An upstairs pair that leaves by different exits.",
+     "prep": "Canisters in Billiards Room, shells in Hookah Lounge. Leave the hatch soft. Bandit on the Office wall. Open the shared wall.",
+     "early": "Goyo holds Billiards Room from its hallway door. Thorn plays the lounge.",
+     "mid": "Burn the first entry and leave. One uses the hatch, one uses the Billiards Room door and North Stairs.",
+     "late": "Smoke covers Blue Bar, the rest stand in Sunrise Bar.",
+     "beat": "Attackers clear canisters from Balcony and hold the hatch and stairs before the pair can leave.",
+     "planb": "Four in Sunrise Bar and the hallway, one with a nitro toward Blue Bar.",
+     "why": "Goyo and Thorn protect the ceiling, Bandit the wall, Valkyrie the information and Smoke the plant.",
+     "weak": "Pool Entrance has only a camera.",
+     "good": "Teams that climb both decks early."
+    },
+    {
+     "id": "coastline-blue-sunrise-d-shut-the-office",
+     "name": "Shut the Office",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "beginner",
+     "level": 1,
+     "evidence": "original",
+     "refs": [],
+     "turns": [
+      {
+       "if": "If they open both Office and Courtyard",
+       "do": "Forget Blue Bar and hold the shared wall from two depths."
+      },
+      {
+       "if": "If they break into Pool Entrance",
+       "do": "Kaid and Castle hold Sunrise Bar. Mute watches Blue Bar."
+      }
+     ],
+     "say": [
+      "Lounge has two, dropping to you.",
+      "Ceiling over Blue is open, get out."
+     ],
+     "mistakes": [
+      "Wamai trying to hold the lounge alone against two decks.",
+      "Nobody watching the hallway door behind the counter."
+     ],
+     "bans": [
+      {
+       "op": "castle",
+       "swap": "mira",
+       "change": "A mirror toward Office gives early sight. Windows are only barricaded."
+      },
+      {
+       "op": "kaid",
+       "swap": "bandit",
+       "change": "He stays at Office. Pool Entrance has only metal then."
+      }
+     ],
+     "team": [
+      {
+       "op": "kaid",
+       "role": "deny",
+       "also": "Office and Pool Entrance",
+       "gear": "Barbed Wire",
+       "job": "Electrify both breach sides.",
+       "prep": "One claw for Office, one for Pool Entrance.",
+       "early": "Stand in the shared opening.",
+       "mid": "Go deeper into Sunrise Bar when Blue Bar opens.",
+       "late": "Watch the Office hole with a steady gun.",
+       "say": "Office claw gone, Pool claw good.",
+       "alt": "bandit",
+       "swap": "One place only. Tell the team that Pool Entrance is open to a charge."
+      },
+      {
+       "op": "castle",
+       "role": "anchor",
+       "also": "Blue Bar early",
+       "gear": "Proximity Alarm",
+       "job": "Close the windows and hold Blue Bar while it is safe.",
+       "prep": "Panels on both bar windows and the Office door.",
+       "early": "Hold Blue Bar beside the shared wall.",
+       "mid": "Leave on the first broken board.",
+       "late": "Watch 1F Hallway for the swing.",
+       "say": "They're on the Office panel.",
+       "alt": "aruni",
+       "swap": "Gates at Office and Pool Entrance hurt and warn. You can still see through them."
+      },
+      {
+       "op": "rook",
+       "role": "anchor2",
+       "also": "Sunrise Bar",
+       "gear": "Impact Grenade",
+       "job": "Hold the calm bomb room.",
+       "prep": "Armour first, then open the shared wall with impacts.",
+       "early": "Stay behind the counter, off the window line.",
+       "mid": "Aim at the hallway door when Blue Bar falls.",
+       "late": "Swing the shared opening with Kaid.",
+       "say": "Sunrise quiet, coming to help.",
+       "alt": "doc",
+       "swap": "Heal Castle after the ceiling opens. Armour is missing from the start."
+      },
+      {
+       "op": "mute",
+       "role": "support",
+       "also": "Hallway and signals",
+       "gear": "Nitro Cell",
+       "job": "Stop drones and hold the hallway door.",
+       "prep": "Jammers at Office door, hallway door and Pool Entrance.",
+       "early": "Sit near the hallway door in Sunrise Bar.",
+       "mid": "Move a jammer to a fresh wall if it is safe.",
+       "late": "Nitro at the Blue Bar plant.",
+       "say": "Drone stuck at Office, they come there.",
+       "alt": "mozzie",
+       "swap": "A stolen drone shows Office for you. Charges are not stopped."
+      },
+      {
+       "op": "wamai",
+       "role": "projectile",
+       "also": "Lounge watch, then smokes",
+       "gear": "Deployable Shield",
+       "job": "Warn from above, then stop smokes below.",
+       "prep": "Shield in the lounge facing the deck.",
+       "early": "Report and fire one short burst.",
+       "mid": "Drop the hatch and hold Sunrise Bar.",
+       "late": "Net over Blue Bar's counter for the smoke.",
+       "say": "Dropped in Sunrise, deck has two.",
+       "alt": "jager",
+       "swap": "His devices are fixed. Place all of them around the shared wall."
+      }
+     ],
+     "basis": "Our plan. It follows the walls, windows and doors listed for this site by RainbowReplays.",
+     "summary": "A small site with few openings. Metal on Office and Courtyard, panels on windows, everybody within reach of the shared wall.",
+     "needs": "The Blue Bar anchor must leave when the ceiling opens.",
+     "prep": "Reinforce Office, Courtyard and Pool Entrance panels. Castle panels on both bar windows. Open the shared wall fully.",
+     "early": "Wamai plays Hookah Lounge as a watchman. Four are below.",
+     "mid": "Wamai drops the hatch when the lounge is entered. The hold shifts to Sunrise Bar.",
+     "late": "Hold Blue Bar through the shared wall and let them come.",
+     "beat": "Attackers control everything above and enter Blue Bar behind smoke.",
+     "planb": "Move two to 1F Hallway and pinch the plant between the hallway door and the shared wall.",
+     "why": "Kaid and Mute close walls, Castle windows, Wamai catches smoke and Rook gives armour for long fights.",
+     "weak": "The ceiling is given away early.",
+     "good": "Fast pushes through windows and Office."
+    },
+    {
+     "id": "coastline-blue-sunrise-d-sun-room-swing",
+     "name": "Sun Room Swing",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "coordinated",
+     "level": 3,
+     "evidence": "original",
+     "refs": [],
+     "turns": [
+      {
+       "if": "If Security Room is trapped",
+       "do": "Cancel the flank and hold the Office wall with barriers from Blue Bar."
+      },
+      {
+       "if": "If Office stays empty",
+       "do": "Return to a normal hold with two above."
+      }
+     ],
+     "say": [
+      "Breacher and one more in Office, backs to Sun Room.",
+      "Charge is frozen, swing."
+     ],
+     "mistakes": [
+      "Swinging one second before the freeze.",
+      "Chasing a second kill outside after the first one. The site is still open behind you."
+     ],
+     "bans": [
+      {
+       "op": "tubarao",
+       "swap": "bandit",
+       "change": "A destroyed charge gives the same moment for the swing, but you need to hear it coming."
+      },
+      {
+       "op": "solis",
+       "swap": "pulse",
+       "change": "He finds the kneeling player through the wall. Stand in Blue Bar to do it."
+      }
+     ],
+     "team": [
+      {
+       "op": "ela",
+       "role": "roam",
+       "also": "Billiards Room, then the swing",
+       "gear": "Impact Grenade",
+       "job": "Protect the ceiling and lead the swing.",
+       "prep": "Mines at Balcony and in Office.",
+       "early": "Hold Billiards Room until the first stun.",
+       "mid": "Come down and walk through Main Lobby to Security Room.",
+       "late": "Enter Office from Sun Room on the count.",
+       "say": "Office mine went off, both stunned.",
+       "alt": "vigil",
+       "swap": "Drones miss him on the way down. He has no stun for the first shot."
+      },
+      {
+       "op": "azami",
+       "role": "flex",
+       "also": "Blue Bar front",
+       "gear": "Barbed Wire",
+       "job": "Hold their eyes on Blue Bar, then close holes.",
+       "prep": "Wire the door between Office and Blue Bar.",
+       "early": "Stay in Blue Bar behind a barrier.",
+       "mid": "Shoot at the Office door as the swing begins.",
+       "late": "Close the Office hole after it.",
+       "say": "They look at me, go now.",
+       "alt": "castle",
+       "swap": "A panel on the Office door holds them in place. It also blocks your own view."
+      },
+      {
+       "op": "skopos",
+       "role": "shallow",
+       "also": "Shell above, player below",
+       "gear": "Impact Grenade",
+       "job": "Watch Billiards Room with one shell and swing with the other.",
+       "prep": "Park a shell in Billiards Room facing Balcony.",
+       "early": "Play 1F Hallway near Blue Bar.",
+       "mid": "Check the parked shell, then follow Ela.",
+       "late": "Trade Ela in Office, then come back in.",
+       "say": "Billiards is empty, we can all swing.",
+       "alt": "alibi",
+       "swap": "Leave holograms in Office. Whoever shoots one is marked for the swing."
+      },
+      {
+       "op": "solis",
+       "role": "intel",
+       "also": "Reading Office",
+       "gear": "Proximity Alarm",
+       "job": "Tell when the breacher is alone or busy.",
+       "prep": "Alarm at Pool Entrance.",
+       "early": "Read drones above you, then turn to Office.",
+       "mid": "Count devices behind the Office wall.",
+       "late": "Track the defuser and call the plant room.",
+       "say": "Charge in hand, he's walking to the wall.",
+       "alt": "valkyrie",
+       "swap": "Hide a camera in Office. It is one place, but it shows bodies."
+      },
+      {
+       "op": "tubarao",
+       "role": "area",
+       "also": "Freeze at the Office wall",
+       "gear": "Nitro Cell",
+       "job": "Freeze the breach and slow the planter.",
+       "prep": "Find a gap to throw through.",
+       "early": "Hold Sunrise Bar until Office is busy.",
+       "mid": "Throw a canister at the charge.",
+       "late": "Freeze the plant spot in Blue Bar.",
+       "say": "Charge frozen, you have a few seconds.",
+       "alt": "smoke",
+       "swap": "Gas keeps them off the wall but it does not stop a placed charge."
+      }
+     ],
+     "basis": "Our plan. RainbowReplays' floor plan shows Office with a second door on the side of Security Room, which makes this flank possible.",
+     "summary": "Let attackers settle in Office, then hit them from Sun Room and from Blue Bar on one count.",
+     "needs": "Knowledge. Solis and Skopós must say who stands in Office before anyone leaves the site.",
+     "prep": "Reinforce the Office wall and the Courtyard wall. Mines at Office and Balcony. Open the shared wall.",
+     "early": "Ela starts in Billiards Room. Skopós leaves a shell there and plays below. The rest hide from drones.",
+     "mid": "Wait for the breacher to kneel. Tubarão freezes the charge.",
+     "late": "Ela and Skopós come through Security Room and Sun Room. Azami opens fire from Blue Bar. Then all return.",
+     "beat": "Attackers leave a claymore or an airjab at the back door of Office.",
+     "planb": "Stay in, freeze the breach again and let Azami close the hole.",
+     "why": "Solis and Skopós know, Tubarão stops the clock, Ela stuns and Azami holds the front.",
+     "weak": "One failed swing leaves two or three players at the bombs.",
+     "good": "Slow teams with a fixed breach group in Office."
+    }
+   ]
+  },
+  {
+   "id": "coastline-kitchen-service",
+   "name": "Kitchen / Service Entrance",
+   "floor": "1F",
+   "rooms": [
+    "Kitchen",
+    "Service Entrance"
+   ],
+   "overview": "Kitchen lies under VIP Lounge and can be opened completely from above. Service Entrance is only partly soft, and its bomb is under solid floor. No hatch drops into either room. Attackers therefore break Kitchen from VIP Lounge or go through the walls near Main Lobby and Toilets.",
+   "key": [
+    "VIP Lounge. Its floor covers all of Kitchen, bomb included, and it is reachable from outside.",
+    "1F Hallway. It holds the only inner door of Kitchen and the soft wall for the main breach.",
+    "Toilets. A door and two soft panels lead from here into Service Entrance.",
+    "North Stairs. They come out by the hallway door of Kitchen and link it to VIP Lounge through 2F Hallway.",
+    "Main Lobby. It shares a soft wall with Service Entrance and leads to South Stairs.",
+    "The outside door of Service Entrance. It is a short way in for a planter if the room is empty."
+   ],
+   "attack": {
+    "mistakes": [
+     "Vaulting the Kitchen window early. Expect a mat, a trap or a gun there.",
+     "Opening the Penthouse floor to hit the Service Entrance bomb. That part is solid.",
+     "Leaving the 2F Hallway door of VIP Lounge open while four players look at the floor."
+    ],
+    "counter": [
+     {
+      "if": "If two defenders hold VIP Lounge",
+      "do": "Shoot in from the outer wall and from Hall of Fame together. Do not climb the wall alone."
+     },
+     {
+      "if": "If the Kitchen anchor sits by the shared door",
+      "do": "Cut the floor there first, then he must choose a room."
+     },
+     {
+      "if": "If the hallway wall is denied",
+      "do": "Leave it closed and use Main Lobby. The floor already does the work in Kitchen."
+     }
+    ],
+    "plan": "Take VIP Lounge, open the floor and drive the Kitchen anchor out. Then either plant Kitchen under your own guns or enter Service Entrance from Toilets when defenders have moved there.",
+    "intel": "Drone VIP Lounge, then Toilets and Main Lobby. Look at the outside door of Service Entrance and at the Kitchen window for traps before anyone vaults.",
+    "entry": "Climb from DJ Booth to VIP Lounge. The first floor group enters by Main Lobby. The Kitchen window and the outside door open late, after somebody has pulled the anchors away.",
+    "utility": "Defenders like traps at the window and the outside door, because these are tempting. Clear them with a drone or an explosive. VIP Lounge may hold grenade catchers and a turret.",
+    "breach": "The Kitchen wall to 1F Hallway is the main breach. The Service Entrance wall to Main Lobby is second. The outer VIP Lounge wall is a third use for a hard breacher.",
+    "vertical": "VIP Lounge opens Kitchen everywhere. Penthouse opens a part of Service Entrance and all of Toilets, but not the bomb there.",
+    "flank": "North Stairs and South Stairs bring roamers back. VIP Lounge has two inner doors, one to 2F Hallway and one to Hall of Fame.",
+    "time": "VIP Lounge by 1:55. Floor open by 1:25. First floor group ready at 1:00.",
+    "plant": "Kitchen, covered from VIP Lounge. In Service Entrance, plant toward Toilets if you own them, or toward the outside door if a teammate watches it from outside.",
+    "post": "For Kitchen, stay in VIP Lounge and shoot at any step near the bomb. For Service Entrance, hold Toilets and the outside.",
+    "switch": "If VIP Lounge cannot be taken, use Main Lobby and Toilets. Service Entrance has more soft panels than Kitchen.",
+    "solo": "Get into VIP Lounge with a soft breacher and open lines over Kitchen. Someone who keeps the anchor moving is worth more than a kill at the window."
+   },
+   "defend": {
+    "walls": [
+     {
+      "what": "Kitchen wall to 1F Hallway",
+      "why": "It is the main breach into Kitchen.",
+      "who": "Breach denial"
+     },
+     {
+      "what": "Service Entrance wall to Main Lobby",
+      "why": "It keeps the lobby group from seeing the second bomb.",
+      "who": "Service Entrance anchor"
+     },
+     {
+      "what": "Service Entrance walls to Toilets",
+      "why": "Two panels here let attackers in from the side.",
+      "who": "Service Entrance anchor"
+     },
+     {
+      "what": "VIP Lounge outer wall",
+      "why": "It is the way in from DJ Booth. Reinforce it if you defend the room.",
+      "who": "VIP Lounge pair"
+     }
+    ],
+    "mistakes": [
+     "Three players in Kitchen because the bomb is there.",
+     "Ignoring the outside door of Service Entrance for the whole round.",
+     "Leaving VIP Lounge by jumping into a fight in Main Lobby."
+    ],
+    "adapt": [
+     {
+      "if": "If VIP Lounge is lost",
+      "do": "Kitchen anchor goes to Service Entrance and you defend that bomb with four."
+     },
+     {
+      "if": "If they enter Toilets",
+      "do": "Hold the door from the shared wall and send the VIP Lounge player down South Stairs behind them."
+     },
+     {
+      "if": "If they wait at the window",
+      "do": "Leave it. Nobody can plant from there."
+     },
+     {
+      "if": "If they open only the lobby wall",
+      "do": "VIP Lounge pair keeps the room. The plant must come through a watched hole."
+     }
+    ],
+    "plan": "VIP Lounge is the third bomb room. Hold it with two and keep three below with a quick exit between Kitchen and Service Entrance.",
+    "openings": "Open the soft panel between Kitchen and Service Entrance. Attackers can block the door with fire, but not both.",
+    "hatches": "No hatch leads into the bomb rooms. The Penthouse hatch drops into Main Lobby next door, so close it if the lobby matters to you.",
+    "vertical": "Kitchen has no safe place once VIP Lounge is open. Service Entrance is safe near its bomb.",
+    "intel": "Cameras outside VIP Lounge, in Main Lobby and at the outside door of Service Entrance.",
+    "deny": "First device on the Kitchen wall, second on the Main Lobby wall. A device in VIP Lounge helps only while somebody is there.",
+    "area": "Slow VIP Lounge, Toilets and the outside door. Hold gas or fire for a Kitchen plant.",
+    "roam": "VIP Lounge, Hall of Fame and Penthouse. North Stairs bring you to Kitchen, South Stairs to Main Lobby.",
+    "anchor": "One player at the shared wall on the Service Entrance side. The Kitchen anchor sits near the shared door and leaves early.",
+    "late": "Kitchen plants can be hit through the shared wall and from the hallway door. Do not walk over the middle of the room.",
+    "retake": "If they hold VIP Lounge, first send one player at it by North Stairs. The others wait at the shared wall for the noise.",
+    "solo": "Play VIP Lounge near its 2F Hallway door. If you see the climb, call it, shoot once and go down North Stairs."
+   },
+   "ops": {
+    "attack": [
+     {
+      "op": "sledge",
+      "why": "He opens the VIP Lounge floor and throws grenades into Kitchen."
+     },
+     {
+      "op": "ying",
+      "why": "Candelas through the outside door clear the short way into Service Entrance."
+     },
+     {
+      "op": "brava",
+      "why": "She can turn a turret or trap in VIP Lounge against its owner."
+     },
+     {
+      "op": "zero",
+      "why": "A camera in the floor or wall watches Kitchen before the plant."
+     },
+     {
+      "op": "ace",
+      "why": "He opens the outer VIP Lounge wall early and the hallway wall late."
+     },
+     {
+      "op": "lion",
+      "why": "A scan at the drop into Main Lobby shows if anyone waits in Toilets."
+     }
+    ],
+    "defend": [
+     {
+      "op": "frost",
+      "why": "A mat under the Kitchen window makes vaulting a bad idea."
+     },
+     {
+      "op": "kapkan",
+      "why": "Traps on the outside door and the window catch the late planter."
+     },
+     {
+      "op": "maestro",
+      "why": "A turret in VIP Lounge annoys the climb and survives bullets."
+     },
+     {
+      "op": "warden",
+      "why": "He holds Service Entrance when candelas and smoke arrive."
+     },
+     {
+      "op": "melusi",
+      "why": "A Banshee in Toilets and one in VIP Lounge cover both main routes."
+     },
+     {
+      "op": "bandit",
+      "why": "He protects the hallway wall and is near the shared door."
+     }
+    ]
+   },
+   "audio": [
+    {
+     "hear": "Boards breaking over Kitchen",
+     "means": "VIP Lounge is lost and the bomb room is open.",
+     "do": "Leave for Service Entrance before you look up."
+    },
+    {
+     "hear": "A wall charge outside, high above you",
+     "means": "The outer VIP Lounge wall is being opened.",
+     "do": "VIP Lounge player steps back to one of the two inner doors and waits for the entry."
+    },
+    {
+     "hear": "A door or wire in Toilets",
+     "means": "A push into Service Entrance from the side.",
+     "do": "Hold the door from the shared wall."
+    },
+    {
+     "hear": "The delivery door barricade breaking",
+     "means": "A late planter or a fake from outside.",
+     "do": "One player checks it from cover, nobody runs across."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Which bomb on this site is safe from shots through the ceiling?",
+     "options": [
+      "Kitchen",
+      "Both",
+      "Service Entrance",
+      "Neither"
+     ],
+     "right": 2,
+     "why": "The Penthouse floor is soft over a part of Service Entrance, but not over its bomb."
+    },
+    {
+     "q": "Which room above lets you control a Kitchen plant?",
+     "options": [
+      "Theater",
+      "VIP Lounge",
+      "Penthouse",
+      "Aquarium"
+     ],
+     "right": 1,
+     "why": "VIP Lounge is above Kitchen."
+    },
+    {
+     "q": "Which room has a door and two soft panels into Service Entrance?",
+     "options": [
+      "Security Room",
+      "1F Hallway",
+      "Blue Bar",
+      "Toilets"
+     ],
+     "right": 3,
+     "why": "Toilets are the side entrance to this bomb room."
+    },
+    {
+     "q": "How many hatches drop straight into the bomb rooms?",
+     "options": [
+      "None",
+      "One, into Kitchen",
+      "One, into Service Entrance",
+      "Two"
+     ],
+     "right": 0,
+     "why": "None. The nearest hatch goes from Penthouse to Main Lobby."
+    },
+    {
+     "q": "Which wall is the main hard breach into Kitchen?",
+     "options": [
+      "Kitchen to Toilets",
+      "Kitchen to 1F Hallway",
+      "Kitchen to Main Lobby",
+      "Kitchen to the outside"
+     ],
+     "right": 1,
+     "why": "The Kitchen wall faces 1F Hallway."
+    }
+   ],
+   "sense": [
+    {
+     "side": "attack",
+     "state": "1:00 left, five against four. VIP Lounge is yours and the Kitchen floor is open. One defender runs to Service Entrance. Main Lobby has not been checked.",
+     "ask": "How do you get the defuser down?",
+     "options": [
+      {
+       "do": "Enter Kitchen by the hallway door under your guns",
+       "good": "The planter is covered during the whole plant.",
+       "bad": "The hallway and lobby are not clear.",
+       "mark": 3
+      },
+      {
+       "do": "Clear Main Lobby with two, then plant",
+       "good": "Closes the flank first.",
+       "bad": "Leaves less than half a minute for the plant.",
+       "mark": 2
+      },
+      {
+       "do": "Vault the Kitchen window",
+       "good": "It is close to the bomb and avoids the hallway.",
+       "bad": "It is the place where traps are expected.",
+       "mark": 1
+      },
+      {
+       "do": "Take Service Entrance by the outside door",
+       "good": "Splits the defenders.",
+       "bad": "Moves away from the room you control.",
+       "mark": 1
+      }
+     ],
+     "more": "A drone in 1F Hallway. If it is empty, the door is the quickest choice.",
+     "flip": "If the hallway wall was already open, you would plant from there."
+    },
+    {
+     "side": "defend",
+     "state": "1:35 left, five against five. You and a teammate hold VIP Lounge. The outer wall is blown and three attackers are outside.",
+     "ask": "What do you two do?",
+     "options": [
+      {
+       "do": "One covers from the 2F Hallway door, one goes down North Stairs",
+       "good": "You still trade one and keep a player for below.",
+       "bad": "The second player is alone for a moment.",
+       "mark": 3
+      },
+      {
+       "do": "Both stay and hold the hole",
+       "good": "It is a small entrance for three.",
+       "bad": "A grenade or stun can end both.",
+       "mark": 2
+      },
+      {
+       "do": "Both go down at once",
+       "good": "Five below, nobody lost.",
+       "bad": "Kitchen gets opened with 90 seconds left.",
+       "mark": 1
+      },
+      {
+       "do": "Jump out and fight on DJ Booth",
+       "good": "It surprises them.",
+       "bad": "You show yourself outside to everyone.",
+       "mark": 0
+      }
+     ],
+     "more": "The 2F Hallway door. If somebody is there already, leave now by Hall of Fame.",
+     "flip": "If you had a shield or barrier at the hole, holding would be better."
+    }
+   ],
+   "strategies": [
+    {
+     "id": "coastline-kitchen-service-a-vip-floor",
+     "name": "VIP Floor",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "ranked",
+     "level": 2,
+     "evidence": "ranked",
+     "refs": [
+      "rr-coast-tactics",
+      "siterep-coast-1f"
+     ],
+     "turns": [
+      {
+       "if": "If the anchor leaves Kitchen quickly",
+       "do": "Skip the hallway wall and use the door."
+      },
+      {
+       "if": "If VIP Lounge is held by three",
+       "do": "Move Lion and Ace to Main Lobby. The first floor is nearly empty."
+      }
+     ],
+     "say": [
+      "Kitchen floor is open by the shared door.",
+      "Nobody in Kitchen, plant under me."
+     ],
+     "mistakes": [
+      "Everyone coming down for the plant and giving VIP Lounge back.",
+      "Breaking the floor over the place where the planter must walk without telling him."
+     ],
+     "bans": [
+      {
+       "op": "sledge",
+       "swap": "buck",
+       "change": "He works from the doorway and can shoot while opening. Grenades have to come from Osa."
+      },
+      {
+       "op": "ace",
+       "swap": "thermite",
+       "change": "He opens the wall from the rope and must wait for cover. Save one charge for Kitchen."
+      }
+     ],
+     "team": [
+      {
+       "op": "sledge",
+       "role": "vertical",
+       "also": "VIP Lounge floor",
+       "gear": "Frag Grenade",
+       "job": "Open Kitchen and drive the anchor out.",
+       "prep": "Study where the shared door is below.",
+       "early": "Enter second through the outer wall.",
+       "mid": "Break boards near the shared door first.",
+       "late": "Frag anyone who returns to Kitchen.",
+       "say": "Shared door side open, frag in two.",
+       "alt": "ram",
+       "swap": "One long line with the auto breacher. Aim along the shared wall."
+      },
+      {
+       "op": "ace",
+       "role": "breach",
+       "also": "Outer wall and hallway wall",
+       "gear": "Claymore",
+       "job": "Open VIP Lounge, then Kitchen, and plant.",
+       "prep": "See if the outer wall is metal.",
+       "early": "Throw on the outer wall from DJ Booth.",
+       "mid": "Go down and join Lion near 1F Hallway.",
+       "late": "Open the Kitchen wall and plant under Sledge.",
+       "say": "Outer wall gone, going down next.",
+       "alt": "hibana",
+       "swap": "Pellets reach the outer wall from farther out. You save the walk under fire."
+      },
+      {
+       "op": "brava",
+       "role": "support",
+       "also": "Gadgets in VIP Lounge",
+       "gear": "Smoke Grenade",
+       "job": "Take or destroy the gadgets that protect the room.",
+       "prep": "Find the turret or grenade catcher.",
+       "early": "Send the drone through a hole before the entry.",
+       "mid": "Turn a trap or camera to your side if you can.",
+       "late": "Hold the Hall of Fame door through the plant.",
+       "say": "The turret is ours now.",
+       "alt": "twitch",
+       "swap": "She only destroys. You then watch Hall of Fame with the drone."
+      },
+      {
+       "op": "lion",
+       "role": "flank",
+       "also": "Hallway and the carrier",
+       "gear": "Claymore",
+       "job": "Protect the first floor and scan the plant.",
+       "prep": "Check 1F Hallway and Main Lobby.",
+       "early": "Wait outside until VIP Lounge is entered.",
+       "mid": "Claymore at North Stairs, then hold the hallway.",
+       "late": "Scan when Ace opens the wall.",
+       "say": "Hallway is mine, one in Service.",
+       "alt": "jackal",
+       "swap": "Prints in 1F Hallway show if the Kitchen anchor went to Toilets."
+      },
+      {
+       "op": "osa",
+       "role": "second",
+       "also": "2F Hallway door",
+       "gear": "Impact EMP Grenade",
+       "job": "Hold the hallway door of VIP Lounge.",
+       "prep": "Look at 2F Hallway and North Stairs.",
+       "early": "Enter first and trade with Sledge.",
+       "mid": "Fix a shield in the 2F Hallway doorway.",
+       "late": "Stay behind it through the plant.",
+       "say": "Hallway door is shielded.",
+       "alt": "gridlock",
+       "swap": "Trax in that doorway need no player. Help with grenades then."
+      }
+     ],
+     "basis": "RainbowReplays' guide and SiteRep's plans open Kitchen from the room above. The team, the seats and the plant route are ours.",
+     "summary": "Win VIP Lounge, clear Kitchen through the floor and plant below while the same players watch.",
+     "needs": "VIP Lounge closed toward 2F Hallway and a planter waiting near 1F Hallway.",
+     "prep": "Get to DJ Booth early. Drones in VIP Lounge, 2F Hallway and 1F Hallway.",
+     "early": "Ace opens the outer wall. Sledge and Brava enter. Osa covers the 2F Hallway door. Lion goes with the defuser carrier.",
+     "mid": "Sledge breaks the floor from the shared door toward the window. Frags follow the anchor.",
+     "late": "Ace joins Lion below, opens the hallway wall and plants. Sledge and Osa hold from above.",
+     "beat": "Defenders return through Hall of Fame and 2F Hallway at the same time.",
+     "planb": "Leave two above and send three through Toilets into Service Entrance.",
+     "why": "Ace opens, Sledge breaks, Brava steals defences, Osa blocks a door and Lion catches movement.",
+     "weak": "The first floor pair is thin until Ace arrives.",
+     "good": "Teams that keep the anchor in Kitchen as long as they can."
+    },
+    {
+     "id": "coastline-kitchen-service-a-front-door-wall",
+     "name": "Lobby Wall First",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "beginner",
+     "level": 1,
+     "evidence": "original",
+     "refs": [],
+     "turns": [
+      {
+       "if": "If South Stairs are attacked hard",
+       "do": "Two players hold there and the rest breach at once."
+      },
+      {
+       "if": "If the lobby wall is reinforced and denied again",
+       "do": "Go in through Toilets. Those panels need no hard breach if they are soft."
+      }
+     ],
+     "say": [
+      "Lobby clean, stairs Traxed.",
+      "Two holes open, plant in Service."
+     ],
+     "mistakes": [
+      "Thermite opening before Toilets are taken.",
+      "Walking past the Penthouse hatch in Main Lobby without checking it."
+     ],
+     "bans": [
+      {
+       "op": "thermite",
+       "swap": "ace",
+       "change": "Throw one charge for a view and one for the entry. Keep the third."
+      },
+      {
+       "op": "gridlock",
+       "swap": "nomad",
+       "change": "An airjab at the stairs and one under the hatch."
+      }
+     ],
+     "team": [
+      {
+       "op": "thermite",
+       "role": "breach",
+       "also": "Lobby wall and plant",
+       "gear": "Smoke Grenade",
+       "job": "Open the wall between Main Lobby and Service Entrance.",
+       "prep": "Check the wall for reinforcement.",
+       "early": "Follow Finka into Main Lobby.",
+       "mid": "Charge after Thatcher's shot.",
+       "late": "Smoke the shared door and plant.",
+       "say": "Lobby wall going, Toilets look out.",
+       "alt": "hibana",
+       "swap": "Shoot from the far side of the lobby. Open low and crouch in."
+      },
+      {
+       "op": "thatcher",
+       "role": "support",
+       "also": "Clear and second gun",
+       "gear": "Breach Charge",
+       "job": "Clear the lobby wall and use soft charges in Toilets.",
+       "prep": "Look for a claw near the Service Entrance wall.",
+       "early": "Check the Penthouse hatch above the lobby.",
+       "mid": "Scan the wall and fire the EMP.",
+       "late": "Hold the shared wall through the hole.",
+       "say": "Claw off, wall is free.",
+       "alt": "kali",
+       "swap": "Lance from the far side of the lobby and keep watching South Stairs."
+      },
+      {
+       "op": "finka",
+       "role": "entry",
+       "also": "Main Lobby",
+       "gear": "Smoke Grenade",
+       "job": "Win the lobby with a boost.",
+       "prep": "Count players in Main Lobby and Security Room.",
+       "early": "Boost and enter.",
+       "mid": "Hold the door from Toilets to Service Entrance.",
+       "late": "Boost when Thermite plants.",
+       "say": "Boosting, Security Room last.",
+       "alt": "blackbeard",
+       "swap": "He leads with the shield and breaks the soft wall by Toilets."
+      },
+      {
+       "op": "gridlock",
+       "role": "flank",
+       "also": "South Stairs",
+       "gear": "Frag Grenade",
+       "job": "Close South Stairs to the VIP Lounge pair.",
+       "prep": "Drone the stairs and 2F Hallway.",
+       "early": "Trax at the bottom of the stairs.",
+       "mid": "Frag any player who shoots the Trax.",
+       "late": "Keep a set for 1F Hallway.",
+       "say": "Stairs closed, he's waiting on top.",
+       "alt": "deimos",
+       "swap": "Track the VIP Lounge player and meet him. Bring a second gun."
+      },
+      {
+       "op": "zofia",
+       "role": "second",
+       "also": "Toilets",
+       "gear": "Claymore",
+       "job": "Take Toilets and open its panels.",
+       "prep": "Look for a Banshee or mine in Toilets.",
+       "early": "Trade for Finka.",
+       "mid": "Impact rounds on the soft panels.",
+       "late": "Concussion through the hole at the shared wall.",
+       "say": "Toilets open, he's stunned at the door.",
+       "alt": "ash",
+       "swap": "Two rounds, two panels. Use a claymore against 1F Hallway."
+      }
+     ],
+     "basis": "Our plan. It uses the Service Entrance wall to Main Lobby and the panels to Toilets from RainbowReplays' site page.",
+     "summary": "Do not fight upstairs. Take Main Lobby, trap the stairs and open Service Entrance from two sides.",
+     "needs": "The team stays in two rooms, Main Lobby and Toilets, which are next to the site.",
+     "prep": "Drones in Main Lobby and Toilets. One more looks for traps at the outside door.",
+     "early": "Finka and Zofia clear Main Lobby. Gridlock closes South Stairs. The breach pair follows.",
+     "mid": "Zofia opens the Toilets panels. Thatcher clears the lobby wall, Thermite opens it.",
+     "late": "Thermite plants in Service Entrance. Zofia and Finka watch the shared wall.",
+     "beat": "Defenders come down South Stairs and through the Penthouse hatch together.",
+     "planb": "Leave the site walls open as angles and use the outside door for the plant.",
+     "why": "Finka and Zofia clear, Gridlock closes, Thatcher and Thermite open. Everybody knows one job.",
+     "weak": "Attackers from above can hit Main Lobby from behind.",
+     "good": "Defences with two or three players in VIP Lounge."
+    },
+    {
+     "id": "coastline-kitchen-service-a-delivery-smoke",
+     "name": "Delivery Smoke",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "coordinated",
+     "level": 3,
+     "evidence": "original",
+     "refs": [],
+     "turns": [
+      {
+       "if": "If VIP Lounge is empty",
+       "do": "Do it properly. Hibana opens the hallway wall later and you plant in Kitchen."
+      },
+      {
+       "if": "If the hidden drone sees three in Service Entrance",
+       "do": "Wait. Zero shows Kitchen, and the upper pair takes it."
+      }
+     ],
+     "say": [
+      "Two in Kitchen, one in Service, door group ready.",
+      "Candelas now, Monty goes, fire on the shared door."
+     ],
+     "mistakes": [
+      "Opening the outside door early for a look.",
+      "The upper pair leaving VIP Lounge when the hit starts."
+     ],
+     "bans": [
+      {
+       "op": "montagne",
+       "swap": "blitz",
+       "change": "He enters faster and flashes himself. Ying keeps one candela for the plant."
+      },
+      {
+       "op": "capitao",
+       "swap": "sens",
+       "change": "A light screen at the shared door hides the plant. It does not stop anyone from running through."
+      }
+     ],
+     "team": [
+      {
+       "op": "ying",
+       "role": "support",
+       "also": "Blind and planter",
+       "gear": "Smoke Grenade",
+       "job": "Blind Service Entrance and plant.",
+       "prep": "Watch the hidden drone for the anchor's place.",
+       "early": "Wait outside beside the door.",
+       "mid": "Hold the candelas until Montagne is ready.",
+       "late": "Roll two, smoke the shared wall and plant.",
+       "say": "Candelas rolling, go in three.",
+       "alt": "zofia",
+       "swap": "Two concussions through the door do it once. Enter at the same moment."
+      },
+      {
+       "op": "montagne",
+       "role": "entry",
+       "also": "Outside door",
+       "gear": "Impact EMP Grenade",
+       "job": "Enter first and cover the planter.",
+       "prep": "Ask which side the trap is on.",
+       "early": "Stand outside with the shield down and wait.",
+       "mid": "EMP the door side before you go.",
+       "late": "Extend between the shared wall and the bomb.",
+       "say": "I'm in, stay on my left.",
+       "alt": "rauora",
+       "swap": "A panel in the doorway to Toilets covers the same side. She must enter without a shield."
+      },
+      {
+       "op": "capitao",
+       "role": "flex",
+       "also": "Shared door",
+       "gear": "Claymore",
+       "job": "Cut Kitchen off from Service Entrance.",
+       "prep": "Find an angle from the outside door to the shared door.",
+       "early": "Claymore behind the door group.",
+       "mid": "Smoke bolt first if the anchor has a long line.",
+       "late": "Fire bolt at the shared door when Ying throws.",
+       "say": "Shared door burning.",
+       "alt": "grim",
+       "swap": "Bees at the shared door track people who cross. Ying needs a second blocker."
+      },
+      {
+       "op": "hibana",
+       "role": "breach",
+       "also": "Outer VIP Lounge wall",
+       "gear": "Claymore",
+       "job": "Make the upper attack look like the main one.",
+       "prep": "Look at the wall from DJ Booth.",
+       "early": "Open it at 1:30, not earlier.",
+       "mid": "Enter and shoot a few boards over Kitchen.",
+       "late": "Hold the Kitchen floor during the plant.",
+       "say": "Upstairs is open, they are looking at me.",
+       "alt": "thermite",
+       "swap": "One loud charge from close by. A teammate has to cover you at the wall."
+      },
+      {
+       "op": "zero",
+       "role": "intel",
+       "also": "Cameras in Kitchen",
+       "gear": "Hard Breach Charge",
+       "job": "Show where the Kitchen players go.",
+       "prep": "Choose a board above the shared door.",
+       "early": "Climb with Hibana and cover the 2F Hallway door.",
+       "mid": "Fire a camera into the VIP Lounge floor.",
+       "late": "Use its laser on a gadget or a player at the plant.",
+       "say": "Both left Kitchen, they're coming to Service.",
+       "alt": "iana",
+       "swap": "Her hologram can run through Kitchen once. You lose the constant view."
+      }
+     ],
+     "basis": "Our plan. It uses the outside door of Service Entrance and the soft Kitchen ceiling recorded by RainbowReplays.",
+     "summary": "Pull defenders to Kitchen with noise from VIP Lounge. Then hit the short outside door with a shield, candelas and smoke.",
+     "needs": "Four players outside at the same time and nobody shooting early.",
+     "prep": "One drone hidden in Service Entrance. Another in VIP Lounge. Check the outside door for a trap.",
+     "early": "Hibana and Zero climb to VIP Lounge. Capitão, Ying and Montagne go toward the outside door and wait.",
+     "mid": "Zero puts a camera into Kitchen. Hibana opens the outer wall and makes noise.",
+     "late": "Trap cleared, candelas in, Montagne enters, Ying plants. Capitão burns the shared door.",
+     "beat": "Gas or fire on the bomb and a swing from Toilets.",
+     "planb": "Montagne stays in the doorway and the others open Toilets for a second way.",
+     "why": "Montagne and Ying enter, Capitão splits, Zero sees and Hibana makes the threat above real.",
+     "weak": "Poor against a defender who never leaves Service Entrance.",
+     "good": "Teams that send help to VIP Lounge too quickly."
+    },
+    {
+     "id": "coastline-kitchen-service-d-vip-duty",
+     "name": "VIP Duty",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "ranked",
+     "level": 2,
+     "evidence": "ranked",
+     "refs": [
+      "rr-coast-tactics"
+     ],
+     "turns": [
+      {
+       "if": "If VIP Lounge is not attacked",
+       "do": "Jäger goes down to Main Lobby and hits the group there."
+      },
+      {
+       "if": "If both entries open together",
+       "do": "Leave at once. Kitchen needs time to empty."
+      }
+     ],
+     "say": [
+      "Outer wall open, Hall of Fame still quiet.",
+      "VIP lost, get out of Kitchen."
+     ],
+     "mistakes": [
+      "Jäger staying to save a gadget.",
+      "Warden standing under VIP Lounge instead of in Service Entrance."
+     ],
+     "bans": [
+      {
+       "op": "maestro",
+       "swap": "valkyrie",
+       "change": "A camera outside shows the climb. It does not hurt or survive."
+      },
+      {
+       "op": "warden",
+       "swap": "smoke",
+       "change": "Gas in the plant room does the last job. Keep out of the smoke then."
+      }
+     ],
+     "team": [
+      {
+       "op": "bandit",
+       "role": "deny",
+       "also": "Hallway wall",
+       "gear": "Barbed Wire",
+       "job": "Keep Kitchen closed to the hallway.",
+       "prep": "Battery on the hallway wall and wire at the hallway door.",
+       "early": "Listen to the wall from the shared door.",
+       "mid": "Trick once, then leave when boards break.",
+       "late": "Hold the shared wall with Warden.",
+       "say": "Hallway charge gone, leaving Kitchen.",
+       "alt": "mute",
+       "swap": "Jammers at the hallway wall and the lobby wall. You can leave them earlier."
+      },
+      {
+       "op": "maestro",
+       "role": "intel",
+       "also": "Eyes above, body in Kitchen",
+       "gear": "Impact Grenade",
+       "job": "See and annoy the VIP Lounge entry.",
+       "prep": "One turret in VIP Lounge, one in Service Entrance.",
+       "early": "Shoot drones and climbers with the upper one.",
+       "mid": "Move to Service Entrance when called.",
+       "late": "Laser a planter who hides in smoke.",
+       "say": "One climbing, one waiting below him.",
+       "alt": "echo",
+       "swap": "A Yokai under the VIP Lounge ceiling sees the same. It stuns but does no damage."
+      },
+      {
+       "op": "jager",
+       "role": "projectile",
+       "also": "VIP Lounge",
+       "gear": "Bulletproof Camera",
+       "job": "Hold VIP Lounge against grenades.",
+       "prep": "Two devices in VIP Lounge, one in Kitchen by the shared door.",
+       "early": "Fight the climb from the 2F Hallway door.",
+       "mid": "Leave by North Stairs at the second entry.",
+       "late": "Hold Kitchen's hallway door for the swing.",
+       "say": "Both devices used, leaving now.",
+       "alt": "wamai",
+       "swap": "Hold the nets back for the breach. The first flash will not be caught."
+      },
+      {
+       "op": "melusi",
+       "role": "area",
+       "also": "Hall of Fame",
+       "gear": "Impact Grenade",
+       "job": "Warn and slow at three entrances.",
+       "prep": "Banshees at Hall of Fame, Toilets and the outside door.",
+       "early": "Watch the back of VIP Lounge.",
+       "mid": "Follow Jäger down the stairs.",
+       "late": "Return to Toilets.",
+       "say": "Banshee at Hall of Fame, behind you.",
+       "alt": "clash",
+       "swap": "Anchor the shield in the Hall of Fame door. You lose the warning at Toilets."
+      },
+      {
+       "op": "warden",
+       "role": "anchor",
+       "also": "Service Entrance",
+       "gear": "Deployable Shield",
+       "job": "Hold the second bomb through smoke and flashes.",
+       "prep": "Shield facing the outside door.",
+       "early": "Stay in Service Entrance and save the glasses.",
+       "mid": "Call the lobby wall and Toilets.",
+       "late": "Stand still in smoke and shoot the planter.",
+       "say": "Smoke is in, I see one by the door.",
+       "alt": "rook",
+       "swap": "Armour helps all. In smoke you have to spray the plant spot."
+      }
+     ],
+     "basis": "RainbowReplays' guide tells defenders to keep VIP Lounge as long as they can. The pair, the gadgets and the exits are ours.",
+     "summary": "Two defenders and most gadgets go to VIP Lounge. Three below rely on it and move when it falls.",
+     "needs": "The outer wall reinforced and one player at the 2F Hallway door.",
+     "prep": "Metal on the outer VIP Lounge wall and the hallway wall. Turret and grenade catchers in VIP Lounge. Banshees in Hall of Fame, in Toilets and at the outside door.",
+     "early": "Jäger and Melusi hold VIP Lounge. Maestro sits in Kitchen and uses his eyes.",
+     "mid": "Leave VIP Lounge at the second entry, not the first. Go down North Stairs to Kitchen's door.",
+     "late": "Warden and Bandit stop the plant. The upper pair comes from 1F Hallway.",
+     "beat": "One attacker shoots all gadgets from outside before anybody enters.",
+     "planb": "Four players around Service Entrance, one in Penthouse for a late return.",
+     "why": "Jäger and Maestro strengthen the upper room, Melusi warns, Bandit denies and Warden handles smoke.",
+     "weak": "Main Lobby is weak for the first minute.",
+     "good": "Teams with one soft breacher and a climb from DJ Booth."
+    },
+    {
+     "id": "coastline-kitchen-service-d-vault-trap",
+     "name": "Do Not Vault",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "beginner",
+     "level": 1,
+     "evidence": "original",
+     "refs": [],
+     "turns": [
+      {
+       "if": "If they shoot the traps",
+       "do": "Good. They showed the side. Move one gun there."
+      },
+      {
+       "if": "If Rook dies upstairs",
+       "do": "Kitchen is given up directly, not after another loss."
+      }
+     ],
+     "say": [
+      "Mat worked at the window, finish him.",
+      "Yokai sees two in the lobby."
+     ],
+     "mistakes": [
+      "Running outside to finish a trapped player.",
+      "Frost playing Kitchen after VIP Lounge is lost."
+     ],
+     "bans": [
+      {
+       "op": "frost",
+       "swap": "thorn",
+       "change": "A shell inside the window gives a short warning and then hurts. Shoot at once."
+      },
+      {
+       "op": "kapkan",
+       "swap": "lesion",
+       "change": "Mines can also be placed later. Start with the outside door and Toilets."
+      }
+     ],
+     "team": [
+      {
+       "op": "kapkan",
+       "role": "area",
+       "also": "Outside door and Toilets",
+       "gear": "Bulletproof Camera",
+       "job": "Hurt the quick entries.",
+       "prep": "Traps on the outside door, Toilets door and lobby door.",
+       "early": "Camera in Main Lobby.",
+       "mid": "Hold Toilets from Service Entrance.",
+       "late": "Listen for the outside door at the plant.",
+       "say": "Door trap gone off, he's hurt outside.",
+       "alt": "denari",
+       "swap": "Lasers cross the door from inside. They slow and give time to shoot."
+      },
+      {
+       "op": "frost",
+       "role": "anchor",
+       "also": "Kitchen early",
+       "gear": "Deployable Shield",
+       "job": "Guard the window and leave on time.",
+       "prep": "Mats under the window and near the hallway door.",
+       "early": "Shield by the shared door.",
+       "mid": "Go to Service Entrance with the first broken board.",
+       "late": "Swing Kitchen through the shared panel.",
+       "say": "Leaving Kitchen, mats stay.",
+       "alt": "goyo",
+       "swap": "Canister under the window. Fire keeps them away but does not take anyone down."
+      },
+      {
+       "op": "kaid",
+       "role": "deny",
+       "also": "Hallway and lobby walls",
+       "gear": "Nitro Cell",
+       "job": "Keep both hard walls closed.",
+       "prep": "One claw for each wall.",
+       "early": "Stay by the shared wall.",
+       "mid": "Check which claw is gone and tell the team.",
+       "late": "Nitro into Kitchen at the plant.",
+       "say": "Lobby claw still on, hallway open.",
+       "alt": "bandit",
+       "swap": "Choose the hallway wall. The lobby wall has only metal."
+      },
+      {
+       "op": "rook",
+       "role": "shallow",
+       "also": "VIP Lounge delay",
+       "gear": "Impact Grenade",
+       "job": "Win thirty seconds upstairs.",
+       "prep": "Armour out, then check that the way to North Stairs is free.",
+       "early": "Hold VIP Lounge from its 2F Hallway door.",
+       "mid": "Leave by North Stairs after the first shot.",
+       "late": "Hold 1F Hallway by the Kitchen door.",
+       "say": "VIP has three, I'm out.",
+       "alt": "doc",
+       "swap": "Skip the delay and heal the two anchors below."
+      },
+      {
+       "op": "echo",
+       "role": "support",
+       "also": "Service Entrance and Yokai",
+       "gear": "Deployable Shield",
+       "job": "Stop the plant and give information.",
+       "prep": "One Yokai in Main Lobby, one in Kitchen.",
+       "early": "Sit behind a shield in Service Entrance.",
+       "mid": "Move the lobby drone to the active side.",
+       "late": "Burst the planter, then call the swing.",
+       "say": "Hit him in Kitchen, swing now.",
+       "alt": "mozzie",
+       "swap": "A stolen drone gives the view for free. The plant has to be stopped with a gun."
+      }
+     ],
+     "basis": "Our plan. It is built on the Kitchen window and the outside door of Service Entrance.",
+     "summary": "Traps guard every short way from outside. The players only have to watch the inside doors.",
+     "needs": "Nobody stands next to a trap. The traps only work if attackers feel safe.",
+     "prep": "Mat below the Kitchen window, traps at the outside door and in Toilets. Metal on the hallway and lobby walls. Open the shared panel.",
+     "early": "Rook delays in VIP Lounge. Echo flies one Yokai to Main Lobby. Others hold still.",
+     "mid": "When the ceiling opens, all go to Service Entrance.",
+     "late": "Echo interrupts the plant, Frost and Kaid swing through the shared wall.",
+     "beat": "Attackers drone, clear the traps and never use the windows.",
+     "planb": "Hold Toilets and the shared wall with crossfire. Leave Kitchen empty.",
+     "why": "Frost and Kapkan watch the outside, Kaid the walls, Rook the time and Echo the plant.",
+     "weak": "Few good shots at VIP Lounge.",
+     "good": "Impatient teams and late vaults."
+    },
+    {
+     "id": "coastline-kitchen-service-d-lobby-counterpunch",
+     "name": "Lobby Counterpunch",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "coordinated",
+     "level": 3,
+     "evidence": "original",
+     "refs": [],
+     "turns": [
+      {
+       "if": "If all attackers go to VIP Lounge",
+       "do": "Fenrir and Caveira meet them from Hall of Fame and South Stairs."
+      },
+      {
+       "if": "If Main Lobby is checked too carefully",
+       "do": "Do not force it. Hold Toilets and wait."
+      }
+     ],
+     "say": [
+      "Two in lobby, mine on, go.",
+      "Back to site, one down, that's enough."
+     ],
+     "mistakes": [
+      "Caveira starting an interrogation while his partner is near.",
+      "Fenrir dropping the hatch before the mine is on."
+     ],
+     "bans": [
+      {
+       "op": "fenrir",
+       "swap": "ela",
+       "change": "Her mines act alone. You cannot choose the moment, so follow the first stun."
+      },
+      {
+       "op": "caveira",
+       "swap": "alibi",
+       "change": "A hologram in Main Lobby marks the shooter. Wait for that and then go."
+      }
+     ],
+     "team": [
+      {
+       "op": "fenrir",
+       "role": "flex",
+       "also": "Penthouse and the hatch",
+       "gear": "Observation Blocker",
+       "job": "Start the punch with a fear mine.",
+       "prep": "One mine in Main Lobby, one in VIP Lounge, one at Toilets.",
+       "early": "Listen in Penthouse and stay off the window.",
+       "mid": "Switch on the lobby mine and drop the hatch.",
+       "late": "Activate the site mine for the plant.",
+       "say": "Mine on, dropping behind them.",
+       "alt": "oryx",
+       "swap": "He can drop, fight and climb the hatch again. Nobody loses sight."
+      },
+      {
+       "op": "caveira",
+       "role": "roam",
+       "also": "Security Room side",
+       "gear": "Impact Grenade",
+       "job": "Hit the last player in the lobby.",
+       "prep": "Find a corner off the main drone path.",
+       "early": "Walk quietly and wait for Fenrir.",
+       "mid": "Take the player who looks at the wall.",
+       "late": "Come back by 1F Hallway.",
+       "say": "Behind them at Security.",
+       "alt": "vigil",
+       "swap": "He cannot walk silently but drones do not see him."
+      },
+      {
+       "op": "denari",
+       "role": "area",
+       "also": "Toilets",
+       "gear": "Deployable Shield",
+       "job": "Close Toilets so the lobby is the only way.",
+       "prep": "Connectors in Toilets and at the outside door.",
+       "early": "Hold Service Entrance toward Toilets.",
+       "mid": "Push to the lobby door when the mine goes on.",
+       "late": "Lasers on the shared door.",
+       "say": "Laser broke in Toilets, one coming.",
+       "alt": "kapkan",
+       "swap": "Traps there hurt once. Tell the others when they are gone."
+      },
+      {
+       "op": "mute",
+       "role": "deny",
+       "also": "Lobby wall",
+       "gear": "Bulletproof Camera",
+       "job": "Block charges and drones on the lobby side.",
+       "prep": "Jammers at the lobby wall, Toilets and the hallway wall.",
+       "early": "Watch a camera in 1F Hallway.",
+       "mid": "Open fire through the lobby door on the call.",
+       "late": "Hold the shared wall.",
+       "say": "No drones in, they come blind.",
+       "alt": "kaid",
+       "swap": "The walls hold better but drones will see the hidden pair."
+      },
+      {
+       "op": "tachanka",
+       "role": "anchor",
+       "also": "Service Entrance and fire",
+       "gear": "Barbed Wire",
+       "job": "Keep the site alone during the punch.",
+       "prep": "Wire at the hallway door.",
+       "early": "Sit at the shared wall in Service Entrance.",
+       "mid": "Fire at Toilets or Kitchen if they enter there.",
+       "late": "Burn the plant in Kitchen through the shared panel.",
+       "say": "Alone on site, fire is ready.",
+       "alt": "smoke",
+       "swap": "Gas has a shorter reach. Stay in Service Entrance and let Kitchen go."
+      }
+     ],
+     "basis": "Our plan. It uses the Penthouse hatch into Main Lobby and the doors around it.",
+     "summary": "Give VIP Lounge a short fight, then attack the first floor group in Main Lobby from three sides.",
+     "needs": "Players who stay hidden after the first drones and one clear voice for the start.",
+     "prep": "Fear mines in Main Lobby and VIP Lounge. Lasers in Toilets. Break the Penthouse hatch open. Metal on the lobby and hallway walls.",
+     "early": "Caveira hides near Security Room. Fenrir plays Penthouse. The rest wait in the site.",
+     "mid": "When two attackers stand in Main Lobby, turn on the mine and go.",
+     "late": "After the hit, return to Service Entrance and hold with Tachanka's fire.",
+     "beat": "Attackers trap South Stairs and look at the hatch from the start.",
+     "planb": "Play Service Entrance with five and put lasers on the shared door.",
+     "why": "Fenrir takes sight away, Caveira is quiet, Denari slows, Mute keeps drones out and Tachanka holds the end.",
+     "weak": "VIP Lounge is taken quickly and Kitchen is open.",
+     "good": "Teams that send a small group to Main Lobby."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "ubi-coastline",
+   "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/maps/coastline",
+   "kind": "official",
+   "claim": "Coastline was last updated in March 2026.",
+   "accessed": "2026-12-31"
+  },
+  {
+   "id": "ubi-silent-hunt",
+   "url": "https://www.ubisoft.com/en-gb/game/rainbow-six/siege/game-info/seasons/silenthunt",
+   "kind": "official",
+   "claim": "Y11S1 modernised Coastline with new visuals and destructible ingredients.",
+   "accessed": "2026-12-31"
+  },
+  {
+   "id": "ubi-crystal-guard",
+   "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/seasons/crystalguard",
+   "kind": "official",
+   "claim": "The 2021 changes: a Reception bomb in place of the Service Entrance one, a breakable VIP wall and barricades on Courtyard windows.",
+   "accessed": "2026-12-31"
+  },
+  {
+   "id": "ubi-crystal-guide",
+   "url": "https://news.ubisoft.com/en-us/article/2VD0M9pPpydDefvSke8LNr/rainbow-six-siege--crystal-guard-operator-and-map-guide",
+   "kind": "official",
+   "claim": "Explains the VIP Lounge outer wall that attackers can reach from DJ Booth.",
+   "accessed": "2026-12-31"
+  },
+  {
+   "id": "siegeiq-coastline",
+   "url": "https://www.siegeiq.gg/maps/coastline",
+   "kind": "community",
+   "claim": "Bomb sites and in-game room names, updated 18 December 2026, with the rooms where players die most in uploaded replays.",
+   "accessed": "2026-12-31"
+  },
+  {
+   "id": "rr-coast-tactics",
+   "url": "https://rainbowreplays.com/maps/coastline/tactics/",
+   "kind": "guide",
+   "claim": "Attack and defence advice for each Coastline site, with the room above as the main tool against first floor sites.",
+   "accessed": "2026-12-31"
+  },
+  {
+   "id": "rr-coast-pent",
+   "url": "https://rainbowreplays.com/maps/coastline/2f-penthouse-and-theater/",
+   "kind": "community",
+   "claim": "Doors, soft walls, floors and hatch of Penthouse and Theater.",
+   "accessed": "2026-12-31"
+  },
+  {
+   "id": "rr-coast-kitchen",
+   "url": "https://rainbowreplays.com/maps/coastline/1f-kitchen-and-service-entrance/",
+   "kind": "community",
+   "claim": "Doors, soft walls and ceilings of Kitchen and Service Entrance.",
+   "accessed": "2026-12-31"
+  },
+  {
+   "id": "rr-coast-blue",
+   "url": "https://rainbowreplays.com/maps/coastline/1f-blue-bar-and-sunrise-bar/",
+   "kind": "community",
+   "claim": "Doors, soft walls, ceilings and hatch of Blue Bar and Sunrise Bar.",
+   "accessed": "2026-12-31"
+  },
+  {
+   "id": "rr-coast-hookah",
+   "url": "https://rainbowreplays.com/maps/coastline/2f-hookah-lounge-and-billiards-room/",
+   "kind": "community",
+   "claim": "Doors, soft walls, floors and hatch of Hookah Lounge and Billiards Room.",
+   "accessed": "2026-12-31"
+  },
+  {
+   "id": "siterep-coast-1f",
+   "url": "https://siterep.gg/attack/plans/coastline/1f/",
+   "kind": "guide",
+   "claim": "Attack plans for the two first floor sites.",
+   "accessed": "2026-12-31"
+  },
+  {
+   "id": "siterep-coast-2f",
+   "url": "https://siterep.gg/attack/plans/coastline/2f/",
+   "kind": "guide",
+   "claim": "Attack plans for the two top floor sites, and the roof hatch over the Penthouse bathroom.",
+   "accessed": "2026-12-31"
+  },
+  {
+   "id": "siegeranks-coast",
+   "url": "https://siegeranks.com/guides/r6-coastline-callouts/",
+   "kind": "guide",
+   "claim": "Callouts and site order of work, dated 6 December 2026.",
+   "accessed": "2026-12-31"
+  },
+  {
+   "id": "gamersdecide-buck",
+   "url": "https://gamersdecide.com/articles/rainbow-6-siege-buck-guide-how-to-play-buck",
+   "kind": "guide",
+   "claim": "Soft breaching spots under the top floor sites and in Kitchen below VIP Lounge.",
+   "accessed": "2026-12-31"
+  }
+ ],
+ "unsure": [
+  "Ubisoft did not publish a list of layout changes for the March 2026 update. Wall and floor facts here come from replay-based maps read in December 2026.",
+  "Ubisoft moved the Service Entrance bomb to Reception in 2021, but the game still labels the site Kitchen and Service Entrance. This guide calls the bomb room Service Entrance.",
+  "Community names differ from the in-game ones. We matched these from their position: White Stairs to South Stairs, Blue Stairs and Cool Vibes to North Stairs, TV Hallway to South Hallway, Guitars to Hall of Fame, and the room between Security Room and Office to Sun Room.",
+  "The replay floor plan draws a hatch in Aquarium and another in the hallway beside it. We could not confirm where they land, so no plan here uses them.",
+  "The roof hatch over the Penthouse bathroom comes from two guides, not from Ubisoft. The one plan that uses it also works without it.",
+  "No recorded pro rounds on Coastline were available for this guide, so no strategy here claims pro evidence."
+ ],
+ "checked": "2026-12-31"
+}

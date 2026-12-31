@@ -1,0 +1,4478 @@
+{
+ "schema": "arcminute.siege-map/1",
+ "id": "tower",
+ "name": "Tower",
+ "about": "Tower has two floors at the top of an observation tower in Seoul, and attackers start on the roof. They rappel to a ring of windows on the north Atrium side or the south side, then fight towards four bomb sites grouped around a central gallery and elevator. The sites sit in two stacks, so the floor above and its hatches matter almost as much as the windows.",
+ "version": "2017 layout with the Y11S4 modernisation (lighting, textures and destructible props)",
+ "floors": [
+  {
+   "id": "1F",
+   "name": "First floor",
+   "rooms": [
+    {
+     "name": "Atrium",
+     "alt": [
+      "North Atrium"
+     ],
+     "note": "Large open hall behind the north windows."
+    },
+    {
+     "name": "Main Reception",
+     "alt": [
+      "Reception"
+     ],
+     "note": "Inner side of the Atrium, before Center Hallway."
+    },
+    {
+     "name": "Kitchen",
+     "alt": [],
+     "note": "Dead end next to Bird Room, with a hatch above."
+    },
+    {
+     "name": "Restaurant",
+     "alt": [],
+     "note": "Bomb room with a hatch above and one door to Restaurant Reception."
+    },
+    {
+     "name": "Bird Room",
+     "alt": [
+      "Bird"
+     ],
+     "note": "Bomb room between Kitchen, Restaurant and the west side."
+    },
+    {
+     "name": "Restaurant Reception",
+     "alt": [],
+     "note": "Small room south of Restaurant."
+    },
+    {
+     "name": "Center Hallway",
+     "alt": [
+      "Center"
+     ],
+     "note": "Runs between Restaurant and Tea Room."
+    },
+    {
+     "name": "Tea Room",
+     "alt": [
+      "Tea"
+     ],
+     "note": "Bomb room under Media Center, with a hatch above."
+    },
+    {
+     "name": "Lounge",
+     "alt": [],
+     "note": "Links Tea Room and Bar on the east side."
+    },
+    {
+     "name": "Bar",
+     "alt": [],
+     "note": "Bomb room under Exhibit Room."
+    },
+    {
+     "name": "Bar Hallway",
+     "alt": [],
+     "note": "South of Bar."
+    },
+    {
+     "name": "Restaurant Hallway",
+     "alt": [],
+     "note": "South of Restaurant Reception."
+    },
+    {
+     "name": "Elevator",
+     "alt": [],
+     "note": "Block in the middle of the map."
+    },
+    {
+     "name": "Traditional Hall",
+     "alt": [],
+     "note": "South of the elevator."
+    },
+    {
+     "name": "Bonsai Room",
+     "alt": [
+      "Bonsai"
+     ],
+     "note": "West of Traditional Hall."
+    },
+    {
+     "name": "Game Room",
+     "alt": [],
+     "note": "East of Traditional Hall."
+    },
+    {
+     "name": "Fountain",
+     "alt": [],
+     "note": "South hall with three windows."
+    },
+    {
+     "name": "West Observatory",
+     "alt": [],
+     "note": "South-west windows."
+    },
+    {
+     "name": "East Observatory",
+     "alt": [],
+     "note": "South-east windows, with a hatch above."
+    },
+    {
+     "name": "North Stairs",
+     "alt": [],
+     "note": "From Atrium up to the gallery."
+    },
+    {
+     "name": "West Stairs",
+     "alt": [],
+     "note": "Behind Bird Room."
+    },
+    {
+     "name": "East Stairs",
+     "alt": [],
+     "note": "Between Bar Hallway and Exhibit Hallway."
+    }
+   ]
+  },
+  {
+   "id": "2F",
+   "name": "Second floor",
+   "rooms": [
+    {
+     "name": "Gallery Main",
+     "alt": [
+      "Gallery"
+     ],
+     "note": "Central room from the north balcony to the elevator."
+    },
+    {
+     "name": "Gallery Annex",
+     "alt": [
+      "Annex"
+     ],
+     "note": "Between Gallery Main and Gift Shop."
+    },
+    {
+     "name": "Info Booth",
+     "alt": [],
+     "note": "At the top of North Stairs."
+    },
+    {
+     "name": "Gift Shop",
+     "alt": [
+      "Gift"
+     ],
+     "note": "Bomb room over Kitchen."
+    },
+    {
+     "name": "Lantern Room",
+     "alt": [
+      "Lantern"
+     ],
+     "note": "Bomb room over Bird Room."
+    },
+    {
+     "name": "West Balcony",
+     "alt": [],
+     "note": "Outer west side next to Gift Shop and Lantern Room. The strip below it on the first floor has the same name and a window into Kitchen."
+    },
+    {
+     "name": "Media Center",
+     "alt": [
+      "Media"
+     ],
+     "note": "Bomb room over Tea Room and Lounge."
+    },
+    {
+     "name": "Exhibit Room",
+     "alt": [
+      "Exhibit"
+     ],
+     "note": "Bomb room over Bar and the south of Tea Room."
+    },
+    {
+     "name": "Exhibit Hallway",
+     "alt": [],
+     "note": "From Exhibit Room to the east side."
+    },
+    {
+     "name": "East Balcony",
+     "alt": [],
+     "note": "Outer east side next to Media Center. The strip below it on the first floor has the same name and windows into Lounge and Bar."
+    },
+    {
+     "name": "Offices Hallway",
+     "alt": [],
+     "note": "South door of Lantern Room."
+    },
+    {
+     "name": "Offices",
+     "alt": [],
+     "note": "South-west rooms."
+    },
+    {
+     "name": "Supply Room",
+     "alt": [],
+     "note": "South-west corner with a window."
+    },
+    {
+     "name": "Meeting Room",
+     "alt": [],
+     "note": "South windows on the west half."
+    },
+    {
+     "name": "CEO Office",
+     "alt": [
+      "CEO"
+     ],
+     "note": "Three south windows and a hatch down to Fountain."
+    },
+    {
+     "name": "Bathroom",
+     "alt": [],
+     "note": "Between CEO Office and Server Room."
+    },
+    {
+     "name": "Server Room",
+     "alt": [
+      "Server"
+     ],
+     "note": "South-east corner with a window."
+    },
+    {
+     "name": "Company Reception",
+     "alt": [
+      "Company"
+     ],
+     "note": "South of the elevator."
+    }
+   ]
+  },
+  {
+   "id": "3F",
+   "name": "Mezzanine and air ducts",
+   "rooms": [
+    {
+     "name": "Mezzanine",
+     "alt": [],
+     "note": "Walkway above the Atrium with its own north windows. Its east end has a door above the East Balcony strip."
+    },
+    {
+     "name": "Ventilation",
+     "alt": [
+      "Vents"
+     ],
+     "note": "Space over Gallery Main."
+    },
+    {
+     "name": "North Air Duct",
+     "alt": [],
+     "note": "Duct over the Gift Shop side."
+    },
+    {
+     "name": "West Air Duct",
+     "alt": [],
+     "note": "Duct over the offices side."
+    },
+    {
+     "name": "East Air Duct",
+     "alt": [],
+     "note": "Duct over the Exhibit side."
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": "Kitchen",
+   "to": "Gift Shop",
+   "kind": "hatch",
+   "note": "The Gift Shop floor hatch drops into Kitchen."
+  },
+  {
+   "from": "Restaurant",
+   "to": "Gallery Annex",
+   "kind": "hatch",
+   "note": "The Annex hatch drops next to the Restaurant bomb."
+  },
+  {
+   "from": "Tea Room",
+   "to": "Exhibit Room",
+   "kind": "hatch",
+   "note": "The Exhibit Room hatch drops into the south part of Tea Room."
+  },
+  {
+   "from": "Fountain",
+   "to": "CEO Office",
+   "kind": "hatch",
+   "note": "Drops on the West Observatory side."
+  },
+  {
+   "from": "East Observatory",
+   "to": "Bathroom",
+   "kind": "hatch",
+   "note": "South-east hatch."
+  },
+  {
+   "from": "Gallery Main",
+   "to": "Ventilation",
+   "kind": "hatch",
+   "note": "One hatch opens near Gallery Annex, one near Exhibit Room."
+  },
+  {
+   "from": "Bird Room",
+   "to": "Lantern Room",
+   "kind": "above",
+   "note": "Lantern Room covers Bird Room."
+  },
+  {
+   "from": "Tea Room",
+   "to": "Media Center",
+   "kind": "above",
+   "note": "Media Center covers the Tea Room bomb and Lounge."
+  },
+  {
+   "from": "Bar",
+   "to": "Exhibit Room",
+   "kind": "above",
+   "note": "Exhibit Room covers the Bar bomb."
+  },
+  {
+   "from": "North Stairs",
+   "to": "Info Booth",
+   "kind": "stairs",
+   "note": "Atrium to the north end of the gallery."
+  },
+  {
+   "from": "West Stairs",
+   "to": "West Balcony",
+   "kind": "stairs",
+   "note": "West side staircase."
+  },
+  {
+   "from": "East Stairs",
+   "to": "Exhibit Hallway",
+   "kind": "stairs",
+   "note": "East side staircase."
+  }
+ ],
+ "spawns": [
+  "North Roof",
+  "South Roof"
+ ],
+ "sites": [
+  {
+   "key": [
+    "Gallery Annex touches both bomb rooms: a soft wall and an opening into Gift Shop, and a door into Lantern Room.",
+    "Offices Hallway leads to the south door of Lantern Room. It is the end of the route from the south windows.",
+    "Gift Shop has its own opening toward the west side, which the West Stairs feed.",
+    "The wall between the bombs has a door and two soft sections, so defenders can make it almost open.",
+    "A hatch in Gift Shop leads down to Kitchen and one in the Annex leads down to Restaurant. Both are exits for defenders and entries from nowhere for attackers."
+   ],
+   "attack": {
+    "mistakes": [
+     "Both groups enter from the south and the gallery stays free for rotations.",
+     "Fighting in the Annex before the elevator area behind you is clear.",
+     "Forgetting the floor hatch in the Annex while you stand next to it."
+    ],
+    "counter": [
+     {
+      "if": "Roamers live in the offices",
+      "do": "Clear Meeting Room, Offices and Supply Room as a pair first. Do not leave one alive behind the push."
+     },
+     {
+      "if": "The Annex is full of gadgets",
+      "do": "Open the wall from Gallery Main and shoot them from there."
+     },
+     {
+      "if": "They hide below the site",
+      "do": "Drop a gadget on the Annex hatch and keep going."
+     }
+    ],
+    "plan": "Enter by the north for the gallery and by the south for the offices. Meet at the two Lantern Room doors, take the Annex and open the wall into Gift Shop from there.",
+    "intel": "Drone Company Reception and the gallery before you leave the roof. Then find out if the Annex is defended, because an empty Annex means the site plays deep.",
+    "entry": "Use the Meeting Room or CEO Office windows in the south and the Mezzanine windows in the north. Two groups on opposite sides stretch the roamers.",
+    "utility": "Clear the Annex doorway first. A shield or barrier there covers Gift Shop and Lantern Room at the same time.",
+    "breach": "The soft wall between the Annex and Gift Shop is the main target. A second opening between the gallery and the Annex lets you cover the first one from far away.",
+    "vertical": "The site can be shot from Kitchen and Bird Room below. It is slow, so send one player only after the first floor is known to be empty.",
+    "flank": "Watch the elevator area, where Offices Hallway, the gallery and Company Reception meet. One gadget there stops most returns.",
+    "time": "You need time to walk. Be in the offices or the gallery by 2:00 and in the Annex by 1:10.",
+    "plant": "Plant in Lantern Room near the Annex door if you own Offices Hallway. In Gift Shop, plant near the opened Annex wall.",
+    "post": "Hold from the Annex and Offices Hallway. Do not stay inside, since players below can shoot at the bomb.",
+    "switch": "If the Annex is too strong, bring everybody through the offices and use the Lantern Room south door with smoke.",
+    "solo": "Take Server Room or Bathroom and clear toward Company Reception. It is where roamers wait and every teammate profits."
+   },
+   "defend": {
+    "walls": [
+     {
+      "what": "Gift Shop toward Gallery Annex",
+      "why": "The longest soft wall of the site and the first one attackers want",
+      "who": "The wall denial player"
+     },
+     {
+      "what": "Gallery Annex toward Gallery Main, the south section",
+      "why": "Closing it keeps the Annex usable for you",
+      "who": "The Annex player"
+     },
+     {
+      "what": "Lantern Room toward the west side",
+      "why": "Nobody expects an attack there, which is why it needs one reinforcement",
+      "who": "The Lantern Room anchor"
+     }
+    ],
+    "mistakes": [
+     "Three players in the south rooms while the north group walks into the gallery.",
+     "Reinforcing between Gift Shop and Lantern Room.",
+     "Holding the Annex from inside after its wall to the gallery is open."
+    ],
+    "adapt": [
+     {
+      "if": "They come only from the south",
+      "do": "Put the Annex player in Offices Hallway and make the south door a crossfire."
+     },
+     {
+      "if": "They come only from the north",
+      "do": "Leave the offices, return through Company Reception and hit the gallery from behind."
+     },
+     {
+      "if": "They open the Annex wall",
+      "do": "Give up the Annex and hold the opening from Lantern Room at an angle."
+     },
+     {
+      "if": "They drop down to Restaurant",
+      "do": "One player follows by the Gift Shop hatch, the others stay on the bombs."
+     }
+    ],
+    "plan": "Hold the Annex with one player and the elevator area with another. Slow the windows with a roamer in the offices and bring everyone back when both groups are inside.",
+    "openings": "Open one section between Gift Shop and Lantern Room so both anchors can use the Annex door and the south door. Add a hole from Gift Shop into the Annex if you keep it.",
+    "hatches": "The floor hatches are your ways out. Close the Annex hatch if nobody will use it, and keep the one in Gift Shop for a drop into Kitchen.",
+    "vertical": "Attackers seldom go below this site. If they do, a defender who drops through Gift Shop lands behind them.",
+    "intel": "A camera on the elevator area is worth more than one in the bomb rooms. The second goes to the Mezzanine or the gallery.",
+    "deny": "Stand in Gift Shop, near the west opening, to protect the Annex wall. You are out of line with both doors.",
+    "area": "The Lantern Room south door and the Annex doorway are narrow. Keep fire or gas for them.",
+    "roam": "The south rooms are the best roam on the map: Offices, Meeting Room, CEO Office, Bathroom and Server Room form a ring with several doors.",
+    "anchor": "In Lantern Room, stay on the west side. You can see both doors and leave through the opening into Gift Shop.",
+    "late": "Late plants happen near the Annex. Shoot through the soft wall from Gift Shop or from Restaurant below.",
+    "retake": "Use the west side and the elevator together. West Stairs bring you back to the Gift Shop opening unseen.",
+    "solo": "Roam in Company Reception and call which group is bigger. Then return by Offices Hallway."
+   },
+   "ops": {
+    "attack": [
+     {
+      "op": "thermite",
+      "why": "Opens the Gift Shop wall from the Annex in one go."
+     },
+     {
+      "op": "nomad",
+      "why": "Airjabs near the elevator protect both groups."
+     },
+     {
+      "op": "iana",
+      "why": "Her clone checks the offices ring without risking a player."
+     },
+     {
+      "op": "capitao",
+      "why": "Fire through the Annex doorway pushes the player behind the wall."
+     },
+     {
+      "op": "twitch",
+      "why": "Shock drones enter early and clear the Annex."
+     }
+    ],
+    "defend": [
+     {
+      "op": "bandit",
+      "why": "One wall matters most here, and Gift Shop is a safe place to stand beside it."
+     },
+     {
+      "op": "vigil",
+      "why": "The ring of south rooms gives him many ways to vanish."
+     },
+     {
+      "op": "melusi",
+      "why": "Banshees at the elevator and the Annex slow both groups."
+     },
+     {
+      "op": "smoke",
+      "why": "Holds the south door of Lantern Room late."
+     },
+     {
+      "op": "valkyrie",
+      "why": "A camera high in Gallery Main sees the north group arrive."
+     }
+    ]
+   },
+   "audio": [
+    {
+     "hear": "Glass breaking on the far side of the map",
+     "means": "A group has entered, but it still needs a long walk",
+     "do": "Say north or south and let the roamer check the size"
+    },
+    {
+     "hear": "Footsteps on metal above the gallery",
+     "means": "Somebody is in the ducts near the ceiling hatches",
+     "do": "Leave the middle of the gallery and watch the hatch"
+    },
+    {
+     "hear": "A charge being placed in the Annex",
+     "means": "The Gift Shop wall is next",
+     "do": "Trick it now, or move behind the Lantern Room partition"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Which room touches both bomb rooms from the attackers' side?",
+     "options": [
+      "Company Reception",
+      "Offices",
+      "Gallery Annex",
+      "Kitchen"
+     ],
+     "right": 2,
+     "why": "The Annex has a wall into Gift Shop and a door into Lantern Room."
+    },
+    {
+     "q": "You enter through Meeting Room. Which door of the site is at the end of that route?",
+     "options": [
+      "The south door of Lantern Room",
+      "The west opening of Gift Shop",
+      "The Annex opening of Gift Shop",
+      "The hatch in Gift Shop"
+     ],
+     "right": 0,
+     "why": "Offices Hallway runs to the south door of Lantern Room."
+    },
+    {
+     "q": "Where does the Gift Shop floor hatch lead?",
+     "options": [
+      "Restaurant",
+      "Kitchen",
+      "Bird Room",
+      "Tea Room"
+     ],
+     "right": 1,
+     "why": "Kitchen is directly under Gift Shop, so it is an exit for anchors."
+    },
+    {
+     "q": "Where should the late flank watch stand for attackers?",
+     "options": [
+      "In the Atrium",
+      "On the roof",
+      "In Supply Room",
+      "Near the elevator, where three routes meet"
+     ],
+     "right": 3,
+     "why": "The gallery, Company Reception and Offices Hallway all pass there."
+    }
+   ],
+   "sense": [
+    {
+     "side": "attack",
+     "state": "1:25 left, 4 against 4. Two of you are in the gallery, two in Offices. The Annex has a Banshee and nobody has seen a defender there.",
+     "ask": "What is the next step?",
+     "options": [
+      {
+       "do": "Gallery pair opens the wall into the Annex and shoots the Banshee",
+       "good": "You see the Annex without entering",
+       "bad": "It announces the push",
+       "mark": 3
+      },
+      {
+       "do": "South pair goes to the Lantern Room door now",
+       "good": "Splits the anchors early",
+       "bad": "The Annex can shoot them from the side",
+       "mark": 2
+      },
+      {
+       "do": "All four meet in the gallery first",
+       "good": "Safe numbers",
+       "bad": "Gives the south route back to the roamers",
+       "mark": 1
+      }
+     ],
+     "more": "How many are still in the south rooms and if the Annex hatch is open",
+     "flip": "If the drone finds a roamer behind the south pair, that pair must stop"
+    },
+    {
+     "side": "defend",
+     "state": "1:00 left, 3 against 4. The Annex is lost. You are in Gift Shop, teammates are in Lantern Room and downstairs in Kitchen.",
+     "ask": "What do you do about the wall?",
+     "options": [
+      {
+       "do": "Stay on the wall and deny the breach",
+       "good": "They have to spend more time",
+       "bad": "You are pinned if they also come by the west",
+       "mark": 2
+      },
+      {
+       "do": "Leave the wall and hold Lantern Room with two while Kitchen climbs back",
+       "good": "Two guns on both doors",
+       "bad": "Gift Shop becomes a free plant",
+       "mark": 2
+      },
+      {
+       "do": "Have Kitchen shoot up at the Annex while you wait beside the wall",
+       "good": "They must look down and at you",
+       "bad": "Needs good timing and a floor that breaks",
+       "mark": 3
+      }
+     ],
+     "more": "Whether the attackers hold Offices Hallway too",
+     "flip": "If they already stand at the south door, moving to Lantern Room is too late"
+    }
+   ],
+   "strategies": [
+    {
+     "id": "tower-gift-lantern-a-two-roofs",
+     "name": "Two Roofs",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "ranked",
+     "level": 2,
+     "evidence": "original",
+     "refs": [],
+     "turns": [
+      {
+       "if": "The south group meets three roamers",
+       "do": "The north group goes straight to the elevator and shoots them from behind."
+      },
+      {
+       "if": "The Annex wall is denied",
+       "do": "Use the Annex door into Lantern Room and leave Gift Shop closed."
+      }
+     ],
+     "say": [
+      "Company clear, elevator is ours",
+      "Wall in the Annex, south door ready"
+     ],
+     "mistakes": [
+      "The north group enters the Annex while the offices are still full.",
+      "Nobody covers the hatch in the Annex."
+     ],
+     "bans": [
+      {
+       "op": "thermite",
+       "swap": "maverick",
+       "change": "He cuts a doorway more slowly, so start him ten seconds earlier."
+      },
+      {
+       "op": "nomad",
+       "swap": "gridlock",
+       "change": "Trax cover the elevator floor, but someone can shoot them."
+      }
+     ],
+     "team": [
+      {
+       "op": "ash",
+       "role": "entry",
+       "gear": "Claymore",
+       "also": "Breaks the Annex shield",
+       "job": "Lead the south group through Offices without waiting for the north.",
+       "prep": "Drone Meeting Room for a roamer behind the window.",
+       "early": "Enter Meeting Room by the window.",
+       "mid": "Clear Offices, then Supply Room and leave the door behind you to Jackal.",
+       "late": "Go through the south door of Lantern Room.",
+       "say": "Offices clear, moving to the hallway",
+       "alt": "zofia",
+       "swap": "Slower, but her stuns help at the south door."
+      },
+      {
+       "op": "jackal",
+       "role": "second",
+       "gear": "Smoke Grenade",
+       "also": "Smokes the south door",
+       "job": "Find roamers in the south ring.",
+       "prep": "Remember who left footprints in CEO.",
+       "early": "Enter CEO Office as Ash takes the first shot.",
+       "mid": "Scan Company Reception before anyone turns to Lantern Room.",
+       "late": "Smoke the south door and follow Ash.",
+       "say": "Tracks to Bathroom, fresh",
+       "alt": "deimos",
+       "swap": "He marks one player instead of following tracks."
+      },
+      {
+       "op": "nomad",
+       "role": "flank",
+       "gear": "Breach Charge",
+       "also": "Opens the gallery wall",
+       "job": "Close the elevator area so the two groups can meet there.",
+       "prep": "Leave a drone at the elevator.",
+       "early": "Follow through CEO Office and stay close to the inner wall.",
+       "mid": "Airjabs at the elevator and Company door.",
+       "late": "Hold the hallway behind the team.",
+       "say": "Elevator is jabbed",
+       "alt": "gridlock",
+       "swap": "Throw Trax later, when the team has passed."
+      },
+      {
+       "op": "thermite",
+       "role": "breach",
+       "gear": "Stun Grenade",
+       "also": "Stuns the Annex",
+       "job": "Open the Gift Shop wall from the Annex side.",
+       "prep": "Look at the Annex wall for batteries.",
+       "early": "Enter by the north windows and check Info Booth with Lion.",
+       "mid": "Stop in the gallery until the Annex is clear.",
+       "late": "Charge the wall, blow it on the call.",
+       "say": "Charge is up in the Annex",
+       "alt": "hibana",
+       "swap": "She can fire from the gallery through an opening."
+      },
+      {
+       "op": "lion",
+       "role": "intel",
+       "gear": "Stun Grenade",
+       "also": "Plants",
+       "job": "Scan both critical crossings, the elevator and the Annex.",
+       "prep": "Count defenders in the gallery and tell the south group.",
+       "early": "Enter with Thermite and look up at the ducts.",
+       "mid": "Scan when the pair enters the Annex.",
+       "late": "Plant beside the Annex door while Ash holds the south side.",
+       "say": "Scan now, cross the Annex",
+       "alt": "dokkaebi",
+       "swap": "Send payloads at the crossing instead."
+      }
+     ],
+     "basis": "Our own plan. It starts from general guide advice to use rappel angles and take the walkways defenders rotate on.",
+     "summary": "Three come through the south windows, two through the north. They close the elevator area and squeeze the Annex.",
+     "needs": "The groups must move at the same speed. The first one to reach the elevator waits.",
+     "prep": "Drones on Company Reception and the gallery. Keep them after prep.",
+     "early": "South group enters Meeting Room and CEO Office. North group enters the Mezzanine and walks through Info Booth into the gallery.",
+     "mid": "Clear Offices and Company Reception. Nomad closes the elevator behind you.",
+     "late": "Thermite opens the Annex wall into Gift Shop while the south door of Lantern Room is hit.",
+     "beat": "Fight one group with four defenders in the first minute.",
+     "planb": "Join up in Offices Hallway and take Lantern Room as five.",
+     "why": "Two entries, one safe wall breach and gadgets that hold the ground you win.",
+     "weak": "Few grenades, so a shield in the Annex is annoying.",
+     "good": "Defenders who spread out over the south rooms."
+    },
+    {
+     "id": "tower-gift-lantern-a-offices-only",
+     "name": "Office Crawl",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "beginner",
+     "level": 1,
+     "evidence": "original",
+     "refs": [],
+     "turns": [
+      {
+       "if": "A roamer runs to Server Room",
+       "do": "One pair closes that door and the rest move on."
+      },
+      {
+       "if": "The hallway is wired",
+       "do": "Shoot the wire from the far end first."
+      }
+     ],
+     "say": [
+      "Supply is clear, next is CEO",
+      "Smoke at the Lantern door"
+     ],
+     "mistakes": [
+      "Splitting into five single players in the ring.",
+      "Waiting for the roamer until forty seconds are left."
+     ],
+     "bans": [
+      {
+       "op": "kali",
+       "swap": "glaz",
+       "change": "He needs a longer line, so he stays in Company Reception."
+      },
+      {
+       "op": "sens",
+       "swap": "rauora",
+       "change": "A panel closes the Annex door for good while you plant."
+      }
+     ],
+     "team": [
+      {
+       "op": "buck",
+       "role": "entry",
+       "gear": "Stun Grenade",
+       "also": "Opens the Offices wall",
+       "job": "Clear corners first and never open a door you cannot trade.",
+       "prep": "Drone Supply Room and the wall into Offices.",
+       "early": "Enter Meeting Room and hold left for Finka.",
+       "mid": "Shoot a hole into Offices before entering.",
+       "late": "Open the way into Lantern Room.",
+       "say": "Hole into Offices is open",
+       "alt": "sledge",
+       "swap": "One hit opens the wall but he must stand next to it."
+      },
+      {
+       "op": "kali",
+       "role": "support",
+       "gear": "Claymore",
+       "also": "Breaks gadgets in the hallway",
+       "job": "Hold the long line of Offices Hallway.",
+       "prep": "Check the elevator view for anyone who peeks from the gallery.",
+       "early": "Enter Supply Room last and keep your rifle on the hallway.",
+       "mid": "Watch Company Reception while the others clear small rooms.",
+       "late": "Lance the gadget at the south door.",
+       "say": "Gadget at Lantern is gone",
+       "alt": "glaz",
+       "swap": "Move nearer and use smoke with his sight."
+      },
+      {
+       "op": "sens",
+       "role": "flex",
+       "gear": "Claymore",
+       "also": "Claymore at Bathroom",
+       "job": "Hide the crossing in the hallway.",
+       "prep": "Plan the line to the Lantern door.",
+       "early": "Enter CEO Office and look at the Bathroom door.",
+       "mid": "Trap the Bathroom door so Server Room stays closed.",
+       "late": "Roll the light across the hallway end.",
+       "say": "Light is up, cross",
+       "alt": "rauora",
+       "swap": "Fire a panel at the Annex door instead."
+      },
+      {
+       "op": "finka",
+       "role": "second",
+       "gear": "Smoke Grenade",
+       "also": "Plants",
+       "job": "Trade the entry in every room of the ring.",
+       "prep": "Watch the drone in the hallway.",
+       "early": "Enter behind Buck and take the second corner.",
+       "mid": "Clear Company Reception with Kali covering from behind.",
+       "late": "Smoke the door, surge and plant.",
+       "say": "Surge, planting south side",
+       "alt": "striker",
+       "swap": "No surge, but he can bring stuns for the door."
+      },
+      {
+       "op": "zero",
+       "role": "intel",
+       "gear": "Hard Breach Charge",
+       "also": "Opens one Gift Shop section",
+       "job": "Watch the rooms you leave so the crawl has no open back.",
+       "prep": "Choose walls near the elevator that a roamer has to pass.",
+       "early": "Shoot a camera into Company Reception.",
+       "mid": "Add one in the hallway wall.",
+       "late": "Watch the flank by camera while the others enter Lantern Room.",
+       "say": "Camera sees one at the elevator",
+       "alt": "iq",
+       "swap": "She finds gadgets ahead, but the flank needs a drone."
+      }
+     ],
+     "basis": "Our own plan. The south windows lead into Offices, and Offices Hallway ends at a Lantern Room door.",
+     "summary": "All five enter the south side together and clear one room after another. One long gun stays at the gallery.",
+     "needs": "Patience. Every south room must be checked before the hallway.",
+     "prep": "Drone each south room once and note where defenders sleep.",
+     "early": "Enter Meeting Room and Supply Room as five.",
+     "mid": "Clear Offices, CEO Office and Company Reception. Put a trap behind you in each doorway.",
+     "late": "Smoke the south door of Lantern Room and plant inside on the south side.",
+     "beat": "Let them clear empty rooms and strike when they reach the narrow hallway.",
+     "planb": "Go back through Company Reception and use the gallery side of the Annex.",
+     "why": "Everyone stays close, so mistakes get traded.",
+     "weak": "Predictable. Good teams stack the south door.",
+     "good": "Random teams that all want to roam."
+    },
+    {
+     "id": "tower-gift-lantern-a-gallery-hold",
+     "name": "Gallery Hold",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "coordinated",
+     "level": 3,
+     "evidence": "original",
+     "refs": [],
+     "turns": [
+      {
+       "if": "A defender drops into Restaurant",
+       "do": "Osa's shield covers the hatch and the push goes on."
+      },
+      {
+       "if": "The Annex stays quiet",
+       "do": "Send the clone or the shield, never a rifle first."
+      }
+     ],
+     "say": [
+      "Gallery open, Annex is a window now",
+      "Batteries off, breach"
+     ],
+     "mistakes": [
+      "Standing under the duct hatches in the gallery.",
+      "All four look at the Annex and forget the elevator."
+     ],
+     "bans": [
+      {
+       "op": "thatcher",
+       "swap": "iq",
+       "change": "She finds gadgets but someone else must destroy them."
+      },
+      {
+       "op": "blitz",
+       "swap": "montagne",
+       "change": "Slower at the door, better when planting."
+      }
+     ],
+     "team": [
+      {
+       "op": "thatcher",
+       "role": "support",
+       "gear": "Breach Charge",
+       "also": "Opens the gallery wall",
+       "job": "Switch off the Gift Shop wall.",
+       "prep": "Look for the wall gadget on the Gift Shop side.",
+       "early": "Enter by the Mezzanine and take the west side of Info Booth.",
+       "mid": "Scan across the Annex from the opened gallery wall.",
+       "late": "Pulse the wall at the count.",
+       "say": "Two devices by the bomb wall",
+       "alt": "twitch",
+       "swap": "Drive under the door and shock each one."
+      },
+      {
+       "op": "ace",
+       "role": "breach",
+       "gear": "Stun Grenade",
+       "also": "Stuns the Annex door",
+       "job": "Breach Gift Shop right after the pulse.",
+       "prep": "Drone the Annex floor hatch because someone may leave through it.",
+       "early": "Clear Info Booth and hold the stairs beside it.",
+       "mid": "Wait beside the Annex door with the breacher in your hand.",
+       "late": "Throw the breacher after the pulse.",
+       "say": "Breacher on Gift",
+       "alt": "hibana",
+       "swap": "Pellets need a clear line from the gallery hole."
+      },
+      {
+       "op": "blitz",
+       "role": "entry",
+       "gear": "Smoke Grenade",
+       "also": "Smokes the Lantern door",
+       "job": "Go first into the Annex as soon as the wall is off.",
+       "prep": "Look for mats in the doorway.",
+       "early": "Hold the elevator end of the gallery.",
+       "mid": "Check the hatch side before you turn to the door.",
+       "late": "Flash through the Lantern door to keep that anchor away.",
+       "say": "Annex clear, no one on the hatch",
+       "alt": "montagne",
+       "swap": "Extend in the doorway and block Lantern Room."
+      },
+      {
+       "op": "osa",
+       "role": "second",
+       "gear": "Frag Grenade",
+       "also": "Plants",
+       "job": "Cover the Annex hatch so nobody comes up or drops down.",
+       "prep": "Watch the ducts by drone before you stand in the gallery.",
+       "early": "Clear Main Reception and follow the others upstairs.",
+       "mid": "Put a shield at the elevator end.",
+       "late": "Shield the bomb and plant behind it on the opened side.",
+       "say": "Shield covers the hatch",
+       "alt": "rauora",
+       "swap": "Her panel fits doors, so protect the south door instead."
+      },
+      {
+       "op": "amaru",
+       "role": "flank",
+       "gear": "Stun Grenade",
+       "also": "Loud south entry",
+       "job": "Pull roamers to the south rooms.",
+       "prep": "Drone CEO Office and the room next to it.",
+       "early": "Hook into a Meeting Room window.",
+       "mid": "Fight, leave and come back through a different window.",
+       "late": "Push the hallway at the breach.",
+       "say": "Two on me in the south",
+       "alt": "nokk",
+       "swap": "Quiet instead of loud, so she kills one rather than hold two."
+      }
+     ],
+     "basis": "Our own plan. The gallery touches the Annex with a doorway and two soft walls on the plans.",
+     "summary": "Own Gallery Main with four, cut the Annex open from there and only then walk in. One player keeps the south busy.",
+     "needs": "The south player must be loud. Two defenders have to believe in him.",
+     "prep": "Drones in the Annex and the ducts. Look for claws on the Gift Shop wall.",
+     "early": "Four enter by the Mezzanine and the Atrium windows. Take Info Booth and the gallery.",
+     "mid": "Open both gallery walls. Thatcher works on the Gift Shop wall from outside the Annex.",
+     "late": "Ace breaches, Blitz enters by the Annex door, and the plant goes into Gift Shop.",
+     "beat": "Contest the gallery from Media Center and the elevator before the walls open.",
+     "planb": "Keep the gallery and send two through Company Reception to the south door.",
+     "why": "Safe distance, detection, a breach and a shield in tight rooms.",
+     "weak": "Only one player on the south, so the way back stays open for roamers.",
+     "good": "Anchors who trust the Annex."
+    },
+    {
+     "id": "tower-gift-lantern-d-annex-post",
+     "name": "Annex Post",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "ranked",
+     "level": 2,
+     "evidence": "original",
+     "refs": [],
+     "turns": [
+      {
+       "if": "The gallery wall opens",
+       "do": "Annex player leaves at once."
+      },
+      {
+       "if": "Only one attacker is north",
+       "do": "Annex and gallery player kill him before the south arrives."
+      }
+     ],
+     "say": [
+      "Dropping to Restaurant, Annex is empty",
+      "Wall is live, stay off it"
+     ],
+     "mistakes": [
+      "The Annex player waits for one more shot.",
+      "Nobody closes the hatch in case attackers follow."
+     ],
+     "bans": [
+      {
+       "op": "bandit",
+       "swap": "mute",
+       "change": "Two jammers on the wall free him to hold the south door."
+      },
+      {
+       "op": "azami",
+       "swap": "goyo",
+       "change": "A burning shield in the doorway does the same job once."
+      }
+     ],
+     "team": [
+      {
+       "op": "bandit",
+       "role": "deny",
+       "gear": "Barbed Wire",
+       "also": "Wires the west opening",
+       "job": "Protect the Gift Shop wall because it is the way to the first bomb.",
+       "prep": "Batteries behind the wall, low and close to the partition.",
+       "early": "Watch the west side while you wait for the first tool.",
+       "mid": "Come back to the wall on a sound.",
+       "late": "Hold the opening from the partition.",
+       "say": "Battery back on",
+       "alt": "kaid",
+       "swap": "Put a claw high on the wall and play Lantern Room."
+      },
+      {
+       "op": "azami",
+       "role": "anchor",
+       "gear": "Impact Grenade",
+       "also": "Opens the bomb wall",
+       "job": "Control the Annex as long as the exit is free.",
+       "prep": "Barrier in the gallery doorway leaves a gap to shoot over.",
+       "early": "Shoot over it toward Info Booth.",
+       "mid": "Leave by the hatch as soon as the gallery wall opens.",
+       "late": "Fire a barrier into the breach from below or beside.",
+       "say": "Dropping now",
+       "alt": "castle",
+       "swap": "Panels stop doors but you cannot shoot over them."
+      },
+      {
+       "op": "vigil",
+       "role": "roam",
+       "gear": "Impact Grenade",
+       "also": "Late flank from the elevator",
+       "job": "Waste time in the south ring.",
+       "prep": "Choose two exits from CEO Office.",
+       "early": "Show yourself once in Meeting Room.",
+       "mid": "Hide in Server Room once two attackers have passed.",
+       "late": "Return through Company Reception and take the player at the elevator.",
+       "say": "They passed me, both in Offices",
+       "alt": "oryx",
+       "swap": "He crosses soft walls instead of hiding."
+      },
+      {
+       "op": "alibi",
+       "role": "shallow",
+       "gear": "Observation Blocker",
+       "also": "Blocks a drone at the elevator",
+       "job": "Hold Company Reception until the second shot at a hologram.",
+       "prep": "Hologram at the elevator corner where a south attacker turns.",
+       "early": "Watch the angle it reveals and stay out of the hallway line.",
+       "mid": "Fall back to Offices Hallway with Vigil still behind them.",
+       "late": "Hold the south door of Lantern Room from inside.",
+       "say": "Ping at the elevator",
+       "alt": "ela",
+       "swap": "Mines at the same corners stun instead of marking."
+      },
+      {
+       "op": "maestro",
+       "role": "anchor2",
+       "gear": "Barbed Wire",
+       "also": "Wires the south door",
+       "job": "Watch both Lantern Room doors without standing in either line.",
+       "prep": "Turret over the partition so it sees both bombs.",
+       "early": "Second turret in the Annex, away from the hatch line.",
+       "mid": "Shoot breach gadgets with the laser.",
+       "late": "Fire on the planter even through smoke.",
+       "say": "Laser on the Annex door",
+       "alt": "echo",
+       "swap": "His drone sees less, but stops one plant."
+      }
+     ],
+     "basis": "Our own plan. The Annex has contact with both bombs, the gallery and a hatch down to Restaurant.",
+     "summary": "Keep one player in the Annex with an exit through the floor. Everyone else supports that room.",
+     "needs": "The Annex player leaves through the hatch, not through the site.",
+     "prep": "Reinforce the south gallery section and the Gift Shop wall. Open the bomb rooms to each other.",
+     "early": "Vigil and Alibi take the south ring. Azami closes the gallery doorway.",
+     "mid": "When both groups arrive, Annex drops down and the wall denial takes over.",
+     "late": "Hold the opening from Lantern Room and shoot up from Restaurant.",
+     "beat": "Attackers trap the hatch exit in Restaurant with one player.",
+     "planb": "Everybody back into Lantern Room with the west side as the exit.",
+     "why": "A strong middle, two time wasters and denial for one key wall.",
+     "weak": "The west side has only one person near it.",
+     "good": "Attackers who bring one hard breach."
+    },
+    {
+     "id": "tower-gift-lantern-d-ring-around",
+     "name": "Ring of Offices",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "aggressive",
+     "level": 3,
+     "evidence": "original",
+     "refs": [],
+     "turns": [
+      {
+       "if": "All five enter north",
+       "do": "The ring moves up behind them through the elevator."
+      },
+      {
+       "if": "One of the three dies",
+       "do": "The others leave immediately by Offices Hallway."
+      }
+     ],
+     "say": [
+      "First one in Meeting Room is mine",
+      "Ring is over, coming home"
+     ],
+     "mistakes": [
+      "Fighting at the windows against players on ropes.",
+      "Staying after the attackers have set a trap behind you."
+     ],
+     "bans": [
+      {
+       "op": "oryx",
+       "swap": "jager",
+       "change": "He runs the same ring but has to use the doors."
+      },
+      {
+       "op": "caveira",
+       "swap": "alibi",
+       "change": "Holograms in the ring buy time without the interrogation."
+      }
+     ],
+     "team": [
+      {
+       "op": "caveira",
+       "role": "roam",
+       "gear": "Impact Grenade",
+       "also": "Asks the downed player",
+       "job": "Hunt in CEO Office and Bathroom.",
+       "prep": "Break a line between Bathroom and CEO.",
+       "early": "Wait beside the window and let the first player walk past.",
+       "mid": "Take the player who enters last.",
+       "late": "Come back by the west side.",
+       "say": "Got one, asking",
+       "alt": "vigil",
+       "swap": "He survives longer and tells you less."
+      },
+      {
+       "op": "oryx",
+       "role": "shallow",
+       "gear": "Proximity Alarm",
+       "also": "Opens the Offices wall",
+       "job": "Surprise through walls when they feel safe in Offices.",
+       "prep": "Mark the soft wall into Offices.",
+       "early": "Hold Company Reception with the elevator at your back.",
+       "mid": "Dash into Offices when they enter.",
+       "late": "Return to Lantern Room before the hallway is closed.",
+       "say": "Dashing through Offices",
+       "alt": "ela",
+       "swap": "She stuns the entry and uses doors."
+      },
+      {
+       "op": "pulse",
+       "role": "intel",
+       "gear": "Nitro Cell",
+       "also": "Nitro at the south door",
+       "job": "Read the windows for the hunters.",
+       "prep": "Find a wall that covers two windows.",
+       "early": "Call who comes in first so Caveira picks the right window.",
+       "mid": "Move with Oryx as his second gun.",
+       "late": "Nitro the hallway door when they gather outside the south door.",
+       "say": "One at CEO, two at Meeting",
+       "alt": "solis",
+       "swap": "She sees phones and drones, which show the same groups."
+      },
+      {
+       "op": "thorn",
+       "role": "area",
+       "gear": "Deployable Shield",
+       "also": "Shield in the Annex doorway",
+       "job": "Trap the gallery side because nobody stands there early.",
+       "prep": "Shells by the Annex door on the ceiling, out of drone view.",
+       "early": "Hold Gift Shop and look at the west opening.",
+       "mid": "Throw another shell in the Annex.",
+       "late": "Shell on the bomb when the plant starts in Gift Shop.",
+       "say": "Shell going in the Annex",
+       "alt": "kapkan",
+       "swap": "He traps the door frames of the site."
+      },
+      {
+       "op": "lesion",
+       "role": "anchor",
+       "gear": "Bulletproof Camera",
+       "also": "Watches the gallery",
+       "job": "Slow the south door and hold Lantern Room.",
+       "prep": "Camera on the elevator to see both groups meet.",
+       "early": "Mines at the south door and hallway.",
+       "mid": "Add mines in the partition gap.",
+       "late": "Mine the plant spot near the opened Annex wall.",
+       "say": "Mine at the hallway",
+       "alt": "frost",
+       "swap": "Mats behind the south door catch one player."
+      }
+     ],
+     "basis": "Our own plan around the connected rooms at the south windows.",
+     "summary": "Three defenders hunt in the south ring for ninety seconds. Two hold the site with traps.",
+     "needs": "The three move as a pair plus one. A lost player means the ring ends.",
+     "prep": "Open the wall between Offices and Offices Hallway. Leave the Bathroom doors free.",
+     "early": "Caveira, Oryx and Pulse wait behind the south windows.",
+     "mid": "Kill one, then rotate through Company Reception. Never defend a room.",
+     "late": "Return through the south door before 1:00.",
+     "beat": "Attackers hold the windows from outside and wait for the roamers to peek.",
+     "planb": "Two anchors lock the Annex door and the south door, and the rest retake.",
+     "why": "Hunters for close fights and traps that cover their absence.",
+     "weak": "Weak if the site is rushed from the gallery at once.",
+     "good": "Teams that enter the south one by one."
+    },
+    {
+     "id": "tower-gift-lantern-d-floor-drop",
+     "name": "Trapdoor Shop",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "intel",
+     "level": 2,
+     "evidence": "original",
+     "refs": [],
+     "turns": [
+      {
+       "if": "They do not take the Annex",
+       "do": "Nobody drops. Hold with five."
+      },
+      {
+       "if": "They follow into Kitchen",
+       "do": "Shoot the hatch from Gift Shop as they land."
+      }
+     ],
+     "say": [
+      "Down in Kitchen, two minutes left",
+      "I am behind them in the gallery"
+     ],
+     "mistakes": [
+      "Dropping before you know where the attackers are.",
+      "The flank comes back alone after everybody else has died."
+     ],
+     "bans": [
+      {
+       "op": "valkyrie",
+       "swap": "skopos",
+       "change": "The second shell can stay in Kitchen, so nobody has to drop."
+      },
+      {
+       "op": "smoke",
+       "swap": "tachanka",
+       "change": "Fire covers the south door but runs out sooner."
+      }
+     ],
+     "team": [
+      {
+       "op": "valkyrie",
+       "role": "flex",
+       "gear": "Nitro Cell",
+       "also": "Drops to Kitchen",
+       "job": "Give vision, then flank from below.",
+       "prep": "Cameras in the gallery and Company Reception.",
+       "early": "Watch the cameras in Gift Shop.",
+       "mid": "Drop when the Annex falls and land facing Bird Room.",
+       "late": "Attack from North Stairs when the anchors start to shoot.",
+       "say": "Behind them at Info Booth",
+       "alt": "mozzie",
+       "swap": "A stolen drone gives the view, but he starts with less."
+      },
+      {
+       "op": "smoke",
+       "role": "anchor",
+       "gear": "Deployable Shield",
+       "also": "Shield at the south door",
+       "job": "Deny Lantern Room because Gift Shop has other guns.",
+       "prep": "Shield inside the south door blocks the straight line from Offices.",
+       "early": "Hold from the west wall where the Annex door is in view.",
+       "mid": "Watch the Annex door until the first tool is placed.",
+       "late": "Gas the doors in the last minute.",
+       "say": "Gas on the Annex door",
+       "alt": "tubarao",
+       "swap": "Freeze the doorway and shoot."
+      },
+      {
+       "op": "mute",
+       "role": "deny",
+       "gear": "Bulletproof Camera",
+       "also": "Watches the west side",
+       "job": "Protect the Annex wall from remote charges.",
+       "prep": "Jammers behind the wall of Gift Shop that faces the Annex.",
+       "early": "Hold Gift Shop and keep away from the hatch.",
+       "mid": "Move one jammer to the Lantern door.",
+       "late": "Listen for the defuser on both sides of the partition.",
+       "say": "Jammer is holding the wall",
+       "alt": "bandit",
+       "swap": "Batteries burn gadgets but need attention."
+      },
+      {
+       "op": "wamai",
+       "role": "support",
+       "gear": "Proximity Alarm",
+       "also": "Alarm at West Stairs",
+       "job": "Catch gadgets at the doors before they reach the anchors.",
+       "prep": "Magnet over the Annex door, where most stuns fly in.",
+       "early": "Hold the partition between the two bomb rooms.",
+       "mid": "Magnet at the south door when the offices get loud.",
+       "late": "Trade with Smoke at the Lantern Room corner.",
+       "say": "Caught the stun at the door",
+       "alt": "aruni",
+       "swap": "Gates also stop grenades until they are hit."
+      },
+      {
+       "op": "warden",
+       "role": "anchor2",
+       "gear": "Nitro Cell",
+       "also": "Nitro into the Annex",
+       "job": "Fight through smoke when others have to wait.",
+       "prep": "Reinforce the Annex hatch so the drop exit belongs only to you.",
+       "early": "Watch the opening between the bombs.",
+       "mid": "Save the glasses until the last forty seconds.",
+       "late": "Look through smoke at the planter.",
+       "say": "He is planting at the door",
+       "alt": "rook",
+       "swap": "Armour helps everyone, but nobody sees through smoke."
+      }
+     ],
+     "basis": "Our own plan. The old and new plans agree on the room under Gift Shop, and the community map marks a hatch between them.",
+     "summary": "Anchor both bombs and use the Gift Shop hatch to send one player down and back up behind the attack.",
+     "needs": "Check the hatch in prep. If it is not where you expect, use West Stairs for the same trip.",
+     "prep": "Open the Gift Shop hatch. Reinforce the Annex wall and the hatch in the Annex.",
+     "early": "Everybody stays close to the site. Cameras cover the gallery and the offices.",
+     "mid": "When the Annex falls, Wamai or Valkyrie drops to Kitchen and leaves through Bird Room.",
+     "late": "Attack from West Stairs or North Stairs while the anchors hold.",
+     "beat": "Attackers leave one gadget on North Stairs and one near the west side.",
+     "planb": "Pull everyone into Lantern Room and use smoke for the south door.",
+     "why": "Good vision, strong plant denial and one surprise.",
+     "weak": "Little help against a wall that is opened early.",
+     "good": "Slow teams that watch only the elevator."
+    }
+   ],
+   "id": "tower-gift-lantern",
+   "name": "Gift Shop / Lantern Room",
+   "floor": "2F",
+   "rooms": [
+    "Gift Shop",
+    "Lantern Room"
+   ],
+   "overview": "Gift Shop and Lantern Room sit on the west side of the second floor, away from every window. Attackers have to cross either Gallery Main or the offices before they see a bomb. The Annex between the gallery and the site is the room both teams need."
+  },
+  {
+   "key": [
+    "The gap between Media Center and Exhibit Room has no door. A player on one bomb can see part of the other.",
+    "Gallery Main shares a door and a soft wall with Media Center. It is the shortest attack from the north.",
+    "Two soft walls separate Exhibit Room from Company Reception. That is where a team from the south windows ends up.",
+    "Exhibit Hallway has a door into Exhibit Room and a soft wall into Media Center. East Stairs feed it from below.",
+    "The hatch in Exhibit Room drops into Tea Room. It is the only quick way down inside the site."
+   ],
+   "attack": {
+    "mistakes": [
+     "Opening the south wall while someone still sits in Server Room behind you.",
+     "Planting at Exhibit with your back to the hatch.",
+     "Letting both bomb rooms talk to each other because nobody shoots the gap."
+    ],
+    "counter": [
+     {
+      "if": "They defend the gallery with two",
+      "do": "Leave them there and work from Company Reception. Their way back is long."
+     },
+     {
+      "if": "The south walls are electrified",
+      "do": "Go through the hallway door with a shield and open the Media Center wall there."
+     },
+     {
+      "if": "A player keeps shooting up from below",
+      "do": "Send one player down East Stairs, the others continue from the hallway side."
+     }
+    ],
+    "plan": "Pick the south or the gallery as the main side and use Exhibit Hallway for the third gun. Open the Company Reception walls if you go for Exhibit Room, or the gallery wall if you go for Media Center.",
+    "intel": "First question is who holds Company Reception. Second is whether the Exhibit Hallway door is trapped. The gap between the bombs shows you the anchors if a drone gets under a display.",
+    "entry": "Server Room and Bathroom windows put you next to Company Reception. The East Balcony side of Media Center is a good second threat, because its wall there is partly soft.",
+    "utility": "The gap is usually filled with a shield or barrier. Keep an explosive for it, since breaking it splits the site.",
+    "breach": "Open both Company Reception sections if you can. One opening shows the bomb, two openings show the gap and the hallway door as well.",
+    "vertical": "Tea Room and Bar are under this site. A player in Bar can shoot at the Exhibit bomb from below, and Lounge does the same for Media Center.",
+    "flank": "The gallery, the elevator and East Stairs are open to defenders. Two gadgets are enough: one near the elevator, one on East Stairs.",
+    "time": "The Server Room side is close, so you can be at the wall by 2:00. Use the extra time to clear Offices and the elevator.",
+    "plant": "The Exhibit bomb can be covered through the Company Reception holes. In Media Center, plant on the gallery side if you own the door there.",
+    "post": "Hold the holes from Company Reception and keep one player in Exhibit Hallway. The hatch to Tea Room must be watched.",
+    "switch": "If Company Reception is lost, go back out and enter by the Mezzanine side. The gallery wall is soft too.",
+    "solo": "Take East Stairs and Exhibit Hallway with a trap or a drone. It is the forgotten side and it cuts the site in half."
+   },
+   "defend": {
+    "walls": [
+     {
+      "what": "Exhibit Room toward Company Reception, both sections",
+      "why": "Open, they show the bomb and the hallway door from the south",
+      "who": "The denial player and one anchor"
+     },
+     {
+      "what": "Media Center toward Gallery Main",
+      "why": "Protects the north corner, where the anchor sits",
+      "who": "The Media Center anchor"
+     },
+     {
+      "what": "Media Center toward Exhibit Hallway",
+      "why": "Stops attackers from entering between the two bombs",
+      "who": "The hallway player"
+     }
+    ],
+    "mistakes": [
+     "Standing in the gap while the south wall is opened.",
+     "Leaving Exhibit Hallway empty because no window is near it.",
+     "Reinforcing the south walls and then letting nobody deny them."
+    ],
+    "adapt": [
+     {
+      "if": "They mass in Company Reception",
+      "do": "Pull the gallery player back and add him to Exhibit Hallway."
+     },
+     {
+      "if": "They hang at the East Balcony side",
+      "do": "Ignore the glass and keep the corner. The real entry is a door."
+     },
+     {
+      "if": "The hallway falls",
+      "do": "Close the gap with a barrier and defend Media Center only."
+     },
+     {
+      "if": "They go below the site",
+      "do": "Stay on the display edges and send one player down East Stairs."
+     }
+    ],
+    "plan": "Close the south and the gallery wall, then fight for Exhibit Hallway. As long as the hallway is yours, both rooms have a safe way out.",
+    "openings": "The gap already connects the bombs. If you need one more hole, make it low between Media Center and Exhibit Hallway and guard it.",
+    "hatches": "Keep the Exhibit Room hatch closed until you need it as an exit. If it is open, attackers in Tea Room can shoot the Exhibit bomb.",
+    "vertical": "Drop below by East Stairs and shoot up at the south wall if the floor allows it. Attackers in Company Reception rarely look down.",
+    "intel": "Cameras belong in Company Reception and on the East Balcony side. The third watches the gallery door.",
+    "deny": "The denial player stands in Exhibit Room beside the west door. He covers both sections and can leave to the elevator.",
+    "area": "Put fire or gas on the south holes and on the hallway door. Media Center is large, so gas there is wasted.",
+    "roam": "Go through Server Room, Bathroom and CEO Office and return by the hallway. A second roamer can use Tea Room and Bar below.",
+    "anchor": "In Media Center, use the corner near the East Balcony wall. You see the gap and the gallery door.",
+    "late": "The attack needs the bomb nearest its hole. Hold the gap from both sides and make the planter cross it.",
+    "retake": "East Stairs and the gallery door together. The gap lets the two retake players support each other quickly.",
+    "solo": "Watch Exhibit Hallway. If it stays quiet you can help either bomb in two steps."
+   },
+   "ops": {
+    "attack": [
+     {
+      "op": "hibana",
+      "why": "Opens two south sections from the far side of Company Reception."
+     },
+     {
+      "op": "ram",
+      "why": "The robot can drive through a soft gallery wall and clear the displays."
+     },
+     {
+      "op": "fuze",
+      "why": "The Media Center walls and the floor above Lounge give him clear targets."
+     },
+     {
+      "op": "gridlock",
+      "why": "Trax near the elevator cover the back of a south attack."
+     },
+     {
+      "op": "zofia",
+      "why": "Removes the shield in the gap and stuns the corner."
+     }
+    ],
+    "defend": [
+     {
+      "op": "mira",
+      "why": "A mirror from Exhibit Room into Company Reception shows the breach being prepared."
+     },
+     {
+      "op": "kaid",
+      "why": "One claw between the two south sections can cover both."
+     },
+     {
+      "op": "echo",
+      "why": "From Media Center his drone sees both bomb spots."
+     },
+     {
+      "op": "jager",
+      "why": "Attackers throw a lot at the gap, and he stops it."
+     },
+     {
+      "op": "frost",
+      "why": "Mats behind the hallway door surprise the third player."
+     }
+    ]
+   },
+   "audio": [
+    {
+     "hear": "Glass at the south-east corner",
+     "means": "They enter Server Room and will reach the south wall first",
+     "do": "Pull out of CEO Office and guard the hallway"
+    },
+    {
+     "hear": "A soft wall cracking on the gallery side",
+     "means": "The north group wants Media Center",
+     "do": "The Exhibit Room player looks through the gap at that hole"
+    },
+    {
+     "hear": "The hatch below you breaking",
+     "means": "Someone in Tea Room wants a shot at the bomb",
+     "do": "Step off the bomb and drop a gadget down"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What joins the two bombs?",
+     "options": [
+      "A wide gap without a door",
+      "A corridor through the elevator",
+      "A hatch",
+      "A reinforced door"
+     ],
+     "right": 0,
+     "why": "Exhibit Room and Media Center are open to each other, so the gap is always contested."
+    },
+    {
+     "q": "You enter by Server Room. Which bomb do you threaten first?",
+     "options": [
+      "Media Center by the gallery",
+      "Both by the ducts",
+      "Exhibit Room through the Company Reception walls",
+      "None, you must go below"
+     ],
+     "right": 2,
+     "why": "Company Reception shares two soft walls with Exhibit Room."
+    },
+    {
+     "q": "Which hallway lets defenders leave either bomb room?",
+     "options": [
+      "Offices Hallway",
+      "Exhibit Hallway",
+      "Bar Hallway",
+      "Restaurant Hallway"
+     ],
+     "right": 1,
+     "why": "It touches Exhibit Room with a door and Media Center with a soft wall."
+    },
+    {
+     "q": "Where do you land if you use the floor hatch of the site?",
+     "options": [
+      "Restaurant",
+      "Kitchen",
+      "Fountain",
+      "Tea Room"
+     ],
+     "right": 3,
+     "why": "The hatch in Exhibit Room opens into the south part of Tea Room."
+    }
+   ],
+   "sense": [
+    {
+     "side": "attack",
+     "state": "1:15 left, 5 against 4. Company Reception is yours, both south sections are closed. A drone sees a mirror looking at you.",
+     "ask": "How do you deal with the wall?",
+     "options": [
+      {
+       "do": "Open the section without the mirror from the side",
+       "good": "You get the hole and the mirror sees little",
+       "bad": "The player behind it still has the hallway",
+       "mark": 2
+      },
+      {
+       "do": "Send two to Exhibit Hallway and breach after they arrive",
+       "good": "The mirror player must turn his back",
+       "bad": "Costs twenty seconds",
+       "mark": 3
+      },
+      {
+       "do": "Shoot the glass until it is gone",
+       "good": "Feels safe",
+       "bad": "Bullets do not break the front of the mirror",
+       "mark": 0
+      }
+     ],
+     "more": "Whether someone waits below in Tea Room and who holds Exhibit Hallway",
+     "flip": "If you have two breachers, open both sides of the mirror at once"
+    },
+    {
+     "side": "defend",
+     "state": "0:45 left, 3 against 3. They have a hole from Company Reception and one player in Exhibit Hallway. You are in Media Center near the gap.",
+     "ask": "Where do you stand?",
+     "options": [
+      {
+       "do": "Hold the gap and look at the Exhibit bomb",
+       "good": "You see the plant from a safe angle",
+       "bad": "The hallway player can come behind you",
+       "mark": 3
+      },
+      {
+       "do": "Clear the hallway with a teammate",
+       "good": "You get your exit back",
+       "bad": "The bomb is unwatched for ten seconds",
+       "mark": 2
+      },
+      {
+       "do": "Leave by the gallery and flank through the elevator",
+       "good": "You come from behind",
+       "bad": "Long walk past a possible trap",
+       "mark": 1
+      }
+     ],
+     "more": "Where the defuser is and if the gallery is clear",
+     "flip": "If the hallway attacker opens the Media Center wall, leave the corner"
+    }
+   ],
+   "strategies": [
+    {
+     "id": "tower-exhibit-media-a-south-wall",
+     "name": "South Wall",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "ranked",
+     "level": 2,
+     "evidence": "original",
+     "refs": [],
+     "turns": [
+      {
+       "if": "There is a claw between the sections",
+       "do": "Thatcher pulses once and both breachers go on the same second."
+      },
+      {
+       "if": "Nobody defends Company Reception",
+       "do": "Go faster and open the wall before denial is set."
+      }
+     ],
+     "say": [
+      "Server clear, meeting in Company",
+      "Both walls, two seconds apart"
+     ],
+     "mistakes": [
+      "The two breaches are a minute apart.",
+      "Nobody looks at the hallway door."
+     ],
+     "bans": [
+      {
+       "op": "hibana",
+       "swap": "ace",
+       "change": "He throws from closer, so the elevator guard must be set before."
+      },
+      {
+       "op": "thatcher",
+       "swap": "twitch",
+       "change": "Drive the drones before the breach, one gadget at a time."
+      }
+     ],
+     "team": [
+      {
+       "op": "hibana",
+       "role": "breach",
+       "gear": "Stun Grenade",
+       "also": "Second gun in Server Room",
+       "job": "Open the section near the elevator.",
+       "prep": "Check the wall from CEO Office.",
+       "early": "Enter Server Room third and look back to the Bathroom side.",
+       "mid": "Stay at the back of Company Reception.",
+       "late": "Fire on the count so both sections fall together.",
+       "say": "Pellets on the left wall",
+       "alt": "ace",
+       "swap": "He opens low, so crouch to see the bomb."
+      },
+      {
+       "op": "thermite",
+       "role": "second",
+       "gear": "Smoke Grenade",
+       "also": "Smokes the gap",
+       "job": "Open the section near the hallway.",
+       "prep": "Drone the hallway side to learn if someone hides there.",
+       "early": "Enter CEO Office and hold the door to Bathroom.",
+       "mid": "Cross to the wall after Thatcher.",
+       "late": "Detonate, then smoke the gap so Media Center cannot see the bomb.",
+       "say": "Charge on the right wall",
+       "alt": "maverick",
+       "swap": "Start cutting while the others clear."
+      },
+      {
+       "op": "thatcher",
+       "role": "support",
+       "gear": "Claymore",
+       "also": "Claymore at Bathroom",
+       "job": "Find denial and switch it off.",
+       "prep": "Listen for batteries by drone on both sides of the wall.",
+       "early": "Enter CEO Office second and stay behind Thermite.",
+       "mid": "Scan from the far wall, where no shot reaches you.",
+       "late": "Pulse, then plant at Exhibit on the side of the left hole.",
+       "say": "One claw high between them",
+       "alt": "kali",
+       "swap": "Shoot the lance at the spot the drone found."
+      },
+      {
+       "op": "zofia",
+       "role": "entry",
+       "gear": "Claymore",
+       "also": "Claymore on the hallway",
+       "job": "Clear Server Room and break the shield.",
+       "prep": "Look for mats behind the window.",
+       "early": "Enter Server Room first and clear the near corner.",
+       "mid": "Take the hallway door angle so nobody swings at the breachers.",
+       "late": "Impact into the gap, then swing.",
+       "say": "Gap is open",
+       "alt": "ash",
+       "swap": "One round does it, but she has no stuns of that range."
+      },
+      {
+       "op": "gridlock",
+       "role": "flank",
+       "gear": "Smoke Grenade",
+       "also": "Covers the planter",
+       "job": "Close the elevator and Offices before the breach begins.",
+       "prep": "Leave a drone near Lantern Room.",
+       "early": "Enter behind Zofia and turn left at once.",
+       "mid": "Trax at the elevator corner where three routes meet.",
+       "late": "Watch the way we came until the defuser is down.",
+       "say": "Elevator is covered",
+       "alt": "nomad",
+       "swap": "Airjabs catch a runner once each."
+      }
+     ],
+     "basis": "Our own plan. The plans show two soft walls from Company Reception into Exhibit Room, next to the south-east windows.",
+     "summary": "Enter by Server Room and Bathroom, win Company Reception and open both wall sections. Plant at the Exhibit bomb.",
+     "needs": "Server Room and the elevator must be clear before the breach.",
+     "prep": "Drones in Company Reception and Exhibit Hallway.",
+     "early": "Three enter Server Room, two CEO Office. Meet in Company Reception.",
+     "mid": "Trap the elevator, scan the walls, clear the hallway door.",
+     "late": "Two openings, one shield broken in the gap, plant beside the hole.",
+     "beat": "Hold Company Reception hard for thirty seconds, then fall back and burn both holes.",
+     "planb": "Use the hallway door and plant in Media Center instead.",
+     "why": "Two openings, detection and a guard at the elevator.",
+     "weak": "Little speed after the walls are open.",
+     "good": "Teams that rely on one denial gadget."
+    },
+    {
+     "id": "tower-exhibit-media-a-gallery-rush",
+     "name": "Museum Rush",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "aggressive",
+     "level": 2,
+     "evidence": "original",
+     "refs": [],
+     "turns": [
+      {
+       "if": "Media Center has three defenders",
+       "do": "Stay in the gallery and shoot through the hole. Do not enter."
+      },
+      {
+       "if": "The roamers run back",
+       "do": "The elevator pair holds and the others plant."
+      }
+     ],
+     "say": [
+      "South has three, go go",
+      "Media is blind"
+     ],
+     "mistakes": [
+      "The elevator pair leaves its post to join the entry.",
+      "People run through the gap into Exhibit Room."
+     ],
+     "bans": [
+      {
+       "op": "ying",
+       "swap": "blitz",
+       "change": "His shield flashes one player at a time, so go slower."
+      },
+      {
+       "op": "ram",
+       "swap": "buck",
+       "change": "He opens the wall by hand and loses the robot's noise."
+      }
+     ],
+     "team": [
+      {
+       "op": "ying",
+       "role": "entry",
+       "gear": "Smoke Grenade",
+       "also": "Smokes the gap",
+       "job": "Blind Media Center so the door can be crossed.",
+       "prep": "Drone the door corner on the balcony side.",
+       "early": "Enter the Mezzanine first and run through Info Booth.",
+       "mid": "Candelas at the door and one more for the gap.",
+       "late": "Clear the balcony corner before you help at the gap.",
+       "say": "Flash at the door",
+       "alt": "striker",
+       "swap": "Use stuns through the hole."
+      },
+      {
+       "op": "ram",
+       "role": "clear",
+       "gear": "Stun Grenade",
+       "also": "Stuns through the hole",
+       "job": "Open the gallery wall beside the Media Center door.",
+       "prep": "Find a straight path behind the wall.",
+       "early": "Follow into the gallery and stay off the elevator line.",
+       "mid": "Launch the robot through the wall.",
+       "late": "Shoot from the hole at the player who moves to the gap.",
+       "say": "Robot in Media",
+       "alt": "flores",
+       "swap": "His drones clear gadgets but leave the wall."
+      },
+      {
+       "op": "lion",
+       "role": "intel",
+       "gear": "Claymore",
+       "also": "Claymore at Info Booth",
+       "job": "Freeze the return of the roamers in the south.",
+       "prep": "Count the south roamers before you call the rush.",
+       "early": "Enter fourth and watch the drones for the count.",
+       "mid": "Scan as the flash goes off.",
+       "late": "Scan again for the plant to see who comes back first.",
+       "say": "Scan, they are running back",
+       "alt": "grim",
+       "swap": "Bees at the elevator show who comes."
+      },
+      {
+       "op": "jackal",
+       "role": "flank",
+       "gear": "Claymore",
+       "also": "Claymore at the elevator",
+       "job": "Hold the elevator side while four others go in.",
+       "prep": "Look at the elevator corner for a camera or an alarm.",
+       "early": "Enter the gallery early and let Ying run past you.",
+       "mid": "Hold the two doors by the elevator.",
+       "late": "Stay there until the plant is finished and called.",
+       "say": "Nobody passed me",
+       "alt": "nomad",
+       "swap": "Airjabs help him hold two doors."
+      },
+      {
+       "op": "finka",
+       "role": "second",
+       "gear": "Stun Grenade",
+       "also": "Plants",
+       "job": "Follow Ying and plant before the roamers are back.",
+       "prep": "Drone the plant spot and the shield near it.",
+       "early": "Stay behind Ying on the way through the gallery.",
+       "mid": "Surge at the door so the first fight is yours.",
+       "late": "Plant beside the gallery wall, where the robot made the hole.",
+       "say": "Planting at the wall",
+       "alt": "deimos",
+       "swap": "He holds the elevator with Jackal and Lion plants."
+      }
+     ],
+     "basis": "Our own plan. The gallery has a door and a soft wall into Media Center and is reached from the north windows.",
+     "summary": "Go through the Mezzanine and the gallery quickly and take Media Center before the roamers return from the south.",
+     "needs": "Start only if drones see two or more defenders in the south rooms.",
+     "prep": "Every drone checks the south rooms and the gallery door.",
+     "early": "All five use the north windows. Two stop at the elevator.",
+     "mid": "Blind Media Center, open the gallery wall and enter by the door and the hole.",
+     "late": "Plant on the gallery side. Fight through the gap.",
+     "beat": "Keep a gadget at the gallery door and leave roamers close enough to return in ten seconds.",
+     "planb": "Fall back to the elevator and use the Company Reception walls.",
+     "why": "Flashes, a robot, a scan and two players who hold the back door.",
+     "weak": "No hard breach. A reinforced gallery wall means one door.",
+     "good": "Teams that send three roamers to the offices."
+    },
+    {
+     "id": "tower-exhibit-media-a-under-glass",
+     "name": "Bar Tab",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "coordinated",
+     "level": 3,
+     "evidence": "original",
+     "refs": [],
+     "turns": [
+      {
+       "if": "The hatch is reinforced",
+       "do": "Maverick opens a line in it, or you skip it."
+      },
+      {
+       "if": "The first floor has two roamers",
+       "do": "Fight them together and forget the hatch."
+      }
+     ],
+     "say": [
+      "Hatch open, they left the bomb",
+      "Hallway is ours, panel on the door"
+     ],
+     "mistakes": [
+      "All five stay below.",
+      "The hatch player shoots when nobody is ready to enter."
+     ],
+     "bans": [
+      {
+       "op": "maverick",
+       "swap": "thermite",
+       "change": "A charge opens the whole hatch, which makes a bigger angle and more noise."
+      },
+      {
+       "op": "rauora",
+       "swap": "sens",
+       "change": "A light screen hides the hallway from Media Center."
+      }
+     ],
+     "team": [
+      {
+       "op": "sledge",
+       "role": "vertical",
+       "gear": "Frag Grenade",
+       "also": "Frags the bomb from below",
+       "job": "Work on the ceiling of Tea Room and Bar.",
+       "prep": "Learn the bomb spot from below, seen from Bar.",
+       "early": "Enter by the Atrium and take Tea Room with Maverick.",
+       "mid": "Test the ceiling of Bar and look for a gap in the beams.",
+       "late": "Keep one hole under the bomb.",
+       "say": "Hole under Exhibit",
+       "alt": "buck",
+       "swap": "The shotgun reaches higher but makes smaller holes."
+      },
+      {
+       "op": "maverick",
+       "role": "breach",
+       "gear": "Claymore",
+       "also": "Claymore on Bar Hallway",
+       "job": "Open the hatch above the south part of Tea Room.",
+       "prep": "Check if the hatch is closed.",
+       "early": "Enter with Sledge and cover the Lounge door.",
+       "mid": "Burn the hatch open from below.",
+       "late": "Join at East Stairs when the bomb has been pushed empty.",
+       "say": "Hatch has a line in it",
+       "alt": "hibana",
+       "swap": "Pellets fit on the hatch and she can stand away from it."
+      },
+      {
+       "op": "rauora",
+       "role": "entry",
+       "gear": "Smoke Grenade",
+       "also": "Smokes the plant",
+       "job": "Take Exhibit Hallway before the plant group arrives.",
+       "prep": "Mark the hallway door as your first panel spot.",
+       "early": "Enter East Observatory and clear the way to Bar Hallway.",
+       "mid": "Lead up East Stairs with Sledge one step behind.",
+       "late": "Panel in the hallway door, then open it.",
+       "say": "Panel is ready",
+       "alt": "montagne",
+       "swap": "He walks up first and blocks the gap."
+      },
+      {
+       "op": "glaz",
+       "role": "support",
+       "gear": "Claymore",
+       "also": "Claymore in Server Room",
+       "job": "Hold the Server Room side so the south wall stays guarded.",
+       "prep": "Find the line through Server Room.",
+       "early": "Break the window and stay out of the room.",
+       "mid": "Enter when they look down at the open hatch.",
+       "late": "Shoot into Company Reception when someone runs for the hallway.",
+       "say": "One left the wall",
+       "alt": "kali",
+       "swap": "Use the lance on the south wall gadgets."
+      },
+      {
+       "op": "iq",
+       "role": "intel",
+       "gear": "Breach Charge",
+       "also": "Plants",
+       "job": "Find gadgets on East Stairs and the hallway.",
+       "prep": "Mark traps by drone for the way up East Stairs.",
+       "early": "Wait outside with Glaz until the first floor is called clear.",
+       "mid": "Go round to East Stairs as soon as the hatch opens.",
+       "late": "Plant when the panel closes and keep the hallway at your back.",
+       "say": "Trap on the last step",
+       "alt": "solid-snake",
+       "swap": "He finds people instead of traps."
+      }
+     ],
+     "basis": "Our own plan. The site lies over Tea Room, Lounge and Bar, and a hatch joins Exhibit Room and Tea Room.",
+     "summary": "Take the first floor on the east side, use the hatch from below for pressure and enter by East Stairs. The south wall is only a threat.",
+     "needs": "The first floor must be cleared by 1:30. Leave earlier if it takes too long.",
+     "prep": "Drones in Tea Room, Bar and on East Stairs.",
+     "early": "Three enter by the Atrium and East Observatory windows. Two stay outside Server Room.",
+     "mid": "Open the hatch in the Tea Room ceiling and shoot at the Exhibit bomb. Take East Stairs.",
+     "late": "Enter Exhibit Hallway, close the gap with a panel and plant.",
+     "beat": "Hold East Stairs with one gadget and one player, and nothing below matters.",
+     "planb": "The two at Server Room open the wall softly or join at East Stairs.",
+     "why": "Tools that work from below, a door closer and a pair that can attack late.",
+     "weak": "Slow, and split on two floors.",
+     "good": "Defenders who leave nobody on the first floor."
+    },
+    {
+     "id": "tower-exhibit-media-d-hallway-keepers",
+     "name": "Hallway Keepers",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "ranked",
+     "level": 2,
+     "evidence": "original",
+     "refs": [],
+     "turns": [
+      {
+       "if": "The south wall opens",
+       "do": "Kaid leaves to the gap and the hallway pair looks at the hole."
+      },
+      {
+       "if": "The gallery is the main side",
+       "do": "One of the pair moves into Media Center."
+      }
+     ],
+     "say": [
+      "Hallway quiet, still here",
+      "Coming back through Server"
+     ],
+     "mistakes": [
+      "Both hallway players look down the stairs.",
+      "The roamer returns through Company Reception in the open."
+     ],
+     "bans": [
+      {
+       "op": "kaid",
+       "swap": "bandit",
+       "change": "He must stand in Exhibit Room, so somebody has to watch the elevator door."
+      },
+      {
+       "op": "jager",
+       "swap": "wamai",
+       "change": "Magnets last one use each, so place them in the gap."
+      }
+     ],
+     "team": [
+      {
+       "op": "kaid",
+       "role": "deny",
+       "gear": "Barbed Wire",
+       "also": "Wires the hallway door",
+       "job": "Electrify the south wall so the hallway stays the only fight.",
+       "prep": "Claw between both sections of the south wall covers them both.",
+       "early": "Stand beside the elevator door and listen for tools.",
+       "mid": "Hold the spare claw for the moment after an EMP.",
+       "late": "Fall back to the gap when the second section opens.",
+       "say": "Claw is fine, wall is live",
+       "alt": "mute",
+       "swap": "Jammers at the wall stop only remote devices."
+      },
+      {
+       "op": "jager",
+       "role": "anchor",
+       "gear": "Observation Blocker",
+       "also": "Blocks drones in the hallway",
+       "job": "Guard the hallway and the gap.",
+       "prep": "Systems in the gap and the hallway.",
+       "early": "Watch Server Room's side while Lesion looks at the stairs.",
+       "mid": "Move to whichever hole opens, south wall or gallery.",
+       "late": "Shoot from the low hole between the hallway and Media Center.",
+       "say": "Two nades gone in the gap",
+       "alt": "thunderbird",
+       "swap": "Healing replaces the grenade cover."
+      },
+      {
+       "op": "lesion",
+       "role": "shallow",
+       "gear": "Observation Blocker",
+       "also": "Watches East Stairs",
+       "job": "Mine the stairs and Server Room.",
+       "prep": "Two mines at the stairs, one high and one low.",
+       "early": "Hold the hallway corner beside the Exhibit door.",
+       "mid": "Add mines at the south hole.",
+       "late": "Mine the bomb from the gap when they plant.",
+       "say": "Mine on East Stairs",
+       "alt": "melusi",
+       "swap": "One Banshee at the stairs, one in the hallway."
+      },
+      {
+       "op": "valkyrie",
+       "role": "roam",
+       "gear": "Impact Grenade",
+       "also": "Gives the south view",
+       "job": "Roam between Server Room and CEO Office.",
+       "prep": "Camera in Company Reception, high above the desk.",
+       "early": "Watch the windows by camera and stay near Server Room's door.",
+       "mid": "Leave when two enter through the same window side.",
+       "late": "Hold the hallway door with Jäger covering the stairs.",
+       "say": "Three in Company",
+       "alt": "vigil",
+       "swap": "No cameras, but he can stay longer."
+      },
+      {
+       "op": "smoke",
+       "role": "anchor2",
+       "gear": "Barbed Wire",
+       "also": "Wires the gallery door",
+       "job": "Hold Media Center away from the balcony glass.",
+       "prep": "Wire the gallery door so you hear the first step.",
+       "early": "Look through the gap to help the Exhibit side.",
+       "mid": "Gas the first hole when players gather behind it.",
+       "late": "Gas the bomb from the corner.",
+       "say": "Gas in the south hole",
+       "alt": "goyo",
+       "swap": "Canisters must be placed at the holes before."
+      }
+     ],
+     "basis": "Our own plan. Exhibit Hallway touches both bomb rooms and East Stairs on the plans.",
+     "summary": "Two players own Exhibit Hallway and East Stairs, two hold the bombs and one roams the south.",
+     "needs": "The hallway pair stays there even when it is quiet.",
+     "prep": "Close both south sections and the gallery wall. Cut a low hole from the hallway into Media Center.",
+     "early": "Jäger and Lesion hold the hallway. Kaid protects the south wall.",
+     "mid": "Roamer falls back through Server Room into the hallway.",
+     "late": "Fight the plant from the hallway and through the gap.",
+     "beat": "Attackers send a shield up East Stairs and breach the south at the same time.",
+     "planb": "Give up Exhibit Room and hold Media Center with a barrier in the gap.",
+     "why": "Denial, slow gadgets and grenade cover around one corridor.",
+     "weak": "The gallery has only one guard.",
+     "good": "South attacks with one breacher."
+    },
+    {
+     "id": "tower-exhibit-media-d-display-case",
+     "name": "Glass Case",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "utility",
+     "level": 3,
+     "evidence": "original",
+     "refs": [],
+     "turns": [
+      {
+       "if": "A mirror is smoked",
+       "do": "Turn to the hallway door, because the push comes there."
+      },
+      {
+       "if": "They avoid the glass",
+       "do": "Follow them with Echo's drone and shift one player."
+      }
+     ],
+     "say": [
+      "Two at the south wall, one with a charge",
+      "Breaking glass now"
+     ],
+     "mistakes": [
+      "Peeking around the mirror instead of using it.",
+      "Echo flies his drone into the gallery and loses it."
+     ],
+     "bans": [
+      {
+       "op": "mira",
+       "swap": "valkyrie",
+       "change": "Cameras show the same rooms without the shot at the end."
+      },
+      {
+       "op": "echo",
+       "swap": "maestro",
+       "change": "The turret sees through smoke and hurts, but cannot reach the ceiling."
+      }
+     ],
+     "team": [
+      {
+       "op": "mira",
+       "role": "anchor",
+       "gear": "Nitro Cell",
+       "also": "Nitro into Company Reception",
+       "job": "Watch the south wall without a single peek.",
+       "prep": "Mirror in the section near the hallway.",
+       "early": "Call what is placed on the wall.",
+       "mid": "Second mirror to the gallery if time allows.",
+       "late": "Break it and throw the nitro.",
+       "say": "Charge on my left",
+       "alt": "pulse",
+       "swap": "He sees heartbeats and stays hidden."
+      },
+      {
+       "op": "echo",
+       "role": "intel",
+       "gear": "Deployable Shield",
+       "also": "Shield by the plant spot",
+       "job": "Watch both bombs from above and stay hidden in Media Center.",
+       "prep": "Hide a drone over the gap.",
+       "early": "Second drone in Company Reception to see how many wait there.",
+       "mid": "Shoot only when they rush through the hallway door.",
+       "late": "Save two pulses for the plant.",
+       "say": "Planter is dizzy, swing",
+       "alt": "skopos",
+       "swap": "A parked shell watches, but cannot stop the plant."
+      },
+      {
+       "op": "azami",
+       "role": "anchor2",
+       "gear": "Impact Grenade",
+       "also": "Makes the side holes",
+       "job": "Close the gap and the hallway.",
+       "prep": "Barrier in half of the gap.",
+       "early": "Hold the hallway door with a barrier at your side.",
+       "mid": "Refill after the first explosion if the gap is still contested.",
+       "late": "Seal the new hole from the Media Center side.",
+       "say": "Gap is closed",
+       "alt": "castle",
+       "swap": "Panels go on the doors, the gap stays open."
+      },
+      {
+       "op": "mozzie",
+       "role": "support",
+       "gear": "Nitro Cell",
+       "also": "Second nitro",
+       "job": "Take drones at the hallway and gallery.",
+       "prep": "Pests at both doors, hallway and gallery.",
+       "early": "Hold Media Center while Echo flies.",
+       "mid": "Drive a stolen drone to the elevator.",
+       "late": "Watch the gallery door when Azami closes the gap.",
+       "say": "Our drone is at the elevator",
+       "alt": "mute",
+       "swap": "Jammers do it without extra vision."
+      },
+      {
+       "op": "aruni",
+       "role": "area",
+       "gear": "Bulletproof Camera",
+       "also": "Camera at Server Room",
+       "job": "Gate the doors so every entry costs health.",
+       "prep": "Gates on the hallway and gallery doors.",
+       "early": "Hold the balcony corner and see both gated doors.",
+       "mid": "Switch a gate on again when the attacker steps back.",
+       "late": "Gate the gap if the barrier falls.",
+       "say": "Gate is back on",
+       "alt": "denari",
+       "swap": "Lasers fill the gap better than the doors."
+      }
+     ],
+     "basis": "Our own plan. A mirror on the south wall sees Company Reception, which is the main breach room.",
+     "summary": "Put one-way glass on both sides of the site and make the attackers breach under fire.",
+     "needs": "The mirror wall has to be reinforced around the glass. Practise the order in prep.",
+     "prep": "Mirrors toward Company Reception and Gallery Main. Barrier in the gap.",
+     "early": "Everyone stays on site. Mozzie takes the first drones.",
+     "mid": "Shoot breachers through small holes next to the mirrors.",
+     "late": "Break a mirror when they kneel. Echo stops the plant.",
+     "beat": "Attackers use the hallway door and never stand in front of glass.",
+     "planb": "Close Media Center and use its corner with the drone.",
+     "why": "Vision without risk, a plant stopper and people who stay alive.",
+     "weak": "No roamer, so attackers choose the time.",
+     "good": "Methodical teams that prepare walls."
+    },
+    {
+     "id": "tower-exhibit-media-d-stairs-down",
+     "name": "Downstairs Office",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "beginner",
+     "level": 1,
+     "evidence": "original",
+     "refs": [],
+     "turns": [
+      {
+       "if": "They come through the first floor",
+       "do": "Lower player leaves by North Stairs and does not fight."
+      },
+      {
+       "if": "Traps are shot by drones",
+       "do": "Hold the doors yourself and play close to cover."
+      }
+     ],
+     "say": [
+      "Mat at the hallway door",
+      "Going up East Stairs now"
+     ],
+     "mistakes": [
+      "The lower player hides until the round is lost.",
+      "Traps stand in the open part of the hallway."
+     ],
+     "bans": [
+      {
+       "op": "frost",
+       "swap": "kapkan",
+       "change": "Charges fit both doors, so place two on the hallway."
+      },
+      {
+       "op": "clash",
+       "swap": "tachanka",
+       "change": "Fire on the gallery door instead of a shield."
+      }
+     ],
+     "team": [
+      {
+       "op": "frost",
+       "role": "projectile",
+       "gear": "Deployable Shield",
+       "also": "Shield in the gap",
+       "job": "Trap the hallway and Server Room side.",
+       "prep": "Mats behind the hallway door and under Server Room's window.",
+       "early": "Watch the hallway from the gap.",
+       "mid": "Move the last mat to the gallery door.",
+       "late": "Finish the trapped player from the gap, not from the hallway.",
+       "say": "One in the mat, hallway",
+       "alt": "thorn",
+       "swap": "Shells need more space, so use the corner."
+      },
+      {
+       "op": "clash",
+       "role": "anchor",
+       "gear": "Barbed Wire",
+       "also": "Wires the gallery door",
+       "job": "Hold the gallery door while Rook covers the south.",
+       "prep": "Plant the shield at the door.",
+       "early": "Shock and call numbers to Rook and Ela.",
+       "mid": "Pull back to the gap when the gallery wall opens.",
+       "late": "Block the plant in Media Center.",
+       "say": "Two at the gallery",
+       "alt": "goyo",
+       "swap": "A burning shield blocks the door once, so shoot it late."
+      },
+      {
+       "op": "rook",
+       "role": "anchor2",
+       "gear": "Impact Grenade",
+       "also": "Opens a small side hole",
+       "job": "Hold Exhibit Room with Ela at the west door.",
+       "prep": "Put the armour down before you reinforce the south wall.",
+       "early": "Stay beside the hallway door and out of the south line.",
+       "mid": "Shoot the first south hole, then change your place.",
+       "late": "Stay on the bomb as long as the gap is held.",
+       "say": "Holding Exhibit",
+       "alt": "doc",
+       "swap": "Ask who needs healing after each fight."
+      },
+      {
+       "op": "ela",
+       "role": "support",
+       "gear": "Barbed Wire",
+       "also": "Wires the elevator",
+       "job": "Mine Company Reception before the south group arrives.",
+       "prep": "One mine per door keeps two entries noisy.",
+       "early": "Hold the elevator corner until the first mine goes off.",
+       "mid": "Return when both have gone off.",
+       "late": "Watch the west door of Exhibit Room at the end.",
+       "say": "Mine in Company",
+       "alt": "alibi",
+       "swap": "Holograms by the elevator show the shooter."
+      },
+      {
+       "op": "tubarao",
+       "role": "roam",
+       "gear": "Nitro Cell",
+       "also": "Nitro through the ceiling",
+       "job": "Play Bar and Tea Room and report what happens below.",
+       "prep": "Open the Lounge doors so you can leave in two directions.",
+       "early": "Listen from Bar to the ceiling and the hall.",
+       "mid": "Come up East Stairs when the south wall is opened.",
+       "late": "Freeze the defuser and shoot from the hallway door.",
+       "say": "Steps above Bar, three of them",
+       "alt": "caveira",
+       "swap": "She waits for the last man on the stairs."
+      }
+     ],
+     "basis": "Our own setup. East Stairs and the hatch join this site to Tea Room and Bar.",
+     "summary": "Easy traps upstairs and one player on the first floor who comes back up when the attack begins.",
+     "needs": "The player below must know both ways up: East Stairs, or the gallery through North Stairs.",
+     "prep": "Reinforce the south wall. Traps at the hallway, the gallery door and the elevator.",
+     "early": "Four on the site, one in Bar.",
+     "mid": "Wait for the traps. The lower player reports steps in the ceiling.",
+     "late": "Lower player goes up East Stairs as they plant.",
+     "beat": "Attackers use the south wall and never touch the traps.",
+     "planb": "Everyone holds the gap and shoots the first person at a hole.",
+     "why": "Clear jobs, passive help and armour.",
+     "weak": "Only reinforcements protect the south wall.",
+     "good": "Fast entries by the doors."
+    }
+   ],
+   "id": "tower-exhibit-media",
+   "name": "Exhibit Room / Media Center",
+   "floor": "2F",
+   "rooms": [
+    "Exhibit Room",
+    "Media Center"
+   ],
+   "overview": "The two rooms are joined by a wide gap, so this site plays like one long room on the east side of the gallery. The gallery wall, Exhibit Hallway and Company Reception each lead to a different part of it. Attackers who hold two of those three can plant without entering the third."
+  },
+  {
+   "key": [
+    "Lounge has a door and two soft walls into Tea Room and one soft wall into Bar. Whoever owns it sees both bombs.",
+    "The hatch from Exhibit Room opens over the south part of Tea Room, right between the two bombs.",
+    "Tea Room and Bar share a soft wall and a door, so anchors can support each other without entering Lounge.",
+    "Center Hallway runs along the west side of both rooms and has soft walls into each.",
+    "Bar Hallway leads to the south door of Bar, and East Stairs end beside it."
+   ],
+   "attack": {
+    "mistakes": [
+     "Leaving the Exhibit hatch closed and playing only on the first floor.",
+     "Entering Lounge through the balcony windows one by one.",
+     "Planting in the middle of Tea Room under a hatch the defenders can reach."
+    ],
+    "counter": [
+     {
+      "if": "They fight for Media Center",
+      "do": "Leave through the gallery and take Exhibit from Company Reception. They cannot hold both ends."
+     },
+     {
+      "if": "The hatch is reinforced and denied",
+      "do": "Use soft floor beside it and keep the breacher for Center Hallway."
+     },
+     {
+      "if": "They hold Bar Hallway and East Stairs",
+      "do": "Work from the Atrium, since those players are far from Tea Room."
+     }
+    ],
+    "plan": "Send most of the team to the second floor first. Take Media Center and Exhibit Room, open the hatch and shoot down while two players work on Lounge from the East Balcony side.",
+    "intel": "Drone the second floor for roamers and the Exhibit hatch for a reinforcement. A quick look into Lounge tells you whether the east side is defended.",
+    "entry": "The Atrium windows are the closest to Tea Room, and East Observatory is the closest to Bar. For the upper floor use the Server Room or Mezzanine windows.",
+    "utility": "Keep something that explodes for Lounge. Its corners are close, and a trap behind the balcony windows stops the first player.",
+    "breach": "The Tea Room wall toward Center Hallway and the Bar wall toward Center Hallway are the best hard breaches. One gun in the hallway can then watch both rooms.",
+    "vertical": "This is the most vertical site on the map. Media Center covers the Tea Room bomb and Lounge, Exhibit Room covers the Bar bomb.",
+    "flank": "Lock East Stairs and North Stairs when you play from above. Below, the danger comes from Traditional Hall and Restaurant.",
+    "time": "Aim to own Exhibit Room by 1:45 and Lounge by 1:00. Without one of them you have no safe plant.",
+    "plant": "Plant in Tea Room on the Lounge side when Media Center is yours. In Bar, plant under your own player in Exhibit Room.",
+    "post": "Players above can cover the bomb through open floor and the hatch. Let the others guard East Stairs and Center Hallway.",
+    "switch": "If the second floor is lost, bring all guns to the Atrium and breach the Tea Room wall from Center Hallway.",
+    "solo": "Take Media Center with a soft breach gadget. Even one hole above the Tea Room bomb forces the anchor into a worse corner."
+   },
+   "defend": {
+    "walls": [
+     {
+      "what": "Tea Room toward Center Hallway, the south section",
+      "why": "It protects the space under the hatch from two directions at once",
+      "who": "The Tea Room anchor"
+     },
+     {
+      "what": "Bar toward Center Hallway",
+      "why": "A long soft wall that shows the whole of Bar",
+      "who": "The denial player"
+     },
+     {
+      "what": "Tea Room toward Main Reception side",
+      "why": "The first wall attackers from the Atrium meet",
+      "who": "Whoever starts in Tea Room"
+     }
+    ],
+    "mistakes": [
+     "Standing under the hatch after a charge was heard above.",
+     "Using all reinforcements on the hallway and none on the hatch.",
+     "Leaving Lounge empty because it is not a bomb room."
+    ],
+    "adapt": [
+     {
+      "if": "They own the second floor",
+      "do": "Everybody leaves the middle of the rooms. One player goes up East Stairs behind them."
+     },
+     {
+      "if": "They breach from Center Hallway",
+      "do": "Move to Lounge and Bar and cross your lines through the soft wall."
+     },
+     {
+      "if": "They hang around the balcony windows",
+      "do": "Gas Lounge once, then hold its door from Tea Room."
+     },
+     {
+      "if": "They split upstairs and Atrium",
+      "do": "Attack the smaller group early, since they need a full minute to help each other."
+     }
+    ],
+    "plan": "Keep two players on the second floor for the first minute, close the hatch and hold Lounge. When the ceiling opens, move to the edges and fight for the hallway instead.",
+    "openings": "Open the wall between Tea Room and Bar near Lounge. You want a path between the bombs that is not under the hatch.",
+    "hatches": "Close the hatch in Exhibit Room before any wall. If you can protect it with Kaid, the attack loses its best angle.",
+    "vertical": "Hold Exhibit Room as long as you can leave it alive. Leave by East Stairs when they enter Media Center too.",
+    "intel": "A camera in Exhibit Room, one in Center Hallway and one outside the Lounge windows cover all four approaches.",
+    "deny": "One player in Bar can reach the hallway wall and the hatch above Tea Room. Give him that corner.",
+    "area": "Lounge is the best place for gas, fire and wire. It has only one door, and the windows are easy to watch.",
+    "roam": "Go up to Media Center, down East Stairs and through Bar Hallway. Restaurant is the second place to hide.",
+    "anchor": "In Bar, stay near the south door. It is outside the first holes from Exhibit Room and lets you leave.",
+    "late": "With the ceiling open, the planter still has to stand on the bomb. Shoot from Lounge and Bar Hallway at the same time.",
+    "retake": "East Stairs to Bar Hallway is short. The second player takes Center Hallway, so the planter has no safe corner.",
+    "solo": "Start in Exhibit Room with a trap on the door. Your warning gives the team time to change corners."
+   },
+   "ops": {
+    "attack": [
+     {
+      "op": "sledge",
+      "why": "Opens the floor over both bombs without spending gadgets."
+     },
+     {
+      "op": "fuze",
+      "why": "Clusters from Exhibit Room or Media Center reach the bombs directly."
+     },
+     {
+      "op": "ace",
+      "why": "Can open the Exhibit hatch or a hallway wall from a safe step away."
+     },
+     {
+      "op": "amaru",
+      "why": "Can go up through an open hatch from Tea Room if the fight moves upstairs."
+     },
+     {
+      "op": "flores",
+      "why": "A charge driven into Lounge breaks shields behind the door."
+     }
+    ],
+    "defend": [
+     {
+      "op": "kaid",
+      "why": "Protects the hatch over Tea Room and the hallway wall of Bar."
+     },
+     {
+      "op": "oryx",
+      "why": "Can climb through an open hatch, which makes the ceiling dangerous for attackers."
+     },
+     {
+      "op": "pulse",
+      "why": "Sees attackers above and has a nitro cell for the floor."
+     },
+     {
+      "op": "castle",
+      "why": "Panels on the two Lounge sides slow the east entry."
+     },
+     {
+      "op": "tachanka",
+      "why": "Fire bounces around Lounge from the Tea Room door."
+     }
+    ]
+   },
+   "audio": [
+    {
+     "hear": "A hammer or shotgun above Tea Room",
+     "means": "Media Center is lost and the first holes are coming",
+     "do": "Go to the wall or into Lounge and warn Bar"
+    },
+    {
+     "hear": "Glass on the east side at your level",
+     "means": "Someone tests the Lounge windows",
+     "do": "Leave the window line and wait at the door"
+    },
+    {
+     "hear": "Boots on East Stairs",
+     "means": "Either your roamer or a second attack on Bar",
+     "do": "Ask once, then hold the south door"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Which room sees both bombs from the side?",
+     "options": [
+      "Bar Hallway",
+      "Lounge",
+      "Center Hallway only",
+      "Restaurant"
+     ],
+     "right": 1,
+     "why": "Lounge touches Tea Room and Bar, so one player there threatens both."
+    },
+    {
+     "q": "Which hatch opens into this site?",
+     "options": [
+      "The one in the Annex",
+      "The one in CEO Office",
+      "The one in Gift Shop",
+      "The one in Exhibit Room"
+     ],
+     "right": 3,
+     "why": "The Exhibit Room hatch drops into the south part of Tea Room."
+    },
+    {
+     "q": "You hold Exhibit Room only. Which bomb can you pressure best from above?",
+     "options": [
+      "Bar",
+      "Tea Room by the Atrium",
+      "None",
+      "Both equally"
+     ],
+     "right": 0,
+     "why": "Exhibit Room lies over the Bar bomb. Media Center lies over the Tea Room bomb."
+    },
+    {
+     "q": "Which staircase gives defenders the shortest way back to Bar?",
+     "options": [
+      "North Stairs",
+      "West Stairs",
+      "East Stairs",
+      "The elevator"
+     ],
+     "right": 2,
+     "why": "East Stairs end next to Bar Hallway and the south door of Bar."
+    }
+   ],
+   "sense": [
+    {
+     "side": "attack",
+     "state": "1:30 left, 5 against 5. Media Center is yours. The Exhibit hatch is electrified and one defender was heard on East Stairs.",
+     "ask": "Where do you spend the next thirty seconds?",
+     "options": [
+      {
+       "do": "Open the soft floor above the Tea Room bomb and ignore the hatch",
+       "good": "Immediate pressure without a fight for the hatch",
+       "bad": "Smaller angle than the hatch",
+       "mark": 3
+      },
+      {
+       "do": "Clear East Stairs with two players first",
+       "good": "No one comes behind the team later",
+       "bad": "The defenders get time to adjust",
+       "mark": 2
+      },
+      {
+       "do": "Wait for the hatch gadget to be destroyed",
+       "good": "Big angle in the end",
+       "bad": "Uses time on something they expect",
+       "mark": 1
+      }
+     ],
+     "more": "How many defenders have moved to the corners below",
+     "flip": "If the roamer dies, go straight to the plant from above"
+    },
+    {
+     "side": "defend",
+     "state": "1:10 left, 4 against 4. The ceiling over Tea Room is open. You are in Tea Room, a teammate holds Bar, two are in Lounge.",
+     "ask": "Do you stay?",
+     "options": [
+      {
+       "do": "Move into Bar and hold the Tea Room bomb through the shared wall",
+       "good": "You are away from the holes and still see the plant",
+       "bad": "Bar can be opened from Exhibit Room next",
+       "mark": 3
+      },
+      {
+       "do": "Take one from Lounge and go up East Stairs",
+       "good": "Removes the problem at its source",
+       "bad": "Two players are gone for twenty seconds",
+       "mark": 2
+      },
+      {
+       "do": "Stay beside the bomb and shoot up",
+       "good": "You may hit someone looking down",
+       "bad": "They see your feet first",
+       "mark": 1
+      }
+     ],
+     "more": "Where the attackers at the balcony are and if the hatch is still closed",
+     "flip": "If the defuser is seen in the Atrium, one player has to stay in Tea Room"
+    }
+   ],
+   "strategies": [
+    {
+     "id": "tower-tea-bar-a-museum-floor",
+     "name": "Museum Floor",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "ranked",
+     "level": 2,
+     "evidence": "original",
+     "refs": [],
+     "turns": [
+      {
+       "if": "The hatch is electrified",
+       "do": "Twitch clears it, or use soft floor only."
+      },
+      {
+       "if": "They retake by East Stairs",
+       "do": "Stop the vertical work and kill that player first."
+      }
+     ],
+     "say": [
+      "Exhibit and Media are clear",
+      "Two holes open, Lounge can go"
+     ],
+     "mistakes": [
+      "Holes are made over places nobody uses.",
+      "The defuser stays upstairs too long."
+     ],
+     "bans": [
+      {
+       "op": "sledge",
+       "swap": "ram",
+       "change": "The robot opens a line, not a spot, so aim it across the bomb."
+      },
+      {
+       "op": "nomad",
+       "swap": "gridlock",
+       "change": "Trax on East Stairs last until someone shoots them."
+      }
+     ],
+     "team": [
+      {
+       "op": "sledge",
+       "role": "vertical",
+       "gear": "Impact EMP Grenade",
+       "also": "EMP on the hatch",
+       "job": "Open the floor over the Tea Room bomb.",
+       "prep": "Mark the bomb with your drone.",
+       "early": "Enter by the Mezzanine and go through Info Booth.",
+       "mid": "Clear Media Center and start on the floor.",
+       "late": "Move around the holes, never stand still.",
+       "say": "Tea bomb is open from above",
+       "alt": "ram",
+       "swap": "Start him at the gallery wall and let him cross the room."
+      },
+      {
+       "op": "buck",
+       "role": "second",
+       "gear": "Claymore",
+       "also": "Claymore at the west door",
+       "job": "Open the floor over the Bar bomb.",
+       "prep": "Look for beams near the displays.",
+       "early": "Enter Server Room and go left to Company Reception.",
+       "mid": "Shoot holes in Exhibit Room on the bomb side.",
+       "late": "Watch Bar through them and call each move.",
+       "say": "He is in the Bar corner",
+       "alt": "fuze",
+       "swap": "One cluster replaces many small holes."
+      },
+      {
+       "op": "ace",
+       "role": "breach",
+       "gear": "Stun Grenade",
+       "also": "Drops stuns through the hatch",
+       "job": "Open the hatch so Bar and Tea Room feel split.",
+       "prep": "Check for a claw before you waste the breacher.",
+       "early": "Follow Buck and stay near the displays.",
+       "mid": "Throw the breacher when Twitch says clear.",
+       "late": "Stun down, then hold the opening from the side.",
+       "say": "Hatch is open",
+       "alt": "hibana",
+       "swap": "Needs four pellets on the hatch and the same clear call."
+      },
+      {
+       "op": "nomad",
+       "role": "flank",
+       "gear": "Stun Grenade",
+       "also": "Second pair of eyes at the elevator",
+       "job": "Close East Stairs while the floor is opened.",
+       "prep": "Leave a drone at Bar Hallway.",
+       "early": "Enter last and walk straight to Exhibit Hallway.",
+       "mid": "Airjabs on East Stairs and the Exhibit Hallway door.",
+       "late": "Stay upstairs even after the plant has started.",
+       "say": "Stairs are jabbed",
+       "alt": "gridlock",
+       "swap": "Throw Trax down the first flight."
+      },
+      {
+       "op": "twitch",
+       "role": "intel",
+       "gear": "Smoke Grenade",
+       "also": "Plants",
+       "job": "Clear gadgets, then plant from Lounge.",
+       "prep": "Drive the second drone to the hatch.",
+       "early": "Destroy the claw and cameras that point at the hatch.",
+       "mid": "Go round to the Lounge windows.",
+       "late": "Smoke Tea Room and plant on the Lounge side of the room.",
+       "say": "Going in through Lounge",
+       "alt": "iq",
+       "swap": "She finds gadgets through the floor but has to shoot them."
+      }
+     ],
+     "basis": "Our own plan. On the plans Media Center is over the Tea Room bomb and Exhibit Room over the Bar bomb, with a hatch between them.",
+     "summary": "Win the second floor as four, open floor and hatch, and plant in Tea Room while the holes hold the corners.",
+     "needs": "Two players stay upstairs until the round ends.",
+     "prep": "Drones in Exhibit Room, Media Center and on East Stairs.",
+     "early": "Enter by Server Room and the Mezzanine. Clear both rooms above the site.",
+     "mid": "Close East Stairs, open the hatch, make one hole over each bomb.",
+     "late": "One goes through the hatch or down the stairs, one enters by Lounge with the defuser.",
+     "beat": "Fight in Exhibit Room with two and a gadget on East Stairs.",
+     "planb": "Bring everybody down East Stairs and enter Bar by the south door.",
+     "why": "Two floor openers, a hatch breach, trap removal and a guard for the stairs.",
+     "weak": "Only one player makes the first contact with Lounge.",
+     "good": "Defences with all five on the first floor."
+    },
+    {
+     "id": "tower-tea-bar-a-balcony-swing",
+     "name": "Balcony Swing",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "beginner",
+     "level": 1,
+     "evidence": "original",
+     "refs": [],
+     "turns": [
+      {
+       "if": "Lounge is full of gas",
+       "do": "Wait beside the windows and try again when it has cleared."
+      },
+      {
+       "if": "Bar is empty",
+       "do": "Enter Bar and plant there with Lounge as cover."
+      }
+     ],
+     "say": [
+      "Lounge clear, hole into Bar",
+      "Stun Tea Room and go"
+     ],
+     "mistakes": [
+      "Standing in the window frame.",
+      "The whole group drops to the strip before the first window is watched."
+     ],
+     "bans": [
+      {
+       "op": "blackbeard",
+       "swap": "montagne",
+       "change": "He enters the window slower but blocks the Tea Room door better."
+      },
+      {
+       "op": "lion",
+       "swap": "iana",
+       "change": "The clone checks Lounge once every time it recharges."
+      }
+     ],
+     "team": [
+      {
+       "op": "blackbeard",
+       "role": "entry",
+       "gear": "Frag Grenade",
+       "also": "Breaks the Bar wall",
+       "job": "Take the first Lounge window and never climb without a trade.",
+       "prep": "Look for mats under the window.",
+       "early": "Hold the window from the side.",
+       "mid": "Climb in and clear the near corner.",
+       "late": "Open the wall into Bar with the shield.",
+       "say": "In Lounge, left is clear",
+       "alt": "montagne",
+       "swap": "Extend the shield at the Tea Room door."
+      },
+      {
+       "op": "zofia",
+       "role": "second",
+       "gear": "Claymore",
+       "also": "Claymore on the balcony strip",
+       "job": "Take the second window so Lounge is seen from two sides.",
+       "prep": "Drone the shield positions behind the Lounge furniture.",
+       "early": "Impact round into the shield before anyone goes in.",
+       "mid": "Stun Tea Room through the door.",
+       "late": "Follow and trade him through the Tea Room door.",
+       "say": "Shield is gone",
+       "alt": "ash",
+       "swap": "Use the round first and throw nothing after it."
+      },
+      {
+       "op": "lion",
+       "role": "intel",
+       "gear": "Frag Grenade",
+       "also": "Holds the balcony",
+       "job": "Scan the entry so nobody surprises the climber.",
+       "prep": "Count how many are in Lounge.",
+       "early": "Stay behind the pair and guard the balcony strip.",
+       "mid": "Scan when they climb through the window frames.",
+       "late": "Scan for the plant when the smoke lands.",
+       "say": "Scan, one in Bar",
+       "alt": "dokkaebi",
+       "swap": "Send payloads as the first player climbs."
+      },
+      {
+       "op": "osa",
+       "role": "support",
+       "gear": "Claymore",
+       "also": "Plants",
+       "job": "Protect the crossing into Tea Room.",
+       "prep": "Plan a shield place at the door.",
+       "early": "Place a shield in the Bar window.",
+       "mid": "Carry one to the Tea Room door.",
+       "late": "Plant behind it with the Lounge wall at your side.",
+       "say": "Shield up, planting",
+       "alt": "rauora",
+       "swap": "Close the door toward Bar with a panel instead."
+      },
+      {
+       "op": "jackal",
+       "role": "flank",
+       "gear": "Smoke Grenade",
+       "also": "Smokes the door",
+       "job": "Block East Stairs from above so the roamer cannot return.",
+       "prep": "Look for prints in Exhibit Hallway.",
+       "early": "Enter Server Room and cross to Exhibit Hallway.",
+       "mid": "Hold the top of East Stairs.",
+       "late": "Come down when they plant and close Bar Hallway.",
+       "say": "He went up, I have him",
+       "alt": "deimos",
+       "swap": "He hunts one marked player and leaves the stairs."
+      }
+     ],
+     "basis": "Our own plan. The plans mark two windows from the East Balcony strip into Lounge and one into Bar.",
+     "summary": "Use the east end of the Mezzanine to reach the balcony strip and enter through Lounge. One player upstairs only blocks the stairs.",
+     "needs": "Two guns at two windows before the first person climbs.",
+     "prep": "Drones in Lounge and Bar.",
+     "early": "Enter the east windows of the Mezzanine, take the door at its east end and drop to the balcony strip.",
+     "mid": "Shoot shields from outside, take Lounge and open a hole into Bar.",
+     "late": "Go through the Tea Room door with stuns and plant on the Lounge side.",
+     "beat": "Put two traps in Lounge and hold its door from inside Tea Room.",
+     "planb": "Go back through the Atrium windows and use the west door of Tea Room.",
+     "why": "A strong entry, a shield, and simple gadgets for one room.",
+     "weak": "Nothing for the ceiling, and closed hallway walls stay closed.",
+     "good": "Teams that defend from the second floor."
+    },
+    {
+     "id": "tower-tea-bar-a-center-cut",
+     "name": "Center Cut",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "coordinated",
+     "level": 3,
+     "evidence": "original",
+     "refs": [],
+     "turns": [
+      {
+       "if": "One wall is denied",
+       "do": "Open the other and use the denied one as a bluff."
+      },
+      {
+       "if": "Lounge fights back",
+       "do": "Capitão burns Lounge through the Tea Room door."
+      }
+     ],
+     "say": [
+      "Hallway is ours, both walls set",
+      "Bar wall first, Tea wall after"
+     ],
+     "mistakes": [
+      "Breaching with Restaurant still uncleared.",
+      "Everybody looks into the first hole."
+     ],
+     "bans": [
+      {
+       "op": "thermite",
+       "swap": "ram",
+       "change": "If the Bar wall is still soft, his robot opens it and the hard breach goes to Tea Room."
+      },
+      {
+       "op": "capitao",
+       "swap": "gridlock",
+       "change": "Trax in the Lounge door slow the help instead of burning it."
+      }
+     ],
+     "team": [
+      {
+       "op": "thermite",
+       "role": "breach",
+       "gear": "Smoke Grenade",
+       "also": "Smokes Center Hallway",
+       "job": "Open the Bar wall toward Center Hallway.",
+       "prep": "Check it from Traditional Hall for batteries near the south end.",
+       "early": "Enter Fountain and cross Traditional Hall.",
+       "mid": "Place the charge after the pulse.",
+       "late": "Blow it second, three seconds after the Tea wall.",
+       "say": "Bar charge ready",
+       "alt": "ram",
+       "swap": "Launch at the wall if it was never reinforced."
+      },
+      {
+       "op": "maverick",
+       "role": "flex",
+       "gear": "Frag Grenade",
+       "also": "Frags through his own hole",
+       "job": "Open the Tea Room south wall.",
+       "prep": "Drone the space under the hatch.",
+       "early": "Enter the Atrium and stay left of the reception.",
+       "mid": "Cut at head height first to see where they stand.",
+       "late": "Widen it and hold while Thermite's wall opens.",
+       "say": "Hole into Tea",
+       "alt": "hibana",
+       "swap": "She fires from Restaurant's side of the hallway."
+      },
+      {
+       "op": "thatcher",
+       "role": "support",
+       "gear": "Breach Charge",
+       "also": "Opens the hatch if soft",
+       "job": "Find denial from two floors before the charges are used.",
+       "prep": "Check the hatch from below with a drone in Tea Room.",
+       "early": "Enter by the Mezzanine and go to Exhibit Room first.",
+       "mid": "Scan the walls from Exhibit Room.",
+       "late": "Pulse the wall that matters on the count of Thermite.",
+       "say": "Claw on Bar side, off now",
+       "alt": "kali",
+       "swap": "Lance through the floor needs a teammate's mark."
+      },
+      {
+       "op": "capitao",
+       "role": "clear",
+       "gear": "Claymore",
+       "also": "Claymore at Bar Hallway",
+       "job": "Burn Lounge and the Bar corner.",
+       "prep": "Find where they stand in Lounge.",
+       "early": "Enter Fountain second and check West Observatory.",
+       "mid": "Hold Traditional Hall until both breachers are ready.",
+       "late": "Fire into Lounge, smoke on the bomb.",
+       "say": "Lounge is burning",
+       "alt": "gridlock",
+       "swap": "Trax close the Lounge door without hurting whoever is deep inside."
+      },
+      {
+       "op": "grim",
+       "role": "entry",
+       "gear": "Claymore",
+       "also": "Plants",
+       "job": "Enter Bar first through the opened wall.",
+       "prep": "Look at the Bar corner beside the south door.",
+       "early": "Clear Restaurant with Maverick before the wall work.",
+       "mid": "Bees into Tea Room by the west door.",
+       "late": "Swing Bar and plant under Exhibit.",
+       "say": "One moving to Lounge",
+       "alt": "iana",
+       "swap": "The clone enters first and draws the shot."
+      }
+     ],
+     "basis": "Our own plan. Center Hallway has soft walls into Tea Room and into Bar on the plans.",
+     "summary": "Own the hallway and Restaurant side, open both west walls at once and use one player above for the hatch.",
+     "needs": "Traditional Hall must be blocked, because it is open behind the breachers.",
+     "prep": "Drones in Restaurant, Center Hallway and Exhibit Room.",
+     "early": "Two groups: Atrium windows and Fountain windows. They meet in Center Hallway.",
+     "mid": "Check both walls, clear Restaurant, put a gadget at Traditional Hall.",
+     "late": "Both walls open. The hatch player shoots the middle and the team enters Bar.",
+     "beat": "Hide one defender in Restaurant and let him shoot when the charges are placed.",
+     "planb": "Leave the walls and enter Tea Room by its west door with smoke.",
+     "why": "Two breaches, fire for Lounge and a guard for the south.",
+     "weak": "Upstairs is one player only, so expect noise from there.",
+     "good": "Teams that place all denial on the hatch."
+    },
+    {
+     "id": "tower-tea-bar-d-lid-on",
+     "name": "Keep the Lid On",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "ranked",
+     "level": 2,
+     "evidence": "original",
+     "refs": [],
+     "turns": [
+      {
+       "if": "They open soft floor beside the hatch",
+       "do": "Leave Tea Room's middle and hold it from Bar."
+      },
+      {
+       "if": "They never go up",
+       "do": "The upper pair comes down behind them by North Stairs."
+      }
+     ],
+     "say": [
+      "Exhibit lost, coming down",
+      "Hatch is still live"
+     ],
+     "mistakes": [
+      "Reinforcing the hatch without denial.",
+      "The upper pair retreats by the hatch and leaves it open."
+     ],
+     "bans": [
+      {
+       "op": "kaid",
+       "swap": "bandit",
+       "change": "He cannot reach the hatch from every spot, so practise the throw or guard a wall."
+      },
+      {
+       "op": "melusi",
+       "swap": "lesion",
+       "change": "Mines do the same upstairs but do not call loudly."
+      }
+     ],
+     "team": [
+      {
+       "op": "kaid",
+       "role": "deny",
+       "gear": "Nitro Cell",
+       "also": "Nitro on the ceiling",
+       "job": "Keep the hatch and the Bar wall closed.",
+       "prep": "Claw beside the hatch from below.",
+       "early": "Hold the corner of Bar where both claws are in reach.",
+       "mid": "Second claw on the Bar wall.",
+       "late": "Nitro where they stand above on the hatch or beside it.",
+       "say": "Hatch is live",
+       "alt": "mute",
+       "swap": "A jammer under the hatch stops remote charges only."
+      },
+      {
+       "op": "ela",
+       "role": "shallow",
+       "gear": "Impact Grenade",
+       "also": "Opens the bomb wall",
+       "job": "Delay Exhibit Room for as long as both mines last.",
+       "prep": "Mines at the west door and hallway door.",
+       "early": "Fight beside the displays with the hallway door behind you.",
+       "mid": "Leave by East Stairs as soon as Media Center is lost.",
+       "late": "Hold Bar Hallway and watch the bottom of the stairs.",
+       "say": "Stunned in Exhibit",
+       "alt": "alibi",
+       "swap": "Holograms between displays give you a location."
+      },
+      {
+       "op": "melusi",
+       "role": "support",
+       "gear": "Bulletproof Camera",
+       "also": "Camera on Media Center",
+       "job": "Slow Media Center so Ela fights only one group.",
+       "prep": "Banshee at the gallery door and one near the balcony wall.",
+       "early": "Hold the gap between the upper two rooms.",
+       "mid": "Leave with Ela through Exhibit Hallway.",
+       "late": "Hold Lounge and listen for the balcony windows.",
+       "say": "Banshee in Media",
+       "alt": "thorn",
+       "swap": "Her shells make them stop and look."
+      },
+      {
+       "op": "azami",
+       "role": "anchor",
+       "gear": "Barbed Wire",
+       "also": "Wires Lounge",
+       "job": "Repair walls below so the ceiling is the only risk.",
+       "prep": "Barrier in the Lounge windows line.",
+       "early": "Hold Tea Room at the wall opposite the hatch.",
+       "mid": "Fill holes toward Center Hallway before they get wide.",
+       "late": "Barrier over the bomb line from the west door.",
+       "say": "West hole is closed",
+       "alt": "castle",
+       "swap": "Panel the Tea Room door toward the hallway."
+      },
+      {
+       "op": "jager",
+       "role": "flex",
+       "gear": "Bulletproof Camera",
+       "also": "Watches East Stairs",
+       "job": "Protect Lounge from explosives while the others look up.",
+       "prep": "Systems in Lounge and Bar cover both sides of the shared wall.",
+       "early": "Hold Center Hallway early to slow the Atrium group.",
+       "mid": "Fall back to Lounge through Tea Room, not around it.",
+       "late": "Trade at the Tea Room door.",
+       "say": "System took two in Lounge",
+       "alt": "wamai",
+       "swap": "Put one magnet on the ceiling near the hatch."
+      }
+     ],
+     "basis": "Our own plan. The community map marks the Exhibit hatch over Tea Room, the main vertical threat here.",
+     "summary": "Protect the hatch, delay Exhibit Room and force the attack onto the first floor walls.",
+     "needs": "The two players upstairs know when to leave. The hatch does the rest.",
+     "prep": "Hatch and the south Tea Room wall first. One claw covers the hatch from below.",
+     "early": "Ela and Melusi in Exhibit Room and Media Center.",
+     "mid": "They return by East Stairs. Kaid watches the hatch and the Bar wall.",
+     "late": "Shoot from Lounge and Bar at anyone near the Tea Room bomb.",
+     "beat": "Attackers use hammers beside the claw and ignore the hatch.",
+     "planb": "Give up Tea Room and make Bar plus Bar Hallway the fortress.",
+     "why": "Hatch denial, stuns and slow upstairs and a flexible gun below.",
+     "weak": "Atrium side walls are watched by one player.",
+     "good": "Attackers who build every round on the hatch."
+    },
+    {
+     "id": "tower-tea-bar-d-tea-time",
+     "name": "Tea Is Hot",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "beginner",
+     "level": 1,
+     "evidence": "original",
+     "refs": [],
+     "turns": [
+      {
+       "if": "They plant in Bar instead",
+       "do": "Go to Lounge and Bar Hallway and cross."
+      },
+      {
+       "if": "Panels are gone",
+       "do": "Hold the doors yourself from Bar."
+      }
+     ],
+     "say": [
+      "Fire in Lounge",
+      "They are on Tea, shoot the wall"
+     ],
+     "mistakes": [
+      "Two players stand in Tea Room under the holes.",
+      "Fire and gas are used together."
+     ],
+     "bans": [
+      {
+       "op": "tachanka",
+       "swap": "goyo",
+       "change": "Place canisters in Lounge before the round."
+      },
+      {
+       "op": "castle",
+       "swap": "azami",
+       "change": "Barriers close the door and can be shot over."
+      }
+     ],
+     "team": [
+      {
+       "op": "tachanka",
+       "role": "area",
+       "gear": "Barbed Wire",
+       "also": "Wires Lounge",
+       "job": "Burn Lounge when someone climbs in.",
+       "prep": "Wire under both windows so the landing takes longer.",
+       "early": "Stay at the Tea Room door to Lounge.",
+       "mid": "Bounce fire into Lounge on contact.",
+       "late": "Last fire on the bomb that they decide to plant.",
+       "say": "Lounge is on fire",
+       "alt": "goyo",
+       "swap": "Shoot the canister when two are in the room."
+      },
+      {
+       "op": "smoke",
+       "role": "anchor2",
+       "gear": "Proximity Alarm",
+       "also": "Alarm on East Stairs",
+       "job": "Hold Bar and shoot through the shared wall.",
+       "prep": "Alarm at the bottom of East Stairs.",
+       "early": "Stay by the south door and keep the exit free.",
+       "mid": "Listen for the first hole above.",
+       "late": "Gas the planter in Tea Room.",
+       "say": "Gas through the wall",
+       "alt": "tubarao",
+       "swap": "Freeze the bomb area and swing."
+      },
+      {
+       "op": "castle",
+       "role": "anchor",
+       "gear": "Bulletproof Camera",
+       "also": "Camera in Center Hallway",
+       "job": "Close the west side so only Lounge and the ceiling remain.",
+       "prep": "Panels on the west door and the Lounge door.",
+       "early": "Hold the soft wall to Bar.",
+       "mid": "Replace a panel if it is safe.",
+       "late": "Shoot through the shared wall at the Tea Room plant spot.",
+       "say": "West panel is hit",
+       "alt": "azami",
+       "swap": "Barriers also fix a hole in the hallway wall."
+      },
+      {
+       "op": "rook",
+       "role": "support",
+       "gear": "Nitro Cell",
+       "also": "Nitro on the Center wall",
+       "job": "Keep the team healthy for a long hold in Bar.",
+       "prep": "Armour, then the hatch above Tea Room.",
+       "early": "Hold Bar toward Center Hallway from behind the counter.",
+       "mid": "Nitro when a charge is placed.",
+       "late": "Stay in Bar until the Tea Room bomb is planted.",
+       "say": "Charge on the Bar wall",
+       "alt": "doc",
+       "swap": "He heals one player at a time during the fight."
+      },
+      {
+       "op": "pulse",
+       "role": "intel",
+       "gear": "Observation Blocker",
+       "also": "Hides the bomb corner",
+       "job": "Track the second floor from the rooms below it.",
+       "prep": "Learn two ceiling spots, one in Bar and one in Tea Room.",
+       "early": "Read Exhibit Room from below and Media Center from Lounge.",
+       "mid": "Tell Bar where the holes will come.",
+       "late": "Count at the Lounge windows when the ceiling is quiet.",
+       "say": "Two right above the bomb",
+       "alt": "solis",
+       "swap": "She sees their gadgets above."
+      }
+     ],
+     "basis": "Our own setup around Lounge, which has one door to Tea Room and windows on the balcony strip.",
+     "summary": "Burn, gas and block Lounge and the hallway door. Players hold Bar and only look at Tea Room.",
+     "needs": "Stay out from under the hatch. Bar is the home position.",
+     "prep": "Close the hatch. Panel the Tea Room west door. Wire Lounge.",
+     "early": "One player listens upstairs from East Stairs and returns early.",
+     "mid": "Let them open what they want. Use one gadget per try.",
+     "late": "Shoot through the shared wall at the Tea Room bomb.",
+     "beat": "Attackers open the ceiling over Bar after they see everyone there.",
+     "planb": "Leave by the south door and retake with five from Bar Hallway and East Stairs.",
+     "why": "Strong late denial and little aiming.",
+     "weak": "Needs people to wait. Loses map control early.",
+     "good": "Rushes through the balcony windows."
+    },
+    {
+     "id": "tower-tea-bar-d-up-through",
+     "name": "Up Through the Hatch",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "aggressive",
+     "level": 3,
+     "evidence": "original",
+     "refs": [],
+     "turns": [
+      {
+       "if": "They watch the hatch",
+       "do": "Vigil shoots first and Oryx uses East Stairs."
+      },
+      {
+       "if": "They do not go up",
+       "do": "Oryx and Vigil take the Atrium side from behind."
+      }
+     ],
+     "say": [
+      "Two above Bar, going up in three",
+      "Clear above, back down"
+     ],
+     "mistakes": [
+      "Oryx climbs alone.",
+      "Vigil starts too early and dies in Server Room."
+     ],
+     "bans": [
+      {
+       "op": "oryx",
+       "swap": "caveira",
+       "change": "She uses East Stairs, so the hatch stays closed in this version."
+      },
+      {
+       "op": "clash",
+       "swap": "mira",
+       "change": "A mirror toward Center Hallway holds that side without a player at the door."
+      }
+     ],
+     "team": [
+      {
+       "op": "oryx",
+       "role": "roam",
+       "gear": "Proximity Alarm",
+       "also": "Breaks the shared wall",
+       "job": "Climb and fight above when they stare at the floor.",
+       "prep": "Open the hatch with a teammate.",
+       "early": "Wait in the edge of Tea Room.",
+       "mid": "Go up on the call while Vigil shoots first.",
+       "late": "Drop back into Bar after one kill or ten seconds.",
+       "say": "Going up now",
+       "alt": "caveira",
+       "swap": "Sneak up East Stairs for the one who guards it."
+      },
+      {
+       "op": "vigil",
+       "role": "shallow",
+       "gear": "Bulletproof Camera",
+       "also": "Camera above the hatch",
+       "job": "Hide near Server Room and let the drones pass you.",
+       "prep": "Camera in Exhibit Room above the hatch, facing the door.",
+       "early": "Let them pass before you make a sound.",
+       "mid": "Shoot the one at the door.",
+       "late": "Leave by East Stairs when Oryx has dropped again.",
+       "say": "They walked past me",
+       "alt": "alibi",
+       "swap": "Holograms in Server Room tell you when they pass."
+      },
+      {
+       "op": "clash",
+       "role": "anchor",
+       "gear": "Barbed Wire",
+       "also": "Wires the west door",
+       "job": "Hold the Tea Room west door.",
+       "prep": "Plant the shield at the door.",
+       "early": "Shock them in Center Hallway without stepping out of the door.",
+       "mid": "Report numbers so the upper pair knows when to start.",
+       "late": "Move the shield to Bar when the west wall opens.",
+       "say": "Three in Center",
+       "alt": "noor",
+       "swap": "Lances through the wall stop a shield push but do not hold the door."
+      },
+      {
+       "op": "denari",
+       "role": "area",
+       "gear": "Observation Blocker",
+       "also": "Blocks a drone in Bar",
+       "job": "Net Lounge so the east side stays slow.",
+       "prep": "Lasers between the Lounge corners at ankle height.",
+       "early": "Hold the Lounge door from the Tea Room side.",
+       "mid": "Link the Bar door too when a device is free again.",
+       "late": "Laser the bomb and hold it with Maestro.",
+       "say": "Lounge laser tripped",
+       "alt": "kapkan",
+       "swap": "Charges on the Lounge door and windows."
+      },
+      {
+       "op": "maestro",
+       "role": "anchor2",
+       "gear": "Impact Grenade",
+       "also": "Opens the bomb wall",
+       "job": "Watch the first floor so nobody has to peek.",
+       "prep": "Turrets in Bar and Center Hallway.",
+       "early": "Shoot gadgets on the walls before they can be used.",
+       "mid": "Keep one eye on the hatch.",
+       "late": "Fire at the plant from both turrets at once.",
+       "say": "Turret sees the defuser in Center",
+       "alt": "valkyrie",
+       "swap": "Use cameras and a nitro cell for the ceiling."
+      }
+     ],
+     "basis": "Our own plan. It uses Oryx's ability to climb an open hatch and the hatch that the community map marks here.",
+     "summary": "Leave the hatch open on purpose. Oryx and a partner on East Stairs hit the second floor from two sides after attackers settle.",
+     "needs": "Everyone must know that the hatch is open. Nobody anchors under it.",
+     "prep": "Open the hatch yourself. Strengthen all walls toward Center Hallway.",
+     "early": "Three sit in Bar and Lounge. Vigil waits above, near Server Room.",
+     "mid": "When two attackers work above, Oryx goes up as Vigil shoots.",
+     "late": "Close the lower floor as five with more players alive.",
+     "beat": "Attackers put one claymore at the hatch and one at East Stairs.",
+     "planb": "Stay in Bar and Bar Hallway and leave Tea Room as the only target.",
+     "why": "Surprise from below, a hidden partner and strong anchors.",
+     "weak": "The open hatch is a gift if the timing fails.",
+     "good": "Careful vertical teams."
+    }
+   ],
+   "id": "tower-tea-bar",
+   "name": "Tea Room / Bar",
+   "floor": "1F",
+   "rooms": [
+    "Tea Room",
+    "Bar"
+   ],
+   "overview": "Tea Room and Bar are stacked under Media Center and Exhibit Room, and Lounge connects both of them on the east side. Attackers can come from Center Hallway, from the East Balcony windows, from Bar Hallway or through the ceiling. The defence wins when it makes them pick only one of those."
+  },
+  {
+   "key": [
+    "Restaurant Reception holds the only door into Restaurant. If attackers own it, defenders can only leave by a hole or a hatch.",
+    "The Annex hatch drops next to the Restaurant bomb. The Gift Shop hatch drops into Kitchen, right beside Bird Room.",
+    "The long east wall of Restaurant faces Center Hallway and has a soft section.",
+    "The south-west wall of Bird Room is soft too. West Stairs come down on that side.",
+    "Kitchen has a window toward the West Balcony strip and a door into Bird Room, and no other exit."
+   ],
+   "attack": {
+    "mistakes": [
+     "Walking through the Restaurant door while Bird Room and Kitchen are still alive.",
+     "Opening the Center Hallway wall and leaving Restaurant Reception free.",
+     "Dropping through a hatch before the corner of Kitchen has been checked."
+    ],
+    "counter": [
+     {
+      "if": "Three defenders live on the second floor",
+      "do": "Come from both sides, gallery and Offices Hallway, and take the Annex last."
+     },
+     {
+      "if": "Both hatches are denied",
+      "do": "Clear the gadgets from above with an EMP or open soft floor next to them."
+     },
+     {
+      "if": "They cut an exit into Center Hallway",
+      "do": "Put a claymore there and let them run into it."
+     }
+    ],
+    "plan": "Take Gift Shop and the Annex upstairs, open at least one hatch and hold Center Hallway below. The defenders are then locked in, and every plant can be covered from above.",
+    "intel": "Drone the Annex and Gift Shop before the bombs. Then look for open walls, since defenders who stay must have made a way out.",
+    "entry": "The Mezzanine windows are closest to the gallery and the Annex. The Atrium windows bring you to Center Hallway without crossing the south.",
+    "utility": "Kitchen and the Restaurant door are the usual places for shields. A grenade through a hatch reaches both.",
+    "breach": "The Center Hallway wall opens straight at the Restaurant bomb. Hatches are the second choice for a hard breach, and often the better one.",
+    "vertical": "Gift Shop and the Annex cover Kitchen and Restaurant by hatch. Lantern Room lies above Bird Room and its floor can add a third angle.",
+    "flank": "Defenders outside come back through Restaurant Reception or West Stairs. Watch one with a gadget and the other with a player.",
+    "time": "The upper rooms should be yours by 1:40. Opening hatches takes long, so start on the first as soon as the room is clear.",
+    "plant": "In Restaurant, plant under the Annex hatch side with a player above. In Bird Room, plant only after Kitchen is empty.",
+    "post": "Two players above and one in Restaurant Reception make a retake almost impossible. Do not stay at the bomb.",
+    "switch": "If the second floor is defended by three, leave it and attack from Restaurant Reception and Center Hallway together.",
+    "solo": "Go to Lantern Room or Gift Shop and stay above the site. You see rotations, stop roamers and open the ceiling when help arrives."
+   },
+   "defend": {
+    "walls": [
+     {
+      "what": "Restaurant toward Center Hallway",
+      "why": "The only wall that shows the bomb from outside at ground level",
+      "who": "The denial player"
+     },
+     {
+      "what": "Bird Room, the south-west section",
+      "why": "It closes the back door from West Stairs",
+      "who": "The Bird Room anchor"
+     },
+     {
+      "what": "Restaurant Reception toward Restaurant Hallway",
+      "why": "It keeps your way out from being shot from the south",
+      "who": "The player who holds Reception"
+     }
+    ],
+    "mistakes": [
+     "Five players in a room with one door.",
+     "Closing every wall and hatch, then finding no way to retake.",
+     "Leaving Kitchen unwatched because it has no bomb."
+    ],
+    "adapt": [
+     {
+      "if": "They take the second floor",
+      "do": "Leave the middle of Restaurant and hold Bird Room, Kitchen and Reception."
+     },
+     {
+      "if": "They open Center Hallway",
+      "do": "Fight that hole from Restaurant Reception, not from behind the bomb."
+     },
+     {
+      "if": "They come down West Stairs",
+      "do": "The Bird Room anchor turns, the others hold the Restaurant door."
+     },
+     {
+      "if": "They stay in the Atrium",
+      "do": "Bring the upper players down North Stairs behind them."
+     }
+    ],
+    "plan": "Use the second floor as your real front line. Hold Gift Shop, Lantern Room and the Annex with two or three players and keep the site as the place you fall back to.",
+    "openings": "Open the soft wall between Restaurant and Bird Room so nobody has to use the doorway. Add one low exit toward Restaurant Hallway.",
+    "hatches": "Both hatches need a plan. Close the Annex hatch and keep Gift Shop as the route for your own players, or close both and defend from below.",
+    "vertical": "An anchor in Lantern Room protects Bird Room and can leave by the south door. When he falls, treat the ceiling as open.",
+    "intel": "Watch the gallery and Offices Hallway upstairs, and Center Hallway downstairs. The bombs need no camera.",
+    "deny": "Restaurant is a good place to stand for the Center Hallway wall. From there the Annex hatch is also in reach.",
+    "area": "The Restaurant door is one meter of floor that every ground attack must cross. Save the last gas or fire for it.",
+    "roam": "Use the ring from Lantern Room to Offices and the gallery, and come home by a hatch or West Stairs.",
+    "anchor": "Bird Room beside Kitchen is the safest corner. You see the doorway and can step under the Gift Shop hatch.",
+    "late": "The attack will try to cover the plant from above. Stand near the walls and shoot upward when the first shadow moves.",
+    "retake": "Break back in from Restaurant Reception and through the Bird Room wall. Hatches are for the last player, not the first.",
+    "solo": "Hold Restaurant Reception with a trap. It is the one door, and your team will otherwise forget it."
+   },
+   "ops": {
+    "attack": [
+     {
+      "op": "hibana",
+      "why": "Opens a hatch from the far side of the Annex or the Center Hallway wall."
+     },
+     {
+      "op": "kali",
+      "why": "Destroys gadgets that sit under a hatch or behind the wall."
+     },
+     {
+      "op": "blitz",
+      "why": "Good in Reception and the doorway, where fights are short."
+     },
+     {
+      "op": "finka",
+      "why": "Boosts and picks up a teammate who drops through a hatch."
+     },
+     {
+      "op": "dokkaebi",
+      "why": "Defenders have few places to run, so payload fire is hard to avoid."
+     }
+    ],
+    "defend": [
+     {
+      "op": "bandit",
+      "why": "One wall at Center Hallway decides the ground floor."
+     },
+     {
+      "op": "thunderbird",
+      "why": "Players stay in the same rooms, so stations are used often."
+     },
+     {
+      "op": "wamai",
+      "why": "Catches grenades that fall through the hatches."
+     },
+     {
+      "op": "alibi",
+      "why": "Holograms in Lantern Room mark attackers who fight for the ceiling."
+     },
+     {
+      "op": "goyo",
+      "why": "A canister by the Restaurant door protects the only entrance."
+     }
+    ]
+   },
+   "audio": [
+    {
+     "hear": "Pellets, a lance or a charge above the bomb",
+     "means": "The Annex hatch is about to open",
+     "do": "Move to the wall toward Bird Room and look up"
+    },
+    {
+     "hear": "Feet on West Stairs",
+     "means": "An attacker goes for the back of Bird Room",
+     "do": "One anchor turns to the south-west wall"
+    },
+    {
+     "hear": "Wood breaking in Restaurant Reception",
+     "means": "They will close your only door",
+     "do": "Decide now if you leave or stay"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "How many normal doors lead from the hallways straight into Restaurant?",
+     "options": [
+      "Two, from Center Hallway",
+      "One, from Restaurant Reception",
+      "Three",
+      "None"
+     ],
+     "right": 1,
+     "why": "The other links go to Bird Room, so the ground attack is a door or a wall."
+    },
+    {
+     "q": "Which upstairs room has a hatch into Kitchen?",
+     "options": [
+      "Lantern Room",
+      "Gallery Annex",
+      "Offices",
+      "Gift Shop"
+     ],
+     "right": 3,
+     "why": "Gift Shop is above Kitchen. The Annex hatch opens into Restaurant."
+    },
+    {
+     "q": "Where can defenders make a back exit from Bird Room?",
+     "options": [
+      "South-west, toward West Stairs",
+      "North, into the Atrium",
+      "East, into the elevator",
+      "Nowhere"
+     ],
+     "right": 0,
+     "why": "The south-west wall section is soft."
+    },
+    {
+     "q": "Why is the second floor worth defending here?",
+     "options": [
+      "The bombs are visible from the roof",
+      "It has more windows",
+      "Both hatches and the ceiling of the bombs are there",
+      "Attackers spawn there"
+     ],
+     "right": 2,
+     "why": "Gift Shop, the Annex and Lantern Room cover the whole site from above."
+    }
+   ],
+   "sense": [
+    {
+     "side": "attack",
+     "state": "1:20 left, 4 against 3. You own the Annex and Gift Shop. Two defenders are in Bird Room, one is missing. Both hatches are open.",
+     "ask": "What is the order?",
+     "options": [
+      {
+       "do": "One covers each hatch, two enter by Restaurant Reception",
+       "good": "The bombs are watched from above during the entry",
+       "bad": "The missing player may be in Reception",
+       "mark": 3
+      },
+      {
+       "do": "Drop two into Kitchen and Restaurant at the same time",
+       "good": "Very fast and surprising",
+       "bad": "Whoever lands first can be shot from Bird Room",
+       "mark": 2
+      },
+      {
+       "do": "Hold above and wait until thirty seconds",
+       "good": "They have to move first",
+       "bad": "They do not, since time helps them",
+       "mark": 1
+      }
+     ],
+     "more": "Where the third defender is and if he can reach West Stairs",
+     "flip": "If he is seen upstairs, protect the hatches before anything else"
+    },
+    {
+     "side": "defend",
+     "state": "1:30 left, 5 against 5. Three attackers are in the gallery, two in Offices Hallway. You hold the Annex, a teammate is in Lantern Room.",
+     "ask": "Do you fight?",
+     "options": [
+      {
+       "do": "Take one fight together, then drop to Kitchen by Gift Shop",
+       "good": "They lose time and you both live",
+       "bad": "The hatch must be ready and free below",
+       "mark": 3
+      },
+      {
+       "do": "Go down now and prepare the walls",
+       "good": "Five players on the site",
+       "bad": "They get the ceiling with full time",
+       "mark": 2
+      },
+      {
+       "do": "Stay in the Annex until the end",
+       "good": "You might win two fights",
+       "bad": "Shots come from two sides",
+       "mark": 0
+      }
+     ],
+     "more": "Whether the hatch in the Annex is still reinforced",
+     "flip": "If the teammate has died, drop without thinking"
+    }
+   ],
+   "strategies": [
+    {
+     "id": "tower-restaurant-bird-a-two-lids",
+     "name": "Two Lids",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "ranked",
+     "level": 2,
+     "evidence": "original",
+     "refs": [],
+     "turns": [
+      {
+       "if": "One hatch is denied",
+       "do": "Kali shoots the gadget, Hibana moves to the free hatch."
+      },
+      {
+       "if": "They run out through Center Hallway",
+       "do": "The lower player holds that hole and calls it."
+      }
+     ],
+     "say": [
+      "Gift Shop hatch open, Kitchen empty",
+      "Reception is locked, plant under me"
+     ],
+     "mistakes": [
+      "Both breachers open the same hatch.",
+      "The team drops down and gives up the ceiling."
+     ],
+     "bans": [
+      {
+       "op": "hibana",
+       "swap": "maverick",
+       "change": "He burns a hatch quietly but stands on it while he works."
+      },
+      {
+       "op": "kali",
+       "swap": "thatcher",
+       "change": "He scans the floor and switches the gadget off for a short time."
+      }
+     ],
+     "team": [
+      {
+       "op": "hibana",
+       "role": "breach",
+       "gear": "Stun Grenade",
+       "also": "Stuns Kitchen",
+       "job": "Open the Gift Shop hatch above the Kitchen.",
+       "prep": "Check both hatches from above and note where the claw is.",
+       "early": "Enter by the Mezzanine and wait in Info Booth.",
+       "mid": "Pellets once Gift Shop is clear.",
+       "late": "Hold Kitchen from above while Blitz enters below.",
+       "say": "Kitchen hatch is gone",
+       "alt": "maverick",
+       "swap": "Burn it slowly while Buck stands beside you."
+      },
+      {
+       "op": "kali",
+       "role": "support",
+       "gear": "Smoke Grenade",
+       "also": "Smokes Restaurant",
+       "job": "Destroy gadgets under the hatches so Hibana needs only one try.",
+       "prep": "Find the claw by drone or by the glow Hibana reports.",
+       "early": "Hold the gallery from Info Booth.",
+       "mid": "Lance at the Annex hatch from inside Lantern Room or the gallery.",
+       "late": "Smoke through the hatch before the ground pair moves.",
+       "say": "Claw is broken",
+       "alt": "twitch",
+       "swap": "Shock drones do it from the first floor."
+      },
+      {
+       "op": "buck",
+       "role": "entry",
+       "gear": "Stun Grenade",
+       "also": "Opens the Annex hatch if soft",
+       "job": "Clear the Annex and Gift Shop.",
+       "prep": "Drone the Lantern Room door before you enter the Annex.",
+       "early": "Lead into the Annex and take the corner at the hatch.",
+       "mid": "Clear Gift Shop to Lantern Room.",
+       "late": "Shoot down at the bomb through the opened Annex hatch.",
+       "say": "Annex and Gift are clear",
+       "alt": "ash",
+       "swap": "She enters as fast but cannot shoot the floor open."
+      },
+      {
+       "op": "blitz",
+       "role": "second",
+       "gear": "Smoke Grenade",
+       "also": "Goes first into Reception",
+       "job": "Lead the ground entry when both hatches are watched.",
+       "prep": "Look for traps at the Restaurant door.",
+       "early": "Enter after Buck and guard Info Booth.",
+       "mid": "Go down North Stairs and wait for the smoke.",
+       "late": "Enter Restaurant with the shield up.",
+       "say": "In Reception, door is next",
+       "alt": "montagne",
+       "swap": "Slower, and he can block the doorway for the plant."
+      },
+      {
+       "op": "gridlock",
+       "role": "flank",
+       "gear": "Impact EMP Grenade",
+       "also": "Plants",
+       "job": "Close Restaurant Hallway so the ground pair is safe.",
+       "prep": "Drone West Stairs and the hall under it.",
+       "early": "Enter Fountain on the west side.",
+       "mid": "Trax at West Stairs and Reception.",
+       "late": "Plant under the Annex hatch where Buck can see you.",
+       "say": "West Stairs are closed",
+       "alt": "nomad",
+       "swap": "Airjabs guard the same two spots."
+      }
+     ],
+     "basis": "Our own plan. The community map marks hatches from Gift Shop to Kitchen and from the Annex to Restaurant.",
+     "summary": "Take the west side of the second floor, open both hatches and lock the door in Restaurant Reception.",
+     "needs": "Gift Shop and Lantern Room must both be clear. A defender between them ruins the plan.",
+     "prep": "Drones in Gift Shop, the Annex and Lantern Room.",
+     "early": "Four enter the Mezzanine and the gallery, one the Fountain windows.",
+     "mid": "Clear the Annex, then Gift Shop. Kali and Hibana open the hatches.",
+     "late": "Smoke Restaurant from above. Two enter by Reception and plant.",
+     "beat": "Keep three defenders in the Annex area for the first minute and a half.",
+     "planb": "Use one hatch and the Center Hallway wall.",
+     "why": "Two ways to open hatches, removal of gadgets and guards on both floors.",
+     "weak": "Slow start against strong roamers.",
+     "good": "Teams that sit in Bird Room."
+    },
+    {
+     "id": "tower-restaurant-bird-a-front-counter",
+     "name": "Front Counter",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "beginner",
+     "level": 1,
+     "evidence": "original",
+     "refs": [],
+     "turns": [
+      {
+       "if": "The wall is electrified",
+       "do": "Shift to the Reception door and use the shield."
+      },
+      {
+       "if": "They leave by Bird Room's back wall",
+       "do": "One player goes to West Stairs and follows."
+      }
+     ],
+     "say": [
+      "Reception clear, wall is next",
+      "Hole open, Bird Room door left"
+     ],
+     "mistakes": [
+      "Entering Bird Room before the bomb is planted.",
+      "Nobody looks at the hatch above the bomb."
+     ],
+     "bans": [
+      {
+       "op": "thermite",
+       "swap": "ace",
+       "change": "He throws and opens faster, with a lower hole."
+      },
+      {
+       "op": "montagne",
+       "swap": "blitz",
+       "change": "Better at killing, worse at covering the plant."
+      }
+     ],
+     "team": [
+      {
+       "op": "thermite",
+       "role": "breach",
+       "gear": "Stun Grenade",
+       "also": "Stuns through the hole",
+       "job": "Open the hallway wall into Restaurant near the bomb.",
+       "prep": "See if the wall is closed.",
+       "early": "Enter the Atrium third and stay behind the shield.",
+       "mid": "Place the charge with Fuze as cover.",
+       "late": "Blow it and hold right toward the Bird Room doorway.",
+       "say": "Charge on Restaurant",
+       "alt": "ace",
+       "swap": "Throw it at knee height from across the hall."
+      },
+      {
+       "op": "montagne",
+       "role": "support",
+       "gear": "Smoke Grenade",
+       "also": "Smokes Bird Room's doorway",
+       "job": "Walk through the Reception door and stay in the frame.",
+       "prep": "Look for mats on the inside of the door.",
+       "early": "Lead through Center Hallway and stop at the reception.",
+       "mid": "Extend in the Restaurant door and face Bird Room.",
+       "late": "Block the way to Bird Room.",
+       "say": "Shield in the doorway",
+       "alt": "blitz",
+       "swap": "Flash the room and do not stop in the door."
+      },
+      {
+       "op": "fuze",
+       "role": "clear",
+       "gear": "Breach Charge",
+       "also": "Second hole in a soft wall",
+       "job": "Clear the corner behind the bomb.",
+       "prep": "Find the counter position near the Restaurant bomb.",
+       "early": "Follow Thermite and watch the ceiling hatch.",
+       "mid": "Cluster through soft wall beside the reinforcement if there is any.",
+       "late": "Plant at the hole with the shield in the doorway.",
+       "say": "Cluster behind the bomb",
+       "alt": "flores",
+       "swap": "Drive a charge through the Reception door."
+      },
+      {
+       "op": "striker",
+       "role": "entry",
+       "gear": "Frag Grenade",
+       "also": "Brings an EMP or smoke",
+       "job": "Trade the shield and finish whoever turns to it.",
+       "prep": "Drone Reception and the hall south of it.",
+       "early": "Clear Reception first before the shield arrives.",
+       "mid": "Frag the Kitchen side of the room.",
+       "late": "Follow the shield in and go left along the counter.",
+       "say": "Reception is clear",
+       "alt": "zofia",
+       "swap": "Her two launch types replace the frag."
+      },
+      {
+       "op": "solid-snake",
+       "role": "intel",
+       "gear": "Stun Grenade",
+       "also": "Guards the south",
+       "job": "Use radar on the site and the flank.",
+       "prep": "Find the player upstairs, he decides how safe the hatch is.",
+       "early": "Stay at Main Reception where you see North Stairs.",
+       "mid": "Pulse toward Bird Room and call who moves to Kitchen.",
+       "late": "Watch Traditional Hall while the bomb is planted.",
+       "say": "Radar shows two in Bird",
+       "alt": "jackal",
+       "swap": "Tracks tell who left the site."
+      }
+     ],
+     "basis": "Our own plan. Center Hallway and Restaurant Reception are the two ground level sides of Restaurant on the plans.",
+     "summary": "Stay together downstairs. Open the hallway wall, hold Reception and shoot across the room.",
+     "needs": "The south side must be watched, because Traditional Hall is behind you.",
+     "prep": "Two drones in Restaurant Reception and Center Hallway.",
+     "early": "Enter the Atrium as five and clear Tea Room's door on the way.",
+     "mid": "Set up on the wall and in Reception. One player stays in the Atrium.",
+     "late": "Open the wall, stun the room and plant near the hole.",
+     "beat": "Defend the ceiling and shoot down when they stand at the hole.",
+     "planb": "Go up North Stairs together and use the Annex.",
+     "why": "Two entries at one level and simple jobs.",
+     "weak": "Ignores the ceiling completely.",
+     "good": "Defences that put three players upstairs."
+    },
+    {
+     "id": "tower-restaurant-bird-a-back-kitchen",
+     "name": "Back Kitchen",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "coordinated",
+     "level": 3,
+     "evidence": "original",
+     "refs": [],
+     "turns": [
+      {
+       "if": "Lantern Room is defended by two",
+       "do": "The West Stairs player shoots them from the west side."
+      },
+      {
+       "if": "Bird Room empties into Restaurant",
+       "do": "Plant at once, since they must come back by the doorway."
+      }
+     ],
+     "say": [
+      "West wall and Kitchen in three",
+      "Bird is empty, plant"
+     ],
+     "mistakes": [
+      "The West Stairs player goes in before the hatch opens.",
+      "The Center Hallway player stops shooting."
+     ],
+     "bans": [
+      {
+       "op": "ram",
+       "swap": "sledge",
+       "change": "He needs to stand at the wall, so somebody covers the stairs above him."
+      },
+      {
+       "op": "sens",
+       "swap": "rauora",
+       "change": "A panel closes the doorway between Restaurant and Bird Room completely."
+      }
+     ],
+     "team": [
+      {
+       "op": "maverick",
+       "role": "breach",
+       "gear": "Frag Grenade",
+       "also": "Frags Kitchen through the hatch",
+       "job": "Open the Kitchen hatch while the west side gets loud.",
+       "prep": "Listen for denial on the hatch.",
+       "early": "Enter Meeting Room and clear toward Offices.",
+       "mid": "Burn the hatch from Gift Shop.",
+       "late": "Hold Kitchen from above so Kitchen cannot be used as an exit.",
+       "say": "Hatch is nearly open",
+       "alt": "hibana",
+       "swap": "Pellets are loud but the hatch falls in one moment."
+      },
+      {
+       "op": "ram",
+       "role": "clear",
+       "gear": "Stun Grenade",
+       "also": "Stuns through the wall",
+       "job": "Break into Bird Room from the west.",
+       "prep": "Check if the west wall was closed.",
+       "early": "Follow into Lantern Room and hold the south door.",
+       "mid": "Go down West Stairs when Gift Shop is clear.",
+       "late": "Launch the robot through the wall.",
+       "say": "Robot through the west wall",
+       "alt": "flores",
+       "swap": "A charge opens the wall if it is soft."
+      },
+      {
+       "op": "iq",
+       "role": "intel",
+       "gear": "Frag Grenade",
+       "also": "Frags through the hatch",
+       "job": "Find gadgets under both rooms before the wall is opened.",
+       "prep": "Mark every device in Bird Room.",
+       "early": "Enter Offices Hallway second and scan Lantern Room.",
+       "mid": "Scan the floor of Lantern Room.",
+       "late": "Frag down and hold the Kitchen side from above.",
+       "say": "Two devices by Kitchen",
+       "alt": "twitch",
+       "swap": "She sends drones through Kitchen instead."
+      },
+      {
+       "op": "sens",
+       "role": "support",
+       "gear": "Claymore",
+       "also": "Claymore on North Stairs",
+       "job": "Cut Bird Room from Restaurant so help arrives late or not at all.",
+       "prep": "Plan the projector line from the opened west wall.",
+       "early": "Take Center Hallway and draw one anchor east.",
+       "mid": "Make noise at the Restaurant wall.",
+       "late": "Roll light through the doorway when the robot goes in.",
+       "say": "Light between the bombs",
+       "alt": "rauora",
+       "swap": "Fire a panel at the doorway from Reception."
+      },
+      {
+       "op": "osa",
+       "role": "entry",
+       "gear": "Impact EMP Grenade",
+       "also": "Plants",
+       "job": "Enter Bird Room behind the robot.",
+       "prep": "Drone the west wall from the bottom of West Stairs.",
+       "early": "Hold the top of West Stairs.",
+       "mid": "Shield the stairs behind you so nobody drops on the group.",
+       "late": "Set a shield at the doorway and plant.",
+       "say": "In Bird, shield is up",
+       "alt": "blackbeard",
+       "swap": "He can break the soft wall himself and enter first."
+      }
+     ],
+     "basis": "Our own plan. Bird Room has a soft section toward West Stairs, and Kitchen has a hatch and a window.",
+     "summary": "Attack Bird Room from three sides: West Stairs, the Kitchen hatch and the ceiling in Lantern Room. Ignore the Restaurant door.",
+     "needs": "One player has to keep Restaurant busy from Center Hallway.",
+     "prep": "Drones in Kitchen, Bird Room and West Stairs.",
+     "early": "Three enter Meeting Room and move by Offices Hallway into Lantern Room. Two go to the Atrium.",
+     "mid": "Take Lantern Room and Gift Shop, bring one player down West Stairs.",
+     "late": "Open the Bird Room wall and the Kitchen hatch in one count, then plant in Bird Room.",
+     "beat": "One defender on West Stairs breaks the timing of the whole plan.",
+     "planb": "Return to the Annex and use the hatch over Restaurant.",
+     "why": "Rare angles, a quiet cutter, and detection for the back wall.",
+     "weak": "Players are far apart and trade badly.",
+     "good": "Teams that reinforce only Center Hallway."
+    },
+    {
+     "id": "tower-restaurant-bird-d-upper-deck",
+     "name": "Upper Deck",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "ranked",
+     "level": 2,
+     "evidence": "original",
+     "refs": [],
+     "turns": [
+      {
+       "if": "The south group comes through Offices Hallway",
+       "do": "Lantern Room player turns and calls the retreat."
+      },
+      {
+       "if": "They stay on the ground floor",
+       "do": "The upper three go down North Stairs and pinch."
+      }
+     ],
+     "say": [
+      "Annex lost, dropping Kitchen side",
+      "All down, cover the hatch"
+     ],
+     "mistakes": [
+      "One defender stays upstairs to be a hero.",
+      "The Gift Shop hatch is left open without a gadget under it."
+     ],
+     "bans": [
+      {
+       "op": "bandit",
+       "swap": "kaid",
+       "change": "One claw reaches the wall, the other can hold a hatch."
+      },
+      {
+       "op": "jager",
+       "swap": "aruni",
+       "change": "A gate at the gallery doorway stops grenades and people."
+      }
+     ],
+     "team": [
+      {
+       "op": "bandit",
+       "role": "deny",
+       "gear": "Nitro Cell",
+       "also": "Nitro through the wall",
+       "job": "Hold the hallway wall because the ceiling is lost sooner or later.",
+       "prep": "Batteries on the Restaurant wall beside the bomb.",
+       "early": "Stand by the bomb and out of the wall's line.",
+       "mid": "Look up when the Annex falls.",
+       "late": "Hold Reception so the others can still leave.",
+       "say": "Hallway wall is live",
+       "alt": "mute",
+       "swap": "A jammer and a camera do the job quietly."
+      },
+      {
+       "op": "jager",
+       "role": "support",
+       "gear": "Observation Blocker",
+       "also": "Blocks the first drone",
+       "job": "Protect the Annex as long as the west side is clear.",
+       "prep": "Systems at the gallery doorway and one near the hatch.",
+       "early": "Hold the Annex with Thorn in the next room.",
+       "mid": "Fall back through Gift Shop and jump after Skopós.",
+       "late": "Hold under the hatch in Kitchen and look up.",
+       "say": "Three grenades eaten",
+       "alt": "wamai",
+       "swap": "Fewer, but the magnet turns the gadget around."
+      },
+      {
+       "op": "thorn",
+       "role": "projectile",
+       "gear": "Deployable Shield",
+       "also": "Shield in the Annex",
+       "job": "Trap the Annex and Offices Hallway.",
+       "prep": "Shell above the gallery doorway where running players trigger it.",
+       "early": "Hold Lantern Room with a view into Offices Hallway.",
+       "mid": "Shell in Gift Shop as you leave.",
+       "late": "Shell in Kitchen before the second hatch opens.",
+       "say": "Shell in the Annex",
+       "alt": "ela",
+       "swap": "Stuns buy time to drop."
+      },
+      {
+       "op": "skopos",
+       "role": "intel",
+       "gear": "Impact Grenade",
+       "also": "Opens the Restaurant to Bird wall",
+       "job": "Upstairs body, downstairs view gives you two lives on this site.",
+       "prep": "Park a shell in Restaurant near the doorway to Bird Room.",
+       "early": "Hold Offices Hallway with the upper shell.",
+       "mid": "Switch when the upper floor falls.",
+       "late": "Fight from the lower shell and leave the upper one behind.",
+       "say": "Switching to Restaurant",
+       "alt": "valkyrie",
+       "swap": "Cameras below and a nitro for the hatch."
+      },
+      {
+       "op": "rook",
+       "role": "anchor",
+       "gear": "Impact Grenade",
+       "also": "Makes the low exit",
+       "job": "Hold Bird Room with Kitchen at your side.",
+       "prep": "Armour, then the south-west wall so nobody comes from West Stairs.",
+       "early": "Watch Kitchen because friends will drop there.",
+       "mid": "Guard the landing spot until all three are down.",
+       "late": "Stay at the doorway between the two bombs.",
+       "say": "Kitchen is clear to drop",
+       "alt": "thunderbird",
+       "swap": "Leave one station in Kitchen for those who drop."
+      }
+     ],
+     "basis": "Our own plan. Both hatches and the rooms above the bombs lie on the west side of the second floor.",
+     "summary": "Three defend Lantern Room, Gift Shop and the Annex. Two anchor below and hold the walls.",
+     "needs": "The upper three leave together when the Annex is lost.",
+     "prep": "Close the Annex hatch, leave Gift Shop usable. Reinforce the hallway wall below.",
+     "early": "Thorn and Skopós take the Annex, Jäger protects them. Bandit and Rook stay below.",
+     "mid": "Lose ground slowly: Annex, Gift Shop, then drop.",
+     "late": "Five near the bombs with the hatch watched.",
+     "beat": "Attack Offices Hallway and the gallery in the same second.",
+     "planb": "Hold Bird Room and Kitchen, and give Restaurant away.",
+     "why": "A strong front, protection from grenades and a safe base.",
+     "weak": "Weak if attackers never go up.",
+     "good": "Teams that must have the hatches."
+    },
+    {
+     "id": "tower-restaurant-bird-d-kitchen-closed",
+     "name": "Kitchen Closed",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "beginner",
+     "level": 1,
+     "evidence": "original",
+     "refs": [],
+     "turns": [
+      {
+       "if": "A hatch opens",
+       "do": "Everyone moves to the other bomb room."
+      },
+      {
+       "if": "They push the door",
+       "do": "Burn it and shoot through the soft wall."
+      }
+     ],
+     "say": [
+      "Annex hatch is open, go to Bird",
+      "Trap at the door, one hurt"
+     ],
+     "mistakes": [
+      "Standing in the light under an open hatch.",
+      "Running out through the door one by one."
+     ],
+     "bans": [
+      {
+       "op": "tubarao",
+       "swap": "smoke",
+       "change": "Gas the planter and stay away from the door."
+      },
+      {
+       "op": "kapkan",
+       "swap": "frost",
+       "change": "A mat behind the door and one under a hatch."
+      }
+     ],
+     "team": [
+      {
+       "op": "kapkan",
+       "role": "projectile",
+       "gear": "Barbed Wire",
+       "also": "Wires the door",
+       "job": "Trap the door and Kitchen so both dead ends are safe.",
+       "prep": "Charges on the Restaurant door and Kitchen door.",
+       "early": "Hold Bird Room from the west corner.",
+       "mid": "Move spare charges to the doorway.",
+       "late": "Shoot at the door when the charge has gone off.",
+       "say": "Charge gone at the door",
+       "alt": "frost",
+       "swap": "Mats under the hatches surprise a drop."
+      },
+      {
+       "op": "goyo",
+       "role": "area",
+       "gear": "Proximity Alarm",
+       "also": "Alarm at West Stairs",
+       "job": "Burn the only door and never stand near it.",
+       "prep": "Canister by the door and by the bomb.",
+       "early": "Stay in Bird Room with the doorway in sight.",
+       "mid": "Keep a line to one canister.",
+       "late": "Burn the plant with the second canister.",
+       "say": "Door is on fire",
+       "alt": "tachanka",
+       "swap": "Shoot fire through the doorway instead."
+      },
+      {
+       "op": "tubarao",
+       "role": "anchor",
+       "gear": "Nitro Cell",
+       "also": "Nitro at the hatch",
+       "job": "Freeze what comes down through either hatch.",
+       "prep": "Stand near Kitchen but not below the hatch.",
+       "early": "Listen for hatch charges and call which room they are in.",
+       "mid": "Freeze a breach device on the wall.",
+       "late": "Freeze the planter's floor and shoot from the doorway.",
+       "say": "Device frozen",
+       "alt": "smoke",
+       "swap": "Use the canister when the defuser starts."
+      },
+      {
+       "op": "doc",
+       "role": "anchor2",
+       "gear": "Bulletproof Camera",
+       "also": "Camera in Reception",
+       "job": "Keep Bird Room alive while the hatches are opened.",
+       "prep": "Camera on the Restaurant door so nobody has to peek it.",
+       "early": "Hold the doorway with Tubarão behind you.",
+       "mid": "Heal after grenades before the next wave comes.",
+       "late": "Pick someone up from the wall.",
+       "say": "Got you, stay down",
+       "alt": "rook",
+       "swap": "Armour works before the fight."
+      },
+      {
+       "op": "pulse",
+       "role": "intel",
+       "gear": "Observation Blocker",
+       "also": "Hides the bomb from a drone",
+       "job": "Read the ceiling and keep the team off the bad spots.",
+       "prep": "Find spots under both hatches before the round begins.",
+       "early": "Call who stands above and whether he moves.",
+       "mid": "Tell which hatch is empty so the team can cross.",
+       "late": "Watch the plant through the wall.",
+       "say": "Nobody above Kitchen",
+       "alt": "solis",
+       "swap": "She sees the breach device before it fires."
+      }
+     ],
+     "basis": "Our own setup. Restaurant has one hallway door on the plans, which makes ground entries easy to trap.",
+     "summary": "Close walls and hatches, fill the door and Kitchen with traps and let three players watch the ceiling.",
+     "needs": "People accept that attackers get the second floor. Nobody goes hunting.",
+     "prep": "Two hatches, the hallway wall, the west wall. Open the wall between the bombs.",
+     "early": "One player sits in Restaurant Reception and comes back early.",
+     "mid": "Move away from every hole. Call which hatch opens first.",
+     "late": "Gas and fire when they plant, shots from Bird Room.",
+     "beat": "Attackers open both hatches and smoke between the bombs.",
+     "planb": "Leave by the low exit into Restaurant Hallway and retake with four.",
+     "why": "Passive tools and denial for new players.",
+     "weak": "Hatch gadgets are missing, so the ceiling opens sooner or later.",
+     "good": "Attackers without a second hard breach."
+    },
+    {
+     "id": "tower-restaurant-bird-d-west-door",
+     "name": "Back Door West",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "coordinated",
+     "level": 3,
+     "evidence": "original",
+     "refs": [],
+     "turns": [
+      {
+       "if": "They watch West Stairs",
+       "do": "Use it as bait and leave through Reception."
+      },
+      {
+       "if": "The Annex is not attacked",
+       "do": "Keep everybody below and guard Center Hallway."
+      }
+     ],
+     "say": [
+      "Two above Gift Shop, going up west",
+      "They turned around, take the hatch"
+     ],
+     "mistakes": [
+      "The exit is used too early.",
+      "The flank starts before both players are on the stairs."
+     ],
+     "bans": [
+      {
+       "op": "caveira",
+       "swap": "oryx",
+       "change": "He can use the open hatch as a third way up."
+      },
+      {
+       "op": "echo",
+       "swap": "maestro",
+       "change": "A turret stops nobody but sees through smoke."
+      }
+     ],
+     "team": [
+      {
+       "op": "caveira",
+       "role": "roam",
+       "gear": "Impact Grenade",
+       "also": "Cuts the hole",
+       "job": "Kill the player above Gift Shop.",
+       "prep": "Make the low hole in the west wall.",
+       "early": "Wait near West Stairs behind the soft wall.",
+       "mid": "Go up quietly at 1:20 and stay on the edge of the steps.",
+       "late": "Return through the same hole or stay up if the hatch is won.",
+       "say": "One at the Gift opening",
+       "alt": "oryx",
+       "swap": "Climb the hatch while Alibi takes the stairs."
+      },
+      {
+       "op": "alibi",
+       "role": "shallow",
+       "gear": "Proximity Alarm",
+       "also": "Alarm in the Annex",
+       "job": "Delay and distract so the upper group feels safe.",
+       "prep": "Holograms in Gift Shop and the Annex.",
+       "early": "Hold Lantern Room until the second hologram is hit.",
+       "mid": "Drop and join Caveira at the west exit.",
+       "late": "Shoot the one who turns to face her on the stairs.",
+       "say": "Annex pinged",
+       "alt": "ela",
+       "swap": "Mines hold them longer in the doorway."
+      },
+      {
+       "op": "azami",
+       "role": "support",
+       "gear": "Barbed Wire",
+       "also": "Wires Reception",
+       "job": "Control openings before and after they are made.",
+       "prep": "Barrier in the Annex doorway buys the time to go down.",
+       "early": "Leave with Alibi as soon as the gallery is lost.",
+       "mid": "Fill the first wall hole before they can look through it.",
+       "late": "Close the west exit if needed.",
+       "say": "Hole at Center is shut",
+       "alt": "castle",
+       "swap": "A panel in the Restaurant door frees one player."
+      },
+      {
+       "op": "echo",
+       "role": "anchor",
+       "gear": "Impact Grenade",
+       "also": "Opens the bomb wall",
+       "job": "Stop the plant so the hunters have time.",
+       "prep": "Drone above the Restaurant bomb where the hatch cannot see it.",
+       "early": "Second drone in Reception to warn of a ground entry.",
+       "mid": "Watch both and call the first tool.",
+       "late": "Pulse the planter twice if the first pulse is not enough.",
+       "say": "Planter stopped",
+       "alt": "maestro",
+       "swap": "Shoot the planter with the laser."
+      },
+      {
+       "op": "noor",
+       "role": "anchor2",
+       "gear": "Barbed Wire",
+       "also": "Wires Kitchen",
+       "job": "Hold Bird Room and stop shields.",
+       "prep": "Stand off the hatch line so shots from above miss you.",
+       "early": "Watch the doorway and wait for a shield.",
+       "mid": "Fire at a shield in the Restaurant door.",
+       "late": "Burn the bomb area through the wall from Bird Room.",
+       "say": "Shield is burning",
+       "alt": "tachanka",
+       "swap": "Fire over the counter works against people, not shields."
+      }
+     ],
+     "basis": "Our own plan. The soft south-west wall of Bird Room and West Stairs give a second exit that few attackers watch.",
+     "summary": "Make a hidden exit in the west wall and use it to go up behind the players who work on the hatches.",
+     "needs": "The exit stays closed to view: low, behind cover and never used before 1:20.",
+     "prep": "Cut the hole low in the west wall. Close hatches and the hallway wall.",
+     "early": "Caveira waits near West Stairs. Alibi and Azami delay the Annex for a short time.",
+     "mid": "Attackers settle above. Caveira and Alibi go up West Stairs.",
+     "late": "Hit Gift Shop from the west while Echo and Noor hold the bombs.",
+     "beat": "Attackers put one Airjab or claymore at West Stairs in the first minute.",
+     "planb": "Block the hole with a barrier and defend the site with five.",
+     "why": "A quiet hunter, a decoy, a barrier for the hole and strong plant denial.",
+     "weak": "Few answers to an early ground push.",
+     "good": "Vertical teams that forget their west side."
+    }
+   ],
+   "id": "tower-restaurant-bird",
+   "name": "Restaurant / Bird Room",
+   "floor": "1F",
+   "rooms": [
+    "Restaurant",
+    "Bird Room"
+   ],
+   "overview": "This site is a dead end in the north-west. Restaurant has a single normal door, on the side of Restaurant Reception, and Bird Room is reached through Restaurant or Kitchen. That makes it strong against people on foot and weak against holes: one from Center Hallway, one behind Bird Room and two hatches above."
+  }
+ ],
+ "sources": [
+  {
+   "id": "ubi-map",
+   "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/maps/tower",
+   "kind": "official",
+   "claim": "Tower was released in November 2017, lists no rework and is in Quick Match and Unranked.",
+   "accessed": "2026-12-31"
+  },
+  {
+   "id": "ubi-y11s4",
+   "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/seasons/vitalsignal",
+   "kind": "official",
+   "claim": "Y11S4 modernised Tower with destructible ingredients, better lighting, shadows and 4K textures. No layout change is listed.",
+   "accessed": "2026-12-31"
+  },
+  {
+   "id": "rr-plan",
+   "url": "https://rainbowreplays.com/maps/tower/",
+   "kind": "community",
+   "claim": "Floor plans drawn from the game's own map data for replays, with rooms, soft walls, windows, bomb spots and the two roof spawns.",
+   "accessed": "2026-12-31"
+  },
+  {
+   "id": "r6maps",
+   "url": "https://www.r6maps.com/",
+   "kind": "community",
+   "claim": "Community map of the 2017 layout. Used for room names, ceiling hatches, ducts and stairs, which we compared with the newer plans.",
+   "accessed": "2026-12-31"
+  },
+  {
+   "id": "siegetactics",
+   "url": "https://siegetactics.io/map/tower",
+   "kind": "guide",
+   "claim": "Short undated guide. Advises attackers to choose rappel angles and take the walkways that defenders rotate on. Its list of bomb sites does not match Ubisoft's, so only the general advice is used.",
+   "accessed": "2026-12-31"
+  },
+  {
+   "id": "steam-maps",
+   "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1287194216",
+   "kind": "community",
+   "claim": "Older community list of the four bomb sites, from when Tower was still in Ranked.",
+   "accessed": "2026-12-31"
+  }
+ ],
+ "unsure": [
+  "How the Mezzanine connects. The plans show side openings of Info Booth onto it and a door at its east end above the East Balcony strip, so this guide uses both ways. If a step or drop blocks you, take the Atrium windows and North Stairs.",
+  "Any other way onto the first floor balcony strips. The plans show no door from the Atrium to them.",
+  "Hatch positions come from a community map of the 2017 layout. Ubisoft lists no layout change since, but check them in a custom game after the Y11S4 modernisation.",
+  "Replay data also shows the pairs Lounge with Restaurant and Exhibit Room with Offices. Ubisoft's esports pages only use the four sites in this guide, so we left them out.",
+  "What stands directly outside the soft west walls of Gift Shop and Lantern Room. The plans here treat it as the West Balcony side and do not need a breach there.",
+  "How well the floors between the two levels break after the modernisation. The plans use hatches first and soft floors as a bonus.",
+  "Whether an unopened air duct can be used quietly enough to surprise anyone. No plan depends on it."
+ ],
+ "checked": "2026-12-31"
+}

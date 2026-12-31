@@ -1,0 +1,50 @@
+{
+ "env": "depot",
+ "game": "cs2",
+ "audio": [
+  {
+   "id": "hear-exit",
+   "name": "Connector Entries",
+   "kind": "exit",
+   "stand": "connector"
+  },
+  {
+   "id": "hear-door",
+   "name": "Signal House Doors",
+   "kind": "door",
+   "stand": "signal"
+  },
+  {
+   "id": "hear-order",
+   "name": "Stores Sequence",
+   "kind": "order",
+   "stand": "upper"
+  },
+  {
+   "id": "hear-routes",
+   "name": "A Site Crowd",
+   "kind": "routes",
+   "stand": "sitea"
+  }
+ ],
+ "both": [
+  {
+   "id": "hear-trail",
+   "name": "Connector Shadow",
+   "kind": "trail",
+   "stand": "connector"
+  },
+  {
+   "id": "hear-noise",
+   "name": "Fence Lane Patience",
+   "kind": "noise",
+   "stand": "lane"
+  },
+  {
+   "id": "hear-compete",
+   "name": "Coal Yard Clues",
+   "kind": "compete",
+   "stand": "dyard"
+  }
+ ]
+}

@@ -4,8 +4,15 @@ global uniform vec4 arc_edge : source_color;
 global uniform vec4 arc_fog : source_color;
 uniform float arc_light = 1.0;
 uniform float cut_y = 1000.0;
-varying vec2 sz; varying float pat; varying vec3 wp; varying vec3 wn;
-void vertex() { sz = UV2; pat = COLOR.a * 16.0; wp = (MODEL_MATRIX * vec4(VERTEX, 1.0)).xyz; wn = NORMAL; }
+uniform float tint = 1.0;
+uniform float detail = 1.0;
+uniform float shade = 1.0;
+uniform float grid = 0.0;
+uniform float far = 1.0;
+uniform vec4 wall_ink = vec4(0.0);
+uniform vec4 floor_ink = vec4(0.0);
+varying vec2 sz; varying float pat; varying vec3 wp; varying vec3 wn; varying float ao;
+void vertex() { ao = CUSTOM0.r; sz = UV2; pat = COLOR.a * 16.0; wp = (MODEL_MATRIX * vec4(VERTEX, 1.0)).xyz; wn = NORMAL; }
 float ln1(float v, float w) { float f = fwidth(v) + 1e-5; return (1.0 - smoothstep(w, w + 1.5 * f, abs(v))) * clamp(w / f * 1.5, 0.0, 1.0); }
 float rep(float v, float s) { return (fract(v / s + 0.5) - 0.5) * s; }
 float hash(vec2 p) { return fract(sin(dot(p, vec2(12.9898, 78.233))) * 43758.5453); }
@@ -18,3 +25,4 @@ float joints(vec2 u) {
 	return 0.0;
 }
 float speck(vec2 u) { int k = int(pat + 0.5); if (k != 4 && k != 6) { return 0.0; } float s = k == 4 ? 0.05 : 0.11; vec2 c = floor(u / s); float f = max(fwidth(u.x), fwidth(u.y)); return (hash(c) - 0.5) * clamp(1.5 - f / s * 1.5, 0.0, 1.0); }
+float metres(vec3 p, vec3 n) { vec2 g = abs(n.y) > 0.6 ? p.xz : abs(n.x) > abs(n.z) ? p.zy : p.xy; float one = max(ln1(rep(g.x, 1.0), 0.006), ln1(rep(g.y, 1.0), 0.006)); float five = max(ln1(rep(g.x, 5.0), 0.016), ln1(rep(g.y, 5.0), 0.016)); return max(one * 0.45, five); }

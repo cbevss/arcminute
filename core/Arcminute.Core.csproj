@@ -11,7 +11,13 @@
   <ItemGroup>
     <EmbeddedResource Include="../data/games/*.json" LogicalName="games/%(Filename).json" />
     <EmbeddedResource Include="../data/audio/rooms/*.json" LogicalName="rooms/%(Filename).json" />
+    <EmbeddedResource Include="../data/maps/*.json" LogicalName="maps/%(Filename).json" />
     <EmbeddedResource Include="../data/audio/games/*.json" LogicalName="audio-games/%(Filename).json" />
+    <EmbeddedResource Include="../data/siege/*.json" LogicalName="siege/%(Filename).json" />
+    <EmbeddedResource Include="../data/siege/maps/*.json" LogicalName="siege-maps/%(Filename).json" />
+    <EmbeddedResource Include="../data/mapdrills/*.json" LogicalName="mapdrills/%(Filename).json" />
+    <EmbeddedResource Include="../data/mapsounds/*.json" LogicalName="mapsounds/%(Filename).json" />
+    <EmbeddedResource Include="../data/practice/games.json" LogicalName="practice/games.json" />
     <EmbeddedResource Include="../data/pace.json" LogicalName="pace.json" />
     <EmbeddedResource Include="../data/packs/*.json" LogicalName="packs/%(Filename).json" />
   </ItemGroup>

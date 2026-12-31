@@ -1,0 +1,4441 @@
+{
+ "schema": "arcminute.siege-map/1",
+ "id": "theme-park",
+ "name": "Theme Park",
+ "about": "Theme Park is a two-floor building with long corridors and three staircases: Yellow, Arcade and Dragon. The upper floor splits into a Bunk side and an Office side that touch through breakable walls. Many floors are solid, so walls, doors and corridor control matter more than shooting through ceilings.",
+ "version": "December 2025 modernization. Ubisoft lists visual changes and destructible ingredients, not layout changes. The layout is the one from the December 2019 rework.",
+ "floors": [
+  {
+   "id": "1F",
+   "name": "First floor",
+   "rooms": [
+    {
+     "name": "Throne Room",
+     "alt": [
+      "Throne"
+     ]
+    },
+    {
+     "name": "Armory",
+     "alt": []
+    },
+    {
+     "name": "Lab",
+     "alt": [
+      "Drug Lab"
+     ]
+    },
+    {
+     "name": "Storage",
+     "alt": []
+    },
+    {
+     "name": "Barrels",
+     "alt": [
+      "Barrel Room"
+     ]
+    },
+    {
+     "name": "Maintenance",
+     "alt": []
+    },
+    {
+     "name": "Gong Room",
+     "alt": [
+      "Gong"
+     ],
+     "note": "The main entrance since the 2019 rework."
+    },
+    {
+     "name": "Split",
+     "alt": [],
+     "note": "The corridor between the two halves of the ground floor."
+    },
+    {
+     "name": "Lower Yellow",
+     "alt": [
+      "1F Yellow Corridor"
+     ],
+     "note": "The Yellow Stairs start here."
+    },
+    {
+     "name": "Joint Corridor",
+     "alt": []
+    },
+    {
+     "name": "Lockers",
+     "alt": [
+      "Locker Room"
+     ]
+    },
+    {
+     "name": "Arcade Toilet",
+     "alt": [
+      "Bathroom"
+     ]
+    },
+    {
+     "name": "Arcade Entrance",
+     "alt": []
+    },
+    {
+     "name": "Lower Dragon",
+     "alt": [],
+     "note": "The Dragon Stairs start here."
+    }
+   ]
+  },
+  {
+   "id": "2F",
+   "name": "Second floor",
+   "rooms": [
+    {
+     "name": "Initiation Room",
+     "alt": [
+      "Initiation",
+      "Buddha"
+     ]
+    },
+    {
+     "name": "Office",
+     "alt": []
+    },
+    {
+     "name": "Office Vault",
+     "alt": [
+      "Vault"
+     ]
+    },
+    {
+     "name": "Waiting Room",
+     "alt": [
+      "Waiting"
+     ]
+    },
+    {
+     "name": "Control Room",
+     "alt": [
+      "Control",
+      "Security"
+     ]
+    },
+    {
+     "name": "Cash Corridor",
+     "alt": [
+      "Cash"
+     ]
+    },
+    {
+     "name": "Bunk",
+     "alt": []
+    },
+    {
+     "name": "Day Care",
+     "alt": [
+      "Daycare"
+     ]
+    },
+    {
+     "name": "Break Room",
+     "alt": [
+      "Break"
+     ]
+    },
+    {
+     "name": "Cafe",
+     "alt": []
+    },
+    {
+     "name": "Upper Arcade",
+     "alt": [
+      "Top Arcade"
+     ]
+    },
+    {
+     "name": "Upper Yellow",
+     "alt": [
+      "Yellow Corridor",
+      "Top Yellow",
+      "Cafe Corridor"
+     ]
+    },
+    {
+     "name": "Top Dragon",
+     "alt": []
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": "Lower Yellow",
+   "to": "Upper Yellow",
+   "kind": "stairs",
+   "note": "Yellow Stairs"
+  },
+  {
+   "from": "Arcade Entrance",
+   "to": "Upper Arcade",
+   "kind": "stairs",
+   "note": "Arcade Stairs"
+  },
+  {
+   "from": "Lower Dragon",
+   "to": "Top Dragon",
+   "kind": "stairs",
+   "note": "Dragon Stairs"
+  },
+  {
+   "from": "Storage",
+   "to": "Cafe",
+   "kind": "above",
+   "note": "The floor can be opened over the back corner of Storage."
+  },
+  {
+   "from": "Storage",
+   "to": "Upper Arcade",
+   "kind": "above",
+   "note": "The floor can be opened over the Storage window."
+  }
+ ],
+ "spawns": [
+  "Main Entrance",
+  "Teacups",
+  "Bumper Cars"
+ ],
+ "sites": [
+  {
+   "id": "theme-park-initiation-office",
+   "name": "Initiation Room and Office",
+   "floor": "2F",
+   "rooms": [
+    "Initiation Room",
+    "Office"
+   ],
+   "overview": "The site sits in the middle of the upper floor. Breakable walls join it to Bunk and Upper Yellow, and Waiting Room, Control Room and Cash Corridor lie on the other side. The floor of Initiation Room is solid, so attackers have to come through walls, doors and the way over Control Room.",
+   "key": [
+    "The Initiation Room walls toward Bunk and Break Room. They decide if the Bunk side becomes an attacking position.",
+    "Control Room. It has a hatch in the roof and a window, and it stands next to Office and Cash Corridor.",
+    "Waiting Room. Its double door is the defenders' way out and the best place for a flank.",
+    "The Office Vault wall. Opened, it looks along Upper Yellow to the top of the Yellow Stairs.",
+    "The big Buddha statue. It is the main cover in Initiation Room for the anchor and for the plant."
+   ],
+   "attack": {
+    "mistakes": [
+     "Breaching from Bunk while Cafe and the Yellow Stairs are not clear.",
+     "Dropping into Control Room one at a time.",
+     "Looking for a way to shoot from below Initiation Room."
+    ],
+    "counter": [
+     {
+      "if": "Mirrors look at Control Room and Cash Corridor",
+      "do": "Attack from the Bunk side, where they see nothing."
+     },
+     {
+      "if": "The Bunk walls are clawed",
+      "do": "Open the Office side from Upper Yellow and draw the denier away."
+     },
+     {
+      "if": "Defenders hide in Waiting Room",
+      "do": "Leave a trap at its double door and plant. They must come through it."
+     }
+    ],
+    "plan": "Pick one half of the upper floor and take all of it. Either clear Bunk, Cafe and Break Room and breach Initiation Room, or take Control Room and Cash Corridor and enter Office.",
+    "intel": "Put a drone in Waiting Room and leave it there. It shows both the flank and the defenders' escape.",
+    "entry": "From the roof, the Control Room hatch and window are quick ways in. From the other side, the Break Room windows lead to Bunk and Upper Yellow.",
+    "utility": "The walls toward Bunk are often protected twice, by reinforcement and by a device. Plan your EMP for them and your grenades for the Buddha.",
+    "breach": "Open the Initiation Room wall from Break Room or Bunk. The walls between Office and Upper Yellow are a good second choice.",
+    "vertical": "Do not plan on shooting through this floor. Initiation Room is solid below, so spend the time on walls.",
+    "flank": "The Yellow, Arcade and Dragon stairs all end on this floor. Put traps at their feet or tops before you start to breach.",
+    "time": "The clear of one half takes about 90 seconds. Do not start on the second half afterwards. Breach instead.",
+    "plant": "Plant beside the Buddha on the side of the opened wall. The statue then covers you from Office or from Waiting Room.",
+    "post": "Hold through the hole you made and from the Waiting Room door. A player inside the site is easier to find.",
+    "switch": "If the Bunk side is full of traps, two players climb to the roof and drop into Control Room while the others keep shooting.",
+    "solo": "Hold the Waiting Room double door. You stop defenders who leave and those who return."
+   },
+   "defend": {
+    "walls": [
+     {
+      "what": "The Initiation Room walls toward Bunk and Break Room",
+      "why": "They close the most used breach",
+      "who": "Kaid or Bandit with two helpers"
+     },
+     {
+      "what": "The Office walls toward Upper Yellow",
+      "why": "They protect the back of players who look at Control Room",
+      "who": "The two Office players"
+     },
+     {
+      "what": "The Office Vault wall",
+      "why": "It stops a long line from the Yellow Stairs",
+      "who": "The first player who is finished with his own walls"
+     }
+    ],
+    "mistakes": [
+     "Closing the walls toward Waiting Room and trapping your own anchor.",
+     "Three defenders in Control Room while the Bunk side opens.",
+     "Sending a player to the ground floor to guard against shots from below. The floor of Initiation Room is solid."
+    ],
+    "adapt": [
+     {
+      "if": "They drop into Control Room",
+      "do": "Hold the Office door and let the mines or mirrors do the first work."
+     },
+     {
+      "if": "They clear Cafe and Bunk",
+      "do": "Pull the roamer back and prepare for the wall from Break Room."
+     },
+     {
+      "if": "They fill the hall with smoke",
+      "do": "Move out to Waiting Room and shoot from the side."
+     },
+     {
+      "if": "They come from both halves",
+      "do": "Give up Office and hold Initiation Room from Waiting Room."
+     }
+    ],
+    "plan": "Reinforce toward Bunk and Break Room, and keep your exits toward Waiting Room. Make attackers win one full half of the floor before they touch the site.",
+    "openings": "Open Office to Waiting Room and Initiation Room to Waiting Room. Those two exits keep the anchor alive.",
+    "hatches": "The Control Room hatch is in the roof, so you cannot ignore it. Trap the room below and hold its door.",
+    "vertical": "Initiation Room is safe from below. Use that and put your anchor on the ground behind the statue.",
+    "intel": "Cameras in Cafe and on the roof side of Control Room show which half they chose.",
+    "deny": "Protect the Initiation Room walls toward Bunk and Break Room. They are the breach every team wants.",
+    "area": "Mines at the foot of the Yellow, Arcade and Dragon stairs slow everybody who enters from the ground floor.",
+    "roam": "A roamer in Cafe or Bunk can fall back through Upper Yellow into Office. He should not go to the ground floor late.",
+    "anchor": "Anchor behind the Buddha. You see the walls and both doors, and you can leave to Waiting Room.",
+    "late": "If they plant at the statue, use explosives over it and push from Office and Waiting Room together.",
+    "retake": "Waiting Room is the best place to gather. Come through both doors at the same time.",
+    "solo": "Watch Cash Corridor from Office. The attackers who drop into Control Room must pass you."
+   },
+   "ops": {
+    "attack": [
+     {
+      "op": "thermite",
+      "why": "The wall from Bunk has to be opened wide so that two players can pass."
+     },
+     {
+      "op": "maverick",
+      "why": "He can open a line beside a clawed panel from Break Room without sound."
+     },
+     {
+      "op": "amaru",
+      "why": "She reaches the Break Room windows and the roof side faster than defenders can turn."
+     },
+     {
+      "op": "gridlock",
+      "why": "Trax on the top of the Yellow Stairs keep the rear of the Bunk group safe."
+     },
+     {
+      "op": "nokk",
+      "why": "She can pass cameras in Cafe and open the way for the breachers."
+     }
+    ],
+    "defend": [
+     {
+      "op": "mira",
+      "why": "A mirror from Office toward Control Room or Cash Corridor makes the roof entry painful."
+     },
+     {
+      "op": "kaid",
+      "why": "His claws hold the Bunk walls while he waits near the Buddha."
+     },
+     {
+      "op": "lesion",
+      "why": "Mines at three stairs tell the team which side is coming."
+     },
+     {
+      "op": "goyo",
+      "why": "Fire in the hall outside Office buys time for the players in Waiting Room."
+     },
+     {
+      "op": "caveira",
+      "why": "The corridors around Cafe and Upper Yellow give her many ways to catch a guard."
+     }
+    ]
+   },
+   "audio": [
+    {
+     "hear": "A hatch explosion above",
+     "means": "Control Room is being opened from the roof",
+     "do": "Turn to the Office door and call it."
+    },
+    {
+     "hear": "Glass on the Break Room side",
+     "means": "Attackers start on the Bunk half",
+     "do": "Bring the Cafe player back before he is cut off."
+    },
+    {
+     "hear": "Steps in Waiting Room",
+     "means": "Either your friend leaves or an attacker cuts the exit",
+     "do": "Ask first, then watch the double door."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Why is shooting from the ground floor a bad plan against Initiation Room?",
+     "options": [
+      "The ground floor is locked in the preparation phase",
+      "The room below has no ceiling lights",
+      "The floor of Initiation Room is solid",
+      "The bomb blocks bullets"
+     ],
+     "right": 2,
+     "why": "Guides describe no soft floor under Initiation Room, so the attack has to use walls and doors."
+    },
+    {
+     "q": "Which wall gives a long view to the top of the Yellow Stairs when it is opened?",
+     "options": [
+      "The wall of Waiting Room toward Cash Corridor",
+      "The Office Vault wall",
+      "The outer wall of Control Room",
+      "The back wall of Day Care"
+     ],
+     "right": 1,
+     "why": "The Vault wall borders Upper Yellow and looks along that corridor."
+    },
+    {
+     "q": "Where should the defenders keep their exits open?",
+     "options": [
+      "Toward Waiting Room",
+      "Toward Bunk",
+      "Toward Break Room",
+      "Toward Cafe"
+     ],
+     "right": 0,
+     "why": "Waiting Room is away from the common breach and leads out by its double door."
+    },
+    {
+     "q": "What makes Control Room special as an entry?",
+     "options": [
+      "It is the only room with a camera",
+      "It lies on the ground floor",
+      "It connects to Lab by a hatch",
+      "It can be entered through the roof hatch and by its window"
+     ],
+     "right": 3,
+     "why": "The roof hatch and the window let a group arrive next to Office from outside."
+    }
+   ],
+   "sense": [
+    {
+     "side": "attack",
+     "state": "You cleared Bunk and Break Room with three players. The Initiation Room wall is still protected. Two teammates are on the roof above Control Room. 1:00 left, 5 against 4.",
+     "ask": "How do you use the split?",
+     "options": [
+      {
+       "do": "Drop into Control Room, and breach when the defenders turn",
+       "good": "The denier must choose between the wall and his life",
+       "bad": "The two on the roof take the first risk",
+       "mark": 3
+      },
+      {
+       "do": "Wait for the EMP and breach with three",
+       "good": "It is one clean fight",
+       "bad": "The roof pair does nothing for the round",
+       "mark": 2
+      },
+      {
+       "do": "Bring the roof pair to Bunk",
+       "good": "You are together again",
+       "bad": "The walk takes too long and frees Office",
+       "mark": 1
+      }
+     ],
+     "more": "Two pressure points on opposite sides are your main strength here. Use both within a few seconds.",
+     "flip": "If your drone sees two defenders in Control Room, breach first and drop second."
+    },
+    {
+     "side": "defend",
+     "state": "You are behind the Buddha. The wall toward Break Room opens. Smoke comes in. One friend is in Office and one in Waiting Room. 35 seconds left, 3 against 4.",
+     "ask": "What do you do in the smoke?",
+     "options": [
+      {
+       "do": "Leave to Waiting Room and shoot into the smoke from the door with your friend",
+       "good": "You make two guns with an exit",
+       "bad": "The statue is free for the planter",
+       "mark": 3
+      },
+      {
+       "do": "Stay low behind the statue and listen for the defuser",
+       "good": "You are very close to the plant",
+       "bad": "Grenades and a second breach can end it",
+       "mark": 2
+      },
+      {
+       "do": "Rush through the hole into Break Room",
+       "good": "They do not expect it",
+       "bad": "You meet several guns without help",
+       "mark": 1
+      }
+     ],
+     "more": "The planter needs about seven quiet seconds near the statue. Two guns at the door can break that without being surrounded.",
+     "flip": "If you have a Nitro Cell in hand, stay behind the statue and use it at the first defuser sound."
+    }
+   ],
+   "strategies": [
+    {
+     "id": "theme-park-initiation-office-a-break-the-buddha",
+     "name": "Break the Buddha",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "ranked",
+     "level": 2,
+     "evidence": "ranked",
+     "refs": [
+      "ss-init",
+      "gamerant"
+     ],
+     "turns": [
+      {
+       "if": "Bunk is defended by three",
+       "do": "Hold them there and send Glaz to the Waiting Room side."
+      },
+      {
+       "if": "The site is empty after the breach",
+       "do": "They wait in Waiting Room. Plant with smoke on its doors."
+      }
+     ],
+     "say": [
+      "Bunk side is clear.",
+      "Wall opens, eyes on the statue."
+     ],
+     "mistakes": [
+      "Forgetting Day Care during the clear.",
+      "Everyone standing behind Thermite at the wall."
+     ],
+     "bans": [
+      {
+       "op": "thermite",
+       "swap": "hibana",
+       "change": "Hibana shoots from Break Room's far side and needs no contact with the wall."
+      },
+      {
+       "op": "thatcher",
+       "swap": "iq",
+       "change": "IQ finds the claw and shoots it when a soft spot allows it."
+      }
+     ],
+     "team": [
+      {
+       "op": "thermite",
+       "role": "second",
+       "gear": "Smoke Grenade",
+       "also": "Throw smoke toward Office after the breach.",
+       "job": "Open the Initiation Room wall from Break Room.",
+       "prep": "Drone both sides of the wall.",
+       "early": "Enter Break Room second and check the corners.",
+       "mid": "Place the charge after the EMP.",
+       "late": "Cover the Office door through the hole.",
+       "say": "Charge burns, stay left.",
+       "alt": "hibana",
+       "swap": "Shoot from the other end of Break Room."
+      },
+      {
+       "op": "thatcher",
+       "role": "support",
+       "gear": "Claymore",
+       "also": "Leave the claymore at the Break Room windows.",
+       "job": "Clear the electronic protection of the wall.",
+       "prep": "Drone Bunk and look for cameras.",
+       "early": "Scan Bunk and Break Room when you enter.",
+       "mid": "Fire the EMP at the wall on the count.",
+       "late": "Scan Waiting Room before the plant.",
+       "say": "Claw is off.",
+       "alt": "iq",
+       "swap": "Search with the scanner and shoot the device."
+      },
+      {
+       "op": "ash",
+       "role": "entry",
+       "gear": "Breach Charge",
+       "also": "Open the second soft Break Room wall if it is free.",
+       "job": "Lead the clear of Bunk and Day Care.",
+       "prep": "Drone Day Care and the corner by the bomb.",
+       "early": "Enter through a Break Room window after a drone.",
+       "mid": "Clear Bunk, then Day Care, then Cafe.",
+       "late": "Enter Initiation Room and hold Waiting Room's door.",
+       "say": "Day Care is clean.",
+       "alt": "sledge",
+       "swap": "Clear the same rooms with frags."
+      },
+      {
+       "op": "gridlock",
+       "role": "flank",
+       "gear": "Smoke Grenade",
+       "also": "Help the planter with a second smoke.",
+       "job": "Close Yellow Stairs and Arcade Stairs.",
+       "prep": "Drone the Yellow Stairs from below.",
+       "early": "Enter by the Cafe door with Glaz.",
+       "mid": "Throw Trax on the stair top.",
+       "late": "Stay in Upper Yellow. Look at Office Vault.",
+       "say": "Yellow Stairs are closed.",
+       "alt": "nomad",
+       "swap": "Use Airjabs near the top of both stairs."
+      },
+      {
+       "op": "glaz",
+       "role": "flex",
+       "gear": "Smoke Grenade",
+       "also": "Keep one smoke for Waiting Room.",
+       "job": "Cover the corridor and carry the defuser.",
+       "prep": "Drone the long line of Upper Yellow.",
+       "early": "Walk through Cafe a few steps behind Gridlock.",
+       "mid": "Hold Upper Yellow through the scope.",
+       "late": "Smoke the statue and plant behind it.",
+       "say": "Planting at the Buddha.",
+       "alt": "capitao",
+       "swap": "Use smoke bolts at the statue."
+      }
+     ],
+     "basis": "The Siege Strats attack clears Bunk, Cafe and Break Room and breaches Initiation Room from there. GameRant names the same walls. We chose our own five and order.",
+     "summary": "Take the whole Bunk side, close the stairs behind you, and open Initiation Room from Break Room.",
+     "needs": "A breacher, an EMP or a similar tool, and a player who guards the stairs.",
+     "prep": "Drones go to Cafe, Bunk and Waiting Room.",
+     "early": "Enter by the Break Room windows and the Cafe door. Clear Day Care and Bunk.",
+     "mid": "Close the Yellow Stairs. Thatcher works on the wall while the rest hold Upper Yellow.",
+     "late": "Blow the wall, smoke Office's side and plant at the Buddha.",
+     "beat": "Defenders who prepare for the roof and Control Room.",
+     "planb": "If the wall is denied twice, open the Office wall from Upper Yellow.",
+     "why": "The Bunk side has many rooms, but once it is clean the defenders have no quick way back.",
+     "weak": "The clear is slow, and roamers can use three stairs.",
+     "good": "Strong when the enemy has mirrors toward Control Room and Cash Corridor."
+    },
+    {
+     "id": "theme-park-initiation-office-a-control-tower",
+     "name": "Control Tower",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "coordinated",
+     "level": 3,
+     "evidence": "ranked",
+     "refs": [
+      "ss-init",
+      "ss-bunk"
+     ],
+     "turns": [
+      {
+       "if": "A mirror looks at Control Room",
+       "do": "Destroy it with a Breach Charge or attack through Waiting Room."
+      },
+      {
+       "if": "Top Dragon is attacked",
+       "do": "One balcony player turns, and the others wait."
+      }
+     ],
+     "say": [
+      "Hatch open, dropping together.",
+      "Waiting Room is ours."
+     ],
+     "mistakes": [
+      "Dropping before the balcony group is inside.",
+      "Pushing Office with no player at Waiting Room."
+     ],
+     "bans": [
+      {
+       "op": "ying",
+       "swap": "zofia",
+       "change": "Zofia's concussion clears one room, so agree on Control Room."
+      },
+      {
+       "op": "zero",
+       "swap": "twitch",
+       "change": "Twitch must drive in through a door and arrives later."
+      }
+     ],
+     "team": [
+      {
+       "op": "zero",
+       "role": "intel",
+       "gear": "Hard Breach Charge",
+       "also": "Use the charge for the roof hatch.",
+       "job": "Watch Control Room and Office by camera.",
+       "prep": "Drone the hatch area from below.",
+       "early": "Shoot a camera into the wall beside Control Room.",
+       "mid": "Call the players near the mirror and laser gadgets.",
+       "late": "Watch Waiting Room through the last camera.",
+       "say": "One under the hatch.",
+       "alt": "twitch",
+       "swap": "Clear mines with a shock drone."
+      },
+      {
+       "op": "ying",
+       "role": "entry",
+       "gear": "Smoke Grenade",
+       "also": "Save one smoke for the plant.",
+       "job": "Drop into Control Room behind a Candela.",
+       "prep": "Drone Control Room and look for mines.",
+       "early": "Climb to the roof with Zero.",
+       "mid": "Throw a Candela through the hatch and drop.",
+       "late": "Push from Control Room into Office.",
+       "say": "Candela in Control.",
+       "alt": "zofia",
+       "swap": "Use a concussion before the drop."
+      },
+      {
+       "op": "osa",
+       "role": "second",
+       "gear": "Frag Grenade",
+       "also": "Throw a frag behind the mirror.",
+       "job": "Hold Cash Corridor with a clear shield.",
+       "prep": "Drone Cash Corridor from the balcony.",
+       "early": "Climb to the balcony with Finka.",
+       "mid": "Place the shield so it faces Office.",
+       "late": "Move the shield to the Office door.",
+       "say": "Shield in Cash.",
+       "alt": "blackbeard",
+       "swap": "Carry the shield along the corridor."
+      },
+      {
+       "op": "finka",
+       "role": "support",
+       "gear": "Stun Grenade",
+       "also": "Lift a fallen player by boost.",
+       "job": "Join the two groups and carry the defuser.",
+       "prep": "Drone Office from the Cash Corridor side.",
+       "early": "Enter Cash Corridor right behind Osa.",
+       "mid": "Boost at the moment Ying drops.",
+       "late": "Plant in Office or behind the statue.",
+       "say": "Boost for the drop.",
+       "alt": "lion",
+       "swap": "Scan while Ying drops and call the count."
+      },
+      {
+       "op": "deimos",
+       "role": "flank",
+       "gear": "Hard Breach Charge",
+       "also": "Open a wall toward Waiting Room if needed.",
+       "job": "Clear Top Dragon and lock Waiting Room.",
+       "prep": "Drone Top Dragon and the stairs below.",
+       "early": "Enter at Top Dragon and hold the stairs.",
+       "mid": "Hunt the player who leaves by Waiting Room.",
+       "late": "Hold the double door of Waiting Room.",
+       "say": "Nobody leaves by Waiting.",
+       "alt": "jackal",
+       "swap": "Track the one who ran out."
+      }
+     ],
+     "basis": "Siege Strats names a direct route by the Control Room hatch and window with a second group on the Cash Corridor balcony. We keep the idea and change the team.",
+     "summary": "Two groups enter from the roof and from Cash Corridor, trap the defenders in Office, and close Waiting Room behind them.",
+     "needs": "Good rope skills and one shared countdown.",
+     "prep": "Drones go to Control Room, Cash Corridor and Waiting Room.",
+     "early": "Two players go to the roof hatch. Two go to the Cash Corridor balcony. One guards Top Dragon.",
+     "mid": "Open the hatch, clear Control Room, and join in Cash Corridor.",
+     "late": "Attack Office and the Waiting Room door at the same time.",
+     "beat": "Defenders who spend all protection on the Bunk walls.",
+     "planb": "If Control Room is full of mines, all enter by the balcony.",
+     "why": "The strong walls on the Bunk side do nothing against you.",
+     "weak": "Mirrors in Office can see the whole way.",
+     "good": "Use it when they roam in Cafe and Bunk."
+    },
+    {
+     "id": "theme-park-initiation-office-a-one-long-corridor",
+     "name": "One Long Corridor",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "beginner",
+     "level": 1,
+     "evidence": "original",
+     "refs": [
+      "gamerant"
+     ],
+     "turns": [
+      {
+       "if": "They attack from Cafe",
+       "do": "The two rear players hold, the others still breach."
+      },
+      {
+       "if": "Office is quiet",
+       "do": "Look through the hole for a mirror before you enter."
+      }
+     ],
+     "say": [
+      "Corridor is held on both sides.",
+      "Office wall opens now."
+     ],
+     "mistakes": [
+      "Standing in the middle of the corridor.",
+      "All five players watching the breach."
+     ],
+     "bans": [
+      {
+       "op": "striker",
+       "swap": "ace",
+       "change": "Ace opens the wall faster and leaves you without a spare gadget."
+      },
+      {
+       "op": "rauora",
+       "swap": "nomad",
+       "change": "Airjabs cover the corridor but let bullets through."
+      }
+     ],
+     "team": [
+      {
+       "op": "montagne",
+       "role": "entry",
+       "gear": "Impact EMP Grenade",
+       "also": "Throw the EMP at the wall before the charge.",
+       "job": "Lead the group up the Yellow Stairs.",
+       "prep": "Drone the stairs and the corner at the top.",
+       "early": "Climb slowly with the shield extended.",
+       "mid": "Stand in the corridor and face Waiting Room.",
+       "late": "Enter Office and block the door to the statue.",
+       "say": "At the top of Yellow.",
+       "alt": "blitz",
+       "swap": "Climb quickly and flash the corner."
+      },
+      {
+       "op": "striker",
+       "role": "breach",
+       "gear": "Hard Breach Charge",
+       "also": "Carry a normal Breach Charge as well.",
+       "job": "Open one Office wall from Upper Yellow.",
+       "prep": "Drone Office to see which wall is reinforced.",
+       "early": "Follow Montagne closely up the stairs.",
+       "mid": "Place the hard charge after the EMP.",
+       "late": "Hold the hole while others enter.",
+       "say": "Hard charge is on.",
+       "alt": "ace",
+       "swap": "Throw a S.E.L.M.A. at the wall."
+      },
+      {
+       "op": "rauora",
+       "role": "flank",
+       "gear": "Smoke Grenade",
+       "also": "Give a smoke to the plant.",
+       "job": "Close the corridor on the Cafe side.",
+       "prep": "Drone Cafe and the Arcade side.",
+       "early": "Stay behind and look back on the stairs.",
+       "mid": "Fire a panel into the Cafe doorway.",
+       "late": "Hold the panel and call if it opens.",
+       "say": "Cafe side is shut.",
+       "alt": "nomad",
+       "swap": "Use two Airjabs beside the same doorway."
+      },
+      {
+       "op": "twitch",
+       "role": "support",
+       "gear": "Smoke Grenade",
+       "also": "Smoke the statue side of the room.",
+       "job": "Remove the gadgets behind the Office wall.",
+       "prep": "Send a shock drone into Office.",
+       "early": "Drive the drone ahead of the shield.",
+       "mid": "Destroy batteries or cameras in Office.",
+       "late": "Plant in Office under the smoke.",
+       "say": "Battery is gone.",
+       "alt": "thatcher",
+       "swap": "Use the scan and the EMP at the wall."
+      },
+      {
+       "op": "jackal",
+       "role": "intel",
+       "gear": "Claymore",
+       "also": "Leave the claymore in Lower Yellow.",
+       "job": "Find out who walks around behind the group.",
+       "prep": "Drone Lower Yellow and the Split corridor.",
+       "early": "Scan tracks at the foot of the stairs.",
+       "mid": "Call the roamer before he reaches you.",
+       "late": "Watch the Waiting Room side of the corridor.",
+       "say": "Fresh tracks to Split.",
+       "alt": "grim",
+       "swap": "Mark people in the corridor with hives."
+      }
+     ],
+     "basis": "Our own beginner plan along Upper Yellow, a corridor that GameRant describes as the link between the halves.",
+     "summary": "Go up the Yellow Stairs as a group, hold the corridor, and open the Office walls with simple tools.",
+     "needs": "A hard breach charge and a steady shield.",
+     "prep": "Drones run up the Yellow Stairs and into Office.",
+     "early": "Clear Lower Yellow and climb with the shield in front.",
+     "mid": "Two players look toward Cafe. Three work on the Office wall.",
+     "late": "Enter Office with smoke and plant by the first cover.",
+     "beat": "Defenders who wait at windows.",
+     "planb": "If the walls are too strong, go to Bunk and work on its wall from there.",
+     "why": "You need only one stair and one wall.",
+     "weak": "The corridor is long and has doors on both sides.",
+     "good": "Use it when your group likes to stay inside the building."
+    },
+    {
+     "id": "theme-park-initiation-office-d-statue-keepers",
+     "name": "Statue Keepers",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "ranked",
+     "level": 2,
+     "evidence": "ranked",
+     "refs": [
+      "ss-initd"
+     ],
+     "turns": [
+      {
+       "if": "They use only the roof",
+       "do": "Mira and one more hold Office, the rest stays."
+      },
+      {
+       "if": "They clear Bunk very slowly",
+       "do": "Let the mines and the clock work. Do not go to help."
+      }
+     ],
+     "say": [
+      "Bunk is lost, coming to Office.",
+      "Statue is clear, exit is open."
+     ],
+     "mistakes": [
+      "Opening a hole toward Bunk for a quick kill.",
+      "Everybody leaving to Waiting Room too early."
+     ],
+     "bans": [
+      {
+       "op": "kaid",
+       "swap": "bandit",
+       "change": "Bandit tricks at the wall and needs somebody who covers his back toward Office."
+      },
+      {
+       "op": "mira",
+       "swap": "maestro",
+       "change": "An Evil Eye in Cash Corridor gives the same warning."
+      }
+     ],
+     "team": [
+      {
+       "op": "kaid",
+       "role": "deny",
+       "gear": "Barbed Wire",
+       "also": "Wire the hole that attackers would use.",
+       "job": "Protect the walls toward Bunk and Break Room.",
+       "prep": "Reinforce there and place both claws.",
+       "early": "Stay behind the statue at first.",
+       "mid": "Move to Waiting Room when a claw breaks.",
+       "late": "Shoot through the hole from the exit.",
+       "say": "Left claw is gone.",
+       "alt": "bandit",
+       "swap": "Use batteries on the same walls."
+      },
+      {
+       "op": "mira",
+       "role": "anchor",
+       "gear": "Nitro Cell",
+       "also": "Throw the Nitro Cell into Cash Corridor.",
+       "job": "Watch Control Room and Cash Corridor from Office.",
+       "prep": "Put the mirrors in the Office walls on that side.",
+       "early": "Sit in Office behind the reinforced half.",
+       "mid": "Call every player who drops from the roof.",
+       "late": "Leave the mirror and join the statue.",
+       "say": "Two in Control.",
+       "alt": "maestro",
+       "swap": "Place turrets in Control Room and Cash."
+      },
+      {
+       "op": "lesion",
+       "role": "area",
+       "gear": "Observation Blocker",
+       "also": "Block the drone view at Waiting Room.",
+       "job": "Slow people on the stairs and in Control Room.",
+       "prep": "Throw mines at Yellow, Dragon and Control Room.",
+       "early": "Walk back to Office and wait for alarms.",
+       "mid": "Add mines to Waiting Room as they come.",
+       "late": "Guard the exit to Waiting Room.",
+       "say": "Mine at Dragon.",
+       "alt": "frost",
+       "swap": "Use mats in Control Room and at two stairs."
+      },
+      {
+       "op": "vigil",
+       "role": "roam",
+       "gear": "Impact Grenade",
+       "also": "Use an impact for a line into Cafe.",
+       "job": "Give early news from Bunk and Cafe.",
+       "prep": "Prepare a way from Bunk to Upper Yellow.",
+       "early": "Stay in Bunk and avoid drones.",
+       "mid": "Return through Upper Yellow into Office.",
+       "late": "Come out of Waiting Room at the plant.",
+       "say": "Three in Break Room.",
+       "alt": "mozzie",
+       "swap": "Take a drone and stay in Bunk with it."
+      },
+      {
+       "op": "wamai",
+       "role": "support",
+       "gear": "Nitro Cell",
+       "also": "Save the Nitro Cell for the statue plant.",
+       "job": "Protect the players at the statue from grenades.",
+       "prep": "Put nets by the Bunk wall and above the statue.",
+       "early": "Stay beside Kaid. Cover his other side.",
+       "mid": "Replace the nets after the breach.",
+       "late": "Throw the last one at the smoke.",
+       "say": "Two nets left.",
+       "alt": "jager",
+       "swap": "Place ADS near the statue and the wall."
+      }
+     ],
+     "basis": "The Siege Strats defence reinforces toward Bunk, opens exits into Waiting Room and anchors behind the Buddha. Our five is different and uses one mirror.",
+     "summary": "Two rows of protected walls on the Bunk side, one mirror on the Control side, and an anchor behind the statue.",
+     "needs": "Ten reinforcements used with a plan and an anchor who stays calm.",
+     "prep": "Reinforce toward Bunk and Break Room, then the Vault wall. Open both exits to Waiting Room.",
+     "early": "One player in Bunk for information, one in Cash Corridor, three on site.",
+     "mid": "Pull both outer players back when their half is attacked.",
+     "late": "Leave Office first and Initiation Room last.",
+     "beat": "Attackers with one hard breacher.",
+     "planb": "If the Bunk wall falls, hold the statue from Waiting Room and Office.",
+     "why": "The solid floor lets you forget one direction completely.",
+     "weak": "A roof drop and a breach at the same time overload the site.",
+     "good": "The normal choice for this site."
+    },
+    {
+     "id": "theme-park-initiation-office-d-cafe-first",
+     "name": "Cafe First",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "coordinated",
+     "level": 3,
+     "evidence": "original",
+     "refs": [
+      "gamerant"
+     ],
+     "turns": [
+      {
+       "if": "The Break Room windows are smoked",
+       "do": "Leave the room and hold the corridor."
+      },
+      {
+       "if": "Yellow Stairs are used",
+       "do": "One of the three turns and holds the top."
+      }
+     ],
+     "say": [
+      "Falling back to Bunk.",
+      "I am through, close the wall."
+     ],
+     "mistakes": [
+      "Holding Break Room to the last player.",
+      "Forgetting who closes the wall."
+     ],
+     "bans": [
+      {
+       "op": "azami",
+       "swap": "ela",
+       "change": "Ela cannot close the wall, so she mines it and you hold it by gun."
+      },
+      {
+       "op": "caveira",
+       "swap": "skopos",
+       "change": "Skopós keeps one shell in Cafe and is never cut off."
+      }
+     ],
+     "team": [
+      {
+       "op": "azami",
+       "role": "flex",
+       "gear": "Impact Grenade",
+       "also": "Open a second line with the impact.",
+       "job": "Close the soft wall after the group is back.",
+       "prep": "Leave one Bunk wall soft and mark it.",
+       "early": "Hold Bunk and keep the barriers.",
+       "mid": "Cover the retreat from the wall.",
+       "late": "Build two barriers in the hole.",
+       "say": "Wall is closed.",
+       "alt": "ela",
+       "swap": "Put mines on both sides of the hole."
+      },
+      {
+       "op": "caveira",
+       "role": "roam",
+       "gear": "Proximity Alarm",
+       "also": "Put the alarm at Arcade Stairs.",
+       "job": "Catch single players who enter Cafe.",
+       "prep": "Look for hiding places near the Cafe door.",
+       "early": "Stay in Cafe without a sound.",
+       "mid": "Hit the last player and leave by the corridor.",
+       "late": "Return through Bunk before the wall closes.",
+       "say": "One down in Cafe.",
+       "alt": "skopos",
+       "swap": "Keep one shell in Cafe and one in Bunk."
+      },
+      {
+       "op": "melusi",
+       "role": "area",
+       "gear": "Bulletproof Camera",
+       "also": "Aim the camera at the Break Room windows.",
+       "job": "Slow Break Room and Upper Yellow.",
+       "prep": "Put Banshees near the windows and in the corridor.",
+       "early": "Hold Break Room's door from Bunk.",
+       "mid": "Shoot slowed players and step back.",
+       "late": "Keep one Banshee by the statue.",
+       "say": "Banshee at the windows.",
+       "alt": "thorn",
+       "swap": "Hide shells beside the same windows."
+      },
+      {
+       "op": "castle",
+       "role": "anchor",
+       "gear": "Proximity Alarm",
+       "also": "Put the alarm in Control Room.",
+       "job": "Keep the Control Room side quiet.",
+       "prep": "Put panels on the Control window and the Cash door.",
+       "early": "Hold Office side by side with Pulse.",
+       "mid": "Call it when a panel breaks.",
+       "late": "Hold the statue from the Office side.",
+       "say": "Cash panel is broken.",
+       "alt": "goyo",
+       "swap": "Burn Cash Corridor when they come."
+      },
+      {
+       "op": "pulse",
+       "role": "anchor2",
+       "gear": "Nitro Cell",
+       "also": "Use the Nitro Cell at the Office door.",
+       "job": "Feel for people in Control Room and on the roof side.",
+       "prep": "Reinforce the Office walls to Upper Yellow.",
+       "early": "Stand in Office and scan toward Control Room.",
+       "mid": "Tell the three which stairs are used.",
+       "late": "Find the planter behind the statue.",
+       "say": "One in Control Room.",
+       "alt": "solis",
+       "swap": "Look for their electronics through the walls."
+      }
+     ],
+     "basis": "Our own forward plan. GameRant describes how the Bunk side and Upper Yellow join the site through breakable walls.",
+     "summary": "Fight for Cafe, Break Room and Bunk with three players and use the soft walls to come home.",
+     "needs": "Three players who move as a unit.",
+     "prep": "Leave one wall from Bunk to Initiation Room soft and reinforce Office instead.",
+     "early": "Hold Break Room and Cafe from the inside. Two watch Control Room and Cash Corridor.",
+     "mid": "Fall back room by room into Bunk, then through the soft wall.",
+     "late": "Close the soft wall with a barrier and hold the site.",
+     "beat": "Slow attackers who always clear the Bunk side.",
+     "planb": "If the attack comes from the roof, the three return at once and hold the site normally.",
+     "why": "Attackers lose time and gadgets in rooms that do not matter.",
+     "weak": "The soft wall can become a gift if you die before you close it.",
+     "good": "Good after the enemy has breached from Break Room twice."
+    },
+    {
+     "id": "theme-park-initiation-office-d-five-around-buddha",
+     "name": "Five Around Buddha",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "beginner",
+     "level": 1,
+     "evidence": "original",
+     "refs": [
+      "ss-initd"
+     ],
+     "turns": [
+      {
+       "if": "The Control Room hatch is opened",
+       "do": "The Office pair looks at the door and does not enter."
+      },
+      {
+       "if": "The Bunk wall opens",
+       "do": "The statue pair steps back to Waiting Room."
+      }
+     ],
+     "say": [
+      "Wall by Bunk is open.",
+      "Go in together, now."
+     ],
+     "mistakes": [
+      "Leaving the site to look into Control Room.",
+      "Five people behind one statue."
+     ],
+     "bans": [
+      {
+       "op": "rook",
+       "swap": "doc",
+       "change": "Doc heals between fights, so keep him in Waiting Room."
+      },
+      {
+       "op": "aruni",
+       "swap": "mute",
+       "change": "Mute stops drones and charges at the walls but does not hurt anyone."
+      }
+     ],
+     "team": [
+      {
+       "op": "rook",
+       "role": "anchor",
+       "gear": "Impact Grenade",
+       "also": "Open the exits to Waiting Room by impact.",
+       "job": "Hold the statue and give armor.",
+       "prep": "Drop the armor by the statue.",
+       "early": "Stay on the ground behind the Buddha.",
+       "mid": "Step back when the wall opens.",
+       "late": "Return with the group from Waiting Room.",
+       "say": "Armor at the statue.",
+       "alt": "doc",
+       "swap": "Heal the others in Waiting Room instead."
+      },
+      {
+       "op": "aruni",
+       "role": "support",
+       "gear": "Bulletproof Camera",
+       "also": "Put the camera in Bunk, high up.",
+       "job": "Put gates on the doors to the site.",
+       "prep": "Place gates at the Office door, the double door and Control Room.",
+       "early": "Hold Office side by side with Tachanka.",
+       "mid": "Punch a new hole when you need an angle.",
+       "late": "Watch the gate in Waiting Room.",
+       "say": "Office gate is off.",
+       "alt": "mute",
+       "swap": "Use jammers at the outer walls instead."
+      },
+      {
+       "op": "tachanka",
+       "role": "area",
+       "gear": "Deployable Shield",
+       "also": "Set the shield at the Office door.",
+       "job": "Burn the ways into Office during a push.",
+       "prep": "Look at where Cash Corridor meets Office.",
+       "early": "Stay behind the shield in Office.",
+       "mid": "Fire at the door when Rook calls a push.",
+       "late": "Burn the statue during the plant.",
+       "say": "Office door burns.",
+       "alt": "smoke",
+       "swap": "Throw gas at the same door."
+      },
+      {
+       "op": "sentry",
+       "role": "flex",
+       "gear": "Nitro Cell",
+       "also": "Use a second gadget at the double door.",
+       "job": "Hold Waiting Room and keep the way free.",
+       "prep": "Place an alarm at the double door.",
+       "early": "Stand in Waiting Room and look at the door.",
+       "mid": "Tell the team when it is time to leave.",
+       "late": "Lead everybody back into the site.",
+       "say": "Waiting is safe.",
+       "alt": "warden",
+       "swap": "Hold the same room and see through smoke."
+      },
+      {
+       "op": "clash",
+       "role": "shallow",
+       "gear": "Barbed Wire",
+       "also": "Wire the ground in front of the statue.",
+       "job": "Block the hole that they open.",
+       "prep": "Find the breach side with Rook.",
+       "early": "Stand near the Bunk wall with the shield down.",
+       "mid": "Raise the shield in the hole and slow them.",
+       "late": "Anchor the shield in front of the planter's way.",
+       "say": "I block the hole.",
+       "alt": "oryx",
+       "swap": "Knock down the first player in the hole."
+      }
+     ],
+     "basis": "Our own beginner setup. It relies on the solid floor and the exits into Waiting Room that Siege Strats describes.",
+     "summary": "Stay on site, protect the walls you can, and leave together through Waiting Room when it gets too much.",
+     "needs": "Only simple jobs.",
+     "prep": "Everyone reinforces two walls, first toward Bunk, then toward Upper Yellow. Open Waiting Room.",
+     "early": "Two in Office, two at the statue, one in Waiting Room.",
+     "mid": "Call each breach and turn only the nearest two guns.",
+     "late": "All go back in from Waiting Room when they plant.",
+     "beat": "Attackers who use one entry at a time.",
+     "planb": "If Waiting Room is attacked, close it and fight in Initiation Room.",
+     "why": "Nobody has to roam and nobody can be hit from below.",
+     "weak": "The attackers get the rest of the floor for free.",
+     "good": "For new teams and the first round on the map."
+    }
+   ]
+  },
+  {
+   "id": "theme-park-bunk-daycare",
+   "name": "Bunk and Day Care",
+   "floor": "2F",
+   "rooms": [
+    "Bunk",
+    "Day Care"
+   ],
+   "overview": "This site is a strip of rooms on the Bunk side of the upper floor. Cafe, Upper Arcade and Break Room lie around it, and breakable walls lead toward Office and Initiation Room. The floor of the strip is solid, so the fight is about Cafe, the corridor and the two halves of the building.",
+   "key": [
+    "Cafe. Most attacks enter here from outside, and it shares walls with Day Care.",
+    "The two middle Day Care walls toward Cafe. When they stay closed, Cafe has only doors to use.",
+    "Break Room. Its two windows let attackers on ropes look into the corridor.",
+    "The walls between Bunk and Initiation Room. An attacker who owns the Office half can open them from behind.",
+    "Upper Yellow. The corridor joins Bunk to Office and ends at the Yellow Stairs."
+   ],
+   "attack": {
+    "mistakes": [
+     "Staying in Cafe for a minute without closing Upper Yellow.",
+     "Breaching Day Care with the corridor still full.",
+     "Planting in Bunk while Initiation Room was never checked."
+    ],
+    "counter": [
+     {
+      "if": "The Day Care walls are doubled and clawed",
+      "do": "Go through the Office half and open Bunk. There the walls are often weaker."
+     },
+     {
+      "if": "A defender stands outside below the Break Room windows",
+      "do": "Leave the rope and hold him from Cafe or the ground."
+     },
+     {
+      "if": "Upper Arcade is held",
+      "do": "Clear it before Cafe, or close its way with smoke during the breach."
+     }
+    ],
+    "plan": "Decide between two routes. Fight for Cafe and breach Day Care from the front, or take Control Room and Office first and open Bunk from behind.",
+    "intel": "One drone goes to Cafe, one to Upper Arcade and one to Office. Defenders far from the site are the real problem here.",
+    "entry": "The Cafe door is short but well watched. The Break Room windows help it, because they turn the defenders toward the corridor.",
+    "utility": "Shields and nets often stand outside Cafe in the corridor. Send EMP or explosives there before the first player steps out.",
+    "breach": "Open one of the middle Day Care walls from Cafe. From the other half, open Bunk from Initiation Room.",
+    "vertical": "The strip has a solid floor, so nothing from the ground floor reaches the bombs. The hatches near Barrels and Split are for moving, not for shooting.",
+    "flank": "Office, Waiting Room and the Yellow Stairs all lead behind a team in Cafe. Close Upper Yellow early.",
+    "time": "Cafe should be yours by 1:50. If you choose the Office half, you need every second and cannot change your mind late.",
+    "plant": "Plant in Day Care behind the train, or in Bunk beside the beds. Choose the bomb that your open wall looks at.",
+    "post": "Hold from Cafe through the open wall and from Break Room. Defenders in the corridor then stand between two guns.",
+    "switch": "If Cafe costs a player, go up to the roof with three and drop into Control Room. The defenders in front of Cafe look the wrong way.",
+    "solo": "Take a rope at the Break Room windows. You can watch the corridor for the whole round and help every plan."
+   },
+   "defend": {
+    "walls": [
+     {
+      "what": "The two middle Day Care walls toward Cafe",
+      "why": "They face the most common attack",
+      "who": "Kaid, Bandit or Mute with a helper"
+     },
+     {
+      "what": "The Bunk walls toward Initiation Room",
+      "why": "They protect your back from a team in the Office half",
+      "who": "Two players from Bunk"
+     },
+     {
+      "what": "One Break Room wall, with the second left soft",
+      "why": "It gives cover and still lets you shoot and move",
+      "who": "The Break Room player"
+     }
+    ],
+    "mistakes": [
+     "Five defenders looking at Cafe.",
+     "Standing in the corridor in front of the Break Room windows.",
+     "Losing the player in Office and telling nobody."
+    ],
+    "adapt": [
+     {
+      "if": "They take Cafe",
+      "do": "Hold the exits from Upper Arcade and Break Room and leave Day Care's front wall."
+     },
+     {
+      "if": "They drop into Control Room",
+      "do": "Two players move to Upper Yellow and hold Office's door."
+     },
+     {
+      "if": "They hang on the Break Room windows",
+      "do": "Leave the corridor and move through the rotation."
+     },
+     {
+      "if": "Day Care's wall opens",
+      "do": "Give up the train and hold from Bunk and Upper Arcade."
+     }
+    ],
+    "plan": "Make Cafe expensive. Keep its walls closed, hold the exits with crossfire, and send one player to look at the Office half.",
+    "openings": "Open Bunk to Day Care, and Break Room toward Upper Arcade. Both help you move without using the corridor.",
+    "hatches": "The hatches near Barrels and Split matter for rotations. Keep them closed if your team stays upstairs.",
+    "vertical": "The floor of the strip is solid. Nobody can shoot you from below, and you cannot be helped from below either.",
+    "intel": "Put cameras in Cafe and in Office. The second one is more important than it looks.",
+    "deny": "Protect the two middle Day Care walls first. Use what is left on the Bunk walls toward Initiation Room.",
+    "area": "Cafe's exits are good places for gas, fire and mines. The attackers gather there before they push.",
+    "roam": "One player in Office or Waiting Room stops the quiet route. He returns through Upper Yellow or the Bunk wall.",
+    "anchor": "Anchor in Day Care behind the train or in Bunk by the beds. Change between them through the rotation, never through the corridor.",
+    "late": "Plants happen behind the train or beside the beds. Throw a Nitro Cell from the other room or shoot low through the rotation.",
+    "retake": "Come from Upper Arcade and Office together. From Office you can use the soft wall into Bunk.",
+    "solo": "Hold the corridor from Break Room's inner side. You see Cafe's exit and hear the ropes."
+   },
+   "ops": {
+    "attack": [
+     {
+      "op": "ace",
+      "why": "He can open a middle Day Care wall from a distance inside Cafe."
+     },
+     {
+      "op": "thatcher",
+      "why": "Behind the Day Care walls there is often a claw or a battery."
+     },
+     {
+      "op": "flores",
+      "why": "His drones destroy the shields that stand in the corridor."
+     },
+     {
+      "op": "capitao",
+      "why": "Fire behind the train moves the anchor in Day Care."
+     },
+     {
+      "op": "nokk",
+      "why": "She can reach Office without being seen by cameras."
+     }
+    ],
+    "defend": [
+     {
+      "op": "wamai",
+      "why": "His nets at the Cafe exits catch what attackers throw into the corridor."
+     },
+     {
+      "op": "jager",
+      "why": "ADS in Upper Yellow protect the players who hold the corridor."
+     },
+     {
+      "op": "azami",
+      "why": "Barriers close the corridor against the Break Room windows."
+     },
+     {
+      "op": "ela",
+      "why": "Mines at the Cafe door hurt the first pair."
+     },
+     {
+      "op": "mozzie",
+      "why": "One pest in Office gives an early warning on the quiet side."
+     }
+    ]
+   },
+   "audio": [
+    {
+     "hear": "A door or glass in Cafe",
+     "means": "The usual attack begins",
+     "do": "Take your corner and stay out of the front wall's line."
+    },
+    {
+     "hear": "The roof hatch over Control Room",
+     "means": "They choose the long route",
+     "do": "Send one player to Office at once."
+    },
+    {
+     "hear": "Ropes near Break Room",
+     "means": "Someone will look down the corridor",
+     "do": "Use the rotation between the bombs."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "From which room do most attacks on this site start?",
+     "options": [
+      "Cafe",
+      "Gong Room",
+      "Storage",
+      "Office Vault"
+     ],
+     "right": 0,
+     "why": "Cafe has its own outside door and shares walls with Day Care."
+    },
+    {
+     "q": "Can you shoot into the bomb rooms from the floor below?",
+     "options": [
+      "Yes, through the whole ceiling",
+      "Yes, but only into Day Care",
+      "No, the floor of this strip is solid",
+      "Only with a hatch above Lab"
+     ],
+     "right": 2,
+     "why": "The guides describe a hard floor under this site, so attacks come from the sides."
+    },
+    {
+     "q": "Your team holds Office and Initiation Room. What can you open next?",
+     "options": [
+      "The wall between Cafe and the outside",
+      "The breakable walls into Bunk",
+      "The floor of Upper Arcade",
+      "The roof over Day Care"
+     ],
+     "right": 1,
+     "why": "The 2019 rework joined Bunk with Office and Initiation Room by breakable walls."
+    },
+    {
+     "q": "Why should defenders not run between the bombs through the corridor?",
+     "options": [
+      "The corridor floor breaks",
+      "The bomb rooms have no doors there",
+      "Cameras are banned there",
+      "The Break Room windows look down it"
+     ],
+     "right": 3,
+     "why": "Attackers on ropes at Break Room watch that corridor."
+    }
+   ],
+   "sense": [
+    {
+     "side": "attack",
+     "state": "Three of you hold Cafe. The Day Care wall is protected. A teammate on the rope at Break Room has not seen anyone for a while. 1:25 left, 5 against 5.",
+     "ask": "What do you do next?",
+     "options": [
+      {
+       "do": "Look at Office with a drone before you touch the wall",
+       "good": "If defenders are there, you know the site is weak",
+       "bad": "The drone needs a few seconds and a free pilot",
+       "mark": 3
+      },
+      {
+       "do": "Use the EMP and breach at once",
+       "good": "You keep the speed",
+       "bad": "You may be hit from Upper Yellow by players you did not count",
+       "mark": 2
+      },
+      {
+       "do": "Enter the corridor with three",
+       "good": "You get closer to both bombs",
+       "bad": "It is the place defenders prepared",
+       "mark": 1
+      }
+     ],
+     "more": "An empty corridor on this site usually means someone waits in Office or Upper Arcade. Ten seconds of looking are cheap at this time.",
+     "flip": "With less than 50 seconds left, breach first."
+    },
+    {
+     "side": "defend",
+     "state": "You are the player in Office. The roof hatch over Control Room was just destroyed. At the same time you hear a fight in Cafe. 1:40 left, 5 against 5.",
+     "ask": "Which side gets you?",
+     "options": [
+      {
+       "do": "Hold the Office door toward Control Room for ten seconds, then go home",
+       "good": "You find out how many are there",
+       "bad": "You could be cut off from Bunk",
+       "mark": 3
+      },
+      {
+       "do": "Go back to Bunk now and warn the team",
+       "good": "You are safe and the site is full",
+       "bad": "Nobody knows if one or three attackers drop",
+       "mark": 2
+      },
+      {
+       "do": "Walk to Cafe to help",
+       "good": "You add a gun to the loud fight",
+       "bad": "The quiet side is completely open",
+       "mark": 1
+      }
+     ],
+     "more": "The information about the second group is the reason you are in Office. Get it, call it, and leave alive.",
+     "flip": "If the Cafe group is already in Day Care, go home at once."
+    }
+   ],
+   "strategies": [
+    {
+     "id": "theme-park-bunk-daycare-a-coffee-before-class",
+     "name": "Coffee Before Class",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "ranked",
+     "level": 2,
+     "evidence": "ranked",
+     "refs": [
+      "ss-bunkd",
+      "gamerant"
+     ],
+     "turns": [
+      {
+       "if": "Upper Arcade is held",
+       "do": "Clear it with two before the breach."
+      },
+      {
+       "if": "The corridor is empty",
+       "do": "Look at Office, then breach."
+      }
+     ],
+     "say": [
+      "Corridor shield is gone.",
+      "Train side, planting."
+     ],
+     "mistakes": [
+      "Leaving the rope at Break Room too early.",
+      "Planting with no eyes on Upper Yellow."
+     ],
+     "bans": [
+      {
+       "op": "ace",
+       "swap": "thermite",
+       "change": "Thermite stands at the wall, so clear the corridor before he works."
+      },
+      {
+       "op": "flores",
+       "swap": "twitch",
+       "change": "Twitch can clear nets and cameras but not the shields."
+      }
+     ],
+     "team": [
+      {
+       "op": "ace",
+       "role": "second",
+       "gear": "Claymore",
+       "also": "Leave the claymore at the outside Cafe door.",
+       "job": "Open one middle Day Care wall from Cafe.",
+       "prep": "Drone the Day Care side of the wall.",
+       "early": "Enter Cafe third and stay clear of the outside door.",
+       "mid": "Throw a S.E.L.M.A. after Kali's shot.",
+       "late": "Hold the hole and look at the train.",
+       "say": "Wall is opening.",
+       "alt": "thermite",
+       "swap": "Place the charge by hand after the corridor is clear."
+      },
+      {
+       "op": "kali",
+       "role": "support",
+       "gear": "Claymore",
+       "also": "Use the scope on the corridor from Cafe.",
+       "job": "Destroy the device that protects the Day Care wall.",
+       "prep": "Drone Day Care for claws and batteries.",
+       "early": "Enter Cafe last and cover the outside.",
+       "mid": "Lance the wall beside the device.",
+       "late": "Shoot along Upper Yellow during the plant.",
+       "say": "Device is broken.",
+       "alt": "thatcher",
+       "swap": "Scan and switch it off at the breach."
+      },
+      {
+       "op": "flores",
+       "role": "clear",
+       "gear": "Stun Grenade",
+       "also": "Throw a stun at the corridor corner.",
+       "job": "Clear shields and nets in the corridor.",
+       "prep": "Drive a normal drone through the corridor.",
+       "early": "Send the first Ratero at the shield.",
+       "mid": "Send the second one to Upper Arcade.",
+       "late": "Plant behind the train while Ace covers.",
+       "say": "Shield is gone.",
+       "alt": "twitch",
+       "swap": "Shoot nets and cameras by drone."
+      },
+      {
+       "op": "zofia",
+       "role": "entry",
+       "gear": "Claymore",
+       "also": "Put the claymore at the Arcade side.",
+       "job": "Take Cafe first and hold its exit.",
+       "prep": "Drone Cafe and each of its corners.",
+       "early": "Break the door and throw a concussion inside.",
+       "mid": "Hold the exit to the corridor.",
+       "late": "Enter Day Care through the hole.",
+       "say": "Cafe is ours.",
+       "alt": "ash",
+       "swap": "Break in fast after a drone."
+      },
+      {
+       "op": "jackal",
+       "role": "flank",
+       "gear": "Smoke Grenade",
+       "also": "Smoke the corridor when the plant starts.",
+       "job": "Hold the Break Room window and find roamers.",
+       "prep": "Drone Break Room and the corridor.",
+       "early": "Hang on the rope and break the window from above.",
+       "mid": "Scan tracks that lead to Office.",
+       "late": "Enter Break Room and hold the corridor.",
+       "say": "Tracks go to Office.",
+       "alt": "deimos",
+       "swap": "Mark the one in Office and hold the window."
+      }
+     ],
+     "basis": "The guides agree that most attacks come through Cafe and that the middle Day Care walls are the target. The five and the steps are ours.",
+     "summary": "Take Cafe with four, clear the corridor gadgets, open a Day Care wall and plant behind the train.",
+     "needs": "Someone who destroys shields and nets, and a hard breacher.",
+     "prep": "Drones go to Cafe, Upper Arcade and the corridor.",
+     "early": "Enter Cafe by its outside door. One player hangs at Break Room.",
+     "mid": "Flores clears the corridor and Kali kills the wall device. Ace opens the wall.",
+     "late": "Smoke the corridor side and plant behind the train.",
+     "beat": "Crossfires that depend on shields outside Cafe.",
+     "planb": "If the wall is denied for a minute, enter the corridor after the gadgets are gone.",
+     "why": "Cafe, the wall and the rope together leave no quiet corner in Day Care.",
+     "weak": "Defenders from Office can arrive in the back of Cafe through Upper Yellow.",
+     "good": "The right choice when your drones find most defenders near Cafe."
+    },
+    {
+     "id": "theme-park-bunk-daycare-a-principals-office",
+     "name": "Principal's Office",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "coordinated",
+     "level": 3,
+     "evidence": "ranked",
+     "refs": [
+      "ss-bunk"
+     ],
+     "turns": [
+      {
+       "if": "Office is empty",
+       "do": "Go faster and breach at one minute."
+      },
+      {
+       "if": "Someone stays in Waiting Room",
+       "do": "Leave a trap at the double door and do not search."
+      }
+     ],
+     "say": [
+      "Office half is ours.",
+      "Both walls at forty-five."
+     ],
+     "mistakes": [
+      "Opening the first wall long before the second.",
+      "Leaving nobody at the double door."
+     ],
+     "bans": [
+      {
+       "op": "hibana",
+       "swap": "ace",
+       "change": "Ace reaches the wall from inside Initiation Room but needs a straight throw."
+      },
+      {
+       "op": "iana",
+       "swap": "nokk",
+       "change": "Nokk goes first without a hologram, so somebody follows close behind."
+      }
+     ],
+     "team": [
+      {
+       "op": "hibana",
+       "role": "second",
+       "gear": "Claymore",
+       "also": "Leave the claymore at Top Dragon.",
+       "job": "Open the wall from Initiation Room to Bunk.",
+       "prep": "Drone the Bunk side of the wall.",
+       "early": "Enter Cash Corridor by the balcony.",
+       "mid": "Shoot the pellets on the common call.",
+       "late": "Hold the hole beside the Buddha.",
+       "say": "Bunk wall, now.",
+       "alt": "ace",
+       "swap": "Throw the device on the same call."
+      },
+      {
+       "op": "maverick",
+       "role": "breach",
+       "gear": "Stun Grenade",
+       "also": "Stun the corridor after the breach.",
+       "job": "Open Office toward Upper Yellow by torch.",
+       "prep": "Drone Upper Yellow and find who watches it.",
+       "early": "Follow Iana down through the hatch.",
+       "mid": "Burn small holes first and shoot from them.",
+       "late": "Open a gap and watch the Yellow Stairs.",
+       "say": "Gap toward Yellow is ready.",
+       "alt": "sledge",
+       "swap": "Use the hammer on an unreinforced part."
+      },
+      {
+       "op": "iana",
+       "role": "entry",
+       "gear": "Smoke Grenade",
+       "also": "Smoke the beds before the plant.",
+       "job": "Find defenders in Control Room and Office.",
+       "prep": "Drone the room below the hatch.",
+       "early": "Send the hologram down the hatch.",
+       "mid": "Clear Office behind a second hologram.",
+       "late": "Go through the Bunk hole and turn to Day Care.",
+       "say": "One waits behind Office door.",
+       "alt": "nokk",
+       "swap": "Drop silently and take the first corner."
+      },
+      {
+       "op": "nomad",
+       "role": "flank",
+       "gear": "Breach Charge",
+       "also": "Use the breach charge for a soft wall if a gap is missing.",
+       "job": "Lock Waiting Room and Top Dragon.",
+       "prep": "Drone Waiting Room. Keep it there.",
+       "early": "Come up from Top Dragon with Hibana.",
+       "mid": "Put Airjabs on the double door.",
+       "late": "Watch the door until the defuser is planted.",
+       "say": "Waiting Room is locked.",
+       "alt": "gridlock",
+       "swap": "Cover the same door with Trax."
+      },
+      {
+       "op": "dokkaebi",
+       "role": "flex",
+       "gear": "Smoke Grenade",
+       "also": "Throw the smoke toward the rotation.",
+       "job": "Carry the defuser and make noise at the right time.",
+       "prep": "Drone Day Care. Leave it behind the train.",
+       "early": "Stay in Cash Corridor until Office is clear.",
+       "mid": "Call the phones when both walls open.",
+       "late": "Plant beside the beds under your smoke.",
+       "say": "Phones ring in Day Care.",
+       "alt": "grim",
+       "swap": "Fire a hive through the Bunk hole."
+      }
+     ],
+     "basis": "Siege Strats describes the cross attack over Control Room, Cash Corridor and Office before the Bunk walls. We use other operators and a fixed clock.",
+     "summary": "Win the Office half first, then open the walls into Bunk and Upper Yellow at the same moment.",
+     "needs": "A disciplined clear and two different breaching tools.",
+     "prep": "Drones go to Control Room, Office and Waiting Room. Leave Cafe alone.",
+     "early": "Two drop through the roof hatch. Three enter by the Cash balcony and Top Dragon.",
+     "mid": "Clear Office and Initiation Room. Close Waiting Room behind you.",
+     "late": "At 45 seconds open Bunk from Initiation Room and Upper Yellow from Office. Plant beside the beds.",
+     "beat": "Teams that build everything around Cafe.",
+     "planb": "If one wall is denied, both groups use the other one.",
+     "why": "The traps, nets and shields at Cafe do not help the defenders any more.",
+     "weak": "Two players in Office can delay you until there is no time.",
+     "good": "Best after the defenders showed a strong Cafe setup."
+    },
+    {
+     "id": "theme-park-bunk-daycare-a-window-and-cafe",
+     "name": "Two Ropes and a Cafe",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "beginner",
+     "level": 1,
+     "evidence": "original",
+     "refs": [
+      "ss-bunkd",
+      "gamerant"
+     ],
+     "turns": [
+      {
+       "if": "A defender jumps outside under the ropes",
+       "do": "One rope player climbs up, the other shoots down."
+      },
+      {
+       "if": "The corridor is clear but Day Care is loud",
+       "do": "Throw all grenades there before you enter."
+      }
+     ],
+     "say": [
+      "Corridor is clear from the window.",
+      "Shield goes to Day Care now."
+     ],
+     "mistakes": [
+      "Hanging still in the middle of the window.",
+      "The Cafe group walking before the call."
+     ],
+     "bans": [
+      {
+       "op": "blitz",
+       "swap": "montagne",
+       "change": "Montagne holds the corridor longer and leaves the flash to others."
+      },
+      {
+       "op": "buck",
+       "swap": "sledge",
+       "change": "Sledge opens the soft Break Room wall by hand from inside."
+      }
+     ],
+     "team": [
+      {
+       "op": "blitz",
+       "role": "entry",
+       "gear": "Breach Charge",
+       "also": "Use the charge at a soft wall beside the door.",
+       "job": "Lead from Cafe to Day Care.",
+       "prep": "Drone the door of Day Care.",
+       "early": "Enter Cafe with the shield up.",
+       "mid": "Step into the corridor and flash the bomb door.",
+       "late": "Hold the rotation that leads to Bunk.",
+       "say": "Flash at the Day Care door.",
+       "alt": "montagne",
+       "swap": "Walk slowly with the shield extended."
+      },
+      {
+       "op": "finka",
+       "role": "support",
+       "gear": "Frag Grenade",
+       "also": "Throw frags behind the train first.",
+       "job": "Carry the defuser and boost the entry.",
+       "prep": "Drone Cafe and count the traps.",
+       "early": "Follow Blitz into Cafe. Watch the inner corner.",
+       "mid": "Boost before the corridor. Name the target.",
+       "late": "Plant behind the train. Keep low.",
+       "say": "Boost, walk now.",
+       "alt": "lion",
+       "swap": "Scan before the group enters the corridor."
+      },
+      {
+       "op": "glaz",
+       "role": "intel",
+       "gear": "Smoke Grenade",
+       "also": "Smoke the Bunk side at the plant.",
+       "job": "Watch the corridor from the window.",
+       "prep": "Drone Break Room and the first corner.",
+       "early": "Hang left of the first window.",
+       "mid": "Call who crosses between the rooms.",
+       "late": "Shoot through the smoke at the rotation.",
+       "say": "One crossed to Bunk.",
+       "alt": "kali",
+       "swap": "Shoot the same line with fewer bullets."
+      },
+      {
+       "op": "buck",
+       "role": "flex",
+       "gear": "Stun Grenade",
+       "also": "Throw a stun through the window if someone waits below it.",
+       "job": "Hold the second window and open the soft wall.",
+       "prep": "Drone the Break Room walls. See which one is soft.",
+       "early": "Hang beside the second window, not in it.",
+       "mid": "Enter Break Room and open the soft wall.",
+       "late": "Look into Upper Arcade through the soft wall.",
+       "say": "Soft wall is open.",
+       "alt": "sledge",
+       "swap": "Hammer the same wall from inside."
+      },
+      {
+       "op": "thatcher",
+       "role": "second",
+       "gear": "Claymore",
+       "also": "Leave the claymore at the Cafe door.",
+       "job": "Clear electronics in Cafe and the corridor.",
+       "prep": "Drone the inner side of Cafe.",
+       "early": "Scan Cafe from outside before Blitz enters.",
+       "mid": "Use the EMP on the corridor gadgets.",
+       "late": "Hold Upper Yellow from the Cafe exit.",
+       "say": "Gadgets are off.",
+       "alt": "brava",
+       "swap": "Capture the corridor gadgets instead of switching them off."
+      }
+     ],
+     "basis": "Our own beginner plan. It uses the Break Room windows and the Cafe door that the guides describe.",
+     "summary": "Two players on ropes hold the corridor from Break Room while three take Cafe and walk to Day Care.",
+     "needs": "No hard breacher. Patience on the ropes.",
+     "prep": "Drones look at Cafe, Break Room and the corridor.",
+     "early": "The rope pair breaks the windows and stays high. The others open the Cafe door.",
+     "mid": "The shield steps into the corridor when the rope pair calls it clear.",
+     "late": "Enter Day Care by the door, smoke Bunk's side, and plant.",
+     "beat": "Defenders who like to stand in the corridor.",
+     "planb": "If Cafe is full of traps, the three come to Break Room and enter there.",
+     "why": "The corridor is seen from its end and from Cafe, so defenders have to leave it.",
+     "weak": "Defenders in the bomb rooms are not touched until late.",
+     "good": "For groups who still learn how to breach together."
+    },
+    {
+     "id": "theme-park-bunk-daycare-d-no-refills",
+     "name": "No Refills",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "ranked",
+     "level": 2,
+     "evidence": "ranked",
+     "refs": [
+      "ss-bunkd"
+     ],
+     "turns": [
+      {
+       "if": "They ignore Cafe",
+       "do": "Three players turn to Upper Yellow and hold it from Bunk."
+      },
+      {
+       "if": "They bring a lot of explosives",
+       "do": "Save the nets for the shield outside Cafe."
+      }
+     ],
+     "say": [
+      "Two in Cafe, exit is held.",
+      "Roof is open, I stay in Office."
+     ],
+     "mistakes": [
+      "Peeking into Cafe again after a kill.",
+      "The Office player fighting three alone."
+     ],
+     "bans": [
+      {
+       "op": "bandit",
+       "swap": "mute",
+       "change": "Mute protects the wall from a distance but only against electronics."
+      },
+      {
+       "op": "wamai",
+       "swap": "jager",
+       "change": "ADS come back slowly, so place them behind the shield and not in front."
+      }
+     ],
+     "team": [
+      {
+       "op": "bandit",
+       "role": "deny",
+       "gear": "Barbed Wire",
+       "also": "Wire the exit from Cafe to the corridor.",
+       "job": "Protect the middle Day Care walls.",
+       "prep": "Reinforce them and put batteries on both.",
+       "early": "Stay in Day Care beside the train.",
+       "mid": "Trick the wall after the EMP.",
+       "late": "Leave to Bunk when it opens.",
+       "say": "Day Care wall is tricked.",
+       "alt": "mute",
+       "swap": "Place jammers and hold the train."
+      },
+      {
+       "op": "wamai",
+       "role": "support",
+       "gear": "Deployable Shield",
+       "also": "Stand the shield outside Cafe in the corridor.",
+       "job": "Hold the corridor from Break Room's inner side.",
+       "prep": "Put nets on the walls around the shield.",
+       "early": "Look at the Cafe exit over the shield.",
+       "mid": "Go through the soft Break Room wall when windows break.",
+       "late": "Hold the door of Upper Arcade.",
+       "say": "Nets still protect the shield.",
+       "alt": "jager",
+       "swap": "Put ADS on the floor behind the shield."
+      },
+      {
+       "op": "ela",
+       "role": "shallow",
+       "gear": "Impact Grenade",
+       "also": "Open Break Room to Upper Arcade by impact.",
+       "job": "Hold the other Cafe exit from Upper Arcade.",
+       "prep": "Stick mines at the Cafe exits.",
+       "early": "Stay in Upper Arcade by the cabinets.",
+       "mid": "Swing right after the first blast.",
+       "late": "Return to Bunk through the rotation.",
+       "say": "Mine at the Cafe exit.",
+       "alt": "lesion",
+       "swap": "Use Gu mines at the same exits."
+      },
+      {
+       "op": "solis",
+       "role": "roam",
+       "gear": "Proximity Alarm",
+       "also": "Put the alarm at Top Dragon.",
+       "job": "Watch Office and the roof hatch.",
+       "prep": "Barricade the window of Control Room.",
+       "early": "Listen in Office and scan for drones.",
+       "mid": "Come home through Upper Yellow into Bunk.",
+       "late": "Enter Bunk from the Office side.",
+       "say": "Two in Control Room.",
+       "alt": "pulse",
+       "swap": "Use the scanner on the roof and Control Room."
+      },
+      {
+       "op": "doc",
+       "role": "anchor",
+       "gear": "Bulletproof Camera",
+       "also": "Put the camera in Cafe, facing its outside door.",
+       "job": "Hold Bunk by the beds and heal.",
+       "prep": "Open the rotation between Bunk and Day Care.",
+       "early": "Watch Upper Yellow from inside Bunk.",
+       "mid": "Heal the Break Room player when he returns.",
+       "late": "Shoot through the rotation at the train.",
+       "say": "Heal is in Bunk.",
+       "alt": "thunderbird",
+       "swap": "Leave a station beside the beds."
+      }
+     ],
+     "basis": "Siege Strats reinforces the middle Day Care walls, blocks the exits of Cafe and leaves one Break Room wall soft. We keep that shape with a different five and an Office player.",
+     "summary": "Lock the Day Care walls, hold Cafe's exits from two sides, and keep one player in Office.",
+     "needs": "A good crossfire at Cafe and one independent player.",
+     "prep": "Reinforce the middle Day Care walls and the Bunk walls to Initiation Room. Open the two rotations.",
+     "early": "Upper Arcade and Break Room hold the exits. Office listens to the roof.",
+     "mid": "Fall back into the bomb rooms when the ropes and Cafe work together.",
+     "late": "Fight the plant through the rotation.",
+     "beat": "Attackers who go straight to Cafe.",
+     "planb": "If Cafe and the corridor are lost, hold Bunk and Upper Arcade and leave Day Care.",
+     "why": "Attackers in Cafe can leave only through places you already watch.",
+     "weak": "The rope players at Break Room can break the crossfire.",
+     "good": "Your first plan for this site."
+    },
+    {
+     "id": "theme-park-bunk-daycare-d-split-school",
+     "name": "Split School",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "coordinated",
+     "level": 3,
+     "evidence": "original",
+     "refs": [
+      "ss-bunk"
+     ],
+     "turns": [
+      {
+       "if": "All five come through Cafe",
+       "do": "The Office pair returns through the soft wall within seconds."
+      },
+      {
+       "if": "All five come over the roof",
+       "do": "The Cafe pair takes Upper Yellow and hits them from the side."
+      }
+     ],
+     "say": [
+      "Office holds, two here.",
+      "Closing the wall, everyone in Bunk."
+     ],
+     "mistakes": [
+      "Shooting at sounds in the soft wall before you ask.",
+      "The middle player taking part in every fight."
+     ],
+     "bans": [
+      {
+       "op": "azami",
+       "swap": "castle",
+       "change": "Castle needs a door and cannot close the wall, so reinforce it at the end of the first minute."
+      },
+      {
+       "op": "maestro",
+       "swap": "echo",
+       "change": "Yokai has to be flown to the other half, so leave one there from the start."
+      }
+     ],
+     "team": [
+      {
+       "op": "azami",
+       "role": "flex",
+       "gear": "Impact Grenade",
+       "also": "Use the impact to open a peek hole to Office.",
+       "job": "Hold the middle and close the soft wall.",
+       "prep": "Put a barrier at the Break Room side of the corridor.",
+       "early": "Stand in Upper Yellow behind it.",
+       "mid": "Help the half that calls first.",
+       "late": "Close the Bunk wall with two barriers.",
+       "say": "I hold Yellow.",
+       "alt": "castle",
+       "swap": "Use panels at the corridor doors."
+      },
+      {
+       "op": "goyo",
+       "role": "area",
+       "gear": "Bulletproof Camera",
+       "also": "Aim the camera at the Cafe door.",
+       "job": "Burn the way out of Cafe.",
+       "prep": "Put Volcáns at the exits of Cafe.",
+       "early": "Hold Cafe's exit from Day Care's door.",
+       "mid": "Shoot one when the group is behind it.",
+       "late": "Burn the train during a plant.",
+       "say": "Cafe exit burns.",
+       "alt": "smoke",
+       "swap": "Hold the same exits with gas."
+      },
+      {
+       "op": "vigil",
+       "role": "roam",
+       "gear": "Impact Grenade",
+       "also": "Make a small opening in the soft Bunk wall.",
+       "job": "Hold Office and stay off the drones.",
+       "prep": "Barricade the Control Room window and one door.",
+       "early": "Stand in Office near the Vault.",
+       "mid": "Shoot the first who drops, then leave.",
+       "late": "Come through the soft wall behind the planter.",
+       "say": "One down in Control.",
+       "alt": "caveira",
+       "swap": "Wait for the last one who drops."
+      },
+      {
+       "op": "maestro",
+       "role": "intel",
+       "gear": "Barbed Wire",
+       "also": "Wire Control Room below the hatch.",
+       "job": "See both halves through the turrets.",
+       "prep": "Set one turret in Control Room and one in Cafe.",
+       "early": "Stay in Office together with Vigil.",
+       "mid": "Call which half has the bigger group.",
+       "late": "Use the laser at the planter from Bunk.",
+       "say": "Four in Cafe.",
+       "alt": "echo",
+       "swap": "Park one Yokai in each half."
+      },
+      {
+       "op": "rook",
+       "role": "anchor",
+       "gear": "Nitro Cell",
+       "also": "Throw the Nitro Cell over the train.",
+       "job": "Hold Day Care alone for the first minute.",
+       "prep": "Drop armor in Bunk. Reinforce the front wall.",
+       "early": "Stay behind the train and listen to Cafe.",
+       "mid": "Leave to Bunk when the wall is breached.",
+       "late": "Fight the plant from beside the beds.",
+       "say": "Leaving the train.",
+       "alt": "warden",
+       "swap": "Hold Day Care and see through smoke."
+      }
+     ],
+     "basis": "Our own answer to the cross attack that Siege Strats describes over the Office half.",
+     "summary": "Hold both halves with crossing guns on Upper Yellow and move your third pair where it is needed.",
+     "needs": "Clear calls from both halves and a fast middle player.",
+     "prep": "Leave one wall from Bunk to Initiation Room soft. Reinforce Day Care's front walls.",
+     "early": "Two in Office, two at Cafe, one in Upper Yellow.",
+     "mid": "The attacked half gives ground slowly. The other half comes through the soft wall.",
+     "late": "Meet in Bunk. Close the wall with a barrier.",
+     "beat": "Teams that split into two groups themselves.",
+     "planb": "If Office is lost quickly, close the soft wall and play the normal site.",
+     "why": "Attackers expect the Office half to be empty or held by one.",
+     "weak": "Day Care has only one constant defender.",
+     "good": "Good against slow teams that drone each room."
+    },
+    {
+     "id": "theme-park-bunk-daycare-d-nap-time",
+     "name": "Nap Time",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "beginner",
+     "level": 1,
+     "evidence": "original",
+     "refs": [
+      "ss-bunkd"
+     ],
+     "turns": [
+      {
+       "if": "They open the front wall",
+       "do": "Leave the train. Hold Day Care from Bunk."
+      },
+      {
+       "if": "They open the Bunk back wall",
+       "do": "Move everybody to Day Care."
+      }
+     ],
+     "say": [
+      "Trap at the Bunk door.",
+      "Quiet, they are in Cafe."
+     ],
+     "mistakes": [
+      "Shooting at Cafe through walls and showing where you are.",
+      "Standing in the rotation during smoke."
+     ],
+     "bans": [
+      {
+       "op": "thorn",
+       "swap": "kapkan",
+       "change": "Kapkan's traps do not warn the attackers but can be shot from outside the door."
+      },
+      {
+       "op": "denari",
+       "swap": "frost",
+       "change": "Mats work behind the beds, where nobody looks down."
+      }
+     ],
+     "team": [
+      {
+       "op": "thorn",
+       "role": "area",
+       "gear": "Observation Blocker",
+       "also": "Hide the shells from drones with a blocker.",
+       "job": "Trap the doors of both rooms.",
+       "prep": "Put shells near the Bunk door and the Day Care door.",
+       "early": "Sit in Bunk beside the beds.",
+       "mid": "Shoot at the door when a shell starts.",
+       "late": "Use the last shell on the bomb.",
+       "say": "Shell at the Bunk door.",
+       "alt": "kapkan",
+       "swap": "Put traps on the door frames."
+      },
+      {
+       "op": "denari",
+       "role": "projectile",
+       "gear": "Deployable Shield",
+       "also": "Put the shield at the train.",
+       "job": "Cut the way between the door and the bomb.",
+       "prep": "Link connectors across the Day Care door side.",
+       "early": "Hold Day Care from behind the shield.",
+       "mid": "Shoot anyone who is slowed by the beam.",
+       "late": "Move a connector to the rotation.",
+       "say": "Beam in Day Care.",
+       "alt": "frost",
+       "swap": "Use mats behind the shield and the beds."
+      },
+      {
+       "op": "mute",
+       "role": "deny",
+       "gear": "Bulletproof Camera",
+       "also": "Watch Cafe through your camera when it is quiet.",
+       "job": "Protect the front walls and stop drones.",
+       "prep": "Jam the front walls and the Bunk door.",
+       "early": "Stay in Day Care with Denari.",
+       "mid": "Call it when a drone is lost.",
+       "late": "Go to Bunk through the rotation.",
+       "say": "Drone at the Bunk door.",
+       "alt": "kaid",
+       "swap": "Put claws on the front walls."
+      },
+      {
+       "op": "thunderbird",
+       "role": "support",
+       "gear": "Barbed Wire",
+       "also": "Wire the door from the corridor.",
+       "job": "Heal the players of both rooms.",
+       "prep": "Set a station next to the rotation.",
+       "early": "Stay near the station on the Bunk side.",
+       "mid": "Swap places with whoever gets hurt.",
+       "late": "Guard the rotation in the smoke.",
+       "say": "Station by the rotation.",
+       "alt": "rook",
+       "swap": "Give armor before the start and hold the rotation."
+      },
+      {
+       "op": "lesion",
+       "role": "anchor",
+       "gear": "Bulletproof Camera",
+       "also": "Put the camera in Upper Yellow.",
+       "job": "Hold Bunk and mine the corridor.",
+       "prep": "Throw mines in front of both doors.",
+       "early": "Watch the wall toward Initiation Room.",
+       "mid": "Add a mine when the alarm is gone.",
+       "late": "Shoot from Bunk at the train.",
+       "say": "Needle in the corridor.",
+       "alt": "melusi",
+       "swap": "Place Banshees at the doors instead of mines."
+      }
+     ],
+     "basis": "Our own quiet setup around the solid floor and the closed Day Care walls that Siege Strats describes.",
+     "summary": "Close the walls, trap the doors, and stay quiet in the two bomb rooms until they come.",
+     "needs": "Players who do not peek.",
+     "prep": "Reinforce the Day Care front, the Bunk back and a Break Room wall. Open the rotation.",
+     "early": "Three in Bunk, two in Day Care. No one goes into the corridor.",
+     "mid": "Listen for traps and call the door.",
+     "late": "Shoot from the other bomb room when they plant.",
+     "beat": "Fast attacks without drones.",
+     "planb": "If one room falls, wait in the other and use the rotation.",
+     "why": "There are few doors, and the floor is safe.",
+     "weak": "Attackers may take all the time they want.",
+     "good": "For new teams, and after two lost roamers in the last round."
+    }
+   ]
+  },
+  {
+   "id": "theme-park-throne-armory",
+   "name": "Throne Room and Armory",
+   "floor": "1F",
+   "rooms": [
+    "Armory",
+    "Throne Room"
+   ],
+   "overview": "This is the bunker of the map. The two bomb rooms are surrounded by corridors and rooms on the ground floor, and there is little useful play from above except one hatch. Attackers normally win the upper floor first, come down, and burn a wall from Maintenance or Barrels.",
+   "key": [
+    "The Maintenance wall. It is the main breach of the site and the place where most rounds are decided.",
+    "Barrels. Its wall is the second breach and hits the site from another side.",
+    "The Dragon door side. Two walls stand here and Lower Dragon brings people from the upper floor.",
+    "The Split doors. They join this half to Lower Yellow and to Lab.",
+    "The throne. It is the best cover for the anchor and the usual place for the plant."
+   ],
+   "attack": {
+    "mistakes": [
+     "Breaching in the first minute while roamers still own the upper floor.",
+     "Standing close behind the wall, where a Nitro Cell comes through a small hole.",
+     "Dropping through the hatch as the opening move."
+    ],
+    "counter": [
+     {
+      "if": "The Maintenance wall is electrified or jammed",
+      "do": "Work at Barrels too, so the denier has to be in two places."
+     },
+     {
+      "if": "The Split doors are closed with panels",
+      "do": "Use a frag or a breach charge, or go around by Dragon."
+     },
+     {
+      "if": "The anchor lies behind the throne",
+      "do": "Use grenades over it from the breach, then enter from the Dragon side."
+     }
+    ],
+    "plan": "Clear the upper floor, block the stairs, and then breach from Maintenance with help from Barrels. The site has many walls, so one well prepared breach is better than three weak ones.",
+    "intel": "Put drones in Maintenance and Split. They tell you if defenders fight outside the bunker or sit inside.",
+    "entry": "Gong Room is the direct ground floor entry, but it has few safe places. Cash Corridor and Top Dragon are slower and safer.",
+    "utility": "Defenders keep explosives for the space behind the breach. Make them use these early with noise and drones.",
+    "breach": "Open the Maintenance wall as wide as you can. A second line from Barrels stops the anchor from staring at one hole.",
+    "vertical": "Hold the hatch above the site so that nobody leaves, but do not build the plan on shooting down. The guides see little value in it.",
+    "flank": "The Yellow Stairs and the Split doors are the defenders' ways out and back. Put a trap on both before the breach.",
+    "time": "Give the upper floor 80 seconds. The breach itself is quick, but the plant after it needs time and smoke.",
+    "plant": "Plant behind the throne if it is clear. Otherwise plant beside the opened wall, where Maintenance can see the defuser.",
+    "post": "Stay in Maintenance and Barrels. Defenders who go to the defuser have to cross the open middle of the room.",
+    "switch": "When Maintenance is full of traps, keep one player there and open the Barrels wall with the rest.",
+    "solo": "Hold the Yellow Stairs or Split. Defenders outside the bunker lose their way home, and your team can breach in peace."
+   },
+   "defend": {
+    "walls": [
+     {
+      "what": "The Maintenance walls",
+      "why": "They are the first target in nearly every attack",
+      "who": "Kaid or Bandit with two helpers"
+     },
+     {
+      "what": "The Barrels wall",
+      "why": "It is the second line for a team with two breachers",
+      "who": "One player from Armory"
+     },
+     {
+      "what": "The two walls by the Dragon door",
+      "why": "They protect the anchor's side when Dragon is lost",
+      "who": "The Throne Room anchor"
+     }
+    ],
+    "mistakes": [
+     "Leaving one outer wall soft because everyone thought another player had it.",
+     "Fighting upstairs with three players and losing them all.",
+     "Hiding behind the throne while the hatch above is open."
+    ],
+    "adapt": [
+     {
+      "if": "They clear the upper floor",
+      "do": "Close the hatch side and bring everybody down by Dragon or Yellow."
+     },
+     {
+      "if": "They breach from Maintenance",
+      "do": "Leave the line of the hole and throw explosives behind it."
+     },
+     {
+      "if": "They come through Gong Room quickly",
+      "do": "Hold the doors from inside the bunker, not in the corridor."
+     },
+     {
+      "if": "They breach two walls at once",
+      "do": "Give up the weaker bomb room and hold the other from the rotation."
+     }
+    ],
+    "plan": "Reinforce the outer ring and use the hallways around it. Fight in Maintenance and Barrels only for time, and keep three players near the bombs.",
+    "openings": "Open a rotation between Throne Room and Armory. Make small foot holes toward the Dragon side for early damage.",
+    "hatches": "Reinforce the hatch above the site. It is the only quick way in from above.",
+    "vertical": "You can mostly ignore shots from above, but listen to the hatch. An attacker up there stops your exit.",
+    "intel": "Cameras in Maintenance and at the Dragon Stairs show the two groups that matter.",
+    "deny": "Protect the Maintenance wall first and the Barrels wall second. Attackers often have only one hard breacher.",
+    "area": "Explosives and fire behind the Maintenance wall are worth more than bullets. Nobody can hold a breach that burns.",
+    "roam": "Roam in Split, Lower Yellow and the stairs. The upper floor is fine for the first minute only.",
+    "anchor": "Anchor behind the throne with a view of the Dragon side and the Maintenance wall. A second player stays in Armory.",
+    "late": "Do not run through the breach. Throw what you have at the throne and peek from Armory.",
+    "retake": "Go in by Split and by the Dragon door together. The open middle is too dangerous for one player.",
+    "solo": "Hold the Split side. You know when people come from Yellow or from Lab, and you are close to both bombs."
+   },
+   "ops": {
+    "attack": [
+     {
+      "op": "thermite",
+      "why": "One wide hole from Maintenance is what this attack needs."
+     },
+     {
+      "op": "hibana",
+      "why": "She can open the hatch and still have pellets for the Barrels wall."
+     },
+     {
+      "op": "maverick",
+      "why": "A thin line over the wall shows the throne before the real breach."
+     },
+     {
+      "op": "buck",
+      "why": "He opens soft walls between Maintenance, Barrels and Split quickly."
+     },
+     {
+      "op": "nomad",
+      "why": "Two Airjabs close the Yellow Stairs and the Split doors."
+     }
+    ],
+    "defend": [
+     {
+      "op": "bandit",
+      "why": "He can hold the Maintenance wall by hand for a long time."
+     },
+     {
+      "op": "castle",
+      "why": "A panel on the Split doors makes the ground floor much smaller for attackers."
+     },
+     {
+      "op": "smoke",
+      "why": "The space around the throne is a small plant area that gas covers."
+     },
+     {
+      "op": "jager",
+      "why": "ADS near the breach catch the grenades that are thrown at the throne."
+     },
+     {
+      "op": "rook",
+      "why": "Armor helps a team that fights five short gunfights in a closed room."
+     }
+    ]
+   },
+   "audio": [
+    {
+     "hear": "Steps and drones in Maintenance",
+     "means": "The main breach is being prepared",
+     "do": "Get explosives ready and stay out of the wall's line."
+    },
+    {
+     "hear": "Someone on the Dragon Stairs",
+     "means": "A second group or a roamer comes down",
+     "do": "Check the door before you peek Maintenance."
+    },
+    {
+     "hear": "A shot at the hatch",
+     "means": "An attacker holds the room above",
+     "do": "Forget that exit and tell your roamers to use the stairs."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Which wall do attackers breach most often at this site?",
+     "options": [
+      "The wall toward Lockers",
+      "The wall toward Maintenance",
+      "The wall of Cafe",
+      "The wall of Storage"
+     ],
+     "right": 1,
+     "why": "The guides name the Maintenance wall as the main breach and Barrels as the second."
+    },
+    {
+     "q": "What is true about attacks from above here?",
+     "options": [
+      "The whole ceiling can be opened",
+      "There is no hatch near this site",
+      "The upper floor is closed to attackers",
+      "Apart from one hatch they are worth little"
+     ],
+     "right": 3,
+     "why": "One hatch lies above the site. Guides see little use in other vertical play."
+    },
+    {
+     "q": "Where do most teams plant after the breach?",
+     "options": [
+      "Behind the throne or beside the opened wall",
+      "In the Split corridor",
+      "In Gong Room",
+      "At the foot of the Yellow Stairs"
+     ],
+     "right": 0,
+     "why": "The throne gives cover, and the opened wall lets teammates in Maintenance watch the defuser."
+    },
+    {
+     "q": "Why does a panel on the Split doors help the defence?",
+     "options": [
+      "It closes the hatch above the site",
+      "It stops people from entering Gong Room",
+      "It cuts the corridor between the two halves of the ground floor",
+      "It protects the wall in Maintenance"
+     ],
+     "right": 2,
+     "why": "Split joins this half of the ground floor to Lower Yellow and Lab."
+    }
+   ],
+   "sense": [
+    {
+     "side": "attack",
+     "state": "The upper floor is clear. The Maintenance wall has just opened and nobody shot at you. 5 against 4, 45 seconds left. One defender was seen in Split earlier.",
+     "ask": "How do you use the hole?",
+     "options": [
+      {
+       "do": "Throw grenades at the throne, smoke the Armory side, then plant at the wall",
+       "good": "You plant where Maintenance sees you",
+       "bad": "The Split player can still come from behind",
+       "mark": 3
+      },
+      {
+       "do": "Check Split first with one player",
+       "good": "You remove the flank",
+       "bad": "The defenders get ten more seconds to prepare",
+       "mark": 2
+      },
+      {
+       "do": "Run in with four players",
+       "good": "You may overwhelm them",
+       "bad": "Silence behind a breach here usually means explosives",
+       "mark": 1
+      }
+     ],
+     "more": "Quiet defenders wait for the first bodies in the hole. Grenades and smoke let you plant without giving them that.",
+     "flip": "If your trap at Split has been broken, deal with the flank first."
+    },
+    {
+     "side": "defend",
+     "state": "You are in Armory. The Maintenance wall is open and smoke covers it. One friend is behind the throne, one is in Lower Yellow. 30 seconds left, 3 against 4.",
+     "ask": "You have one Nitro Cell. What do you do with it?",
+     "options": [
+      {
+       "do": "Keep it until you hear the defuser, then throw it there",
+       "good": "It stops the plant when it hurts most",
+       "bad": "You must stay alive for some seconds",
+       "mark": 3
+      },
+      {
+       "do": "Throw it at the hole at once",
+       "good": "It can hit someone who enters",
+       "bad": "You have nothing left for the plant",
+       "mark": 2
+      },
+      {
+       "do": "Use it to open a way to your friend in Lower Yellow",
+       "good": "You can meet him",
+       "bad": "You spend your best tool on a wall",
+       "mark": 1
+      }
+     ],
+     "more": "With 30 seconds left they must plant soon, and the plant spots are known. That is worth waiting for.",
+     "flip": "If you see feet in the smoke at the hole, throw it now."
+    }
+   ],
+   "strategies": [
+    {
+     "id": "theme-park-throne-armory-a-long-way-to-the-throne",
+     "name": "Long Way to the Throne",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "ranked",
+     "level": 2,
+     "evidence": "ranked",
+     "refs": [
+      "ss-throne",
+      "gamerant"
+     ],
+     "turns": [
+      {
+       "if": "Nobody is upstairs",
+       "do": "Leave one at the hatch and start the breach thirty seconds earlier."
+      },
+      {
+       "if": "A defender stays in Barrels",
+       "do": "Clear him before you stand at the wall."
+      }
+     ],
+     "say": [
+      "Upper floor clear, going down.",
+      "Breach in Maintenance, eyes on the throne."
+     ],
+     "mistakes": [
+      "Leaving nobody on the hatch or the Yellow Stairs.",
+      "Planting deep in Armory, out of sight of Maintenance."
+     ],
+     "bans": [
+      {
+       "op": "thermite",
+       "swap": "ace",
+       "change": "Ace opens a lower hole. Break it wider with a second device."
+      },
+      {
+       "op": "sledge",
+       "swap": "ash",
+       "change": "Ash has no hammer, so she keeps her charges for the soft walls downstairs."
+      }
+     ],
+     "team": [
+      {
+       "op": "thermite",
+       "role": "second",
+       "gear": "Smoke Grenade",
+       "also": "Smoke the Armory side after the breach.",
+       "job": "Open the Maintenance wall. Protect the charge.",
+       "prep": "Drone the wall from the throne side.",
+       "early": "Enter Cash Corridor last. Carry the defuser at first.",
+       "mid": "Go down to Maintenance and place the charge.",
+       "late": "Hold the hole while Lion plants.",
+       "say": "Charge in Maintenance.",
+       "alt": "ace",
+       "swap": "Throw two devices, one above the other."
+      },
+      {
+       "op": "sledge",
+       "role": "entry",
+       "gear": "Frag Grenade",
+       "also": "Keep both frags for the throne.",
+       "job": "Lead the clear upstairs. Open doors by hammer.",
+       "prep": "Drone Cash Corridor and Control Room.",
+       "early": "Clear Cash Corridor, Control Room and Top Dragon.",
+       "mid": "Go down Dragon Stairs with Thermite.",
+       "late": "Throw both frags behind the throne.",
+       "say": "Top Dragon is clear.",
+       "alt": "ash",
+       "swap": "Lead the clear with speed and breaching rounds."
+      },
+      {
+       "op": "lion",
+       "role": "flex",
+       "gear": "Stun Grenade",
+       "also": "Take the defuser from Thermite at the wall.",
+       "job": "Scan at the clear and at the breach.",
+       "prep": "Leave a drone in Maintenance for the breach.",
+       "early": "Follow Sledge and scan toward Office.",
+       "mid": "Scan again when the wall opens.",
+       "late": "Plant beside the wall. Stay near the hole.",
+       "say": "Scan at the breach.",
+       "alt": "finka",
+       "swap": "Boost the clear and the plant."
+      },
+      {
+       "op": "gridlock",
+       "role": "flank",
+       "gear": "Impact EMP Grenade",
+       "also": "Use the EMP on the wall if Thermite asks.",
+       "job": "Lock Yellow Stairs and hold the hatch.",
+       "prep": "Drone the Yellow Stairs and Upper Yellow.",
+       "early": "Walk through Office to Upper Yellow.",
+       "mid": "Throw Trax on the stairs and stand by the hatch.",
+       "late": "Shoot anyone who opens the hatch.",
+       "say": "Hatch is watched.",
+       "alt": "nomad",
+       "swap": "Use Airjabs on the stairs and by the hatch."
+      },
+      {
+       "op": "iq",
+       "role": "support",
+       "gear": "Claymore",
+       "also": "Leave the claymore at Gong Room.",
+       "job": "Find the wall device and the cameras.",
+       "prep": "Drone Gong Room and the corridor behind it.",
+       "early": "Stay outside Gong Room and scan.",
+       "mid": "Meet Thermite in Maintenance and clear the device.",
+       "late": "Watch Gong Room and the Dragon door.",
+       "say": "Two devices on the wall.",
+       "alt": "thatcher",
+       "swap": "Switch the device off through the wall."
+      }
+     ],
+     "basis": "Siege Strats clears the upper floor through Cash Corridor, burns the Maintenance wall and plants by the throne. The route stays, the five is our own.",
+     "summary": "Take the upper floor from Cash Corridor, close the stairs, come down and open the Maintenance wall.",
+     "needs": "A quick clear and one strong hard breach.",
+     "prep": "Drones go to Cash Corridor, Top Dragon and Maintenance.",
+     "early": "Enter by the Cash balcony with four. One player stays outside Gong Room.",
+     "mid": "Block Yellow Stairs, leave one at the hatch, and go down to Maintenance.",
+     "late": "Breach, throw explosives at the throne, and plant next to the wall.",
+     "beat": "Defenders with one or two roamers upstairs.",
+     "planb": "If the wall is denied twice, open Barrels with what is left and enter through the bigger hole.",
+     "why": "When upstairs is empty, every remaining defender is in front of you.",
+     "weak": "It uses more than half of the round before the breach.",
+     "good": "The most reliable plan for this site."
+    },
+    {
+     "id": "theme-park-throne-armory-a-two-fires",
+     "name": "Two Fires",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "coordinated",
+     "level": 3,
+     "evidence": "original",
+     "refs": [
+      "gamerant",
+      "ss-throned"
+     ],
+     "turns": [
+      {
+       "if": "Roamers appear on Yellow Stairs",
+       "do": "The Barrels group turns one gun and waits."
+      },
+      {
+       "if": "Both walls open for free",
+       "do": "Expect explosives. Wait five seconds before you enter."
+      }
+     ],
+     "say": [
+      "Barrels ready.",
+      "Maintenance ready, count down."
+     ],
+     "mistakes": [
+      "Different countdowns in each group.",
+      "Crossing in front of the other hole."
+     ],
+     "bans": [
+      {
+       "op": "hibana",
+       "swap": "thermite",
+       "change": "Thermite must be at the Barrels wall, so clear Split completely first."
+      },
+      {
+       "op": "maverick",
+       "swap": "ace",
+       "change": "Ace is faster but also louder than the torch."
+      }
+     ],
+     "team": [
+      {
+       "op": "hibana",
+       "role": "second",
+       "gear": "Stun Grenade",
+       "also": "Throw the stun through the hole.",
+       "job": "Open the site wall from Barrels.",
+       "prep": "Drone Barrels and the wall behind it.",
+       "early": "Follow Fuze through Split into Barrels.",
+       "mid": "Fire the pellets on the count.",
+       "late": "Hold Armory through the open hole.",
+       "say": "Barrels in three.",
+       "alt": "thermite",
+       "swap": "Place the charge and step into Split."
+      },
+      {
+       "op": "maverick",
+       "role": "breach",
+       "gear": "Claymore",
+       "also": "Place the claymore toward Gong Room.",
+       "job": "Open the Maintenance wall by torch.",
+       "prep": "Drone Maintenance and the doors around it.",
+       "early": "Go to Maintenance together with Kali.",
+       "mid": "Burn a wide gap at crouch height.",
+       "late": "Shoot at the throne through the gap.",
+       "say": "Gap is wide enough.",
+       "alt": "ace",
+       "swap": "Throw the device on the count."
+      },
+      {
+       "op": "kali",
+       "role": "support",
+       "gear": "Breach Charge",
+       "also": "Use the charge on a soft inner wall.",
+       "job": "Destroy the devices on both walls if possible.",
+       "prep": "Drone the site side of Maintenance.",
+       "early": "Watch the long corridor from Gong Room.",
+       "mid": "Lance the first wall, then run to the second.",
+       "late": "Hold the line past the throne.",
+       "say": "First device is gone.",
+       "alt": "thatcher",
+       "swap": "Scan and disable each wall on the call."
+      },
+      {
+       "op": "fuze",
+       "role": "clear",
+       "gear": "Smoke Grenade",
+       "also": "Smoke for the planter at Barrels.",
+       "job": "Clear Split and send charges into the site.",
+       "prep": "Drone Split and the Joint Corridor.",
+       "early": "Enter Split first and clear Barrels.",
+       "mid": "Put a cluster charge on a soft panel of the site.",
+       "late": "Plant through the hole on the Barrels side.",
+       "say": "Cluster into Armory.",
+       "alt": "zofia",
+       "swap": "Use impacts and concussions through the holes."
+      },
+      {
+       "op": "nomad",
+       "role": "flank",
+       "gear": "Stun Grenade",
+       "also": "Give the last Airjab to Barrels.",
+       "job": "Stop everyone from the upper floor.",
+       "prep": "Drone Yellow Stairs and Dragon Stairs.",
+       "early": "Put one Airjab at each of the two stairs.",
+       "mid": "Stand in Split and look both ways.",
+       "late": "Follow the planter with your back to the wall.",
+       "say": "Airjab at Dragon.",
+       "alt": "gridlock",
+       "swap": "Throw Trax at the foot of both stairs."
+      }
+     ],
+     "basis": "GameRant names both the Maintenance and the Barrels walls, and Siege Strats counts six walls that defenders must close. Two breaches at the same time are our idea.",
+     "summary": "Breach Maintenance and Barrels within five seconds and plant where fewer guns look.",
+     "needs": "Two hard breachers and two tools against denial.",
+     "prep": "Drones look at both walls from inside. Decide who breaches first.",
+     "early": "Three clear Barrels from Split. Two hold Maintenance quietly.",
+     "mid": "Remove both devices, then count down.",
+     "late": "Shoot from both holes and send the planter through the quieter one.",
+     "beat": "One denier who protects both walls.",
+     "planb": "If one breach fails, use the open one and keep shooting at the other wall.",
+     "why": "The throne covers one direction. Two holes take that cover away.",
+     "weak": "Nobody controls the upper floor, so the flank is real.",
+     "good": "Good when the enemy keeps all five players on the ground floor."
+    },
+    {
+     "id": "theme-park-throne-armory-a-front-gate-group",
+     "name": "Front Gate Group",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "beginner",
+     "level": 1,
+     "evidence": "original",
+     "refs": [
+      "gamerant",
+      "ubi-y4s4"
+     ],
+     "turns": [
+      {
+       "if": "Dragon Stairs get loud",
+       "do": "Turn the shield there and let the breacher work."
+      },
+      {
+       "if": "Maintenance is mined",
+       "do": "Clear it by drone and wait in Gong Room."
+      }
+     ],
+     "say": [
+      "Gong Room is clear.",
+      "Shield in the hole, follow me."
+     ],
+     "mistakes": [
+      "Leaving Dragon Stairs without a player.",
+      "Walking past the shield into the site."
+     ],
+     "bans": [
+      {
+       "op": "montagne",
+       "swap": "osa",
+       "change": "Osa can place her shield in the hole and still shoot."
+      },
+      {
+       "op": "striker",
+       "swap": "ace",
+       "change": "Ace saves Striker's gadget slot and has more than one charge."
+      }
+     ],
+     "team": [
+      {
+       "op": "montagne",
+       "role": "entry",
+       "gear": "Smoke Grenade",
+       "also": "Call the places of all guns.",
+       "job": "Lead into Gong Room and later through the hole.",
+       "prep": "Drone Gong Room for shields and traps.",
+       "early": "Walk in extended and stop at the first door.",
+       "mid": "Block the door from the site to Maintenance.",
+       "late": "Go through the hole and face the throne.",
+       "say": "One behind the throne.",
+       "alt": "osa",
+       "swap": "Place a clear shield in the hole."
+      },
+      {
+       "op": "striker",
+       "role": "breach",
+       "gear": "Hard Breach Charge",
+       "also": "Take the EMP as second gadget.",
+       "job": "Open the Maintenance wall. Use the hard charge.",
+       "prep": "Drone the wall for a battery.",
+       "early": "Follow Montagne closely on the way into Maintenance.",
+       "mid": "EMP first, then the hard charge.",
+       "late": "Shoot from the hole at Armory.",
+       "say": "Hard charge placed.",
+       "alt": "ace",
+       "swap": "Use his own devices and carry stuns."
+      },
+      {
+       "op": "brava",
+       "role": "support",
+       "gear": "Claymore",
+       "also": "Leave the claymore at the entrance.",
+       "job": "Capture the gadgets in and around Maintenance.",
+       "prep": "Drone the corridor behind Gong Room.",
+       "early": "Send a Kludge drone ahead of the shield.",
+       "mid": "Capture the device on the wall.",
+       "late": "Watch the hatch and the door behind.",
+       "say": "Their battery is ours.",
+       "alt": "twitch",
+       "swap": "Destroy the devices with shock drones."
+      },
+      {
+       "op": "amaru",
+       "role": "flank",
+       "gear": "Stun Grenade",
+       "also": "Stun the stairs when somebody comes.",
+       "job": "Hold Top Dragon and keep roamers away.",
+       "prep": "Drone Top Dragon from the stairs below.",
+       "early": "Hook up to the Cash Corridor balcony and walk to Top Dragon.",
+       "mid": "Hold the top of the stairs.",
+       "late": "Come down and close the Dragon door.",
+       "say": "Dragon is held from above.",
+       "alt": "deimos",
+       "swap": "Go up by the stairs and hunt."
+      },
+      {
+       "op": "ying",
+       "role": "flex",
+       "gear": "Smoke Grenade",
+       "also": "Use the smoke on the Armory side.",
+       "job": "Blind the site and plant the defuser.",
+       "prep": "Drone the corner behind the throne.",
+       "early": "Stay third in line with the defuser.",
+       "mid": "Throw a Candela through the hole.",
+       "late": "Plant beside the hole in the light.",
+       "say": "Candela in, go.",
+       "alt": "finka",
+       "swap": "Boost the entry and plant without the light."
+      }
+     ],
+     "basis": "Our own beginner plan. Ubisoft made Gong Room the main entrance in the 2019 rework, and Maintenance is near for the breach.",
+     "summary": "Enter Gong Room behind a shield, clear Maintenance, and open one wall with the team close together.",
+     "needs": "Two shields or one shield and good flashes.",
+     "prep": "Drones go to Gong Room, Maintenance and Lower Dragon.",
+     "early": "Clear the entrance slowly. One player watches Dragon Stairs.",
+     "mid": "Take Maintenance and breach the wall.",
+     "late": "Enter with the shield, smoke Armory and plant beside the hole.",
+     "beat": "Teams with several roamers upstairs.",
+     "planb": "If the breach fails, use the door on the Dragon side with both shields.",
+     "why": "The way is short and the roamers upstairs come back too late.",
+     "weak": "Defenders can come down three stairs behind you.",
+     "good": "Good in the first rounds and in Quick Match."
+    },
+    {
+     "id": "theme-park-throne-armory-d-six-walls",
+     "name": "Six Walls",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "ranked",
+     "level": 2,
+     "evidence": "ranked",
+     "refs": [
+      "ss-throned"
+     ],
+     "turns": [
+      {
+       "if": "They prepare Barrels too",
+       "do": "Kaid moves his second claw there."
+      },
+      {
+       "if": "They never come down",
+       "do": "Send one player to Lower Yellow to listen. Do not go up."
+      }
+     ],
+     "say": [
+      "Six walls and hatch are done.",
+      "Nitro over Maintenance, now."
+     ],
+     "mistakes": [
+      "Wasting reinforcements on inner walls.",
+      "Throwing both explosives at the first drone."
+     ],
+     "bans": [
+      {
+       "op": "kaid",
+       "swap": "bandit",
+       "change": "Bandit can hold one wall only. Give Barrels a jammer or a player."
+      },
+      {
+       "op": "smoke",
+       "swap": "tachanka",
+       "change": "Tachanka burns the throne side, but needs a view of the hole."
+      }
+     ],
+     "team": [
+      {
+       "op": "kaid",
+       "role": "deny",
+       "gear": "Nitro Cell",
+       "also": "Throw the Nitro Cell through the high hole.",
+       "job": "Protect the Maintenance wall and later Barrels.",
+       "prep": "Reinforce Maintenance and place the first claw.",
+       "early": "Stay beside the throne and listen to the wall.",
+       "mid": "Place the second claw where they breach next.",
+       "late": "Hold Armory and shoot through the rotation.",
+       "say": "Claw on Maintenance holds.",
+       "alt": "bandit",
+       "swap": "Put the batteries on Maintenance and stay close."
+      },
+      {
+       "op": "smoke",
+       "role": "area",
+       "gear": "Proximity Alarm",
+       "also": "Put the alarm at Gong Room.",
+       "job": "Gas the plant behind the throne.",
+       "prep": "Reinforce the two walls on the Dragon side.",
+       "early": "Stay low behind the throne and wait.",
+       "mid": "Throw one canister behind the breach.",
+       "late": "Keep two canisters for the plant.",
+       "say": "Gas at the throne.",
+       "alt": "tachanka",
+       "swap": "Bounce fire off the wall by the hole."
+      },
+      {
+       "op": "valkyrie",
+       "role": "intel",
+       "gear": "Nitro Cell",
+       "also": "Throw your Nitro Cell on Kaid's call.",
+       "job": "Give the view of Maintenance and Dragon.",
+       "prep": "Put cameras in Maintenance, Gong Room and Lower Dragon.",
+       "early": "Sit in Armory and call positions.",
+       "mid": "Call when they stand at the wall.",
+       "late": "Look at the last camera before the peek.",
+       "say": "Three at the wall.",
+       "alt": "mozzie",
+       "swap": "Use a captured drone in Maintenance."
+      },
+      {
+       "op": "ela",
+       "role": "shallow",
+       "gear": "Barbed Wire",
+       "also": "Wire the floor of Lower Dragon.",
+       "job": "Hold the Dragon side and come in late.",
+       "prep": "Mine the stairs and the Dragon door.",
+       "early": "Stand just inside the Dragon door.",
+       "mid": "Swing after a blast, then go in.",
+       "late": "Watch the Dragon door during the plant.",
+       "say": "Mine at Dragon.",
+       "alt": "kapkan",
+       "swap": "Trap the Dragon door frame and the stairs door."
+      },
+      {
+       "op": "rook",
+       "role": "anchor",
+       "gear": "Impact Grenade",
+       "also": "Make the rotation and the high holes.",
+       "job": "Hold Armory. Give armor to all.",
+       "prep": "Drop armor and reinforce the Barrels wall.",
+       "early": "Watch the Split side from Armory.",
+       "mid": "Turn to Barrels when Kaid moves.",
+       "late": "Fight the plant from the rotation.",
+       "say": "Armor in Armory.",
+       "alt": "doc",
+       "swap": "Heal the outer players when they return."
+      }
+     ],
+     "basis": "Siege Strats counts six outer walls and the hatch, and uses holes for explosives over the breach. The operators and positions are ours.",
+     "summary": "Close the whole ring, deny Maintenance, and answer the breach with explosives instead of bullets.",
+     "needs": "Discipline with the reinforcements. Six walls and one hatch leave little for anything else.",
+     "prep": "Close all six walls and the hatch. Open the rotation and two high throwing holes.",
+     "early": "Three stay inside. One plays Split, one plays Lower Dragon.",
+     "mid": "The outer players come in when the stairs are lost.",
+     "late": "Explosives at the hole, gas at the throne.",
+     "beat": "Teams with one hard breacher and little utility.",
+     "planb": "If Maintenance opens early, hold Armory and leave the throne alone.",
+     "why": "Attackers need a hole, and every hole has something waiting behind it.",
+     "weak": "Two breaches at the same time cannot both be answered.",
+     "good": "Your first plan for this site."
+    },
+    {
+     "id": "theme-park-throne-armory-d-corridor-kings",
+     "name": "Corridor Kings",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "coordinated",
+     "level": 3,
+     "evidence": "original",
+     "refs": [],
+     "turns": [
+      {
+       "if": "They trap the stairs",
+       "do": "Break one trap by noise and use the other way."
+      },
+      {
+       "if": "They come only from Barrels",
+       "do": "Both roamers meet in Lower Yellow."
+      }
+     ],
+     "say": [
+      "Three with their backs to Dragon.",
+      "Go, both sides."
+     ],
+     "mistakes": [
+      "Attacking before the breach starts.",
+      "Roaming up to Cafe and arriving too late."
+     ],
+     "bans": [
+      {
+       "op": "oryx",
+       "swap": "vigil",
+       "change": "Vigil avoids drones better but cannot break soft walls."
+      },
+      {
+       "op": "mira",
+       "swap": "maestro",
+       "change": "Maestro shows Maintenance by turret but does not protect the wall."
+      }
+     ],
+     "team": [
+      {
+       "op": "oryx",
+       "role": "roam",
+       "gear": "Barbed Wire",
+       "also": "Wire Lower Yellow before you leave.",
+       "job": "Break into Maintenance from the side.",
+       "prep": "Find a soft wall near Maintenance.",
+       "early": "Hide at the foot of Yellow Stairs.",
+       "mid": "Dash through the wall when they breach.",
+       "late": "Leave by Dragon and come back.",
+       "say": "Coming through the wall.",
+       "alt": "vigil",
+       "swap": "Walk around quietly and shoot first."
+      },
+      {
+       "op": "caveira",
+       "role": "flex",
+       "gear": "Observation Blocker",
+       "also": "Block the drone view in Joint Corridor.",
+       "job": "Take the flank guard of the attackers.",
+       "prep": "Open the way from Armory to Split.",
+       "early": "Wait in Split and make no sound.",
+       "mid": "Hit the guard when the wall burns.",
+       "late": "Stay behind them until the end.",
+       "say": "Guard is down.",
+       "alt": "skopos",
+       "swap": "Keep one shell in Split and one inside."
+      },
+      {
+       "op": "mira",
+       "role": "anchor",
+       "gear": "Nitro Cell",
+       "also": "Throw the Nitro Cell at the hole.",
+       "job": "See the breach side without a peek.",
+       "prep": "Put a mirror toward Maintenance and one toward Barrels.",
+       "early": "Stay in Throne Room behind the mirror.",
+       "mid": "Call the moment when they look at the wall.",
+       "late": "Leave the mirror and hold the rotation.",
+       "say": "They look at the wall, go.",
+       "alt": "maestro",
+       "swap": "Use a turret in Maintenance instead of a mirror."
+      },
+      {
+       "op": "mute",
+       "role": "deny",
+       "gear": "Bulletproof Camera",
+       "also": "Watch Gong Room through your camera.",
+       "job": "Protect the Maintenance wall and stop drones.",
+       "prep": "Jam the wall and the Dragon door.",
+       "early": "Stay in Armory near the wall.",
+       "mid": "Replace a lost jammer only once.",
+       "late": "Hold Armory with your shotgun or SMG.",
+       "say": "One jammer left.",
+       "alt": "kaid",
+       "swap": "Use claws on the wall and hold Armory."
+      },
+      {
+       "op": "thunderbird",
+       "role": "support",
+       "gear": "Deployable Shield",
+       "also": "Put the shield at the throne.",
+       "job": "Hold the throne and heal the returning player.",
+       "prep": "Set the station in a corner of Armory.",
+       "early": "Watch the hatch above the site.",
+       "mid": "Cover the door that the roamers use.",
+       "late": "Fight for the throne until help arrives.",
+       "say": "Station in Armory.",
+       "alt": "doc",
+       "swap": "Heal the roamers by hand when they return."
+      }
+     ],
+     "basis": "Our own active plan. The site is surrounded by corridors, so defenders can walk around the attackers as well.",
+     "summary": "Two roamers circle through Split, Lower Yellow and Dragon while three keep the ring closed.",
+     "needs": "Roamers with good timing and a team that calls the breach.",
+     "prep": "Reinforce the ring. Leave a way from Armory to Split for your own team.",
+     "early": "The roamers stay on the stairs and leave when a drone sees them.",
+     "mid": "When attackers stand in Maintenance, come from Dragon and Split together.",
+     "late": "One returns inside, the other stays behind the attackers.",
+     "beat": "Groups that forget the stairs.",
+     "planb": "If one roamer dies, the other goes inside by Split.",
+     "why": "At the wall the attackers look at the site and not at the corridor.",
+     "weak": "Airjabs, claymores and Trax make the way back hard.",
+     "good": "Good if they breached without a flank guard before."
+    },
+    {
+     "id": "theme-park-throne-armory-d-castle-gates",
+     "name": "Castle Gates",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "beginner",
+     "level": 1,
+     "evidence": "original",
+     "refs": [
+      "ss-labd",
+      "gamerant"
+     ],
+     "turns": [
+      {
+       "if": "They destroy the Split panel",
+       "do": "One player from Barrels turns to that door."
+      },
+      {
+       "if": "The hatch is opened",
+       "do": "Leave the throne until it is quiet again."
+      }
+     ],
+     "say": [
+      "Split is still closed.",
+      "Maintenance is open, fire first."
+     ],
+     "mistakes": [
+      "Opening your own panel to look outside.",
+      "All five behind the throne."
+     ],
+     "bans": [
+      {
+       "op": "castle",
+       "swap": "azami",
+       "change": "Azami closes a part of the Split doors and can fill new holes."
+      },
+      {
+       "op": "goyo",
+       "swap": "smoke",
+       "change": "Use gas at the hole and keep one canister for the throne."
+      }
+     ],
+     "team": [
+      {
+       "op": "castle",
+       "role": "support",
+       "gear": "Proximity Alarm",
+       "also": "Put the alarm in Lower Yellow.",
+       "job": "Close Split and the Dragon door.",
+       "prep": "Put panels on both and keep one for repair.",
+       "early": "Hold Armory and listen to Split.",
+       "mid": "Replace the broken panel if it is safe.",
+       "late": "Watch the last door that is still closed.",
+       "say": "Split panel is hit.",
+       "alt": "azami",
+       "swap": "Use barriers in the same doors."
+      },
+      {
+       "op": "goyo",
+       "role": "area",
+       "gear": "Bulletproof Camera",
+       "also": "Watch Maintenance through your camera from inside.",
+       "job": "Burn the first people behind the breach.",
+       "prep": "Set a Volcán at the wall and one at the throne.",
+       "early": "Stay in Throne Room away from the wall.",
+       "mid": "Shoot the first shield when the wall opens.",
+       "late": "Burn the plant with the second.",
+       "say": "Wall side burns.",
+       "alt": "smoke",
+       "swap": "Throw gas at the hole when it opens."
+      },
+      {
+       "op": "jager",
+       "role": "flex",
+       "gear": "Observation Blocker",
+       "also": "Hide the throne side from drones.",
+       "job": "Stop the grenades meant for the throne.",
+       "prep": "Put ADS by the wall and the throne.",
+       "early": "Hold the Barrels wall from Armory.",
+       "mid": "Move an empty ADS to the rotation.",
+       "late": "Shoot at the planter from the rotation.",
+       "say": "ADS at the throne is empty.",
+       "alt": "wamai",
+       "swap": "Use nets above the throne instead of ADS."
+      },
+      {
+       "op": "frost",
+       "role": "shallow",
+       "gear": "Deployable Shield",
+       "also": "Put the shield inside the Dragon door.",
+       "job": "Protect the Dragon side by mats.",
+       "prep": "Set mats at the Dragon door and below the hatch.",
+       "early": "Hold the Dragon door from the throne.",
+       "mid": "Check a mat only with help.",
+       "late": "Go to Armory. Leave the mats.",
+       "say": "Mat under the hatch.",
+       "alt": "thorn",
+       "swap": "Put shells in the same places."
+      },
+      {
+       "op": "doc",
+       "role": "anchor",
+       "gear": "Barbed Wire",
+       "also": "Wire the floor behind the Maintenance wall.",
+       "job": "Hold the throne and heal the others.",
+       "prep": "Reinforce the Maintenance wall with Castle.",
+       "early": "Stay behind the throne. Listen above.",
+       "mid": "Heal those who were hit at the hole.",
+       "late": "Fight from Armory at the end.",
+       "say": "Healing at the throne.",
+       "alt": "rook",
+       "swap": "Give armor and stay at the throne."
+      }
+     ],
+     "basis": "Siege Strats uses armor panels on the Split doors for the neighbouring site. We use the same door for a simple defence here.",
+     "summary": "Close Split and the Dragon door with gadgets, reinforce the ring, and let the attackers come through Maintenance only.",
+     "needs": "Everyone stays inside after the first thirty seconds.",
+     "prep": "Castle closes Split. All reinforce the ring from Maintenance to Barrels.",
+     "early": "Two look at Maintenance, two at Dragon, one at Barrels.",
+     "mid": "Use nets and fire when the wall opens.",
+     "late": "Everybody fights for the throne from Armory.",
+     "beat": "Attackers who search for an open door.",
+     "planb": "If Dragon opens as well, all move to Armory.",
+     "why": "There is only one direction to think about.",
+     "weak": "No one knows what happens outside the ring.",
+     "good": "Good for beginners and for a last round lead."
+    }
+   ]
+  },
+  {
+   "id": "theme-park-lab-storage",
+   "name": "Lab and Storage",
+   "floor": "1F",
+   "rooms": [
+    "Lab",
+    "Storage"
+   ],
+   "overview": "Lab and Storage lie on the ground floor, on the side of the arcade. Storage has a window that attackers can climb through, and part of its ceiling can be opened from Cafe and Upper Arcade. Lab looks toward Barrels and Split through long walls, so the site is pulled in two directions.",
+   "key": [
+    "The Storage window. It is an entry, a plant spot and an escape for the attackers.",
+    "Cafe and Upper Arcade above Storage. Their floors can be opened over the corner and over the window.",
+    "The Barrels walls. One opened wall gives a view through the double door of Lab.",
+    "The Lab walls toward Split and Lower Yellow. There are four of them, and they decide how much of Lab is safe.",
+    "The Lab and Storage rotation. Without it, the Storage player has to use the window side."
+   ],
+   "attack": {
+    "mistakes": [
+     "Climbing through the window before anybody has looked at the back of Storage.",
+     "Opening the floor and leaving Arcade Stairs open behind you.",
+     "Standing in the open Barrels wall for a long time."
+    ],
+    "counter": [
+     {
+      "if": "The window has traps or a barricade with panels",
+      "do": "Clear it from above through the floor of Upper Arcade."
+     },
+     {
+      "if": "Someone shoots up through the Cafe floor",
+      "do": "Move often and make small holes first. Then drop an explosive."
+     },
+     {
+      "if": "The Split doors are closed by panels",
+      "do": "Use Barrels, or leave the ground floor and play the window."
+     }
+    ],
+    "plan": "Take Cafe and Upper Arcade first and open the floors over Storage. Then use the window or the Barrels wall, whichever the defenders stop watching.",
+    "intel": "Drone Cafe and Upper Arcade before you climb. An upstairs defender is the main problem for the whole plan.",
+    "entry": "The Storage window needs cover from above or from outside. The window of Arcade Toilet is the second way in on this side.",
+    "utility": "Drop explosives through the ceiling into the back of Storage. Keep smoke for the line between Lab and the window.",
+    "breach": "The Barrels wall opens the longest view on this site. You need it more for shooting than for walking in.",
+    "vertical": "Open the Cafe floor over the back part of Storage and the Upper Arcade floor over the window. One corner of Storage stays safe from above, so check it by drone.",
+    "flank": "Lockers, Arcade Stairs and Lower Yellow all lead behind you. The player on the window needs a friend who looks at Lockers.",
+    "time": "Upstairs should be clear with 1:40 left and the floor open with 1:10. The window plant itself is quick.",
+    "plant": "Plant in Storage just inside the window. You can leave the building at once and cover the defuser from outside.",
+    "post": "One player stays outside the window and one above in Upper Arcade. A third looks through the Barrels wall into Lab.",
+    "switch": "If the upper floor is held by three, use Barrels and Split. The ground floor then has only two defenders.",
+    "solo": "Take Upper Arcade and open the floor over the window. Even a random team will use the window when it is free."
+   },
+   "defend": {
+    "walls": [
+     {
+      "what": "The two Barrels walls",
+      "why": "They stop the long view through Lab's double door",
+      "who": "Bandit, Kaid or Mute"
+     },
+     {
+      "what": "The Lab walls toward Split and Lower Yellow",
+      "why": "They give the anchor a closed back",
+      "who": "Everyone who starts in Lab"
+     },
+     {
+      "what": "The two middle Day Care walls upstairs, if you defend the upper floor",
+      "why": "They make Cafe harder to use as an attacking room",
+      "who": "The upstairs player and one helper"
+     }
+    ],
+    "mistakes": [
+     "Giving up Cafe and Upper Arcade without a single shot or trap.",
+     "Standing in the middle of Storage after the ceiling has been opened.",
+     "Holding the window from the outside line, where a rope or a player on the ground sees you."
+    ],
+    "adapt": [
+     {
+      "if": "They open the Cafe floor",
+      "do": "Move to the back corner or to Lab and leave the middle free."
+     },
+     {
+      "if": "They climb in through the window",
+      "do": "Trap them between Lab and the back corner. Do not both peek at once."
+     },
+     {
+      "if": "They open Barrels",
+      "do": "Leave the double door line and hold Lab from the side."
+     },
+     {
+      "if": "They come through Arcade Toilet",
+      "do": "Close the way from Lockers and keep the rotation to Lab."
+     }
+    ],
+    "plan": "Contest the rooms above Storage, close Barrels, and make the window dangerous. Lab is the place to fall back to.",
+    "openings": "Open Lab to Storage in two places. One of them should let you jump away from the window side.",
+    "hatches": "The hatches around Barrels and Split belong to the way home for upstairs players. Close them when nobody needs them.",
+    "vertical": "Attackers want to stand in Cafe and Upper Arcade. You can shoot up at them too, but only from a spot you can leave.",
+    "intel": "Put one camera outside near the Storage window and one in Cafe.",
+    "deny": "Protect the two Barrels walls first. Without them the attackers cannot look through Lab.",
+    "area": "Use gas, traps or mines at the Storage window. Attackers have to climb in slowly and land in one place.",
+    "roam": "One player lives in Cafe, Day Care or Upper Arcade and comes home by Yellow Stairs or Arcade Stairs.",
+    "anchor": "Anchor in the back corner of Storage that cannot be seen from above, or in Lab beside the rotation.",
+    "late": "Expect the plant at the window. Hit it from Lab with explosives and send one player to Lockers.",
+    "retake": "Come from Lab and Lockers together. Do not run to the window alone, because the attackers wait outside.",
+    "solo": "Take Upper Arcade for the first minute. Your calls tell the team whether the floor or the wall comes first."
+   },
+   "ops": {
+    "attack": [
+     {
+      "op": "buck",
+      "why": "He opens the Cafe floor and the Upper Arcade floor with one weapon."
+     },
+     {
+      "op": "sledge",
+      "why": "Frags through his own holes clear the back of Storage."
+     },
+     {
+      "op": "ram",
+      "why": "One BU-GI in Cafe cuts a strip over the Storage corner."
+     },
+     {
+      "op": "ash",
+      "why": "She can open the floor from the door and is quick through Upper Arcade."
+     },
+     {
+      "op": "hibana",
+      "why": "She opens a Barrels wall from Split while others are upstairs."
+     }
+    ],
+    "defend": [
+     {
+      "op": "castle",
+      "why": "Panels on the Split doors and the window slow both directions."
+     },
+     {
+      "op": "pulse",
+      "why": "He finds people in Cafe and Upper Arcade through the ceiling."
+     },
+     {
+      "op": "kapkan",
+      "why": "The Storage window frame is one of the best trap places on the map."
+     },
+     {
+      "op": "vigil",
+      "why": "He can stay upstairs near Day Care without being found by drones."
+     },
+     {
+      "op": "noor",
+      "why": "His fire goes through soft surfaces and reaches attackers behind the window wall."
+     }
+    ]
+   },
+   "audio": [
+    {
+     "hear": "Shots or a hammer above Storage",
+     "means": "Attackers own Cafe or Upper Arcade",
+     "do": "Move to the safe corner or Lab before the floor opens."
+    },
+    {
+     "hear": "Glass outside Storage",
+     "means": "Someone looks in or prepares the window plant",
+     "do": "Watch the window from the side and warn Lab."
+    },
+    {
+     "hear": "A blast on the Barrels side",
+     "means": "The long view into Lab may open",
+     "do": "Leave the double door line first, then answer."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Which rooms lie above parts of Storage?",
+     "options": [
+      "Office and Waiting Room",
+      "Control Room and Cash Corridor",
+      "Cafe and Upper Arcade",
+      "Bunk and Initiation Room"
+     ],
+     "right": 2,
+     "why": "Their floors can be opened over the corner and over the window of Storage."
+    },
+    {
+     "q": "Why is the Storage window a popular plant spot?",
+     "options": [
+      "The planter can leave the building and guard the defuser from outside",
+      "The window cannot be shot through",
+      "It is the only place in Storage where planting is allowed",
+      "The alarm is quieter there"
+     ],
+     "right": 0,
+     "why": "Attackers outside can see the plant and do not have to stay in the room."
+    },
+    {
+     "q": "What does an opened Barrels wall give the attackers?",
+     "options": [
+      "A hatch into Cafe",
+      "A short way to the roof",
+      "Control over the Dragon Stairs",
+      "A long view through the double door of Lab"
+     ],
+     "right": 3,
+     "why": "The Barrels walls face Lab's double door, so one opening shows much of the site."
+    },
+    {
+     "q": "The ceiling above Storage is open. Where can one defender still stay in that room?",
+     "options": [
+      "In the middle, next to the bomb",
+      "In the back corner that the upper rooms do not cover",
+      "Directly under the window",
+      "Nowhere, the room is lost"
+     ],
+     "right": 1,
+     "why": "The guides describe a back corner of Storage that is not exposed from above."
+    }
+   ],
+   "sense": [
+    {
+     "side": "attack",
+     "state": "You hold Cafe and Upper Arcade and the floor is open. Your drone sees nobody in Storage except that the back corner is hidden. 4 against 4, 50 seconds left. The planter waits outside the window.",
+     "ask": "What do you do about the corner?",
+     "options": [
+      {
+       "do": "Drop a frag or shoot toward the corner, then plant",
+       "good": "It moves the defender or reveals him",
+       "bad": "It uses your last explosive",
+       "mark": 3
+      },
+      {
+       "do": "Smoke the line to Lab and plant at once",
+       "good": "You save time and stay close to the exit",
+       "bad": "A defender in the corner is a few steps away",
+       "mark": 2
+      },
+      {
+       "do": "Drop down and clear the corner yourself",
+       "good": "You get certainty",
+       "bad": "You land in a room with one known hiding place and lose the floor position",
+       "mark": 1
+      }
+     ],
+     "more": "The corner is the only place you cannot see. One explosive answers the question while you stay safe above.",
+     "flip": "Without explosives, plant with smoke and let the player above listen."
+    },
+    {
+     "side": "defend",
+     "state": "You are upstairs in Upper Arcade. Three attackers entered Cafe. Your team has one player in Storage and two in Lab. 1:35 left, 5 against 5, and your fifth player is in Barrels.",
+     "ask": "How long do you stay?",
+     "options": [
+      {
+       "do": "Shoot once at the Cafe exit, then go down Arcade Stairs",
+       "good": "You cost them time and stay alive",
+       "bad": "They will open the floor soon after",
+       "mark": 3
+      },
+      {
+       "do": "Stay in the room and defend the floor over the window",
+       "good": "They cannot open both floors",
+       "bad": "You fight three players without help",
+       "mark": 2
+      },
+      {
+       "do": "Leave at once without a shot",
+       "good": "You are safe",
+       "bad": "They start on the floor ten seconds earlier",
+       "mark": 1
+      }
+     ],
+     "more": "You are there for time and information. One contact gives both, and the second one often costs your life.",
+     "flip": "If only one attacker is in Cafe, stay and fight for the room."
+    }
+   ],
+   "strategies": [
+    {
+     "id": "theme-park-lab-storage-a-two-floors-one-window",
+     "name": "Two Floors, One Window",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "ranked",
+     "level": 2,
+     "evidence": "ranked",
+     "refs": [
+      "ss-lab",
+      "gamerant"
+     ],
+     "turns": [
+      {
+       "if": "Upstairs has two defenders",
+       "do": "Take your time and use both flashes there. The floor can wait."
+      },
+      {
+       "if": "Storage is empty",
+       "do": "Plant fast and watch Lab and Lockers."
+      }
+     ],
+     "say": [
+      "Floor over the window is open.",
+      "Corner is clear, climb in."
+     ],
+     "mistakes": [
+      "Cutting the floor where you want to stand later.",
+      "Nobody outside to cover the defuser."
+     ],
+     "bans": [
+      {
+       "op": "buck",
+       "swap": "sledge",
+       "change": "Sledge opens the same floors but has to stand over each hole."
+      },
+      {
+       "op": "ram",
+       "swap": "flores",
+       "change": "Flores can blow single holes and clear traps, but not a long strip."
+      }
+     ],
+     "team": [
+      {
+       "op": "buck",
+       "role": "vertical",
+       "gear": "Claymore",
+       "also": "Leave the claymore at the top of Arcade Stairs.",
+       "job": "Open the floor of Upper Arcade over the window.",
+       "prep": "Drone the window side of Storage.",
+       "early": "Enter Cafe second and turn to Upper Arcade.",
+       "mid": "Shoot a gap above the window.",
+       "late": "Watch the window from above during the plant.",
+       "say": "Window is open from above.",
+       "alt": "sledge",
+       "swap": "Hammer the holes and keep a frag."
+      },
+      {
+       "op": "ram",
+       "role": "support",
+       "gear": "Stun Grenade",
+       "also": "Throw a stun into Day Care before the clear.",
+       "job": "Open the Cafe floor over the back of Storage.",
+       "prep": "Drone Cafe and the way to Day Care.",
+       "early": "Enter Cafe behind Jackal. Stay near the wall.",
+       "mid": "Send a BU-GI over the corner.",
+       "late": "Shoot at steps in Storage from above.",
+       "say": "Breacher over the corner.",
+       "alt": "flores",
+       "swap": "Blow holes with Rateros in the same place."
+      },
+      {
+       "op": "jackal",
+       "role": "entry",
+       "gear": "Frag Grenade",
+       "also": "Drop the frag through the hole at the end.",
+       "job": "Clear Cafe, Day Care and Upper Arcade.",
+       "prep": "Drone Day Care and the train.",
+       "early": "Go first through the Cafe door.",
+       "mid": "Track the defender who left upstairs.",
+       "late": "Hold Upper Yellow against late help.",
+       "say": "Tracks go down Arcade Stairs.",
+       "alt": "deimos",
+       "swap": "Mark the upstairs player and hunt him."
+      },
+      {
+       "op": "capitao",
+       "role": "flex",
+       "gear": "Hard Breach Charge",
+       "also": "Keep the hard charge for a Barrels wall.",
+       "job": "Cover the planter with smoke and fire.",
+       "prep": "Drone Arcade Toilet and then Lockers.",
+       "early": "Hold the outside near the Storage window.",
+       "mid": "Burn the corner that nobody can see.",
+       "late": "Smoke the line from Lab and plant.",
+       "say": "Smoke in Storage, climbing.",
+       "alt": "glaz",
+       "swap": "Smoke by hand and shoot through it."
+      },
+      {
+       "op": "osa",
+       "role": "flank",
+       "gear": "Claymore",
+       "also": "Put the claymore below the Arcade Toilet window.",
+       "job": "Hold the Storage window with a clear shield.",
+       "prep": "Drone the ground outside for runouts.",
+       "early": "Stand outside and wait for the floor.",
+       "mid": "Set the shield in the window frame.",
+       "late": "Cover the planter and then the defuser.",
+       "say": "Shield in the window.",
+       "alt": "blackbeard",
+       "swap": "Hold the window with your shield up."
+      }
+     ],
+     "basis": "Siege Strats takes Cafe, Day Care and Upper Arcade, opens both floors, and plants at the Storage window. We use our own five and a simpler end.",
+     "summary": "Clear the arcade side upstairs, open the floor over the corner and over the window, and plant just inside.",
+     "needs": "Two players with good floor damage and one who stays outside.",
+     "prep": "Drones go to Cafe, Upper Arcade and Storage.",
+     "early": "Three enter Cafe and clear Day Care and Upper Arcade. Two hold the outside.",
+     "mid": "Open both floors. Close Arcade Stairs.",
+     "late": "Smoke the line to Lab and plant at the window.",
+     "beat": "Defenders who stand in Storage and trust the reinforced walls.",
+     "planb": "If the upper floor is lost, open Barrels and shoot through Lab while one player tries the window.",
+     "why": "The defenders in Storage are seen from above and from outside.",
+     "weak": "One corner stays safe for them, and Lab can throw explosives at the window.",
+     "good": "The strongest plan for this site if your team can clear upstairs."
+    },
+    {
+     "id": "theme-park-lab-storage-a-barrel-roll",
+     "name": "Barrel Roll",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "coordinated",
+     "level": 3,
+     "evidence": "original",
+     "refs": [
+      "ss-lab",
+      "ss-labd"
+     ],
+     "turns": [
+      {
+       "if": "The wall is clawed",
+       "do": "Use IQ on the claw first and breach after that."
+      },
+      {
+       "if": "Lab is empty",
+       "do": "Walk in and hold the rotation instead of the window."
+      }
+     ],
+     "say": [
+      "Lab is pinned, go for the window.",
+      "Split is closed."
+     ],
+     "mistakes": [
+      "Everybody looking through the same hole.",
+      "Forgetting the player who comes down Yellow Stairs."
+     ],
+     "bans": [
+      {
+       "op": "ace",
+       "swap": "maverick",
+       "change": "Maverick burns a long line at head height, which is enough for this plan."
+      },
+      {
+       "op": "rauora",
+       "swap": "gridlock",
+       "change": "Trax slow people at the Split doors but do not stop shots."
+      }
+     ],
+     "team": [
+      {
+       "op": "ace",
+       "role": "second",
+       "gear": "Stun Grenade",
+       "also": "Throw a stun into Lab after the breach.",
+       "job": "Open one Barrels wall toward Lab.",
+       "prep": "Drone the wall and the double door behind it.",
+       "early": "Enter Gong Room and go to Barrels.",
+       "mid": "Throw the device after IQ calls.",
+       "late": "Hold the long view through Lab.",
+       "say": "One wall is enough, open now.",
+       "alt": "maverick",
+       "swap": "Burn a long line instead of a door."
+      },
+      {
+       "op": "iq",
+       "role": "support",
+       "gear": "Frag Grenade",
+       "also": "Throw a frag through the hole into Lab.",
+       "job": "Clear the devices on the Barrels side.",
+       "prep": "Drone Barrels and look for traps.",
+       "early": "Scan Barrels from the corridor first.",
+       "mid": "Shoot the claw or call its place.",
+       "late": "Watch Lower Yellow while Ace holds the hole.",
+       "say": "Claw is above the wall.",
+       "alt": "twitch",
+       "swap": "Shoot the device by shock drone."
+      },
+      {
+       "op": "rauora",
+       "role": "clear",
+       "gear": "Smoke Grenade",
+       "also": "Smoke the double door before the plant.",
+       "job": "Close Split so Barrels is safe.",
+       "prep": "Drone the Split doors. Look for panels.",
+       "early": "Clear Split side by side with IQ.",
+       "mid": "Fire a panel into the Split door.",
+       "late": "Close the Lab side with a second panel.",
+       "say": "Split panel is up.",
+       "alt": "gridlock",
+       "swap": "Throw Trax in the Split corridor."
+      },
+      {
+       "op": "grim",
+       "role": "intel",
+       "gear": "Claymore",
+       "also": "Leave the claymore at Arcade Stairs.",
+       "job": "Mark defenders in Storage from above.",
+       "prep": "Drone Upper Arcade and its window.",
+       "early": "Enter Upper Arcade by its window.",
+       "mid": "Send a hive down when Ace opens the wall.",
+       "late": "Stay above and guard the stairs.",
+       "say": "One marked in the corner.",
+       "alt": "dokkaebi",
+       "swap": "Call the phones and listen above Storage."
+      },
+      {
+       "op": "nokk",
+       "role": "entry",
+       "gear": "Impact EMP Grenade",
+       "also": "Throw the EMP at the window for traps.",
+       "job": "Enter by the Storage window and plant.",
+       "prep": "Drone Storage and its back corner.",
+       "early": "Wait outside the window without being seen.",
+       "mid": "Climb in after the first shots in Lab.",
+       "late": "Plant at the window and jump out.",
+       "say": "In Storage, planting.",
+       "alt": "iana",
+       "swap": "Check the corner by hologram and then climb."
+      }
+     ],
+     "basis": "Siege Strats explains that one opened Barrels wall shows the whole site and that defenders protect it. We build a ground floor attack on that view.",
+     "summary": "Own Split and Barrels, open one wall toward Lab, and plant from the window while Lab is pinned.",
+     "needs": "A hard breacher, a door closer, and one player at the window.",
+     "prep": "Drones go to Barrels, Split and Lab.",
+     "early": "Three enter through Gong Room and clear Barrels. One climbs to Upper Arcade, one waits outside.",
+     "mid": "Open the wall, then block the Split side.",
+     "late": "Pin Lab, close its door, and plant at the window.",
+     "beat": "Defenders who send two players upstairs.",
+     "planb": "If Barrels cannot be opened, go through the Split doors behind a bulletproof panel.",
+     "why": "Lab players cannot help Storage without crossing the open view.",
+     "weak": "The group in Barrels has several corridors at its back.",
+     "good": "Good when you see two or more defenders above Storage."
+    },
+    {
+     "id": "theme-park-lab-storage-a-arcade-tickets",
+     "name": "Arcade Tickets",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "beginner",
+     "level": 1,
+     "evidence": "original",
+     "refs": [
+      "ss-lab",
+      "gamerant"
+     ],
+     "turns": [
+      {
+       "if": "A shot comes from above",
+       "do": "Move to the wall side and send one player up Arcade Stairs."
+      },
+      {
+       "if": "The Storage window is trapped",
+       "do": "Enter by Arcade Toilet only."
+      }
+     ],
+     "say": [
+      "Lockers is clear.",
+      "Everyone in Storage, smoke Lab."
+     ],
+     "mistakes": [
+      "Jumping through a window that no drone has seen.",
+      "Standing at the outside wall in a line."
+     ],
+     "bans": [
+      {
+       "op": "twitch",
+       "swap": "thatcher",
+       "change": "Thatcher switches traps off but cannot destroy Kapkan's traps."
+      },
+      {
+       "op": "zofia",
+       "swap": "ash",
+       "change": "Ash enters faster but has no concussion for Lockers."
+      }
+     ],
+     "team": [
+      {
+       "op": "zofia",
+       "role": "entry",
+       "gear": "Claymore",
+       "also": "Put the claymore at Arcade Entrance.",
+       "job": "Lead through Arcade Entrance and Lockers.",
+       "prep": "Drone Lockers and the first corner.",
+       "early": "Fire a concussion into Lockers and walk in.",
+       "mid": "Clear Arcade Toilet. Wait for the window player.",
+       "late": "Hold the door from Storage to Lab.",
+       "say": "Lockers done, going to Storage.",
+       "alt": "ash",
+       "swap": "Go in fast after a drone."
+      },
+      {
+       "op": "twitch",
+       "role": "support",
+       "gear": "Smoke Grenade",
+       "also": "Smoke the Lab side of the plant.",
+       "job": "Clear the traps on windows and doors.",
+       "prep": "Send a shock drone to the Storage window.",
+       "early": "Destroy the traps in Arcade Toilet.",
+       "mid": "Drive the last drone into Lab.",
+       "late": "Plant in Storage just inside the window.",
+       "say": "Window trap is gone.",
+       "alt": "thatcher",
+       "swap": "Switch off electronics and drone for the rest."
+      },
+      {
+       "op": "blackbeard",
+       "role": "second",
+       "gear": "Frag Grenade",
+       "also": "Throw the frag into the back corner.",
+       "job": "Hold the Storage window from outside.",
+       "prep": "Drone the back corner of Storage.",
+       "early": "Break the window and hold it from the side.",
+       "mid": "Shoot at people who run to Lab.",
+       "late": "Climb in after Zofia and watch the corner.",
+       "say": "Corner is empty.",
+       "alt": "osa",
+       "swap": "Set a clear shield in the window."
+      },
+      {
+       "op": "sens",
+       "role": "flex",
+       "gear": "Claymore",
+       "also": "Leave the claymore at the foot of Arcade Stairs.",
+       "job": "Hide the group from defenders in Lab.",
+       "prep": "Drone the double door of Lab.",
+       "early": "Follow Zofia through Arcade Entrance and Lockers.",
+       "mid": "Roll a screen between Lab and Storage.",
+       "late": "Keep a screen for the plant.",
+       "say": "Screen in front of Lab.",
+       "alt": "glaz",
+       "swap": "Use smoke and look through it."
+      },
+      {
+       "op": "solid-snake",
+       "role": "intel",
+       "gear": "Stun Grenade",
+       "also": "Collect a gadget from a fallen friend.",
+       "job": "Say who is above and who is in Lab.",
+       "prep": "Drone Cafe and leave the drone there.",
+       "early": "Stay outside at the Arcade Toilet window.",
+       "mid": "Read the radar before each door.",
+       "late": "Watch Arcade Stairs until the end.",
+       "say": "One above us in Cafe.",
+       "alt": "lion",
+       "swap": "Scan before the group enters each door."
+      }
+     ],
+     "basis": "Our own beginner plan. It uses the two ground floor windows that the guides list for this site.",
+     "summary": "One group watches both windows, the other enters through Arcade Entrance and Lockers. Everybody meets in Storage.",
+     "needs": "One player who knows how to use smoke for a plant.",
+     "prep": "One drone in each room: Lockers, Arcade Toilet, Storage and Lab.",
+     "early": "Break both windows from outside and stay out of their middle.",
+     "mid": "The inside group clears Lockers and Arcade Toilet.",
+     "late": "Meet in Storage, smoke the Lab side and plant at the window.",
+     "beat": "Defenders who wait in Lab and upstairs.",
+     "planb": "If Lockers is lost, all go to the Storage window and use smoke and flashes.",
+     "why": "The rooms are close and the way back outside is short.",
+     "weak": "Attackers never control Cafe or Upper Arcade above them.",
+     "good": "For new groups who want to stay on the ground."
+    },
+    {
+     "id": "theme-park-lab-storage-d-tickets-please",
+     "name": "Tickets, Please",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "ranked",
+     "level": 2,
+     "evidence": "ranked",
+     "refs": [
+      "ss-labd"
+     ],
+     "turns": [
+      {
+       "if": "They start at Barrels",
+       "do": "One upstairs player goes down Yellow Stairs and hits them in the back."
+      },
+      {
+       "if": "They wait at the window",
+       "do": "Do not peek. The clock works for you."
+      }
+     ],
+     "say": [
+      "Floor is opening, coming down.",
+      "Plant at the window, Nitro now."
+     ],
+     "mistakes": [
+      "The upstairs pair staying after the second hole.",
+      "Holding the window from the middle of Storage."
+     ],
+     "bans": [
+      {
+       "op": "mute",
+       "swap": "bandit",
+       "change": "Bandit protects Barrels but does nothing against drones in Lab."
+      },
+      {
+       "op": "kapkan",
+       "swap": "frost",
+       "change": "Put a mat under the Storage window. It works once for each climber."
+      }
+     ],
+     "team": [
+      {
+       "op": "mute",
+       "role": "deny",
+       "gear": "Nitro Cell",
+       "also": "Throw the Nitro Cell at the window plant.",
+       "job": "Keep Barrels closed and stop drones.",
+       "prep": "Jam both Barrels walls and the double door.",
+       "early": "Stay in Lab beside the rotation.",
+       "mid": "Replace a jammer if you hear a drone.",
+       "late": "Leave the double door line. Hold the rotation.",
+       "say": "Barrels jammer is gone.",
+       "alt": "bandit",
+       "swap": "Use batteries and trick the wall."
+      },
+      {
+       "op": "kapkan",
+       "role": "area",
+       "gear": "Bulletproof Camera",
+       "also": "Watch the outside of the window by camera.",
+       "job": "Trap both of the ground floor windows.",
+       "prep": "Put traps at Storage window, Arcade Toilet and Lockers.",
+       "early": "Hold the back corner of Storage.",
+       "mid": "Use a last trap at the rotation.",
+       "late": "Shoot at the window from the corner.",
+       "say": "Trap at the window went off.",
+       "alt": "frost",
+       "swap": "Set mats below the same two windows."
+      },
+      {
+       "op": "jager",
+       "role": "roam",
+       "gear": "Observation Blocker",
+       "also": "Block drones at the Cafe door.",
+       "job": "Hold Cafe and Day Care for the first minute.",
+       "prep": "Reinforce one middle Day Care wall.",
+       "early": "Hold Cafe from the Day Care side.",
+       "mid": "Go down Yellow Stairs when they enter with three.",
+       "late": "Come into Lab from Lower Yellow.",
+       "say": "Three in Cafe, leaving.",
+       "alt": "vigil",
+       "swap": "Hide near Day Care and fight later."
+      },
+      {
+       "op": "lesion",
+       "role": "flex",
+       "gear": "Bulletproof Camera",
+       "also": "Put the camera in Upper Arcade.",
+       "job": "Hold Upper Arcade and Arcade Stairs.",
+       "prep": "Mine Cafe's exit and the stairs.",
+       "early": "Hold Upper Arcade by the cabinets.",
+       "mid": "Go down Arcade Stairs and mine Lockers.",
+       "late": "Hold Lockers against the window group.",
+       "say": "Needle in Cafe.",
+       "alt": "ela",
+       "swap": "Mine the same doors and swing after blasts."
+      },
+      {
+       "op": "thunderbird",
+       "role": "anchor",
+       "gear": "Barbed Wire",
+       "also": "Wire the ground under the window.",
+       "job": "Hold Lab and heal the pair.",
+       "prep": "Set a station in Lab. Hide it from the door.",
+       "early": "Watch the double door from the side.",
+       "mid": "Heal the players who come back from upstairs.",
+       "late": "Hold the rotation that leads to Storage.",
+       "say": "Station in Lab.",
+       "alt": "doc",
+       "swap": "Heal the returning players by hand."
+      }
+     ],
+     "basis": "Siege Strats closes the Barrels walls, puts panels on the Split doors and keeps an upstairs player around the Day Care walls. Our five and places are different.",
+     "summary": "Close the ground floor on the Barrels side, trap the window, and send two players to the rooms above.",
+     "needs": "An upstairs pair that returns on time.",
+     "prep": "Reinforce Barrels and the Lab walls. Open two rotations between Lab and Storage.",
+     "early": "Two players in Cafe and Upper Arcade. One in the back corner, two in Lab.",
+     "mid": "The upstairs pair comes home when the first floor hole appears.",
+     "late": "Hit the window plant from Lab with a Nitro Cell.",
+     "beat": "Attackers who go to Cafe with three players.",
+     "planb": "If the pair is lost, leave Storage and hold Lab and Lockers.",
+     "why": "Each second of the upstairs fight makes the window plant later.",
+     "weak": "Good floor damage makes Storage almost unusable.",
+     "good": "The normal choice for this site."
+    },
+    {
+     "id": "theme-park-lab-storage-d-second-storey",
+     "name": "Second Storey",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "coordinated",
+     "level": 3,
+     "evidence": "original",
+     "refs": [
+      "ss-labd",
+      "gamerant"
+     ],
+     "turns": [
+      {
+       "if": "They go to Barrels",
+       "do": "Two upstairs players take Yellow Stairs behind them."
+      },
+      {
+       "if": "They use ropes at Break Room",
+       "do": "Leave the corridor and hold Upper Arcade."
+      }
+     ],
+     "say": [
+      "Cafe is still ours.",
+      "All down, Yellow and Arcade."
+     ],
+     "mistakes": [
+      "Staying upstairs with less than 40 seconds.",
+      "The two below leaving the windows to help."
+     ],
+     "bans": [
+      {
+       "op": "azami",
+       "swap": "castle",
+       "change": "Castle closes the Cafe door from inside, but attackers can blow it open."
+      },
+      {
+       "op": "pulse",
+       "swap": "valkyrie",
+       "change": "Use a camera above the Storage window and call from Lab."
+      }
+     ],
+     "team": [
+      {
+       "op": "azami",
+       "role": "shallow",
+       "gear": "Barbed Wire",
+       "also": "Wire the exit from Cafe to the corridor.",
+       "job": "Close the exits of Cafe with barriers.",
+       "prep": "Narrow the corridor door of Cafe.",
+       "early": "Hold Day Care's side of the exit.",
+       "mid": "Build a barrier between you and the ropes.",
+       "late": "Leave by Yellow Stairs. Block the way behind you.",
+       "say": "Cafe exit is narrow now.",
+       "alt": "castle",
+       "swap": "Use panels on Cafe's inner doors."
+      },
+      {
+       "op": "oryx",
+       "role": "roam",
+       "gear": "Proximity Alarm",
+       "also": "Put the alarm at Arcade Stairs.",
+       "job": "Hit people in Cafe and get out quickly.",
+       "prep": "Open the soft Break Room wall.",
+       "early": "Stay in Break Room and listen to Cafe.",
+       "mid": "Dash from Upper Arcade when they clear a corner.",
+       "late": "Go down Arcade Stairs into Lockers.",
+       "say": "Hit one in Cafe.",
+       "alt": "caveira",
+       "swap": "Wait for one who enters alone."
+      },
+      {
+       "op": "melusi",
+       "role": "support",
+       "gear": "Impact Grenade",
+       "also": "Open one more line toward Cafe.",
+       "job": "Slow each entry on the upper floor.",
+       "prep": "Place Banshees in Cafe, Upper Arcade and by the ropes.",
+       "early": "Hold Upper Arcade behind the cabinets.",
+       "mid": "Shoot at the door when a Banshee sounds.",
+       "late": "Take one Banshee away and use it at the window.",
+       "say": "Banshee in Cafe.",
+       "alt": "ela",
+       "swap": "Use mines at the same exits."
+      },
+      {
+       "op": "pulse",
+       "role": "intel",
+       "gear": "Nitro Cell",
+       "also": "Send the Nitro Cell up into Cafe.",
+       "job": "Tell the team what happens above Storage.",
+       "prep": "Reinforce the Barrels walls with Maestro.",
+       "early": "Stay in Storage and scan the ceiling.",
+       "mid": "Throw the Nitro Cell under a planned floor hole.",
+       "late": "Move to the back corner. Scan the window.",
+       "say": "Two over the corner.",
+       "alt": "valkyrie",
+       "swap": "Watch cameras and call the floor."
+      },
+      {
+       "op": "maestro",
+       "role": "anchor",
+       "gear": "Barbed Wire",
+       "also": "Wire the inside of the window.",
+       "job": "Watch Lab and the window through turrets.",
+       "prep": "Place one turret at the window and one at the double door.",
+       "early": "Sit in Lab, away from Barrels.",
+       "mid": "Destroy drones and charges with the laser.",
+       "late": "Stop the window plant until help arrives.",
+       "say": "Turret sees the window.",
+       "alt": "echo",
+       "swap": "Use a Yokai over the plant spot."
+      }
+     ],
+     "basis": "Siege Strats reinforces the Day Care walls even when the bombs are below. We go further and defend the upper rooms as the first site.",
+     "summary": "Three defenders make Cafe, Day Care and Upper Arcade their fortress. Two stay below and only watch the windows.",
+     "needs": "A strong team upstairs and two patient players below.",
+     "prep": "Reinforce the middle Day Care walls. Open Break Room to Upper Arcade. Close Barrels.",
+     "early": "Hold Cafe's exits from Day Care and Upper Arcade.",
+     "mid": "Give up Cafe only with a trade or a used gadget.",
+     "late": "Go down by two stairs and hit the window from Lab and Lockers.",
+     "beat": "Teams that need the floor over Storage.",
+     "planb": "After two losses upstairs, all go down at once.",
+     "why": "Without the upper rooms the window plant has no cover from above.",
+     "weak": "Lab and Barrels are thin. A ground attack meets two players.",
+     "good": "Good after they opened the floor in an earlier round."
+    },
+    {
+     "id": "theme-park-lab-storage-d-lost-and-found",
+     "name": "Lost and Found",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "beginner",
+     "level": 1,
+     "evidence": "original",
+     "refs": [
+      "ss-labd"
+     ],
+     "turns": [
+      {
+       "if": "They plant at the window",
+       "do": "Wait for the smoke to thin, then push from Lab and Lockers."
+      },
+      {
+       "if": "They break the Split doors",
+       "do": "Two players turn to that side, three stay."
+      }
+     ],
+     "say": [
+      "Storage is given up.",
+      "Push to the window, together."
+     ],
+     "mistakes": [
+      "Pushing one by one after the plant.",
+      "Two players in Storage under the open ceiling."
+     ],
+     "bans": [
+      {
+       "op": "noor",
+       "swap": "smoke",
+       "change": "Smoke's gas needs an open door but lasts well against a plant."
+      },
+      {
+       "op": "warden",
+       "swap": "doc",
+       "change": "Doc cannot see in smoke, so push when the smoke is gone."
+      }
+     ],
+     "team": [
+      {
+       "op": "noor",
+       "role": "projectile",
+       "gear": "Deployable Shield",
+       "also": "Put the shield at the rotation.",
+       "job": "Burn the window area through the wall.",
+       "prep": "Learn the direction from Lab to the window.",
+       "early": "Stay in Lab beside the Storage wall.",
+       "mid": "Fire once when somebody climbs in.",
+       "late": "Fire twice at the defuser and wait.",
+       "say": "Fire at the window.",
+       "alt": "smoke",
+       "swap": "Throw gas through the rotation at the window."
+      },
+      {
+       "op": "warden",
+       "role": "anchor",
+       "gear": "Nitro Cell",
+       "also": "Throw the Nitro Cell through the rotation.",
+       "job": "Lead the push into Storage through smoke.",
+       "prep": "Open the second rotation to Storage.",
+       "early": "Hold the double door of Lab.",
+       "mid": "Stand still and watch the smoke with the glasses.",
+       "late": "Go first into Storage and call the planter.",
+       "say": "He is left of the window.",
+       "alt": "doc",
+       "swap": "Go second and heal the first player."
+      },
+      {
+       "op": "wamai",
+       "role": "support",
+       "gear": "Deployable Shield",
+       "also": "Put the shield at the window.",
+       "job": "Catch the grenades thrown into Lab.",
+       "prep": "Set nets at the double door and the rotation.",
+       "early": "Stay in Lab on Noor's other side.",
+       "mid": "Put a net near the window when they throw smoke.",
+       "late": "Follow Warden in the push to the window.",
+       "say": "Net at the double door is used.",
+       "alt": "jager",
+       "swap": "Place ADS at the double door and the rotation."
+      },
+      {
+       "op": "frost",
+       "role": "shallow",
+       "gear": "Bulletproof Camera",
+       "also": "Put the camera in Lockers, facing Arcade Entrance.",
+       "job": "Make the Storage window a trap.",
+       "prep": "Put mats under both windows and behind the shield.",
+       "early": "Stay in the back corner of Storage.",
+       "mid": "Leave to Lab when the ceiling breaks.",
+       "late": "Check from Lab if a mat caught someone.",
+       "say": "Mat at the window worked.",
+       "alt": "kapkan",
+       "swap": "Trap the two window frames instead."
+      },
+      {
+       "op": "castle",
+       "role": "flex",
+       "gear": "Bulletproof Camera",
+       "also": "Watch Lower Yellow through your camera.",
+       "job": "Close Split and the way from Lower Yellow.",
+       "prep": "Put panels on the Split doors and the Lockers door.",
+       "early": "Hold Lab's back side. Listen to the panels.",
+       "mid": "Tell the team which panel is hit.",
+       "late": "Open your panel at Lockers for the push.",
+       "say": "Lockers panel is open for us.",
+       "alt": "thorn",
+       "swap": "Put shells near Split and Lockers."
+      }
+     ],
+     "basis": "Our own beginner setup from the wall and window list in the Siege Strats plan.",
+     "summary": "Give up the upper floor, close Barrels and Split, and defend Lab with everybody looking at Storage.",
+     "needs": "A team that likes short distances.",
+     "prep": "Reinforce Barrels and the Lab walls. Block the Storage window with a gadget and a shield.",
+     "early": "Four in Lab, one in the back corner of Storage.",
+     "mid": "Leave the corner when the ceiling is opened.",
+     "late": "Throw fire and nets at the window and push together.",
+     "beat": "Attackers who climb in one after the other.",
+     "planb": "If Lab is opened from Barrels, turn the team to Lockers and Storage.",
+     "why": "Lab has no soft floor above it in our sources, so it is the calmer room.",
+     "weak": "The attackers may plant in Storage without a fight.",
+     "good": "Good for a new team with one clear retake."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "ubi-map",
+   "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/maps/theme-park",
+   "kind": "official",
+   "claim": "Lists the map as reworked in December 2025 and playable in Quick Match, Unranked and Team Deathmatch.",
+   "accessed": "2026-12-31"
+  },
+  {
+   "id": "ubi-y10s4",
+   "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/seasons/tenfoldpursuit",
+   "kind": "official",
+   "claim": "The December 2025 modernization brought lighting, shadows, 4K textures and destructible ingredients. No layout change is listed.",
+   "accessed": "2026-12-31"
+  },
+  {
+   "id": "ubi-y4s4",
+   "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/seasons/shiftingtides",
+   "kind": "official",
+   "claim": "The 2019 rework: train removed, Yellow Corridor and Bunk joined to Office and Initiation by breakable walls, Throne Room and Armory added, Gong Room as main entrance.",
+   "accessed": "2026-12-31"
+  },
+  {
+   "id": "wiki",
+   "url": "https://rainbowsix.fandom.com/wiki/Theme_Park",
+   "kind": "community",
+   "claim": "Lists the four site pairs, the spawns and the low value of the ceiling hatches. Older than December 2025, which lists no layout change.",
+   "accessed": "2026-12-31"
+  },
+  {
+   "id": "gamerant",
+   "url": "https://gamerant.com/rainbow-six-siege-theme-park-tips-tricks/",
+   "kind": "guide",
+   "claim": "Guide written for the 2019 rework: Break Room, Upper Arcade, Yellow Corridor, the Vault wall, the Maintenance and Barrels walls. Older than December 2025, kept for layout only.",
+   "accessed": "2026-12-31"
+  },
+  {
+   "id": "recon6",
+   "url": "https://r6coaching.com/guides/theme-park.html",
+   "kind": "guide",
+   "claim": "Aaron Henry's October 2026 guide confirms the four site pairs, the spawns and which operators he starts with.",
+   "accessed": "2026-12-31"
+  },
+  {
+   "id": "ss-callouts",
+   "url": "https://siegestrats.com/maps/themepark/callouts",
+   "kind": "guide",
+   "claim": "Siege Strats callouts for the current season: Split, Break windows, Lab double door, Office Vault, Waiting double door, Top Dragon.",
+   "accessed": "2026-12-31"
+  },
+  {
+   "id": "ss-init",
+   "url": "https://siegestrats.com/strats/themepark-clear-the-bunk-side-burn-initiation-from",
+   "kind": "guide",
+   "claim": "Siege Strats plan from creators' guides: clear the Bunk side, then open Initiation from Break Room. Some videos behind it are older than December 2025, so only layout facts are kept.",
+   "accessed": "2026-12-31"
+  },
+  {
+   "id": "ss-initd",
+   "url": "https://siegestrats.com/strats/themepark-two-mirrors-clawed-bunk-walls-anchor-behind",
+   "kind": "guide",
+   "claim": "Siege Strats plan from creators' guides: hard floor in Initiation, the Bunk-side walls, the exits into Waiting. Notes that 2026 guides confirm the setup after December 2025.",
+   "accessed": "2026-12-31"
+  },
+  {
+   "id": "ss-bunk",
+   "url": "https://siegestrats.com/strats/themepark-office-over-drop-into-control-take-cash-cut",
+   "kind": "guide",
+   "claim": "Siege Strats plan from creators' guides: take Control, Cash and Office first, then open the walls toward Bunk and Upper Yellow. Some videos behind it are older than December 2025, so only layout facts are kept.",
+   "accessed": "2026-12-31"
+  },
+  {
+   "id": "ss-bunkd",
+   "url": "https://siegestrats.com/strats/themepark-cafe-choke-doubled-day-care-wall-and-a",
+   "kind": "guide",
+   "claim": "Siege Strats plan from creators' guides: holding the exits of Cafe, Upper Arcade and Upper Yellow. Some videos behind it are older than December 2025, so only layout facts are kept.",
+   "accessed": "2026-12-31"
+  },
+  {
+   "id": "ss-throne",
+   "url": "https://siegestrats.com/strats/themepark-clear-top-burn-maintenance-plant-behind-the",
+   "kind": "guide",
+   "claim": "Siege Strats plan from creators' guides: clear the upper floor through Cash, then burn the Maintenance wall and plant by the throne. Some videos behind it are older than December 2025, so only layout facts are kept.",
+   "accessed": "2026-12-31"
+  },
+  {
+   "id": "ss-throned",
+   "url": "https://siegestrats.com/strats/themepark-throne-bunker-with-c4-holes",
+   "kind": "guide",
+   "claim": "Siege Strats plan from creators' guides: six outer walls, the two walls by the Dragon door, the hatch above and the lack of useful vertical play. Some videos behind it are older than December 2025, so only layout facts are kept.",
+   "accessed": "2026-12-31"
+  },
+  {
+   "id": "ss-lab",
+   "url": "https://siegestrats.com/strats/themepark-take-the-top-floor-buck-the-window-breach",
+   "kind": "guide",
+   "claim": "Siege Strats plan from creators' guides: Cafe and Upper Arcade above Storage, the Barrels wall and the Storage window plant. Some videos behind it are older than December 2025, so only layout facts are kept.",
+   "accessed": "2026-12-31"
+  },
+  {
+   "id": "ss-labd",
+   "url": "https://siegestrats.com/strats/themepark-barrels-sealed-castle-on-split-pulse-over-the",
+   "kind": "guide",
+   "claim": "Siege Strats plan from creators' guides: Barrels walls, both ground-floor windows, the back Storage corner and an upstairs player. Some videos behind it are older than December 2025, so only layout facts are kept.",
+   "accessed": "2026-12-31"
+  }
+ ],
+ "unsure": [
+  "Which upper rooms the Barrels and Split hatches open from was not confirmed. The guides only name the hatches by the room below.",
+  "The exact upstairs position of the hatch above Armory and Throne Room was not confirmed.",
+  "One older article suggests cluster charges from above Throne Room. Newer guides say there is no useful vertical play there, so no plan relies on it.",
+  "Where the new destructible ingredients of December 2025 stand is not listed by Ubisoft, so no plan uses them.",
+  "Whether the bomb by the train in Day Care kept every piece of cover after December 2025 was not confirmed."
+ ],
+ "checked": "2026-12-31"
+}

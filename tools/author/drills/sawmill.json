@@ -1,0 +1,94 @@
+{
+ "env": "sawmill",
+ "game": "hunt",
+ "aim": [
+  {
+   "skip": [],
+   "id": "long",
+   "name": "Long Look at the Cabin",
+   "kind": "long",
+   "at": [
+    -0.2,
+    0,
+    25.8,
+    225
+   ],
+   "why": "",
+   "seed": 1,
+   "game": ""
+  },
+  {
+   "skip": [],
+   "id": "hold",
+   "name": "Saw Hall Patience",
+   "kind": "hold",
+   "at": [
+    -1.4,
+    0.9,
+    3,
+    225
+   ],
+   "why": "",
+   "seed": 1,
+   "game": ""
+  },
+  {
+   "skip": [],
+   "id": "lead",
+   "name": "Leading Across the Reeds",
+   "kind": "lead",
+   "at": [
+    -30,
+    -0.6,
+    -24,
+    -10
+   ],
+   "why": "",
+   "seed": 1,
+   "game": ""
+  },
+  {
+   "skip": [],
+   "id": "window",
+   "name": "Keeper's Windows",
+   "kind": "window",
+   "at": [
+    -32.6,
+    0,
+    14.8,
+    180
+   ],
+   "why": "",
+   "seed": 1,
+   "game": "",
+   "room": {
+    "size": 1,
+    "reverb": 1,
+    "noProps": false,
+    "thick": 1,
+    "tall": 1,
+    "soft": 1,
+    "set": {
+     "saw_millyard2": 1,
+     "saw_field2": 1,
+     "sawloft_millyard": 1,
+     "sawloft_millyard2": 1,
+     "sawloft_field": 1,
+     "sawloft_race": 1,
+     "cabin_bog": 1,
+     "cabin_pen2": 1,
+     "cabin_kitchen2": 1,
+     "attic_pen": 1,
+     "attic_bog": 1,
+     "attic_kitchen": 1,
+     "hayloft_lumber": 1,
+     "hayloft_road": 1,
+     "smithy_lumber2": 1,
+     "barn_lumber2": 1
+    }
+   }
+  }
+ ],
+ "audio": [],
+ "both": []
+}

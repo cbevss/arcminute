@@ -1,0 +1,68 @@
+{
+ "env": "mountain",
+ "game": "r6siege",
+ "audio": [
+  {
+   "id": "hear-stair",
+   "name": "Lodge Stairs",
+   "kind": "stair",
+   "stand": "hall"
+  },
+  {
+   "id": "hear-partition",
+   "name": "Library Wall",
+   "kind": "partition",
+   "stand": "library"
+  },
+  {
+   "id": "hear-exit",
+   "name": "Entrance Hall Entries",
+   "kind": "exit",
+   "stand": "hall"
+  },
+  {
+   "id": "hear-ground",
+   "name": "Spa Floors",
+   "kind": "ground",
+   "stand": "spa"
+  },
+  {
+   "id": "hear-heading",
+   "name": "Loft Passers-by",
+   "kind": "heading",
+   "stand": "loft"
+  },
+  {
+   "id": "hear-routes",
+   "name": "Busy Lodge",
+   "kind": "routes",
+   "stand": "kitchen"
+  }
+ ],
+ "both": [
+  {
+   "id": "hear-compete",
+   "name": "Fireside Clues",
+   "kind": "compete",
+   "stand": "great"
+  },
+  {
+   "id": "hear-enter",
+   "name": "Suite Corners",
+   "kind": "enter",
+   "stand": "suite"
+  },
+  {
+   "id": "hear-trail",
+   "name": "Great Room Stalker",
+   "kind": "trail",
+   "stand": "great"
+  },
+  {
+   "id": "hear-sight",
+   "name": "Slope Snap",
+   "kind": "sight",
+   "stand": "slope"
+  }
+ ]
+}

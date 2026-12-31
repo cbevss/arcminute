@@ -1,0 +1,4434 @@
+{
+ "schema": "arcminute.siege-map/1",
+ "id": "yacht",
+ "name": "Yacht",
+ "about": "Yacht is a long, narrow ship with four decks, frozen in the ice of Baffin Bay. The holes and doors along both sides let attackers enter almost any deck, while the inside is one line of rooms from bow to stern. Every bomb site has a room directly above or below it that matters, so the deck you do not play on often decides the round.",
+ "version": "2016 layout with the Y11S4 modernisation (lighting, textures and destructible props)",
+ "floors": [
+  {
+   "id": "1F",
+   "name": "First deck",
+   "rooms": [
+    {
+     "name": "Server Room",
+     "alt": [
+      "Servers"
+     ],
+     "note": "Bomb room on the west side, next to Engine."
+    },
+    {
+     "name": "Engine Storage",
+     "alt": [
+      "Engine Stock",
+      "Engine Room"
+     ],
+     "note": "Bomb room on the east side, next to Engine."
+    },
+    {
+     "name": "Site Corridor",
+     "alt": [],
+     "note": "Short passage between the two bomb rooms. The name is ours."
+    },
+    {
+     "name": "Engine",
+     "alt": [
+      "Engines"
+     ],
+     "note": "Large hall behind both bomb rooms, with a hatch above."
+    },
+    {
+     "name": "Back Entrance",
+     "alt": [
+      "Engine Entrance"
+     ],
+     "note": "Stern end of Engine with a soft outside wall and a hatch above."
+    },
+    {
+     "name": "Back Stairs",
+     "alt": [],
+     "note": "From Site Corridor up to the Kitchen and Engine Control."
+    },
+    {
+     "name": "Emergency Exit",
+     "alt": [],
+     "note": "Ends at a soft wall of Server Room. A ladder goes up."
+    },
+    {
+     "name": "Lower Deck Hallway",
+     "alt": [
+      "Engine Hallway"
+     ],
+     "note": "Long hall from the bow stairs toward the site."
+    },
+    {
+     "name": "Front Stairs",
+     "alt": [],
+     "note": "Bow staircase through the lower three decks, with an outside opening on this one."
+    }
+   ]
+  },
+  {
+   "id": "2F",
+   "name": "Second deck",
+   "rooms": [
+    {
+     "name": "Kitchen",
+     "alt": [],
+     "note": "Bomb room in the middle of the ship, with hatches above."
+    },
+    {
+     "name": "Kitchen Pantry",
+     "alt": [
+      "Pantry"
+     ],
+     "note": "Front part of the Kitchen."
+    },
+    {
+     "name": "Kitchen Stairs",
+     "alt": [],
+     "note": "Stairs on the west side of the Kitchen."
+    },
+    {
+     "name": "Kitchen Hallway",
+     "alt": [],
+     "note": "East side corridor from Cafeteria to Engine Control."
+    },
+    {
+     "name": "Engine Control",
+     "alt": [],
+     "note": "Bomb room at the stern with an outside opening on each side."
+    },
+    {
+     "name": "Engine Control Utility",
+     "alt": [
+      "Engine Utility"
+     ],
+     "note": "Small west room with its own outside opening and a ladder down."
+    },
+    {
+     "name": "Cafeteria",
+     "alt": [
+      "Employees Cafeteria"
+     ],
+     "note": "Bomb room on the east side."
+    },
+    {
+     "name": "Cafeteria Hallway",
+     "alt": [
+      "Employees Hallway"
+     ],
+     "note": "Between Cafeteria and Staff Dormitory, with a hatch above."
+    },
+    {
+     "name": "Staff Dormitory",
+     "alt": [
+      "Employees Dormitory",
+      "Dorms"
+     ],
+     "note": "Bomb room on the west side."
+    },
+    {
+     "name": "Infirmary",
+     "alt": [
+      "Medic"
+     ],
+     "note": "North of Staff Dormitory."
+    },
+    {
+     "name": "Boreal Sub Room",
+     "alt": [
+      "Submarine"
+     ],
+     "note": "Broken bow with two outside openings and two hatches above."
+    }
+   ]
+  },
+  {
+   "id": "3F",
+   "name": "Third deck",
+   "rooms": [
+    {
+     "name": "Master Bedroom",
+     "alt": [],
+     "note": "Bow room with three outside openings."
+    },
+    {
+     "name": "Bathroom",
+     "alt": [],
+     "note": "East side, behind Master Bedroom."
+    },
+    {
+     "name": "Poker Room",
+     "alt": [
+      "Poker"
+     ],
+     "note": "West side, below Cockpit."
+    },
+    {
+     "name": "Casino",
+     "alt": [],
+     "note": "Middle of the deck, above Cafeteria Hallway and below Captain's Office."
+    },
+    {
+     "name": "Casino Hallway",
+     "alt": [],
+     "note": "East side corridor with three outside openings."
+    },
+    {
+     "name": "Globe Hallway",
+     "alt": [
+      "Globe"
+     ],
+     "note": "Between Casino and Lounge on the west side."
+    },
+    {
+     "name": "Lounge",
+     "alt": [
+      "Compass Lounge"
+     ],
+     "note": "Stern room above Kitchen, with openings on three sides."
+    }
+   ]
+  },
+  {
+   "id": "4F",
+   "name": "Top deck",
+   "rooms": [
+    {
+     "name": "Cockpit",
+     "alt": [
+      "Bridge"
+     ],
+     "note": "Bomb room at the bow with four outside openings."
+    },
+    {
+     "name": "Maps Room",
+     "alt": [
+      "Navigation"
+     ],
+     "note": "Bomb room in the middle, without an outside opening."
+    },
+    {
+     "name": "Captain's Office",
+     "alt": [
+      "Captain"
+     ],
+     "note": "West room between the two bombs."
+    },
+    {
+     "name": "Cockpit Hallway",
+     "alt": [
+      "Top Deck Hallway"
+     ],
+     "note": "East corridor beside Maps Room."
+    },
+    {
+     "name": "Helipad Entrance",
+     "alt": [
+      "Helipad"
+     ],
+     "note": "Stern room with six outside openings."
+    },
+    {
+     "name": "Top Deck Stairs",
+     "alt": [],
+     "note": "Inside stairs that come up at Helipad Entrance."
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": "Casino",
+   "to": "Captain's Office",
+   "kind": "hatch",
+   "note": "The office floor hatch drops into Casino."
+  },
+  {
+   "from": "Poker Room",
+   "to": "Cockpit",
+   "kind": "hatch",
+   "note": "The Cockpit floor hatch drops into Poker Room."
+  },
+  {
+   "from": "Casino",
+   "to": "Maps Room",
+   "kind": "above",
+   "note": "Casino and Globe Hallway lie under Maps Room."
+  },
+  {
+   "from": "Kitchen",
+   "to": "Lounge",
+   "kind": "hatch",
+   "note": "Two hatches on the Lounge side open over the Kitchen."
+  },
+  {
+   "from": "Cafeteria Hallway",
+   "to": "Casino",
+   "kind": "hatch",
+   "note": "Drops between the two bomb rooms."
+  },
+  {
+   "from": "Boreal Sub Room",
+   "to": "Master Bedroom",
+   "kind": "hatch",
+   "note": "Two hatches drop into the bow."
+  },
+  {
+   "from": "Engine",
+   "to": "Engine Control",
+   "kind": "hatch",
+   "note": "Drops into the hall behind both lower bomb rooms."
+  },
+  {
+   "from": "Front Stairs",
+   "to": "Infirmary",
+   "kind": "hatch",
+   "note": "Drops near the lower end of the bow stairs."
+  },
+  {
+   "from": "Emergency Exit",
+   "to": "Engine Control Utility",
+   "kind": "stairs",
+   "note": "A ladder connects these two rooms."
+  },
+  {
+   "from": "Back Stairs",
+   "to": "Engine Control",
+   "kind": "stairs",
+   "note": "Comes up between the Kitchen and Engine Control."
+  },
+  {
+   "from": "Server Room",
+   "to": "Engine Control Utility",
+   "kind": "above",
+   "note": "The utility room lies over part of Server Room."
+  },
+  {
+   "from": "Infirmary",
+   "to": "Poker Room",
+   "kind": "above",
+   "note": "Poker Room covers most of Infirmary."
+  }
+ ],
+ "spawns": [
+  "Submarine",
+  "Zodiac",
+  "Snowmobile"
+ ],
+ "sites": [
+  {
+   "key": [
+    "Captain's Office has soft walls to both bomb rooms. It is the shortest rotation and the room attackers want to see into.",
+    "Cockpit Hallway runs along the east side and has a door to Cockpit. A player there can hit either bomb.",
+    "Helipad Entrance shares a door and two soft sections with Maps Room, so the stern push looks straight at that bomb.",
+    "Hatches in Captain's Office and Cockpit drop to Casino and Poker Room on the deck below.",
+    "Nothing is above this site except the roof. All vertical pressure comes from below."
+   ],
+   "attack": {
+    "mistakes": [
+     "Entering Cockpit early, where Captain's Office and the hallway door both see you.",
+     "Holding Helipad Entrance without anyone looking down Top Deck Stairs.",
+     "Planting in Cockpit while a defender is still in Poker Room under the hatch."
+    ],
+    "counter": [
+     {
+      "if": "They hold Captain's Office with two",
+      "do": "Open its wall from outside angles first and flood it with stuns before anyone plants."
+     },
+     {
+      "if": "They all sit in Maps Room",
+      "do": "Take Cockpit for free, open the wall between the bombs and shoot from two sides."
+     },
+     {
+      "if": "Roamers wait in Casino",
+      "do": "Clear the third deck with three players before the top deck group makes noise."
+     }
+    ],
+    "plan": "Take Helipad Entrance with the main group and keep guns on both sides of Cockpit. Open the stern wall of Maps Room, then close the rotation through Captain's Office. The plant follows on whichever bomb is cut off.",
+    "intel": "Drone Casino and Poker Room first, because roamers below the site come back through the hatches. Then check if the stern wall of Maps Room is reinforced.",
+    "entry": "Helipad Entrance is the best entry since the defenders cannot watch six openings. The Cockpit openings are for holding angles until the inside is thin.",
+    "utility": "Break whatever protects the Captain's Office door. Smokes work well on the open floor of Cockpit, where a planter is seen from both sides.",
+    "breach": "The two sections between Helipad Entrance and Maps Room are the main breach. The long wall between Cockpit Hallway and Maps Room is the second.",
+    "vertical": "Send one player to Casino. From there the floor of Captain's Office and Maps Room can be attacked and both hatches are covered.",
+    "flank": "Top Deck Stairs end inside Helipad Entrance. Whoever holds that room must also guard the stairs, or the group is shot from behind.",
+    "time": "You can be on the top deck in twenty seconds. Spend the saved time on Casino and be ready to breach at 1:20.",
+    "plant": "Plant in Maps Room behind the stern hole if Helipad Entrance is yours. In Cockpit, plant only when both side openings are held by friends.",
+    "post": "After a Maps Room plant hold the stern hole and the hallway. After a Cockpit plant stay outside at the openings and shoot in.",
+    "switch": "If the stern wall holds, move two players along the east side into Cockpit Hallway and open the long wall from there.",
+    "solo": "Clear Casino and stay under Captain's Office. Defenders who drop out of the site land in front of you."
+   },
+   "defend": {
+    "walls": [
+     {
+      "what": "Maps Room toward Helipad Entrance, both sections",
+      "why": "It is the wall next to the easiest entry on the map",
+      "who": "The denial player and the Maps Room anchor"
+     },
+     {
+      "what": "Maps Room toward Cockpit Hallway, the long section",
+      "why": "Open, it shows the whole room from the east side",
+      "who": "The player who holds the hallway"
+     },
+     {
+      "what": "Captain's Office toward Cockpit",
+      "why": "Leave it closed so the office stays safe when Cockpit is lost",
+      "who": "The office player"
+     }
+    ],
+    "mistakes": [
+     "Defending the openings of Cockpit from inside and dying to a player on the other side of the ship.",
+     "Reinforcing between Captain's Office and Maps Room, which cuts the only safe rotation.",
+     "Sending everyone below and leaving one anchor against a five player push from the helipad."
+    ],
+    "adapt": [
+     {
+      "if": "They take Helipad Entrance at once",
+      "do": "Stay off the stern door, call the stairs player and pinch the room together."
+     },
+     {
+      "if": "They only watch from outside",
+      "do": "Close the barricades again and keep your health. They have to come in."
+     },
+     {
+      "if": "They clear Casino",
+      "do": "Go up to the office early and hold with five instead of dying one by one."
+     },
+     {
+      "if": "They breach the long east wall",
+      "do": "Fall back into the office and shoot across Maps Room at the hole."
+     }
+    ],
+    "plan": "Give attackers the outside and fight for Captain's Office and Maps Room. Keep one or two players on the third deck so the hatches stay useful and nobody works from below.",
+    "openings": "Open the wall from Captain's Office into Maps Room. Both anchors can then move without touching Cockpit.",
+    "hatches": "The office hatch is your way out and your way back. Close the Cockpit hatch, since attackers in Poker Room would use it.",
+    "vertical": "Attackers in Casino can shoot at Maps Room through the floor. A roamer there protects the site better than a third anchor.",
+    "intel": "Put cameras at Top Deck Stairs and over the helipad. The third one belongs in Casino for the lower fight.",
+    "deny": "The denial player can stand in Maps Room beside Captain's Office. He covers the stern wall and has two steps to safety.",
+    "area": "Block the hallway door and the stern door. Leave Cockpit nearly empty and trap the floor under its openings.",
+    "roam": "Casino, Poker Room and Globe Hallway give several doors in a small area. Return by the hatch below the office only if somebody helps you up, otherwise use Top Deck Stairs.",
+    "anchor": "In Maps Room use the corner next to the office wall. It is hidden from the stern door and lets you leave when the long wall opens.",
+    "late": "Attackers like to plant behind the stern hole. Shoot that spot from the office opening and through the floor from Globe Hallway.",
+    "retake": "Two players come up Top Deck Stairs and one waits in the office. The planter cannot watch the stairs and the hole at once.",
+    "solo": "Play Casino with a camera on Top Deck Stairs. You hear the top deck, stop vertical players and arrive behind the attack."
+   },
+   "ops": {
+    "attack": [
+     {
+      "op": "ace",
+      "why": "Opens the stern wall from Helipad Entrance and can repeat on the hallway side."
+     },
+     {
+      "op": "kali",
+      "why": "A rifle that covers the length of Cockpit and lances for the denial gadget."
+     },
+     {
+      "op": "nomad",
+      "why": "Airjabs at Top Deck Stairs keep the stern group safe."
+     },
+     {
+      "op": "grim",
+      "why": "Bees between the bombs show who uses Captain's Office."
+     },
+     {
+      "op": "blackbeard",
+      "why": "His shield helps at the side openings of Cockpit, on foot or on a rope."
+     }
+    ],
+    "defend": [
+     {
+      "op": "mira",
+      "why": "A mirror from Maps Room to Helipad Entrance watches the main entry room."
+     },
+     {
+      "op": "bandit",
+      "why": "Can protect the stern wall from the corner next to the office."
+     },
+     {
+      "op": "valkyrie",
+      "why": "Cameras outside over the helipad count the attackers early."
+     },
+     {
+      "op": "frost",
+      "why": "Mats behind the Cockpit openings catch the player who climbs in."
+     },
+     {
+      "op": "wamai",
+      "why": "Pulls grenades away from the small Captain's Office."
+     }
+    ]
+   },
+   "audio": [
+    {
+     "hear": "Wood breaking at the stern",
+     "means": "Helipad Entrance is their main side",
+     "do": "Leave the stern door angle and get the stairs player ready"
+    },
+    {
+     "hear": "Glass on both sides of Cockpit",
+     "means": "They want to pin you inside the room",
+     "do": "Move to Captain's Office and shut the door angle"
+    },
+    {
+     "hear": "Shots or hammering under your feet",
+     "means": "Somebody works from Casino",
+     "do": "Step off the bomb and ask who can reach the third deck"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Which bomb room has no opening to the outside?",
+     "options": [
+      "Cockpit",
+      "Maps Room",
+      "Both have one",
+      "Neither has one"
+     ],
+     "right": 1,
+     "why": "Maps Room sits in the middle of the deck, so it can only be attacked through inside walls and doors."
+    },
+    {
+     "q": "Where does the hatch in Captain's Office lead?",
+     "options": [
+      "Lounge",
+      "Poker Room",
+      "Master Bedroom",
+      "Casino"
+     ],
+     "right": 3,
+     "why": "Casino is directly below the office. Poker Room is below the Cockpit hatch."
+    },
+    {
+     "q": "You hold Helipad Entrance. What must a teammate watch behind you?",
+     "options": [
+      "Top Deck Stairs",
+      "The Cockpit hatch",
+      "Front Stairs",
+      "The Infirmary"
+     ],
+     "right": 0,
+     "why": "The inside stairs come up in that same room, so defenders use them to hit your back."
+    },
+    {
+     "q": "Why keep the wall between the office and Maps Room open?",
+     "options": [
+      "To see the helipad",
+      "To drop into the Kitchen",
+      "So anchors can rotate without crossing Cockpit",
+      "So attackers waste charges"
+     ],
+     "right": 2,
+     "why": "Cockpit is open to both sides of the ship, so a rotation through it is dangerous."
+    }
+   ],
+   "sense": [
+    {
+     "side": "attack",
+     "state": "1:25 left, 5 against 4. You hold Helipad Entrance with three. Two teammates watch Cockpit from outside. The stern wall is electrified.",
+     "ask": "How do you go on?",
+     "options": [
+      {
+       "do": "Bring the outside pair into Cockpit Hallway and open the long wall",
+       "good": "A second breach far from the denial",
+       "bad": "Cockpit is unwatched for a few seconds",
+       "mark": 3
+      },
+      {
+       "do": "Destroy the denial gadget and breach the stern wall",
+       "good": "Uses the ground you already own",
+       "bad": "They expect it and have time to answer",
+       "mark": 2
+      },
+      {
+       "do": "Push the stern door with three",
+       "good": "Fast and needs no gadget",
+       "bad": "One doorway against several prepared guns",
+       "mark": 1
+      }
+     ],
+     "more": "Whether Casino was cleared and who holds Top Deck Stairs",
+     "flip": "If the denial player is known to be in Captain's Office, attack the office first"
+    },
+    {
+     "side": "defend",
+     "state": "0:50 left, 3 against 3. Two attackers are in Helipad Entrance with the stern wall open, one is outside Cockpit. You are in Casino.",
+     "ask": "What is your move?",
+     "options": [
+      {
+       "do": "Go up Top Deck Stairs when your anchors shoot",
+       "good": "You arrive behind both of them",
+       "bad": "A gadget on the stairs can stop you",
+       "mark": 3
+      },
+      {
+       "do": "Shoot through the ceiling at the plant spot",
+       "good": "You are safe from every attacker",
+       "bad": "The floor may not break where you need it",
+       "mark": 2
+      },
+      {
+       "do": "Climb outside and flank the helipad",
+       "good": "Nobody expects it",
+       "bad": "You are visible to the player outside and it takes long",
+       "mark": 0
+      }
+     ],
+     "more": "How much health the anchors have and if a trap waits on the stairs",
+     "flip": "If the defuser starts now, go up at once whatever the stairs look like"
+    }
+   ],
+   "strategies": [
+    {
+     "id": "yacht-maps-cockpit-a-stern-landing",
+     "name": "Stern Landing",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "ranked",
+     "level": 2,
+     "evidence": "original",
+     "refs": [],
+     "turns": [
+      {
+       "if": "The wall stays closed",
+       "do": "Use the second breacher on the hallway side while the first group keeps shooting."
+      },
+      {
+       "if": "Defenders drop to Casino",
+       "do": "Do not follow. Plant while the site is thin."
+      }
+     ],
+     "say": [
+      "Stairs are jabbed, wall is next",
+      "Office side is smoked, planting"
+     ],
+     "mistakes": [
+      "All three look at the wall and nobody at the stairs.",
+      "The side players climb into Cockpit without a call."
+     ],
+     "bans": [
+      {
+       "op": "ace",
+       "swap": "thermite",
+       "change": "He has to stand at the wall, so clear the stern door angle first."
+      },
+      {
+       "op": "kali",
+       "swap": "thatcher",
+       "change": "He disables the gadget from the room, and the long gun is missing outside."
+      }
+     ],
+     "team": [
+      {
+       "op": "ace",
+       "role": "breach",
+       "gear": "Claymore",
+       "also": "Claymore at one stern opening",
+       "job": "Open the stern wall of Maps Room.",
+       "prep": "Send a drone into Maps Room and read the wall.",
+       "early": "Enter Helipad Entrance second and stay left.",
+       "mid": "Wait until the denial gadget is gone.",
+       "late": "Throw the breacher and hold the far corner.",
+       "say": "Breacher on the stern wall",
+       "alt": "thermite",
+       "swap": "His hole is taller, but he works right in front of the door."
+      },
+      {
+       "op": "nomad",
+       "role": "flank",
+       "gear": "Stun Grenade",
+       "also": "Stuns the stern door",
+       "job": "Keep Top Deck Stairs closed behind the group.",
+       "prep": "Leave a drone on the stairs from below.",
+       "early": "Enter first and look down the stairs.",
+       "mid": "Fire one Airjab at the stairs and one at the hallway door.",
+       "late": "Stay on the stairs side during the plant.",
+       "say": "Stairs are covered",
+       "alt": "gridlock",
+       "swap": "Trax cover the steps for longer but do not throw anyone back."
+      },
+      {
+       "op": "zofia",
+       "role": "entry",
+       "gear": "Claymore",
+       "also": "Breaks shields in Maps Room",
+       "job": "Clear the corners behind the stern hole.",
+       "prep": "Look for a shield near the Maps Room bomb.",
+       "early": "Clear the right side of Helipad Entrance.",
+       "mid": "Hold the stern door from far away.",
+       "late": "Fire an impact round through the hole, then go in.",
+       "say": "Corner by the office is clear",
+       "alt": "ash",
+       "swap": "One round breaks the shield, then she relies on her rifle."
+      },
+      {
+       "op": "kali",
+       "role": "support",
+       "gear": "Smoke Grenade",
+       "also": "Destroys denial gadgets",
+       "job": "Pin Cockpit and shoot the denial gadget.",
+       "prep": "Find a line through the side openings.",
+       "early": "Hold the west side of Cockpit from a rope.",
+       "mid": "Lance the wall gadget when Ace calls it.",
+       "late": "Watch the office door through Cockpit.",
+       "say": "Gadget on the wall is gone",
+       "alt": "glaz",
+       "swap": "He needs smoke in Cockpit to be better than a normal rifle."
+      },
+      {
+       "op": "lion",
+       "role": "second",
+       "gear": "Stun Grenade",
+       "also": "Plants",
+       "job": "Scan the rotation and carry the defuser.",
+       "prep": "Count how many defenders stay on the top deck.",
+       "early": "Hold the east side of Cockpit.",
+       "mid": "Scan as the wall opens, then join the stern group.",
+       "late": "Plant behind the hole with the office smoked.",
+       "say": "One moved into the office",
+       "alt": "finka",
+       "swap": "A surge for the plant instead of a scan for the entry."
+      }
+     ],
+     "basis": "Our own plan. The plans show six outside openings at Helipad Entrance and a door with two soft sections into Maps Room.",
+     "summary": "Take Helipad Entrance with three, open the stern wall and let two players pin Cockpit from the sides.",
+     "needs": "Somebody must hold Top Deck Stairs for the whole round.",
+     "prep": "Drones look at Casino, the stairs and the stern wall.",
+     "early": "Three land on the helipad side. Two take places on both sides of Cockpit.",
+     "mid": "Clear Helipad Entrance, trap the stairs and find the denial gadget.",
+     "late": "Open the wall, smoke the office side and plant behind the hole.",
+     "beat": "A hidden player on Top Deck Stairs ends the whole stern group if the trap is broken.",
+     "planb": "Move through Cockpit Hallway and attack the long wall of Maps Room.",
+     "why": "A quick breach, a stairs trap, long guns outside and a safe plant spot.",
+     "weak": "Nobody fights for the third deck.",
+     "good": "Teams that defend from the openings."
+    },
+    {
+     "id": "yacht-maps-cockpit-a-two-rails",
+     "name": "Port and Starboard",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "beginner",
+     "level": 1,
+     "evidence": "original",
+     "refs": [],
+     "turns": [
+      {
+       "if": "Cockpit is empty",
+       "do": "Enter at once and turn both guns to the office and the hallway door."
+      },
+      {
+       "if": "A pair takes heavy damage",
+       "do": "Pull back, smoke that side and work from the other one."
+      }
+     ],
+     "say": [
+      "West side sees nothing",
+      "Smoke on the office, climbing in"
+     ],
+     "mistakes": [
+      "Both pairs shoot into each other's line.",
+      "The player at the stern joins too early and opens the back."
+     ],
+     "bans": [
+      {
+       "op": "blackbeard",
+       "swap": "osa",
+       "change": "Her clear shield can stand in one opening while she shoots from another."
+      },
+      {
+       "op": "glaz",
+       "swap": "striker",
+       "change": "A second smoke player without the thermal sight."
+      }
+     ],
+     "team": [
+      {
+       "op": "blackbeard",
+       "role": "entry",
+       "gear": "Claymore",
+       "also": "Breaks the soft office wall",
+       "job": "Hold the west opening behind his shield.",
+       "prep": "See if a mat lies under the west openings.",
+       "early": "Set up at the forward west opening.",
+       "mid": "Shoot the trap under the frame.",
+       "late": "Climb in first and face the office.",
+       "say": "West frame is clear",
+       "alt": "osa",
+       "swap": "Place a shield in the frame and shoot around it."
+      },
+      {
+       "op": "iana",
+       "role": "intel",
+       "gear": "Smoke Grenade",
+       "also": "Smokes the office door",
+       "job": "Check Cockpit with her clone before anyone enters.",
+       "prep": "Drone Captain's Office before the round.",
+       "early": "Wait at the rear west opening.",
+       "mid": "Send the clone through the room at 1:40.",
+       "late": "Smoke the office door for the plant.",
+       "say": "Clone saw one in the office",
+       "alt": "iq",
+       "swap": "She finds traps under the frames but cannot test the angles."
+      },
+      {
+       "op": "glaz",
+       "role": "support",
+       "gear": "Smoke Grenade",
+       "also": "Covers the plant",
+       "job": "Watch the hallway door through smoke.",
+       "prep": "Pick a rope spot with a view to the hallway door.",
+       "early": "Hold the forward east opening and stay out of Blackbeard's line.",
+       "mid": "Keep shooting at the hallway door frame.",
+       "late": "Smoke your own side and look through it.",
+       "say": "Hallway door is quiet",
+       "alt": "kali",
+       "swap": "She holds the same line with a stronger rifle."
+      },
+      {
+       "op": "finka",
+       "role": "second",
+       "gear": "Stun Grenade",
+       "also": "Plants",
+       "job": "Trade on the east side and plant.",
+       "prep": "Check the bomb for a shield.",
+       "early": "Stand beside Glaz at the rear east opening.",
+       "mid": "Stun the corner behind the bomb.",
+       "late": "Climb in with a surge and plant.",
+       "say": "Surge now, going to the bomb",
+       "alt": "thermite",
+       "swap": "He can plant and open the wall toward Maps Room as well."
+      },
+      {
+       "op": "jackal",
+       "role": "flank",
+       "gear": "Claymore",
+       "also": "Claymore at Top Deck Stairs",
+       "job": "Hold the stern and the stairs.",
+       "prep": "Leave a drone at the bottom of the stairs.",
+       "early": "Enter Helipad Entrance alone but quietly.",
+       "mid": "Put the claymore at the top of the stairs.",
+       "late": "Shoot anyone who runs from Maps Room.",
+       "say": "Fresh tracks down the stairs",
+       "alt": "deimos",
+       "swap": "He marks one roamer and gives his own place away."
+      }
+     ],
+     "basis": "Our own plan. The plans mark two outside openings on each side of Cockpit and one more at Captain's Office.",
+     "summary": "Hold both sides of Cockpit in pairs, empty the room with crossfire and plant there under smoke.",
+     "needs": "Pairs trade each other. Nobody climbs in alone.",
+     "prep": "One drone under the Cockpit desk, one in Captain's Office.",
+     "early": "Two players take the west openings, two the east. One waits at Helipad Entrance.",
+     "mid": "Shoot shields and traps from outside. Move only on calls.",
+     "late": "Smoke the office door, two climb in and plant.",
+     "beat": "Leave Cockpit empty and shoot planters from the office and the hallway.",
+     "planb": "Gather at Helipad Entrance and go through the stern door together.",
+     "why": "Simple crossfires from outside and smoke for the plant.",
+     "weak": "Exposed on ropes if defenders peek together.",
+     "good": "Defenders who like to sit in Cockpit."
+    },
+    {
+     "id": "yacht-maps-cockpit-a-below-the-captain",
+     "name": "Under the Captain",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "coordinated",
+     "level": 3,
+     "evidence": "original",
+     "refs": [],
+     "turns": [
+      {
+       "if": "The hatch is closed and protected",
+       "do": "Leave it and open soft floor under Maps Room."
+      },
+      {
+       "if": "The third deck is empty",
+       "do": "Move the attack forward by thirty seconds."
+      }
+     ],
+     "say": [
+      "Casino is ours, two under the office",
+      "Shooting up now, open the hallway wall"
+     ],
+     "mistakes": [
+      "The lower pair shoots before the hallway group is ready.",
+      "Everyone stays below and nobody can plant."
+     ],
+     "bans": [
+      {
+       "op": "buck",
+       "swap": "sledge",
+       "change": "He cannot reach a ceiling, so he takes the top deck and Ram works below."
+      },
+      {
+       "op": "hibana",
+       "swap": "maverick",
+       "change": "He needs longer on the hallway wall, so start before the shots from below."
+      }
+     ],
+     "team": [
+      {
+       "op": "buck",
+       "role": "vertical",
+       "gear": "Stun Grenade",
+       "also": "Clears Casino",
+       "job": "Open the ceiling under the office and the bomb.",
+       "prep": "Drone Casino and learn where the hatch is.",
+       "early": "Enter Casino Hallway through the middle opening.",
+       "mid": "Shoot holes under Maps Room from Casino.",
+       "late": "Keep shooting until the hallway group is inside.",
+       "say": "Holes under the Maps bomb",
+       "alt": "ash",
+       "swap": "Her round can open a ceiling spot, but only twice."
+      },
+      {
+       "op": "deimos",
+       "role": "clear",
+       "gear": "Frag Grenade",
+       "also": "Frags Poker Room",
+       "job": "Find the third deck roamer before he climbs behind Buck.",
+       "prep": "Note one defender who leaves the top deck.",
+       "early": "Enter Lounge and walk toward Globe Hallway.",
+       "mid": "Mark the roamer and trap him in Poker Room.",
+       "late": "Guard Casino against a drop while the plant goes down above.",
+       "say": "Marked, he is in Globe",
+       "alt": "jackal",
+       "swap": "He follows prints and keeps his main weapon in hand."
+      },
+      {
+       "op": "dokkaebi",
+       "role": "intel",
+       "gear": "Smoke Grenade",
+       "also": "Smokes the Maps Room plant",
+       "job": "Force defenders to move in small rooms.",
+       "prep": "Drone Poker Room for a second roamer.",
+       "early": "Enter Casino Hallway behind Buck and look toward the bow.",
+       "mid": "Send payloads when Buck opens the ceiling.",
+       "late": "Run up the stairs and smoke the long wall.",
+       "say": "Payloads out, listen for steps",
+       "alt": "grim",
+       "swap": "His bees must be aimed, but they show the exact place."
+      },
+      {
+       "op": "hibana",
+       "role": "breach",
+       "gear": "Claymore",
+       "also": "Claymore at the hallway opening",
+       "job": "Open the long wall from Cockpit Hallway.",
+       "prep": "Check the long wall for a claw.",
+       "early": "Hold the hallway from its outside opening.",
+       "mid": "Enter when Casino is called clear.",
+       "late": "Fire the pellets with the shots from below.",
+       "say": "Pellets on the long wall",
+       "alt": "maverick",
+       "swap": "Cut two lines first, then widen them on the call."
+      },
+      {
+       "op": "ying",
+       "role": "entry",
+       "gear": "Smoke Grenade",
+       "also": "Plants",
+       "job": "Enter Maps Room through the long wall.",
+       "prep": "Look at the corner beside the office.",
+       "early": "Stay outside the hallway opening with Hibana.",
+       "mid": "Hold the Cockpit door from the hallway.",
+       "late": "Throw a Candela through the hole and go in.",
+       "say": "Maps is blind, going",
+       "alt": "blitz",
+       "swap": "His shield covers the walk to the bomb better."
+      }
+     ],
+     "basis": "Our own plan. The community map marks the hatch from Captain's Office into Casino, and the plans put Casino under Maps Room.",
+     "summary": "Win the third deck first, attack the office floor from Casino and enter from the hallway while defenders look down.",
+     "needs": "Casino must be clear by 1:40. The top group waits for that call.",
+     "prep": "Drones in Casino, Poker Room and Globe Hallway.",
+     "early": "Three enter the third deck through Casino Hallway and Lounge. Two stay near Cockpit Hallway.",
+     "mid": "Open the office hatch or the soft floor beside it.",
+     "late": "Shots from below, breach on the long wall, plant in Maps Room.",
+     "beat": "Two roamers in Poker Room and Globe Hallway make Casino a trap.",
+     "planb": "Come up Top Deck Stairs with the lower group and take the stern door.",
+     "why": "Two ways to open a ceiling, a clearing tool and a separate breacher upstairs.",
+     "weak": "The top pair is weak until the lower group is done.",
+     "good": "Defenders who live in Captain's Office."
+    },
+    {
+     "id": "yacht-maps-cockpit-d-captains-rule",
+     "name": "Captain's Rules",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "ranked",
+     "level": 2,
+     "evidence": "original",
+     "refs": [],
+     "turns": [
+      {
+       "if": "Cockpit is planted",
+       "do": "Shoot from the office and keep one gun on the hallway door."
+      },
+      {
+       "if": "A roamer dies early",
+       "do": "The other one goes straight up to the office."
+      }
+     ],
+     "say": [
+      "Office is open to Maps, Cockpit is theirs",
+      "Coming up the stairs behind them"
+     ],
+     "mistakes": [
+      "Someone stays in Cockpit to hold an opening.",
+      "Both roamers use the stairs at the same second."
+     ],
+     "bans": [
+      {
+       "op": "bandit",
+       "swap": "mute",
+       "change": "Jammers stop pellets and charges from being triggered, but not a torch."
+      },
+      {
+       "op": "wamai",
+       "swap": "jager",
+       "change": "His systems shoot more grenades and need a clear view of the doors."
+      }
+     ],
+     "team": [
+      {
+       "op": "bandit",
+       "role": "deny",
+       "gear": "Barbed Wire",
+       "also": "Wires the stern door",
+       "job": "Keep the stern wall of Maps Room closed.",
+       "prep": "Put batteries on both stern sections.",
+       "early": "Stand in the corner beside the office.",
+       "mid": "Return to the wall when you hear a device.",
+       "late": "Hold the stern door from the office opening.",
+       "say": "Stern wall is live",
+       "alt": "kaid",
+       "swap": "One claw covers both sections while he holds the office."
+      },
+      {
+       "op": "wamai",
+       "role": "anchor",
+       "gear": "Deployable Shield",
+       "also": "Shield in the office",
+       "job": "Hold Captain's Office and catch grenades.",
+       "prep": "Place a magnet above the Cockpit door of the office.",
+       "early": "Stay behind the shield facing Cockpit.",
+       "mid": "Add a magnet on the Maps Room side.",
+       "late": "Shoot at a plant in Cockpit.",
+       "say": "Smoke got pulled to the wall",
+       "alt": "aruni",
+       "swap": "A gate on the office door burns grenades until it is hit."
+      },
+      {
+       "op": "azami",
+       "role": "support",
+       "gear": "Impact Grenade",
+       "also": "Opens the office wall",
+       "job": "Close the hallway door of Maps Room.",
+       "prep": "Open the office wall, then block the hallway door.",
+       "early": "Hold the long wall from the bomb.",
+       "mid": "Seal the first small hole they make.",
+       "late": "Put a barrier between the hole and the bomb.",
+       "say": "Hallway door is blocked",
+       "alt": "castle",
+       "swap": "A panel on the door frees the barriers but can be cut."
+      },
+      {
+       "op": "vigil",
+       "role": "roam",
+       "gear": "Impact Grenade",
+       "also": "Late flank",
+       "job": "Hide on the third deck until the top deck is busy.",
+       "prep": "Check the path from Casino to Top Deck Stairs.",
+       "early": "Wait in Globe Hallway and avoid drones.",
+       "mid": "Listen for how many go up.",
+       "late": "Come up the stairs behind Helipad Entrance.",
+       "say": "Three above me, going up",
+       "alt": "alibi",
+       "swap": "A hologram in Globe Hallway tells you when it is time."
+      },
+      {
+       "op": "valkyrie",
+       "role": "intel",
+       "gear": "Nitro Cell",
+       "also": "Nitro through the floor",
+       "job": "Watch the helipad and the lower deck.",
+       "prep": "Throw cameras over the helipad and in Casino.",
+       "early": "Stay in Casino close to the hatch.",
+       "mid": "Call how many are at each side.",
+       "late": "Nitro the ceiling below the plant spot.",
+       "say": "Three on the helipad side",
+       "alt": "mozzie",
+       "swap": "A stolen drone gives one moving view instead of three fixed ones."
+      }
+     ],
+     "basis": "Our own plan. On the plans Captain's Office is the only room with walls to both bombs.",
+     "summary": "Hold Captain's Office and Maps Room with three. Two players keep the third deck and return by the stairs.",
+     "needs": "Cockpit is given away on purpose. Nobody peeks its openings.",
+     "prep": "Open the office into Maps Room. Close the stern wall and the long wall.",
+     "early": "Bandit protects the stern wall. The roamers wait in Casino and Globe Hallway.",
+     "mid": "Slow the hallway door and count who enters Helipad Entrance.",
+     "late": "The roamers come up behind the stern group.",
+     "beat": "Attackers put a trap on the stairs and take the hallway wall instead of the stern.",
+     "planb": "Drop through the office hatch and retake with five from below.",
+     "why": "One strong wall, a safe middle and two late guns.",
+     "weak": "The Cockpit bomb can be planted without much resistance.",
+     "good": "Attackers who start at the helipad."
+    },
+    {
+     "id": "yacht-maps-cockpit-d-empty-cockpit",
+     "name": "Empty Bridge",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "beginner",
+     "level": 1,
+     "evidence": "original",
+     "refs": [],
+     "turns": [
+      {
+       "if": "All traps are gone in Cockpit",
+       "do": "Hold the office door with two guns."
+      },
+      {
+       "if": "They come only from the stern",
+       "do": "Leave one at the office and turn four guns."
+      }
+     ],
+     "say": [
+      "Someone is in the mat, west side",
+      "Gas on the Cockpit bomb"
+     ],
+     "mistakes": [
+      "Running into Cockpit to finish a trapped player.",
+      "Everyone stands on the same side of Maps Room."
+     ],
+     "bans": [
+      {
+       "op": "frost",
+       "swap": "kapkan",
+       "change": "Charges on the frames of Cockpit work the same way and are harder to see."
+      },
+      {
+       "op": "smoke",
+       "swap": "goyo",
+       "change": "He must place the fire before the round and stay in line with it."
+      }
+     ],
+     "team": [
+      {
+       "op": "frost",
+       "role": "projectile",
+       "gear": "Bulletproof Camera",
+       "also": "Watches the helipad",
+       "job": "Trap the openings of Cockpit, because nobody will stand there.",
+       "prep": "Mats under two west openings and one east opening.",
+       "early": "Stay in the office and listen.",
+       "mid": "Finish trapped players from the office door.",
+       "late": "Shoot at the Cockpit bomb through the office door line.",
+       "say": "Mat went off, east side",
+       "alt": "thorn",
+       "swap": "A shell between two openings covers a wider area."
+      },
+      {
+       "op": "smoke",
+       "role": "area",
+       "gear": "Deployable Shield",
+       "also": "Shield at the office door",
+       "job": "Stop the plant in Cockpit while the traps do the rest.",
+       "prep": "Put the shield in the office doorway.",
+       "early": "Keep all canisters for the last minute.",
+       "mid": "Tell the team which side is loud.",
+       "late": "Gas the Cockpit bomb from behind the shield.",
+       "say": "Gas on the bomb, do not push",
+       "alt": "tachanka",
+       "swap": "Shoot fire over the shield onto the bomb."
+      },
+      {
+       "op": "castle",
+       "role": "support",
+       "gear": "Proximity Alarm",
+       "also": "Alarm on the stairs",
+       "job": "Close the doors of Maps Room.",
+       "prep": "Panels on the stern door and the hallway door.",
+       "early": "Stand where you see both panels.",
+       "mid": "Call which panel gets hit first.",
+       "late": "Hold that door with a teammate.",
+       "say": "Stern panel is breaking",
+       "alt": "azami",
+       "swap": "Her barriers hold the same doors and leave a gap to shoot."
+      },
+      {
+       "op": "rook",
+       "role": "anchor",
+       "gear": "Impact Grenade",
+       "also": "Opens the office wall",
+       "job": "Hold Maps Room from the back corner.",
+       "prep": "Drop the armour and open the office wall.",
+       "early": "Watch the stern door from the corner.",
+       "mid": "Move two steps when a hole appears.",
+       "late": "Stay near the bomb until the end.",
+       "say": "In the corner, stern door",
+       "alt": "doc",
+       "swap": "He can heal one friend at a time while he holds."
+      },
+      {
+       "op": "melusi",
+       "role": "anchor2",
+       "gear": "Bulletproof Camera",
+       "also": "Camera at Top Deck Stairs",
+       "job": "Slow the hallway side so only the stern needs guns.",
+       "prep": "Banshee inside Cockpit Hallway, one at the stern door.",
+       "early": "Hold the hallway door from the office opening.",
+       "mid": "Shoot players who are slowed before they reach the long wall.",
+       "late": "Hold the long wall if it opens.",
+       "say": "Slowed one in the hallway",
+       "alt": "lesion",
+       "swap": "Mines take longer to set up but stay hidden."
+      }
+     ],
+     "basis": "Our own setup. Cockpit has four outside openings on the plans, so it is a bad place to stand.",
+     "summary": "Trap Cockpit, keep all players around Maps Room and make the attack walk through one door at a time.",
+     "needs": "Everybody knows that the Cockpit bomb will be defended from the office.",
+     "prep": "Close the stern wall and the long wall, open the office wall.",
+     "early": "Traps go under the Cockpit openings and at the hallway door.",
+     "mid": "Hold still. Every trap sound tells you where to look.",
+     "late": "Gas the Cockpit bomb from the office, or shoot at the stern door.",
+     "beat": "Drones destroy the mats before the attackers climb in.",
+     "planb": "Fall back into the office and use the hatch as an exit.",
+     "why": "Traps for four openings and simple jobs for new players.",
+     "weak": "No roamer, so attackers may work from Casino.",
+     "good": "Players who climb in without looking down."
+    },
+    {
+     "id": "yacht-maps-cockpit-d-casino-lift",
+     "name": "Casino Lift",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "coordinated",
+     "level": 3,
+     "evidence": "original",
+     "refs": [],
+     "turns": [
+      {
+       "if": "They enter the third deck too",
+       "do": "Fight there as four and forget the top deck for a while."
+      },
+      {
+       "if": "They leave the top deck open",
+       "do": "Everyone walks up and holds normally."
+      }
+     ],
+     "say": [
+      "Five on the top deck, mirror says go",
+      "Oryx up the hatch, two on the stairs"
+     ],
+     "mistakes": [
+      "Mira breaks the mirror too soon.",
+      "The group waits below until the defuser is planted."
+     ],
+     "bans": [
+      {
+       "op": "mira",
+       "swap": "maestro",
+       "change": "His turret keeps the eye in Maps Room while he stays below."
+      },
+      {
+       "op": "oryx",
+       "swap": "caveira",
+       "change": "She uses the stairs only, so close the hatch before the round."
+      }
+     ],
+     "team": [
+      {
+       "op": "mira",
+       "role": "anchor",
+       "gear": "Nitro Cell",
+       "also": "Counts attackers",
+       "job": "Be the eyes on the top deck.",
+       "prep": "Mirror in the stern wall facing Helipad Entrance.",
+       "early": "Stay beside the mirror and never peek.",
+       "mid": "Give the number and the plant side.",
+       "late": "Break the glass and throw the nitro cell.",
+       "say": "Four in helipad, one at the wall",
+       "alt": "echo",
+       "swap": "A drone over the bomb sees less, but can stop a plant."
+      },
+      {
+       "op": "oryx",
+       "role": "roam",
+       "gear": "Proximity Alarm",
+       "also": "Breaks soft walls below",
+       "job": "Climb back through the office hatch.",
+       "prep": "Open the hatch and place the alarm in Casino.",
+       "early": "Fight near the hatch on the third deck.",
+       "mid": "Watch that nobody drops through it.",
+       "late": "Climb when Mira breaks the glass.",
+       "say": "Going up the hatch",
+       "alt": "caveira",
+       "swap": "Take the stairs and look for the last attacker."
+      },
+      {
+       "op": "ela",
+       "role": "shallow",
+       "gear": "Impact Grenade",
+       "also": "Opens Poker Room walls",
+       "job": "Delay entries from Casino Hallway with two mines and one gun.",
+       "prep": "Mines at two of the hallway doors.",
+       "early": "Hold Casino from Poker Room with a wall between you and the openings.",
+       "mid": "Fall back to the stairs after the second mine.",
+       "late": "Lead the way up Top Deck Stairs.",
+       "say": "Mine at Casino Hallway",
+       "alt": "lesion",
+       "swap": "Mines keep hurting, but no stun helps the first fight."
+      },
+      {
+       "op": "jager",
+       "role": "flex",
+       "gear": "Observation Blocker",
+       "also": "Blocks drones in Globe Hallway",
+       "job": "Protect the group in Casino from grenades and stuns.",
+       "prep": "Put a system above the Casino door.",
+       "early": "Hold the Globe Hallway side and listen for the stern openings.",
+       "mid": "Walk with Ela to the stairs.",
+       "late": "Trade her on the last steps.",
+       "say": "Stairs are clear, behind you",
+       "alt": "doc",
+       "swap": "Healing helps after the fight below but does not stop grenades."
+      },
+      {
+       "op": "pulse",
+       "role": "intel",
+       "gear": "Nitro Cell",
+       "also": "Second nitro from below",
+       "job": "Read the top deck from Casino.",
+       "prep": "Find a spot under Maps Room and one under Cockpit.",
+       "early": "Scan the ceiling every few seconds.",
+       "mid": "Say who stands on the plant spot.",
+       "late": "Nitro the floor or follow the stairs group.",
+       "say": "Two above Casino, one still",
+       "alt": "solis",
+       "swap": "She sees devices and drones above, not people without them."
+      }
+     ],
+     "basis": "Our own plan. It uses the hatch between Captain's Office and Casino that the community map marks.",
+     "summary": "Start four players on the third deck, delay the attack from below and return through the stairs and Oryx through the hatch.",
+     "needs": "The hatch must be open and the area under it safe, or Oryx cannot climb.",
+     "prep": "Open the office hatch. Close the stern wall and leave a mirror in it.",
+     "early": "Mira stays alone in Maps Room. Four fight around Casino.",
+     "mid": "When the top deck is taken, the group splits between the stairs and the hatch.",
+     "late": "Mira opens her glass as the others come up.",
+     "beat": "A claymore at the stairs and a gun on the hatch hold four defenders below.",
+     "planb": "If both ways are watched, shoot the floor under the plant and wait.",
+     "why": "A one-way view, a climber and three players who are strong in small rooms.",
+     "weak": "The first minute upstairs depends on one anchor.",
+     "good": "Attackers who commit everything to the top deck."
+    }
+   ],
+   "id": "yacht-maps-cockpit",
+   "name": "Maps Room / Cockpit",
+   "floor": "4F",
+   "rooms": [
+    "Maps Room",
+    "Cockpit"
+   ],
+   "overview": "The top deck is small and easy to reach, because Cockpit has openings on both sides and Helipad Entrance has six more. Maps Room has none, so it is the safer half. Captain's Office links the two bombs, and its hatch down to Casino is the way defenders leave and come back."
+  },
+  {
+   "key": [
+    "Two hatches on the Lounge side open into the Kitchen. Lounge itself has openings on three sides, so attackers reach it fast.",
+    "Engine Control has openings on the west and east side. They face each other across the bomb.",
+    "Two soft sections separate the Kitchen from the Engine Control area. They are the direct link between the bombs.",
+    "Kitchen Hallway runs along the east side from Cafeteria to Engine Control and has a door into the Kitchen.",
+    "Back Stairs come up beside both bomb rooms, and Engine Control has a hatch down to Engine."
+   ],
+   "attack": {
+    "mistakes": [
+     "Entering Engine Control from both sides at the same time and shooting at each other.",
+     "Opening a hatch and then leaving Lounge without a guard.",
+     "Forgetting that defenders can drop through Engine Control and come back by Back Stairs."
+    ],
+    "counter": [
+     {
+      "if": "Two defenders fight in Lounge",
+      "do": "Break its stern openings and hold them from outside. Enter only after one falls."
+     },
+     {
+      "if": "They leave Engine Control",
+      "do": "Plant there with two guns at the openings before they come back."
+     },
+     {
+      "if": "Both hatches are protected",
+      "do": "Go for the wall between the bombs from Engine Control Utility."
+     }
+    ],
+    "plan": "Take Lounge first and open a hatch over the Kitchen. At the same time threaten both sides of Engine Control. When the Kitchen players move away from the hatch, enter from the hallway or cross from Engine Control.",
+    "intel": "Drone Lounge and Globe Hallway for the defender who protects the hatches. Then look at the wall between the bombs, because an open wall means the anchors share one position.",
+    "entry": "Lounge has rear and side openings and is the safest first room. The Engine Control openings are close to the bomb, so use them for guns first and feet later.",
+    "utility": "Clear the Back Stairs door and the counter side of the Kitchen. Fire and stuns through a hatch reach most of the cooking area.",
+    "breach": "Hard breach either a hatch or the wall between the bombs. The wall is better if you already stand in Engine Control Utility.",
+    "vertical": "Lounge covers the Kitchen, but nothing indoors is above Engine Control. From below, Engine and Server Room can threaten the stern half.",
+    "flank": "Defenders return by Back Stairs, Kitchen Stairs and the hallway. Two gadgets and one player in Lounge are the minimum.",
+    "time": "Lounge should be yours by 2:00 because it is so easy to enter. Take the time after that for a hatch and the wall between the bombs.",
+    "plant": "Plant in the Kitchen under your open hatch. In Engine Control, plant on the side where a teammate still holds the outside opening.",
+    "post": "A player in Lounge protects a Kitchen plant alone. After an Engine Control plant, leave to the outside and shoot along the room.",
+    "switch": "If Lounge is stopped, go round by the bow. Enter Cafeteria, use Kitchen Hallway and attack the Kitchen from its east door.",
+    "solo": "Stay outside Engine Control on the quiet side. You pin one anchor and see every run to Back Stairs."
+   },
+   "defend": {
+    "walls": [
+     {
+      "what": "Kitchen toward the Engine Control side, both sections",
+      "why": "Closed, it splits the site. Open, it gives one shared position",
+      "who": "Decide as a team before the round"
+     },
+     {
+      "what": "Kitchen toward the Cafeteria side",
+      "why": "Two soft sections that nobody should open by surprise",
+      "who": "The Kitchen anchor"
+     },
+     {
+      "what": "Kitchen toward Kitchen Stairs",
+      "why": "It protects the west corner from a crossing shot",
+      "who": "The hallway or stairs player"
+     }
+    ],
+    "mistakes": [
+     "Standing in the middle of Engine Control, where two outside openings cross.",
+     "Closing the hatches and giving Lounge away in the first ten seconds.",
+     "Putting all wall denial on the hatches while the bomb wall is opened from the utility room."
+    ],
+    "adapt": [
+     {
+      "if": "They hold Lounge early",
+      "do": "Leave the cooking area, use the Pantry end and make them drop to plant."
+     },
+     {
+      "if": "They sit outside Engine Control",
+      "do": "Close the barricades and let them wait. Do not peek a rope for free."
+     },
+     {
+      "if": "They come from Cafeteria",
+      "do": "Turn the Pantry player to the hallway door and call one roamer back by Kitchen Stairs."
+     },
+     {
+      "if": "They open the bomb wall",
+      "do": "Shoot through it from the stairs corner and stop crossing it."
+     }
+    ],
+    "plan": "Hold Lounge for the first minute, close the hatches and decide on one half. Most rounds are easier if the Kitchen is home and Engine Control is covered from there.",
+    "openings": "Open one section between the Kitchen and the stern half. Engine Control then has a covered line that does not start from its open floor.",
+    "hatches": "Close both Kitchen hatches first, they cost less than any wall. The hatch in Engine Control can stay open if you want an exit to Engine.",
+    "vertical": "A defender in Lounge is worth more than a third anchor. If he leaves, the ceiling belongs to the attackers.",
+    "intel": "Watch the Lounge openings and the outside of Engine Control. One cheap camera on Back Stairs covers the lower deck.",
+    "deny": "The denial player should be in the Kitchen near the stairs. He reaches a hatch and the wall between the bombs.",
+    "area": "Fire and gas belong in Engine Control late in the round, because the planter has only a few places without a window behind him.",
+    "roam": "Lounge, Globe Hallway and Casino form the upper route. Kitchen Stairs and Back Stairs bring you home on two sides.",
+    "anchor": "In the Kitchen, use the Pantry end. It is away from the hatches, near the Cafeteria side and sees the hallway door.",
+    "late": "Attackers at Engine Control want to plant between their two outside guns. Deny from the opened wall, not from the door.",
+    "retake": "One player goes down to Engine and comes up Back Stairs, another uses Kitchen Hallway. Both arrive beside the plant.",
+    "solo": "Sit at the top of Back Stairs with a gadget below you. You help both bombs and guard the way out."
+   },
+   "ops": {
+    "attack": [
+     {
+      "op": "thermite",
+      "why": "Opens a full hatch in one blast, which drops light and guns into the Kitchen."
+     },
+     {
+      "op": "capitao",
+      "why": "Fire through the hatch forces players out from behind the counters."
+     },
+     {
+      "op": "ram",
+      "why": "Can cut a long line in the Lounge floor over the Kitchen."
+     },
+     {
+      "op": "zero",
+      "why": "Cameras through walls keep watching Back Stairs after the team moves on."
+     },
+     {
+      "op": "sens",
+      "why": "A light wall hides a crossing between the two openings of Engine Control."
+     }
+    ],
+    "defend": [
+     {
+      "op": "kaid",
+      "why": "A claw protects a hatch from below without standing under it."
+     },
+     {
+      "op": "maestro",
+      "why": "Turrets cover Engine Control while he sits in the Kitchen."
+     },
+     {
+      "op": "thunderbird",
+      "why": "Players are hit often around the hatches, and stations heal them in place."
+     },
+     {
+      "op": "echo",
+      "why": "A drone above Engine Control stops a plant between two windows."
+     },
+     {
+      "op": "alibi",
+      "why": "Holograms in Lounge look like the player attackers expect there."
+     }
+    ]
+   },
+   "audio": [
+    {
+     "hear": "Barricades breaking above the Kitchen",
+     "means": "Lounge is under attack from the stern",
+     "do": "Call it, then move out from under both hatches"
+    },
+    {
+     "hear": "Boots on metal from below",
+     "means": "Someone is in Engine and may come up Back Stairs",
+     "do": "Turn one gun to the stairs door"
+    },
+    {
+     "hear": "Glass on one side of Engine Control only",
+     "means": "They want your eyes there while the other side enters",
+     "do": "Look at the quiet opening"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Which room lies above the Kitchen?",
+     "options": [
+      "Casino",
+      "Lounge",
+      "Master Bedroom",
+      "Cockpit"
+     ],
+     "right": 1,
+     "why": "The stern room of the third deck covers the Kitchen, and two hatches connect them."
+    },
+    {
+     "q": "What is special about the two outside openings of Engine Control?",
+     "options": [
+      "They are above the bomb",
+      "They cannot be broken",
+      "They lead to Lounge",
+      "They face each other across the room"
+     ],
+     "right": 3,
+     "why": "A defender in the middle can be seen from both, and careless attackers can hit each other."
+    },
+    {
+     "q": "Where does the hatch in Engine Control lead?",
+     "options": [
+      "Server Room",
+      "Lower Deck Hallway",
+      "Engine",
+      "Back Entrance"
+     ],
+     "right": 2,
+     "why": "It drops into the engine hall behind the lower bomb rooms, close to Back Stairs."
+    },
+    {
+     "q": "What is the best use of the first minute for defenders here?",
+     "options": [
+      "Delaying Lounge",
+      "Holding the ice outside",
+      "Guarding Front Stairs",
+      "Waiting in Engine"
+     ],
+     "right": 0,
+     "why": "Lounge gives the attackers both Kitchen hatches, so every second there counts."
+    }
+   ],
+   "sense": [
+    {
+     "side": "attack",
+     "state": "1:35 left, 5 against 5. Lounge is yours and one hatch is open. Two defenders are in the Pantry end, nobody was seen in Engine Control.",
+     "ask": "Where do you plant?",
+     "options": [
+      {
+       "do": "Plant in Engine Control with both openings held from outside",
+       "good": "They have to leave the Kitchen to stop it",
+       "bad": "Back Stairs come up right beside the planter",
+       "mark": 3
+      },
+      {
+       "do": "Drop smoke into the Kitchen and plant under the hatch",
+       "good": "Lounge protects the bomb directly",
+       "bad": "Two guns wait at close range",
+       "mark": 2
+      },
+      {
+       "do": "Open the second hatch before you decide",
+       "good": "More angles for later",
+       "bad": "Gives the roamers time to come back",
+       "mark": 2
+      }
+     ],
+     "more": "Where the other three defenders are and how the bomb wall looks",
+     "flip": "A roamer on Back Stairs makes the stern plant much riskier"
+    },
+    {
+     "side": "defend",
+     "state": "0:40 left, 2 against 3. The defuser goes down in Engine Control. One attacker is on each outside opening. You are in the Kitchen, your partner is on Back Stairs.",
+     "ask": "How do you stop the plant?",
+     "options": [
+      {
+       "do": "Shoot through the opened wall while your partner waits at the stairs door",
+       "good": "The planter stops and the guns look at you",
+       "bad": "You are alone in the exchange",
+       "mark": 3
+      },
+      {
+       "do": "Both go through the stairs door together",
+       "good": "Two guns at once",
+       "bad": "You enter the crossing of both openings",
+       "mark": 1
+      },
+      {
+       "do": "Let it finish and retake after the outside guns move",
+       "good": "They often come in to protect the bomb",
+       "bad": "Little time and they may stay outside",
+       "mark": 2
+      }
+     ],
+     "more": "Which side your partner can reach without crossing the room",
+     "flip": "If the wall between the bombs is closed, both must use the stairs door"
+    }
+   ],
+   "strategies": [
+    {
+     "id": "yacht-kitchen-engine-a-lounge-lights",
+     "name": "Lights in the Lounge",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "ranked",
+     "level": 2,
+     "evidence": "original",
+     "refs": [],
+     "turns": [
+      {
+       "if": "The hatch is electrified",
+       "do": "Use the other hatch or shoot the gadget through soft floor."
+      },
+      {
+       "if": "Lounge costs two players",
+       "do": "Stay outside and use Engine Control as the main side."
+      }
+     ],
+     "say": [
+      "Lounge is clear, starting the hatch",
+      "Fire on the counter, drop left"
+     ],
+     "mistakes": [
+      "All players look into the hatch and nobody at Globe Hallway.",
+      "The planter drops before the Pantry end is checked."
+     ],
+     "bans": [
+      {
+       "op": "thermite",
+       "swap": "ace",
+       "change": "He needs to be close to the hatch only for the throw, so the opening is quicker."
+      },
+      {
+       "op": "capitao",
+       "swap": "fuze",
+       "change": "Clusters clear the counter once, but nothing stays burning."
+      }
+     ],
+     "team": [
+      {
+       "op": "thermite",
+       "role": "breach",
+       "gear": "Stun Grenade",
+       "also": "Drops stuns into the Kitchen",
+       "job": "Open one hatch over the Kitchen.",
+       "prep": "Look for a claw under both hatches.",
+       "early": "Enter Lounge last by a stern opening.",
+       "mid": "Place the charge when Globe Hallway is closed.",
+       "late": "Blow it and hold the stairs corner.",
+       "say": "Charge on the near hatch",
+       "alt": "ace",
+       "swap": "Throw the breacher on the hatch from two steps away."
+      },
+      {
+       "op": "capitao",
+       "role": "clear",
+       "gear": "Claymore",
+       "also": "Claymore at Globe Hallway",
+       "job": "Burn defenders out of the cooking area.",
+       "prep": "Find the shield behind the counters.",
+       "early": "Enter Lounge by the west opening.",
+       "mid": "Hold Globe Hallway until the hatch is open.",
+       "late": "Fire one bolt at the counter and one at the bomb wall.",
+       "say": "Counter is burning",
+       "alt": "flores",
+       "swap": "Drive charges over the edge of the hatch."
+      },
+      {
+       "op": "sledge",
+       "role": "entry",
+       "gear": "Frag Grenade",
+       "also": "Extra holes in the floor",
+       "job": "Lead into Lounge and widen the view.",
+       "prep": "Check the corners of Lounge and the way to Globe Hallway.",
+       "early": "Enter through the middle stern opening.",
+       "mid": "Break the soft floor away from the hatch.",
+       "late": "Frag the Pantry end and drop second.",
+       "say": "Second hole by the Pantry",
+       "alt": "buck",
+       "swap": "He stays out of sight while he opens the floor."
+      },
+      {
+       "op": "jackal",
+       "role": "flank",
+       "gear": "Smoke Grenade",
+       "also": "Smokes the plant",
+       "job": "Clear the third deck and guard it.",
+       "prep": "Drone Casino for a second roamer.",
+       "early": "Enter Casino Hallway behind the Lounge fight.",
+       "mid": "Take the prints near Globe Hallway.",
+       "late": "Smoke the bomb through the hatch.",
+       "say": "Casino is clear, holding Globe",
+       "alt": "nomad",
+       "swap": "Airjabs in Globe Hallway let him join the drop."
+      },
+      {
+       "op": "glaz",
+       "role": "support",
+       "gear": "Claymore",
+       "also": "Plants later if needed",
+       "job": "Pin Engine Control from the east side.",
+       "prep": "Find a rope place at the east opening.",
+       "early": "Break the barricade and shoot at movement.",
+       "mid": "Change height so they cannot aim at you.",
+       "late": "Hold the bomb wall when the team drops.",
+       "say": "One crossed to the Kitchen",
+       "alt": "kali",
+       "swap": "She breaks a turret there with a lance."
+      }
+     ],
+     "basis": "Our own plan. The plans put Lounge over the Kitchen, and the community map marks two hatches between them.",
+     "summary": "Take Lounge with four, open one hatch and hold the Kitchen from above while one player pins Engine Control.",
+     "needs": "Two players must always stay in Lounge once the hatch is open.",
+     "prep": "Drones in Lounge, Globe Hallway and under the Kitchen counter.",
+     "early": "Break the stern and side openings together and take Lounge in a crossfire.",
+     "mid": "Close Globe Hallway, open the hatch and clear the cooking area with fire.",
+     "late": "Two go down by Kitchen Stairs or drop, plant under the hatch.",
+     "beat": "Two defenders in Globe Hallway return as soon as the charge is placed.",
+     "planb": "Leave one in Lounge and go down the outside to Engine Control.",
+     "why": "A full hatch, fire, a guard for the hallway and a pin at the stern.",
+     "weak": "Predictable. The defence expects Lounge.",
+     "good": "Teams that anchor three in the Kitchen."
+    },
+    {
+     "id": "yacht-kitchen-engine-a-stern-squeeze",
+     "name": "Stern Squeeze",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "beginner",
+     "level": 1,
+     "evidence": "original",
+     "refs": [],
+     "turns": [
+      {
+       "if": "Defenders shoot through the bomb wall",
+       "do": "Smoke that wall and keep the shield in front of it."
+      },
+      {
+       "if": "A side is stuck",
+       "do": "The free side moves in and the other only shoots."
+      }
+     ],
+     "say": [
+      "West sees the wall, east sees the stairs",
+      "Shield is in, planting east side"
+     ],
+     "mistakes": [
+      "Both sides enter at the same time.",
+      "The Lounge player drops into the Kitchen alone."
+     ],
+     "bans": [
+      {
+       "op": "montagne",
+       "swap": "blitz",
+       "change": "He clears the corner but cannot protect the planter for long."
+      },
+      {
+       "op": "sens",
+       "swap": "striker",
+       "change": "Two smokes do the same without a moving light."
+      }
+     ],
+     "team": [
+      {
+       "op": "montagne",
+       "role": "entry",
+       "gear": "Smoke Grenade",
+       "also": "Smokes the bomb wall",
+       "job": "Enter Engine Control and block the bomb wall.",
+       "prep": "Look for wire under the west opening.",
+       "early": "Break the west barricade and wait.",
+       "mid": "Step in when the east side has the stairs.",
+       "late": "Extend the shield toward the Kitchen.",
+       "say": "I am in, wall is covered",
+       "alt": "blackbeard",
+       "swap": "He keeps a gun up behind his shield."
+      },
+      {
+       "op": "sens",
+       "role": "support",
+       "gear": "Claymore",
+       "also": "Claymore at Back Stairs",
+       "job": "Hide the crossing to the bomb.",
+       "prep": "Plan a line from the west opening to the stairs.",
+       "early": "Enter the utility room after Montagne.",
+       "mid": "Trap the stairs door with the claymore.",
+       "late": "Roll the light between the bomb and the door.",
+       "say": "Light is rolling, go",
+       "alt": "rauora",
+       "swap": "Panel the stairs door so nobody can cross it."
+      },
+      {
+       "op": "thatcher",
+       "role": "intel",
+       "gear": "Breach Charge",
+       "also": "Opens the utility wall",
+       "job": "Switch off turrets and traps before Montagne steps inside.",
+       "prep": "Find electronics from the outside wall.",
+       "early": "Scan Engine Control before the first entry.",
+       "mid": "Pulse what sits near the bomb.",
+       "late": "Hold the east opening after the plant.",
+       "say": "Turret by the stairs is off",
+       "alt": "twitch",
+       "swap": "Send a drone in and destroy them for good."
+      },
+      {
+       "op": "finka",
+       "role": "second",
+       "gear": "Smoke Grenade",
+       "also": "Plants",
+       "job": "Plant on the east side while the west side covers.",
+       "prep": "Drone the space behind the bomb.",
+       "early": "Hold the east opening beside Thatcher.",
+       "mid": "Give a surge when the shield goes in.",
+       "late": "Smoke, enter and plant as soon as the light covers you.",
+       "say": "Planting, ten seconds",
+       "alt": "iana",
+       "swap": "The clone tests the crossing before you go."
+      },
+      {
+       "op": "amaru",
+       "role": "flank",
+       "gear": "Stun Grenade",
+       "also": "Reaches Lounge by hook",
+       "job": "Keep the Kitchen busy from Lounge.",
+       "prep": "Look for the open hatch side.",
+       "early": "Hook into a side opening of Lounge.",
+       "mid": "Make holes and noise above the Kitchen.",
+       "late": "Watch the hatch and Globe Hallway.",
+       "say": "They look up at me",
+       "alt": "zofia",
+       "swap": "Slower on the way in, stronger from the hatch."
+      }
+     ],
+     "basis": "Our own plan. Engine Control and its utility room have three outside openings on the plans.",
+     "summary": "Stay on the second deck. Use the openings on both sides of Engine Control and plant there under shields and smoke.",
+     "needs": "The two sides must talk, because their lines cross.",
+     "prep": "Drones in Engine Control and at Back Stairs.",
+     "early": "Two at the west side, two at the east side, one in Lounge.",
+     "mid": "Break barricades, shoot gadgets and find the first gap.",
+     "late": "Shield first, plant on the quiet side, everyone else stays outside.",
+     "beat": "Gas between the openings and an opened bomb wall stop this plan twice.",
+     "planb": "Enter the utility room and open the Kitchen wall from there.",
+     "why": "Shields and smoke for a room with little cover.",
+     "weak": "Back Stairs stay open unless the plant is quick.",
+     "good": "Defences that live in the Kitchen."
+    },
+    {
+     "id": "yacht-kitchen-engine-a-split-galley",
+     "name": "Split Galley",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "coordinated",
+     "level": 3,
+     "evidence": "original",
+     "refs": [],
+     "turns": [
+      {
+       "if": "Engine Control is full",
+       "do": "The hallway pair attacks alone while the wall group holds them."
+      },
+      {
+       "if": "Cafeteria has a roamer",
+       "do": "Both hallway players clear him first, the wall group waits."
+      }
+     ],
+     "say": [
+      "Wall ready, hallway ready, hatch ready",
+      "Wall is open, push the door"
+     ],
+     "mistakes": [
+      "The wall opens before the hallway pair is in place.",
+      "Nobody watches the ladder from the lower deck."
+     ],
+     "bans": [
+      {
+       "op": "maverick",
+       "swap": "hibana",
+       "change": "She needs a line from outside or from the Engine Control floor."
+      },
+      {
+       "op": "brava",
+       "swap": "twitch",
+       "change": "Twitch destroys the gadget, so the team cannot use it."
+      }
+     ],
+     "team": [
+      {
+       "op": "maverick",
+       "role": "breach",
+       "gear": "Frag Grenade",
+       "also": "Frags the Kitchen corner",
+       "job": "Open the bomb wall from the utility side.",
+       "prep": "Look through the utility room for traps.",
+       "early": "Enter the utility room by its own opening.",
+       "mid": "Burn holes at foot height first.",
+       "late": "Widen one hole and throw a grenade through.",
+       "say": "First hole is open, low",
+       "alt": "thermite",
+       "swap": "Use him if both groups are in place early."
+      },
+      {
+       "op": "brava",
+       "role": "intel",
+       "gear": "Smoke Grenade",
+       "also": "Smokes the wall",
+       "job": "Take over a gadget near the bomb wall.",
+       "prep": "Leave the Kludge Drone in the utility room.",
+       "early": "Protect Maverick at the ladder side.",
+       "mid": "Hack or destroy what blocks the wall.",
+       "late": "Smoke the open wall for the plant.",
+       "say": "Their trap is ours now",
+       "alt": "iq",
+       "swap": "She finds each device but must shoot it herself."
+      },
+      {
+       "op": "striker",
+       "role": "second",
+       "gear": "Impact EMP Grenade",
+       "also": "Brings stuns as well",
+       "job": "Clear Cafeteria and Kitchen Hallway as the first of the hallway pair.",
+       "prep": "Drone the Cafeteria door and the bend behind it.",
+       "early": "Enter through Boreal Sub Room while the utility pair makes noise.",
+       "mid": "EMP the hallway door before you peek.",
+       "late": "Trade Ying at the door and look right to the Pantry.",
+       "say": "Hallway is clear to the door",
+       "alt": "osa",
+       "swap": "A shield in the hallway gives a safe place to wait."
+      },
+      {
+       "op": "ying",
+       "role": "entry",
+       "gear": "Smoke Grenade",
+       "also": "Plants",
+       "job": "Enter the Kitchen by its east door.",
+       "prep": "Check the Pantry end for an anchor.",
+       "early": "Follow Striker through Cafeteria and check the hallway behind you.",
+       "mid": "Hold the hallway door closed until the wall opens.",
+       "late": "Candela through the door, then clear left.",
+       "say": "Kitchen is blind, going left",
+       "alt": "nokk",
+       "swap": "She walks in quietly while the wall makes noise."
+      },
+      {
+       "op": "ram",
+       "role": "vertical",
+       "gear": "Stun Grenade",
+       "also": "Stuns through a hatch",
+       "job": "Threaten the ceiling alone so two defenders look up.",
+       "prep": "Mark a line over the counters.",
+       "early": "Enter Lounge through a stern opening.",
+       "mid": "Launch the robot across the Kitchen side.",
+       "late": "Shoot down at anyone who runs from the wall.",
+       "say": "Floor is open over the counter",
+       "alt": "fuze",
+       "swap": "One cluster does the job if the hatch side is soft."
+      }
+     ],
+     "basis": "Our own plan. The wall between the bombs and the utility room beside it are both on the plans.",
+     "summary": "Cut the site in half. One group opens the bomb wall from the utility room, one enters from Kitchen Hallway, one player holds a hatch.",
+     "needs": "All three positions report ready before the wall opens.",
+     "prep": "Drones in the utility room, Kitchen Hallway and Lounge.",
+     "early": "Two take the utility room, two enter through Cafeteria, one goes to Lounge.",
+     "mid": "Remove denial from the bomb wall. The hallway pair clears the door side.",
+     "late": "Wall opens, hallway door is pushed, plant in the Kitchen.",
+     "beat": "One defender in Cafeteria delays the pair for a minute.",
+     "planb": "The hallway pair goes up Kitchen Stairs and the team fights from Lounge.",
+     "why": "Precise breach, gadget control and three directions at once.",
+     "weak": "Every pair can be attacked alone.",
+     "good": "Teams that keep the bomb wall closed."
+    },
+    {
+     "id": "yacht-kitchen-engine-d-dinner-bell",
+     "name": "Dinner Bell",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "ranked",
+     "level": 2,
+     "evidence": "original",
+     "refs": [],
+     "turns": [
+      {
+       "if": "Lounge holds until 1:45",
+       "do": "Stay with two and send one down early."
+      },
+      {
+       "if": "They only play Engine Control",
+       "do": "The upper group goes outside or drops to Back Stairs behind them."
+      }
+     ],
+     "say": [
+      "Lounge is lost, everyone down",
+      "Claw is still on the hatch"
+     ],
+     "mistakes": [
+      "One player stays in Lounge after the call.",
+      "The stairs are blocked by your own gadgets."
+     ],
+     "bans": [
+      {
+       "op": "kaid",
+       "swap": "mute",
+       "change": "A jammer below the hatch stops only remote devices, so hold Lounge longer."
+      },
+      {
+       "op": "maestro",
+       "swap": "valkyrie",
+       "change": "Cameras see the stern but cannot hurt the planter."
+      }
+     ],
+     "team": [
+      {
+       "op": "kaid",
+       "role": "deny",
+       "gear": "Barbed Wire",
+       "also": "Wires the hallway door",
+       "job": "Protect the Kitchen hatches and later the wall between the bombs.",
+       "prep": "Claw on the ceiling between the hatches.",
+       "early": "Stay near Kitchen Stairs, away from both hatch lines.",
+       "mid": "Move the second claw to the bomb wall.",
+       "late": "Hold the stairs corner of the Kitchen.",
+       "say": "Both hatches are live",
+       "alt": "bandit",
+       "swap": "He must reach the bomb wall, the hatches go without denial."
+      },
+      {
+       "op": "maestro",
+       "role": "anchor",
+       "gear": "Impact Grenade",
+       "also": "Opens the bomb wall",
+       "job": "Watch Engine Control from the Kitchen.",
+       "prep": "Turrets over the stern bomb and at Back Stairs.",
+       "early": "Open one bomb wall section before the upper group comes back.",
+       "mid": "Shoot drones and gadgets by laser.",
+       "late": "Fire on the planter in Engine Control.",
+       "say": "One on the west opening",
+       "alt": "echo",
+       "swap": "He stops the plant, but the drone can be shot."
+      },
+      {
+       "op": "thorn",
+       "role": "shallow",
+       "gear": "Deployable Shield",
+       "also": "Shield in Lounge",
+       "job": "Trap the stern openings of Lounge.",
+       "prep": "Shells near the middle opening and the west side.",
+       "early": "Hold Lounge from the shield and leave the Globe side to Mozzie.",
+       "mid": "Leave when the shells in this room are used.",
+       "late": "Hold the hatch side from the Pantry.",
+       "say": "Shell at the middle opening",
+       "alt": "ela",
+       "swap": "Her mines need no long delay before they go off."
+      },
+      {
+       "op": "warden",
+       "role": "anchor2",
+       "gear": "Nitro Cell",
+       "also": "Nitro at the hatch",
+       "job": "Fight in Lounge without fear of stuns.",
+       "prep": "Reinforce the second hatch because the first is Kaid's.",
+       "early": "Put on the glasses when stuns come in.",
+       "mid": "Cover the group on the way down.",
+       "late": "Look through smoke at the hallway door.",
+       "say": "Stuns in Lounge, I can see",
+       "alt": "rook",
+       "swap": "Armour for five instead of vision for one."
+      },
+      {
+       "op": "mozzie",
+       "role": "roam",
+       "gear": "Barbed Wire",
+       "also": "Wires Globe Hallway",
+       "job": "Take drones in Lounge and Globe Hallway.",
+       "prep": "Pests at the Lounge doors to catch what they drive in first.",
+       "early": "Wire the globe side as a safe exit.",
+       "mid": "Lead the retreat down Kitchen Stairs.",
+       "late": "Use a stolen drone in Lounge.",
+       "say": "Drone caught, two at the stern",
+       "alt": "vigil",
+       "swap": "He hides from drones and stays upstairs a little longer."
+      }
+     ],
+     "basis": "Our own plan. Lounge gives access to both Kitchen hatches, so it is the first room to defend.",
+     "summary": "Three fight in Lounge and Globe Hallway for a minute, then return by Kitchen Stairs and hold the Kitchen.",
+     "needs": "One call ends the Lounge fight for all three.",
+     "prep": "Close both hatches. Open one section between the bombs. Wire the hallway door.",
+     "early": "Thorn and Warden take Lounge, Mozzie the globe side. Kaid and Maestro stay below.",
+     "mid": "Fall back down the stairs. Turrets keep an eye on Engine Control.",
+     "late": "Burn the clock from the Pantry end and shoot at the stern plant.",
+     "beat": "Smokes and three entries into Lounge end the delay at once.",
+     "planb": "Keep the Pantry end and leave Engine Control to the turrets.",
+     "why": "Delay above, protected hatches and long eyes on the open room.",
+     "weak": "Engine Control has no body in it.",
+     "good": "Teams that always go through Lounge."
+    },
+    {
+     "id": "yacht-kitchen-engine-d-closed-galley",
+     "name": "Closed Galley",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "beginner",
+     "level": 1,
+     "evidence": "original",
+     "refs": [],
+     "turns": [
+      {
+       "if": "A hatch opens",
+       "do": "Move to the Pantry end and hold the two doors."
+      },
+      {
+       "if": "They come down Kitchen Stairs",
+       "do": "Turn one gun, keep the hole covered."
+      }
+     ],
+     "say": [
+      "Trap at the west opening",
+      "They kneel at the stern, gas now"
+     ],
+     "mistakes": [
+      "Somebody walks into Engine Control to look outside.",
+      "All gas is used at the first noise."
+     ],
+     "bans": [
+      {
+       "op": "smoke",
+       "swap": "tubarao",
+       "change": "A frozen planter stops for a moment, so you must shoot too."
+      },
+      {
+       "op": "lesion",
+       "swap": "kapkan",
+       "change": "Put charges on the frames of Engine Control."
+      }
+     ],
+     "team": [
+      {
+       "op": "smoke",
+       "role": "area",
+       "gear": "Barbed Wire",
+       "also": "Wires the low hole",
+       "job": "Deny the plant in Engine Control.",
+       "prep": "Wire in front of the low hole.",
+       "early": "Stay in the Kitchen beside the hole.",
+       "mid": "Do not throw before the defuser is out.",
+       "late": "Gas the bomb through the hole.",
+       "say": "Gas is on the stern bomb",
+       "alt": "goyo",
+       "swap": "Place a canister next to the bomb and shoot it from the hole."
+      },
+      {
+       "op": "lesion",
+       "role": "projectile",
+       "gear": "Bulletproof Camera",
+       "also": "Watches Back Stairs",
+       "job": "Trap the ground of Engine Control.",
+       "prep": "One mine inside each opening of Engine Control, close to the wall.",
+       "early": "Camera on the stairs door so nobody walks up unseen.",
+       "mid": "Throw new mines through the hole.",
+       "late": "Hold the stairs corner of the Kitchen.",
+       "say": "Mine on the west side",
+       "alt": "frost",
+       "swap": "Mats under both openings hold a player completely."
+      },
+      {
+       "op": "doc",
+       "role": "support",
+       "gear": "Barbed Wire",
+       "also": "Wires Kitchen Stairs",
+       "job": "Keep the Kitchen group alive for the fight at the hole.",
+       "prep": "Wire the stairs and stay near the Pantry.",
+       "early": "Hold the hallway door with wire on the stairs behind you.",
+       "mid": "Heal who gets hit by shots from Lounge.",
+       "late": "Pick up the player at the hole.",
+       "say": "Healing you, stay behind cover",
+       "alt": "thunderbird",
+       "swap": "Her stations work while she holds an angle."
+      },
+      {
+       "op": "castle",
+       "role": "anchor",
+       "gear": "Bulletproof Camera",
+       "also": "Camera in Lounge",
+       "job": "Seal the hallway door and the stairs door.",
+       "prep": "Panels on the hallway door and Kitchen Stairs.",
+       "early": "Stand at the Pantry end where both panels are in sight.",
+       "mid": "Call which panel is attacked so the hole keeps its two guns.",
+       "late": "Open the stairs panel for the swing.",
+       "say": "Hallway panel is hit",
+       "alt": "azami",
+       "swap": "Her barrier leaves a line to shoot over."
+      },
+      {
+       "op": "tachanka",
+       "role": "anchor2",
+       "gear": "Deployable Shield",
+       "also": "Shield at the bomb wall",
+       "job": "Burn doors when they open and keep the hatch side unsafe.",
+       "prep": "Shield beside the low hole, facing Engine Control.",
+       "early": "Hold the Kitchen door to the stairs.",
+       "mid": "Fire at a door only when it breaks.",
+       "late": "Burn the hatch drop zone before they can jump into it.",
+       "say": "Fire under the hatch",
+       "alt": "noor",
+       "swap": "Lances reach through the wall at a planter."
+      }
+     ],
+     "basis": "Our own setup. It gives up the open stern room and holds the inside room.",
+     "summary": "Everyone defends from the Kitchen side. Engine Control is covered by gas, traps and one low hole.",
+     "needs": "Accept that they enter Engine Control. The plant is the moment to act.",
+     "prep": "Close hatches and the outer walls. Make one low hole in the bomb wall.",
+     "early": "One player at each door, two near the hole.",
+     "mid": "No peeks at outside openings. Repair the hallway door.",
+     "late": "Gas the stern bomb, shoot through the hole, swing by the stairs.",
+     "beat": "Two planters try one after the other and use up the gas.",
+     "planb": "Hold only the Kitchen and retake the stern through Back Stairs.",
+     "why": "Traps, late denial and a healer inside a room with few windows.",
+     "weak": "The roof of the Kitchen gets no fight.",
+     "good": "New players with patience."
+    },
+    {
+     "id": "yacht-kitchen-engine-d-engine-loop",
+     "name": "Down and Around",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "coordinated",
+     "level": 3,
+     "evidence": "original",
+     "refs": [],
+     "turns": [
+      {
+       "if": "Attackers drop after them",
+       "do": "Fight in Engine with the hatch above you as the target."
+      },
+      {
+       "if": "Attackers stay outside",
+       "do": "Nobody drops. The bait stays in place."
+      }
+     ],
+     "say": [
+      "Two inside the stern, going round",
+      "Drone on the bomb, swing the stairs"
+     ],
+     "mistakes": [
+      "The droppers leave when nobody has entered.",
+      "The Kitchen players swing before the stairs are ready."
+     ],
+     "bans": [
+      {
+       "op": "echo",
+       "swap": "mira",
+       "change": "A mirror in the bomb wall counts them, but nothing stops the plant."
+      },
+      {
+       "op": "skopos",
+       "swap": "oryx",
+       "change": "He can come back up through the hatch, which skips the stairs."
+      }
+     ],
+     "team": [
+      {
+       "op": "skopos",
+       "role": "roam",
+       "gear": "Impact Grenade",
+       "also": "Opens a wall below",
+       "job": "Play the bait with one shell.",
+       "prep": "Park the second shell in Engine.",
+       "early": "Show the first shell in Engine Control.",
+       "mid": "Switch when two attackers are in.",
+       "late": "Walk up Back Stairs from below.",
+       "say": "Switching to the engine shell",
+       "alt": "oryx",
+       "swap": "Drop through the hatch and climb it again later."
+      },
+      {
+       "op": "alibi",
+       "role": "shallow",
+       "gear": "Proximity Alarm",
+       "also": "Alarm at the utility room",
+       "job": "Confuse the stern entry so they stop and shoot at nothing.",
+       "prep": "Holograms at both sides of the bomb.",
+       "early": "Hold the utility door until the second attacker is inside.",
+       "mid": "Drop through the hatch on the call.",
+       "late": "Come up behind Skopós and take the other side of the bomb.",
+       "say": "East side shot the hologram",
+       "alt": "caveira",
+       "swap": "She waits below in Engine for whoever drops."
+      },
+      {
+       "op": "echo",
+       "role": "anchor",
+       "gear": "Deployable Shield",
+       "also": "Shield at the Pantry end",
+       "job": "Stop the plant from the Kitchen.",
+       "prep": "Drone on the ceiling of Engine Control.",
+       "early": "Second drone at Kitchen Hallway because the third group may come there.",
+       "mid": "Tell the droppers how many came in.",
+       "late": "Pulse the planter when the stairs are ready.",
+       "say": "Planter stopped, go",
+       "alt": "maestro",
+       "swap": "The turret hurts the planter but is easy to see."
+      },
+      {
+       "op": "pulse",
+       "role": "support",
+       "gear": "Nitro Cell",
+       "also": "Nitro through the bomb wall",
+       "job": "Read the stern through the wall.",
+       "prep": "Learn a spot with a view on both openings.",
+       "early": "Scan from the Kitchen side near the opened stairs door.",
+       "mid": "Count the players who stand still.",
+       "late": "Throw the nitro cell when they kneel.",
+       "say": "Two hearts by the bomb",
+       "alt": "solis",
+       "swap": "She sees the defuser and drones, not a waiting player."
+      },
+      {
+       "op": "wamai",
+       "role": "anchor2",
+       "gear": "Proximity Alarm",
+       "also": "Alarm in Lounge",
+       "job": "Protect the Kitchen from hatch grenades.",
+       "prep": "Magnets on the ceiling near both hatches.",
+       "early": "Hold the hallway door where Lounge cannot see you.",
+       "mid": "Replace a magnet after it is used.",
+       "late": "Hold the Pantry end alone while the others go around.",
+       "say": "Caught two from Lounge",
+       "alt": "jager",
+       "swap": "His systems see more grenades but can be shot from above."
+      }
+     ],
+     "basis": "Our own plan. A hatch and Back Stairs connect Engine Control with the lower deck and make a loop.",
+     "summary": "Leave the stern open as bait. Two players drop to Engine and return by Back Stairs after the attackers enter.",
+     "needs": "The droppers must know the count. Two attackers inside is enough.",
+     "prep": "Open the Engine Control hatch. Close the Kitchen hatches and the bomb wall.",
+     "early": "Skopós and Alibi play near the bait. Three hold the Kitchen.",
+     "mid": "When the stern falls, both leave through the hatch.",
+     "late": "They come up Back Stairs as Echo stops the plant.",
+     "beat": "Attackers throw a claymore at the stairs door as they enter.",
+     "planb": "Use the emergency ladder to the utility room instead of the stairs.",
+     "why": "Two bodies for one player, a decoy, a plant stopper and a hidden sensor.",
+     "weak": "Lounge is given for free.",
+     "good": "Attackers who hurry into the stern."
+    }
+   ],
+   "id": "yacht-kitchen-engine",
+   "name": "Kitchen / Engine Control",
+   "floor": "2F",
+   "rooms": [
+    "Kitchen",
+    "Engine Control"
+   ],
+   "overview": "These bombs sit one behind the other at the stern of the second deck. Engine Control has an outside opening on each side, while the Kitchen is an inside room under the Lounge. Attackers can start on both at once, so defenders need to know which half they are ready to lose."
+  },
+  {
+   "key": [
+    "Cafeteria Hallway has a hatch to Casino above it. It opens right between the two bomb rooms.",
+    "Boreal Sub Room is the broken bow. It has two outside openings and touches Cafeteria with a soft wall.",
+    "Infirmary has a door into Staff Dormitory and a door to the hallway. It is the back way to the west bomb.",
+    "Cafeteria has a wide opening and a door to the hallway, plus a south door toward the Kitchen side.",
+    "Staff Dormitory has two doors and one soft wall toward Kitchen Stairs. It is the easier room to seal."
+   ],
+   "attack": {
+    "mistakes": [
+     "Running straight down Cafeteria Hallway with both bomb rooms still occupied.",
+     "Expecting to see the bombs from Casino, then waiting there while time runs out.",
+     "Leaving Front Stairs open behind the bow group."
+    ],
+    "counter": [
+     {
+      "if": "They stack Staff Dormitory",
+      "do": "Open the wall by Kitchen Stairs and enter from Infirmary at the same moment."
+     },
+     {
+      "if": "They fight in the bow",
+      "do": "Smoke both outside openings, enter in pairs and take Infirmary as cover."
+     },
+     {
+      "if": "The hatch is protected",
+      "do": "Forget it. Hold Casino with one gadget and bring that player to the Kitchen side."
+     }
+    ],
+    "plan": "Take the bow and Casino together. The bow group pushes toward Infirmary and Cafeteria, and the upper group opens the hatch over the hallway. When the hallway is yours, choose the bomb with fewer defenders.",
+    "intel": "Drone the hallway from the bow and check both doors of Staff Dormitory. A second drone in Casino shows if the hatch is defended from above.",
+    "entry": "Boreal Sub Room is wide and opens to the ice, so it is easy to enter and hard to hold in numbers for defenders. Casino Hallway on the third deck is the best second entry.",
+    "utility": "The hallway is straight, so shields and barriers in it are strong. Bring something that clears them from the bow end.",
+    "breach": "Open the soft wall between the bow and Cafeteria for a long look at the east bomb. The second breach is the wall from Kitchen Stairs into Staff Dormitory.",
+    "vertical": "Casino lies over the middle of the site, but both bombs stand near the outer sides. Use the hatch to control the hallway, not to hit the bomb.",
+    "flank": "Defenders come back by Front Stairs at the bow and from the Kitchen side. Guard the first with a gadget and the second with a player.",
+    "time": "The bow should be clear by 2:10. Take Casino until 1:30, then hit the hallway with both groups.",
+    "plant": "Plant in Cafeteria if you hold the bow wall, because the shooter there sees the bomb side. In Staff Dormitory, plant after Infirmary is closed behind you.",
+    "post": "The hatch player watches the hallway after any plant. The others hold from Infirmary or from the bow wall.",
+    "switch": "If the bow is blocked, come through the Kitchen. The south door of Cafeteria and the soft wall of Staff Dormitory are both reached from there.",
+    "solo": "Hold the hatch over the hallway from Casino. Every rotation between the bombs has to pass under you."
+   },
+   "defend": {
+    "walls": [
+     {
+      "what": "Cafeteria toward Boreal Sub Room",
+      "why": "The only wall that shows the east bomb from the bow",
+      "who": "The Cafeteria anchor"
+     },
+     {
+      "what": "Staff Dormitory toward Kitchen Stairs",
+      "why": "It keeps the west bomb a room with two doors",
+      "who": "The Dormitory anchor"
+     },
+     {
+      "what": "Infirmary toward the hallway, one section",
+      "why": "Gives the west side a safe room to fall back to",
+      "who": "The player who starts in Infirmary"
+     }
+    ],
+    "mistakes": [
+     "Two anchors standing in the hallway under the hatch.",
+     "Fighting on the ice or at the bow openings with more than one player.",
+     "Closing every wall between the bombs, so that each anchor is alone."
+    ],
+    "adapt": [
+     {
+      "if": "They come in force through the bow",
+      "do": "Give up Infirmary, hold the hallway from the Kitchen end."
+     },
+     {
+      "if": "They own Casino",
+      "do": "Do not cross under the hatch. Choose a side and stay there."
+     },
+     {
+      "if": "They arrive from the Kitchen",
+      "do": "Turn the Dormitory anchor to the stairs wall and pull the bow player back."
+     },
+     {
+      "if": "They split into three pairs",
+      "do": "Attack the pair at the Kitchen side first, since it has no cover."
+     }
+    ],
+    "plan": "Control the hallway from its edges, slow the bow and close the hatch. Keep one player on the third deck early so attackers cannot use Casino for free.",
+    "openings": "Open the hallway side of Cafeteria where it is soft, so an anchor in Staff Dormitory can look across to the east bomb.",
+    "hatches": "The hatch over the hallway is the first reinforcement. Without it, every rotation is seen from above.",
+    "vertical": "Casino and Poker Room are above the middle of the site. One player there protects the hatch and hears the third deck entries.",
+    "intel": "Place a camera in the bow and one in Casino. Kitchen Hallway is the side people forget, so give it an alarm.",
+    "deny": "The denial player stands in Cafeteria. He covers the bow wall and is only a few steps from the hatch.",
+    "area": "Gas or fire in the hallway stops both groups for ten seconds. Use it when they try to cross, not when they arrive.",
+    "roam": "Kitchen, Kitchen Stairs and Lounge make a loop behind the attack. Come back through the south door of Cafeteria.",
+    "anchor": "In Staff Dormitory, stay away from the hallway door line. The corner toward Kitchen Stairs sees both doors.",
+    "late": "The planter in Cafeteria has to stand on the east side. Shoot across the hallway from Staff Dormitory.",
+    "retake": "Use the Kitchen side as the meeting point. One enters Cafeteria by the south door, one breaks into Staff Dormitory by the stairs wall.",
+    "solo": "Hold Infirmary with a trap at its hallway door. You protect the west bomb and see the bow group pass."
+   },
+   "ops": {
+    "attack": [
+     {
+      "op": "osa",
+      "why": "A clear shield in the hallway lets the team look at both rooms."
+     },
+     {
+      "op": "hibana",
+      "why": "Opens the hatch in Casino or the bow wall from far away."
+     },
+     {
+      "op": "zofia",
+      "why": "Her two launchers clear the hallway from the bow."
+     },
+     {
+      "op": "nokk",
+      "why": "Walks through Infirmary without showing up on cameras."
+     },
+     {
+      "op": "gridlock",
+      "why": "Trax at Front Stairs secure the bow for the rest of the round."
+     }
+    ],
+    "defend": [
+     {
+      "op": "tachanka",
+      "why": "Fire in the hallway hits the only crossing between the bombs."
+     },
+     {
+      "op": "azami",
+      "why": "Barriers can cut the hallway into short pieces."
+     },
+     {
+      "op": "kaid",
+      "why": "Protects the bow wall or the hatch from inside Cafeteria."
+     },
+     {
+      "op": "melusi",
+      "why": "Banshees in Infirmary and the bow slow the main attack."
+     },
+     {
+      "op": "vigil",
+      "why": "Can hide around the Kitchen while drones look at the bow."
+     }
+    ]
+   },
+   "audio": [
+    {
+     "hear": "Many barricades breaking at the bow",
+     "means": "The main group enters Boreal Sub Room",
+     "do": "Count the steps toward Infirmary and warn the west anchor"
+    },
+    {
+     "hear": "A charge or pellets above the hallway",
+     "means": "They want the hatch from Casino",
+     "do": "Finish your rotation now or stay where you are"
+    },
+    {
+     "hear": "A door on the Kitchen side",
+     "means": "Somebody goes round to the south door",
+     "do": "Cafeteria anchor turns, Dormitory watches the hallway"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What do attackers in Casino control best on this site?",
+     "options": [
+      "The hallway between the bombs",
+      "The Cafeteria bomb",
+      "The Dormitory bomb",
+      "Infirmary"
+     ],
+     "right": 0,
+     "why": "Casino is over the middle. The bomb spots lie further out to both sides of the ship."
+    },
+    {
+     "q": "Which room is the back way into Staff Dormitory?",
+     "options": [
+      "Lounge",
+      "Engine Control",
+      "Infirmary",
+      "Poker Room"
+     ],
+     "right": 2,
+     "why": "Infirmary has its own door into the dormitory, so the hallway door is not the only entry."
+    },
+    {
+     "q": "Which wall shows the Cafeteria bomb from the bow?",
+     "options": [
+      "The wall of Infirmary",
+      "The wall of Kitchen Stairs",
+      "The Casino floor",
+      "The wall between Boreal Sub Room and Cafeteria"
+     ],
+     "right": 3,
+     "why": "It is soft and faces the length of Cafeteria."
+    },
+    {
+     "q": "Where should a retake team meet?",
+     "options": [
+      "On the ice",
+      "On the Kitchen side",
+      "In Cockpit",
+      "In Master Bedroom"
+     ],
+     "right": 1,
+     "why": "From there one player reaches Cafeteria by the south door and another reaches the dormitory wall."
+    }
+   ],
+   "sense": [
+    {
+     "side": "attack",
+     "state": "1:20 left, 4 against 4. The bow and Infirmary are yours. The hatch over the hallway is open with one teammate above. Two defenders are in Cafeteria.",
+     "ask": "Which bomb?",
+     "options": [
+      {
+       "do": "Staff Dormitory through Infirmary",
+       "good": "The hatch stops help from Cafeteria",
+       "bad": "The stairs wall may hide the fourth defender",
+       "mark": 3
+      },
+      {
+       "do": "Cafeteria through the bow wall",
+       "good": "You fight the two you know about",
+       "bad": "They are ready and have the south door as exit",
+       "mark": 2
+      },
+      {
+       "do": "Rush the hallway in smoke",
+       "good": "Both bombs come into reach",
+       "bad": "Your hatch player cannot see through it",
+       "mark": 1
+      }
+     ],
+     "more": "Where the fourth defender is and whether the bow wall can still be opened",
+     "flip": "A defender on the Kitchen side makes the dormitory plant weaker"
+    },
+    {
+     "side": "defend",
+     "state": "1:45 left, 5 against 5. Three attackers enter the bow. You are in Infirmary with a gadget at the hallway door.",
+     "ask": "How long do you stay?",
+     "options": [
+      {
+       "do": "One exchange, then back through the dormitory door",
+       "good": "They lose time and you keep your life",
+       "bad": "They get Infirmary early",
+       "mark": 3
+      },
+      {
+       "do": "Hold until they open the wall",
+       "good": "The west bomb stays safe",
+       "bad": "You can be trapped between two doors",
+       "mark": 2
+      },
+      {
+       "do": "Push into the bow while they climb in",
+       "good": "They may not expect it",
+       "bad": "Several openings look at you",
+       "mark": 1
+      }
+     ],
+     "more": "Whether the door behind you to the dormitory is free",
+     "flip": "If a second group is already in Casino, leave earlier"
+    }
+   ],
+   "strategies": [
+    {
+     "id": "yacht-cafeteria-dormitory-a-broken-bow",
+     "name": "Broken Bow",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "beginner",
+     "level": 1,
+     "evidence": "original",
+     "refs": [],
+     "turns": [
+      {
+       "if": "The bow is trapped",
+       "do": "Shoot the traps from the ice and enter through the clean side."
+      },
+      {
+       "if": "Infirmary is defended",
+       "do": "Two hold its door, the others go on with the wall."
+      }
+     ],
+     "say": [
+      "Bow is clear, stairs are blocked",
+      "Wall open, bomb side is empty"
+     ],
+     "mistakes": [
+      "All five squeeze into the first opening.",
+      "The planter goes in before the hallway is watched."
+     ],
+     "bans": [
+      {
+       "op": "thermite",
+       "swap": "striker",
+       "change": "Take the Hard Breach Charge and smokes for the same two jobs."
+      },
+      {
+       "op": "gridlock",
+       "swap": "nomad",
+       "change": "Airjabs at Front Stairs work at once but only a few times."
+      }
+     ],
+     "team": [
+      {
+       "op": "ash",
+       "role": "entry",
+       "gear": "Breach Charge",
+       "also": "Opens the wall if soft",
+       "job": "Lead the first pair into the bow.",
+       "prep": "Drone the inside of both bow openings.",
+       "early": "Enter on the west side and look at Infirmary.",
+       "mid": "Clear Infirmary with Zofia before anyone works on the wall.",
+       "late": "Go left through the opened wall.",
+       "say": "Infirmary is clear",
+       "alt": "sledge",
+       "swap": "He breaks the wall by hand and saves gadgets."
+      },
+      {
+       "op": "zofia",
+       "role": "second",
+       "gear": "Claymore",
+       "also": "Claymore in Infirmary",
+       "job": "Clear cover for Ash and take the angle she leaves.",
+       "prep": "Find shields in the hallway before the first smoke is thrown.",
+       "early": "Enter behind Ash and look right.",
+       "mid": "Stun the hallway before Ash crosses.",
+       "late": "Break the shield near the Cafeteria bomb.",
+       "say": "Hallway stunned, cross now",
+       "alt": "iana",
+       "swap": "The clone checks the hallway without a grenade."
+      },
+      {
+       "op": "thermite",
+       "role": "breach",
+       "gear": "Smoke Grenade",
+       "also": "Smokes the hallway",
+       "job": "Open the wall into Cafeteria with your back to Front Stairs.",
+       "prep": "See if the wall is reinforced.",
+       "early": "Enter on the east side of the bow.",
+       "mid": "Place the charge when the stairs are blocked.",
+       "late": "Blow it and smoke the hallway opening.",
+       "say": "Charge is on the bow wall",
+       "alt": "ace",
+       "swap": "The breacher can be thrown from behind cover."
+      },
+      {
+       "op": "gridlock",
+       "role": "flank",
+       "gear": "Smoke Grenade",
+       "also": "Second smoke for the plant",
+       "job": "Block Front Stairs for good so the group can look forward.",
+       "prep": "Leave a drone at the top of the stairs.",
+       "early": "Enter second on the east side.",
+       "mid": "Throw Trax over the stairs entrance.",
+       "late": "Watch the bow while the others enter.",
+       "say": "Stairs are blocked",
+       "alt": "nomad",
+       "swap": "One Airjab for the stairs, one for Infirmary."
+      },
+      {
+       "op": "thatcher",
+       "role": "support",
+       "gear": "Claymore",
+       "also": "Plants",
+       "job": "Switch off gadgets on the bow wall.",
+       "prep": "Listen for devices by drone near the soft wall.",
+       "early": "Scan from the outside opening before the others climb in.",
+       "mid": "Pulse the wall before the charge.",
+       "late": "Plant in Cafeteria near the bow side.",
+       "say": "Device off, blow it",
+       "alt": "iq",
+       "swap": "She finds it through the wall and shoots it if there is a line."
+      }
+     ],
+     "basis": "Our own plan. The plans show two outside openings and a soft wall into Cafeteria at the broken bow.",
+     "summary": "Enter the bow together, open the wall into Cafeteria and plant on the east side with the group behind you.",
+     "needs": "Front Stairs must be closed before the group turns to the site.",
+     "prep": "Drones in the bow, the hallway and Cafeteria.",
+     "early": "Enter Boreal Sub Room in two pairs, one opening each.",
+     "mid": "Block Front Stairs, clear Infirmary, set up at the wall.",
+     "late": "Break the wall, clear left and plant. One player watches the hallway.",
+     "beat": "Fire at the wall and one gun in the hallway stop the plant for a long time.",
+     "planb": "Use Infirmary and plant in Staff Dormitory instead.",
+     "why": "A wide entry, simple breaching and a covered back.",
+     "weak": "No pressure from above.",
+     "good": "Defences that keep players on the third deck."
+    },
+    {
+     "id": "yacht-cafeteria-dormitory-a-dealer-above",
+     "name": "Dealer Upstairs",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "ranked",
+     "level": 2,
+     "evidence": "original",
+     "refs": [],
+     "turns": [
+      {
+       "if": "Casino is defended by two",
+       "do": "The bow pair comes up Front Stairs behind them."
+      },
+      {
+       "if": "The hatch cannot be opened",
+       "do": "Use soft floor near it, a small view is enough."
+      }
+     ],
+     "say": [
+      "Hatch open, nobody can cross",
+      "Dormitory from Infirmary, go"
+     ],
+     "mistakes": [
+      "Everybody stays in Casino because it feels safe.",
+      "The bow pair starts before the hallway is watched."
+     ],
+     "bans": [
+      {
+       "op": "hibana",
+       "swap": "kali",
+       "change": "She removes the gadget, then somebody needs a Hard Breach Charge."
+      },
+      {
+       "op": "fuze",
+       "swap": "sledge",
+       "change": "Holes stay open, while a cluster only clears for a moment."
+      }
+     ],
+     "team": [
+      {
+       "op": "hibana",
+       "role": "breach",
+       "gear": "Stun Grenade",
+       "also": "Stuns the hallway",
+       "job": "Open the hatch over the hallway.",
+       "prep": "Look at the hatch from below.",
+       "early": "Enter Casino Hallway by a rear opening.",
+       "mid": "Fire pellets on the hatch once Poker is clear.",
+       "late": "Stay above and call every crossing.",
+       "say": "Hatch is open, I have the hallway",
+       "alt": "ace",
+       "swap": "Throw the breacher and stay on the same side."
+      },
+      {
+       "op": "fuze",
+       "role": "vertical",
+       "gear": "Smoke Grenade",
+       "also": "Smokes the dormitory door",
+       "job": "Clear cover in the hallway from above.",
+       "prep": "Mark shields in the hallway and pass them on to Nøkk.",
+       "early": "Enter Casino behind Hibana and stay out of the hatch line.",
+       "mid": "Cluster through soft floor over the hallway.",
+       "late": "Go down Front Stairs and join the bow pair.",
+       "say": "Cluster on the hallway",
+       "alt": "ram",
+       "swap": "His robot opens a line in the Casino floor."
+      },
+      {
+       "op": "maverick",
+       "role": "entry",
+       "gear": "Stun Grenade",
+       "also": "Clears the third deck",
+       "job": "Fight for Casino first so the hatch work is safe.",
+       "prep": "Drone Poker Room and Globe Hallway.",
+       "early": "Enter through Master Bedroom or Casino Hallway.",
+       "mid": "Hold Globe Hallway for Hibana with a gun toward Lounge.",
+       "late": "Guard the hatch when Fuze leaves.",
+       "say": "Casino is clear, holding Globe",
+       "alt": "jackal",
+       "swap": "He finds the roamer who left Poker Room."
+      },
+      {
+       "op": "nokk",
+       "role": "flank",
+       "gear": "Frag Grenade",
+       "also": "Frags the dormitory corner",
+       "job": "Enter Infirmary without being seen while they listen to Casino.",
+       "prep": "Check Infirmary for wire and a camera at its door.",
+       "early": "Wait in the bow with the ability ready.",
+       "mid": "Slip into Infirmary while Casino is loud.",
+       "late": "Open the dormitory door and go first.",
+       "say": "In Infirmary, they did not turn",
+       "alt": "solid-snake",
+       "swap": "He is seen by cameras but knows who is behind the door."
+      },
+      {
+       "op": "osa",
+       "role": "support",
+       "gear": "Claymore",
+       "also": "Plants",
+       "job": "Make the last steps safe between Infirmary and the west bomb.",
+       "prep": "Plan a shield in the dormitory door.",
+       "early": "Hold the bow for Nøkk and keep Front Stairs in view.",
+       "mid": "Put a shield toward the hallway.",
+       "late": "Plant in Staff Dormitory behind the second shield.",
+       "say": "Shield in the doorway, planting",
+       "alt": "montagne",
+       "swap": "He is the shield and someone else plants."
+      }
+     ],
+     "basis": "Our own plan. The community map marks the hatch between Casino and Cafeteria Hallway, and the plans place Casino over the middle.",
+     "summary": "Own Casino, open the hatch and cut the site into two rooms. Then take Staff Dormitory from Infirmary.",
+     "needs": "The hatch player stays above until the end.",
+     "prep": "Drones in Casino, Poker Room and Infirmary.",
+     "early": "Three take the third deck, two enter the bow and wait.",
+     "mid": "Open the hatch and shoot at every rotation. The bow pair takes Infirmary.",
+     "late": "Two come down and join. Enter Staff Dormitory by two doors.",
+     "beat": "Smoke or a barrier under the hatch gives back the rotation.",
+     "planb": "Switch to Cafeteria through the bow wall with the hatch as cover.",
+     "why": "Hatch breach, soft floor tools and a quiet pair on the site level.",
+     "weak": "Slow until the third deck is clear.",
+     "good": "Teams that rotate a lot."
+    },
+    {
+     "id": "yacht-cafeteria-dormitory-a-galley-side",
+     "name": "Kitchen Door Crew",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "coordinated",
+     "level": 3,
+     "evidence": "original",
+     "refs": [],
+     "turns": [
+      {
+       "if": "Defenders leave the hallway for the Kitchen",
+       "do": "The bow pair walks into Infirmary and plants."
+      },
+      {
+       "if": "The Kitchen has three defenders",
+       "do": "Hold them there. The bow pair becomes the main attack."
+      }
+     ],
+     "say": [
+      "Kitchen is ours, bow keep shooting",
+      "Wall and door on one"
+     ],
+     "mistakes": [
+      "The wall and the door start ten seconds apart.",
+      "The bow pair stops to save bullets."
+     ],
+     "bans": [
+      {
+       "op": "ram",
+       "swap": "flores",
+       "change": "Two charges open the same wall if nobody reinforced it."
+      },
+      {
+       "op": "solid-snake",
+       "swap": "grim",
+       "change": "Bees show movement near the door, but he needs a line first."
+      }
+     ],
+     "team": [
+      {
+       "op": "solid-snake",
+       "role": "intel",
+       "gear": "Stun Grenade",
+       "also": "Stuns at the south door",
+       "job": "Lead through the Kitchen with radar.",
+       "prep": "Drone Kitchen Hallway for alarms and wire near the south door.",
+       "early": "Enter Engine Control on the east side.",
+       "mid": "Check the Pantry end and the stairs.",
+       "late": "Open the south door of Cafeteria.",
+       "say": "Radar is empty in the Kitchen",
+       "alt": "grim",
+       "swap": "Send bees ahead into every new room."
+      },
+      {
+       "op": "ram",
+       "role": "clear",
+       "gear": "Smoke Grenade",
+       "also": "Smokes the hallway",
+       "job": "Break the dormitory wall by the stairs.",
+       "prep": "Check if that wall is closed.",
+       "early": "Enter Engine Control on the west side.",
+       "mid": "Wait at Kitchen Stairs with the robot.",
+       "late": "Launch it through the wall on one.",
+       "say": "Robot into the dormitory",
+       "alt": "thermite",
+       "swap": "A charge works even if the wall is reinforced."
+      },
+      {
+       "op": "rauora",
+       "role": "entry",
+       "gear": "Breach Charge",
+       "also": "Cuts the last panel",
+       "job": "Close the hallway doors during the entry.",
+       "prep": "Mark the dormitory door to the hallway.",
+       "early": "Follow Snake to the Pantry and look at the side door.",
+       "mid": "Hold the door between Kitchen and stairs.",
+       "late": "Panel the dormitory door, then clear inside.",
+       "say": "Hallway door is shut",
+       "alt": "sens",
+       "swap": "A light wall hides the door but does not stop bullets."
+      },
+      {
+       "op": "glaz",
+       "role": "support",
+       "gear": "Claymore",
+       "also": "Claymore at Front Stairs",
+       "job": "Be the loud side at the bow.",
+       "prep": "Pick two places with a view into the bow.",
+       "early": "Shoot into the hallway from the ice.",
+       "mid": "Change openings every few seconds so they never aim at the right one.",
+       "late": "Enter Infirmary if the hallway is empty.",
+       "say": "Two are looking at me",
+       "alt": "dokkaebi",
+       "swap": "Payloads make noise in the site, not at the bow."
+      },
+      {
+       "op": "twitch",
+       "role": "flex",
+       "gear": "Smoke Grenade",
+       "also": "Plants",
+       "job": "Clear bow gadgets, then join Infirmary.",
+       "prep": "Save both drones for the hallway.",
+       "early": "Drive the first drone from the bow to the hatch.",
+       "mid": "Destroy cameras that see Infirmary before the final walk begins.",
+       "late": "Plant in the room the others open.",
+       "say": "Camera in the bow is gone",
+       "alt": "brava",
+       "swap": "A stolen trap can guard Front Stairs."
+      }
+     ],
+     "basis": "Our own plan. The south door of Cafeteria and the soft wall by Kitchen Stairs are both on the Kitchen side of the plans.",
+     "summary": "Draw eyes to the bow, then hit both bomb rooms from the Kitchen side at the same moment.",
+     "needs": "The bow pair must be heard for the whole minute.",
+     "prep": "Drones in the Kitchen, Kitchen Hallway and the bow.",
+     "early": "Three enter Engine Control, two make noise at the bow.",
+     "mid": "Clear the Kitchen and the stairs. Prepare the wall and the south door.",
+     "late": "Wall into Staff Dormitory, door into Cafeteria, plant where fewer resist.",
+     "beat": "An alarm in Kitchen Hallway gives the plan away early.",
+     "planb": "Go up to Lounge and across to Casino for the hatch.",
+     "why": "Strong tools for one wall, a radar, and a loud pair with range.",
+     "weak": "A long walk with little time to change the plan.",
+     "good": "Teams that send everybody to the bow."
+    },
+    {
+     "id": "yacht-cafeteria-dormitory-d-hallway-bridge",
+     "name": "Burning Hallway",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "ranked",
+     "level": 2,
+     "evidence": "original",
+     "refs": [],
+     "turns": [
+      {
+       "if": "Infirmary is lost",
+       "do": "Dormitory anchor moves to the stairs corner, Cafeteria watches the hallway."
+      },
+      {
+       "if": "The hatch opens",
+       "do": "Use barriers under it and stay on your side."
+      }
+     ],
+     "say": [
+      "They are crossing, burn it",
+      "Hatch is closed, Casino lost"
+     ],
+     "mistakes": [
+      "Fire is used while your own player rotates.",
+      "Both anchors look at the bow."
+     ],
+     "bans": [
+      {
+       "op": "tachanka",
+       "swap": "goyo",
+       "change": "Place canisters at both ends of the hallway."
+      },
+      {
+       "op": "azami",
+       "swap": "castle",
+       "change": "Panels on the dormitory doors do half of the job."
+      }
+     ],
+     "team": [
+      {
+       "op": "tachanka",
+       "role": "area",
+       "gear": "Deployable Shield",
+       "also": "Shield in Cafeteria",
+       "job": "Burn the hallway from Cafeteria whenever a group tries to cross.",
+       "prep": "Shield facing the wide hallway opening.",
+       "early": "Stay behind it and listen for steps on the bow side.",
+       "mid": "Fire only when steps enter the hallway.",
+       "late": "Burn the dormitory door after a plant.",
+       "say": "Hallway is on fire",
+       "alt": "smoke",
+       "swap": "Gas stays longer and hides nobody."
+      },
+      {
+       "op": "azami",
+       "role": "anchor",
+       "gear": "Impact Grenade",
+       "also": "Opens the hallway side",
+       "job": "Cut the hallway into short angles.",
+       "prep": "Barrier near the bow end, one under the hatch.",
+       "early": "Hold from the dormitory door with a barrier covering your legs.",
+       "mid": "Replace a barrier after an explosion.",
+       "late": "Close the stairs wall if it opens.",
+       "say": "Bow end is blocked again",
+       "alt": "castle",
+       "swap": "Panel both dormitory doors and hold the wall."
+      },
+      {
+       "op": "kapkan",
+       "role": "projectile",
+       "gear": "Barbed Wire",
+       "also": "Wires the bow",
+       "job": "Trap the path through Infirmary so the west bomb gets a warning.",
+       "prep": "Charges on both Infirmary doors and the bow door.",
+       "early": "Hold the dormitory from the stairs corner.",
+       "mid": "Refill the door they used and tell the team which one it was.",
+       "late": "Stay with the west bomb after your last charge is gone.",
+       "say": "Charge at Infirmary",
+       "alt": "ela",
+       "swap": "Mines stun more, but there are only a few."
+      },
+      {
+       "op": "jager",
+       "role": "shallow",
+       "gear": "Bulletproof Camera",
+       "also": "Watches the Kitchen side",
+       "job": "Delay Casino and protect the hatch.",
+       "prep": "Camera in Kitchen Hallway because nobody looks that way.",
+       "early": "Hold Casino from Poker Room and leave when the second one lands.",
+       "mid": "Come down by Front Stairs or Kitchen Stairs.",
+       "late": "Hold the south door of Cafeteria.",
+       "say": "Two in Casino, coming down",
+       "alt": "oryx",
+       "swap": "He breaks through a wall when the exits are watched."
+      },
+      {
+       "op": "kaid",
+       "role": "deny",
+       "gear": "Nitro Cell",
+       "also": "Nitro on the bow wall",
+       "job": "Protect the bow wall and the hatch.",
+       "prep": "Claw on the bow wall, one near the hatch.",
+       "early": "Hold Cafeteria on the hallway side.",
+       "mid": "Listen for tools above the hallway.",
+       "late": "Nitro when they gather at the bow wall.",
+       "say": "Bow wall is live",
+       "alt": "mute",
+       "swap": "Jammers at the wall also stop drones from the bow."
+      }
+     ],
+     "basis": "Our own plan. Cafeteria Hallway is the only link between the bombs on the plans.",
+     "summary": "Hold both edges of the hallway, cut it into pieces and burn it when the attack crosses.",
+     "needs": "The two sides talk about every step in the hallway.",
+     "prep": "Hatch first, then the bow wall. Barriers in the hallway leave gaps to shoot.",
+     "early": "Jäger delays in Casino. Kapkan traps the bow and Infirmary.",
+     "mid": "Fall back to both bomb rooms. Nobody stands in the hallway.",
+     "late": "Fire on the crossing, crossfire from both doors.",
+     "beat": "Attackers from the Kitchen side avoid the hallway completely.",
+     "planb": "Everyone goes to Cafeteria and leaves the west bomb.",
+     "why": "Barriers, fire and traps around one narrow place.",
+     "weak": "Few eyes on the Kitchen side.",
+     "good": "Groups that enter by the bow."
+    },
+    {
+     "id": "yacht-cafeteria-dormitory-d-bunk-guard",
+     "name": "Bunk Guard",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "beginner",
+     "level": 1,
+     "evidence": "original",
+     "refs": [],
+     "turns": [
+      {
+       "if": "They plant in Cafeteria",
+       "do": "Two go through the south door, one shoots across."
+      },
+      {
+       "if": "They only attack Infirmary",
+       "do": "Pull the south player into the hallway."
+      }
+     ],
+     "say": [
+      "Infirmary door is slowed",
+      "Plant is east, south door go"
+     ],
+     "mistakes": [
+      "All five hide in the west room.",
+      "Traps are placed where nobody can hear them."
+     ],
+     "bans": [
+      {
+       "op": "thunderbird",
+       "swap": "doc",
+       "change": "He has to choose whom to heal, so keep him close to the Infirmary door."
+      },
+      {
+       "op": "melusi",
+       "swap": "lesion",
+       "change": "Mines in Infirmary do more damage over time."
+      }
+     ],
+     "team": [
+      {
+       "op": "melusi",
+       "role": "support",
+       "gear": "Bulletproof Camera",
+       "also": "Watches the bow",
+       "job": "Slow Infirmary and the bow while the others build the hallway.",
+       "prep": "Banshee in the bow and in Infirmary.",
+       "early": "Hold the dormitory door to Infirmary.",
+       "mid": "Shoot who walks slowly or tries to shoot the Banshee.",
+       "late": "Back up to the stairs corner.",
+       "say": "Infirmary Banshee is active",
+       "alt": "thorn",
+       "swap": "Shells punish players who wait at the door."
+      },
+      {
+       "op": "thunderbird",
+       "role": "anchor",
+       "gear": "Barbed Wire",
+       "also": "Wires the dormitory door",
+       "job": "Hold the west bomb with healing.",
+       "prep": "One station behind the bunks, one in Cafeteria.",
+       "early": "Watch the hallway door and let Melusi watch Infirmary.",
+       "mid": "Heal after every exchange and send people back to their doors.",
+       "late": "Stay on the bomb side when Cafeteria falls first.",
+       "say": "Station by the bunks is up",
+       "alt": "mira",
+       "swap": "A mirror toward Infirmary watches the door instead of healing."
+      },
+      {
+       "op": "pulse",
+       "role": "intel",
+       "gear": "Nitro Cell",
+       "also": "Nitro through the wall",
+       "job": "Read the hallway from the dormitory.",
+       "prep": "Reinforce the hatch over the hallway.",
+       "early": "Scan the bow side every time a gadget goes quiet.",
+       "mid": "Tell which door they stand at.",
+       "late": "Nitro at the hallway door as soon as two hearts stop there.",
+       "say": "Two at the hallway door",
+       "alt": "solis",
+       "swap": "She sees drones and defusers through the same wall."
+      },
+      {
+       "op": "clash",
+       "role": "anchor2",
+       "gear": "Barbed Wire",
+       "also": "Wires the wide opening",
+       "job": "Hold Cafeteria with an anchored shield.",
+       "prep": "Shield facing the bow side of the hallway.",
+       "early": "Shock players who come to the opening.",
+       "mid": "Move back when the bow wall opens.",
+       "late": "Hold the east bomb corner until the retake arrives.",
+       "say": "Two at the bow end",
+       "alt": "goyo",
+       "swap": "His shield burns once and then the door is open."
+      },
+      {
+       "op": "rook",
+       "role": "flex",
+       "gear": "Impact Grenade",
+       "also": "Opens a line across the hallway",
+       "job": "Guard the south door and rotate.",
+       "prep": "Armour, then the bow wall so the east bomb is hidden.",
+       "early": "Stay near the south door of Cafeteria with an open way out.",
+       "mid": "Look into the Kitchen side now and then.",
+       "late": "Enter Cafeteria from the south for a retake.",
+       "say": "South side is quiet",
+       "alt": "warden",
+       "swap": "He can see a planter through smoke from the south door."
+      }
+     ],
+     "basis": "Our own setup. Staff Dormitory has two doors and one soft wall, so a small group can hold it.",
+     "summary": "Three defend the west room, two watch Cafeteria from across the hallway and from the south door.",
+     "needs": "The Cafeteria pair does not run into the bow for a kill.",
+     "prep": "Close the dormitory wall, the hatch and the bow wall.",
+     "early": "Slow the bow and Infirmary with gadgets. Everyone stays on the second deck.",
+     "mid": "Call doors by name: hallway, Infirmary, south.",
+     "late": "Shoot across the hallway at a plant in Cafeteria.",
+     "beat": "Attackers take Casino and stop every rotation from above.",
+     "planb": "Move all players to the Kitchen side and retake as a group.",
+     "why": "Easy gadgets, armour and one player who can see through walls.",
+     "weak": "Passive, so attackers get the third deck.",
+     "good": "Players who need clear orders."
+    },
+    {
+     "id": "yacht-cafeteria-dormitory-d-galley-ghosts",
+     "name": "Galley Ghosts",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "coordinated",
+     "level": 3,
+     "evidence": "original",
+     "refs": [],
+     "turns": [
+      {
+       "if": "Attackers come through the Kitchen",
+       "do": "The ghosts fight them and the site turns."
+      },
+      {
+       "if": "Attackers never leave the bow",
+       "do": "One ghost goes to Casino and drops behind them."
+      }
+     ],
+     "say": [
+      "Two past Infirmary",
+      "South door in three, two, one"
+     ],
+     "mistakes": [
+      "The ghosts attack one after the other.",
+      "The site players hold Infirmary too long and die there."
+     ],
+     "bans": [
+      {
+       "op": "vigil",
+       "swap": "alibi",
+       "change": "A hologram in Lounge draws attention away from the Kitchen."
+      },
+      {
+       "op": "caveira",
+       "swap": "skopos",
+       "change": "A parked shell in the Kitchen can wait without risk."
+      }
+     ],
+     "team": [
+      {
+       "op": "vigil",
+       "role": "roam",
+       "gear": "Bulletproof Camera",
+       "also": "Camera in Lounge",
+       "job": "Hide around the Kitchen and keep away from the site.",
+       "prep": "Camera on the Lounge door to see who follows you upstairs.",
+       "early": "Stay away from hallway sounds and do not answer calls for help.",
+       "mid": "Avoid the first drone with your cloak.",
+       "late": "Enter Cafeteria by the south door.",
+       "say": "Ready at the south door",
+       "alt": "oryx",
+       "swap": "He can enter through a soft wall at the same time."
+      },
+      {
+       "op": "caveira",
+       "role": "flex",
+       "gear": "Impact Grenade",
+       "also": "Opens the Kitchen wall",
+       "job": "Wait for a lone player on the quiet side of the ship.",
+       "prep": "Break a hole toward Kitchen Stairs.",
+       "early": "Stay on Kitchen Stairs in the dark corner below the landing.",
+       "mid": "Take anyone who comes alone, then change your hiding place.",
+       "late": "Enter the hallway from the stairs side.",
+       "say": "One is alone on the stairs",
+       "alt": "ela",
+       "swap": "A mine on the stairs stuns the same lone player."
+      },
+      {
+       "op": "aruni",
+       "role": "anchor",
+       "gear": "Barbed Wire",
+       "also": "Wires the bow door",
+       "job": "Slow every door around the hallway.",
+       "prep": "Gates on the Infirmary door and the hallway bow end.",
+       "early": "Hold the dormitory and let the gates warn you.",
+       "mid": "Turn a gate on again when it is safe.",
+       "late": "Hold the west bomb with one gate.",
+       "say": "Gate hit one at Infirmary",
+       "alt": "denari",
+       "swap": "Lasers across the hallway hurt everyone who runs."
+      },
+      {
+       "op": "mozzie",
+       "role": "intel",
+       "gear": "Impact Grenade",
+       "also": "Opens the hallway side",
+       "job": "Take drones from the bow so they do not know about the ghosts.",
+       "prep": "Pests in the hallway and at the south door.",
+       "early": "Hold Cafeteria near the hallway and close to the south door.",
+       "mid": "Put a stolen drone in the bow.",
+       "late": "Count who enters for the ghosts.",
+       "say": "Four in the bow, two moving",
+       "alt": "valkyrie",
+       "swap": "Cameras in the bow give the count from the start."
+      },
+      {
+       "op": "bandit",
+       "role": "deny",
+       "gear": "Barbed Wire",
+       "also": "Wires the wide opening",
+       "job": "Protect the bow wall of Cafeteria.",
+       "prep": "Batteries on the bow wall, one on each side of the middle.",
+       "early": "Stand in Cafeteria behind the wall line.",
+       "mid": "Answer the first device, then step back.",
+       "late": "Hold the bomb until the south door opens.",
+       "say": "Bow wall is live, ready",
+       "alt": "kaid",
+       "swap": "A claw lets him hold the hallway instead."
+      }
+     ],
+     "basis": "Our own plan. The Kitchen, both staircases beside it and Lounge form a loop next to the site.",
+     "summary": "Two players hide on the Kitchen side, let the attack enter the bow and close the hallway from behind.",
+     "needs": "They wait for the word that two attackers are past Infirmary.",
+     "prep": "Close the hatch and the dormitory wall. Leave the south door open.",
+     "early": "Vigil and Caveira stay in the Kitchen and Lounge. Three hold the site.",
+     "mid": "Site players give ground from the bow to the hallway.",
+     "late": "The ghosts enter by the south door and Kitchen Stairs.",
+     "beat": "One gadget at the south door and a drone in the Kitchen spoil the surprise.",
+     "planb": "Bring everyone into Cafeteria and hold the hallway with five.",
+     "why": "Hidden players, a gate that slows the hallway and a view through drones.",
+     "weak": "Three players hold two bombs for a long time.",
+     "good": "Teams that forget the Kitchen side."
+    }
+   ],
+   "id": "yacht-cafeteria-dormitory",
+   "name": "Cafeteria / Staff Dormitory",
+   "floor": "2F",
+   "rooms": [
+    "Cafeteria",
+    "Staff Dormitory"
+   ],
+   "overview": "The bombs lie on opposite sides of Cafeteria Hallway, so the hallway is the heart of the site. Attackers come from the broken bow, from the Kitchen side, or from Casino above. Defenders who hold the hallway can help both rooms, and those who lose it fight two small rounds."
+  },
+  {
+   "key": [
+    "Each bomb room has a door and a soft wall to Site Corridor and two soft sections to Engine.",
+    "Engine has a hatch from Engine Control and a doorway to Back Entrance.",
+    "Back Entrance has a soft outside wall and a hatch from the deck above, so it is a natural attacker start.",
+    "Emergency Exit touches the north wall of Server Room, and a ladder there climbs to Engine Control Utility.",
+    "Back Stairs lead from the corridor straight up to Engine Control and the Kitchen."
+   ],
+   "attack": {
+    "mistakes": [
+     "Walking through Engine in a line while both rooms have holes into it.",
+     "Breaching from the hall with nobody on Back Stairs.",
+     "Dropping through the hatch as the first contact with the hall."
+    ],
+    "counter": [
+     {
+      "if": "Three defenders play in Engine",
+      "do": "Shoot through the opened stern wall and the hatch first. Enter when they fall back."
+     },
+     {
+      "if": "They close themselves in both rooms",
+      "do": "Open one room and ignore the other. The corridor is the only link."
+     },
+     {
+      "if": "They hold Engine Control",
+      "do": "Clear the second deck as five, because every lower route depends on it."
+     }
+    ],
+    "plan": "Take Engine Control and Back Entrance, then enter Engine from two sides. Open the walls of one bomb room from the hall while a player on Back Stairs stops the way out.",
+    "intel": "Send a drone through Back Entrance into Engine. You must know if defenders play in the hall, on the stairs or only inside the rooms.",
+    "entry": "Engine Control has openings on both sides of the ship and leads to the hatch and the stairs. The soft stern wall opens the hall directly.",
+    "utility": "Keep explosives for the doors of the corridor. Its few square metres link the bombs and usually hold a gadget.",
+    "breach": "One hard breach on the Engine wall of each room is ideal. If you have only one, choose Server Room, since Emergency Exit gives you a second angle there.",
+    "vertical": "Engine Control Utility is above part of Server Room. The rest of the deck above does not cover Engine Storage well, so do not plan on it.",
+    "flank": "Defenders come down Back Stairs or along Lower Deck Hallway. A gadget on the stairs and one gun in Engine Control cover most returns.",
+    "time": "Reach the hall by 1:40. The rooms are small, so the last hit needs only twenty seconds after the walls open.",
+    "plant": "Plant near the opened Engine wall so the hall protects you. Never plant in the corner that faces Site Corridor.",
+    "post": "Hold from Engine on two sides, one behind each large machine or corner. The corridor side is the defenders' way back.",
+    "switch": "If the hall is too strong, use Emergency Exit. Break the north wall of Server Room and come down Back Stairs together.",
+    "solo": "Hold Back Stairs from Engine Control. You stop help, hear the corridor and can drop behind the defenders later."
+   },
+   "defend": {
+    "walls": [
+     {
+      "what": "Server Room toward Engine, both sections",
+      "why": "Attackers in the hall see the whole room if one opens",
+      "who": "The denial player"
+     },
+     {
+      "what": "Engine Storage toward Engine, both sections",
+      "why": "The same problem on the other side of the corridor",
+      "who": "The Engine Storage anchor"
+     },
+     {
+      "what": "Server Room toward Emergency Exit",
+      "why": "The quiet back wall that people forget",
+      "who": "Anyone with a spare reinforcement"
+     }
+    ],
+    "mistakes": [
+     "Fighting deep in Engine without a way back to the corridor.",
+     "Closing the walls between the rooms and the corridor.",
+     "Letting the stairs player die upstairs and never replacing him."
+    ],
+    "adapt": [
+     {
+      "if": "They come from the stern",
+      "do": "Hold the hall doorway with two angles and keep the stairs player above them."
+     },
+     {
+      "if": "They come down Back Stairs",
+      "do": "Close the corridor and shoot from both rooms at the stairs side."
+     },
+     {
+      "if": "They open one room",
+      "do": "Do not stack it. Hold it from the corridor and the opposite room."
+     },
+     {
+      "if": "They use Emergency Exit",
+      "do": "One anchor turns to the north wall, the rest keep the hall."
+     }
+    ],
+    "plan": "Close the four hall sections and fight for Engine from the corridor. One player upstairs in Engine Control delays the hatch and the stairs.",
+    "openings": "Open the walls between the rooms and the corridor. The two bombs become one long position with several exits.",
+    "hatches": "Reinforce the hatch over Engine if you want to hold the hall. Leave it if you have given the hall away.",
+    "vertical": "Engine Control is the front line. Losing it opens Back Stairs, the hatch and the ladder at once.",
+    "intel": "Cameras go to Back Entrance and Engine Control. An alarm in Emergency Exit covers the back wall.",
+    "deny": "The denial player can change between both rooms through the corridor. Start at the side where the drone looked longest.",
+    "area": "The doorway from the corridor to Engine is where a push must gather. Fire, gas and wire all work there.",
+    "roam": "Play the Kitchen and Engine Control, then return down Back Stairs. Lower Deck Hallway is long and has no cover for a late return.",
+    "anchor": "In Engine Storage stay on the corridor side, away from both hall sections. In Server Room use the corner beside the corridor door.",
+    "late": "Time is on your side once the walls are closed. Make every opening cost ten seconds and keep the corridor alive.",
+    "retake": "Come down Back Stairs and through the corridor with two, while a third shoots from the other bomb room.",
+    "solo": "Hold the hall from the corridor door with a gadget at Back Entrance. You can leave in one step."
+   },
+   "ops": {
+    "attack": [
+     {
+      "op": "thatcher",
+      "why": "From Engine he can find denial gadgets behind both bomb walls."
+     },
+     {
+      "op": "maverick",
+      "why": "Opens a thin line in the Engine wall while the hall is noisy."
+     },
+     {
+      "op": "fuze",
+      "why": "Clusters through soft walls of small rooms leave little space to hide."
+     },
+     {
+      "op": "lion",
+      "why": "A scan shows if anyone still moves in the corridor."
+     },
+     {
+      "op": "jackal",
+      "why": "Finds who used Back Stairs in the last minute."
+     }
+    ],
+    "defend": [
+     {
+      "op": "bandit",
+      "why": "Four hall sections are close together, so he can move between them."
+     },
+     {
+      "op": "mira",
+      "why": "A mirror from a bomb room into Engine sees the breach group."
+     },
+     {
+      "op": "tubarao",
+      "why": "Freezing a breaching device on the hall wall saves many seconds."
+     },
+     {
+      "op": "denari",
+      "why": "Lasers across the hall doorway hurt a push."
+     },
+     {
+      "op": "oryx",
+      "why": "Can climb the hatch from Engine when attackers stand above it."
+     }
+    ]
+   },
+   "audio": [
+    {
+     "hear": "Wood or metal breaking at the stern",
+     "means": "Back Entrance is opened from outside",
+     "do": "Leave the hall centre and hold the corridor doorway"
+    },
+    {
+     "hear": "A charge above Engine",
+     "means": "Engine Control is lost and the hatch follows",
+     "do": "Bring the upper player down the stairs or warn him to hide"
+    },
+    {
+     "hear": "Steps behind the Server Room wall",
+     "means": "Somebody came down the ladder to Emergency Exit",
+     "do": "The anchor steps away from the north wall"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Which space touches both bomb rooms with soft walls and a gathering point for attackers?",
+     "options": [
+      "Back Stairs",
+      "Engine",
+      "Emergency Exit",
+      "Front Stairs"
+     ],
+     "right": 1,
+     "why": "Engine shares two soft sections with each room, so control of the hall opens both."
+    },
+    {
+     "q": "Which bomb room has a second soft wall away from Engine and the corridor?",
+     "options": [
+      "Engine Storage",
+      "Both",
+      "Neither",
+      "Server Room"
+     ],
+     "right": 3,
+     "why": "Its north wall faces Emergency Exit, where a ladder comes down from the utility room."
+    },
+    {
+     "q": "What do defenders lose together with Engine Control?",
+     "options": [
+      "The stairs, the hatch and the ladder from above",
+      "Only a camera spot",
+      "The bow",
+      "The Lower Deck Hallway"
+     ],
+     "right": 0,
+     "why": "All three routes to the lowest deck start in or beside Engine Control."
+    },
+    {
+     "q": "Where is the safest place to plant after a breach from the hall?",
+     "options": [
+      "Facing Site Corridor",
+      "On the stairs",
+      "Near the opened wall, with teammates in Engine",
+      "In Emergency Exit"
+     ],
+     "right": 2,
+     "why": "Your team in the hall can protect that spot, while the corridor side belongs to the defenders."
+    }
+   ],
+   "sense": [
+    {
+     "side": "attack",
+     "state": "1:15 left, 5 against 4. Engine is yours. Both Server Room sections are electrified, Engine Storage is only reinforced.",
+     "ask": "What do you open?",
+     "options": [
+      {
+       "do": "Engine Storage at once",
+       "good": "No denial, so the wall is certain",
+       "bad": "They can move the gadget through the corridor in seconds",
+       "mark": 3
+      },
+      {
+       "do": "Remove the denial and open Server Room",
+       "good": "Emergency Exit can join the attack",
+       "bad": "Costs time and a gadget",
+       "mark": 2
+      },
+      {
+       "do": "Fake Server Room and wait",
+       "good": "Could pull the denial player away",
+       "bad": "They may simply stay and win time",
+       "mark": 1
+      }
+     ],
+     "more": "How many defenders are left on Back Stairs and if your breacher has one or two tries",
+     "flip": "If the denial player is seen in Server Room, the storage wall is free right now"
+    },
+    {
+     "side": "defend",
+     "state": "1:30 left, 4 against 5. You are upstairs in Engine Control. Three attackers are in the Kitchen, two at the stern.",
+     "ask": "Do you hold or leave?",
+     "options": [
+      {
+       "do": "Go down Back Stairs now",
+       "good": "The site has four players",
+       "bad": "They get the hatch and the stairs for free",
+       "mark": 2
+      },
+      {
+       "do": "Take one shot at the Kitchen group, then leave",
+       "good": "They slow down and check every corner",
+       "bad": "You may be caught on the stairs",
+       "mark": 3
+      },
+      {
+       "do": "Hold until you die",
+       "good": "Every second counts for the site",
+       "bad": "Three against one ends quickly",
+       "mark": 1
+      }
+     ],
+     "more": "If a teammate can cover the stairs door while you run",
+     "flip": "If the hatch below you is open, leaving takes one second instead of five"
+    }
+   ],
+   "strategies": [
+    {
+     "id": "yacht-server-engine-a-hatch-and-hull",
+     "name": "Hatch and Hull",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "ranked",
+     "level": 2,
+     "evidence": "original",
+     "refs": [],
+     "turns": [
+      {
+       "if": "The hatch is protected",
+       "do": "Go down Back Stairs with smoke and meet the stern group."
+      },
+      {
+       "if": "The hall is empty",
+       "do": "Place both breaching tools at once, on two different rooms."
+      }
+     ],
+     "say": [
+      "Engine Control is clear, hatch next",
+      "Hall is ours, storage wall in five"
+     ],
+     "mistakes": [
+      "The stern pair enters before the hatch is open.",
+      "All breaching tools are spent on one wall."
+     ],
+     "bans": [
+      {
+       "op": "hibana",
+       "swap": "ace",
+       "change": "He throws the breacher in the hall and must be protected there."
+      },
+      {
+       "op": "thatcher",
+       "swap": "kali",
+       "change": "Her lance hits one gadget and makes a fist hole for free."
+      }
+     ],
+     "team": [
+      {
+       "op": "hibana",
+       "role": "breach",
+       "gear": "Stun Grenade",
+       "also": "Stuns in the hall",
+       "job": "Open the hatch and one bomb wall.",
+       "prep": "Look at which walls are reinforced.",
+       "early": "Enter Engine Control third behind Nomad and Buck.",
+       "mid": "Pellets on the hatch when the stairs are blocked.",
+       "late": "Drop last and open the storage wall.",
+       "say": "Pellets on the storage wall",
+       "alt": "thermite",
+       "swap": "Let the hatch be soft or closed and save him for the wall."
+      },
+      {
+       "op": "thatcher",
+       "role": "support",
+       "gear": "Breach Charge",
+       "also": "Opens the stern wall",
+       "job": "Clear denial from the hall walls.",
+       "prep": "Check the stern for traps and for a camera at Back Entrance.",
+       "early": "Break the soft stern wall when the upper fight has started.",
+       "mid": "Scan both rooms from the hall.",
+       "late": "Pulse the wall that Hibana wants.",
+       "say": "Batteries on the server side",
+       "alt": "twitch",
+       "swap": "Drive through the stern hole and shock them."
+      },
+      {
+       "op": "buck",
+       "role": "entry",
+       "gear": "Stun Grenade",
+       "also": "Opens floor beside the hatch",
+       "job": "Take Engine Control and shoot down.",
+       "prep": "Drone the corners of Engine Control.",
+       "early": "Enter through the east opening first.",
+       "mid": "Shoot holes beside the hatch if it is closed.",
+       "late": "Clear the hall from above before the stern pair moves in.",
+       "say": "Hall left side is clear",
+       "alt": "sledge",
+       "swap": "He opens a wide hole but stands over it."
+      },
+      {
+       "op": "nomad",
+       "role": "flank",
+       "gear": "Breach Charge",
+       "also": "Breaks a rear wall",
+       "job": "Block Back Stairs and the Kitchen door.",
+       "prep": "Leave a drone in the Kitchen.",
+       "early": "Enter through the west opening and turn to Back Stairs at once.",
+       "mid": "One Airjab on the stairs, one toward the Kitchen.",
+       "late": "Stay in Engine Control until the defuser is planted.",
+       "say": "Stairs are jabbed",
+       "alt": "gridlock",
+       "swap": "Throw Trax down Back Stairs instead."
+      },
+      {
+       "op": "capitao",
+       "role": "clear",
+       "gear": "Claymore",
+       "also": "Plants",
+       "job": "Burn defenders out of the hall.",
+       "prep": "Find who holds the corridor doorway.",
+       "early": "Enter behind Thatcher at the stern.",
+       "mid": "Fire at the machines before you walk.",
+       "late": "Smoke the corridor side and plant.",
+       "say": "Corridor door is burning",
+       "alt": "flores",
+       "swap": "A charge along the floor clears the doorway."
+      }
+     ],
+     "basis": "Our own plan. The community map marks the hatch from Engine Control, and the plans show the soft wall at the stern.",
+     "summary": "Take Engine Control, open the hatch and enter Engine from above and from the stern. Breach the freer bomb room.",
+     "needs": "The hatch player shoots first, the stern group walks second.",
+     "prep": "Drones in Engine Control, Engine and at Back Stairs.",
+     "early": "Three clear Engine Control from both sides. Two open the stern wall.",
+     "mid": "Block Back Stairs, open the hatch and clear the hall.",
+     "late": "Pulse the wall, breach one room and plant beside the hole.",
+     "beat": "A strong fighter in Engine Control delays all three routes.",
+     "planb": "Leave the hall and use Emergency Exit into Server Room.",
+     "why": "Entry power, a stairs block, detection and a breach that works from range.",
+     "weak": "The stern pair is alone for the first minute.",
+     "good": "Teams that hold the hall with two."
+    },
+    {
+     "id": "yacht-server-engine-a-two-pumps",
+     "name": "Straight Down the Stairs",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "beginner",
+     "level": 1,
+     "evidence": "original",
+     "refs": [],
+     "turns": [
+      {
+       "if": "The stairs are full of wire",
+       "do": "Clear it with explosives and wait for the noise to settle."
+      },
+      {
+       "if": "Defenders leave to the hall",
+       "do": "Close the doorway and plant at once."
+      }
+     ],
+     "say": [
+      "Shield on the stairs, stay behind me",
+      "Storage is clear, block the server door"
+     ],
+     "mistakes": [
+      "Someone jumps over the shield to get a kill.",
+      "The upper player comes down too early."
+     ],
+     "bans": [
+      {
+       "op": "montagne",
+       "swap": "blackbeard",
+       "change": "He can shoot at once, but his shield covers less."
+      },
+      {
+       "op": "lion",
+       "swap": "dokkaebi",
+       "change": "Payloads burn people in the small rooms while the shield moves."
+      }
+     ],
+     "team": [
+      {
+       "op": "montagne",
+       "role": "entry",
+       "gear": "Impact EMP Grenade",
+       "also": "EMP for stairs gadgets",
+       "job": "Lead down the stairs with the shield up.",
+       "prep": "Look for traps on the last steps.",
+       "early": "Enter Engine Control behind Ash and go to the top of the stairs.",
+       "mid": "Walk down slowly and stop at the corridor.",
+       "late": "Block the Server Room door while the others clear Engine Storage.",
+       "say": "At the bottom, server side blocked",
+       "alt": "blitz",
+       "swap": "He must rush the corridor instead of holding it."
+      },
+      {
+       "op": "ash",
+       "role": "second",
+       "gear": "Claymore",
+       "also": "Claymore at the Kitchen door",
+       "job": "Trade everything around the shield and never step in front of it.",
+       "prep": "Drone Engine Control before entry from the west side.",
+       "early": "Lead into Engine Control and turn toward the Kitchen door.",
+       "mid": "Break shields at the bottom of the stairs.",
+       "late": "Clear Engine Storage first, then watch the hall doorway.",
+       "say": "Storage left corner is clear",
+       "alt": "zofia",
+       "swap": "She stuns the corridor from the middle of the stairs."
+      },
+      {
+       "op": "lion",
+       "role": "intel",
+       "gear": "Stun Grenade",
+       "also": "Stuns the corridor",
+       "job": "Tell the shield who moves and who only waits.",
+       "prep": "Count the defenders near the stairs.",
+       "early": "Hold the Kitchen side of Engine Control.",
+       "mid": "Scan when the shield reaches the corridor.",
+       "late": "Scan again during the plant so you can shoot runners from the stairs.",
+       "say": "Scan, two moving in the hall",
+       "alt": "grim",
+       "swap": "Bees down the stairs do the same in one place."
+      },
+      {
+       "op": "striker",
+       "role": "support",
+       "gear": "Smoke Grenade",
+       "also": "Carries stuns too",
+       "job": "Plant in Engine Storage while Montagne keeps Server Room shut.",
+       "prep": "Check the bomb corner by drone.",
+       "early": "Stay third in the line with your smoke ready.",
+       "mid": "Smoke the hall doorway from the corridor.",
+       "late": "Plant behind the corridor wall where the hall cannot see you.",
+       "say": "Planting in storage",
+       "alt": "finka",
+       "swap": "A surge helps the line survive the stairs."
+      },
+      {
+       "op": "sens",
+       "role": "flex",
+       "gear": "Claymore",
+       "also": "Claymore at the hatch",
+       "job": "Hide the group from the hall.",
+       "prep": "Plan a line across the corridor doorway.",
+       "early": "Watch the hatch in Engine Control.",
+       "mid": "Come down as fourth player when the stairs are quiet.",
+       "late": "Roll the light across the hall doorway.",
+       "say": "Light covers the doorway",
+       "alt": "rauora",
+       "swap": "Panels close the doorway with real cover."
+      }
+     ],
+     "basis": "Our own plan. Back Stairs connect Engine Control with Site Corridor on the plans.",
+     "summary": "Move as one group: Engine Control, Back Stairs, corridor. A shield leads and one player stays above.",
+     "needs": "Nobody passes the shield on the stairs.",
+     "prep": "Drones in Engine Control and in the corridor.",
+     "early": "All enter Engine Control and hold the Kitchen door.",
+     "mid": "Clear the stairs step by step. Throw gadgets before the shield moves.",
+     "late": "Shield blocks one room, the team clears the other and plants.",
+     "beat": "Gas and fire on the stairs hold this group for a long time.",
+     "planb": "One pair drops through the hatch while the shield keeps the stairs busy.",
+     "why": "One route, one leader and easy trades.",
+     "weak": "A single bad grenade can hurt everyone.",
+     "good": "Defenders who guard only the hall."
+    },
+    {
+     "id": "yacht-server-engine-a-ladder-line",
+     "name": "Emergency Ladder",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "coordinated",
+     "level": 3,
+     "evidence": "original",
+     "refs": [],
+     "turns": [
+      {
+       "if": "The north wall is reinforced",
+       "do": "Use the Hard Breach Charge or Maverick, never both."
+      },
+      {
+       "if": "Somebody waits at the ladder",
+       "do": "Drop a grenade, then go down Back Stairs."
+      }
+     ],
+     "say": [
+      "Three in Emergency Exit",
+      "North wall and hall together"
+     ],
+     "mistakes": [
+      "All three climb down while nobody watches the hallway.",
+      "The hall pair stops when the ladder starts."
+     ],
+     "bans": [
+      {
+       "op": "maverick",
+       "swap": "ram",
+       "change": "If the north wall is soft, the robot goes through it in one push."
+      },
+      {
+       "op": "iq",
+       "swap": "solid-snake",
+       "change": "He checks the room for people instead of devices."
+      }
+     ],
+     "team": [
+      {
+       "op": "maverick",
+       "role": "breach",
+       "gear": "Frag Grenade",
+       "also": "Frags through his hole",
+       "job": "Open the north wall of Server Room.",
+       "prep": "Look at the wall from Emergency Exit.",
+       "early": "Enter the utility room first and look at the ladder.",
+       "mid": "Climb down second and start low.",
+       "late": "Widen the line on the call.",
+       "say": "Line in the north wall",
+       "alt": "ram",
+       "swap": "Start the robot as the hall pair begins to shoot."
+      },
+      {
+       "op": "deimos",
+       "role": "second",
+       "gear": "Hard Breach Charge",
+       "also": "Backup for a closed wall",
+       "job": "Guard the ladder group from anyone who follows it down.",
+       "prep": "Mark a roamer near the Kitchen.",
+       "early": "Take the utility room behind Maverick.",
+       "mid": "Climb down first and clear the corner.",
+       "late": "Go through the wall behind the grenade.",
+       "say": "Emergency Exit is clear",
+       "alt": "nokk",
+       "swap": "She climbs down unseen by cameras."
+      },
+      {
+       "op": "iq",
+       "role": "intel",
+       "gear": "Claymore",
+       "also": "Claymore in Lower Deck Hallway",
+       "job": "Find gadgets behind the north wall.",
+       "prep": "Plan where to stand below so your scan covers both doors.",
+       "early": "Watch the utility room door until Deimos calls the bottom clear.",
+       "mid": "Scan Server Room from Emergency Exit.",
+       "late": "Plant after the room is clear.",
+       "say": "One device by the door, no trap",
+       "alt": "thatcher",
+       "swap": "He switches the devices off without a line."
+      },
+      {
+       "op": "fuze",
+       "role": "support",
+       "gear": "Smoke Grenade",
+       "also": "Smokes the corridor doorway",
+       "job": "Make the hall wall dangerous so two defenders stay on that side.",
+       "prep": "See which hall wall is still soft.",
+       "early": "Open the stern wall with noise.",
+       "mid": "Move up behind the machines when Iana's clone is shot.",
+       "late": "Cluster into the room next to the plant.",
+       "say": "Cluster into storage",
+       "alt": "capitao",
+       "swap": "Fire at the doorway keeps the same players inside."
+      },
+      {
+       "op": "iana",
+       "role": "flex",
+       "gear": "Smoke Grenade",
+       "also": "Keeps up the fake",
+       "job": "Look like a full group in the hall.",
+       "prep": "Drone the hall corners from the stern.",
+       "early": "Send the clone through Back Entrance.",
+       "mid": "Use the clone again on the other side.",
+       "late": "Hold the hall for the plant.",
+       "say": "Two guns are on my clone",
+       "alt": "glaz",
+       "swap": "He holds the hall from the stern hole through smoke."
+      }
+     ],
+     "basis": "Our own plan. The plans show a soft wall from Emergency Exit into Server Room, and the community map marks the ladder above it.",
+     "summary": "Make the hall loud with two, bring three down the ladder and open Server Room from the back.",
+     "needs": "Engine Control Utility must be taken without a long fight.",
+     "prep": "Drones in the utility room, Emergency Exit and Server Room.",
+     "early": "Three enter the utility room by its own opening. Two shoot into the stern.",
+     "mid": "Climb down one by one, trap Lower Deck Hallway and check the north wall.",
+     "late": "Open the wall, clear Server Room and plant with the hall pair as cover.",
+     "beat": "One alarm under the ladder is enough to bring two defenders.",
+     "planb": "Climb back up and enter through the hatch in Engine Control.",
+     "why": "Silent breaching, gadget detection and a pair that keeps the hall alive.",
+     "weak": "Three players in a dead end if they are heard.",
+     "good": "Teams that forget the north wall."
+    },
+    {
+     "id": "yacht-server-engine-d-hall-of-iron",
+     "name": "Hall of Iron",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "ranked",
+     "level": 2,
+     "evidence": "original",
+     "refs": [],
+     "turns": [
+      {
+       "if": "They work on the storage wall",
+       "do": "Bandit moves through the corridor, Tubarão stays at Server Room."
+      },
+      {
+       "if": "The hall fills with smoke",
+       "do": "Look at the doorway only and let the turret search."
+      }
+     ],
+     "say": [
+      "Both walls are covered",
+      "Vigil is down, stairs closed"
+     ],
+     "mistakes": [
+      "The turret stands where the hatch can see it.",
+      "Two players leave the corridor at the same time."
+     ],
+     "bans": [
+      {
+       "op": "bandit",
+       "swap": "kaid",
+       "change": "Two claws can cover both rooms, so he can stay in one."
+      },
+      {
+       "op": "tubarao",
+       "swap": "mute",
+       "change": "Jammers stop remote devices before they are used."
+      }
+     ],
+     "team": [
+      {
+       "op": "bandit",
+       "role": "deny",
+       "gear": "Nitro Cell",
+       "also": "Nitro through a wall",
+       "job": "Deny the hall sections as long as the corridor is safe.",
+       "prep": "Batteries on Server Room first, because Emergency Exit helps attackers there.",
+       "early": "Listen from the corridor doorway without stepping into Engine.",
+       "mid": "Carry one battery to the storage wall.",
+       "late": "Hold Server Room from its corridor side.",
+       "say": "Battery back on storage",
+       "alt": "kaid",
+       "swap": "Throw one claw between the sections of each room."
+      },
+      {
+       "op": "tubarao",
+       "role": "support",
+       "gear": "Proximity Alarm",
+       "also": "Alarm in Emergency Exit",
+       "job": "Freeze breaching devices in time before the wall can open.",
+       "prep": "Learn the outside of both walls by sound.",
+       "early": "Stand between the rooms and choose the side by ear.",
+       "mid": "Freeze the first device you hear.",
+       "late": "Freeze the defuser spot near the hole.",
+       "say": "Wall is frozen, shoot it",
+       "alt": "smoke",
+       "swap": "Gas the group that places the device."
+      },
+      {
+       "op": "maestro",
+       "role": "intel",
+       "gear": "Barbed Wire",
+       "also": "Wires the hall doorway",
+       "job": "Watch Engine without standing in it.",
+       "prep": "Turrets high in the hall and in the corridor.",
+       "early": "Wire the doorway to the hall.",
+       "mid": "Call which wall gets attention so Bandit moves in time.",
+       "late": "Laser the plant from the corridor.",
+       "say": "Two in the hall, left side",
+       "alt": "valkyrie",
+       "swap": "Cameras are harder to find but do no damage."
+      },
+      {
+       "op": "vigil",
+       "role": "roam",
+       "gear": "Impact Grenade",
+       "also": "Opens an exit",
+       "job": "Delay Engine Control for one minute, alone and quiet.",
+       "prep": "Choose the stairs as your way home.",
+       "early": "Hide in the Kitchen behind the first group.",
+       "mid": "Leave before the hatch is opened.",
+       "late": "Hold the stairs from the corridor.",
+       "say": "Hatch is next, coming down",
+       "alt": "oryx",
+       "swap": "He can drop, fight and climb back."
+      },
+      {
+       "op": "mira",
+       "role": "anchor",
+       "gear": "Proximity Alarm",
+       "also": "Alarm on the stairs",
+       "job": "See the breach group in the hall.",
+       "prep": "Mirror in the storage wall toward Engine.",
+       "early": "Stay beside the glass, not behind the wall.",
+       "mid": "Tell Bandit when the wall is touched.",
+       "late": "Break the glass to stop the plant.",
+       "say": "Hand on the storage wall",
+       "alt": "pulse",
+       "swap": "Heartbeats show the same group through the wall."
+      }
+     ],
+     "basis": "Our own plan. All four soft sections toward Engine are on the plans, and the corridor links both rooms.",
+     "summary": "Close the hall walls, deny them from the corridor and leave one player in Engine Control as a brake.",
+     "needs": "The denial player is never alone. One friend covers the hall doorway.",
+     "prep": "Four sections to the hall closed. Corridor walls open.",
+     "early": "Bandit starts at Server Room. Maestro watches the hall. Vigil stays above.",
+     "mid": "Vigil comes down when the Kitchen side is lost.",
+     "late": "Fight each breach from the opposite room.",
+     "beat": "EMP blasts on both sides in the same second leave no wall denied.",
+     "planb": "Give up one bomb room and hold the other with the corridor.",
+     "why": "Two ways to stop a breach, eyes in the hall and a late return.",
+     "weak": "Emergency Exit has no guard.",
+     "good": "Teams with one hard breacher."
+    },
+    {
+     "id": "yacht-server-engine-d-four-doors",
+     "name": "Doors and Corners",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "beginner",
+     "level": 1,
+     "evidence": "original",
+     "refs": [],
+     "turns": [
+      {
+       "if": "They open Server Room",
+       "do": "Everybody moves to the storage side of the corridor."
+      },
+      {
+       "if": "They come down the stairs",
+       "do": "Corridor player steps into a room and both rooms shoot."
+      }
+     ],
+     "say": [
+      "Trap on the stairs",
+      "Server wall is open, cross fire"
+     ],
+     "mistakes": [
+      "Players run into the hall after a single kill.",
+      "All traps are placed in the same doorway."
+     ],
+     "bans": [
+      {
+       "op": "kapkan",
+       "swap": "thorn",
+       "change": "Shells in the hall doorway need no frame."
+      },
+      {
+       "op": "goyo",
+       "swap": "tachanka",
+       "change": "He fires at the doorway and must show himself."
+      }
+     ],
+     "team": [
+      {
+       "op": "kapkan",
+       "role": "projectile",
+       "gear": "Bulletproof Camera",
+       "also": "Camera in the hall",
+       "job": "Trap the stairs door and the hall doorway.",
+       "prep": "Charges low on both frames, where a shield cannot see them.",
+       "early": "Stay in Engine Storage on the side of the corridor.",
+       "mid": "Set the last charge on the room door.",
+       "late": "Shoot at the corridor side when a trap has gone off.",
+       "say": "Charge at the stairs",
+       "alt": "ela",
+       "swap": "Mines beside the same frames stun instead of killing."
+      },
+      {
+       "op": "goyo",
+       "role": "area",
+       "gear": "Proximity Alarm",
+       "also": "Alarm in Emergency Exit",
+       "job": "Burn the hall doorway when at least two stand in it.",
+       "prep": "One canister beside the doorway, one in Server Room.",
+       "early": "Stay where you see the first canister.",
+       "mid": "Do not shoot it for one player.",
+       "late": "Burn the planter in Server Room.",
+       "say": "Doorway is burning",
+       "alt": "denari",
+       "swap": "Lasers in the doorway slow each new try."
+      },
+      {
+       "op": "castle",
+       "role": "support",
+       "gear": "Bulletproof Camera",
+       "also": "Camera on the stairs",
+       "job": "Close the doors between hall and corridor.",
+       "prep": "Panels on the hall doorway and the stairs side.",
+       "early": "Stand in the corridor behind them.",
+       "mid": "Step into a room when one breaks.",
+       "late": "Hold the room that is still closed.",
+       "say": "Hall panel is broken",
+       "alt": "azami",
+       "swap": "Barriers fill the same doorways and later holes too."
+      },
+      {
+       "op": "doc",
+       "role": "anchor",
+       "gear": "Barbed Wire",
+       "also": "Wires the corridor",
+       "job": "Hold Server Room and heal whoever comes back from the corridor.",
+       "prep": "Wire the floor under the north wall.",
+       "early": "Watch the corridor door with your back to the closed wall.",
+       "mid": "Heal after the first grenade, not in the middle of the fight.",
+       "late": "Get a downed friend back up.",
+       "say": "Hold on, healing you",
+       "alt": "rook",
+       "swap": "Give armour and play the corner yourself."
+      },
+      {
+       "op": "frost",
+       "role": "anchor2",
+       "gear": "Deployable Shield",
+       "also": "Shield in the corridor",
+       "job": "Hold Engine Storage with a mat behind the door.",
+       "prep": "Mats at the stairs and in Emergency Exit.",
+       "early": "Watch the hall wall from the corner.",
+       "mid": "Bring the last mat to an opened wall.",
+       "late": "Shoot over the corridor shield at the doorway to the hall.",
+       "say": "One is stuck below the ladder",
+       "alt": "lesion",
+       "swap": "Mines along the hall wall warn you of a breach."
+      }
+     ],
+     "basis": "Our own setup. The two rooms and the corridor are close enough that all players can help each other.",
+     "summary": "Everyone stays between the two bombs. Traps cover the hall doorway, the stairs and Emergency Exit.",
+     "needs": "One rule: never step into Engine.",
+     "prep": "Walls to the hall closed. One low hole between each room and the corridor.",
+     "early": "Two in each room, one in the corridor.",
+     "mid": "Wait for a trap, then two players look at that side.",
+     "late": "Move away from an opened wall and shoot across the corridor.",
+     "beat": "Attackers take time, destroy traps and open two walls together.",
+     "planb": "Leave by Back Stairs and retake down the same way.",
+     "why": "Traps, barricades and healing in a small space.",
+     "weak": "No information from the deck above.",
+     "good": "Teams that enter fast by the stairs."
+    },
+    {
+     "id": "yacht-server-engine-d-control-tower",
+     "name": "Hold the Controls",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "coordinated",
+     "level": 3,
+     "evidence": "original",
+     "refs": [],
+     "turns": [
+      {
+       "if": "The attack starts at the stern",
+       "do": "One goes down to the hall, three stay above and shoot through the hatch."
+      },
+      {
+       "if": "The Kitchen is lost first",
+       "do": "Leave through the hatch and the ladder."
+      }
+     ],
+     "say": [
+      "First man down, everybody go",
+      "Hatch, stairs and ladder are clear below"
+     ],
+     "mistakes": [
+      "All four use the stairs.",
+      "The lower player is surprised in the hall and nobody hears it."
+     ],
+     "bans": [
+      {
+       "op": "jager",
+       "swap": "aruni",
+       "change": "A gate at an opening burns grenades and warns you too."
+      },
+      {
+       "op": "noor",
+       "swap": "clash",
+       "change": "Her shield covers the Kitchen door while the others leave."
+      }
+     ],
+     "team": [
+      {
+       "op": "jager",
+       "role": "shallow",
+       "gear": "Observation Blocker",
+       "also": "Stops drones in the control room",
+       "job": "Hold the west side of Engine Control.",
+       "prep": "System near the ceiling over the bomb spot.",
+       "early": "Fight at the west opening but never lean out of it.",
+       "mid": "Leave by the stairs with Ela.",
+       "late": "Hold the hall doorway below with Mute on the other side.",
+       "say": "West side has two on ropes",
+       "alt": "wamai",
+       "swap": "Magnets move the grenade away from the group."
+      },
+      {
+       "op": "ela",
+       "role": "roam",
+       "gear": "Deployable Shield",
+       "also": "Shield at the east opening",
+       "job": "Stop the east side entry for as long as the mines last.",
+       "prep": "Mines on both sides of the east opening.",
+       "early": "Hold the shield from inside the room.",
+       "mid": "Go down the stairs second so Jäger can cover your back.",
+       "late": "Guard the stairs from the corridor.",
+       "say": "East is stunned, take him",
+       "alt": "alibi",
+       "swap": "Holograms make them shoot and show their place."
+      },
+      {
+       "op": "noor",
+       "role": "projectile",
+       "gear": "Barbed Wire",
+       "also": "Wires the Kitchen door",
+       "job": "Stop shields and hit through soft walls.",
+       "prep": "Wire the Kitchen side before the round.",
+       "early": "Fire through the Kitchen wall when they gather.",
+       "mid": "Drop through the hatch when Ela is on the stairs.",
+       "late": "Burn the doorway from the corridor.",
+       "say": "Burning the Kitchen wall",
+       "alt": "tachanka",
+       "swap": "Fire bounces into the Kitchen but not through a wall."
+      },
+      {
+       "op": "azami",
+       "role": "flex",
+       "gear": "Impact Grenade",
+       "also": "Opens the corridor walls",
+       "job": "Close the path behind the group.",
+       "prep": "Open the corridor walls below first.",
+       "early": "Hold the utility room and guard the top of the ladder.",
+       "mid": "Block the ladder top and climb down last.",
+       "late": "Seal the first hall breach with a barrier.",
+       "say": "Ladder is closed behind me",
+       "alt": "castle",
+       "swap": "Panel the utility door and use the stairs."
+      },
+      {
+       "op": "mute",
+       "role": "anchor",
+       "gear": "Bulletproof Camera",
+       "also": "Camera at Back Entrance",
+       "job": "Keep the lower deck ready for four players who arrive in a hurry.",
+       "prep": "Jammers on both hall walls, one for each bomb room.",
+       "early": "Watch the stern by camera and stay inside Engine Storage.",
+       "mid": "Call the first step in the hall.",
+       "late": "Hold Engine Storage until help comes.",
+       "say": "Stern wall is open, one inside",
+       "alt": "bandit",
+       "swap": "Batteries stop more tools, but the camera is missing."
+      }
+     ],
+     "basis": "Our own plan. The hatch, the stairs and the ladder to the lowest deck all start around Engine Control on the plans.",
+     "summary": "Four defend the second deck around Engine Control and one stays below. When it falls, all go down different ways.",
+     "needs": "The retreat is planned: two by the stairs, one by the hatch, one by the ladder.",
+     "prep": "Hall walls closed. Hatch open for the retreat. Mirrors are not needed.",
+     "early": "Four hold Engine Control, the utility room and the Kitchen door.",
+     "mid": "First loss starts the retreat. The last one closes with wire or a barrier.",
+     "late": "Five fight below with the attackers arriving one route at a time.",
+     "beat": "Fast entries on both sides of Engine Control break it before the second minute.",
+     "planb": "Stay as roamers on the second deck and come back after the breach.",
+     "why": "Strong fighters for open windows and tools that close a path behind you.",
+     "weak": "One player below can lose the hall alone.",
+     "good": "Slow teams that need the hatch."
+    }
+   ],
+   "id": "yacht-server-engine",
+   "name": "Server Room / Engine Storage",
+   "floor": "1F",
+   "rooms": [
+    "Server Room",
+    "Engine Storage"
+   ],
+   "overview": "The lowest deck has two small bomb rooms with a short corridor between them and the big Engine hall behind. Both rooms have two soft sections toward Engine, so that hall decides the round. Attackers reach it from the stern, from the hatch in Engine Control or down Back Stairs."
+  }
+ ],
+ "sources": [
+  {
+   "id": "ubi-map",
+   "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/maps/yacht",
+   "kind": "official",
+   "claim": "Yacht was released in February 2016, lists no rework and is in Quick Match and Unranked.",
+   "accessed": "2026-12-31"
+  },
+  {
+   "id": "ubi-y11s4",
+   "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/seasons/vitalsignal",
+   "kind": "official",
+   "claim": "Y11S4 modernised Yacht with destructible ingredients, better lighting, shadows and 4K textures. No layout change is listed.",
+   "accessed": "2026-12-31"
+  },
+  {
+   "id": "rr-plan",
+   "url": "https://rainbowreplays.com/maps/yacht/",
+   "kind": "community",
+   "claim": "Floor plans drawn from the game's own map data for replays, with rooms, soft walls, outside openings, bomb spots and the four bomb sites.",
+   "accessed": "2026-12-31"
+  },
+  {
+   "id": "r6maps",
+   "url": "https://www.r6maps.com/",
+   "kind": "community",
+   "claim": "Community map of the 2016 layout. Used for room names, ceiling hatches, ladders and stairs, which we compared with the newer plans.",
+   "accessed": "2026-12-31"
+  },
+  {
+   "id": "siegestrats",
+   "url": "https://siegestrats.com/maps/yacht",
+   "kind": "community",
+   "claim": "Season Y11S4 page that lists the four bomb sites and the Submarine, Zodiac and Snowmobile spawns.",
+   "accessed": "2026-12-31"
+  },
+  {
+   "id": "steam-maps",
+   "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1287194216",
+   "kind": "community",
+   "claim": "Older community list with the same four bomb sites.",
+   "accessed": "2026-12-31"
+  }
+ ],
+ "unsure": [
+  "Hatch and ladder positions come from a community map of the 2016 layout. Ubisoft lists no layout change since, but check them in a custom game after the Y11S4 modernisation.",
+  "How Lower Deck Hallway joins Site Corridor. The plans show no clear door there, so the plans in this guide enter the lower site by Back Stairs, Engine or the soft wall in Emergency Exit.",
+  "Which deck Kitchen Stairs lead to exactly. They sit under the Globe Hallway end of the third deck, and no plan needs more than that.",
+  "Whether each outside opening is a door, a window or a hole in the hull. The plans mark them the same way, so this guide says opening.",
+  "How cleanly the decks break between floors. The plans use hatches first and soft floors as a bonus.",
+  "Ubisoft's esports pages call the lower site Server Room and Engine Room. The bomb stands in the storage room beside the big engine hall."
+ ],
+ "checked": "2026-12-31"
+}

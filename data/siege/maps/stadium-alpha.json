@@ -1,0 +1,4496 @@
+{
+ "schema": "arcminute.siege-map/1",
+ "id": "stadium-alpha",
+ "name": "Stadium Alpha",
+ "about": "Stadium Alpha is a two-floor arena map with rooms that recall Oregon and the old Hereford Base. Four inside staircases link the floors, more than on most maps, while only two hatches open into a bomb room. Rounds are won by controlling stairs and side rooms more than by shooting through ceilings.",
+ "version": "September 2026 modernized version. The layout changes we could confirm come from June 2024",
+ "floors": [
+  {
+   "id": "1F",
+   "name": "First floor",
+   "rooms": [
+    {
+     "name": "Kitchen",
+     "alt": [],
+     "note": "Bomb site under Kids, with a hatch in the ceiling."
+    },
+    {
+     "name": "Dining",
+     "alt": [
+      "Dining Room"
+     ],
+     "note": "Bomb site. Mostly under the outside Bunk Balcony, so no room sits over it."
+    },
+    {
+     "name": "Dining Hallway",
+     "alt": [],
+     "note": "Between Dining, Kids Stairs and Bathroom Hallway."
+    },
+    {
+     "name": "Piano",
+     "alt": [
+      "Piano Room"
+     ],
+     "note": "Bomb site under Target."
+    },
+    {
+     "name": "Living",
+     "alt": [
+      "Living Room"
+     ],
+     "note": "Bomb site under Office and Office Closet, with a hatch in the ceiling."
+    },
+    {
+     "name": "Living Hallway",
+     "alt": [],
+     "note": "Between Living, Kids Stairs and Blue Stairs."
+    },
+    {
+     "name": "Piano Hallway",
+     "alt": [],
+     "note": "Short link between Kitchen and Piano."
+    },
+    {
+     "name": "Bathroom",
+     "alt": [],
+     "note": "Beside Kitchen, behind a soft wall."
+    },
+    {
+     "name": "Bathroom Hallway",
+     "alt": [],
+     "note": "Between Dining Hallway, Yellow Stairs and Classroom Hallway."
+    },
+    {
+     "name": "Classroom",
+     "alt": [],
+     "note": "South room between Lobby and Yellow Stairs."
+    },
+    {
+     "name": "Classroom Hallway",
+     "alt": [],
+     "note": "Between Kitchen, Piano and Classroom."
+    },
+    {
+     "name": "Lobby",
+     "alt": [
+      "Main Entrance"
+     ],
+     "note": "South entrance beside Piano and Armory Stairs."
+    },
+    {
+     "name": "Lockers",
+     "alt": [
+      "Locker Room"
+     ],
+     "note": "Beside Piano and Garage, under Armory."
+    },
+    {
+     "name": "Garage",
+     "alt": [],
+     "note": "Beside Living and Piano."
+    },
+    {
+     "name": "Garage Hallway",
+     "alt": [],
+     "note": "Between Garage, Living and Garage Dock."
+    },
+    {
+     "name": "Garage Dock",
+     "alt": [],
+     "note": "Outside area on the north side."
+    },
+    {
+     "name": "Back Entrance",
+     "alt": [],
+     "note": "North entrance between Kids Stairs and Blue Stairs."
+    }
+   ]
+  },
+  {
+   "id": "2F",
+   "name": "Second floor",
+   "rooms": [
+    {
+     "name": "Kids",
+     "alt": [
+      "Kids Dorm"
+     ],
+     "note": "Bomb site above Kitchen. Hatch in the floor."
+    },
+    {
+     "name": "Bunk",
+     "alt": [
+      "Dorm"
+     ],
+     "note": "Bomb site between Kids, Middle and Yellow Stairs."
+    },
+    {
+     "name": "Target",
+     "alt": [
+      "Target Room"
+     ],
+     "note": "Bomb site above Piano, in the middle of the floor."
+    },
+    {
+     "name": "Office Closet",
+     "alt": [
+      "Closet"
+     ],
+     "note": "Bomb site above Living, beside Office and Target."
+    },
+    {
+     "name": "Office",
+     "alt": [],
+     "note": "Beside Office Closet. Hatch in the floor to Living."
+    },
+    {
+     "name": "Office Hallway",
+     "alt": [],
+     "note": "Between Office, Blue Stairs and Target Balcony."
+    },
+    {
+     "name": "Target Hallway",
+     "alt": [],
+     "note": "East hallway beside Target and Office Closet."
+    },
+    {
+     "name": "Middle",
+     "alt": [],
+     "note": "Small centre link between Kids, Bunk, Target and Master Closet."
+    },
+    {
+     "name": "Master",
+     "alt": [],
+     "note": "South room beside Armory Stairs."
+    },
+    {
+     "name": "Master Hallway",
+     "alt": [],
+     "note": "Between Master, Target and Armory."
+    },
+    {
+     "name": "Master Closet",
+     "alt": [
+      "Closet"
+     ],
+     "note": "Between Middle, Master and Walk In. The plan calls it Closet too."
+    },
+    {
+     "name": "Walk In",
+     "alt": [],
+     "note": "Tiny room above Classroom."
+    },
+    {
+     "name": "Armory",
+     "alt": [],
+     "note": "Above Lockers, with a hatch in the floor and one in the ceiling."
+    },
+    {
+     "name": "Tower",
+     "alt": [],
+     "note": "North room beside Office Hallway and the stairs."
+    },
+    {
+     "name": "Kids Stairs",
+     "alt": [],
+     "note": "Northwest staircase between the two floors, beside Kitchen, Dining and Kids."
+    },
+    {
+     "name": "Blue Stairs",
+     "alt": [],
+     "note": "North staircase between the two floors, beside Living and Office Hallway."
+    },
+    {
+     "name": "Yellow Stairs",
+     "alt": [],
+     "note": "Southwest staircase between the two floors, beside Bunk."
+    },
+    {
+     "name": "Armory Stairs",
+     "alt": [],
+     "note": "Southeast staircase between the two floors, beside Lobby and Master."
+    },
+    {
+     "name": "Bunk Balcony",
+     "alt": [],
+     "note": "Outside, next to Kids, Bunk and Kids Stairs."
+    },
+    {
+     "name": "Yellow Catwalk",
+     "alt": [],
+     "note": "Outside, next to Bunk and Yellow Stairs."
+    },
+    {
+     "name": "Target Balcony",
+     "alt": [],
+     "note": "Outside, next to Target Hallway and Office Hallway."
+    },
+    {
+     "name": "Armory Balcony",
+     "alt": [],
+     "note": "Outside, next to Target Hallway and Armory."
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": "Kitchen",
+   "to": "Kids",
+   "kind": "hatch",
+   "note": "Hatch in the Kids floor."
+  },
+  {
+   "from": "Living",
+   "to": "Office",
+   "kind": "hatch",
+   "note": "Hatch in the Office floor."
+  },
+  {
+   "from": "Lockers",
+   "to": "Armory",
+   "kind": "hatch",
+   "note": "Hatch in the Armory floor."
+  },
+  {
+   "from": "Lockers",
+   "to": "Armory",
+   "kind": "above",
+   "note": "R6Calls marks part of this floor as one that opens a line of sight."
+  },
+  {
+   "from": "Classroom",
+   "to": "Walk In",
+   "kind": "above",
+   "note": "A small marked floor that opens a line of sight."
+  },
+  {
+   "from": "Kitchen",
+   "to": "Kids",
+   "kind": "above",
+   "note": "Kids covers most of Kitchen. The floor is not marked as opening apart from the hatch."
+  },
+  {
+   "from": "Living",
+   "to": "Office Closet",
+   "kind": "above",
+   "note": "The bomb room above Living. The floor is not marked as opening."
+  },
+  {
+   "from": "Piano",
+   "to": "Target",
+   "kind": "above",
+   "note": "Target covers most of Piano. The floor is not marked as opening."
+  },
+  {
+   "from": "Garage",
+   "to": "Target Hallway",
+   "kind": "above",
+   "note": "Target Hallway runs over Garage."
+  },
+  {
+   "from": "Kitchen",
+   "to": "Kids Stairs",
+   "kind": "stairs",
+   "note": "First to second floor beside the site."
+  },
+  {
+   "from": "Kids Stairs",
+   "to": "Kids",
+   "kind": "stairs",
+   "note": "Second floor side."
+  },
+  {
+   "from": "Living Hallway",
+   "to": "Blue Stairs",
+   "kind": "stairs",
+   "note": "First to second floor in the north."
+  },
+  {
+   "from": "Blue Stairs",
+   "to": "Office Hallway",
+   "kind": "stairs",
+   "note": "Second floor side."
+  },
+  {
+   "from": "Bathroom Hallway",
+   "to": "Yellow Stairs",
+   "kind": "stairs",
+   "note": "First to second floor in the southwest."
+  },
+  {
+   "from": "Yellow Stairs",
+   "to": "Bunk",
+   "kind": "stairs",
+   "note": "Second floor side."
+  },
+  {
+   "from": "Lobby",
+   "to": "Armory Stairs",
+   "kind": "stairs",
+   "note": "First to second floor in the southeast."
+  },
+  {
+   "from": "Armory Stairs",
+   "to": "Master",
+   "kind": "stairs",
+   "note": "Second floor side, behind a soft wall."
+  }
+ ],
+ "spawns": [
+  "West Spawn",
+  "East Spawn",
+  "Catwalk",
+  "Basement"
+ ],
+ "sites": [
+  {
+   "id": "stadium-alpha-kitchen-dining",
+   "name": "Kitchen and Dining",
+   "floor": "1F",
+   "rooms": [
+    "Kitchen",
+    "Dining"
+   ],
+   "overview": "Kitchen has the only hatch of the site and five neighbours, while Dining is a narrow room at the edge of the building. Kids Stairs touch both bombs, which makes them the most important staircase of the round. Defenders need to decide early if they hold them or block them.",
+   "key": [
+    "Kids Stairs. They end beside Kitchen and Dining and lead up to Kids.",
+    "Kids, above Kitchen. The hatch gives a gun over the bigger bomb.",
+    "Piano Hallway. A short soft-walled link that brings attackers from Piano to Kitchen.",
+    "Dining Hallway. It is the outer way into Dining and joins Bathroom Hallway.",
+    "Bathroom. It shares a soft wall with Kitchen and hides a flank."
+   ],
+   "attack": {
+    "plan": "Take Kids and the top of Kids Stairs, then open the hatch. A second group works through Bathroom Hallway so that Dining cannot help Kitchen.",
+    "intel": "Drone Kids, Bunk and Kids Stairs. Then look into Bathroom and Piano Hallway, where a defender likes to wait beside the site.",
+    "entry": "Bunk Balcony leads into Kids and Bunk, and it stands right over the outer side of Dining. The second group can use Lobby or Yellow Stairs.",
+    "utility": "Keep one explosive for a shield at the bottom of Kids Stairs. Smoke is useful in Dining because the room is thin and has few hiding places.",
+    "breach": "The Kids hatch and the wall between Dining Hallway and Dining do the most. The wall from Bathroom into Kitchen is a good third choice.",
+    "vertical": "Use the Kids hatch as a window. We could not confirm that the rest of the Kids floor opens, so do not build the round on it.",
+    "flank": "Four staircases mean four flanks. Block Yellow Stairs and watch Blue Stairs when you sit in Kids.",
+    "time": "Kids by 2:00, hatch open by 1:30, ground group ready at 1:10.",
+    "plant": "Plant in Dining when Dining Hallway is yours. Plant in Kitchen when a gun still looks through the hatch.",
+    "post": "After a Dining plant, hold from Dining Hallway and the bottom of Kids Stairs. After a Kitchen plant stay in Kids.",
+    "switch": "If Kids is packed, go to Piano and break into Kitchen through Piano Hallway.",
+    "solo": "Hold the top of Kids Stairs. You block one rotation and can still drop through the hatch late.",
+    "mistakes": [
+     "Walking down Kids Stairs with nobody in Dining Hallway.",
+     "Leaving Bathroom uncleared while you open the Kitchen side.",
+     "All five players going through Kids."
+    ],
+    "counter": [
+     {
+      "if": "They block Kids Stairs",
+      "do": "Leave one player there for noise and use Dining Hallway"
+     },
+     {
+      "if": "The hatch is electrified",
+      "do": "Destroy the claw with a shock drone in Kitchen, or open the Bathroom wall"
+     },
+     {
+      "if": "They hold Kids with three",
+      "do": "Enter Bunk and squeeze them through the soft wall"
+     }
+    ]
+   },
+   "defend": {
+    "plan": "Contest Kids, but keep three players around the bottom of Kids Stairs. The end of the round is a crossfire between Kitchen, Dining and Dining Hallway.",
+    "walls": [
+     {
+      "what": "Kids hatch over Kitchen",
+      "why": "It is the only hole into the site from above",
+      "who": "Kitchen anchor"
+     },
+     {
+      "what": "Dining wall toward Dining Hallway",
+      "why": "It opens the thin bomb room from the side",
+      "who": "Dining anchor"
+     },
+     {
+      "what": "Kitchen wall toward Bathroom",
+      "why": "It covers the anchor's back",
+      "who": "Any player with time"
+     }
+    ],
+    "openings": "Open Kitchen to Dining so the anchors can move without stepping onto Kids Stairs.",
+    "hatches": "Reinforce Kids. The Office hatch is far away and drops into Living, so leave it unless you hold that side too.",
+    "vertical": "After the hatch opens, keep away from the middle of Kitchen. The gun above can only cover what it sees through one square.",
+    "intel": "Cameras at Kids and Bathroom Hallway show which group is the larger one.",
+    "deny": "Dining is small enough for one canister to cover. Kitchen needs a well-timed grenade or a drone.",
+    "area": "Wire or shield Kids Stairs, then trap Dining Hallway.",
+    "roam": "Bunk and Middle are good for a short delay. Come home by Yellow Stairs, not through Kids.",
+    "anchor": "In Dining watch the hallway side with your back to Kitchen. In Kitchen use the Piano Hallway side.",
+    "late": "Hold Kids Stairs from both bomb rooms and send one player to Dining Hallway.",
+    "retake": "Hit Dining from Dining Hallway and Kitchen together. For Kitchen use Piano Hallway and Dining.",
+    "solo": "Play Piano Hallway. You see one side of Kitchen and can leave into Piano when it gets loud.",
+    "mistakes": [
+     "Leaving the hatch for later and dying in Kids with it untouched.",
+     "Two anchors in Dining, one behind the other.",
+     "Nobody hearing Yellow Stairs."
+    ],
+    "adapt": [
+     {
+      "if": "They take Kids fast",
+      "do": "Trap the Bunk Balcony entries and play from Bunk"
+     },
+     {
+      "if": "They come through Dining Hallway",
+      "do": "Move the Bathroom player there"
+     },
+     {
+      "if": "They break Piano Hallway",
+      "do": "Put wall denial or a mirror on that side"
+     },
+     {
+      "if": "They wait for you to leave Kids",
+      "do": "Stay one trade longer."
+     }
+    ]
+   },
+   "ops": {
+    "attack": [
+     {
+      "op": "hibana",
+      "why": "Opens the Kids hatch and keeps pellets for Dining."
+     },
+     {
+      "op": "nomad",
+      "why": "Airjabs stop flanks on two of the four stairs."
+     },
+     {
+      "op": "blitz",
+      "why": "Dining is short, so his flash reaches every corner."
+     },
+     {
+      "op": "twitch",
+      "why": "Drones find the hatch claw and the stairs trap."
+     },
+     {
+      "op": "sens",
+      "why": "A light screen crosses the whole of Dining."
+     },
+     {
+      "op": "ash",
+      "why": "Breaks the shield at the foot of Kids Stairs."
+     }
+    ],
+    "defend": [
+     {
+      "op": "kaid",
+      "why": "One claw protects the hatch and another the Dining wall."
+     },
+     {
+      "op": "smoke",
+      "why": "Dining fills with a single canister."
+     },
+     {
+      "op": "goyo",
+      "why": "A canister on Kids Stairs closes them for a while."
+     },
+     {
+      "op": "clash",
+      "why": "Her anchored shield can block the stairs."
+     },
+     {
+      "op": "mira",
+      "why": "A mirror toward Dining Hallway or Piano Hallway saves a gun."
+     },
+     {
+      "op": "lesion",
+      "why": "Mines on four stairs give early warning."
+     }
+    ]
+   },
+   "audio": [
+    {
+     "hear": "A barricade breaking above the outer side of Dining",
+     "means": "Bunk Balcony is being entered",
+     "do": "Warn Bunk and get ready for a hatch attack."
+    },
+    {
+     "hear": "A breach right beside or above Kitchen",
+     "means": "The Bathroom wall or the Kids hatch is open",
+     "do": "Step to the Dining opening and see which one is open."
+    },
+    {
+     "hear": "Steps under the southwest stairs",
+     "means": "Attackers in Bathroom Hallway",
+     "do": "Hold Dining Hallway from inside Dining."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Which staircase touches both bomb rooms?",
+     "options": [
+      "Yellow Stairs",
+      "Kids Stairs",
+      "Blue Stairs",
+      "Armory Stairs"
+     ],
+     "right": 1,
+     "why": "Kids Stairs end beside Kitchen and Dining."
+    },
+    {
+     "q": "What is mostly above Dining?",
+     "options": [
+      "Kids",
+      "Bunk",
+      "Tower",
+      "An outside balcony"
+     ],
+     "right": 3,
+     "why": "Bunk Balcony covers most of it, so no room lets attackers sit over that bomb."
+    },
+    {
+     "q": "Attackers sit in Piano. Which small area takes them to Kitchen?",
+     "options": [
+      "Piano Hallway",
+      "Living Hallway",
+      "Garage Hallway",
+      "Walk In"
+     ],
+     "right": 0,
+     "why": "Piano Hallway lies between Piano and Kitchen and has a soft wall to Kitchen."
+    },
+    {
+     "q": "You go to Bunk for a delay. Which stairs bring you home without crossing Kids?",
+     "options": [
+      "Blue Stairs",
+      "Armory Stairs",
+      "Yellow Stairs",
+      "Kids Stairs"
+     ],
+     "right": 2,
+     "why": "Yellow Stairs touch Bunk and end in Bathroom Hallway."
+    }
+   ],
+   "sense": [
+    {
+     "side": "attack",
+     "state": "4v3, 1:00 left. The hatch is open and Kids is yours. One teammate is alone in Bathroom Hallway.",
+     "ask": "Where should the defuser go?",
+     "options": [
+      {
+       "do": "Down through the hatch into Kitchen",
+       "good": "The gun above covers the plant",
+       "bad": "The drop can be shot from Dining",
+       "mark": 2
+      },
+      {
+       "do": "Around to Bathroom Hallway and into Dining",
+       "good": "It makes a pair and avoids the hatch",
+       "bad": "The walk by Yellow Stairs takes time",
+       "mark": 3
+      },
+      {
+       "do": "Down Kids Stairs between both bombs",
+       "good": "It is the shortest way",
+       "bad": "Both rooms look at the stairs",
+       "mark": 1
+      }
+     ],
+     "more": "How many defenders are in Dining.",
+     "flip": "If two teammates were in Dining Hallway, planting Dining would be clearly better."
+    },
+    {
+     "side": "defend",
+     "state": "3v3, 0:55 left. Kids is lost and the hatch is open. You are in Dining, one teammate in Kitchen, one in Piano Hallway.",
+     "ask": "How do you move?",
+     "options": [
+      {
+       "do": "Bring the Kitchen player to Dining",
+       "good": "Nobody stands under the hatch",
+       "bad": "Kitchen is only watched from two doors",
+       "mark": 3
+      },
+      {
+       "do": "Send Piano Hallway to Kids by Blue Stairs",
+       "good": "It can remove the hatch gun",
+       "bad": "You defend with two for a while",
+       "mark": 2
+      },
+      {
+       "do": "Stay in place and wait",
+       "good": "Everyone knows his angle",
+       "bad": "The Kitchen player is easy to pin",
+       "mark": 1
+      }
+     ],
+     "more": "Whether anyone is on Kids Stairs.",
+     "flip": "If the hatch were closed, Kitchen would be the safest room."
+    }
+   ],
+   "strategies": [
+    {
+     "id": "stadium-alpha-kitchen-dining-a-sleepover-upstairs",
+     "name": "Sleepover Upstairs",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "ranked",
+     "level": 2,
+     "evidence": "original",
+     "refs": [],
+     "basis": "Our own plan. The Kids hatch and Kids Stairs both lead to this site on the R6Calls plan.",
+     "summary": "Take Kids and Bunk, open the hatch and use Dining Hallway for the plant.",
+     "needs": "Two staircases blocked behind you.",
+     "prep": "Drones look at Kids, Bunk and the bottom of Kids Stairs.",
+     "early": "Three enter by Bunk Balcony, two clear Yellow Stairs and Bathroom Hallway.",
+     "mid": "Open the hatch, then flash Dining Hallway while Kitchen is pinned.",
+     "late": "Plant in Dining with a gun over Kitchen and one on Kids Stairs.",
+     "turns": [
+      {
+       "if": "The hatch is protected by a claw",
+       "do": "Clear it by drone, or open the Dining wall first"
+      },
+      {
+       "if": "Bunk holds a roamer",
+       "do": "Close Middle and trade him before the hatch"
+      }
+     ],
+     "say": [
+      "Hatch open, Kitchen pinned",
+      "Dining Hallway clear, defuser here"
+     ],
+     "mistakes": [
+      "Dropping through the hatch out of impatience.",
+      "Leaving the ground pair without the defuser."
+     ],
+     "beat": "A defender in Bathroom who breaks out behind the ground pair.",
+     "planb": "Break the Bathroom wall and plant Kitchen from there.",
+     "why": "A ranged breacher, a drone player, a stairs lock and a light screen.",
+     "weak": "The upstairs group cannot help quickly once the plant starts.",
+     "good": "Teams that stay in Kitchen under the hatch.",
+     "bans": [
+      {
+       "op": "hibana",
+       "swap": "ace",
+       "change": "Ace throws onto the hatch from the Bunk side"
+      },
+      {
+       "op": "nomad",
+       "swap": "gridlock",
+       "change": "Stingers block Yellow Stairs and Middle"
+      }
+     ],
+     "team": [
+      {
+       "op": "hibana",
+       "role": "breach",
+       "gear": "Claymore",
+       "job": "Open the Kids hatch and later the Dining wall.",
+       "also": "Use the claymore at the top of Kids Stairs.",
+       "prep": "Drone the hatch from Kitchen and look for a claw.",
+       "early": "Enter Kids second and stop beside the hatch.",
+       "mid": "Shoot the hatch and hold Kitchen through it.",
+       "late": "Stay above and call who crosses to Dining.",
+       "say": "Kitchen is pinned from the hatch.",
+       "alt": "ace",
+       "swap": "One canister cracks the hatch, a second one makes sure."
+      },
+      {
+       "op": "twitch",
+       "role": "clear",
+       "gear": "Smoke Grenade",
+       "job": "Destroy the claw and stairs trap by drone.",
+       "also": "Smoke the bottom of Kids Stairs for the plant.",
+       "prep": "Hide a shock drone inside Kitchen.",
+       "early": "Follow Hibana into Kids and stay on the drone.",
+       "mid": "Shock the device under the hatch when she is ready.",
+       "late": "Smoke Kids Stairs so Kitchen cannot swing.",
+       "say": "Claw destroyed, open the hatch now.",
+       "alt": "kali",
+       "swap": "Lance the hatch from above and hold the stairs."
+      },
+      {
+       "op": "zofia",
+       "role": "entry",
+       "gear": "Claymore",
+       "job": "Break Bunk Balcony and clear Bunk.",
+       "also": "Stun Kids before the group enters.",
+       "prep": "Drone Bunk and Middle for a delay player.",
+       "early": "Go in first through the Bunk side.",
+       "mid": "Hold Middle so nobody returns to Kids.",
+       "late": "Walk down Kids Stairs when the plant starts.",
+       "say": "Bunk clear, Middle is watched.",
+       "alt": "finka",
+       "swap": "Boost before the entry and use a stun in Kids."
+      },
+      {
+       "op": "nomad",
+       "role": "flank",
+       "gear": "Breach Charge",
+       "job": "Lock Yellow Stairs after passing them.",
+       "also": "Break the soft Dining wall.",
+       "prep": "Leave a drone in Classroom Hallway.",
+       "early": "Clear Bathroom Hallway together with Sens.",
+       "mid": "Set Airjabs at Yellow Stairs and Bathroom.",
+       "late": "Hold Bathroom Hallway behind the planter.",
+       "say": "Airjab at Bathroom, someone tried it.",
+       "alt": "gridlock",
+       "swap": "Stingers on the same two places give more time."
+      },
+      {
+       "op": "sens",
+       "role": "support",
+       "gear": "Hard Breach Charge",
+       "job": "Carry the defuser and hide the Dining plant.",
+       "also": "Open the reinforced Dining wall if needed.",
+       "prep": "Drone Dining Hallway and the wall beside it.",
+       "early": "Walk behind Nomad through Bathroom Hallway.",
+       "mid": "Wait for the hatch, then enter Dining.",
+       "late": "Roll a screen along Dining and plant.",
+       "say": "Screen in Dining, planting now.",
+       "alt": "capitao",
+       "swap": "Smoke bolts cover the Kitchen side of the room."
+      }
+     ]
+    },
+    {
+     "id": "stadium-alpha-kitchen-dining-a-side-order",
+     "name": "Side Order",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "coordinated",
+     "level": 3,
+     "evidence": "original",
+     "refs": [],
+     "basis": "Our own plan. Piano Hallway and Bathroom each share a soft wall with Kitchen on the R6Calls plan.",
+     "summary": "Forget the upper floor. Break into Kitchen from Piano Hallway and Bathroom and trap Dining in its corner.",
+     "needs": "Both soft walls checked for reinforcement by drone.",
+     "prep": "Drones study the two walls and count players in Piano.",
+     "early": "Two clear Piano from Lobby, two clear Bathroom Hallway. One guards Living Hallway.",
+     "mid": "Open both walls together and shoot across Kitchen for a few seconds.",
+     "late": "Take Kitchen, close the Dining side and plant.",
+     "turns": [
+      {
+       "if": "Piano is defended hard",
+       "do": "Turn it into noise and use Bathroom with three"
+      },
+      {
+       "if": "Kitchen empties",
+       "do": "Block Dining and plant right away"
+      }
+     ],
+     "say": [
+      "Bathroom wall and hallway wall, now",
+      "Kitchen ours, Dining is smoked"
+     ],
+     "mistakes": [
+      "Shooting across Kitchen after the first teammate enters.",
+      "Leaving Kids Stairs without any gun."
+     ],
+     "beat": "Players above who drop the Kids hatch behind the planter.",
+     "planb": "Put both pairs in Bathroom Hallway and attack Dining.",
+     "why": "One quiet cutter, one fast charge and tools that hold doors.",
+     "weak": "Kids stays with the defenders for the whole round.",
+     "good": "Teams that send three players upstairs.",
+     "bans": [
+      {
+       "op": "maverick",
+       "swap": "thermite",
+       "change": "Thermite opens the reinforced side loudly"
+      },
+      {
+       "op": "rauora",
+       "swap": "osa",
+       "change": "Osa's shield holds the Dining opening"
+      }
+     ],
+     "team": [
+      {
+       "op": "maverick",
+       "role": "breach",
+       "gear": "Claymore",
+       "job": "Cut the Piano Hallway wall if it is reinforced.",
+       "also": "Leave a claymore in Piano behind you.",
+       "prep": "Drone Piano Hallway for wire and batteries.",
+       "early": "Clear Piano after Blackbeard and hold Lobby.",
+       "mid": "Cut a line first, then a doorway.",
+       "late": "Hold Kids Stairs from the new doorway.",
+       "say": "Hallway wall is cut, line is open.",
+       "alt": "thermite",
+       "swap": "Use one charge and flash through the opening."
+      },
+      {
+       "op": "blackbeard",
+       "role": "entry",
+       "gear": "Claymore",
+       "job": "Lead through Lobby and Piano with the shield.",
+       "also": "Break the hallway wall with the shield if it is soft.",
+       "prep": "Drone Piano for the anchor of that side.",
+       "early": "Take the first fight in Piano.",
+       "mid": "Peek Kitchen through the opening behind the shield.",
+       "late": "Enter Kitchen and face Dining during the plant.",
+       "say": "Piano clear, one in the hallway.",
+       "alt": "ash",
+       "swap": "Break soft walls from range and enter faster."
+      },
+      {
+       "op": "buck",
+       "role": "second",
+       "gear": "Claymore",
+       "job": "Open the Bathroom wall with shells.",
+       "also": "Claymore Bathroom Hallway before you open.",
+       "prep": "Drone Bathroom for a hiding player.",
+       "early": "Clear Yellow Stairs and Bathroom with Rauora behind.",
+       "mid": "Shoot the wall open on the count.",
+       "late": "Cover the planter from Bathroom and Bathroom Hallway.",
+       "say": "Bathroom wall open, I see the hatch.",
+       "alt": "sledge",
+       "swap": "The hammer opens the wall in one hit."
+      },
+      {
+       "op": "rauora",
+       "role": "support",
+       "gear": "Smoke Grenade",
+       "job": "Close the Kids Stairs doorway into Kitchen.",
+       "also": "Smoke the opening to Dining for the plant.",
+       "prep": "Drone Dining and its opening to Kitchen.",
+       "early": "Stay behind Buck with the defuser.",
+       "mid": "Fire a panel into the Kids Stairs doorway.",
+       "late": "Plant in Kitchen beside Bathroom and stay low.",
+       "say": "Panel on the stairs, planting by Bathroom.",
+       "alt": "montagne",
+       "swap": "Stand in the Dining opening with the shield extended."
+      },
+      {
+       "op": "dokkaebi",
+       "role": "intel",
+       "gear": "Smoke Grenade",
+       "job": "Block help from Living Hallway for the breachers.",
+       "also": "Send a payload to the Dining anchor.",
+       "prep": "Leave a drone in Living Hallway.",
+       "early": "Hold Living Hallway from Piano while they open walls.",
+       "mid": "Send the payload as both walls open.",
+       "late": "Watch the Kids hatch from the edge of Kitchen.",
+       "say": "Payload in Dining, he is moving.",
+       "alt": "zero",
+       "swap": "A camera in Living Hallway frees you to move."
+      }
+     ]
+    },
+    {
+     "id": "stadium-alpha-kitchen-dining-a-four-stairs-down",
+     "name": "Four Stairs Down",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "beginner",
+     "level": 1,
+     "evidence": "original",
+     "refs": [],
+     "basis": "Our own plan. All four staircases are on the R6Calls plan, and Kids Stairs and Yellow Stairs lead toward this site.",
+     "summary": "Clear the second floor together, then come down Kids Stairs and Yellow Stairs on one count.",
+     "needs": "A guard at the top who stops anyone returning.",
+     "prep": "Drones wait at the bottom of both stairs.",
+     "early": "Five players clear Kids, Bunk and Middle. Nobody goes down alone.",
+     "mid": "Two take Yellow Stairs, two take Kids Stairs, one stays above.",
+     "late": "Flash, enter Dining from both sides and plant there.",
+     "turns": [
+      {
+       "if": "Kids Stairs are blocked",
+       "do": "That pair opens the hatch and shoots from above"
+      },
+      {
+       "if": "Dining is empty",
+       "do": "Plant and leave one gun on Kitchen"
+      }
+     ],
+     "say": [
+      "Both stairs ready, on three",
+      "Dining clear, plant here"
+     ],
+     "mistakes": [
+      "Clearing Office and Armory when time is short.",
+      "Flashing your own pair at the bottom."
+     ],
+     "beat": "Wire, fire and one gun on each staircase.",
+     "planb": "Use the hatch with everyone and plant Kitchen.",
+     "why": "A shield, frags, a scan and an easy hatch charge.",
+     "weak": "The first floor is unknown until you arrive.",
+     "good": "Teams with roamers upstairs.",
+     "bans": [
+      {
+       "op": "montagne",
+       "swap": "blitz",
+       "change": "Blitz comes down faster and flashes the corner"
+      },
+      {
+       "op": "lion",
+       "swap": "iana",
+       "change": "The hologram checks each staircase"
+      }
+     ],
+     "team": [
+      {
+       "op": "montagne",
+       "role": "entry",
+       "gear": "Hard Breach Charge",
+       "job": "Lead down Kids Stairs with the shield.",
+       "also": "Carry the hatch charge for the second plan.",
+       "prep": "Drone the bottom of Kids Stairs.",
+       "early": "Walk first through Kids and Bunk.",
+       "mid": "Extend on the last step and face Kitchen.",
+       "late": "Stand between Kitchen and the planter.",
+       "say": "Shield down, Kitchen has one.",
+       "alt": "blitz",
+       "swap": "Go fast behind a flash and stop at the bottom."
+      },
+      {
+       "op": "sledge",
+       "role": "second",
+       "gear": "Frag Grenade",
+       "job": "Break cover at the stairs and in Kitchen.",
+       "also": "Hammer the Dining wall for the other pair.",
+       "prep": "Drone Kids for a shield or trap.",
+       "early": "Clear Kids behind the shield and check Middle.",
+       "mid": "Throw a frag past Montagne into Kitchen.",
+       "late": "Trade for him and hold the opening.",
+       "say": "Frag into Kitchen, then push.",
+       "alt": "finka",
+       "swap": "Boost both pairs and throw the frag."
+      },
+      {
+       "op": "lion",
+       "role": "intel",
+       "gear": "Stun Grenade",
+       "job": "Scan when both pairs reach the bottom.",
+       "also": "Flash Dining from Dining Hallway.",
+       "prep": "Leave a drone in Bathroom Hallway.",
+       "early": "Clear Middle and take Yellow Stairs.",
+       "mid": "Scan, then flash the hallway beside Dining.",
+       "late": "Watch Bathroom while Glaz plants in Dining.",
+       "say": "Bottom of Yellow, scanning now.",
+       "alt": "iana",
+       "swap": "The hologram walks down first and shows the traps."
+      },
+      {
+       "op": "glaz",
+       "role": "support",
+       "gear": "Smoke Grenade",
+       "job": "Carry the defuser down Yellow Stairs.",
+       "also": "Shoot anyone who crosses the smoke.",
+       "prep": "Drone Dining Hallway for a shield.",
+       "early": "Clear Bunk and keep behind Lion.",
+       "mid": "Smoke the Kitchen side of Dining.",
+       "late": "Plant near Dining Hallway in the smoke.",
+       "say": "Smoke is down, nobody crosses.",
+       "alt": "deimos",
+       "swap": "Track the Dining anchor before planting."
+      },
+      {
+       "op": "jackal",
+       "role": "flank",
+       "gear": "Claymore",
+       "job": "Hold the second floor against returning players.",
+       "also": "Track roamers from Office to Armory.",
+       "prep": "Drone Office Hallway and Target for roamers.",
+       "early": "Scan prints in Middle and follow the freshest.",
+       "mid": "Claymore the top of Yellow Stairs.",
+       "late": "Come down Kids Stairs after the plant.",
+       "say": "Prints lead to Target, he is up here.",
+       "alt": "nomad",
+       "swap": "Airjabs at Middle and Kids Stairs hold the floor."
+      }
+     ]
+    },
+    {
+     "id": "stadium-alpha-kitchen-dining-d-stairwell-tax",
+     "name": "Stairwell Tax",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "ranked",
+     "level": 2,
+     "evidence": "original",
+     "refs": [],
+     "basis": "Our own plan. Kids Stairs touch both bombs and Kids on the R6Calls plan, so the defence is built around them.",
+     "summary": "Make Kids Stairs the most expensive place on the map and protect the hatch above Kitchen.",
+     "needs": "The hatch safe before anyone goes to Bunk.",
+     "prep": "Reinforce the hatch and the Dining wall. Open Kitchen to Dining. Load the stairs with fire and wire.",
+     "early": "Two delay in Kids and Bunk. Three stay below.",
+     "mid": "The upstairs pair leaves by Yellow Stairs and joins Dining Hallway.",
+     "late": "Fire on the stairs and a crossfire on the plant.",
+     "turns": [
+      {
+       "if": "They skip the stairs for Dining Hallway",
+       "do": "The returning pair is already behind them"
+      },
+      {
+       "if": "The hatch opens",
+       "do": "Everyone leaves the middle of Kitchen"
+      }
+     ],
+     "say": [
+      "Stairs burning, look at the hallway",
+      "Coming down Yellow, two of us"
+     ],
+     "mistakes": [
+      "Wasting the stair fire on one drone.",
+      "Coming down Kids Stairs through your own traps."
+     ],
+     "beat": "An attack through Piano Hallway that never sees the stairs.",
+     "planb": "Hold Dining with three and let Kitchen be the open room.",
+     "why": "Hatch denial, fire, slowing tools and a quick pair.",
+     "weak": "Piano has no guard.",
+     "good": "Hatch and stairs attacks.",
+     "bans": [
+      {
+       "op": "kaid",
+       "swap": "mute",
+       "change": "Jammers on the hatch and stairs also stop drones"
+      },
+      {
+       "op": "goyo",
+       "swap": "tachanka",
+       "change": "He burns the stairs by hand"
+      }
+     ],
+     "team": [
+      {
+       "op": "kaid",
+       "role": "support",
+       "gear": "Barbed Wire",
+       "job": "Electrify the Kids hatch and the Dining wall.",
+       "also": "Wire Kids Stairs at the bottom.",
+       "prep": "Place claws where Kitchen drones cannot see them.",
+       "early": "Hold Kitchen from the Piano Hallway side.",
+       "mid": "Shoot a drone that looks for the claw.",
+       "late": "Hold Kids Stairs from Kitchen after the fire ends.",
+       "say": "Hatch claw is still working.",
+       "alt": "mute",
+       "swap": "A jammer below the hatch and one at the stairs."
+      },
+      {
+       "op": "goyo",
+       "role": "deny",
+       "gear": "Impact Grenade",
+       "job": "Burn Kids Stairs and the Dining plant.",
+       "also": "Open the wall between the bombs.",
+       "prep": "Hide one canister on the stairs and one in Dining.",
+       "early": "Stay in Dining away from the hallway wall.",
+       "mid": "Shoot the stair canister when two come down.",
+       "late": "Keep the Dining canister for the defuser.",
+       "say": "Fire on the stairs, wait for it.",
+       "alt": "tachanka",
+       "swap": "Launch grenades from Dining at both places."
+      },
+      {
+       "op": "ela",
+       "role": "shallow",
+       "gear": "Impact Grenade",
+       "job": "Delay Kids with mines at the balcony.",
+       "also": "Trap Yellow Stairs on the way down.",
+       "prep": "Mines beside the Bunk Balcony entries.",
+       "early": "Wait in Bunk near Yellow Stairs.",
+       "mid": "Shoot the stunned player and leave.",
+       "late": "Hold Bathroom Hallway from the stairs.",
+       "say": "Kids mine popped, leaving by Yellow.",
+       "alt": "fenrir",
+       "swap": "Switch on the mine at the entry they choose."
+      },
+      {
+       "op": "vigil",
+       "role": "roam",
+       "gear": "Bulletproof Camera",
+       "job": "Support the delay from Middle and leave with Ela.",
+       "also": "Put a camera on Bathroom Hallway.",
+       "prep": "Open no walls, just learn the way back.",
+       "early": "Hold Middle and trade for Ela.",
+       "mid": "Leave with her by Yellow Stairs.",
+       "late": "Swing Dining Hallway during the plant.",
+       "say": "Two in Kids, we are leaving.",
+       "alt": "alibi",
+       "swap": "Holograms in Middle give the same few seconds."
+      },
+      {
+       "op": "rook",
+       "role": "anchor",
+       "gear": "Nitro Cell",
+       "job": "Hold Dining and give armor to everyone.",
+       "also": "Nitro the wall side in Dining Hallway.",
+       "prep": "Armor first, then reinforce the Dining wall.",
+       "early": "Watch Dining Hallway from inside the bomb room.",
+       "mid": "Move to Kitchen if the wall is opened.",
+       "late": "Nitro the planter through the opening.",
+       "say": "Armor is beside the Dining opening.",
+       "alt": "doc",
+       "swap": "Heal the delay pair and hold Dining."
+      }
+     ]
+    },
+    {
+     "id": "stadium-alpha-kitchen-dining-d-head-chef",
+     "name": "Head Chef",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "coordinated",
+     "level": 3,
+     "evidence": "original",
+     "refs": [],
+     "basis": "Our own plan. Piano, Bathroom and Classroom Hallway surround Kitchen on the R6Calls plan and can serve as an outer ring.",
+     "summary": "Hold the rooms around the bombs, not the bombs. Attackers find an empty Kitchen with guns on every door.",
+     "needs": "Good voice and no hero plays.",
+     "prep": "Reinforce the hatch. Mirror from Piano Hallway into Kitchen. Leave both bomb rooms free of players.",
+     "early": "One in Kids, one in Bathroom, one in Piano Hallway, two near Dining Hallway.",
+     "mid": "Kids drops back through Kids Stairs into the ring.",
+     "late": "Stop the first plant, call the direction and swing from two rooms.",
+     "turns": [
+      {
+       "if": "Bathroom is lost",
+       "do": "The mirror player holds the wall opening"
+      },
+      {
+       "if": "They stay in Kids forever",
+       "do": "Dining Hallway climbs Yellow Stairs behind them"
+      }
+     ],
+     "say": [
+      "Kitchen is empty, let them in",
+      "Planter by the hatch, swing Piano and Dining"
+     ],
+     "mistakes": [
+      "Peeking before the plant.",
+      "Two ring players leaving at the same time."
+     ],
+     "beat": "Teams that clear Bathroom and Piano before touching the site.",
+     "planb": "Collapse into Dining and play a tight hold.",
+     "why": "A mirror, a plant stopper, a sensor and players who can hold a side room alone.",
+     "weak": "Every ring player is alone at first.",
+     "good": "Teams that rush the bomb after opening the hatch.",
+     "bans": [
+      {
+       "op": "mira",
+       "swap": "azami",
+       "change": "A barrier with a gap gives cover on the same line"
+      },
+      {
+       "op": "echo",
+       "swap": "maestro",
+       "change": "Evil Eyes punish the planter from Kitchen's corners"
+      }
+     ],
+     "team": [
+      {
+       "op": "mira",
+       "role": "anchor",
+       "gear": "Proximity Alarm",
+       "job": "Watch Kitchen from Piano Hallway through a mirror.",
+       "also": "Alarm in Piano to protect your back.",
+       "prep": "Place the mirror in the Piano Hallway wall.",
+       "early": "Stay beside the mirror and listen to Piano.",
+       "mid": "Call each step inside Kitchen and stay hidden.",
+       "late": "Drop the glass and shoot the planter.",
+       "say": "One planting under the hatch.",
+       "alt": "azami",
+       "swap": "Leave a head-high gap between two barriers."
+      },
+      {
+       "op": "echo",
+       "role": "deny",
+       "gear": "Deployable Shield",
+       "job": "Stop plants in both bomb rooms.",
+       "also": "Shield Dining Hallway for the partner.",
+       "prep": "One Yokai in Kitchen and one in Dining.",
+       "early": "Sit in Dining Hallway behind the shield.",
+       "mid": "Follow the defuser with the closest drone.",
+       "late": "Burst the planter and name the room.",
+       "say": "Stopped in Kitchen, swing.",
+       "alt": "maestro",
+       "swap": "One Eye per room and a laser on the planter."
+      },
+      {
+       "op": "pulse",
+       "role": "flex",
+       "gear": "Nitro Cell",
+       "job": "Read the hatch and Bathroom wall.",
+       "also": "Nitro through the Bathroom wall.",
+       "prep": "Reinforce the hatch, then go to Bathroom.",
+       "early": "Scan toward Bathroom Hallway from Bathroom.",
+       "mid": "Leave when two come close and warn the ring.",
+       "late": "Swing Kitchen through the soft wall.",
+       "say": "Two at the hatch, one dropping.",
+       "alt": "solis",
+       "swap": "Scan the breach tool above the hatch."
+      },
+      {
+       "op": "oryx",
+       "role": "roam",
+       "gear": "Barbed Wire",
+       "job": "Delay in Kids and return fast.",
+       "also": "Wire the top of Kids Stairs.",
+       "prep": "Wire the stairs, then wait in Kids.",
+       "early": "Fight one duel at the balcony entry.",
+       "mid": "Run down before the hatch is opened.",
+       "late": "Dash into Kitchen with the swing.",
+       "say": "Down the stairs, they own Kids.",
+       "alt": "jager",
+       "swap": "Hold Kids with a rifle and an ADS near the hatch."
+      },
+      {
+       "op": "warden",
+       "role": "anchor2",
+       "gear": "Observation Blocker",
+       "job": "Hold Dining Hallway and see through smoke.",
+       "also": "Block the drone's view of the shield.",
+       "prep": "Reinforce Dining toward the hallway and leave the room.",
+       "early": "Watch Bathroom Hallway beside the shield.",
+       "mid": "Use the glasses if smoke covers Dining.",
+       "late": "Swing Dining when Echo calls it.",
+       "say": "Smoke in Dining, he is on the left.",
+       "alt": "rook",
+       "swap": "Armor for the ring players before the start."
+      }
+     ]
+    },
+    {
+     "id": "stadium-alpha-kitchen-dining-d-table-for-five",
+     "name": "Table for Five",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "beginner",
+     "level": 1,
+     "evidence": "original",
+     "refs": [],
+     "basis": "Our own plan. Kitchen and Dining share a soft wall on the R6Calls plan, so one opening makes the defence simple.",
+     "summary": "Close the hatch, open the wall between the bombs and defend from the ground with all five.",
+     "needs": "Traps on the stairs and in the hallway.",
+     "prep": "Reinforce the hatch, Dining Hallway and Bathroom walls. Open Kitchen to Dining.",
+     "early": "Two in Kitchen, two in Dining, one in Piano Hallway.",
+     "mid": "The pair that is attacked holds, the other pair watches its back.",
+     "late": "Everybody moves to the side with fewer holes.",
+     "turns": [
+      {
+       "if": "The hatch opens",
+       "do": "Both Kitchen players step into Dining"
+      },
+      {
+       "if": "Piano Hallway is entered",
+       "do": "That player walks into Kitchen"
+      }
+     ],
+     "say": [
+      "Stairs trap, one on it",
+      "Hatch open, come to Dining"
+     ],
+     "mistakes": [
+      "Going up to Kids for a look.",
+      "Four players in Dining at the start."
+     ],
+     "beat": "Fire or frags into Dining when everyone is there.",
+     "planb": "Leave by Dining Hallway and Bathroom Hallway and return.",
+     "why": "Clear traps, a shield, grenade cover and quick healing.",
+     "weak": "The enemy can prepare in peace.",
+     "good": "Attacks down one staircase.",
+     "bans": [
+      {
+       "op": "clash",
+       "swap": "aruni",
+       "change": "Gates on both stairs doors replace the shield"
+      },
+      {
+       "op": "kapkan",
+       "swap": "lesion",
+       "change": "Mines cover stairs and hallway"
+      }
+     ],
+     "team": [
+      {
+       "op": "clash",
+       "role": "area",
+       "gear": "Barbed Wire",
+       "job": "Block Kids Stairs with the anchored shield.",
+       "also": "Wire Dining Hallway near the door.",
+       "prep": "Choose a spot at the bottom of the stairs.",
+       "early": "Anchor the shield and wait in Kitchen.",
+       "mid": "Shock people on the stairs and call numbers.",
+       "late": "Carry the shield to Dining if needed.",
+       "say": "Three on Kids Stairs, slowed.",
+       "alt": "aruni",
+       "swap": "Gates at the stairs and Piano Hallway door."
+      },
+      {
+       "op": "kapkan",
+       "role": "flex",
+       "gear": "Bulletproof Camera",
+       "job": "Trap Dining Hallway, Bathroom and Piano Hallway.",
+       "also": "Camera facing Bathroom Hallway.",
+       "prep": "One trap per door, low on the frame.",
+       "early": "Hold Piano Hallway near Kitchen and hear the traps.",
+       "mid": "Shoot after the bang and go back.",
+       "late": "Hold Kitchen from the Dining opening.",
+       "say": "Trap at Dining Hallway, one hurt.",
+       "alt": "lesion",
+       "swap": "Throw mines at the same doors and add more later."
+      },
+      {
+       "op": "thunderbird",
+       "role": "support",
+       "gear": "Barbed Wire",
+       "job": "Heal both pairs from the shared opening.",
+       "also": "Wire the bottom of Kids Stairs.",
+       "prep": "Place stations in both rooms near the wall.",
+       "early": "Hold Kitchen on the Dining side.",
+       "mid": "Move behind a station when hurt.",
+       "late": "Stay at the opening and trade.",
+       "say": "Station by the opening is ready.",
+       "alt": "doc",
+       "swap": "Use the monitor on the pair in trouble."
+      },
+      {
+       "op": "jager",
+       "role": "anchor",
+       "gear": "Observation Blocker",
+       "job": "Stop grenades thrown into Dining or through the hatch.",
+       "also": "Block a drone view of the ADS.",
+       "prep": "One ADS in Dining and one under the hatch.",
+       "early": "Hold Dining and watch the hallway wall.",
+       "mid": "Call when an ADS has been used.",
+       "late": "Hold the bomb from the Kitchen opening.",
+       "say": "ADS in Dining caught a frag.",
+       "alt": "wamai",
+       "swap": "Magnets on the Dining ceiling."
+      },
+      {
+       "op": "smoke",
+       "role": "deny",
+       "gear": "Deployable Shield",
+       "job": "Gas Dining and the stairs at the end.",
+       "also": "Shield the opening between the rooms.",
+       "prep": "Reinforce the hatch above Kitchen before anything else.",
+       "early": "Hold Dining with the shotgun near Jäger.",
+       "mid": "Gas Dining Hallway if they group there.",
+       "late": "Keep one canister for the last twenty seconds.",
+       "say": "Last gas on Dining, hold on.",
+       "alt": "tachanka",
+       "swap": "Fire grenades cover the same two places."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "stadium-alpha-piano-living",
+   "name": "Piano and Living",
+   "floor": "1F",
+   "rooms": [
+    "Piano",
+    "Living"
+   ],
+   "overview": "Piano and Living are neighbours in the east half, with Garage touching both. Living has the Office hatch above it, and Piano has many ground doors. The attackers usually need Garage or Lobby, because height gives them just one square into the site.",
+   "key": [
+    "Garage. It touches Living through a soft wall and also reaches Piano.",
+    "Office, above Living. Its hatch is the only hole into the site from above.",
+    "Lobby and Classroom Hallway. They meet at the south side of Piano.",
+    "Living Hallway. It joins Living to Kids Stairs and Blue Stairs.",
+    "Lockers. It lies beside Piano and Garage, and Armory above it has a floor that opens."
+   ],
+   "attack": {
+    "plan": "Squeeze Living from Garage and the Office hatch while Lobby keeps Piano busy. If the defenders give Garage early, both bombs are open to one push.",
+    "intel": "Drone Garage, Lockers and Office. A last drone in Living Hallway shows who will swing late.",
+    "entry": "Garage Hallway from the north side and Lobby from the south side are the two natural starts. Target Balcony leads to Office by the upper hallway.",
+    "utility": "Bring something for shields in Living Hallway and for traps in Lockers. The planter needs smoke in Piano, since the room has many doors.",
+    "breach": "The Garage wall into Living is worth a hard breach. The Lobby wall into Piano is the second one.",
+    "vertical": "The Office hatch gives a gun over Living. Armory can be opened over Lockers to remove a defender there. Do not expect to shoot into Piano from Target.",
+    "flank": "Kids Stairs and Blue Stairs both end near Living Hallway. Block one and watch the other.",
+    "time": "Garage and Lockers by 1:55, Office by 1:45, first breach at 1:15.",
+    "plant": "Plant in Living on the Garage side or in Piano on the Lobby side. Choose the bomb next to the wall you opened.",
+    "post": "Hold from Garage. It sees Living through the wall and is close to Piano.",
+    "switch": "If Garage is lost, take Piano Hallway from Kitchen and come in from the west.",
+    "solo": "Hold Garage. Half of the defence has to look at you.",
+    "mistakes": [
+     "Clearing Target for a floor that may not open.",
+     "Breaching from Garage without checking Lockers.",
+     "Planting in the middle of Piano with four doors open."
+    ],
+    "counter": [
+     {
+      "if": "They play in Garage with two",
+      "do": "Attack from Garage Hallway and Lockers together"
+     },
+     {
+      "if": "They block Living Hallway",
+      "do": "Leave it and use the hatch"
+     },
+     {
+      "if": "They hold Office",
+      "do": "Climb Blue Stairs behind the balcony pair"
+     }
+    ]
+   },
+   "defend": {
+    "plan": "Keep Garage as long as you can and use Living Hallway as the back door. Living and Piano support each other if the wall between them is open.",
+    "walls": [
+     {
+      "what": "Garage wall into Living",
+      "why": "It is the longest line at the bomb",
+      "who": "Living anchor"
+     },
+     {
+      "what": "Lobby wall into Piano",
+      "why": "It opens the south side with a wide view",
+      "who": "Piano anchor"
+     },
+     {
+      "what": "Office hatch into Living",
+      "why": "It is the only hole above the site",
+      "who": "Any helper"
+     },
+     {
+      "what": "Blue Stairs wall into Living",
+      "why": "It stops a surprise from the north",
+      "who": "Late reinforcement"
+     }
+    ],
+    "openings": "Open Piano to Living near the middle. It turns two rooms with many doors into one with fewer blind spots.",
+    "hatches": "Reinforce Office first. The Armory hatch only matters if you hold Lockers.",
+    "vertical": "After Office falls, do not sit below its hatch. If you play Lockers, listen for the floor of Armory.",
+    "intel": "Watch Garage Hallway and Lobby. Those two cameras cover most real attacks.",
+    "deny": "Piano has the more open plant. Use fire or a drone there and guns in Living.",
+    "area": "Slow Lobby and Lockers. Living Hallway should be watched by a player, because your own roamers use it.",
+    "roam": "Target and Office are close to Blue Stairs. That is far enough.",
+    "anchor": "Hold Living from the hallway side and Piano from the Piano Hallway side.",
+    "late": "Stand on the west side, in Living Hallway and Piano Hallway, and look east.",
+    "retake": "Enter from both west hallways at once. The attackers are often in Garage and looking the wrong way.",
+    "solo": "Play Lockers for thirty seconds, then go home through Piano.",
+    "mistakes": [
+     "Giving Garage away without a trap.",
+     "Two players in Office with the hatch still open.",
+     "Closing the wall between the bombs."
+    ],
+    "adapt": [
+     {
+      "if": "They always breach Garage",
+      "do": "Put wall denial there and hold Garage Hallway from Living"
+     },
+     {
+      "if": "They come by Lobby",
+      "do": "Trap the door and move one anchor to Classroom Hallway"
+     },
+     {
+      "if": "They drop the hatch",
+      "do": "Leave Living empty and shoot the drop"
+     },
+     {
+      "if": "They attack from Kitchen",
+      "do": "Bring the Living Hallway player across."
+     }
+    ]
+   },
+   "ops": {
+    "attack": [
+     {
+      "op": "thermite",
+      "why": "The Garage wall is long and deserves a big opening."
+     },
+     {
+      "op": "maverick",
+      "why": "Lines low in the Garage wall surprise an anchor."
+     },
+     {
+      "op": "thatcher",
+      "why": "Turns off denial on the wall from inside Garage."
+     },
+     {
+      "op": "kali",
+      "why": "The Garage line and the hatch suit her rifle."
+     },
+     {
+      "op": "deimos",
+      "why": "Tracks the anchor who moves between the two rooms."
+     },
+     {
+      "op": "grim",
+      "why": "Bees in Piano show which door they hold."
+     }
+    ],
+    "defend": [
+     {
+      "op": "bandit",
+      "why": "Garage is his wall on this site."
+     },
+     {
+      "op": "castle",
+      "why": "Panels take away one of the many Piano doors."
+     },
+     {
+      "op": "tachanka",
+      "why": "Fire covers the open middle of Piano."
+     },
+     {
+      "op": "valkyrie",
+      "why": "Cameras in Garage Hallway and Lobby."
+     },
+     {
+      "op": "caveira",
+      "why": "Lockers and Garage are good for a quiet hunter."
+     },
+     {
+      "op": "denari",
+      "why": "Laser links work across Living Hallway and Lobby."
+     }
+    ]
+   },
+   "audio": [
+    {
+     "hear": "A door breaking on the north side by the dock",
+     "means": "Attackers go to Garage Hallway",
+     "do": "Garage should decide now if it stays."
+    },
+    {
+     "hear": "Running steps on the upper east side",
+     "means": "Players run toward Office or Armory",
+     "do": "Get off the hatch line in Living."
+    },
+    {
+     "hear": "A quiet hiss on the Garage side",
+     "means": "A torch or a charge on the Living wall",
+     "do": "Clear the line and check your denial."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Which room lets attackers threaten both bombs from one place?",
+     "options": [
+      "Classroom",
+      "Tower",
+      "Garage",
+      "Dining"
+     ],
+     "right": 2,
+     "why": "Garage touches Living by a soft wall and also borders Piano."
+    },
+    {
+     "q": "From where can attackers look down into Living?",
+     "options": [
+      "Target",
+      "Office, through a hatch",
+      "Kids, through a hatch",
+      "Armory"
+     ],
+     "right": 1,
+     "why": "The Office hatch drops into Living. The Kids hatch belongs to Kitchen."
+    },
+    {
+     "q": "A defender hides in Lockers. Which upper room can be opened over him?",
+     "options": [
+      "Tower",
+      "Bunk",
+      "Office",
+      "Armory"
+     ],
+     "right": 3,
+     "why": "Part of the Armory floor is marked as opening, and it has a hatch."
+    },
+    {
+     "q": "Why hold Living from the hallway side?",
+     "options": [
+      "It is close to both north stairs and away from Garage",
+      "It has a hatch to escape",
+      "It sees Lobby",
+      "It is outside"
+     ],
+     "right": 0,
+     "why": "Living Hallway leads to Blue Stairs and Kids Stairs and lies opposite Garage."
+    }
+   ],
+   "sense": [
+    {
+     "side": "attack",
+     "state": "4v3, 1:05 left. The Garage wall is open. One defender is in Living Hallway, two are in Piano.",
+     "ask": "What next?",
+     "options": [
+      {
+       "do": "Hold the wall and plant Living behind smoke",
+       "good": "Garage covers the planter",
+       "bad": "Piano can swing through the inner opening",
+       "mark": 3
+      },
+      {
+       "do": "Pinch Piano from Garage and Lobby",
+       "good": "It may win the round before the plant",
+       "bad": "Two defenders know you are coming",
+       "mark": 2
+      },
+      {
+       "do": "Go upstairs and open the hatch too",
+       "good": "It adds one more angle",
+       "bad": "The clock and the noise help them",
+       "mark": 0
+      }
+     ],
+     "more": "Whether Lobby still has a teammate.",
+     "flip": "If nobody were in Lobby, pushing Piano would be much worse."
+    },
+    {
+     "side": "defend",
+     "state": "4v4, 1:35 left. Garage is lost. The wall still has a battery. You are in Piano.",
+     "ask": "What is the best reaction?",
+     "options": [
+      {
+       "do": "Stay, keep the opening and wait for the breach",
+       "good": "The denial may waste their tools",
+       "bad": "They can choose to come by Lobby",
+       "mark": 2
+      },
+      {
+       "do": "Swing Garage from Lockers while they breach",
+       "good": "They face the wall",
+       "bad": "You leave Piano with one gun less",
+       "mark": 2
+      },
+      {
+       "do": "Take Office and drop behind them",
+       "good": "It would surprise them",
+       "bad": "It is a long walk away from the bombs",
+       "mark": 1
+      }
+     ],
+     "more": "Whether they have a drone near the battery.",
+     "flip": "If the wall were already open, swinging Lockers would come too late."
+    }
+   ],
+   "strategies": [
+    {
+     "id": "stadium-alpha-piano-living-a-garage-band",
+     "name": "Garage Band",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "ranked",
+     "level": 2,
+     "evidence": "original",
+     "refs": [],
+     "basis": "Our own plan. Garage touches Living through a soft wall and also borders Piano on the R6Calls plan.",
+     "summary": "Win Garage and Lockers with four, open Living and keep Piano busy from Lobby.",
+     "needs": "Wall denial cleared before the charge.",
+     "prep": "Drones check Garage, Lockers and the back of the Living wall.",
+     "early": "Two enter Garage Hallway, two enter Lockers. One stays at Lobby.",
+     "mid": "Clear the device, open the wall, hold it.",
+     "late": "Smoke the opening to Piano and plant in Living beside Garage.",
+     "turns": [
+      {
+       "if": "Garage has two defenders",
+       "do": "Lockers and Garage Hallway push on one call"
+      },
+      {
+       "if": "The wall cannot be opened",
+       "do": "The Lobby player opens Piano instead"
+      }
+     ],
+     "say": [
+      "Garage clear, denial on the wall",
+      "Wall open, Living hallway has one"
+     ],
+     "mistakes": [
+      "The breacher standing in front of the Lockers door.",
+      "The Lobby player joining Garage out of fear."
+     ],
+     "beat": "A swing from Lockers after the attackers have moved on.",
+     "planb": "Use Garage as a shield and push Piano from both sides.",
+     "why": "A strong breach, a device remover, fast rifles and a tracker.",
+     "weak": "The upper floor is ignored, so roamers there may drop late.",
+     "good": "Defences that give Garage away.",
+     "bans": [
+      {
+       "op": "thermite",
+       "swap": "hibana",
+       "change": "Pellets from the Garage door open the same wall"
+      },
+      {
+       "op": "thatcher",
+       "swap": "iq",
+       "change": "IQ finds the battery and shoots it through a gap"
+      }
+     ],
+     "team": [
+      {
+       "op": "thermite",
+       "role": "breach",
+       "gear": "Stun Grenade",
+       "job": "Open the Garage wall into Living.",
+       "also": "Flash Living before the push.",
+       "prep": "Drone the back of the wall from Living.",
+       "early": "Enter Garage after Ash clears it.",
+       "mid": "Place the charge when Thatcher is done.",
+       "late": "Hold the hallway side through the wall.",
+       "say": "Garage wall is ready to go.",
+       "alt": "hibana",
+       "swap": "Shoot the pellets from Garage Hallway's door."
+      },
+      {
+       "op": "thatcher",
+       "role": "clear",
+       "gear": "Claymore",
+       "job": "Switch off the denial on the wall.",
+       "also": "Claymore Garage Hallway behind the team.",
+       "prep": "Drone Living and count devices by the wall.",
+       "early": "Follow into Garage and scan the wall.",
+       "mid": "Fire the disruptor on Thermite's word.",
+       "late": "Watch Garage Hallway until the plant.",
+       "say": "Battery is off for a few seconds.",
+       "alt": "iq",
+       "swap": "Scan from Garage and shoot what you find."
+      },
+      {
+       "op": "ash",
+       "role": "entry",
+       "gear": "Claymore",
+       "job": "Clear Garage from the north door.",
+       "also": "Claymore the Lockers door if nobody holds it.",
+       "prep": "Drone Garage and its corners before you break in.",
+       "early": "Break the door and enter with a rifle.",
+       "mid": "Hold Piano's side from Garage during the breach.",
+       "late": "Enter Living right after the breach.",
+       "say": "Garage clear, watching Piano.",
+       "alt": "zofia",
+       "swap": "Stun Garage and follow the shot."
+      },
+      {
+       "op": "deimos",
+       "role": "second",
+       "gear": "Frag Grenade",
+       "job": "Take Lockers and track an anchor.",
+       "also": "Frag Living through the opening.",
+       "prep": "Drone Lockers for a trap or a silent hunter.",
+       "early": "Enter Lockers at the same time as Ash.",
+       "mid": "Track the Living anchor when the wall opens.",
+       "late": "Carry the defuser and plant beside Garage.",
+       "say": "Tracking him, he goes to Living Hallway.",
+       "alt": "jackal",
+       "swap": "Read prints in Lockers, then smoke the plant."
+      },
+      {
+       "op": "brava",
+       "role": "intel",
+       "gear": "Smoke Grenade",
+       "job": "Keep Piano busy and steal devices.",
+       "also": "Smoke the opening between the bombs.",
+       "prep": "Drive a drone through Piano and mark devices.",
+       "early": "Hold Lobby and show yourself once.",
+       "mid": "Steal a camera or a trap in Piano.",
+       "late": "Smoke the inner opening from Lobby.",
+       "say": "Their camera in Piano is mine.",
+       "alt": "grim",
+       "swap": "Bees in Piano keep both anchors looking south."
+      }
+     ]
+    },
+    {
+     "id": "stadium-alpha-piano-living-a-office-hours",
+     "name": "Office Hours",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "coordinated",
+     "level": 3,
+     "evidence": "original",
+     "refs": [],
+     "basis": "Our own plan. The Office hatch drops into Living and Blue Stairs run beside it on the R6Calls plan.",
+     "summary": "Take Office and Office Hallway, then attack Living from the hatch, Blue Stairs and the hallway at the same time.",
+     "needs": "The upper floor cleared without losing two players.",
+     "prep": "Drones search Office, Target and Living Hallway.",
+     "early": "Four enter by Target Balcony and Tower side. One stays outside Garage.",
+     "mid": "Open the hatch, walk down Blue Stairs and break the soft wall there.",
+     "late": "Plant in Living on the hallway side while Garage is watched.",
+     "turns": [
+      {
+       "if": "Living Hallway is strong",
+       "do": "Use the Blue Stairs wall and leave the hallway shut"
+      },
+      {
+       "if": "Living empties into Piano",
+       "do": "Drop the hatch and plant at once"
+      }
+     ],
+     "say": [
+      "Hatch open, wall by Blue next",
+      "Living empty, hallway closed"
+     ],
+     "mistakes": [
+      "All four staying in Office.",
+      "Opening the hatch with nobody on Blue Stairs."
+     ],
+     "beat": "A roamer in Target who returns behind the Office group.",
+     "planb": "Turn around and attack through Garage with the outside player.",
+     "why": "Hatch breach, a quiet blade for the wall, bees and a door blocker.",
+     "weak": "Kids Stairs remain open for the defenders.",
+     "good": "Teams that hold Garage with two or three.",
+     "bans": [
+      {
+       "op": "ace",
+       "swap": "thermite",
+       "change": "The charge fits the hatch but needs a clear Office"
+      },
+      {
+       "op": "nokk",
+       "swap": "amaru",
+       "change": "Her hook reaches Target Balcony faster"
+      }
+     ],
+     "team": [
+      {
+       "op": "ace",
+       "role": "breach",
+       "gear": "Claymore",
+       "job": "Open the Office hatch into Living.",
+       "also": "Claymore the door to Target.",
+       "prep": "Drone Living below the hatch for a claw.",
+       "early": "Enter Office behind Nøkk and go to the hatch.",
+       "mid": "Throw a canister and stay off the edge.",
+       "late": "Hold Piano's opening through the hatch.",
+       "say": "Office hatch goes now.",
+       "alt": "thermite",
+       "swap": "Place the charge and stand toward Office Closet."
+      },
+      {
+       "op": "nokk",
+       "role": "entry",
+       "gear": "Impact EMP Grenade",
+       "job": "Enter from Target Balcony unseen and lead the group.",
+       "also": "EMP a device near the hatch.",
+       "prep": "Drone Office Hallway from the balcony.",
+       "early": "Walk to Office and check Office Closet.",
+       "mid": "Lead down Blue Stairs while silent.",
+       "late": "Clear Living Hallway for the planter.",
+       "say": "Office is clear, going to Blue.",
+       "alt": "amaru",
+       "swap": "Hook onto the balcony and move at once."
+      },
+      {
+       "op": "sledge",
+       "role": "second",
+       "gear": "Stun Grenade",
+       "job": "Break the Blue Stairs wall into Living.",
+       "also": "Flash the hallway side of Living.",
+       "prep": "Drone Blue Stairs down to the bottom.",
+       "early": "Follow Nøkk to Blue Stairs after Office is safe.",
+       "mid": "Hammer the wall when the hatch opens.",
+       "late": "Hold Living from the stairs side.",
+       "say": "Blue wall open, one near Piano.",
+       "alt": "buck",
+       "swap": "Shoot the wall open from two steps higher."
+      },
+      {
+       "op": "montagne",
+       "role": "support",
+       "gear": "Smoke Grenade",
+       "job": "Shield the planter in Living from the hallway.",
+       "also": "Smoke Living Hallway before the plant.",
+       "prep": "Drone Living Hallway for a shield.",
+       "early": "Guard Office Hallway for the group.",
+       "mid": "Come down third and face Living Hallway.",
+       "late": "Stand in the hallway opening until the plant ends.",
+       "say": "Shield closes the hallway, plant.",
+       "alt": "sens",
+       "swap": "Roll a screen across the hallway opening."
+      },
+      {
+       "op": "grim",
+       "role": "flank",
+       "gear": "Claymore",
+       "job": "Threaten Garage and carry news to the Office group.",
+       "also": "Send bees into Garage through the door.",
+       "prep": "Leave a drone in Lockers to watch for a swing.",
+       "early": "Wait at Garage Hallway outside the door.",
+       "mid": "Send bees when the hatch opens.",
+       "late": "Take Garage if they leave it.",
+       "say": "Bees say Garage is empty.",
+       "alt": "iana",
+       "swap": "The hologram draws shots from Garage."
+      }
+     ]
+    },
+    {
+     "id": "stadium-alpha-piano-living-a-front-row-seats",
+     "name": "Front Row Seats",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "beginner",
+     "level": 1,
+     "evidence": "original",
+     "refs": [],
+     "basis": "Our own plan. Lobby, Classroom Hallway and Lockers all border Piano on the R6Calls plan.",
+     "summary": "Attack Piano from the south with everyone in two groups. It is short, loud and easy to repeat.",
+     "needs": "One smoke kept for the plant.",
+     "prep": "Drones go to Lobby, Lockers and Piano.",
+     "early": "Three take Lobby, two take Lockers.",
+     "mid": "Open the Lobby wall and break the Lockers door on one call.",
+     "late": "Smoke the opening to Living and plant beside Lobby.",
+     "turns": [
+      {
+       "if": "Lobby is trapped",
+       "do": "Clear it by explosive or drone before the group walks in"
+      },
+      {
+       "if": "The anchors go to Living",
+       "do": "Plant now and hold the opening"
+      }
+     ],
+     "say": [
+      "Lobby ready, Lockers ready",
+      "Piano clear, smoke Living"
+     ],
+     "mistakes": [
+      "Entering Piano and turning your back on Piano Hallway.",
+      "Waiting in Lobby for a perfect drone."
+     ],
+     "beat": "Fire in the middle of Piano and a swing from Living.",
+     "planb": "Lockers goes to Garage and the attack starts again on Living.",
+     "why": "Boost, explosives, a breach and radar.",
+     "weak": "Nobody blocks Kids Stairs or Blue Stairs.",
+     "good": "Defences that stack Garage.",
+     "bans": [
+      {
+       "op": "zofia",
+       "swap": "ash",
+       "change": "Ash opens the wall but has no stun"
+      },
+      {
+       "op": "solid-snake",
+       "swap": "lion",
+       "change": "Scan in place of radar"
+      }
+     ],
+     "team": [
+      {
+       "op": "zofia",
+       "role": "breach",
+       "gear": "Hard Breach Charge",
+       "job": "Open the Lobby wall into Piano.",
+       "also": "Stun Piano before the entry.",
+       "prep": "Drone the Lobby wall for reinforcement.",
+       "early": "Clear Lobby with two teammates and check Classroom.",
+       "mid": "Breach the wall, then shoot a stun in.",
+       "late": "Hold Piano Hallway from inside Piano.",
+       "say": "Lobby wall open, stun first.",
+       "alt": "ash",
+       "swap": "Ash opens the wall only if it is soft, so drone it first."
+      },
+      {
+       "op": "finka",
+       "role": "entry",
+       "gear": "Frag Grenade",
+       "job": "Enter Piano first with a boost.",
+       "also": "Frag the corner near Living.",
+       "prep": "Drone Piano for shields and count the anchors.",
+       "early": "Clear Lobby in front of Zofia.",
+       "mid": "Boost and enter after the stun.",
+       "late": "Watch the opening to Living during the plant.",
+       "say": "Boost on, going into Piano.",
+       "alt": "blackbeard",
+       "swap": "Enter behind the shield without the boost."
+      },
+      {
+       "op": "fuze",
+       "role": "clear",
+       "gear": "Smoke Grenade",
+       "job": "Send a cluster into Piano from Lockers.",
+       "also": "Smoke for the plant.",
+       "prep": "Drone the Lockers side of Piano.",
+       "early": "Clear Lockers with Snake and close Garage's door.",
+       "mid": "Place a cluster on the barricaded door.",
+       "late": "Smoke the Living opening for Striker.",
+       "say": "Cluster from Lockers, wait.",
+       "alt": "flores",
+       "swap": "Drive explosive drones through the Lockers door."
+      },
+      {
+       "op": "solid-snake",
+       "role": "intel",
+       "gear": "Frag Grenade",
+       "job": "Clear Lockers and guide by radar.",
+       "also": "Frag Living through the inner opening.",
+       "prep": "Leave a drone in Garage to guard your back.",
+       "early": "Enter Lockers in front of Fuze.",
+       "mid": "Tell the group which corner is taken.",
+       "late": "Watch Garage behind the plant from Lockers.",
+       "say": "Radar shows one near the Living side.",
+       "alt": "lion",
+       "swap": "Scan when both groups enter."
+      },
+      {
+       "op": "striker",
+       "role": "support",
+       "gear": "Claymore",
+       "job": "Carry the defuser and guard the rear.",
+       "also": "Bring smoke as your second gadget.",
+       "prep": "Drone Classroom for a flank behind Lobby.",
+       "early": "Stay in Lobby with a claymore on Classroom.",
+       "mid": "Enter last with the defuser in hand.",
+       "late": "Plant next to the Lobby wall.",
+       "say": "Planting by the Lobby wall.",
+       "alt": "gridlock",
+       "swap": "Stingers on Classroom Hallway protect the plant."
+      }
+     ]
+    },
+    {
+     "id": "stadium-alpha-piano-living-d-garage-sale-ends-early",
+     "name": "Garage Sale Ends Early",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "ranked",
+     "level": 2,
+     "evidence": "original",
+     "refs": [],
+     "basis": "Our own plan. Garage and Lockers form the east edge of the site on the R6Calls plan.",
+     "summary": "Fight for Garage with three and leave together when Lockers falls. Then hold the electrified wall.",
+     "needs": "A clear order for leaving.",
+     "prep": "Reinforce Garage toward Living and the Office hatch. Open Piano to Living.",
+     "early": "Two in Garage, one in Lockers, two inside the site.",
+     "mid": "Fall back through Piano when two attackers enter.",
+     "late": "West hallways hold the round.",
+     "turns": [
+      {
+       "if": "No contact by 2:00",
+       "do": "One Garage player goes to Office"
+      },
+      {
+       "if": "They come by Lobby",
+       "do": "Lockers hits them from the side"
+      }
+     ],
+     "say": [
+      "Garage Hallway, two",
+      "Lockers lost, all back"
+     ],
+     "mistakes": [
+      "Fighting in Garage with the wall behind you open.",
+      "Lockers leaving without a word."
+     ],
+     "beat": "A clean Lobby attack while three players wait in the east.",
+     "planb": "Leave traps in Garage and play all five inside.",
+     "why": "Batteries, magnets, shells and players who like short fights.",
+     "weak": "Office has no guard.",
+     "good": "Garage breach plans.",
+     "bans": [
+      {
+       "op": "bandit",
+       "swap": "kaid",
+       "change": "Claws protect the wall and the hatch"
+      },
+      {
+       "op": "thorn",
+       "swap": "kapkan",
+       "change": "Door traps for Garage and Lockers"
+      }
+     ],
+     "team": [
+      {
+       "op": "bandit",
+       "role": "support",
+       "gear": "Nitro Cell",
+       "job": "Electrify the Garage wall into Living.",
+       "also": "Nitro the wall if it is breached.",
+       "prep": "Two batteries on the wall, one kept back.",
+       "early": "Stay in Living and listen at the wall.",
+       "mid": "Replace a battery that was destroyed.",
+       "late": "Hold Living from the hallway side.",
+       "say": "Garage wall is still electric.",
+       "alt": "kaid",
+       "swap": "One claw for the wall and one for the hatch."
+      },
+      {
+       "op": "thorn",
+       "role": "area",
+       "gear": "Observation Blocker",
+       "job": "Hold Garage with shells at the door.",
+       "also": "Block a drone view of the shells.",
+       "prep": "Shells by Garage Hallway and Lockers.",
+       "early": "Stand near the Piano side of Garage.",
+       "mid": "Swing after the first shell opens.",
+       "late": "Keep one shell for the Piano plant.",
+       "say": "Shell in Garage Hallway, one hurt.",
+       "alt": "kapkan",
+       "swap": "Trap both doors and hold the same corner."
+      },
+      {
+       "op": "wamai",
+       "role": "flex",
+       "gear": "Deployable Shield",
+       "job": "Protect the Garage group from grenades.",
+       "also": "Shield the way back into Piano.",
+       "prep": "Magnets in Garage, shield at Piano.",
+       "early": "Trade for Thorn in Garage until the first loss.",
+       "mid": "Fall back behind the shield at Piano.",
+       "late": "Hold Piano from the hallway on its west side.",
+       "say": "Magnet took the flash in Garage.",
+       "alt": "jager",
+       "swap": "ADS in Garage first and in Living later."
+      },
+      {
+       "op": "caveira",
+       "role": "roam",
+       "gear": "Proximity Alarm",
+       "job": "Own Lockers and listen for a lone attacker.",
+       "also": "Alarm on Lobby's door.",
+       "prep": "Place the alarm and wait off the door line.",
+       "early": "Let a lone player walk past.",
+       "mid": "Interrogate him only if Garage is quiet.",
+       "late": "Return by Piano when called and hold with Doc.",
+       "say": "Lockers, he is alone, I have him.",
+       "alt": "vigil",
+       "swap": "Hide from drones and fight from the Piano door."
+      },
+      {
+       "op": "doc",
+       "role": "anchor",
+       "gear": "Bulletproof Camera",
+       "job": "Hold Piano and heal the east side.",
+       "also": "Camera facing Lobby.",
+       "prep": "Open the wall between the bombs.",
+       "early": "Watch Lobby and the health monitor.",
+       "mid": "Heal the player who returns hurt.",
+       "late": "Hold Piano from Piano Hallway in the last seconds.",
+       "say": "Healing Garage, stay in cover.",
+       "alt": "rook",
+       "swap": "Armor for the three in front."
+      }
+     ]
+    },
+    {
+     "id": "stadium-alpha-piano-living-d-west-wing-trap",
+     "name": "West Wing Trap",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "coordinated",
+     "level": 3,
+     "evidence": "original",
+     "refs": [],
+     "basis": "Our own plan. Living Hallway and Piano Hallway lie on the west side of both bombs on the R6Calls plan.",
+     "summary": "Give the east rooms away and hold the bombs from the two west hallways with devices watching every plant.",
+     "needs": "Attackers must believe the site is weak.",
+     "prep": "Leave Garage soft on one spot. Hide fire, cameras and a second body.",
+     "early": "One shows up in Garage and leaves. Four stay west.",
+     "mid": "Let the first attacker enter Living. Do not shoot until two are in.",
+     "late": "Fire, then swing both hallways.",
+     "turns": [
+      {
+       "if": "They attack from Kitchen",
+       "do": "The Piano Hallway player turns and Dining side helps"
+      },
+      {
+       "if": "They clear with fire and drones",
+       "do": "Move into the bombs again"
+      }
+     ],
+     "say": [
+      "Two in Living, wait",
+      "Fire, now swing both sides"
+     ],
+     "mistakes": [
+      "Shooting the first drone.",
+      "Blocking your own swing with a shield."
+     ],
+     "beat": "A team that clears Living Hallway before it plants.",
+     "planb": "Play the bombs from inside with the remaining tools.",
+     "why": "Fire, a spare body, lasers and eyes.",
+     "weak": "Once a hallway is lost there is little space behind it.",
+     "good": "Impatient teams.",
+     "bans": [
+      {
+       "op": "tachanka",
+       "swap": "smoke",
+       "change": "Gas through the inner opening"
+      },
+      {
+       "op": "skopos",
+       "swap": "alibi",
+       "change": "A hologram in Living plays the bait"
+      }
+     ],
+     "team": [
+      {
+       "op": "tachanka",
+       "role": "deny",
+       "gear": "Deployable Shield",
+       "job": "Burn both bombs from Piano Hallway.",
+       "also": "Shield Piano Hallway at the Kitchen side.",
+       "prep": "Place the shield so the way to Piano is free.",
+       "early": "Stay in Piano Hallway and hold fire.",
+       "mid": "Count players entering Piano before you fire.",
+       "late": "Launch grenades on the defuser first.",
+       "say": "Fire on Living, count two.",
+       "alt": "smoke",
+       "swap": "Throw two canisters, one after the other."
+      },
+      {
+       "op": "skopos",
+       "role": "roam",
+       "gear": "Impact Grenade",
+       "job": "Let one shell be seen in Garage.",
+       "also": "Break a view hole in the inner wall.",
+       "prep": "Leave the real shell in Living Hallway.",
+       "early": "Show the Garage shell and shoot once.",
+       "mid": "Switch home before they reach the Garage shell.",
+       "late": "Swing Living with the second shell.",
+       "say": "Garage shell is parked, I am home.",
+       "alt": "alibi",
+       "swap": "Leave a hologram in Garage and return early."
+      },
+      {
+       "op": "denari",
+       "role": "area",
+       "gear": "Observation Blocker",
+       "job": "Lasers at Lobby and Living Hallway.",
+       "also": "Hide a connector near Blue Stairs.",
+       "prep": "Link the doors behind the team.",
+       "early": "Hold Living Hallway toward Blue Stairs.",
+       "mid": "Tell the team when a laser is cut.",
+       "late": "Swing Living with the shell player.",
+       "say": "Laser cut at Blue Stairs, behind us.",
+       "alt": "melusi",
+       "swap": "Banshees at the same doors slow the flank."
+      },
+      {
+       "op": "valkyrie",
+       "role": "intel",
+       "gear": "Nitro Cell",
+       "job": "See Garage, Lobby and Living for the whole team.",
+       "also": "Nitro the opening between the bombs.",
+       "prep": "Cameras in the three east entrances.",
+       "early": "Sit in Living Hallway and count.",
+       "mid": "Say the exact moment for the swing.",
+       "late": "Nitro the group beside the defuser.",
+       "say": "Three in Garage, one in Lobby.",
+       "alt": "solis",
+       "swap": "Scan the defuser through the wall."
+      },
+      {
+       "op": "azami",
+       "role": "anchor",
+       "gear": "Barbed Wire",
+       "job": "Shape the hallway doors with barriers.",
+       "also": "Wire Living near the hatch.",
+       "prep": "Barriers that leave a gap to both bombs.",
+       "early": "Hold Piano Hallway with Tachanka and watch Kitchen.",
+       "mid": "Block Kitchen if it becomes loud.",
+       "late": "Close the planter's cover with a barrier.",
+       "say": "Barrier covers our left side.",
+       "alt": "castle",
+       "swap": "Panels on Lobby and Kitchen doors."
+      }
+     ]
+    },
+    {
+     "id": "stadium-alpha-piano-living-d-encore",
+     "name": "Encore",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "beginner",
+     "level": 1,
+     "evidence": "original",
+     "refs": [],
+     "basis": "Our own plan. Piano and Living share a soft wall on the R6Calls plan, and one opening lets four players see each other.",
+     "summary": "Hold the two bombs together, one step away from the doors, with traps outside.",
+     "needs": "Reinforcements on Garage, Lobby and the hatch.",
+     "prep": "Reinforce those three. Open the wall between the bombs.",
+     "early": "Two in Living, two in Piano, one in Living Hallway.",
+     "mid": "Pairs shift through the opening to the attacked side.",
+     "late": "Hold the defuser room from the other room.",
+     "turns": [
+      {
+       "if": "Garage opens",
+       "do": "The Living pair moves to the hallway side"
+      },
+      {
+       "if": "Lobby opens",
+       "do": "The Piano pair steps to Piano Hallway"
+      }
+     ],
+     "say": [
+      "Garage open, shift west",
+      "Trap in Lockers"
+     ],
+     "mistakes": [
+      "Hugging a reinforced wall.",
+      "Leaving Living Hallway empty."
+     ],
+     "beat": "Two breaches at the same time.",
+     "planb": "Leave to Kitchen and retake through both hallways.",
+     "why": "Traps, noise makers, a jammer and healing.",
+     "weak": "No early fight for Garage.",
+     "good": "Single breaches.",
+     "bans": [
+      {
+       "op": "melusi",
+       "swap": "thorn",
+       "change": "Shells replace the slowing sound"
+      },
+      {
+       "op": "frost",
+       "swap": "lesion",
+       "change": "Mines on the same doors"
+      }
+     ],
+     "team": [
+      {
+       "op": "melusi",
+       "role": "area",
+       "gear": "Impact Grenade",
+       "job": "Slow Lobby, Lockers and Garage Hallway.",
+       "also": "Open the inner wall with impacts.",
+       "prep": "One Banshee near each outside door.",
+       "early": "Hold Piano and listen to them.",
+       "mid": "Shoot slowed players in Lobby and step back.",
+       "late": "Fall back to Piano Hallway late.",
+       "say": "Banshee in Lockers is on.",
+       "alt": "thorn",
+       "swap": "Shells over the same doors."
+      },
+      {
+       "op": "frost",
+       "role": "flex",
+       "gear": "Bulletproof Camera",
+       "job": "Mats in Living and Lockers catch fast entries.",
+       "also": "Camera on Garage Hallway.",
+       "prep": "Hide mats behind doors, not under hatches.",
+       "early": "Hold Living from the hallway side.",
+       "mid": "Finish a trapped player with a friend.",
+       "late": "Hold the hallway door into Living.",
+       "say": "Mat in Lockers caught one.",
+       "alt": "lesion",
+       "swap": "Mines under the hatch and at Lockers."
+      },
+      {
+       "op": "mute",
+       "role": "support",
+       "gear": "Nitro Cell",
+       "job": "Jam the Garage wall and the hatch.",
+       "also": "Nitro through the inner opening.",
+       "prep": "Jammers on the wall, hatch and Lobby.",
+       "early": "Hold Living near the opening into Piano.",
+       "mid": "Shoot drones that stop at a jammer.",
+       "late": "Nitro the planter in Piano or Living.",
+       "say": "Garage wall is jammed.",
+       "alt": "bandit",
+       "swap": "Electric wall, but drones will pass."
+      },
+      {
+       "op": "thunderbird",
+       "role": "anchor",
+       "gear": "Deployable Shield",
+       "job": "Heal both rooms at the opening.",
+       "also": "Shield Living Hallway toward Kids Stairs.",
+       "prep": "Stations on both sides of the inner wall.",
+       "early": "Hold Living Hallway behind the shield.",
+       "mid": "Go to the pair that calls.",
+       "late": "Stay by the opening for the last fight.",
+       "say": "Station in Piano, near the hallway.",
+       "alt": "doc",
+       "swap": "Heal from Living Hallway by monitor."
+      },
+      {
+       "op": "pulse",
+       "role": "intel",
+       "gear": "Observation Blocker",
+       "job": "Find players in Garage and Lobby.",
+       "also": "Block the drone view of Living.",
+       "prep": "Reinforce Lobby toward Piano before you scan.",
+       "early": "Scan Garage from Piano through the wall.",
+       "mid": "Tell the team where the first breach is.",
+       "late": "Scan for the planter through the wall.",
+       "say": "Two in Garage, near the wall.",
+       "alt": "solis",
+       "swap": "See the charge on the wall instead of hearts."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "stadium-alpha-kids-bunk",
+   "name": "Kids and Bunk",
+   "floor": "2F",
+   "rooms": [
+    "Kids",
+    "Bunk"
+   ],
+   "overview": "The bombs share a soft wall and lie along Bunk Balcony on the west side. Kids Stairs open into Kids and Yellow Stairs open into Bunk, so each bomb has its own staircase. The defenders own the wall between them, while the attackers try to own Target and Middle on the inner side.",
+   "key": [
+    "Middle. It is tiny but it touches Kids, Bunk, Target and Master Closet.",
+    "Kids Stairs. A wide link into Kids that also touches Bunk Balcony.",
+    "Yellow Stairs. They come up beside Bunk and Yellow Catwalk.",
+    "Target. It shares a soft wall with Kids and is the best attacking base.",
+    "Master Closet. Its soft wall looks toward Bunk and Middle."
+   ],
+   "attack": {
+    "plan": "Win Target and Master Closet, then close Middle. With the inner side taken, the defenders have stairs and balconies left, and both can be watched from outside.",
+    "intel": "Drone Target, Middle and Office. Send one more drone up Yellow Stairs, because a hidden roamer can return there.",
+    "entry": "Target Balcony and Armory Balcony lead to Target Hallway without touching the site. A single player on Bunk Balcony keeps both bombs nervous.",
+    "utility": "Bring flashes for Middle. It is too small for a long fight and every grenade counts there.",
+    "breach": "Kids has a soft wall to Target, and Bunk has one toward Master Closet and Yellow Catwalk. Open the Target wall first, since it sees the bigger room.",
+    "vertical": "This is the top floor for playing. From below only the Kids hatch is a sure hole, and a player in Kitchen can stop drops through it.",
+    "flank": "The defenders leave by Yellow Stairs and return by Armory Stairs behind you. One trap in Master Hallway protects the whole attack.",
+    "time": "Target by 1:55, Master Closet by 1:35, first wall at 1:15.",
+    "plant": "Plant in Kids beside the Target wall or in Bunk beside Yellow Catwalk. Both spots can be covered from outside the room.",
+    "post": "Hold Kids from Target and the balcony. Hold Bunk from the catwalk and Master Closet.",
+    "switch": "If Target is lost, use both staircases. Kids Stairs and Yellow Stairs hit both bombs without passing Middle.",
+    "solo": "Hold Bunk Balcony and keep changing your angle into both rooms. The anchors cannot forget you.",
+    "mistakes": [
+     "Rappelling into Kids first with Target still full.",
+     "Standing in Middle to fight three directions.",
+     "Forgetting that Office and Tower also touch Kids Stairs."
+    ],
+    "counter": [
+     {
+      "if": "They play in Target with three",
+      "do": "Enter Office and Target Hallway together and trap them"
+     },
+     {
+      "if": "Both stairs are blocked",
+      "do": "Leave them and work with the inner walls"
+     },
+     {
+      "if": "They drop the hatch",
+      "do": "Keep a gun in Kitchen or Piano Hallway"
+     }
+    ]
+   },
+   "defend": {
+    "plan": "Start with two in Target, then hold Middle from the bomb rooms. Keep Kids and Bunk open to each other and save one staircase for yourself.",
+    "walls": [
+     {
+      "what": "Kids wall toward Target",
+      "why": "It gives attackers the long view of the bomb",
+      "who": "Kids anchor"
+     },
+     {
+      "what": "Bunk wall toward Master Closet and Middle",
+      "why": "It closes the inner corner",
+      "who": "Bunk anchor"
+     },
+     {
+      "what": "Bunk wall toward Yellow Catwalk",
+      "why": "It stops an outside plant cover",
+      "who": "Third reinforcement"
+     }
+    ],
+    "openings": "Open Kids to Bunk at two places if you can. A door and a low hole make a good pair.",
+    "hatches": "The Kids hatch is your emergency exit to Kitchen. Open it late and leave together.",
+    "vertical": "Kitchen below is a quiet hiding place for one player. He can return by Kids Stairs in a few seconds.",
+    "intel": "Cameras in Target and on Bunk Balcony show inside and outside. An alarm on Yellow Stairs does the rest.",
+    "deny": "Bunk is the smaller room and easier to burn. For Kids use a tool that covers the Target wall.",
+    "area": "Slow Middle and Yellow Stairs. Kids Stairs can be held by a gun from Kids.",
+    "roam": "Target and Office are the useful rooms. Leave through Office and Kids Stairs before the balcony group closes it.",
+    "anchor": "Hold Kids from the Bunk side and Bunk from the Kids side. Neither position turns its back to Bunk Balcony.",
+    "late": "One player on each side of the shared wall, one on Kids Stairs. Wait for the plant sound.",
+    "retake": "Take Kids back from Kids Stairs and Bunk. Take Bunk back from Yellow Stairs and Kids.",
+    "solo": "Hold Kids Stairs from the bottom. Few attackers look there and you see Kitchen as well.",
+    "mistakes": [
+     "Crossing the balcony line in Bunk while attackers hang outside.",
+     "Using all reinforcements on the outside and forgetting Target.",
+     "Two players in Middle."
+    ],
+    "adapt": [
+     {
+      "if": "They come through Target",
+      "do": "Fight in Target Hallway once, then close the wall"
+     },
+     {
+      "if": "They use the balcony",
+      "do": "Trap the balcony entries and stay low"
+     },
+     {
+      "if": "They rush Yellow Stairs",
+      "do": "Wire them and hold from Kids"
+     },
+     {
+      "if": "They wait for your roamer",
+      "do": "Bring him home before 1:30."
+     }
+    ]
+   },
+   "ops": {
+    "attack": [
+     {
+      "op": "ace",
+      "why": "Opens the Target wall into Kids with one or two throws."
+     },
+     {
+      "op": "buck",
+      "why": "Opens the soft inner walls and looks through them."
+     },
+     {
+      "op": "amaru",
+      "why": "Reaches Bunk Balcony quickly from the ground."
+     },
+     {
+      "op": "montagne",
+      "why": "Fills Middle and makes it safe."
+     },
+     {
+      "op": "jackal",
+      "why": "Four stairs mean many prints."
+     },
+     {
+      "op": "osa",
+      "why": "Clear shields on the balcony entries."
+     }
+    ],
+    "defend": [
+     {
+      "op": "castle",
+      "why": "Panels close Middle for a minute."
+     },
+     {
+      "op": "frost",
+      "why": "Mats fit behind the balcony entries."
+     },
+     {
+      "op": "mute",
+      "why": "Jams the Target wall and the drones that come through it."
+     },
+     {
+      "op": "fenrir",
+      "why": "Blinds the Target entry."
+     },
+     {
+      "op": "melusi",
+      "why": "Slows Middle and Yellow Stairs."
+     },
+     {
+      "op": "oryx",
+      "why": "Uses the hatch and soft walls to come back."
+     }
+    ]
+   },
+   "audio": [
+    {
+     "hear": "Rope on the west side",
+     "means": "A swing from Bunk Balcony",
+     "do": "Leave the balcony line and listen for the inner side too."
+    },
+    {
+     "hear": "A blast from the middle of the floor",
+     "means": "The Target wall is open",
+     "do": "Kids moves to the Bunk opening at once."
+    },
+    {
+     "hear": "Boots on the narrow southwest stairs",
+     "means": "Yellow Stairs are used",
+     "do": "Ask if it is your roamer before you shoot."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Which attacking base shares a soft wall with Kids?",
+     "options": [
+      "Office",
+      "Armory",
+      "Target",
+      "Master"
+     ],
+     "right": 2,
+     "why": "Target is on the inner side of Kids. Office is close to the stairs but has no soft wall to Kids on the plan."
+    },
+    {
+     "q": "Which staircase comes up beside Bunk?",
+     "options": [
+      "Yellow Stairs",
+      "Blue Stairs",
+      "Armory Stairs",
+      "Kids Stairs"
+     ],
+     "right": 0,
+     "why": "Yellow Stairs lead to Bunk, while Kids Stairs lead to Kids."
+    },
+    {
+     "q": "What is the danger of fighting inside Middle?",
+     "options": [
+      "It has a hatch",
+      "It can be seen from several rooms",
+      "It is outside",
+      "It has no door"
+     ],
+     "right": 1,
+     "why": "Middle touches Kids, Bunk, Target and Master Closet."
+    },
+    {
+     "q": "A defender drops through the Kids hatch. Where does he land?",
+     "options": [
+      "Dining",
+      "Living",
+      "Lockers",
+      "Kitchen"
+     ],
+     "right": 3,
+     "why": "The hatch goes to Kitchen, next to Kids Stairs."
+    }
+   ],
+   "sense": [
+    {
+     "side": "attack",
+     "state": "4v4, 1:15 left. Target is yours. The Kids wall is reinforced but has no denial. Nobody has seen Yellow Stairs.",
+     "ask": "What do you do with your people?",
+     "options": [
+      {
+       "do": "Breach the wall and send one to watch Yellow Stairs",
+       "good": "You use the strong base and close a flank",
+       "bad": "Only three remain at the wall",
+       "mark": 3
+      },
+      {
+       "do": "Send two up Yellow Stairs for a pinch",
+       "good": "It attacks the second bomb too",
+       "bad": "The walk is long and unknown",
+       "mark": 2
+      },
+      {
+       "do": "Go into Middle first",
+       "good": "It opens both rooms at once",
+       "bad": "You are seen from every side",
+       "mark": 0
+      }
+     ],
+     "more": "Whether anyone is on Bunk Balcony.",
+     "flip": "If the wall had denial, Yellow Stairs would become the main plan."
+    },
+    {
+     "side": "defend",
+     "state": "3v3, 0:50 left. The Target wall is open. You are in Bunk, one teammate in Kids, one below in Kitchen.",
+     "ask": "What is the call?",
+     "options": [
+      {
+       "do": "Kids joins you in Bunk, Kitchen waits on Kids Stairs",
+       "good": "The plant in Kids is hit from two sides",
+       "bad": "Kids is empty for some seconds",
+       "mark": 3
+      },
+      {
+       "do": "Everyone into Kids to stop the plant",
+       "good": "Three guns can stop it early",
+       "bad": "They shoot through a long opening",
+       "mark": 1
+      },
+      {
+       "do": "Kitchen goes round by Yellow Stairs",
+       "good": "It protects Bunk",
+       "bad": "He may arrive after the plant",
+       "mark": 2
+      }
+     ],
+     "more": "Whether the balcony has an attacker.",
+     "flip": "If an attacker were on Kids Stairs, the player below could not return."
+    }
+   ],
+   "strategies": [
+    {
+     "id": "stadium-alpha-kids-bunk-a-target-practice",
+     "name": "Target Practice",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "ranked",
+     "level": 2,
+     "evidence": "original",
+     "refs": [],
+     "basis": "Our own plan. Target shares a soft wall with Kids on the R6Calls plan and can be reached from two east balconies.",
+     "summary": "Take the east side, make Target the base and open Kids from there. One player holds the balcony outside.",
+     "needs": "Office cleared so Kids Stairs do not bring a flank.",
+     "prep": "Drones check Target, Office and Master Hallway.",
+     "early": "Two enter by Target Balcony, two by Armory Balcony, one waits at Bunk Balcony.",
+     "mid": "Open the Kids wall and flash Middle at the same moment.",
+     "late": "Plant in Kids beside the wall with cover from Target.",
+     "turns": [
+      {
+       "if": "The wall is jammed",
+       "do": "Shoot the jammer from the Middle side or use the Bunk wall"
+      },
+      {
+       "if": "They leave for Bunk",
+       "do": "Balcony player calls it and everyone turns to Kids"
+      }
+     ],
+     "say": [
+      "Target clear, wall in five",
+      "Kids empty, plant by the wall"
+     ],
+     "mistakes": [
+      "Opening the wall while Office is still unknown.",
+      "The balcony player swinging in alone."
+     ],
+     "beat": "A strong early fight in Target Hallway.",
+     "planb": "Move to Master Closet and open Bunk.",
+     "why": "A thrown breach, quick rifles, radar and a safe outside angle.",
+     "weak": "Light on smoke for a long plant.",
+     "good": "Defences that use Target only for a delay.",
+     "bans": [
+      {
+       "op": "ace",
+       "swap": "hibana",
+       "change": "Pellets open the wall from the far side of Target"
+      },
+      {
+       "op": "ash",
+       "swap": "zofia",
+       "change": "A stun helps more in the hallway"
+      }
+     ],
+     "team": [
+      {
+       "op": "ace",
+       "role": "breach",
+       "gear": "Claymore",
+       "job": "Open the Target wall into Kids.",
+       "also": "Claymore the Target door behind you.",
+       "prep": "Drone the wall and look for jammers.",
+       "early": "Enter Target after Ash has cleared it.",
+       "mid": "Throw a canister low on the wall.",
+       "late": "Hold the Bunk opening through the hole.",
+       "say": "Kids wall opens in three.",
+       "alt": "hibana",
+       "swap": "Shoot from the hallway side of Target."
+      },
+      {
+       "op": "ash",
+       "role": "entry",
+       "gear": "Breach Charge",
+       "job": "Clear Target Hallway and Target for the breacher.",
+       "also": "Break the Master Hallway wall if they hide there.",
+       "prep": "Drone Target from Target Balcony and count defenders.",
+       "early": "Swing in from Target Balcony first.",
+       "mid": "Hold Middle after the breach from Target.",
+       "late": "Enter Kids and look to the stairs.",
+       "say": "Target clear, one ran to Middle.",
+       "alt": "zofia",
+       "swap": "Stun Target and go in with the second player."
+      },
+      {
+       "op": "solid-snake",
+       "role": "intel",
+       "gear": "Stun Grenade",
+       "job": "Clear Office and read the site by radar.",
+       "also": "Flash Middle on the breach call.",
+       "prep": "Drone Office and Kids Stairs before the climb.",
+       "early": "Enter by Target Balcony and turn to Office.",
+       "mid": "Tell the team how many are in Kids.",
+       "late": "Hold Kids Stairs from Office during the plant.",
+       "say": "Radar shows two in Bunk.",
+       "alt": "iana",
+       "swap": "The hologram walks through Office first."
+      },
+      {
+       "op": "gridlock",
+       "role": "support",
+       "gear": "Smoke Grenade",
+       "job": "Block Master Hallway and carry the defuser.",
+       "also": "Smoke the Bunk opening for the plant.",
+       "prep": "Leave a drone at Armory Stairs.",
+       "early": "Enter by Armory Balcony and look south.",
+       "mid": "Throw stingers across Master Hallway and into Middle.",
+       "late": "Smoke the shared wall and plant.",
+       "say": "Stingers south, defuser coming.",
+       "alt": "nomad",
+       "swap": "Airjabs in Master Hallway and at Armory Stairs."
+      },
+      {
+       "op": "osa",
+       "role": "flex",
+       "gear": "Claymore",
+       "job": "Hold Bunk Balcony behind a clear shield.",
+       "also": "Claymore the top of Yellow Catwalk.",
+       "prep": "Drone Bunk from the balcony and find the anchor.",
+       "early": "Place the shield in a balcony opening and peek.",
+       "mid": "Call when the anchors change room.",
+       "late": "Stop a swing from Bunk to Kids.",
+       "say": "Both anchors are in Bunk.",
+       "alt": "blackbeard",
+       "swap": "Peek the balcony opening behind the rifle shield."
+      }
+     ]
+    },
+    {
+     "id": "stadium-alpha-kids-bunk-a-lights-out-in-bunk",
+     "name": "Lights Out in Bunk",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "coordinated",
+     "level": 3,
+     "evidence": "original",
+     "refs": [],
+     "basis": "Our own plan. Bunk has soft walls toward Master Closet, Kids and Yellow Catwalk on the R6Calls plan.",
+     "summary": "Attack the smaller bomb from three sides. Master Closet, the catwalk and Yellow Stairs open together.",
+     "needs": "One countdown for three small groups.",
+     "prep": "Drones study Bunk, Middle and Yellow Stairs.",
+     "early": "Two enter Master from Armory Stairs, two climb to Yellow Catwalk, one goes to Yellow Stairs.",
+     "mid": "Open the catwalk wall and the Master Closet wall, then flash from the stairs.",
+     "late": "Plant in Bunk near the catwalk and hold from outside.",
+     "turns": [
+      {
+       "if": "Master is defended",
+       "do": "That pair keeps noise there and the catwalk goes first"
+      },
+      {
+       "if": "Everyone moves to Kids",
+       "do": "Plant and shoot the shared wall"
+      }
+     ],
+     "say": [
+      "Closet, catwalk, stairs, now",
+      "Bunk empty, they are in Kids"
+     ],
+     "mistakes": [
+      "Shooting through Bunk at your own catwalk pair.",
+      "Going up Yellow Stairs before the walls open."
+     ],
+     "beat": "Mines on the catwalk and a hunter in Master.",
+     "planb": "Bring all five to Target Hallway and use the Kids wall.",
+     "why": "Two wall breakers, a shield, bees and a smoke cutter.",
+     "weak": "Kids Stairs are not watched.",
+     "good": "Defences that look only at Target.",
+     "bans": [
+      {
+       "op": "maverick",
+       "swap": "thermite",
+       "change": "The charge opens the closet wall faster and louder"
+      },
+      {
+       "op": "glaz",
+       "swap": "capitao",
+       "change": "Smoke bolts and fire replace the scope"
+      }
+     ],
+     "team": [
+      {
+       "op": "maverick",
+       "role": "breach",
+       "gear": "Stun Grenade",
+       "job": "Open the Master Closet wall into Bunk.",
+       "also": "Flash Middle through the first small hole.",
+       "prep": "Drone Master Closet and Walk In.",
+       "early": "Climb Armory Stairs behind Grim and wait for his all clear.",
+       "mid": "Cut quietly until the call, then widen it.",
+       "late": "Hold Middle from Master Closet after the breach.",
+       "say": "Closet line is ready.",
+       "alt": "thermite",
+       "swap": "Place the charge in time and wait for the call."
+      },
+      {
+       "op": "grim",
+       "role": "clear",
+       "gear": "Impact EMP Grenade",
+       "job": "Send bees through Bunk and Middle.",
+       "also": "EMP the wall device in Master Closet.",
+       "prep": "Drone Master for a hunter before you climb.",
+       "early": "Clear Master before Maverick starts to cut.",
+       "mid": "Launch bees into Bunk with the breach.",
+       "late": "Guard Armory Stairs behind the pair.",
+       "say": "Bees show one in Bunk.",
+       "alt": "twitch",
+       "swap": "A shock drone in Bunk hits devices and players."
+      },
+      {
+       "op": "sledge",
+       "role": "second",
+       "gear": "Frag Grenade",
+       "job": "Break the catwalk wall into Bunk.",
+       "also": "Frag Bunk before anyone enters.",
+       "prep": "Drone Yellow Catwalk for traps and mines.",
+       "early": "Climb to the catwalk with Glaz.",
+       "mid": "Hammer the wall on the call and step back.",
+       "late": "Trade for Montagne inside Bunk and face Kids.",
+       "say": "Catwalk wall open, frag in.",
+       "alt": "buck",
+       "swap": "Shoot the wall open and keep some distance."
+      },
+      {
+       "op": "glaz",
+       "role": "support",
+       "gear": "Claymore",
+       "job": "Hold Bunk from outside and plant.",
+       "also": "Claymore the balcony side.",
+       "prep": "Drone Bunk Balcony for a peek.",
+       "early": "Stay on the catwalk behind Sledge.",
+       "mid": "Shoot runners between Bunk and Kids.",
+       "late": "Carry the defuser in and plant near the catwalk.",
+       "say": "One crossing to Kids, hit.",
+       "alt": "capitao",
+       "swap": "Burn the shared wall and plant behind it."
+      },
+      {
+       "op": "montagne",
+       "role": "entry",
+       "gear": "Smoke Grenade",
+       "job": "Walk up Yellow Stairs and fill the door.",
+       "also": "Smoke the shared wall for the plant.",
+       "prep": "Drone Yellow Stairs for wire and traps.",
+       "early": "Wait halfway up the stairs with the shield closed.",
+       "mid": "Extend at the door when both walls open.",
+       "late": "Stand at the shared wall in front of the planter.",
+       "say": "Shield in Bunk, facing Kids.",
+       "alt": "blitz",
+       "swap": "Flash the door and return to the stairs."
+      }
+     ]
+    },
+    {
+     "id": "stadium-alpha-kids-bunk-a-two-staircases-one-balcony",
+     "name": "Two Staircases, One Balcony",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "beginner",
+     "level": 1,
+     "evidence": "original",
+     "refs": [],
+     "basis": "Our own plan. Kids Stairs and Yellow Stairs each lead to one bomb on the R6Calls plan.",
+     "summary": "Come up both stairs from the ground floor while one player shoots in from Bunk Balcony.",
+     "needs": "The ground floor checked near both stairs.",
+     "prep": "Drones go up Kids Stairs and Yellow Stairs.",
+     "early": "Clear Living Hallway, Kitchen and Bathroom Hallway in pairs.",
+     "mid": "Both pairs wait two steps below the top. The balcony player starts.",
+     "late": "Flash, take Kids first and plant beside the stairs.",
+     "turns": [
+      {
+       "if": "Yellow Stairs are blocked",
+       "do": "That pair becomes a guard and shoots from below"
+      },
+      {
+       "if": "Kids is empty",
+       "do": "Plant there and close the shared wall with smoke"
+      }
+     ],
+     "say": [
+      "Both pairs below the top",
+      "Balcony is shooting, go"
+     ],
+     "mistakes": [
+      "Walking up one after another.",
+      "The balcony player standing square in the opening."
+     ],
+     "beat": "Fire on one staircase and a shield on the other.",
+     "planb": "Go up Blue Stairs together and enter by Office.",
+     "why": "Blinding tools, boost, a scan and a simple rifle on the balcony.",
+     "weak": "Target and Middle remain unknown.",
+     "good": "Teams with two or more players in Target.",
+     "bans": [
+      {
+       "op": "ying",
+       "swap": "ash",
+       "change": "Rounds break cover but nobody is blinded"
+      },
+      {
+       "op": "lion",
+       "swap": "jackal",
+       "change": "Prints show who left the site"
+      }
+     ],
+     "team": [
+      {
+       "op": "ying",
+       "role": "entry",
+       "gear": "Smoke Grenade",
+       "job": "Blind Kids from the stairs and enter first.",
+       "also": "Smoke the shared wall for the plant.",
+       "prep": "Drone the top of Kids Stairs.",
+       "early": "Clear Kitchen with Finka and look at the hatch.",
+       "mid": "Roll a candela over the top step.",
+       "late": "Clear Kids and turn to Bunk.",
+       "say": "Candela in Kids, going up.",
+       "alt": "ash",
+       "swap": "Fire a round at cover near the top step."
+      },
+      {
+       "op": "finka",
+       "role": "second",
+       "gear": "Stun Grenade",
+       "job": "Boost and trade on Kids Stairs.",
+       "also": "Flash Bunk through the opening.",
+       "prep": "Drone Living Hallway for a flank.",
+       "early": "Follow Ying one step behind on Kids Stairs.",
+       "mid": "Boost when the balcony starts to shoot.",
+       "late": "Hold the shared wall for the planter.",
+       "say": "Boost is on, one in Bunk.",
+       "alt": "deimos",
+       "swap": "Track the Kids anchor before the climb."
+      },
+      {
+       "op": "lion",
+       "role": "intel",
+       "gear": "Claymore",
+       "job": "Scan when the pairs climb the last steps.",
+       "also": "Claymore Bathroom Hallway behind you.",
+       "prep": "Leave a drone in Middle for the whole round.",
+       "early": "Clear Bathroom Hallway and wait below Bunk.",
+       "mid": "Scan on the countdown and climb after it.",
+       "late": "Hold Yellow Stairs against a drop.",
+       "say": "Scan now, climb after it.",
+       "alt": "dokkaebi",
+       "swap": "Use a payload to move the Bunk anchor."
+      },
+      {
+       "op": "striker",
+       "role": "support",
+       "gear": "Smoke Grenade",
+       "job": "Carry the defuser up Yellow or Kids Stairs.",
+       "also": "Use a breach charge on the Bunk wall.",
+       "prep": "Drone Yellow Stairs for traps before Lion climbs.",
+       "early": "Stay behind Lion with the defuser.",
+       "mid": "Follow the pair that finds less resistance.",
+       "late": "Plant in Kids beside the stairs.",
+       "say": "Kids is free, bringing the defuser.",
+       "alt": "thermite",
+       "swap": "Bring smoke and a real breach for Target's wall."
+      },
+      {
+       "op": "blackbeard",
+       "role": "flex",
+       "gear": "Frag Grenade",
+       "job": "Shoot into both rooms from Bunk Balcony.",
+       "also": "Frag Bunk if they hide low.",
+       "prep": "Drone Bunk Balcony before climbing up there.",
+       "early": "Climb to the balcony and stay to the side.",
+       "mid": "Open one barricade and fight behind the shield.",
+       "late": "Watch the shared wall from outside.",
+       "say": "Two look at me, go now.",
+       "alt": "nokk",
+       "swap": "Open one barricade off camera and shoot once."
+      }
+     ]
+    },
+    {
+     "id": "stadium-alpha-kids-bunk-d-bedtime-story",
+     "name": "Bedtime Story",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "ranked",
+     "level": 2,
+     "evidence": "original",
+     "refs": [],
+     "basis": "Our own plan. Target and Middle form the inner side of the site on the R6Calls plan.",
+     "summary": "Delay in Target with two, close Middle with a panel and finish in the shared bomb room.",
+     "needs": "Both delay players home before the wall opens.",
+     "prep": "Reinforce Kids toward Target and Bunk toward Middle. Open Kids to Bunk.",
+     "early": "Two in Target and Target Hallway. Three on site.",
+     "mid": "The pair returns through Office and Kids Stairs. The jammer stops the first breach.",
+     "late": "Hold Kids from Bunk and Kids Stairs.",
+     "turns": [
+      {
+       "if": "Office is taken first",
+       "do": "The pair returns by Middle and closes the panel"
+      },
+      {
+       "if": "The wall opens",
+       "do": "Kids moves to the Bunk opening"
+      }
+     ],
+     "say": [
+      "Target Hallway, two of them",
+      "Middle is closed, come by stairs"
+     ],
+     "mistakes": [
+      "Closing Middle with a teammate outside.",
+      "Staying in Target after both balconies are entered."
+     ],
+     "beat": "Attackers who enter Office and Target together.",
+     "planb": "Give up Kids and play Bunk with Yellow Stairs behind you.",
+     "why": "A jammer, a panel, catchers and two different delay players.",
+     "weak": "The balcony is only watched by sound.",
+     "good": "Target breach plans.",
+     "bans": [
+      {
+       "op": "mute",
+       "swap": "bandit",
+       "change": "Batteries protect the wall but not from drones"
+      },
+      {
+       "op": "fenrir",
+       "swap": "lesion",
+       "change": "Mines slow the hallway for longer"
+      }
+     ],
+     "team": [
+      {
+       "op": "mute",
+       "role": "support",
+       "gear": "Bulletproof Camera",
+       "job": "Jam the Kids wall toward Target.",
+       "also": "Camera on Kids Stairs.",
+       "prep": "Jammers on the wall and in Middle.",
+       "early": "Hold Kids from the Bunk side.",
+       "mid": "Shoot drones that stop at the wall.",
+       "late": "Hold the shared opening from the Bunk side.",
+       "say": "Target wall is jammed.",
+       "alt": "bandit",
+       "swap": "Batteries on the wall and an ear on Target."
+      },
+      {
+       "op": "castle",
+       "role": "area",
+       "gear": "Proximity Alarm",
+       "job": "Close Middle and one Bunk Balcony entry.",
+       "also": "Alarm on Yellow Stairs.",
+       "prep": "Panel Middle from the site side.",
+       "early": "Watch Yellow Stairs from Bunk behind cover.",
+       "mid": "Call when the panel is attacked.",
+       "late": "Hold Bunk with the wall to your back.",
+       "say": "Panel in Middle still stands.",
+       "alt": "azami",
+       "swap": "Barriers in Middle leave a small view."
+      },
+      {
+       "op": "fenrir",
+       "role": "shallow",
+       "gear": "Bulletproof Camera",
+       "job": "Blind the entry into Target Hallway.",
+       "also": "Camera on Target Balcony.",
+       "prep": "Mines at both east balcony entries.",
+       "early": "Hold Target with Vigil for one trade.",
+       "mid": "Turn on the mine in Office when leaving.",
+       "late": "Hold Kids Stairs from below for the retake.",
+       "say": "Mine at Armory Balcony is active.",
+       "alt": "lesion",
+       "swap": "Mines on the floor of the hallway."
+      },
+      {
+       "op": "vigil",
+       "role": "roam",
+       "gear": "Impact Grenade",
+       "job": "Fight in Target and disappear through Office Closet.",
+       "also": "Open Target toward Office Closet.",
+       "prep": "Open the wall for a second exit.",
+       "early": "Wait in Office Closet until they enter.",
+       "mid": "Shoot once and take Office as your way out.",
+       "late": "Come up Kids Stairs for the retake.",
+       "say": "Two in Target, I am in Office.",
+       "alt": "caveira",
+       "swap": "Wait in Office Closet and use silent steps."
+      },
+      {
+       "op": "wamai",
+       "role": "anchor",
+       "gear": "Nitro Cell",
+       "job": "Hold Bunk and catch grenades meant for the opening.",
+       "also": "Nitro the Kids plant from Bunk.",
+       "prep": "Magnets at the opening and in Middle.",
+       "early": "Hold Bunk away from the balcony line.",
+       "mid": "Replace the magnet at the opening.",
+       "late": "Nitro the planter beside the wall.",
+       "say": "Magnet at the opening is new.",
+       "alt": "jager",
+       "swap": "ADS on both sides of the opening."
+      }
+     ]
+    },
+    {
+     "id": "stadium-alpha-kids-bunk-d-downstairs-for-water",
+     "name": "Downstairs for Water",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "coordinated",
+     "level": 3,
+     "evidence": "original",
+     "refs": [],
+     "basis": "Our own plan. The Kids hatch and Kids Stairs both lead to Kitchen on the R6Calls plan, which makes a short loop.",
+     "summary": "Two players wait in Kitchen and Dining Hallway. They come back up when the attackers think the site is thin.",
+     "needs": "Eyes upstairs and a quiet pair below.",
+     "prep": "Cameras or drones in Kids, Target and Bunk. Open the hatch when needed.",
+     "early": "Three upstairs show themselves. Two stay silent below.",
+     "mid": "The upper three step back into Bunk.",
+     "late": "Stop the plant, then climb both stairs together.",
+     "turns": [
+      {
+       "if": "Attackers check the ground floor",
+       "do": "The pair fights there and the site gains time"
+      },
+      {
+       "if": "Bunk is attacked, not Kids",
+       "do": "Come by Yellow Stairs only"
+      }
+     ],
+     "say": [
+      "Defuser in Kids, come up",
+      "Plant stopped, both stairs now"
+     ],
+     "mistakes": [
+      "Walking around in Kitchen.",
+      "Opening the hatch too early and showing the idea."
+     ],
+     "beat": "A gun left in Bathroom Hallway or Kitchen by careful attackers.",
+     "planb": "Call both back at 1:20 and play five in the site.",
+     "why": "Plant denial, eyes and two players who climb fast.",
+     "weak": "Three players must survive the first minute.",
+     "good": "Teams that drone only the upper floor.",
+     "bans": [
+      {
+       "op": "echo",
+       "swap": "smoke",
+       "change": "Gas buys the same seconds from Bunk"
+      },
+      {
+       "op": "oryx",
+       "swap": "solis",
+       "change": "Solis sees the defuser from below but climbs normally"
+      }
+     ],
+     "team": [
+      {
+       "op": "echo",
+       "role": "deny",
+       "gear": "Impact Grenade",
+       "job": "Watch both bombs and stop the plant.",
+       "also": "Open the shared wall with impacts.",
+       "prep": "One Yokai in Kids and one in Bunk.",
+       "early": "Sit in Bunk's inner corner and watch the drones.",
+       "mid": "Tell the pair where the defuser goes.",
+       "late": "Burst the planter and count them in.",
+       "say": "Plant stopped in Kids, climb.",
+       "alt": "smoke",
+       "swap": "Gas the plant through the opening."
+      },
+      {
+       "op": "oryx",
+       "role": "flex",
+       "gear": "Barbed Wire",
+       "job": "Return through the hatch or a wall.",
+       "also": "Wire Yellow Stairs for the first minute.",
+       "prep": "Open the hatch only if the team agrees.",
+       "early": "Stay silent in Kitchen near the hatch.",
+       "mid": "Listen under the hatch for steps.",
+       "late": "Climb the hatch while others use stairs.",
+       "say": "Under the hatch, ready.",
+       "alt": "solis",
+       "swap": "Scan from Kitchen and climb Kids Stairs."
+      },
+      {
+       "op": "caveira",
+       "role": "roam",
+       "gear": "Proximity Alarm",
+       "job": "Hide in Dining Hallway and climb late.",
+       "also": "Alarm near Bathroom Hallway.",
+       "prep": "Place the alarm and wait beside the Dining door.",
+       "early": "Do not shoot at drones or answer noise.",
+       "mid": "Take a lone guard if one comes down.",
+       "late": "Climb Yellow Stairs behind the planters.",
+       "say": "One came down alone, he is mine.",
+       "alt": "skopos",
+       "swap": "Leave a shell below and play one above."
+      },
+      {
+       "op": "mira",
+       "role": "anchor",
+       "gear": "Proximity Alarm",
+       "job": "Hold Kids and Middle through a mirror.",
+       "also": "Alarm on Bunk Balcony.",
+       "prep": "Mirror from Kids toward Middle, reinforced beside it.",
+       "early": "Watch Middle and count the enemies.",
+       "mid": "Leave for Bunk when Target opens.",
+       "late": "Hold the shared opening with Doc.",
+       "say": "Three in Target, one in Middle.",
+       "alt": "maestro",
+       "swap": "An Eye above Middle does the counting."
+      },
+      {
+       "op": "doc",
+       "role": "support",
+       "gear": "Barbed Wire",
+       "job": "Keep the upper trio alive with the monitor.",
+       "also": "Wire the door from Middle.",
+       "prep": "Wire Middle and reinforce the Target wall.",
+       "early": "Hold Bunk and look at health often.",
+       "mid": "Heal the player who left Kids.",
+       "late": "Hold Bunk for the last fight.",
+       "say": "Healing you, stay in Bunk.",
+       "alt": "thunderbird",
+       "swap": "Stations in Bunk and beside the opening."
+      }
+     ]
+    },
+    {
+     "id": "stadium-alpha-kids-bunk-d-pillow-fort",
+     "name": "Pillow Fort",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "beginner",
+     "level": 1,
+     "evidence": "original",
+     "refs": [],
+     "basis": "Our own plan. The two bomb rooms share a wall and have one staircase each on the R6Calls plan.",
+     "summary": "Join the bomb rooms, trap both stairs and stay together away from the balcony line.",
+     "needs": "Everyone low and off the balcony line.",
+     "prep": "Open the shared wall. Reinforce the Target and Middle sides. Trap both stairs.",
+     "early": "Two in Kids, two in Bunk, one near Middle.",
+     "mid": "If a wall opens, that pair crosses.",
+     "late": "Swing the plant from the other room and the stairs.",
+     "turns": [
+      {
+       "if": "The balcony is active",
+       "do": "Nobody answers, everyone keeps the inner angles"
+      },
+      {
+       "if": "The Target wall opens",
+       "do": "Both Kids players go to Bunk"
+      }
+     ],
+     "say": [
+      "Trap on Yellow Stairs",
+      "Wall open, all to Bunk"
+     ],
+     "mistakes": [
+      "Peeking Bunk Balcony for a kill.",
+      "One player left alone in Kids."
+     ],
+     "beat": "Grenades from the balcony plus an open wall.",
+     "planb": "Leave by Yellow Stairs and return by Kids Stairs.",
+     "why": "Traps, armor, fire and a jamming sound against rushes.",
+     "weak": "Nothing slows Target.",
+     "good": "Stair rushes and balcony swings.",
+     "bans": [
+      {
+       "op": "frost",
+       "swap": "kapkan",
+       "change": "Traps on the balcony frames replace mats"
+      },
+      {
+       "op": "goyo",
+       "swap": "tachanka",
+       "change": "Fire by hand on both stairs"
+      }
+     ],
+     "team": [
+      {
+       "op": "frost",
+       "role": "area",
+       "gear": "Deployable Shield",
+       "job": "Trap the balcony entries of Kids and Bunk.",
+       "also": "Shield the top of Yellow Stairs.",
+       "prep": "Mats behind the balcony entries in both rooms.",
+       "early": "Hold Bunk beside the shared wall.",
+       "mid": "Finish trapped players with a friend.",
+       "late": "Hold the opening from Bunk until the end.",
+       "say": "Mat in Kids, someone is down.",
+       "alt": "kapkan",
+       "swap": "Trap the frames and keep clear of them."
+      },
+      {
+       "op": "goyo",
+       "role": "deny",
+       "gear": "Proximity Alarm",
+       "job": "Burn Kids Stairs and the Kids bomb.",
+       "also": "Alarm in Target near the wall.",
+       "prep": "One canister on the stairs, one in Kids.",
+       "early": "Hold Kids from the opening into Bunk.",
+       "mid": "Shoot the stairs canister on contact.",
+       "late": "Shoot the Kids canister at the plant.",
+       "say": "Kids canister is still there.",
+       "alt": "tachanka",
+       "swap": "Launch fire at the same two places."
+      },
+      {
+       "op": "rook",
+       "role": "support",
+       "gear": "Nitro Cell",
+       "job": "Give armor and hold Kids with Goyo.",
+       "also": "Nitro the stairs or the wall hole.",
+       "prep": "Armor first, then the Target wall.",
+       "early": "Hold Kids with Goyo, off the balcony line.",
+       "mid": "Cross to Bunk together when the wall opens.",
+       "late": "Trade beside the opening when Kids is planted.",
+       "say": "Armor is by the shared wall.",
+       "alt": "doc",
+       "swap": "Use the monitor for the pair in contact."
+      },
+      {
+       "op": "melusi",
+       "role": "flex",
+       "gear": "Impact Grenade",
+       "job": "Slow Middle, Yellow Stairs and Target.",
+       "also": "Open the shared wall with impacts.",
+       "prep": "Banshees in Middle, stairs and Target.",
+       "early": "Hold Middle from Bunk behind the reinforcement.",
+       "mid": "Call which Banshee makes noise first.",
+       "late": "Hold Yellow Stairs at the end.",
+       "say": "Middle Banshee is loud.",
+       "alt": "thorn",
+       "swap": "Shells near the same doors."
+      },
+      {
+       "op": "warden",
+       "role": "anchor",
+       "gear": "Deployable Shield",
+       "job": "Hold Bunk against flashes and smoke.",
+       "also": "Shield the inner side of Bunk.",
+       "prep": "Shield toward Middle, then reinforce the inner wall.",
+       "early": "Hold Bunk with Frost and watch Middle.",
+       "mid": "Turn on the glasses when they flash.",
+       "late": "Shoot through smoke at the planter.",
+       "say": "I see the planter in Kids.",
+       "alt": "pulse",
+       "swap": "Scan Target and the balcony from Bunk."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "stadium-alpha-target-office-closet",
+   "name": "Target and Office Closet",
+   "floor": "2F",
+   "rooms": [
+    "Target",
+    "Office Closet"
+   ],
+   "overview": "This site is the centre of the second floor. Target touches Kids, Middle, Master Hallway and Target Hallway, and Office Closet sits behind it beside Office. Every side can be attacked, but the two bombs share a soft wall and the defenders have the shortest paths.",
+   "key": [
+    "Target Hallway. It runs past both bombs on the east side and joins two balconies.",
+    "Office. The room behind Office Closet with a hatch down to Living.",
+    "Kids. A large room with a soft wall into Target.",
+    "Master Hallway. It faces Target from the south and meets Armory Stairs.",
+    "Blue Stairs. They come up into Office Hallway beside Office."
+   ],
+   "attack": {
+    "plan": "Choose two opposite sides, for example Kids with Target Hallway, or Office with Master Hallway. A site in the middle falls when its guns must look two ways.",
+    "intel": "Drone Kids, Office and Armory. They are the three rooms where defenders wait outside the site.",
+    "entry": "Bunk Balcony takes you into Kids. Target Balcony puts you between Office Hallway and Target Hallway.",
+    "utility": "Long Target Hallway deserves a grenade or an explosive drone for its shield. Flash Office before you step in, since the room is close to both stairs in the north.",
+    "breach": "The soft walls to break are Kids into Target, Master Hallway into Target and Target Hallway into Office Closet. Defenders cannot close all of them.",
+    "vertical": "Only roof and catwalk are above. From below, use the Office hatch to block an escape or to climb with a hook, not as a firing plan.",
+    "flank": "The defenders have four staircases to come back. Trap the two nearest your main group and drone the others.",
+    "time": "Outer rooms by 1:50, first soft wall at 1:20, second at 1:00.",
+    "plant": "Plant in Target on the Kids side, or in Office Closet beside Target Hallway. The planter then sits next to your own opening.",
+    "post": "Leave the site and hold from two outer rooms. A defuser in Target can be seen from Kids and Master Hallway.",
+    "switch": "When one side is stacked, let two players keep noise there and move the defuser through the south.",
+    "solo": "Hold Master Hallway. It cuts off Armory Stairs and watches the south wall of Target.",
+    "mistakes": [
+     "Taking all five through Kids.",
+     "Pushing Target Hallway down its whole length.",
+     "Leaving Office to a defender who can hit you from Kids Stairs."
+    ],
+    "counter": [
+     {
+      "if": "They fight in Kids",
+      "do": "Enter Office and come behind them"
+     },
+     {
+      "if": "They shield Target Hallway",
+      "do": "Break the Office Closet wall beside the shield"
+     },
+     {
+      "if": "They hold Armory for a flank",
+      "do": "Clear it from the roof hatch or Armory Balcony"
+     }
+    ]
+   },
+   "defend": {
+    "plan": "Take one outer room strongly and watch the others with tools. Kids or Office is the best choice, because both sit beside the site and have stairs.",
+    "walls": [
+     {
+      "what": "Target wall toward Kids",
+      "why": "It faces the largest attacking room",
+      "who": "Target anchor"
+     },
+     {
+      "what": "Office Closet wall toward Target Hallway",
+      "why": "It protects the second bomb from the long hallway",
+      "who": "Office Closet anchor"
+     },
+     {
+      "what": "Target wall toward Master Hallway",
+      "why": "It closes the south view",
+      "who": "Third reinforcement"
+     }
+    ],
+    "openings": "Open Target to Office Closet. The two anchors then share one line and need fewer steps.",
+    "hatches": "The Office hatch is a clean way out to Living. Keep it for the last thirty seconds or for a roamer.",
+    "vertical": "Ubisoft kept breakable floors in six upstairs rooms but did not name them. Treat noise in Piano as a warning, not as proof of a hole.",
+    "intel": "Put a camera at each end of Target Hallway and one in Kids.",
+    "deny": "Target has more doors, so keep the plant denial for it. Office Closet can be held by guns.",
+    "area": "Slow Master Hallway and Target Balcony. Middle is narrow enough for one trap.",
+    "roam": "Kids and Bunk are close and have two staircases. Armory is riskier but hits the hallway from behind.",
+    "anchor": "Hold Target from Office Closet and Office Closet from Office. You then always have a room behind you.",
+    "late": "Pull into Office and Office Closet. Attackers who plant in Target must cross your line.",
+    "retake": "Take Target from Office Closet and Middle. Take Office Closet from Office and Target.",
+    "solo": "Play Office. You guard Blue Stairs, support Office Closet and have a hatch.",
+    "mistakes": [
+     "Trying to hold Kids, Armory and Office at once.",
+     "Fighting in Target Hallway without cover.",
+     "Keeping Target and Office Closet closed to each other."
+    ],
+    "adapt": [
+     {
+      "if": "They come through Kids",
+      "do": "Put two players and a mirror there"
+     },
+     {
+      "if": "They split Office and Master Hallway",
+      "do": "Stay inside and save the denial"
+     },
+     {
+      "if": "They walk Target Hallway",
+      "do": "Shield the middle and trap Target Balcony"
+     },
+     {
+      "if": "They hit late",
+      "do": "Use the time to take Kids back."
+     }
+    ]
+   },
+   "ops": {
+    "attack": [
+     {
+      "op": "hibana",
+      "why": "Several half-closed walls suit her three sets."
+     },
+     {
+      "op": "flores",
+      "why": "Drones destroy a shield in the long hallway."
+     },
+     {
+      "op": "nomad",
+      "why": "Airjabs cover stairs in the north and south."
+     },
+     {
+      "op": "iana",
+      "why": "The hologram checks Office and Armory."
+     },
+     {
+      "op": "kali",
+      "why": "Target Hallway is one of the longest lines on the map."
+     },
+     {
+      "op": "fuze",
+      "why": "Clusters through the Kids wall shake Target."
+     }
+    ],
+    "defend": [
+     {
+      "op": "mira",
+      "why": "A mirror toward Kids or Target Hallway."
+     },
+     {
+      "op": "azami",
+      "why": "Barriers cut long views in Target Hallway."
+     },
+     {
+      "op": "lesion",
+      "why": "Mines in Middle and Master Hallway."
+     },
+     {
+      "op": "alibi",
+      "why": "Kids is large enough for confusing holograms."
+     },
+     {
+      "op": "valkyrie",
+      "why": "Cameras at the ends of the hallway."
+     },
+     {
+      "op": "aruni",
+      "why": "Gates on the many doors around Target."
+     }
+    ]
+   },
+   "audio": [
+    {
+     "hear": "Steps on the east side in a long line",
+     "means": "Target Hallway is entered",
+     "do": "Ask which end, balcony or Armory, before you move."
+    },
+    {
+     "hear": "A barricade breaking beyond Kids",
+     "means": "Kids is under attack",
+     "do": "The outside player should fight once or come home."
+    },
+    {
+     "hear": "Steps in the south hallway",
+     "means": "Attackers climbed Armory Stairs",
+     "do": "Turn one gun to the south wall of Target."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Which three areas can attack Target through soft walls or doors?",
+     "options": [
+      "Tower, Garage and Lobby",
+      "Kids, Master Hallway and Target Hallway",
+      "Walk In, Bunk and Tower",
+      "Dining, Living and Piano"
+     ],
+     "right": 1,
+     "why": "Target sits in the centre and touches all three of them."
+    },
+    {
+     "q": "What does the Office hatch lead to?",
+     "options": [
+      "Kitchen",
+      "Lockers",
+      "Living",
+      "Piano"
+     ],
+     "right": 2,
+     "why": "It drops into Living on the first floor."
+    },
+    {
+     "q": "You hold Office Closet and it gets too hot. Which room behind you is still close to the bombs?",
+     "options": [
+      "Office",
+      "Armory",
+      "Bunk",
+      "Master"
+     ],
+     "right": 0,
+     "why": "Office shares a long open side with Office Closet and has Blue Stairs nearby."
+    },
+    {
+     "q": "Why attack from Kids and Target Hallway together?",
+     "options": [
+      "They share a staircase",
+      "Both have a hatch",
+      "They are next to each other",
+      "They lie on opposite sides of Target"
+     ],
+     "right": 3,
+     "why": "Defenders in Target cannot face west and east at once."
+    }
+   ],
+   "sense": [
+    {
+     "side": "attack",
+     "state": "4v4, 1:25 left. You own Kids. Two teammates in Target Hallway face a shield. Office is unknown.",
+     "ask": "How do you create the opening?",
+     "options": [
+      {
+       "do": "Open the Kids wall while the pair holds the shield",
+       "good": "It turns the shield useless",
+       "bad": "Office can still flank Kids",
+       "mark": 3
+      },
+      {
+       "do": "Bring the pair to Office by Target Balcony",
+       "good": "It removes the unknown room",
+       "bad": "Nobody holds the hallway",
+       "mark": 2
+      },
+      {
+       "do": "Push the shield together",
+       "good": "A quick win gives the site",
+       "bad": "It is the angle they prepared",
+       "mark": 1
+      }
+     ],
+     "more": "Whether a drone can reach Office.",
+     "flip": "If the hallway had no shield, pushing it would be natural."
+    },
+    {
+     "side": "defend",
+     "state": "4v3, 0:45 left. You have the lead. Kids and Master Hallway are lost.",
+     "ask": "How careful do you play?",
+     "options": [
+      {
+       "do": "Hold Office and Office Closet and wait",
+       "good": "They must cross your line to plant",
+       "bad": "A smoke plant in Target may succeed",
+       "mark": 3
+      },
+      {
+       "do": "Keep two in Target for early contact",
+       "good": "You can stop the plant quickly",
+       "bad": "Two walls look at them",
+       "mark": 1
+      },
+      {
+       "do": "Send one through Living to come up behind",
+       "good": "He can catch the planters",
+       "bad": "You play 3v3 for some time",
+       "mark": 2
+      }
+     ],
+     "more": "Whether the defuser is known.",
+     "flip": "If it were even numbers, giving up Target would be harder."
+    }
+   ],
+   "strategies": [
+    {
+     "id": "stadium-alpha-target-office-closet-a-bullseye",
+     "name": "Bullseye",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "ranked",
+     "level": 2,
+     "evidence": "original",
+     "refs": [],
+     "basis": "Our own plan. Kids and Target Hallway lie on opposite sides of Target on the R6Calls plan.",
+     "summary": "Take Kids with three and Target Hallway with two. Open the west wall and make Target untenable.",
+     "needs": "Office droned or trapped before the breach.",
+     "prep": "Drones look at Kids, Office and the hallway shield.",
+     "early": "Three enter by Bunk Balcony, two by Armory Balcony.",
+     "mid": "Clear cover in the hallway, then open the Kids wall.",
+     "late": "Plant in Target on the Kids side.",
+     "turns": [
+      {
+       "if": "Kids is held by two",
+       "do": "The hallway pair pushes and draws one back"
+      },
+      {
+       "if": "Office attacks Kids Stairs",
+       "do": "The stinger player holds and the breach waits"
+      }
+     ],
+     "say": [
+      "Kids ours, wall in five",
+      "Hallway shield gone, Target one"
+     ],
+     "mistakes": [
+      "Forgetting Middle beside the breach.",
+      "The pair in the hallway going past the Office Closet wall."
+     ],
+     "beat": "A quick counter push through Office and Kids Stairs.",
+     "planb": "Let Kids stay as noise and open the Office Closet wall from the hallway.",
+     "why": "Ranged breach, a shield destroyer, a guard for Office and two rifles.",
+     "weak": "The south is empty.",
+     "good": "Defences with strong hallway cover.",
+     "bans": [
+      {
+       "op": "hibana",
+       "swap": "ace",
+       "change": "Ace uses one canister per hole"
+      },
+      {
+       "op": "flores",
+       "swap": "ash",
+       "change": "Rounds break the hallway shield"
+      }
+     ],
+     "team": [
+      {
+       "op": "hibana",
+       "role": "breach",
+       "gear": "Claymore",
+       "job": "Open the Kids wall into Target.",
+       "also": "Claymore Middle before you shoot.",
+       "prep": "Drone the wall from Target for denial.",
+       "early": "Enter Kids second and check Bunk.",
+       "mid": "Shoot the wall and move from it.",
+       "late": "Watch Office Closet through the hole.",
+       "say": "Kids wall opens now.",
+       "alt": "ace",
+       "swap": "Throw a canister at chest height."
+      },
+      {
+       "op": "finka",
+       "role": "entry",
+       "gear": "Frag Grenade",
+       "job": "Clear Kids and Bunk for the breach.",
+       "also": "Frag Target through the opening.",
+       "prep": "Drone Kids from the balcony side first.",
+       "early": "Swing in first after a boost.",
+       "mid": "Hold Middle with your sights on Target.",
+       "late": "Enter Target and look south for a swing.",
+       "say": "Kids clear, Bunk clear.",
+       "alt": "blackbeard",
+       "swap": "Lead in from Bunk Balcony behind the shield."
+      },
+      {
+       "op": "gridlock",
+       "role": "flank",
+       "gear": "Smoke Grenade",
+       "job": "Close Office and Kids Stairs behind the breach.",
+       "also": "Smoke Target for the plant.",
+       "prep": "Leave a drone in Office facing the hatch.",
+       "early": "Follow into Kids and look to the stairs.",
+       "mid": "Throw stingers at the top of Kids Stairs.",
+       "late": "Smoke the Office Closet side of the plant.",
+       "say": "Stingers on Kids Stairs, Office is quiet.",
+       "alt": "nomad",
+       "swap": "One Airjab at the stairs and one at Middle."
+      },
+      {
+       "op": "flores",
+       "role": "clear",
+       "gear": "Stun Grenade",
+       "job": "Destroy cover in Target Hallway by drone.",
+       "also": "Flash the hallway before Deimos moves.",
+       "prep": "Drone the hallway from Armory Balcony.",
+       "early": "Clear Armory with Deimos and stay at its door.",
+       "mid": "Drive a drone under the shield.",
+       "late": "Hold the Office Closet wall from the hallway.",
+       "say": "Shield destroyed, hallway open.",
+       "alt": "ash",
+       "swap": "Shoot a round at the shield from Armory Balcony."
+      },
+      {
+       "op": "deimos",
+       "role": "second",
+       "gear": "Hard Breach Charge",
+       "job": "Hold the hallway and carry the defuser.",
+       "also": "Open the Office Closet wall by charge.",
+       "prep": "Drone Armory for a roamer before you enter.",
+       "early": "Clear Armory and look at Master Hallway.",
+       "mid": "Track the Target anchor when Hibana breaches.",
+       "late": "Enter from the hallway and plant.",
+       "say": "Tracked, he is in Office Closet.",
+       "alt": "jackal",
+       "swap": "Prints show where the anchor went."
+      }
+     ]
+    },
+    {
+     "id": "stadium-alpha-target-office-closet-a-corner-office",
+     "name": "Corner Office",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "coordinated",
+     "level": 3,
+     "evidence": "original",
+     "refs": [],
+     "basis": "Our own plan. Office lies beside Office Closet, and Master Hallway has a soft wall to Target on the R6Calls plan.",
+     "summary": "Squeeze from north and south. One group owns Office, the other opens the south wall of Target.",
+     "needs": "Two groups who can fight without help for a minute.",
+     "prep": "Drones check Office, Tower and Master.",
+     "early": "Three take Office Hallway by Target Balcony. Two climb Armory Stairs.",
+     "mid": "Clear Office, break into Office Closet and open the south wall at the same time.",
+     "late": "Plant in Office Closet with cover from Office.",
+     "turns": [
+      {
+       "if": "Office is heavily held",
+       "do": "The south pair opens the wall and plants Target"
+      },
+      {
+       "if": "Defenders leave through the hatch",
+       "do": "Let one player watch Living Hallway"
+      }
+     ],
+     "say": [
+      "Office clear, south wall open",
+      "They dropped to Living, plant now"
+     ],
+     "mistakes": [
+      "The south pair entering before the north group is ready.",
+      "Nobody looking at Kids."
+     ],
+     "beat": "A stack in Office with fire on the door.",
+     "planb": "Meet in Target Hallway and attack the wall there.",
+     "why": "A blinder, a torch, a door panel, a tracker and cameras.",
+     "weak": "The groups are far apart and cannot trade each other.",
+     "good": "Defences that put everything in Kids.",
+     "bans": [
+      {
+       "op": "maverick",
+       "swap": "thermite",
+       "change": "The south wall opens in one blast"
+      },
+      {
+       "op": "rauora",
+       "swap": "montagne",
+       "change": "He blocks the Target side with his shield"
+      }
+     ],
+     "team": [
+      {
+       "op": "ying",
+       "role": "entry",
+       "gear": "Hard Breach Charge",
+       "job": "Blind Office and take it with Jackal.",
+       "also": "Open the hatch to follow a drop.",
+       "prep": "Drone Office and Tower from Target Balcony.",
+       "early": "Swing in through Target Balcony and turn north.",
+       "mid": "Throw candelas into Office and Office Closet.",
+       "late": "Clear Office Closet left to right.",
+       "say": "Office blinded, entering.",
+       "alt": "zofia",
+       "swap": "Stun Office twice and enter with Jackal."
+      },
+      {
+       "op": "jackal",
+       "role": "second",
+       "gear": "Frag Grenade",
+       "job": "Trade in Office and find runners.",
+       "also": "Frag Office Closet before the entry.",
+       "prep": "Drone Blue Stairs for a returning player.",
+       "early": "Follow Ying into Office Hallway and trade her.",
+       "mid": "Scan prints in Office after the fight.",
+       "late": "Hold Blue Stairs and the hatch.",
+       "say": "Prints go down the hatch.",
+       "alt": "nokk",
+       "swap": "Take Office Hallway without cameras seeing you."
+      },
+      {
+       "op": "rauora",
+       "role": "support",
+       "gear": "Breach Charge",
+       "job": "Close the Office Hallway door and plant.",
+       "also": "Break the soft Office Closet wall.",
+       "prep": "Drone Office Closet for a mirror.",
+       "early": "Stay in Office Hallway with the defuser.",
+       "mid": "Fire a panel into the Office Hallway doorway.",
+       "late": "Plant in Office Closet beside Office.",
+       "say": "Panel behind us, planting in Closet.",
+       "alt": "montagne",
+       "swap": "Stand between the Target opening and the planter."
+      },
+      {
+       "op": "maverick",
+       "role": "breach",
+       "gear": "Frag Grenade",
+       "job": "Cut the south wall of Target.",
+       "also": "Frag the Target anchor through it.",
+       "prep": "Drone Master Hallway and the wall.",
+       "early": "Climb Armory Stairs behind Zero and stop in Master.",
+       "mid": "Cut a low line and hold it.",
+       "late": "Keep Target empty with shots through the line.",
+       "say": "South line is open.",
+       "alt": "thermite",
+       "swap": "Use the charge and a flash."
+      },
+      {
+       "op": "zero",
+       "role": "intel",
+       "gear": "Claymore",
+       "job": "Watch Target and Kids by camera.",
+       "also": "Claymore Armory Stairs behind the pair.",
+       "prep": "Drone Master and Master Closet for a hunter.",
+       "early": "Clear Master for Maverick and watch the closet.",
+       "mid": "Shoot a camera into the south wall.",
+       "late": "Hold Middle from Master Hallway on the camera.",
+       "say": "Camera sees two in Target.",
+       "alt": "iq",
+       "swap": "Scan devices in Target from the south."
+      }
+     ]
+    },
+    {
+     "id": "stadium-alpha-target-office-closet-a-long-hallway-club",
+     "name": "Long Hallway Club",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "beginner",
+     "level": 1,
+     "evidence": "original",
+     "refs": [],
+     "basis": "Our own plan. Target Hallway joins Target Balcony and Armory Balcony and touches both bombs on the R6Calls plan.",
+     "summary": "Everyone takes the east side. One group from each balcony, meeting beside the Office Closet wall.",
+     "needs": "Smoke for the crossing.",
+     "prep": "Drones look down the hallway and into Armory.",
+     "early": "Three enter at Target Balcony, two at Armory Balcony.",
+     "mid": "Destroy the shield, break the Office Closet wall, look inside.",
+     "late": "Smoke, plant in Office Closet beside the hole.",
+     "turns": [
+      {
+       "if": "One end is trapped",
+       "do": "Clear it by drone while the other end waits"
+      },
+      {
+       "if": "Office shoots at your back",
+       "do": "The first group turns and clears it"
+      }
+     ],
+     "say": [
+      "Both ends ready",
+      "Hole in Closet, smoke it"
+     ],
+     "mistakes": [
+      "Shooting at your own group along the hallway.",
+      "Leaving Master Hallway unwatched."
+     ],
+     "beat": "Barriers in the middle and a hunter in Armory.",
+     "planb": "Move into Office and plant from that side.",
+     "why": "Shield, explosives and radar for one long lane.",
+     "weak": "All pressure comes from one side.",
+     "good": "Teams that defend Kids.",
+     "bans": [
+      {
+       "op": "blitz",
+       "swap": "osa",
+       "change": "A clear shield holds the hallway instead of rushing"
+      },
+      {
+       "op": "sledge",
+       "swap": "buck",
+       "change": "Shells open the wall from further back"
+      }
+     ],
+     "team": [
+      {
+       "op": "blitz",
+       "role": "entry",
+       "gear": "Smoke Grenade",
+       "job": "Lead from Target Balcony with the shield.",
+       "also": "Smoke the hallway for the second pair.",
+       "prep": "Drone the north end of the hallway.",
+       "early": "Enter first and stop at the corner.",
+       "mid": "Flash the shield and hold the hallway.",
+       "late": "Enter Office Closet and flash Target.",
+       "say": "North end is safe, one flashed.",
+       "alt": "osa",
+       "swap": "Set a clear shield and shoot past it."
+      },
+      {
+       "op": "sledge",
+       "role": "second",
+       "gear": "Impact EMP Grenade",
+       "job": "Open the Office Closet wall from the hallway.",
+       "also": "EMP a trap in the hallway.",
+       "prep": "Drone the wall for reinforcement from inside.",
+       "early": "Follow the shield into the hallway.",
+       "mid": "Hammer the wall beside the bomb.",
+       "late": "Trade inside Office Closet while Thermite plants.",
+       "say": "Hole in Office Closet.",
+       "alt": "buck",
+       "swap": "Shoot a hole from the other side of the hallway."
+      },
+      {
+       "op": "thermite",
+       "role": "breach",
+       "gear": "Smoke Grenade",
+       "job": "Open the same wall if it is reinforced.",
+       "also": "Smoke the plant spot.",
+       "prep": "Drone Office for a camper behind the group.",
+       "early": "Watch Office while Sledge works on the wall.",
+       "mid": "Use the charge when the hammer cannot.",
+       "late": "Plant in Office Closet beside the hole.",
+       "say": "It is reinforced, charge going.",
+       "alt": "striker",
+       "swap": "Bring the hard breach charge and smoke."
+      },
+      {
+       "op": "solid-snake",
+       "role": "intel",
+       "gear": "Impact EMP Grenade",
+       "job": "Clear Armory and read the hallway.",
+       "also": "EMP devices at the south end.",
+       "prep": "Drone Armory from its balcony before you go in.",
+       "early": "Enter Armory quietly with Ash behind you.",
+       "mid": "Say who stands in Master Hallway.",
+       "late": "Hold the south end of the hallway.",
+       "say": "Radar clear at the south end.",
+       "alt": "lion",
+       "swap": "Scan both ends before the push."
+      },
+      {
+       "op": "ash",
+       "role": "flex",
+       "gear": "Claymore",
+       "job": "Break cover from the south end.",
+       "also": "Claymore Master Hallway.",
+       "prep": "Drone Master Hallway for a flank.",
+       "early": "Enter Armory after Snake and look north.",
+       "mid": "Fire a round at the hallway shield.",
+       "late": "Hold Target's hallway door for the planter.",
+       "say": "Shield is broken from the south.",
+       "alt": "zofia",
+       "swap": "Shoot an impact at the shield, then a stun."
+      }
+     ]
+    },
+    {
+     "id": "stadium-alpha-target-office-closet-d-hallway-monitor",
+     "name": "Hallway Monitor",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "ranked",
+     "level": 2,
+     "evidence": "original",
+     "refs": [],
+     "basis": "Our own plan. Target Hallway touches both bombs and two balconies on the R6Calls plan, so it is the first thing to close.",
+     "summary": "Close Target Hallway with cover and tools. Hold Kids with two and fall back into Target.",
+     "needs": "Barriers and traps placed before anyone roams.",
+     "prep": "Barrier the hallway, reinforce Office Closet toward it and open the wall between the bombs.",
+     "early": "Two in Kids, one in the hallway, two on site.",
+     "mid": "Kids returns through the wall or Middle. The hallway player moves to Office Closet.",
+     "late": "Office and Office Closet hold the last line.",
+     "turns": [
+      {
+       "if": "Kids is not attacked",
+       "do": "One of the pair goes to Master Hallway"
+      },
+      {
+       "if": "The hallway falls early",
+       "do": "Kids comes home at once"
+      }
+     ],
+     "say": [
+      "Hallway still closed",
+      "Kids lost, coming through Middle"
+     ],
+     "mistakes": [
+      "Leaving the barrier gap open to the balcony.",
+      "Keeping two in Kids when Office is entered."
+     ],
+     "beat": "A north and south split that avoids both strong places.",
+     "planb": "Give Target and hold Office and Office Closet with everyone.",
+     "why": "Barriers, mines, holograms and calm guns.",
+     "weak": "Master Hallway has only traps.",
+     "good": "East and west pinches.",
+     "bans": [
+      {
+       "op": "azami",
+       "swap": "castle",
+       "change": "Panels close the ends of the hallway"
+      },
+      {
+       "op": "lesion",
+       "swap": "melusi",
+       "change": "Banshees slow Middle and Master Hallway"
+      }
+     ],
+     "team": [
+      {
+       "op": "azami",
+       "role": "support",
+       "gear": "Impact Grenade",
+       "job": "Close Target Hallway with barriers and guard them.",
+       "also": "Open Target to Office Closet with impacts.",
+       "prep": "Two barriers in the hallway, three kept back.",
+       "early": "Hold the hallway from the Target door.",
+       "mid": "Repair the one they break first.",
+       "late": "Seal the Kids wall hole beside the bomb.",
+       "say": "Hallway barrier is new again.",
+       "alt": "castle",
+       "swap": "Panel both ends of the hallway."
+      },
+      {
+       "op": "lesion",
+       "role": "area",
+       "gear": "Bulletproof Camera",
+       "job": "Mine Master Hallway, Middle and Armory.",
+       "also": "Camera on Armory Stairs.",
+       "prep": "First mines in Master Hallway and Middle.",
+       "early": "Hold Target's south side near Master Hallway.",
+       "mid": "Throw new mines at the Kids side.",
+       "late": "Call each mine near the bomb.",
+       "say": "Mine in Master Hallway, one.",
+       "alt": "melusi",
+       "swap": "Place Banshees at the same doors."
+      },
+      {
+       "op": "alibi",
+       "role": "shallow",
+       "gear": "Observation Blocker",
+       "job": "Hold Kids with false targets for one minute.",
+       "also": "Block a drone view near Kids Stairs.",
+       "prep": "Holograms by the balcony entry and Kids Stairs.",
+       "early": "Wait at the Target side of Kids.",
+       "mid": "Shoot who fires at a hologram.",
+       "late": "Go home through Middle and hold Target.",
+       "say": "Pinged one on Bunk Balcony.",
+       "alt": "ela",
+       "swap": "Mines at the balcony entry and an earlier exit."
+      },
+      {
+       "op": "jager",
+       "role": "flex",
+       "gear": "Bulletproof Camera",
+       "job": "Trade in Kids and stop grenades.",
+       "also": "Camera on Bunk Balcony.",
+       "prep": "ADS in Kids and one in Target.",
+       "early": "Hold Kids near Middle as Alibi's partner.",
+       "mid": "Leave together with Alibi after the first trade.",
+       "late": "Hold Target from Office Closet at the opening.",
+       "say": "ADS in Target is ready.",
+       "alt": "vigil",
+       "swap": "Trade in Kids and leave unseen."
+      },
+      {
+       "op": "warden",
+       "role": "anchor",
+       "gear": "Nitro Cell",
+       "job": "Hold Office Closet through smoke and flashes.",
+       "also": "Nitro the hallway wall if it opens.",
+       "prep": "Reinforce Office Closet toward the hallway.",
+       "early": "Watch the hallway wall and Office.",
+       "mid": "Turn on the glasses when smoke lands.",
+       "late": "Swing Target with Jäger when the plant starts.",
+       "say": "Smoke in the hallway, I see one.",
+       "alt": "rook",
+       "swap": "Armor for all and the same post."
+      }
+     ]
+    },
+    {
+     "id": "stadium-alpha-target-office-closet-d-kids-table",
+     "name": "Kids Table",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "coordinated",
+     "level": 3,
+     "evidence": "original",
+     "refs": [],
+     "basis": "Our own plan. Kids has a soft wall into Target and two staircases close by on the R6Calls plan.",
+     "summary": "Hold Kids as a third bomb with a mirror and denial. If the west is safe, the rest of the site can look east.",
+     "needs": "Three players who trust each other in one large room.",
+     "prep": "Mirror from Target toward Kids. Reinforce around it. Trap Bunk Balcony.",
+     "early": "Two in Kids, one behind the mirror, one in Office, one in Target Hallway.",
+     "mid": "Kids falls back to Bunk or Target. The mirror stays.",
+     "late": "Stop the plant in Target and swing from Middle and Office Closet.",
+     "turns": [
+      {
+       "if": "They come by Office",
+       "do": "The Kids pair climbs around by Kids Stairs"
+      },
+      {
+       "if": "The mirror breaks",
+       "do": "Target moves to Office Closet"
+      }
+     ],
+     "say": [
+      "Mirror sees Kids, two in",
+      "Office lost, we go around"
+     ],
+     "mistakes": [
+      "Shooting through your own mirror line.",
+      "Leaving the Office player without news."
+     ],
+     "beat": "An attack on Office with four players.",
+     "planb": "Give up Kids and use Middle as the new front.",
+     "why": "A mirror, blinding mines, a drone burst and quick legs.",
+     "weak": "Target Hallway has one gun.",
+     "good": "Bunk Balcony entries.",
+     "bans": [
+      {
+       "op": "mira",
+       "swap": "maestro",
+       "change": "An Eye above the wall gives the same view"
+      },
+      {
+       "op": "echo",
+       "swap": "goyo",
+       "change": "A canister hidden in Target burns the plant"
+      }
+     ],
+     "team": [
+      {
+       "op": "mira",
+       "role": "anchor",
+       "gear": "Nitro Cell",
+       "job": "Watch Kids from Target through a mirror.",
+       "also": "Nitro the Kids side of the wall.",
+       "prep": "Place the mirror and reinforce both sides.",
+       "early": "Call every step in Kids to your pair there.",
+       "mid": "Stay beside the glass when they see it.",
+       "late": "Hold Target from the mirror corner.",
+       "say": "Mirror sees two near Kids Stairs.",
+       "alt": "maestro",
+       "swap": "Place the Eye high and close it when shot."
+      },
+      {
+       "op": "fenrir",
+       "role": "area",
+       "gear": "Observation Blocker",
+       "job": "Blind the Bunk Balcony entries into Kids.",
+       "also": "Block a view of the mirror.",
+       "prep": "Mines at two balcony entries and in Middle.",
+       "early": "Hold Kids from the stairs side.",
+       "mid": "Turn on the Middle mine when leaving.",
+       "late": "Hold Bunk and Yellow Stairs as the flank.",
+       "say": "Balcony mine is on.",
+       "alt": "ela",
+       "swap": "Mines that go off alone need more space."
+      },
+      {
+       "op": "oryx",
+       "role": "roam",
+       "gear": "Proximity Alarm",
+       "job": "Fight in Kids and use the hatch.",
+       "also": "Alarm on Kids Stairs.",
+       "prep": "Open the hatch if you plan to use it.",
+       "early": "Wait beside Bunk for the first swing.",
+       "mid": "Dash into the entry and leave.",
+       "late": "Climb the hatch for a late hit.",
+       "say": "Dropping, back in ten seconds.",
+       "alt": "caveira",
+       "swap": "Hide in Bunk and take the last one in."
+      },
+      {
+       "op": "echo",
+       "role": "deny",
+       "gear": "Deployable Shield",
+       "job": "Stop the plant in Target with a Yokai.",
+       "also": "Shield Office's hallway door.",
+       "prep": "One Yokai in Target and one in Target Hallway.",
+       "early": "Stay in Office behind the shield.",
+       "mid": "Use the hallway drone to warn Mute.",
+       "late": "Burst the planter and call the swing.",
+       "say": "Target plant stopped.",
+       "alt": "goyo",
+       "swap": "Shoot a hidden canister when they plant."
+      },
+      {
+       "op": "mute",
+       "role": "flex",
+       "gear": "Bulletproof Camera",
+       "job": "Hold Target Hallway and jam its wall.",
+       "also": "Camera on Armory Balcony.",
+       "prep": "Jam the Office Closet wall and the hallway.",
+       "early": "Hold the hallway door from Office Closet.",
+       "mid": "Step inside when one end is entered.",
+       "late": "Hold Office Closet with Echo on the inside.",
+       "say": "Hallway jammed, one at Armory.",
+       "alt": "kaid",
+       "swap": "A claw on the wall and a longer gun."
+      }
+     ]
+    },
+    {
+     "id": "stadium-alpha-target-office-closet-d-middle-managers",
+     "name": "Middle Managers",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "beginner",
+     "level": 1,
+     "evidence": "original",
+     "refs": [],
+     "basis": "Our own plan. Office, Office Closet and Target touch each other on the R6Calls plan, so five players can stay close.",
+     "summary": "Hold three rooms in a row, Office, Office Closet and Target. Traps watch everything else.",
+     "needs": "The wall between the bombs open and the outer walls closed.",
+     "prep": "Reinforce Kids, Master Hallway and Target Hallway walls. Open Target to Office Closet.",
+     "early": "One in Office, two in Office Closet, two in Target.",
+     "mid": "Target steps back into Office Closet when a wall opens.",
+     "late": "Hold the Target bomb from the north.",
+     "turns": [
+      {
+       "if": "Office is attacked",
+       "do": "One from Office Closet joins him"
+      },
+      {
+       "if": "Two walls of Target open",
+       "do": "Everyone leaves Target"
+      }
+     ],
+     "say": [
+      "Target too open, come north",
+      "Office needs one"
+     ],
+     "mistakes": [
+      "Going to Kids alone.",
+      "Staying in Target because it was fine a minute ago."
+     ],
+     "beat": "A group in Office before the others notice.",
+     "planb": "Drop the Office hatch as a team and return by Kids Stairs.",
+     "why": "Gates, healing, gas and noise that need few decisions.",
+     "weak": "Outer rooms are free.",
+     "good": "Teams that attack from one side.",
+     "bans": [
+      {
+       "op": "aruni",
+       "swap": "kapkan",
+       "change": "Traps on the same doors"
+      },
+      {
+       "op": "smoke",
+       "swap": "tachanka",
+       "change": "Fire covers Target from Office Closet"
+      }
+     ],
+     "team": [
+      {
+       "op": "aruni",
+       "role": "area",
+       "gear": "Barbed Wire",
+       "job": "Gate the doors around Target and shoot late.",
+       "also": "Wire Middle near Target.",
+       "prep": "Gates at Middle, the hallway and Office.",
+       "early": "Hold Target from the Office Closet side.",
+       "mid": "Tell the team which gate is gone.",
+       "late": "Shoot through a small hole into Target.",
+       "say": "Middle gate is gone.",
+       "alt": "kapkan",
+       "swap": "Trap the same frames."
+      },
+      {
+       "op": "smoke",
+       "role": "deny",
+       "gear": "Deployable Shield",
+       "job": "Gas Target when they plant from the north.",
+       "also": "Shield the opening between the bombs.",
+       "prep": "Reinforce the Kids wall into Target.",
+       "early": "Hold Target with Aruni for the first minute.",
+       "mid": "Step back early and save the gas.",
+       "late": "Throw gas into Target from Office Closet.",
+       "say": "Two canisters left for Target.",
+       "alt": "tachanka",
+       "swap": "Fire three grenades in a row at the bomb."
+      },
+      {
+       "op": "thunderbird",
+       "role": "support",
+       "gear": "Barbed Wire",
+       "job": "Heal the three rooms with her stations.",
+       "also": "Wire Office Hallway near Office.",
+       "prep": "Stations in Office, Office Closet and Target.",
+       "early": "Hold Office Closet and move to the hurt side.",
+       "mid": "Protect a station from the hallway side.",
+       "late": "Stay between Office and Office Closet.",
+       "say": "Station in Office Closet.",
+       "alt": "doc",
+       "swap": "Monitor all three rooms from Office Closet."
+      },
+      {
+       "op": "pulse",
+       "role": "intel",
+       "gear": "Nitro Cell",
+       "job": "Find players in the hallway and Kids.",
+       "also": "Nitro the hallway wall.",
+       "prep": "Reinforce Office Closet toward the hallway.",
+       "early": "Scan the hallway from inside Office Closet.",
+       "mid": "Say which side has more people.",
+       "late": "Scan for the planter in Target.",
+       "say": "Three in the hallway, one in Kids.",
+       "alt": "solis",
+       "swap": "Scan drones and breach tools instead."
+      },
+      {
+       "op": "clash",
+       "role": "anchor",
+       "gear": "Barbed Wire",
+       "job": "Hold Office and block its hallway door.",
+       "also": "Wire the top of Blue Stairs.",
+       "prep": "Choose the shield spot at the hallway door.",
+       "early": "Anchor and watch from Office Closet.",
+       "mid": "Shock the entry and ask for one helper.",
+       "late": "Bring the shield into Office Closet.",
+       "say": "Two at Office, slowed.",
+       "alt": "frost",
+       "swap": "Mats behind Office's hallway door."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "ubi-alpha",
+   "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/maps/stadium-alpha",
+   "kind": "official",
+   "claim": "Stadium Alpha was updated in September 2026 and is played in Quick Match and Unranked.",
+   "accessed": "2026-12-31"
+  },
+  {
+   "id": "ubi-splitfire",
+   "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/seasons/splitfire",
+   "kind": "official",
+   "claim": "The September 2026 season lists Stadium Alpha under modernized maps and names no layout change.",
+   "accessed": "2026-12-31"
+  },
+  {
+   "id": "ubi-newblood",
+   "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/seasons/newblood",
+   "kind": "official",
+   "claim": "In June 2024 the bulletproof glass left the Stadium maps, bomb sites were set to Kitchen with Dining and Piano with Living on the first floor, and breakable floors upstairs went from ten rooms to six. Older than the 2026 refresh.",
+   "accessed": "2026-12-31"
+  },
+  {
+   "id": "sense-map",
+   "url": "https://senseos.gg/wiki/rainbow-six-siege/interactive-map/",
+   "kind": "community",
+   "claim": "Floor plans from R6Calls with the four site pairs, hatches, breakable walls and four staircases. The page says its Stadium plans predate the September 2026 refresh.",
+   "accessed": "2026-12-31"
+  },
+  {
+   "id": "sense-reworks",
+   "url": "https://senseos.gg/guides/rainbow-six-siege/map-reworks/",
+   "kind": "guide",
+   "claim": "A modernization keeps a map's layout and changes textures, lighting and some destructible objects. Stadium Alpha got one in September 2026.",
+   "accessed": "2026-12-31"
+  },
+  {
+   "id": "playhub",
+   "url": "https://playhub.com/blog/r6/map-callouts-guide-741595",
+   "kind": "guide",
+   "claim": "Callout list that describes Stadium Alpha as built from pieces inspired by Hereford Base and Oregon. Used only for names.",
+   "accessed": "2026-12-31"
+  }
+ ],
+ "unsure": [
+  "Ubisoft says six second-floor rooms keep breakable floors but does not name them. The plan marks only parts of Armory and Walk In, so no strategy depends on shooting through any other floor.",
+  "Sources name the second top-floor bomb room Closet or Office. This guide uses Office Closet, the room beside Office where the plan puts the bomb.",
+  "The way out of the Basement spawn was not confirmed, and no plan depends on it.",
+  "Ubisoft published no list of small changes for the September 2026 refresh, so single walls and windows should be checked in a custom game."
+ ],
+ "checked": "2026-12-31"
+}

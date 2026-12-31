@@ -1,0 +1,120 @@
+{
+ "env": "industrial",
+ "game": "r6siege",
+ "aim": [
+  {
+   "id": "head",
+   "name": "Spine Corridor Heads",
+   "kind": "head",
+   "at": [
+    -1,
+    0,
+    -6,
+    0
+   ],
+   "why": "",
+   "seed": 1,
+   "game": ""
+  },
+  {
+   "id": "door",
+   "name": "North Yard Doorways",
+   "kind": "door",
+   "at": [
+    -11.4,
+    0,
+    12.4,
+    135
+   ],
+   "why": "",
+   "seed": 1,
+   "game": ""
+  },
+  {
+   "id": "stairs",
+   "name": "Stairs off the Spine",
+   "kind": "stairs",
+   "at": [
+    -1.2,
+    0,
+    2.6,
+    270
+   ],
+   "why": "",
+   "seed": 1,
+   "game": ""
+  },
+  {
+   "id": "lean",
+   "name": "North Yard Leans",
+   "kind": "lean",
+   "at": [
+    -0.9,
+    0,
+    14.5,
+    180
+   ],
+   "why": "",
+   "seed": 1,
+   "game": ""
+  },
+  {
+   "id": "hipads",
+   "name": "Machine Floor Near and Far",
+   "kind": "hipads",
+   "at": [
+    -13.8,
+    -0.2,
+    0.1,
+    90
+   ],
+   "why": "",
+   "seed": 1,
+   "game": ""
+  },
+  {
+   "id": "vertical",
+   "name": "Truck Park Upper Floors",
+   "kind": "vertical",
+   "at": [
+    -18,
+    0,
+    -17.6,
+    45
+   ],
+   "why": "",
+   "seed": 1,
+   "game": ""
+  },
+  {
+   "id": "sweep",
+   "name": "Production Line Clear",
+   "kind": "sweep",
+   "at": [
+    -14.6,
+    0,
+    -8,
+    45
+   ],
+   "why": "",
+   "seed": 1,
+   "game": ""
+  },
+  {
+   "id": "stop",
+   "name": "Truck Park Stops",
+   "kind": "stop",
+   "at": [
+    -0.6,
+    0,
+    -17.6,
+    0
+   ],
+   "why": "",
+   "seed": 1,
+   "game": ""
+  }
+ ],
+ "audio": [],
+ "both": []
+}

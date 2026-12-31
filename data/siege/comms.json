@@ -1,0 +1,620 @@
+{
+ "schema": "arcminute.siege-comms/1",
+ "checked": "2026-12-31",
+ "note": "Written for practice by Arcminute.",
+ "moments": [
+  {
+   "id": "contact",
+   "topic": "callouts",
+   "seat": "entry",
+   "state": "You see one attacker in {room} on the {floor}. They have not seen you.",
+   "more": "Number, place, then one useful detail. Stop there.",
+   "options": [
+    {
+     "say": "One, {room}, not looking at me",
+     "mark": 3,
+     "good": "Number, place and what they are doing. Your team can act on it.",
+     "bad": ""
+    },
+    {
+     "say": "{room}! {room}! {room}!",
+     "mark": 1,
+     "good": "The place is there.",
+     "bad": "Nobody knows how many, or whether you are in a fight."
+    },
+    {
+     "say": "He's right there, by the thing",
+     "mark": 0,
+     "good": "",
+     "bad": "It only means something to you."
+    },
+    {
+     "say": "Someone is on the {floor}, I think near {room} or maybe {room2}, wait, no, {room}",
+     "mark": 1,
+     "good": "The right room is in there.",
+     "bad": "By the time it is said, the player has moved."
+    }
+   ]
+  },
+  {
+   "id": "death",
+   "topic": "after elimination",
+   "seat": "any",
+   "state": "You have just been eliminated from {room}. You hit the player who did it twice.",
+   "more": "Say what you know in one breath, then be quiet so the others can hear.",
+   "options": [
+    {
+     "say": "Last seen {room}, hurt, they are alone",
+     "mark": 3,
+     "good": "Where, how hurt and how many. That is all the next player needs.",
+     "bad": ""
+    },
+    {
+     "say": "How does that not kill him?",
+     "mark": 0,
+     "good": "",
+     "bad": "Your team learns nothing, and cannot hear the steps next to them."
+    },
+    {
+     "say": "One in {room}",
+     "mark": 2,
+     "good": "Short and true.",
+     "bad": "You know they are hurt. That can decide whether a teammate swings."
+    },
+    {
+     "say": "Go {room} now, go, he's one shot, go go go",
+     "mark": 1,
+     "good": "They learn the player is hurt.",
+     "bad": "You are giving orders without knowing what your team sees."
+    }
+   ]
+  },
+  {
+   "id": "gone-quiet",
+   "topic": "after elimination",
+   "seat": "any",
+   "state": "You were eliminated twenty seconds ago. A teammate is alone against two and the room is silent.",
+   "more": "After you are out, talk only when a camera or drone shows something new.",
+   "options": [
+    {
+     "say": "(Say nothing unless you see something new)",
+     "mark": 3,
+     "good": "They need their ears more than your advice.",
+     "bad": ""
+    },
+    {
+     "say": "Check your left. Now go right. Watch the door!",
+     "mark": 0,
+     "good": "",
+     "bad": "They cannot hear steps while you talk, and you are guessing."
+    },
+    {
+     "say": "Two left. Twenty seconds",
+     "mark": 2,
+     "good": "Time and numbers are useful once.",
+     "bad": "They can see both on the screen."
+    },
+    {
+     "say": "You've got this, take your time",
+     "mark": 1,
+     "good": "It is kind.",
+     "bad": "It is still noise in the moment they are listening."
+    }
+   ]
+  },
+  {
+   "id": "steps",
+   "topic": "sound",
+   "seat": "anchor",
+   "state": "You hear steps above you. You are in {room}. It could be your own roamer.",
+   "more": "Separate what you heard from what you think it means.",
+   "options": [
+    {
+     "say": "Steps above {room}. Is that one of ours?",
+     "mark": 3,
+     "good": "It says what you heard, where, and asks the one thing that matters.",
+     "bad": ""
+    },
+    {
+     "say": "They're above us!",
+     "mark": 1,
+     "good": "It warns the team.",
+     "bad": "You do not know that it is them. Somebody may turn on a teammate."
+    },
+    {
+     "say": "I hear something",
+     "mark": 0,
+     "good": "",
+     "bad": "Everyone hears something."
+    },
+    {
+     "say": "Two attackers above {room}, about to open the floor",
+     "mark": 1,
+     "good": "If it is true it is very useful.",
+     "bad": "You heard steps. The rest is a guess said as a fact."
+    }
+   ]
+  },
+  {
+   "id": "sure",
+   "topic": "sound",
+   "seat": "roam",
+   "state": "You heard glass break near {room2} about ten seconds ago. You saw nobody.",
+   "more": "Old news is useful as long as you say how old it is.",
+   "options": [
+    {
+     "say": "Glass near {room2}, ten seconds ago, did not see anyone",
+     "mark": 3,
+     "good": "Place, age and how sure you are.",
+     "bad": ""
+    },
+    {
+     "say": "They're in {room2}",
+     "mark": 1,
+     "good": "It points at the right part of the map.",
+     "bad": "They may only have broken the window to look in."
+    },
+    {
+     "say": "Someone could be somewhere in the back",
+     "mark": 0,
+     "good": "",
+     "bad": "There is nothing to act on."
+    },
+    {
+     "say": "Glass, {room2}",
+     "mark": 2,
+     "good": "Short and true.",
+     "bad": "It sounds as if it happened just now."
+    }
+   ]
+  },
+  {
+   "id": "operator",
+   "topic": "operators",
+   "seat": "intel",
+   "state": "On a camera you see Thermite and one more attacker setting up outside {room}.",
+   "more": "Name an operator when the name changes what your team should do.",
+   "options": [
+    {
+     "say": "Thermite plus one outside {room}, setting up",
+     "mark": 3,
+     "good": "The name tells your team which wall is next.",
+     "bad": ""
+    },
+    {
+     "say": "Two outside {room}",
+     "mark": 2,
+     "good": "Number and place are right.",
+     "bad": "Knowing that one of them can open the wall changes what your team does."
+    },
+    {
+     "say": "They are going to do the wall",
+     "mark": 1,
+     "good": "Probably right.",
+     "bad": "Which wall, who, and how many?"
+    },
+    {
+     "say": "I can see them on the cam",
+     "mark": 0,
+     "good": "",
+     "bad": "Your team cannot see your screen."
+    }
+   ]
+  },
+  {
+   "id": "utility",
+   "topic": "gadgets",
+   "seat": "clear",
+   "state": "You have just used your last gadget. Two defender gadgets are still up in {room}.",
+   "more": "Say when you run out. The plan depends on it.",
+   "options": [
+    {
+     "say": "I'm out. Two still up in {room}",
+     "mark": 3,
+     "good": "The team knows what you cannot do any more and what is left to do.",
+     "bad": ""
+    },
+    {
+     "say": "Cleared it",
+     "mark": 0,
+     "good": "",
+     "bad": "It is not true. The entry will walk into the two that are left."
+    },
+    {
+     "say": "Somebody help me clear",
+     "mark": 1,
+     "good": "You ask for help.",
+     "bad": "Nobody knows where or how much."
+    },
+    {
+     "say": "Two up in {room}",
+     "mark": 2,
+     "good": "They know what is left.",
+     "bad": "They still think you can deal with it."
+    }
+   ]
+  },
+  {
+   "id": "plan-change",
+   "topic": "team",
+   "seat": "leader",
+   "state": "The way through {room} is blocked. You want everyone at {room2}. Forty seconds are left.",
+   "more": "Late in a round, one clear instruction beats a better one that comes late.",
+   "options": [
+    {
+     "say": "Leave {room}. All of us {room2}, now",
+     "mark": 3,
+     "good": "One decision, one place, one moment.",
+     "bad": ""
+    },
+    {
+     "say": "Maybe we should think about {room2}?",
+     "mark": 1,
+     "good": "The idea is there.",
+     "bad": "At forty seconds, a question splits the team."
+    },
+    {
+     "say": "{room} is dead, why did nobody clear it",
+     "mark": 0,
+     "good": "",
+     "bad": "It explains the past and says nothing about the next step."
+    },
+    {
+     "say": "I'm going {room2}",
+     "mark": 2,
+     "good": "They know where you are.",
+     "bad": "They do not know whether they should come."
+    }
+   ]
+  },
+  {
+   "id": "confirm",
+   "topic": "team",
+   "seat": "breach",
+   "state": "The caller asks whether you are ready to open the wall at {room}. You need five more seconds.",
+   "more": "Answer a timing question with a number.",
+   "options": [
+    {
+     "say": "Five seconds",
+     "mark": 3,
+     "good": "They can count it down with you.",
+     "bad": ""
+    },
+    {
+     "say": "Almost",
+     "mark": 1,
+     "good": "They know you are not ready.",
+     "bad": "Almost could be two seconds or twenty."
+    },
+    {
+     "say": "Yes",
+     "mark": 0,
+     "good": "",
+     "bad": "They go, and the wall is still closed."
+    },
+    {
+     "say": "Wait wait wait",
+     "mark": 1,
+     "good": "It stops them.",
+     "bad": "It does not say for how long."
+    }
+   ]
+  },
+  {
+   "id": "plant",
+   "topic": "objective",
+   "seat": "support",
+   "state": "You are about to plant in {room}. Two teammates are alive.",
+   "more": "Before a plant, say the place and the two things you need.",
+   "options": [
+    {
+     "say": "Planting {room}. Need the door and the flank held",
+     "mark": 3,
+     "good": "They know what you are doing and what you need.",
+     "bad": ""
+    },
+    {
+     "say": "Cover me",
+     "mark": 1,
+     "good": "They know you need help.",
+     "bad": "From where?"
+    },
+    {
+     "say": "Planting",
+     "mark": 2,
+     "good": "The team knows the clock is about to change.",
+     "bad": "Both may end up watching the same door."
+    },
+    {
+     "say": "(Plant without saying anything)",
+     "mark": 0,
+     "good": "",
+     "bad": "Someone may walk away from the angle that keeps you alive."
+    }
+   ]
+  },
+  {
+   "id": "defuse",
+   "topic": "objective",
+   "seat": "anchor",
+   "state": "The defuser is down in {room}. You think that one attacker is outside and one is inside.",
+   "more": "In a retake, agree who disables and who watches. It takes one sentence.",
+   "options": [
+    {
+     "say": "One inside {room}, one maybe outside. I'll go in second",
+     "mark": 3,
+     "good": "Known and guessed are kept apart, and the order is clear.",
+     "bad": ""
+    },
+    {
+     "say": "Defuse! Defuse!",
+     "mark": 0,
+     "good": "",
+     "bad": "Everyone knows it has to be done. Nobody knows who does it."
+    },
+    {
+     "say": "I'll defuse",
+     "mark": 2,
+     "good": "One job is taken.",
+     "bad": "Your teammate does not know where to look."
+    },
+    {
+     "say": "They're both in there",
+     "mark": 1,
+     "good": "It is a warning.",
+     "bad": "You only think so, and the one outside will win it for them."
+    }
+   ]
+  },
+  {
+   "id": "flank",
+   "topic": "timing",
+   "seat": "flank",
+   "state": "You are watching the stairs near {room2}. You hear a door open behind them, then nothing.",
+   "more": "A flank call should say whether you still have it covered.",
+   "options": [
+    {
+     "say": "Door by {room2}, holding it. Careful behind you",
+     "mark": 3,
+     "good": "They know what it was, that you are on it, and what it means for them.",
+     "bad": ""
+    },
+    {
+     "say": "Flank!",
+     "mark": 1,
+     "good": "Everyone turns around.",
+     "bad": "Everyone turns around, and the push stops."
+    },
+    {
+     "say": "All good here",
+     "mark": 0,
+     "good": "",
+     "bad": "It was not. You heard something."
+    },
+    {
+     "say": "Maybe one behind",
+     "mark": 2,
+     "good": "It keeps them aware.",
+     "bad": "They do not know whether you still hold it."
+    }
+   ]
+  },
+  {
+   "id": "timing",
+   "topic": "timing",
+   "seat": "leader",
+   "state": "Thirty-five seconds are left and nobody has talked for a while. The defuser is with you near {room}.",
+   "more": "Time calls are only useful together with what to do.",
+   "options": [
+    {
+     "say": "Thirty-five. I have the defuser. We go through {room} on three",
+     "mark": 3,
+     "good": "Time, who has it, where and when.",
+     "bad": ""
+    },
+    {
+     "say": "Guys, time",
+     "mark": 1,
+     "good": "It reminds them.",
+     "bad": "They can see the clock. They need a plan."
+    },
+    {
+     "say": "What are we doing?",
+     "mark": 0,
+     "good": "",
+     "bad": "It costs five seconds and gives nobody a job."
+    },
+    {
+     "say": "I'm planting {room}",
+     "mark": 2,
+     "good": "They know your plan.",
+     "bad": "They do not know when, so they cannot arrive with you."
+    }
+   ]
+  },
+  {
+   "id": "roles",
+   "topic": "team",
+   "seat": "leader",
+   "state": "Preparation is about to begin. One teammate has not said what they will do and the wall next to {room} is not taken.",
+   "more": "Ask one person for one thing.",
+   "options": [
+    {
+     "say": "Can you take the wall by {room}? I have the hatch",
+     "mark": 3,
+     "good": "One named job, and they can see you are doing yours.",
+     "bad": ""
+    },
+    {
+     "say": "Someone do the wall",
+     "mark": 1,
+     "good": "The job is named.",
+     "bad": "Someone is nobody."
+    },
+    {
+     "say": "Why are you just standing there?",
+     "mark": 0,
+     "good": "",
+     "bad": "They may not know the map. Now they will not ask."
+    },
+    {
+     "say": "I'll do everything then",
+     "mark": 0,
+     "good": "",
+     "bad": "You will run out of time, and they still have nothing to do."
+    }
+   ]
+  },
+  {
+   "id": "save-info",
+   "topic": "information",
+   "seat": "intel",
+   "state": "You found the defenders' setup with a drone: a shield in {room} and one player lying behind it. The push starts in five seconds.",
+   "more": "Before a push, say only what the first player has to know.",
+   "options": [
+    {
+     "say": "Shield in {room}, one lying behind it, right side",
+     "mark": 3,
+     "good": "It is what the first player will meet, in the order they meet it.",
+     "bad": ""
+    },
+    {
+     "say": "There's a lot of stuff in there",
+     "mark": 0,
+     "good": "",
+     "bad": "Every site has a lot of stuff."
+    },
+    {
+     "say": "One in {room}",
+     "mark": 2,
+     "good": "Number and place.",
+     "bad": "The entry will aim at head height, and the player is on the floor."
+    },
+    {
+     "say": "Shield, wire, a camera on the left wall, two soft walls, one player I think",
+     "mark": 1,
+     "good": "It is all true.",
+     "bad": "In five seconds they will remember the first two things."
+    }
+   ]
+  },
+  {
+   "id": "disagree",
+   "topic": "team",
+   "seat": "any",
+   "state": "The caller wants to go through {room}. You know that two defenders are there.",
+   "more": "Bring a fact, not an opinion.",
+   "options": [
+    {
+     "say": "Two in {room}. {room2} looked empty",
+     "mark": 3,
+     "good": "You give a reason and another way without arguing.",
+     "bad": ""
+    },
+    {
+     "say": "No, that's stupid",
+     "mark": 0,
+     "good": "",
+     "bad": "Now there is an argument and still no plan."
+    },
+    {
+     "say": "Okay",
+     "mark": 1,
+     "good": "The team stays together.",
+     "bad": "They will walk into two players you knew about."
+    },
+    {
+     "say": "I'm not going there",
+     "mark": 1,
+     "good": "They know they are one short.",
+     "bad": "They do not know why."
+    }
+   ]
+  },
+  {
+   "id": "low",
+   "topic": "callouts",
+   "seat": "anchor",
+   "state": "You were hit and are nearly out. You are holding {room} alone and nobody has pushed yet.",
+   "more": "Your own state is information too.",
+   "options": [
+    {
+     "say": "I'm low, still holding {room}",
+     "mark": 3,
+     "good": "They know the door is watched and that it may not last.",
+     "bad": ""
+    },
+    {
+     "say": "I'm one shot, I'm dead, I'm so dead",
+     "mark": 0,
+     "good": "",
+     "bad": "Nobody knows where you are or whether the door is held."
+    },
+    {
+     "say": "Need someone {room}",
+     "mark": 2,
+     "good": "It gets you help.",
+     "bad": "They may think the push is there already."
+    },
+    {
+     "say": "(Say nothing)",
+     "mark": 0,
+     "good": "",
+     "bad": "If you fall, the door is open and nobody expected it."
+    }
+   ]
+  },
+  {
+   "id": "numbers",
+   "topic": "information",
+   "seat": "any",
+   "state": "Your team has eliminated three. You saw one of the last two near {room} and nobody has seen the other.",
+   "more": "Saying what nobody knows prevents more losses than repeating what everyone does.",
+   "options": [
+    {
+     "say": "One near {room}, last one unknown",
+     "mark": 3,
+     "good": "Unknown is useful. It tells them to be careful everywhere else.",
+     "bad": ""
+    },
+    {
+     "say": "Two left, one {room}",
+     "mark": 2,
+     "good": "Nearly complete.",
+     "bad": "Somebody may assume that both are there."
+    },
+    {
+     "say": "They're {room}",
+     "mark": 0,
+     "good": "",
+     "bad": "One is. The other will be behind whoever believes this."
+    },
+    {
+     "say": "Two left, let's go",
+     "mark": 0,
+     "good": "",
+     "bad": "It drops the one thing you know."
+    }
+   ]
+  }
+ ],
+ "build": {
+  "who": [
+   "One",
+   "Two",
+   "Three"
+  ],
+  "doing": [
+   "holding an angle",
+   "moving towards site",
+   "setting up a breach",
+   "planting",
+   "falling back"
+  ],
+  "sure": [
+   "seen",
+   "heard only",
+   "ten seconds ago"
+  ]
+ }
+}

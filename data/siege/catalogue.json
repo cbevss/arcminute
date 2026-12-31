@@ -1,0 +1,441 @@
+{
+ "schema": "arcminute.siege-catalogue/1",
+ "season": "Y11S4 Operation Vital Signal",
+ "checked": "2026-12-31",
+ "source": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/maps",
+ "maps": [
+  {
+   "id": "bank",
+   "name": "Bank",
+   "place": "Los Angeles, California",
+   "released": "Base game (December 2015)",
+   "reworked": "Siege X - June 2025",
+   "playlists": [
+    "Quick Match",
+    "Ranked",
+    "Unranked",
+    "Team Deathmatch"
+   ],
+   "about": "",
+   "bomb": true,
+   "pro": true,
+   "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/maps/bank"
+  },
+  {
+   "id": "border",
+   "name": "Border",
+   "place": "Middle East",
+   "released": "Dust Line (May 2016)",
+   "reworked": "Siege X - June 2025",
+   "playlists": [
+    "Quick Match",
+    "Ranked",
+    "Team Deathmatch",
+    "Unranked"
+   ],
+   "about": "",
+   "bomb": true,
+   "pro": true,
+   "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/maps/border"
+  },
+  {
+   "id": "calypso-casino",
+   "name": "Calypso Casino",
+   "place": "Las Vegas, Nevada",
+   "released": "Operation System Override (June 2026)",
+   "reworked": "",
+   "playlists": [
+    "Ranked",
+    "Unranked",
+    "Quick Match",
+    "Team Deathmatch"
+   ],
+   "about": "",
+   "bomb": true,
+   "pro": false,
+   "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/maps/calypso-casino"
+  },
+  {
+   "id": "chalet",
+   "name": "Chalet",
+   "place": "Courchevel, France",
+   "released": "Base game (December 2015)",
+   "reworked": "Siege X - June 2025",
+   "playlists": [
+    "Quick Match",
+    "Ranked",
+    "Unranked",
+    "Team Deathmatch"
+   ],
+   "about": "",
+   "bomb": true,
+   "pro": true,
+   "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/maps/chalet"
+  },
+  {
+   "id": "close-quarter",
+   "name": "Close Quarter",
+   "place": "Greece",
+   "released": "Operation Vector Glare (June 2022)",
+   "reworked": "",
+   "playlists": [
+    "Team Deathmatch"
+   ],
+   "about": "",
+   "bomb": false,
+   "pro": false,
+   "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/maps/close-quarter"
+  },
+  {
+   "id": "clubhouse",
+   "name": "Clubhouse",
+   "place": "Hanover, Germany",
+   "released": "Base game (December 2015)",
+   "reworked": "Siege X - June 2025",
+   "playlists": [
+    "Quick Match",
+    "Ranked",
+    "Team Deathmatch",
+    "Unranked"
+   ],
+   "about": "",
+   "bomb": true,
+   "pro": true,
+   "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/maps/clubhouse"
+  },
+  {
+   "id": "coastline",
+   "name": "Coastline",
+   "place": "Ibiza, Spain",
+   "released": "Velvet Shell (February 2017)",
+   "reworked": "March 2026",
+   "playlists": [
+    "Quick Match",
+    "Unranked",
+    "Team Deathmatch",
+    "Ranked"
+   ],
+   "about": "",
+   "bomb": true,
+   "pro": false,
+   "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/maps/coastline"
+  },
+  {
+   "id": "consulate",
+   "name": "Consulate",
+   "place": "Abidjan, Ivory Coast",
+   "released": "Base game (December 2015)",
+   "reworked": "September 2025",
+   "playlists": [
+    "Quick Match",
+    "Ranked",
+    "Team Deathmatch",
+    "Unranked"
+   ],
+   "about": "",
+   "bomb": true,
+   "pro": true,
+   "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/maps/consulate"
+  },
+  {
+   "id": "emerald-plains",
+   "name": "Emerald Plains",
+   "place": "Ireland",
+   "released": "Demon Veil (April 2022)",
+   "reworked": "June 2026",
+   "playlists": [
+    "Quick Match",
+    "Unranked",
+    "Team Deathmatch"
+   ],
+   "about": "",
+   "bomb": true,
+   "pro": false,
+   "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/maps/emerald-plains"
+  },
+  {
+   "id": "favela",
+   "name": "Favela",
+   "place": "Brazil",
+   "released": "Skull Rain (August 2016)",
+   "reworked": "June 2021",
+   "playlists": [
+    "Quick Match",
+    "Unranked"
+   ],
+   "about": "",
+   "bomb": true,
+   "pro": false,
+   "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/maps/favela"
+  },
+  {
+   "id": "fortress",
+   "name": "Fortress",
+   "place": "Morocco",
+   "released": "Wind bastion (December 2018)",
+   "reworked": "December 2025",
+   "playlists": [
+    "Quick Match",
+    "Unranked",
+    "Ranked"
+   ],
+   "about": "",
+   "bomb": true,
+   "pro": true,
+   "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/maps/fortress"
+  },
+  {
+   "id": "hereford-base",
+   "name": "Hereford Base",
+   "place": "United Kingdom",
+   "released": "Base game (December 2015)",
+   "reworked": "September 2018",
+   "playlists": [],
+   "about": "",
+   "bomb": true,
+   "pro": false,
+   "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/maps/hereford-base"
+  },
+  {
+   "id": "house",
+   "name": "House",
+   "place": "Los Angeles, California",
+   "released": "Base game (December 2015)",
+   "reworked": "September 2026",
+   "playlists": [
+    "Quick Match",
+    "Unranked"
+   ],
+   "about": "",
+   "bomb": true,
+   "pro": false,
+   "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/maps/house"
+  },
+  {
+   "id": "kafe-dostoyevsky",
+   "name": "Kafe Dostoyevsky",
+   "place": "Moscow, Russia",
+   "released": "Base game (December 2015)",
+   "reworked": "Siege X - June 2025",
+   "playlists": [
+    "Quick Match",
+    "Ranked",
+    "Unranked",
+    "Team Deathmatch"
+   ],
+   "about": "",
+   "bomb": true,
+   "pro": true,
+   "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/maps/kafe-dostoyevsky"
+  },
+  {
+   "id": "kanal",
+   "name": "Kanal",
+   "place": "Hamburg, Germany",
+   "released": "Launch (December 2015)",
+   "reworked": "June 2026",
+   "playlists": [
+    "Quick Match",
+    "Unranked",
+    "Team Deathmatch",
+    "Ranked"
+   ],
+   "about": "",
+   "bomb": true,
+   "pro": false,
+   "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/maps/kanal"
+  },
+  {
+   "id": "lair",
+   "name": "Lair",
+   "place": "Portugal",
+   "released": "Operation Deep Freeze (November 2023)",
+   "reworked": "September 2025",
+   "playlists": [
+    "Unranked",
+    "Quick Match",
+    "Ranked",
+    "Team Deathmatch"
+   ],
+   "about": "",
+   "bomb": true,
+   "pro": true,
+   "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/maps/lair"
+  },
+  {
+   "id": "nighthaven-labs",
+   "name": "Nighthaven Labs",
+   "place": "Offshore",
+   "released": "Operation Solar Raid (December 2022)",
+   "reworked": "September 2025",
+   "playlists": [
+    "Unranked",
+    "Ranked",
+    "Quick Match",
+    "Team Deathmatch"
+   ],
+   "about": "",
+   "bomb": true,
+   "pro": true,
+   "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/maps/nighthaven-labs"
+  },
+  {
+   "id": "oregon",
+   "name": "Oregon",
+   "place": "Redmond, Oregon",
+   "released": "Base game (December 2015)",
+   "reworked": "March 2026",
+   "playlists": [
+    "Quick Match",
+    "Unranked",
+    "Team Deathmatch",
+    "Ranked"
+   ],
+   "about": "",
+   "bomb": true,
+   "pro": false,
+   "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/maps/oregon"
+  },
+  {
+   "id": "outback",
+   "name": "Outback",
+   "place": "Australia",
+   "released": "Burnt Horizon (March 2019)",
+   "reworked": "June 2026",
+   "playlists": [
+    "Quick Match",
+    "Unranked",
+    "Team Deathmatch",
+    "Ranked"
+   ],
+   "about": "",
+   "bomb": true,
+   "pro": false,
+   "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/maps/outback"
+  },
+  {
+   "id": "presidential-plane",
+   "name": "Presidential Plane",
+   "place": "London, United Kingdom",
+   "released": "Base game (December 2015)",
+   "reworked": "",
+   "playlists": [
+    "Quick Match",
+    "Unranked"
+   ],
+   "about": "",
+   "bomb": true,
+   "pro": false,
+   "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/maps/presidential-plane"
+  },
+  {
+   "id": "skyscraper",
+   "name": "Skyscraper",
+   "place": "Nagoya, Japan",
+   "released": "Red Crow (November 2016)",
+   "reworked": "December 2025",
+   "playlists": [
+    "Team Deathmatch",
+    "Quick Match",
+    "Unranked"
+   ],
+   "about": "",
+   "bomb": true,
+   "pro": false,
+   "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/maps/skyscraper"
+  },
+  {
+   "id": "stadium-alpha",
+   "name": "Stadium Alpha",
+   "place": "Greece",
+   "released": "Operation Brutal Swarm (September 2022)",
+   "reworked": "September 2026",
+   "playlists": [
+    "Unranked",
+    "Quick Match"
+   ],
+   "about": "",
+   "bomb": true,
+   "pro": false,
+   "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/maps/stadium-alpha"
+  },
+  {
+   "id": "stadium-bravo",
+   "name": "Stadium Bravo",
+   "place": "Greece",
+   "released": "Operation Brutal Swarm (September 2022)",
+   "reworked": "September 2026",
+   "playlists": [
+    "Unranked",
+    "Quick Match"
+   ],
+   "about": "",
+   "bomb": true,
+   "pro": false,
+   "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/maps/stadium-bravo"
+  },
+  {
+   "id": "theme-park",
+   "name": "Theme Park",
+   "place": "Hong Kong",
+   "released": "Blood Orchid (August 2017)",
+   "reworked": "December 2025",
+   "playlists": [
+    "Team Deathmatch",
+    "Quick Match",
+    "Unranked"
+   ],
+   "about": "",
+   "bomb": true,
+   "pro": false,
+   "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/maps/theme-park"
+  },
+  {
+   "id": "tower",
+   "name": "Tower",
+   "place": "Seoul, South Korea",
+   "released": "White Noise (November 2017)",
+   "reworked": "",
+   "playlists": [
+    "Quick Match",
+    "Unranked"
+   ],
+   "about": "",
+   "bomb": true,
+   "pro": false,
+   "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/maps/tower"
+  },
+  {
+   "id": "villa",
+   "name": "Villa",
+   "place": "Tuscany, Italy",
+   "released": "Para Bellum (June 2018)",
+   "reworked": "March 2026",
+   "playlists": [
+    "Ranked",
+    "Team Deathmatch",
+    "Quick Match",
+    "Unranked"
+   ],
+   "about": "",
+   "bomb": true,
+   "pro": true,
+   "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/maps/villa"
+  },
+  {
+   "id": "yacht",
+   "name": "Yacht",
+   "place": "Baffin Bay",
+   "released": "Black Ice (February 2016)",
+   "reworked": "",
+   "playlists": [
+    "Quick Match",
+    "Unranked"
+   ],
+   "about": "",
+   "bomb": true,
+   "pro": false,
+   "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/maps/yacht"
+  }
+ ]
+}

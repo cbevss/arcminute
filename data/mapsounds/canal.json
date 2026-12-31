@@ -1,0 +1,50 @@
+{
+ "env": "canal",
+ "game": "cs2",
+ "audio": [
+  {
+   "id": "hear-ground",
+   "name": "Street Surfaces",
+   "kind": "ground",
+   "stand": "mid"
+  },
+  {
+   "id": "hear-signal",
+   "name": "A Site Bustle",
+   "kind": "signal",
+   "stand": "sitea"
+  },
+  {
+   "id": "hear-follow",
+   "name": "Flat Above the Street",
+   "kind": "follow",
+   "stand": "flat"
+  },
+  {
+   "id": "hear-partition",
+   "name": "Bookshop Walls",
+   "kind": "partition",
+   "stand": "books"
+  }
+ ],
+ "both": [
+  {
+   "id": "hear-sight",
+   "name": "Fountain Snap",
+   "kind": "sight",
+   "stand": "plaza"
+  },
+  {
+   "id": "hear-compete",
+   "name": "B Site Clues",
+   "kind": "compete",
+   "stand": "siteb"
+  },
+  {
+   "id": "hear-enter",
+   "name": "Workshop Read",
+   "kind": "enter",
+   "stand": "work"
+  }
+ ]
+}

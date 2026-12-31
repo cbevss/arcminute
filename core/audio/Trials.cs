@@ -32,7 +32,8 @@ public struct Hear { public double T; public string Sound; public int Take, Emit
 public sealed class Emit { public int I; public string Name = "", Sound = "", Move = "", Surface = ""; public bool Main; public Route Path = Route.Still(default); public double From, Till; public List<double> Turns = new(); public List<(double A, double B)> Quiet = new(); public bool Person; /// <summary>Part of the surroundings, not of the task.</summary>
     public bool Back; }
 public sealed class Mark { public Vec3 At; public string Name = ""; public string Id = ""; }
-public sealed class Pop { public double At, Stay; public Route Path = Route.Still(default); public double R = .22, Half = .5; public Vec3 Pos(double t) => Path.At(t); public int Entrance = -1; }
+public sealed class Pop { public double At, Stay; public Route Path = Route.Still(default); public double R = .22, Half = .5; public Vec3 Pos(double t) => Path.At(t); public int Entrance = -1; /// <summary>How long after appearing the target reaches the spot the crosshair is judged against.</summary>
+    public double Aim = double.NaN; public double Settle => double.IsNaN(Aim) ? Entrance >= 0 ? .55 : 0 : Aim; }
 public sealed class Trial
 {
     public int I; public double D; public string EnvId = "", Tag = "", Text = "", Brief = "", Stand = ""; public bool Mirror, Balanced; public EnvTweak? Room; public Vec3 Foot; public double Yaw; public double Lead = 1; public readonly List<Emit> Emits = new(); public readonly List<Hear> Hears = new(); public readonly List<Ask> Asks = new(); public Pop? Pop; public double Tol = 20, Noise, Zoom = 1; public bool Lock; public readonly List<Mark> Marks = new(); public Dictionary<string, string> Info = new(); public double Moving, Silent; public string Zone = "";
@@ -41,7 +42,7 @@ public sealed class Trial
     public Trial Flip()
     {
         Mirror = !Mirror; Foot = Foot.MirrorX; Yaw = -Yaw; Route F(Route r) => new(r.T, r.P.Select(p => p.MirrorX).ToArray()); foreach (var e in Emits) e.Path = F(e.Path); for (int i = 0; i < Hears.Count; i++) { var h = Hears[i]; h.At = h.At.MirrorX; h.Face = h.Face.MirrorX; if (h.Path != null) h.Path = F(h.Path); Hears[i] = h; } if (Pop != null) Pop.Path = F(Pop.Path); foreach (var m in Marks) m.At = m.At.MirrorX;
-        foreach (var a in Asks) { a.Lo = a.Lo.MirrorX; a.Hi = a.Hi.MirrorX; if (a.Dial && a.Right >= 0) a.Right = (8 - a.Right) % 8; else if (a.Options.Length == 2 && a.Options[0] == "Left") a.Right = 1 - a.Right; } if (Room?.Extra != null) { Room = Json.Clone(Room); foreach (var p in Room.Extra!) p.At[0] = -p.At[0]; } Tag += ", mirrored"; return this;
+        foreach (var a in Asks) { a.Lo = a.Lo.MirrorX; a.Hi = a.Hi.MirrorX; if (a.Dial && a.Right >= 0) a.Right = (8 - a.Right) % 8; else if (a.Options.Length == 2 && a.Options[0] == "Left") a.Right = 1 - a.Right; else if (a.Key == "heading" && a.Right >= 2) a.Right = 5 - a.Right; } if (Room?.Extra != null) { Room = Json.Clone(Room); foreach (var p in Room.Extra!) p.At[0] = -p.At[0]; } Tag += ", mirrored"; return this;
     }
 }
 

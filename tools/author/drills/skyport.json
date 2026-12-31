@@ -1,0 +1,92 @@
+{
+ "env": "skyport",
+ "game": "apex",
+ "aim": [
+  {
+   "id": "track",
+   "name": "Apron Runner",
+   "kind": "track",
+   "at": [
+    -1.5,
+    0,
+    -28.4,
+    315
+   ],
+   "why": "",
+   "seed": 1,
+   "game": ""
+  },
+  {
+   "id": "air",
+   "name": "Top Deck Launch",
+   "kind": "air",
+   "at": [
+    -1.5,
+    3.6,
+    18.8,
+    270
+   ],
+   "why": "",
+   "seed": 1,
+   "game": ""
+  },
+  {
+   "id": "spray",
+   "name": "Arrivals Spray Transfer",
+   "kind": "spray",
+   "at": [
+    -0.2,
+    1.8,
+    8.2,
+    270
+   ],
+   "why": "",
+   "seed": 1,
+   "game": ""
+  },
+  {
+   "id": "vertical",
+   "name": "Arrivals Levels",
+   "kind": "vertical",
+   "at": [
+    -12.8,
+    1.8,
+    3.1,
+    0
+   ],
+   "why": "",
+   "seed": 1,
+   "game": ""
+  },
+  {
+   "id": "close",
+   "name": "Arrivals Close Up",
+   "kind": "close",
+   "at": [
+    7.9,
+    1.8,
+    5.2,
+    45
+   ],
+   "why": "",
+   "seed": 1,
+   "game": ""
+  },
+  {
+   "id": "lead",
+   "name": "Leading Across the Apron",
+   "kind": "lead",
+   "at": [
+    -17,
+    0,
+    -24.2,
+    90
+   ],
+   "why": "",
+   "seed": 1,
+   "game": ""
+  }
+ ],
+ "audio": [],
+ "both": []
+}

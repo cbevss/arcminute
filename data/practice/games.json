@@ -1,0 +1,3394 @@
+{
+ "schema": "arcminute.practice/1",
+ "checked": "2026-12-31",
+ "games": [
+  {
+   "id": "cs2",
+   "name": "Counter-Strike 2",
+   "tools": "Click Play, then Practice, then Casual, and pick a map. In the side bar turn on Infinite Ammo and Infinite Warmup so the round does not end, and Grenade Camera if you want it, then click Go. That setup removes the bots. With the developer console enabled, bot_add adds one, bot_place moves it to where you are looking and bot_stop 1 holds bots still.",
+   "unsure": "The menu steps and bot commands come from a 2024 guide, so labels may have moved. We could not confirm that friends in a practice lobby can join opposite teams. If they cannot, stay on one team and cover the radar with a piece of paper. Anubis was reworked in January 2026, so check the mid crossing before you use its routine.",
+   "sources": [
+    {
+     "id": "cs2-pool",
+     "url": "https://games.gg/counter-strike-2/guides/counter-strike-2-maps-active-duty-pool-every-map-by-mode/",
+     "kind": "guide",
+     "claim": "Active duty is Ancient, Anubis, Cache, Dust II, Inferno, Mirage and Nuke. Train is a reserve map in Competitive, Casual and Deathmatch.",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "cs2-menu",
+     "url": "https://leetify.com/blog/best-cs2-practice-commands",
+     "kind": "guide",
+     "claim": "Practice matches start from Play, Practice, Casual with toggles for ammo, warmup and grenade camera. It also lists bot_add, bot_place and bot_stop 1.",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "maps": [
+    {
+     "id": "cs2-mirage",
+     "name": "Mirage",
+     "status": "Active duty",
+     "note": "Connector and Jungle pack many head height corners into a short walk."
+    },
+    {
+     "id": "cs2-dust2",
+     "name": "Dust II",
+     "status": "Active duty",
+     "note": "Long A gives a clear rifle distance from the doors to the pit."
+    },
+    {
+     "id": "cs2-inferno",
+     "name": "Inferno",
+     "status": "Active duty",
+     "note": "The apartments above Mid are good for following footsteps through rooms."
+    },
+    {
+     "id": "cs2-nuke",
+     "name": "Nuke",
+     "status": "Active duty",
+     "note": "The A site sits above the B site, so it trains telling upstairs from downstairs."
+    },
+    {
+     "id": "cs2-ancient",
+     "name": "Ancient",
+     "status": "Active duty",
+     "note": "Donut opens onto the A site, which suits switching between two close targets."
+    },
+    {
+     "id": "cs2-anubis",
+     "name": "Anubis",
+     "status": "Active duty, reworked in January 2026",
+     "note": "The mid bridge and the canal below it give different footstep sounds."
+    },
+    {
+     "id": "cs2-cache",
+     "name": "Cache",
+     "status": "Active duty since July 2026",
+     "note": "Mid is a long lane where targets cross quickly between cover."
+    },
+    {
+     "id": "cs2-train",
+     "name": "Train",
+     "status": "Reserve map, playable in Competitive and Casual",
+     "note": "The gaps between wagons on the A site show a target for only a moment."
+    }
+   ],
+   "plans": [
+    {
+     "id": "cs2-thirty-heads",
+     "name": "Thirty heads, one bullet each",
+     "map": "any",
+     "people": 1,
+     "minutes": 11,
+     "trains": "Placing the first rifle bullet on a head at three distances.",
+     "setup": "Start a practice match with Infinite Ammo and Infinite Warmup. Add one bot, use bot_stop 1, and take an AK-47 or M4.",
+     "steps": [
+      {
+       "do": "Place the bot about ten steps away and fire single bullets at the head. Move the bot back into place after each kill.",
+       "minutes": 3,
+       "check": "Your crosshair rests on the head before you press fire."
+      },
+      {
+       "do": "Double the distance and repeat, pausing for a breath between shots.",
+       "minutes": 3,
+       "check": "Misses land beside the head and not above or below it."
+      },
+      {
+       "do": "Fire ten counted bullets at close range, ten at double range and ten at the longest straight line you can find.",
+       "minutes": 5,
+       "check": "You wrote down each group of ten separately."
+      }
+     ],
+     "measure": {
+      "what": "Head hits across the three counted groups",
+      "unit": "hits out of 30",
+      "better": "higher"
+     },
+     "link": "aim:precision"
+    },
+    {
+     "id": "cs2-stop-shoot-leave",
+     "name": "Stop, shoot, leave",
+     "map": "any",
+     "people": 1,
+     "minutes": 10,
+     "trains": "Stopping fully before the bullet leaves the gun.",
+     "setup": "Load any map in a practice match and stand ten steps from a flat wall with a small mark on it. Use a rifle with Infinite Ammo on.",
+     "steps": [
+      {
+       "do": "Hold A, tap D to stop, and fire one bullet at the mark. Then do the same from the other side.",
+       "minutes": 3,
+       "check": "The bullet hole sits on the mark and not beside it."
+      },
+      {
+       "do": "Add the exit. After the shot, move back the way you came straight away.",
+       "minutes": 3,
+       "check": "The shot comes after the stop and before the exit every time."
+      },
+      {
+       "do": "Do 30 counted repetitions, alternating left and right.",
+       "minutes": 4,
+       "check": "Count a repetition only when the hole touches the mark."
+      }
+     ],
+     "measure": {
+      "what": "Repetitions where the bullet touched the mark",
+      "unit": "hits out of 30",
+      "better": "higher"
+     },
+     "link": "aim:movement"
+    },
+    {
+     "id": "cs2-mirage-corner-audit",
+     "name": "Connector corner audit",
+     "map": "cs2-mirage",
+     "people": 1,
+     "minutes": 15,
+     "trains": "Crosshair height and placement before a corner opens.",
+     "setup": "Load Mirage in a practice match with one stopped bot. Your route is top mid, Connector, Jungle, then the A site.",
+     "steps": [
+      {
+       "do": "Walk the route slowly and pick twelve corners where an opponent could stand.",
+       "minutes": 3,
+       "check": "You can list all twelve in order without looking."
+      },
+      {
+       "do": "Walk it again. Freeze your mouse at each corner as it opens and say whether your crosshair is at head height.",
+       "minutes": 4,
+       "check": "You did not move the mouse between stopping and judging."
+      },
+      {
+       "do": "At each corner put the bot in the likely spot, step back behind cover, then swing out and fire one bullet without adjusting.",
+       "minutes": 8,
+       "check": "Mark each corner as a hit or a miss before going on."
+      }
+     ],
+     "measure": {
+      "what": "Corners where the first bullet hit the head",
+      "unit": "corners out of 12",
+      "better": "higher"
+     },
+     "link": "aim:precision"
+    },
+    {
+     "id": "cs2-dust2-long-bursts",
+     "name": "Doors to pit bursts",
+     "map": "cs2-dust2",
+     "people": 1,
+     "minutes": 12,
+     "trains": "Short rifle bursts at long range with a full reset between them.",
+     "setup": "Load Dust II in a practice match with one stopped bot. Put it at the pit and stand just past the long doors.",
+     "steps": [
+      {
+       "do": "Fire two bullet bursts at the bot and wait until the gun has settled before the next.",
+       "minutes": 3,
+       "check": "The second bullet lands close to the first."
+      },
+      {
+       "do": "Move to three bullet bursts, pulling down slightly through each one.",
+       "minutes": 3,
+       "check": "The third bullet no longer climbs over the head."
+      },
+      {
+       "do": "Step out from the doors, stop, fire one burst and step back. Do 20 counted bursts and reset the bot after kills.",
+       "minutes": 6,
+       "check": "You never fire a fourth bullet to rescue a bad burst."
+      }
+     ],
+     "measure": {
+      "what": "Bursts that killed the bot or hit its head",
+      "unit": "bursts out of 20",
+      "better": "higher"
+     },
+     "link": "aim:burst"
+    },
+    {
+     "id": "cs2-inferno-apartment-steps",
+     "name": "Who is in apartments",
+     "map": "cs2-inferno",
+     "people": 2,
+     "minutes": 15,
+     "trains": "Following footsteps through rooms you cannot see.",
+     "setup": "Load Inferno in a practice lobby together. The listener stands in the pit on the A site, faces the wall and hides the radar.",
+     "steps": [
+      {
+       "do": "The runner runs through the apartments and names each room out loud while the listener learns the sounds.",
+       "minutes": 3,
+       "check": "The listener can describe how the boiler room side differs from the balcony side."
+      },
+      {
+       "do": "The runner makes ten silent choices, stopping in the apartments, on the balcony or in the boiler room. The listener names the place after each stop.",
+       "minutes": 6,
+       "check": "The answer is given before the runner speaks."
+      },
+      {
+       "do": "Swap places and repeat the ten calls.",
+       "minutes": 6,
+       "check": "Both players have a score out of ten."
+      }
+     ],
+     "roles": [
+      "Runner: run to a room, stop, and stay quiet until the listener answers.",
+      "Listener: keep your back turned and give one answer only."
+     ],
+     "measure": {
+      "what": "Correct place calls by each player",
+      "unit": "calls out of 10",
+      "better": "higher"
+     },
+     "link": "audio:route"
+    },
+    {
+     "id": "cs2-nuke-upstairs-downstairs",
+     "name": "Upstairs, downstairs",
+     "map": "cs2-nuke",
+     "people": 2,
+     "minutes": 17,
+     "trains": "Telling footsteps on the A site from footsteps on the B site below.",
+     "setup": "Load Nuke in a practice lobby together. The listener stands still in the middle of the A site with the radar hidden.",
+     "steps": [
+      {
+       "do": "The runner runs a loop on the A site, then a loop on the B site below, while saying which it is.",
+       "minutes": 3,
+       "check": "The listener can say what changes when the steps are below."
+      },
+      {
+       "do": "The runner picks A site, B site or ramp for each of twelve runs and does not say which.",
+       "minutes": 7,
+       "check": "The listener answers within two seconds of the steps starting."
+      },
+      {
+       "do": "Change places so the first runner has twelve calls as well.",
+       "minutes": 7,
+       "check": "Wrong answers are written down with the true floor."
+      }
+     ],
+     "roles": [
+      "Runner: choose a level at random and run for about four seconds.",
+      "Listener: answer above, below or same level, then say where."
+     ],
+     "measure": {
+      "what": "Correct floor calls by each player",
+      "unit": "calls out of 12",
+      "better": "higher"
+     },
+     "link": "audio:floor"
+    },
+    {
+     "id": "cs2-ancient-donut-pair",
+     "name": "Two from donut",
+     "map": "cs2-ancient",
+     "people": 1,
+     "minutes": 12,
+     "trains": "Moving from one kill to the next without over aiming.",
+     "setup": "Load Ancient in a practice match with two stopped bots. Place both on the A site where you can see them from donut, a few steps apart.",
+     "steps": [
+      {
+       "do": "From donut, kill the left bot and then the right. Go slowly and finish the first before looking at the second.",
+       "minutes": 3,
+       "check": "Your eyes move to the second bot before your crosshair does."
+      },
+      {
+       "do": "Reverse the order, right then left, and set the bots back after each pair.",
+       "minutes": 3,
+       "check": "Both directions feel equally controlled."
+      },
+      {
+       "do": "Do 15 counted pairs. Limit yourself to one short burst for each bot.",
+       "minutes": 6,
+       "check": "A pair counts only when both bots die to their first burst."
+      }
+     ],
+     "measure": {
+      "what": "Clean pairs",
+      "unit": "pairs out of 15",
+      "better": "higher"
+     },
+     "link": "aim:switching"
+    },
+    {
+     "id": "cs2-anubis-bridge-water",
+     "name": "Bridge or canal",
+     "map": "cs2-anubis",
+     "people": 2,
+     "minutes": 15,
+     "trains": "Recognising the surface under a moving player.",
+     "setup": "Load Anubis in a practice lobby together. The listener stands near the mid bridge, out of sight of it, with the radar hidden.",
+     "steps": [
+      {
+       "do": "Walk the area together. Run on the bridge, in the canal water and on the stone beside it, and name each sound.",
+       "minutes": 3,
+       "check": "Both players use the same three words for the three surfaces."
+      },
+      {
+       "do": "The runner crosses mid twelve times on a surface of their choice. The listener names the surface after each crossing.",
+       "minutes": 6,
+       "check": "No crossing is repeated to help the listener."
+      },
+      {
+       "do": "Trade roles for another twelve crossings.",
+       "minutes": 6,
+       "check": "You know which two surfaces you mix up most."
+      }
+     ],
+     "roles": [
+      "Runner: cross at full running speed and stay on one surface.",
+      "Listener: name the surface first, then the direction of travel."
+     ],
+     "measure": {
+      "what": "Correct surface calls by each player",
+      "unit": "calls out of 12",
+      "better": "higher"
+     },
+     "link": "audio:moving"
+    },
+    {
+     "id": "cs2-cache-mid-hold",
+     "name": "Hold mid, miss nothing",
+     "map": "cs2-cache",
+     "people": 1,
+     "minutes": 14,
+     "trains": "Reacting to a crossing target with one accurate shot.",
+     "setup": "Load Cache in a practice match and add moving bots with bot_add until some are on the other team. Hold one angle that looks along mid and use an AWP or a rifle.",
+     "steps": [
+      {
+       "do": "Hold the angle and only watch the first bots cross. Learn where they appear.",
+       "minutes": 2,
+       "check": "You can point to the exact edge they come from."
+      },
+      {
+       "do": "Set your crosshair a small gap away from that edge and take one shot at each bot that crosses.",
+       "minutes": 5,
+       "check": "You wait for the bot and do not chase it across the lane."
+      },
+      {
+       "do": "Count your next 20 shots at crossing bots.",
+       "minutes": 7,
+       "check": "A second bullet at the same bot counts as a miss."
+      }
+     ],
+     "measure": {
+      "what": "First shots that hit a crossing bot",
+      "unit": "hits out of 20",
+      "better": "higher"
+     },
+     "link": "aim:flick"
+    },
+    {
+     "id": "cs2-train-wagon-gaps",
+     "name": "Wagon gap patience",
+     "map": "cs2-train",
+     "people": 1,
+     "minutes": 14,
+     "trains": "Holding fire until the target is really in the gap.",
+     "setup": "Load Train in a practice match and use bot_add to put moving bots on the other team. Stay on the A site and fight only through the gaps between wagons.",
+     "steps": [
+      {
+       "do": "Pick one gap and aim at its near edge at head height. Do not fire yet, only call each bot you see.",
+       "minutes": 2,
+       "check": "You notice bots without your finger tensing."
+      },
+      {
+       "do": "Fire only when a head is inside the gap and you are standing still.",
+       "minutes": 5,
+       "check": "No bullets hit the side of a wagon."
+      },
+      {
+       "do": "Play until you have fired 20 single shots, moving to a new gap after each kill.",
+       "minutes": 7,
+       "check": "Each shot is written down as a hit, a miss or a shot you should not have taken."
+      }
+     ],
+     "measure": {
+      "what": "Shots that hit the bot",
+      "unit": "hits out of 20",
+      "better": "higher"
+     },
+     "link": "aim:discipline"
+    },
+    {
+     "id": "cs2-near-middle-far",
+     "name": "Near, middle, far",
+     "map": "any",
+     "people": 2,
+     "minutes": 16,
+     "trains": "Judging distance from footsteps alone.",
+     "setup": "Load any map in a practice lobby together and choose a long straight. Mark three spots, near, middle and far, and hide the listener's radar.",
+     "steps": [
+      {
+       "do": "The mover runs a few steps at each mark and calls it out.",
+       "minutes": 2,
+       "check": "The listener has heard each distance at least twice."
+      },
+      {
+       "do": "The mover holds walk while passing one mark, then runs past it.",
+       "minutes": 2,
+       "check": "The listener agrees which movement gives you away."
+      },
+      {
+       "do": "The mover picks a mark fifteen times and runs a few steps there. The listener calls near, middle or far.",
+       "minutes": 6,
+       "check": "Every call is made with eyes off the screen."
+      },
+      {
+       "do": "Switch over and take fifteen calls the other way.",
+       "minutes": 6,
+       "check": "Compare which distance each of you overestimates."
+      }
+     ],
+     "roles": [
+      "Mover: make about one second of running noise at the chosen mark.",
+      "Listener: give one word, near, middle or far."
+     ],
+     "measure": {
+      "what": "Correct distance calls by each player",
+      "unit": "calls out of 15",
+      "better": "higher"
+     },
+     "link": "audio:distance"
+    },
+    {
+     "id": "cs2-shoulder-tax",
+     "name": "Shoulder tax",
+     "map": "any",
+     "people": 2,
+     "minutes": 10,
+     "trains": "Landing one pistol shot on a quick peek.",
+     "setup": "Load any map in a practice lobby, on opposite teams if it lets you, with a USP-S for the shooter. On one team, call each peek you saw and leave out the shot. Agree one corner about fifteen steps away.",
+     "steps": [
+      {
+       "do": "The peeker shows a shoulder at the corner in a steady rhythm. The shooter aims and does not fire.",
+       "minutes": 2,
+       "check": "The shooter's crosshair is already level with the head."
+      },
+      {
+       "do": "The peeker breaks the rhythm and the shooter fires one bullet at each peek, 20 peeks in total.",
+       "minutes": 4,
+       "check": "The shooter waits for the next peek after a miss."
+      },
+      {
+       "do": "Reverse the jobs for the next 20 peeks.",
+       "minutes": 4,
+       "check": "Both scores were taken at the same distance."
+      }
+     ],
+     "roles": [
+      "Peeker: step out and back in under a second, with uneven pauses.",
+      "Shooter: stand still and use one bullet for each peek."
+     ],
+     "measure": {
+      "what": "Peeks hit by each player",
+      "unit": "hits out of 20",
+      "better": "higher"
+     },
+     "link": "aim:flick"
+    },
+    {
+     "id": "cs2-mirage-five-doors",
+     "name": "Five ways onto A",
+     "map": "cs2-mirage",
+     "people": 5,
+     "minutes": 20,
+     "trains": "Entering a site together with one clear area for each player.",
+     "setup": "Load Mirage in a practice lobby of five and add bots with bot_add so that they defend. Agree one A site plan with players at ramp, palace and connector.",
+     "steps": [
+      {
+       "do": "Walk the plan once with no shooting. Each player says which corner they clear first.",
+       "minutes": 4,
+       "check": "No two players named the same corner."
+      },
+      {
+       "do": "Run it at full speed on a countdown, five times. Reset after each one.",
+       "minutes": 10,
+       "check": "All three entrances are used within about two seconds of each other."
+      },
+      {
+       "do": "Do three more entries where players may only speak to give a position or say clear.",
+       "minutes": 6,
+       "check": "Everyone checked their own corner before helping elsewhere."
+      }
+     ],
+     "roles": [
+      "Player 1: lead out of ramp and clear the near side of the site.",
+      "Player 2: follow ramp and watch the area under palace.",
+      "Player 3: lead out of palace and clear the far boxes.",
+      "Player 4: follow palace and look toward the defender side.",
+      "Player 5: come through connector and clear Jungle."
+     ],
+     "measure": {
+      "what": "Entries in the eight runs where nobody was shot from an unchecked corner",
+      "unit": "entries out of 8",
+      "better": "higher"
+     },
+     "link": "aim:discipline"
+    }
+   ]
+  },
+  {
+   "id": "valorant",
+   "name": "VALORANT",
+   "tools": "For aim, open The Range from the Play screen and set the practice bots, including whether they strafe and wear armour. Since patch 13.05 on PC you can choose ten, five or one bot, and since patch 13.06 you can stay in The Range while you queue. For map routines, make a Custom Game, choose the map, open Options and turn on Allow Cheats. In the match, the Cheats tab in the menu lets you pause the timer and use infinite abilities.",
+   "unsure": "We could not confirm from Riot that maps outside the competitive pool can still be picked in custom games. The routines for Ascent, Split and Pearl say to check the map list first. The custom game steps come from player guides.",
+   "sources": [
+    {
+     "id": "val-pool",
+     "url": "https://games.gg/valorant/guides/valorant-maps-current-map-pool-all-13-maps/",
+     "kind": "guide",
+     "claim": "Since patch 13.08 the pool is Abyss, Bind, Corrode, Haven, Lotus, Summit and Sunset. Ascent, Split and Pearl are out.",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "val-1306",
+     "url": "https://playvalorant.com/en-us/news/game-updates/valorant-patch-notes-13-06/",
+     "kind": "official",
+     "claim": "The Range can be entered while in queue.",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "val-bots",
+     "url": "https://www.setup.gg/news/valorant-patch-13-05-agent-gear-bans-pickems/",
+     "kind": "guide",
+     "claim": "From patch 13.05 PC players can choose ten, five or one practice bot.",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "val-summit-walls",
+     "url": "https://games.gg/valorant/guides/valorant-summit-map-guide/",
+     "kind": "guide",
+     "claim": "Summit has walls at A, Mid and B that drop when their switch is shot and stay down for the round.",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "val-custom",
+     "url": "https://dignitas.gg/articles/an-overview-of-custom-game-options-in-valorant",
+     "kind": "guide",
+     "claim": "Custom games have an option to allow cheats and a Cheats tab in the match.",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "maps": [
+    {
+     "id": "val-ascent",
+     "name": "Ascent",
+     "status": "Out of the competitive pool since October 2026",
+     "note": "Mid Market and its door are good for learning mechanical sounds next to footsteps."
+    },
+    {
+     "id": "val-haven",
+     "name": "Haven",
+     "status": "In the competitive pool in December 2026",
+     "note": "Three sites with Garage in the middle make it good for calling routes."
+    },
+    {
+     "id": "val-bind",
+     "name": "Bind",
+     "status": "In the competitive pool in December 2026",
+     "note": "The one way teleporters train a quick first shot after your view changes."
+    },
+    {
+     "id": "val-split",
+     "name": "Split",
+     "status": "Out of the competitive pool since October 2026",
+     "note": "A Tower sits above the A site, so it trains high and low sound."
+    },
+    {
+     "id": "val-lotus",
+     "name": "Lotus",
+     "status": "In the competitive pool in December 2026",
+     "note": "The rotating doors open a gap slowly, which trains holding fire."
+    },
+    {
+     "id": "val-sunset",
+     "name": "Sunset",
+     "status": "In the competitive pool in December 2026",
+     "note": "Mid Courtyard is a short open space for close duels."
+    },
+    {
+     "id": "val-pearl",
+     "name": "Pearl",
+     "status": "Out of the competitive pool, return reported for January 2027 but not confirmed",
+     "note": "B Long is one of the longer straight lanes for burst control."
+    },
+    {
+     "id": "val-abyss",
+     "name": "Abyss",
+     "status": "In the competitive pool in December 2026",
+     "note": "Open ledges around the sites make you stop cleanly after a jump."
+    },
+    {
+     "id": "val-corrode",
+     "name": "Corrode",
+     "status": "In the competitive pool in December 2026",
+     "note": "Lower Mid has boxes at several heights for vertical crosshair changes."
+    },
+    {
+     "id": "val-summit",
+     "name": "Summit",
+     "status": "In the competitive pool since June 2026",
+     "note": "The Mid Wall switch is a small target that changes both link routes."
+    }
+   ],
+   "plans": [
+    {
+     "id": "val-one-tap-thirty",
+     "name": "Thirty bots, thirty bullets",
+     "map": "any",
+     "people": 1,
+     "minutes": 9,
+     "trains": "First shot accuracy with no second bullet.",
+     "setup": "Open The Range and set the bots to stand still. Take a Vandal or Sheriff.",
+     "steps": [
+      {
+       "do": "Kill ten bots at walking pace. Fire only when the crosshair is resting on the head.",
+       "minutes": 2,
+       "check": "There is a short pause between arriving and firing."
+      },
+      {
+       "do": "Take one step left or right before each shot, stop, then fire.",
+       "minutes": 3,
+       "check": "The bullet goes exactly where the crosshair was."
+      },
+      {
+       "do": "Shoot 30 bots with 30 bullets, moving on after a miss.",
+       "minutes": 4,
+       "check": "You did not fire twice at any bot."
+      }
+     ],
+     "measure": {
+      "what": "Heads hit with the first bullet",
+      "unit": "hits out of 30",
+      "better": "higher"
+     },
+     "link": "aim:precision"
+    },
+    {
+     "id": "val-small-misses",
+     "name": "Fix the small miss",
+     "map": "any",
+     "people": 1,
+     "minutes": 11,
+     "trains": "Quick corrections after the first aim movement lands slightly off.",
+     "setup": "Open The Range and turn bot strafing on. Take a Phantom or Vandal.",
+     "steps": [
+      {
+       "do": "Aim at a strafing bot without firing. Notice whether you usually stop short or go past.",
+       "minutes": 2,
+       "check": "You can name your usual miss."
+      },
+      {
+       "do": "Move fast to just short of the head, then make one small correction and fire.",
+       "minutes": 4,
+       "check": "There are two movements, one big and one small."
+      },
+      {
+       "do": "Take 30 bots this way with one short burst each.",
+       "minutes": 5,
+       "check": "You never spray while the crosshair is still travelling."
+      }
+     ],
+     "measure": {
+      "what": "Bots killed by the first burst",
+      "unit": "kills out of 30",
+      "better": "higher"
+     },
+     "link": "aim:flick"
+    },
+    {
+     "id": "val-ascent-market-noises",
+     "name": "Market noises",
+     "map": "val-ascent",
+     "people": 2,
+     "minutes": 13,
+     "trains": "Recognising short range sounds that are not footsteps.",
+     "setup": "Use this only if Ascent appears in the custom game map list. Allow cheats, pause the timer, and stand the listener outside Market with the minimap covered.",
+     "steps": [
+      {
+       "do": "The noise maker works the Market door switch, reloads, jumps and drops a weapon, naming each one.",
+       "minutes": 3,
+       "check": "The listener has heard every sound twice."
+      },
+      {
+       "do": "The noise maker makes fifteen sounds in a mixed order. The listener names each sound.",
+       "minutes": 5,
+       "check": "The answer comes before the next sound."
+      },
+      {
+       "do": "Take the other job for fifteen more sounds.",
+       "minutes": 5,
+       "check": "Both of you know which pair of sounds is hardest to separate."
+      }
+     ],
+     "roles": [
+      "Noise maker: make one sound at a time and leave three seconds between them.",
+      "Listener: name the sound, then point your view toward it."
+     ],
+     "measure": {
+      "what": "Sounds named correctly by each player",
+      "unit": "sounds out of 15",
+      "better": "higher"
+     },
+     "link": "audio:direction"
+    },
+    {
+     "id": "val-haven-three-ways",
+     "name": "A, Garage or C",
+     "map": "val-haven",
+     "people": 2,
+     "minutes": 15,
+     "trains": "Working out a route from the first few steps.",
+     "setup": "Make a custom game on Haven with cheats allowed and the timer paused. The listener stands on the B site facing the back wall with the minimap covered.",
+     "steps": [
+      {
+       "do": "The runner runs through A Link, Garage and C Link in turn and names each one.",
+       "minutes": 3,
+       "check": "The listener can tell the three starting directions apart."
+      },
+      {
+       "do": "The runner picks one of the three routes twelve times. The listener calls it as early as possible.",
+       "minutes": 6,
+       "check": "The listener commits to one answer."
+      },
+      {
+       "do": "Swap jobs and run twelve more routes.",
+       "minutes": 6,
+       "check": "Late but correct calls are marked as late."
+      }
+     ],
+     "roles": [
+      "Runner: start about ten steps down the chosen route and run to the edge of the site.",
+      "Listener: call the route while the steps are still moving."
+     ],
+     "measure": {
+      "what": "Correct route calls by each player",
+      "unit": "calls out of 12",
+      "better": "higher"
+     },
+     "link": "audio:route"
+    },
+    {
+     "id": "val-bind-exit-shot",
+     "name": "Teleporter exit shot",
+     "map": "val-bind",
+     "people": 1,
+     "minutes": 12,
+     "trains": "Finding a target quickly after your view changes.",
+     "setup": "Make a custom game on Bind with cheats allowed and the timer paused. Choose a teleporter and pick two small marks near its exit, one left and one right.",
+     "steps": [
+      {
+       "do": "Go through the teleporter five times and only look at where you come out.",
+       "minutes": 2,
+       "check": "You know which way you will face."
+      },
+      {
+       "do": "Before you enter, choose left or right. On the exit, aim at that mark and fire one bullet.",
+       "minutes": 4,
+       "check": "The choice is made before you enter."
+      },
+      {
+       "do": "Repeat for 20 counted exits, ten to each mark.",
+       "minutes": 6,
+       "check": "The bullet hole touches the mark and you had stopped moving."
+      }
+     ],
+     "measure": {
+      "what": "Exits where the first bullet hit the chosen mark",
+      "unit": "hits out of 20",
+      "better": "higher"
+     },
+     "link": "aim:flick"
+    },
+    {
+     "id": "val-split-tower-call",
+     "name": "Tower or site",
+     "map": "val-split",
+     "people": 2,
+     "minutes": 22,
+     "trains": "Hearing whether steps are above you or level with you.",
+     "setup": "Use this only if Split appears in the custom game map list. Allow cheats, pause the timer, and stand the listener on the A site with the minimap covered.",
+     "steps": [
+      {
+       "do": "The mover runs in A Tower above the site, then on the site itself, and says which is which.",
+       "minutes": 2,
+       "check": "The listener has a clear memory of the high version."
+      },
+      {
+       "do": "The mover makes twelve short runs, high or level, in no pattern.",
+       "minutes": 5,
+       "check": "The listener does not look up before answering."
+      },
+      {
+       "do": "The mover replaces some runs with a jump on the spot. Do twelve more calls of high, level or landing.",
+       "minutes": 5,
+       "check": "A landing on your level is not mistaken for steps above."
+      },
+      {
+       "do": "Change over and do the 24 calls the other way round.",
+       "minutes": 10,
+       "check": "Both totals are written down."
+      }
+     ],
+     "roles": [
+      "Mover: choose a level at random and run for three seconds.",
+      "Listener: say high, level or landing, then look to check."
+     ],
+     "measure": {
+      "what": "Correct height calls by each player",
+      "unit": "calls out of 24",
+      "better": "higher"
+     },
+     "link": "audio:floor"
+    },
+    {
+     "id": "val-lotus-door-gap",
+     "name": "Wait for the door",
+     "map": "val-lotus",
+     "people": 1,
+     "minutes": 12,
+     "trains": "Keeping your finger still until the shot exists.",
+     "setup": "Make a custom game on Lotus with cheats allowed and the timer paused. Stand a few steps back from a rotating door and choose a small mark that is visible only once it opens.",
+     "steps": [
+      {
+       "do": "Use the switch and watch the door turn. Note when the mark first shows.",
+       "minutes": 2,
+       "check": "You can predict the moment within a beat."
+      },
+      {
+       "do": "Open the door and hold your crosshair where the mark will appear. Fire one bullet when you see it.",
+       "minutes": 4,
+       "check": "The crosshair is in place before the gap reaches the mark."
+      },
+      {
+       "do": "Do 15 counted openings. Any bullet that hits the door is a miss.",
+       "minutes": 6,
+       "check": "You wait for the gap even when it feels slow."
+      }
+     ],
+     "measure": {
+      "what": "Openings where the only bullet hit the mark",
+      "unit": "hits out of 15",
+      "better": "higher"
+     },
+     "link": "aim:discipline"
+    },
+    {
+     "id": "val-sunset-courtyard-duels",
+     "name": "Courtyard first bullet",
+     "map": "val-sunset",
+     "people": 2,
+     "minutes": 16,
+     "trains": "Winning the first shot in a short range duel.",
+     "setup": "Make a custom game on Sunset on opposite teams, with cheats allowed so you can restart rounds. Fight only across Mid Courtyard with pistols.",
+     "steps": [
+      {
+       "do": "Peek each other five times without firing and check crosshair height.",
+       "minutes": 2,
+       "check": "Neither player has to raise or lower the crosshair on the peek."
+      },
+      {
+       "do": "Play ten short duels. Each player gets one bullet, then must go back to cover.",
+       "minutes": 7,
+       "check": "Nobody fires a second bullet from the same peek."
+      },
+      {
+       "do": "Play ten more duels and change your peek speed or side every time.",
+       "minutes": 7,
+       "check": "You stopped before firing even on the fast peeks."
+      }
+     ],
+     "roles": [
+      "Player 1: start on the attacker side and call the countdown.",
+      "Player 2: start on the defender side and keep the score."
+     ],
+     "measure": {
+      "what": "Duels won by each player",
+      "unit": "duels out of 20",
+      "better": "higher"
+     },
+     "link": "aim:precision"
+    },
+    {
+     "id": "val-pearl-long-bursts",
+     "name": "B Long in twos",
+     "map": "val-pearl",
+     "people": 1,
+     "minutes": 11,
+     "trains": "Two bullet bursts at long range.",
+     "setup": "Use this only if Pearl appears in the custom game map list. Allow cheats, stand at the far end of B Long and pick a head sized mark at the other end.",
+     "steps": [
+      {
+       "do": "Fire single bullets at the mark until you know where the gun shoots when you stand still.",
+       "minutes": 2,
+       "check": "Three bullets in a row land close together."
+      },
+      {
+       "do": "Fire two bullet bursts and wait for the crosshair to settle after each.",
+       "minutes": 4,
+       "check": "The second hole is close to the first."
+      },
+      {
+       "do": "Step out from cover, stop, fire two bullets and step back. Count 20 bursts.",
+       "minutes": 5,
+       "check": "Both holes must touch the mark to count."
+      }
+     ],
+     "measure": {
+      "what": "Bursts with both bullets on the mark",
+      "unit": "bursts out of 20",
+      "better": "higher"
+     },
+     "link": "aim:burst"
+    },
+    {
+     "id": "val-abyss-land-and-shoot",
+     "name": "Land, settle, shoot",
+     "map": "val-abyss",
+     "people": 1,
+     "minutes": 12,
+     "trains": "Regaining accuracy after a jump.",
+     "setup": "Make a custom game on Abyss with cheats allowed and the timer paused. Pick a low box on either site, well away from the drop, and a mark on a wall.",
+     "steps": [
+      {
+       "do": "Jump off the box and count how long it takes before a bullet goes straight.",
+       "minutes": 3,
+       "check": "You have a felt sense of the delay."
+      },
+      {
+       "do": "Jump off, land, stop and fire one bullet at the mark.",
+       "minutes": 4,
+       "check": "No bullet leaves while you are in the air."
+      },
+      {
+       "do": "Do 20 counted landings, and turn a little in the air on half of them.",
+       "minutes": 5,
+       "check": "The turned landings score about the same as the straight ones."
+      }
+     ],
+     "measure": {
+      "what": "Landings where the bullet hit the mark",
+      "unit": "hits out of 20",
+      "better": "higher"
+     },
+     "link": "aim:movement"
+    },
+    {
+     "id": "val-corrode-lower-mid-steps",
+     "name": "Lower Mid heights",
+     "map": "val-corrode",
+     "people": 1,
+     "minutes": 13,
+     "trains": "Changing crosshair height for targets on boxes.",
+     "setup": "Make a custom game on Corrode with cheats allowed and the timer paused. Find the boxes at the back of Lower Mid.",
+     "steps": [
+      {
+       "do": "Stand on the floor and on each box. Note a mark on the wall behind that shows head height for each.",
+       "minutes": 4,
+       "check": "You have at least three marks at different heights."
+      },
+      {
+       "do": "From the other end of Lower Mid, move between the marks in order and fire one bullet at each.",
+       "minutes": 4,
+       "check": "The mouse moves straight up and down, with no sideways drift."
+      },
+      {
+       "do": "Name a height out loud, then aim and fire. Count 24 shots in mixed order.",
+       "minutes": 5,
+       "check": "You say the height before the mouse moves."
+      }
+     ],
+     "measure": {
+      "what": "Shots on the named height mark",
+      "unit": "hits out of 24",
+      "better": "higher"
+     },
+     "link": "aim:precision"
+    },
+    {
+     "id": "val-summit-switch-and-links",
+     "name": "Switch, A Link, B Link",
+     "map": "val-summit",
+     "people": 1,
+     "minutes": 19,
+     "trains": "Going from one small target to two others in order.",
+     "setup": "Make a custom game on Summit with cheats allowed. Take a rifle and stand in mid where you can see the Mid Wall switch. The wall stays down once triggered, so restart the round each time.",
+     "steps": [
+      {
+       "do": "Shoot the switch and learn how many bullets it needs from where you stand. Stay out from under the wall.",
+       "minutes": 3,
+       "check": "The wall drops every time you try."
+      },
+      {
+       "do": "With the wall down, pick one head height mark toward A Link and one toward B Link, no more than two steps apart.",
+       "minutes": 2,
+       "check": "You can move between the marks without searching."
+      },
+      {
+       "do": "Drop the wall, then hit the A Link mark and the B Link mark in that order. Do ten rounds.",
+       "minutes": 7,
+       "check": "You finish one target before moving to the next."
+      },
+      {
+       "do": "Do ten more rounds with the two link marks in reverse order.",
+       "minutes": 7,
+       "check": "The order change does not make you rush the first mark."
+      }
+     ],
+     "measure": {
+      "what": "Rounds with both marks hit by the first bullet",
+      "unit": "rounds out of 20",
+      "better": "higher"
+     },
+     "link": "aim:switching"
+    },
+    {
+     "id": "val-what-was-that",
+     "name": "Run, walk, crouch, land",
+     "map": "any",
+     "people": 2,
+     "minutes": 15,
+     "trains": "Identifying how someone is moving by sound.",
+     "setup": "Make a custom game on any map in your list with cheats allowed and the timer paused. The listener faces a wall about ten steps from the mover with the minimap covered.",
+     "steps": [
+      {
+       "do": "The mover runs, walks, crouches and lands from a jump, saying each one.",
+       "minutes": 3,
+       "check": "You both agree which of these you can hear at this distance."
+      },
+      {
+       "do": "The mover does sixteen moves in random order. The listener answers run, landing or nothing heard.",
+       "minutes": 6,
+       "check": "Quiet moves are answered honestly as nothing heard."
+      },
+      {
+       "do": "Exchange roles for sixteen more moves.",
+       "minutes": 6,
+       "check": "You know how close you must be to hear each movement."
+      }
+     ],
+     "roles": [
+      "Mover: make one movement for two seconds, then stop still.",
+      "Listener: answer after every signal, even if you heard nothing."
+     ],
+     "measure": {
+      "what": "Moves identified by each player",
+      "unit": "moves out of 16",
+      "better": "higher"
+     },
+     "link": "audio:moving"
+    },
+    {
+     "id": "val-four-corners-retake",
+     "name": "Four corners, one hider",
+     "map": "any",
+     "people": 5,
+     "minutes": 21,
+     "trains": "Clearing a site in order and holding fire until the target is seen.",
+     "setup": "Make a custom game on any map in your list with four defenders and one attacker. Choose one site and use pistols only.",
+     "steps": [
+      {
+       "do": "The four defenders each choose one corner to clear and one route in. The attacker listens.",
+       "minutes": 3,
+       "check": "Every corner has one owner."
+      },
+      {
+       "do": "The attacker plants and hides. The four retake together. Play five rounds.",
+       "minutes": 9,
+       "check": "Each corner is called clear before anyone moves to the spike."
+      },
+      {
+       "do": "Play five more rounds with the attacker allowed to move once.",
+       "minutes": 9,
+       "check": "The team changes its order when it hears the move."
+      }
+     ],
+     "roles": [
+      "Defender 1: clear the closest corner and call it.",
+      "Defender 2: clear the far corner and call it.",
+      "Defender 3: watch the exit the hider could use.",
+      "Defender 4: go last and defuse once three corners are clear.",
+      "Attacker: plant, hide, and take only one fight."
+     ],
+     "measure": {
+      "what": "Rounds the defenders won with every corner called clear or occupied",
+      "unit": "rounds out of 10",
+      "better": "higher"
+     },
+     "link": "aim:discipline"
+    }
+   ]
+  },
+  {
+   "id": "apex",
+   "name": "Apex Legends",
+   "tools": "Open the Firing Range from the mode selector, alone or with your party. In its settings, the Customize Range tab lets you set dummy movement, including Strafe (Constant) and Strafe (Random), plus stance, shield level, shooting and spawn distance. Private Match can load battle royale maps, but it has needed a large lobby to start. Without that many players, run the map routines in the quiet early minutes of an unranked match on that map.",
+   "unsure": "The private match rules we found are from older guides, including a minimum of about 30 players, and we could not confirm them for this season. We also could not confirm whether party members can damage each other in the Firing Range right now. Our sources disagree on one map this month: EA names Broken Moon where a rotation guide names World's Edge. Check the map shown in the game. Map rotations are due to change on 5 January 2027.",
+   "sources": [
+    {
+     "id": "apex-patch",
+     "url": "https://www.ea.com/games/apex-legends/news/cipher-patch-notes",
+     "kind": "official",
+     "claim": "Season 31 lists Storm Point, E-District and Broken Moon, and Wildcard uses Olympus, District and Broken Moon until 5 January 2027.",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "apex-rotation",
+     "url": "https://timesaver.gg/blog/apex-map-rotation",
+     "kind": "guide",
+     "claim": "On 20 December 2026 battle royale and ranked rotated Storm Point, E-District and World's Edge.",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "apex-range",
+     "url": "https://help.ea.com/dk/help/apex-legends/apex-legends/apex-legends-tips",
+     "kind": "official",
+     "claim": "The Customize Range tab changes dummy movement, stance, shields and shooting.",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "apex-private",
+     "url": "https://forums.ea.com/discussions/apex-legends-general-discussion-en/private-match-faq/5655028",
+     "kind": "community",
+     "claim": "Maps available in the game can be used in a private match.",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "maps": [
+    {
+     "id": "apex-worlds-edge",
+     "name": "World's Edge",
+     "status": "Named by one of two sources for December 2026",
+     "note": "Construction Stacks has several levels close together, which is good for height by ear."
+    },
+    {
+     "id": "apex-olympus",
+     "name": "Olympus",
+     "status": "In Wildcard rotation in December 2026, not in ranked",
+     "note": "Estates has houses to clear one room at a time."
+    },
+    {
+     "id": "apex-storm-point",
+     "name": "Storm Point",
+     "status": "In rotation in December 2026",
+     "note": "The gravity cannons send players along a long arc you can track."
+    },
+    {
+     "id": "apex-kings-canyon",
+     "name": "Kings Canyon",
+     "status": "Not in the battle royale rotation in December 2026, an updated version is on EA's roadmap",
+     "note": "Skull Town, used on its own in Mixtape, is the part of this map you can play for close fights."
+    },
+    {
+     "id": "apex-broken-moon",
+     "name": "Broken Moon",
+     "status": "In Wildcard rotation in December 2026",
+     "note": "Production Yard has cover at mixed heights for moving fights."
+    },
+    {
+     "id": "apex-e-district",
+     "name": "E-District",
+     "status": "In rotation in December 2026, night version",
+     "note": "Galleria is an indoor place with floors above and below you."
+    }
+   ],
+   "plans": [
+    {
+     "id": "apex-magazine-diet",
+     "name": "Magazine diet",
+     "map": "any",
+     "people": 1,
+     "minutes": 10,
+     "trains": "Smooth tracking on a target that changes direction at a steady rhythm.",
+     "setup": "Open the Firing Range and set dummies to Strafe (Constant) with a mid level shield. Use an R-99 or another fast submachine gun.",
+     "steps": [
+      {
+       "do": "Follow one dummy with your crosshair for ten seconds at a time without firing.",
+       "minutes": 2,
+       "check": "The crosshair stays on the chest through each turn."
+      },
+      {
+       "do": "Fire half magazines and stop. Watch whether you fall behind or run ahead.",
+       "minutes": 3,
+       "check": "You know which side your misses are on."
+      },
+      {
+       "do": "Fire ten full magazines, each at a fresh dummy, and note whether it went down.",
+       "minutes": 5,
+       "check": "You did not reload early or switch target."
+      }
+     ],
+     "measure": {
+      "what": "Dummies knocked with one magazine",
+      "unit": "knocks from 10 magazines",
+      "better": "higher"
+     },
+     "link": "aim:tracking"
+    },
+    {
+     "id": "apex-coin-flip-strafe",
+     "name": "Coin flip strafe",
+     "map": "any",
+     "people": 1,
+     "minutes": 13,
+     "trains": "Reacting to direction changes you cannot predict while you move as well.",
+     "setup": "Open the Firing Range and set dummies to Strafe (Random) with Random stance. Use the weapon you carry most often.",
+     "steps": [
+      {
+       "do": "Stand still and track one dummy. React to each turn and do not guess it.",
+       "minutes": 3,
+       "check": "You are a little late on turns but never early."
+      },
+      {
+       "do": "Strafe yourself while tracking, and change direction at your own rhythm.",
+       "minutes": 4,
+       "check": "Your own movement does not pull the crosshair off."
+      },
+      {
+       "do": "Do 15 counted attempts to knock a dummy, using one magazine for each while strafing.",
+       "minutes": 6,
+       "check": "Only knocks made while you were moving count."
+      }
+     ],
+     "measure": {
+      "what": "Dummies knocked while strafing",
+      "unit": "knocks out of 15",
+      "better": "higher"
+     },
+     "link": "aim:movement"
+    },
+    {
+     "id": "apex-second-dummy",
+     "name": "The second dummy",
+     "map": "any",
+     "people": 1,
+     "minutes": 13,
+     "trains": "Fast target switching after a knock.",
+     "setup": "Open the Firing Range and stand where three dummies are in view at different distances. Leave them standing still at first.",
+     "steps": [
+      {
+       "do": "Fire a short burst at the left, middle and right dummy in turn.",
+       "minutes": 2,
+       "check": "The first bullet after each switch hits."
+      },
+      {
+       "do": "Turn on constant strafing. Knock one dummy, then move straight to the farthest one left.",
+       "minutes": 4,
+       "check": "There is no pause to admire the knock."
+      },
+      {
+       "do": "Time ten runs of knocking all three. Write down each time and take the middle value.",
+       "minutes": 7,
+       "check": "Your slowest run is close to your middle run."
+      }
+     ],
+     "measure": {
+      "what": "Middle time to knock all three",
+      "unit": "seconds",
+      "better": "lower"
+     },
+     "link": "aim:switching"
+    },
+    {
+     "id": "apex-falling-aim",
+     "name": "Shoot on the way down",
+     "map": "any",
+     "people": 1,
+     "minutes": 13,
+     "trains": "Aiming while you are in the air.",
+     "setup": "Open the Firing Range with a legend who can gain height, such as Horizon or Octane. Use dummies that strafe slowly.",
+     "steps": [
+      {
+       "do": "Use the lift or pad and only track a dummy as you rise and fall.",
+       "minutes": 3,
+       "check": "The crosshair drops to match your rise and lifts to match your fall."
+      },
+      {
+       "do": "Fire only during the fall, then stop when you touch the ground.",
+       "minutes": 4,
+       "check": "Most bullets land in the second half of the fall."
+      },
+      {
+       "do": "Take 12 counted jumps and note each one where at least half the bullets fired in the air hit.",
+       "minutes": 6,
+       "check": "You judged each jump right after landing."
+      }
+     ],
+     "measure": {
+      "what": "Jumps with at least half the bullets on target",
+      "unit": "jumps out of 12",
+      "better": "higher"
+     },
+     "link": "aim:movement"
+    },
+    {
+     "id": "apex-range-floor-calls",
+     "name": "Ledge above, ledge below",
+     "map": "any",
+     "people": 2,
+     "minutes": 14,
+     "trains": "Hearing whether a teammate is above, below or level.",
+     "setup": "Enter the Firing Range as a pair. Find a raised platform or ledge and stand the listener halfway, facing a wall.",
+     "steps": [
+      {
+       "do": "The climber runs on the upper part and then the lower part, saying which is which.",
+       "minutes": 2,
+       "check": "The listener can point to both without turning."
+      },
+      {
+       "do": "The climber moves fifteen times between levels in a mixed order. The listener calls each one.",
+       "minutes": 6,
+       "check": "Calls are made from sound, with the map and teammate marker ignored or covered."
+      },
+      {
+       "do": "Trade places for the next fifteen.",
+       "minutes": 6,
+       "check": "Both scores are written down with the level missed most."
+      }
+     ],
+     "roles": [
+      "Climber: use normal running and wait quietly between moves.",
+      "Listener: call above, level or below within two seconds."
+     ],
+     "measure": {
+      "what": "Correct level calls by each player",
+      "unit": "calls out of 15",
+      "better": "higher"
+     },
+     "link": "audio:floor"
+    },
+    {
+     "id": "apex-human-in-the-sky",
+     "name": "Human in the sky",
+     "map": "any",
+     "people": 2,
+     "minutes": 15,
+     "trains": "Tracking a real player who jumps, slides and changes speed.",
+     "setup": "Enter the Firing Range as a pair, with the mover on Horizon, Octane or Pathfinder. If your range settings let you hurt each other, fire. If not, track without firing and count time on target out loud.",
+     "steps": [
+      {
+       "do": "The mover slides and jumps on flat ground while the tracker follows the chest.",
+       "minutes": 3,
+       "check": "The tracker looks at the player and not at the crosshair."
+      },
+      {
+       "do": "The mover adds a lift, pad or grapple. The tracker follows the whole path from ground to landing.",
+       "minutes": 4,
+       "check": "The crosshair is at the landing spot before the mover arrives."
+      },
+      {
+       "do": "Do ten counted movements of about five seconds, then swap for ten more.",
+       "minutes": 8,
+       "check": "A movement counts when the tracker was on target for most of it."
+      }
+     ],
+     "roles": [
+      "Mover: change speed or height once in every movement.",
+      "Tracker: say on or off out loud as the crosshair joins or leaves the target."
+     ],
+     "measure": {
+      "what": "Movements tracked by each player",
+      "unit": "movements out of 10",
+      "better": "higher"
+     },
+     "link": "aim:tracking"
+    },
+    {
+     "id": "apex-storm-point-cannon-arc",
+     "name": "Follow the cannon arc",
+     "map": "apex-storm-point",
+     "people": 2,
+     "minutes": 14,
+     "trains": "Leading a target through a long, predictable flight.",
+     "setup": "Load Storm Point with a partner, in a private match if you can fill one or early in an unranked match. Go to a gravity cannon that has no other squads near it.",
+     "steps": [
+      {
+       "do": "Both ride the cannon once and note the highest point and the landing area.",
+       "minutes": 3,
+       "check": "You can describe the arc without riding again."
+      },
+      {
+       "do": "One player rides while the other tracks from the ground, without firing, from launch to landing.",
+       "minutes": 5,
+       "check": "The tracker reaches the top of the arc at the same time as the rider."
+      },
+      {
+       "do": "The tracker says now when the rider is about to land. Do five rides each.",
+       "minutes": 6,
+       "check": "The call comes just before the feet touch the ground."
+      }
+     ],
+     "roles": [
+      "Rider: ride without changing course so the path stays the same.",
+      "Tracker: keep the crosshair on the rider and call the landing."
+     ],
+     "measure": {
+      "what": "Landing calls made at the right moment by each player",
+      "unit": "calls out of 5",
+      "better": "higher"
+     },
+     "link": "aim:tracking"
+    },
+    {
+     "id": "apex-edistrict-galleria-floors",
+     "name": "Galleria floor guess",
+     "map": "apex-e-district",
+     "people": 2,
+     "minutes": 15,
+     "trains": "Placing a sound on the correct indoor floor.",
+     "setup": "Load E-District with a partner, in a private match if you can fill one or early in an unranked match. Land at Galleria and loot first so you are safe to continue.",
+     "steps": [
+      {
+       "do": "Walk through the building together and agree names for the floors.",
+       "minutes": 3,
+       "check": "You use the same names without correcting each other."
+      },
+      {
+       "do": "Split up. The hider moves to a floor, runs for three seconds and stops. The guesser names the floor from where they stand.",
+       "minutes": 6,
+       "check": "The guess comes before the hider answers yes or no."
+      },
+      {
+       "do": "Change jobs after eight guesses and do eight more.",
+       "minutes": 6,
+       "check": "Stop the drill at once if another squad arrives."
+      }
+     ],
+     "roles": [
+      "Hider: change floors out of sight and make one short run.",
+      "Guesser: stay in one spot and leave your teammate markers out of the decision."
+     ],
+     "measure": {
+      "what": "Correct floor guesses by each player",
+      "unit": "guesses out of 8",
+      "better": "higher"
+     },
+     "link": "audio:floor"
+    },
+    {
+     "id": "apex-worlds-edge-stack-climb",
+     "name": "Construction Stacks climb",
+     "map": "apex-worlds-edge",
+     "people": 1,
+     "minutes": 15,
+     "trains": "Checking above and below while climbing through a building site.",
+     "setup": "Load World's Edge in a private match if you can fill one, or early in an unranked match. Land at Construction Stacks and pick up any weapon.",
+     "steps": [
+      {
+       "do": "Loot the lowest level only. Each time you hear something, say above, below or level before you look.",
+       "minutes": 4,
+       "check": "You spoke before moving the camera."
+      },
+      {
+       "do": "Climb one level at a time. Stop on each level for five seconds and listen before going on.",
+       "minutes": 5,
+       "check": "You did not climb while a sound was unexplained."
+      },
+      {
+       "do": "Come back down by a different path and keep calling sounds. Count your first 15 checked calls.",
+       "minutes": 6,
+       "check": "Only sounds you could check by looking are counted."
+      }
+     ],
+     "measure": {
+      "what": "Checked calls that were right",
+      "unit": "calls out of 15",
+      "better": "higher"
+     },
+     "link": "audio:floor"
+    },
+    {
+     "id": "apex-olympus-estates-doors",
+     "name": "Estates house by house",
+     "map": "apex-olympus",
+     "people": 1,
+     "minutes": 17,
+     "trains": "Quick close range turns and short tracking inside houses.",
+     "setup": "Olympus is in Wildcard until 5 January 2027 and may be usable in a private match if you can fill one. Land at Estates and take the first close range weapon you find.",
+     "steps": [
+      {
+       "do": "Clear one empty house. Put your crosshair at chest height on every doorway before you enter.",
+       "minutes": 4,
+       "check": "The crosshair never points at the floor in a doorway."
+      },
+      {
+       "do": "Clear a second house faster. In each room choose one object and track it for two seconds as you slide past.",
+       "minutes": 5,
+       "check": "The slide does not shake the crosshair off the object."
+      },
+      {
+       "do": "Clear houses until you have entered 20 rooms. Note each room where the crosshair was ready at the door.",
+       "minutes": 8,
+       "check": "You judged the room before looting it."
+      }
+     ],
+     "measure": {
+      "what": "Rooms entered with the crosshair ready",
+      "unit": "rooms out of 20",
+      "better": "higher"
+     },
+     "link": "aim:movement"
+    },
+    {
+     "id": "apex-broken-moon-yard-order",
+     "name": "Yard target order",
+     "map": "apex-broken-moon",
+     "people": 1,
+     "minutes": 20,
+     "trains": "Choosing which of several opponents to shoot first.",
+     "setup": "Broken Moon is in Wildcard until 5 January 2027. Play a match there and look for fights around Production Yard, or use the Production Yard Control map when Mixtape has it.",
+     "steps": [
+      {
+       "do": "In your first fight, say near, weak or exposed before you pick a target.",
+       "minutes": 5,
+       "check": "You gave a reason for the target before firing."
+      },
+      {
+       "do": "Keep going and stay on the chosen target until it is down or behind cover.",
+       "minutes": 7,
+       "check": "You did not swap because someone else moved."
+      },
+      {
+       "do": "After each fight, count the targets you chose with a reason. Stop at 15 target choices.",
+       "minutes": 8,
+       "check": "Choices made in panic are counted as misses."
+      }
+     ],
+     "measure": {
+      "what": "Target choices made with a reason and held",
+      "unit": "choices out of 15",
+      "better": "higher"
+     },
+     "link": "aim:switching"
+    },
+    {
+     "id": "apex-two-fights-one-ear",
+     "name": "Two fights, one ear",
+     "map": "any",
+     "people": 1,
+     "minutes": 18,
+     "trains": "Keeping track of several sound sources at the same time.",
+     "setup": "Play an unranked match on whichever map is live. Land beside a busy place, not in it, and find a building with cover.",
+     "steps": [
+      {
+       "do": "Listen for a minute and count how many separate groups you can hear.",
+       "minutes": 4,
+       "check": "You can point to each group with your eyes closed."
+      },
+      {
+       "do": "Give each group a direction and say whether it is getting closer or farther.",
+       "minutes": 6,
+       "check": "You update the call when it changes and do not wait to be sure."
+      },
+      {
+       "do": "Check your calls by moving to a safe window. Count 12 calls that you were able to check.",
+       "minutes": 8,
+       "check": "You kept calling the quiet group during the loud fight."
+      }
+     ],
+     "measure": {
+      "what": "Checked direction calls that were right",
+      "unit": "calls out of 12",
+      "better": "higher"
+     },
+     "link": "audio:direction"
+    }
+   ]
+  },
+  {
+   "id": "warzone",
+   "name": "Call of Duty Warzone",
+   "tools": "Use the Firing Range, usually opened while editing a weapon, for recoil and turning drills. For map practice, the easiest official option in season 1 is Rally Point on Zodiac, which has no closing circle, endless respawns, computer controlled hostile soldiers and lets you join or leave at any time. If Rally Point is not in the playlist, use Resurgence Casual or Battle Royale Casual. Private Match is an alternative if it is offered and your group is large enough.",
+   "unsure": "Rally Point launched in November as a limited time mode and we could not confirm it is still available today. Verdansk and Rebirth Island were announced as returning later in season 1, but we found no confirmation that either is live. We could not confirm current private match rules or player minimums.",
+   "sources": [
+    {
+     "id": "wz-season1",
+     "url": "https://www.callofduty.com/blog/2026/11/call-of-duty-modern-warfare-4-warzone-season-1",
+     "kind": "official",
+     "claim": "Season 1 has Battle Royale on Hajin and Resurgence on Zodiac, with Verdansk and Rebirth Island returning in season, and describes Rally Point.",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "wz-support",
+     "url": "https://support.activision.com/modern-warfare-4/articles/modern-warfare-4-warzone-seasons",
+     "kind": "official",
+     "claim": "Lists the season 1 maps and marks Verdansk and Rebirth Island as in-season.",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "wz-range",
+     "url": "https://www.dexerto.com/wikis/modern-warfare-4/season-1-reloaded-update/",
+     "kind": "guide",
+     "claim": "The season 1 Reloaded notes mention testing at the Firing Range.",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "maps": [
+    {
+     "id": "wz-zodiac",
+     "name": "Zodiac",
+     "status": "Live since November 2026, Resurgence",
+     "note": "Admin is a central tower with offices on many floors."
+    },
+    {
+     "id": "wz-hajin",
+     "name": "Hajin",
+     "status": "Live since November 2026, Battle Royale",
+     "note": "Hajin City has tall buildings and tight streets for close fights."
+    },
+    {
+     "id": "wz-rebirth-island",
+     "name": "Rebirth Island",
+     "status": "Announced to return during season 1, not confirmed live",
+     "note": "The prison block has stairs, long corridors and a roof."
+    },
+    {
+     "id": "wz-verdansk",
+     "name": "Verdansk",
+     "status": "Announced to return during season 1, not confirmed live",
+     "note": "The Overlook skyscraper gives stacked floors in one building."
+    },
+    {
+     "id": "wz-fortunes-keep",
+     "name": "Fortune's Keep",
+     "status": "Not listed for season 1",
+     "note": "The keep itself was used for close fights through stone halls and stairs."
+    }
+   ],
+   "plans": [
+    {
+     "id": "wz-hip-to-sight",
+     "name": "Hip to sight",
+     "map": "any",
+     "people": 1,
+     "minutes": 11,
+     "trains": "Hitting early in a close fight, before the sight is fully up.",
+     "setup": "Open the Firing Range with a submachine gun. Stand about ten steps from a target.",
+     "steps": [
+      {
+       "do": "Raise the sight and fire a five bullet burst. Repeat until the first bullet lands on the chest.",
+       "minutes": 2,
+       "check": "The gun is on target before the sight settles."
+      },
+      {
+       "do": "Start each attempt from a sprint, then stop, raise the sight and fire.",
+       "minutes": 4,
+       "check": "You release sprint early enough to fire at once."
+      },
+      {
+       "do": "Do 30 counted attempts from a sprint, with one short burst each.",
+       "minutes": 5,
+       "check": "An attempt counts when the first bullet hits."
+      }
+     ],
+     "measure": {
+      "what": "Attempts where the first bullet hit",
+      "unit": "hits out of 30",
+      "better": "higher"
+     },
+     "link": "aim:burst"
+    },
+    {
+     "id": "wz-half-turn",
+     "name": "Half turn",
+     "map": "any",
+     "people": 1,
+     "minutes": 11,
+     "trains": "Turning around quickly and stopping on a target.",
+     "setup": "Open the Firing Range. Stand with a target directly behind you and another to one side.",
+     "steps": [
+      {
+       "do": "Turn to the target behind you slowly and stop on it. Learn how far your mouse travels.",
+       "minutes": 3,
+       "check": "You stop on the target and do not swing back."
+      },
+      {
+       "do": "Turn faster, and fire only after the crosshair has stopped.",
+       "minutes": 3,
+       "check": "There is one big move and at most one small fix."
+      },
+      {
+       "do": "Take 20 counted turns, ten to the back and ten to the side, with one burst each.",
+       "minutes": 5,
+       "check": "Write down whether each miss was short or past the target."
+      }
+     ],
+     "measure": {
+      "what": "Turns where the first burst hit",
+      "unit": "hits out of 20",
+      "better": "higher"
+     },
+     "link": "aim:flick"
+    },
+    {
+     "id": "wz-magazine-mile",
+     "name": "Hold the spray",
+     "map": "any",
+     "people": 1,
+     "minutes": 10,
+     "trains": "Keeping a full magazine on target at mid range.",
+     "setup": "Open the Firing Range with the assault rifle you use most. Choose a target far enough away that recoil matters.",
+     "steps": [
+      {
+       "do": "Fire a whole magazine at a wall and look at the pattern.",
+       "minutes": 2,
+       "check": "You can describe which way the gun climbs."
+      },
+      {
+       "do": "Fire at the target and pull against the climb for the first ten bullets only.",
+       "minutes": 3,
+       "check": "The first ten bullets stay on the body."
+      },
+      {
+       "do": "Fire ten full magazines and estimate how many had more than half their bullets on target.",
+       "minutes": 5,
+       "check": "You judged each magazine before reloading."
+      }
+     ],
+     "measure": {
+      "what": "Magazines with more than half on target",
+      "unit": "magazines out of 10",
+      "better": "higher"
+     },
+     "link": "aim:tracking"
+    },
+    {
+     "id": "wz-zodiac-admin-stairs",
+     "name": "Admin stairwell calls",
+     "map": "wz-zodiac",
+     "people": 2,
+     "minutes": 15,
+     "trains": "Telling floors apart inside a tall building.",
+     "setup": "Join Rally Point or Resurgence Casual on Zodiac as a pair and go to Admin. Clear the building first, then pick a stairwell.",
+     "steps": [
+      {
+       "do": "Walk the stairs together and agree on floor names.",
+       "minutes": 3,
+       "check": "Both of you start counting from the same floor."
+      },
+      {
+       "do": "The walker goes up or down out of sight and runs for three seconds. The caller says how many floors away and in which direction.",
+       "minutes": 6,
+       "check": "The caller gives a number and does not just say above."
+      },
+      {
+       "do": "Change jobs after ten calls and do another ten.",
+       "minutes": 6,
+       "check": "Calls interrupted by an enemy are repeated and not counted."
+      }
+     ],
+     "roles": [
+      "Walker: move up to two floors away, run briefly and wait.",
+      "Caller: hold one landing and answer with a number and up or down."
+     ],
+     "measure": {
+      "what": "Correct floor calls by each player",
+      "unit": "calls out of 10",
+      "better": "higher"
+     },
+     "link": "audio:floor"
+    },
+    {
+     "id": "wz-zodiac-furnace-noise",
+     "name": "Furnace noise filter",
+     "map": "wz-zodiac",
+     "people": 1,
+     "minutes": 15,
+     "trains": "Picking footsteps out of machine noise.",
+     "setup": "Join Rally Point or Resurgence Casual on Zodiac and go to Furnace, where the machinery runs.",
+     "steps": [
+      {
+       "do": "Stand still and list the sounds the place makes by itself.",
+       "minutes": 3,
+       "check": "You can name at least three steady sounds."
+      },
+      {
+       "do": "Hold a doorway and call every sound that does not belong to the building.",
+       "minutes": 5,
+       "check": "You wait for a rhythm before calling footsteps."
+      },
+      {
+       "do": "Check each call by looking. Continue to 12 checked calls.",
+       "minutes": 7,
+       "check": "False alarms are counted as wrong calls."
+      }
+     ],
+     "measure": {
+      "what": "Checked calls that were real players or soldiers",
+      "unit": "calls out of 12",
+      "better": "higher"
+     },
+     "link": "audio:moving"
+    },
+    {
+     "id": "wz-zodiac-trackline-runners",
+     "name": "Trackline crossing",
+     "map": "wz-zodiac",
+     "people": 1,
+     "minutes": 16,
+     "trains": "Tracking a target that runs sideways across open ground.",
+     "setup": "Join Rally Point on Zodiac if it is available, or Resurgence Casual. Set up in cover with a view along the rail lines at Trackline.",
+     "steps": [
+      {
+       "do": "Track the next few soldiers or players that cross, without firing. Use a passing train if nobody comes.",
+       "minutes": 3,
+       "check": "Your crosshair moves at the speed of the target."
+      },
+      {
+       "do": "Fire when you have followed a target for a full second.",
+       "minutes": 5,
+       "check": "You kept following during the burst."
+      },
+      {
+       "do": "Record 15 targets you fired at, and move after every second one.",
+       "minutes": 8,
+       "check": "You did not stay in one place long enough to be surrounded."
+      }
+     ],
+     "measure": {
+      "what": "Targets hit by the first three bullets",
+      "unit": "targets out of 15",
+      "better": "higher"
+     },
+     "link": "aim:tracking"
+    },
+    {
+     "id": "wz-zodiac-mines-exit",
+     "name": "Old Mines exit check",
+     "map": "wz-zodiac",
+     "people": 2,
+     "minutes": 14,
+     "trains": "Predicting where someone will come out of a tunnel.",
+     "setup": "Join Rally Point or Resurgence Casual on Zodiac as a pair and go to Old Mines. Find a tunnel with at least two ways out.",
+     "steps": [
+      {
+       "do": "Run the tunnel together and name each exit.",
+       "minutes": 4,
+       "check": "You agree on a short name for every exit."
+      },
+      {
+       "do": "One player goes in and runs to an exit. The other waits outside and names the exit before it is used.",
+       "minutes": 5,
+       "check": "The call changes only once, when the steps turn."
+      },
+      {
+       "do": "Switch after eight runs and do eight more.",
+       "minutes": 5,
+       "check": "Note which exit is easiest to mistake."
+      }
+     ],
+     "roles": [
+      "Runner: run all the way and never stop inside the tunnel.",
+      "Watcher: stay outside, between the exits, and call early."
+     ],
+     "measure": {
+      "what": "Exits predicted by each player",
+      "unit": "exits out of 8",
+      "better": "higher"
+     },
+     "link": "audio:route"
+    },
+    {
+     "id": "wz-hajin-city-block",
+     "name": "One city block",
+     "map": "wz-hajin",
+     "people": 1,
+     "minutes": 19,
+     "trains": "Moving through buildings with the weapon ready.",
+     "setup": "Join Battle Royale Casual on Hajin and land at the edge of Hajin City, away from the busiest roof.",
+     "steps": [
+      {
+       "do": "Clear one building from the bottom up. Look at the next corner before you leave the last one.",
+       "minutes": 5,
+       "check": "You never step into a room with your back to an open door."
+      },
+      {
+       "do": "Clear a second building from the roof down.",
+       "minutes": 6,
+       "check": "You slow down at the top of every staircase."
+      },
+      {
+       "do": "Cross to a third building and count 20 doorways. Note each one you entered with your weapon up and aimed at the likely corner.",
+       "minutes": 8,
+       "check": "Doors you sprinted through count as misses."
+      }
+     ],
+     "measure": {
+      "what": "Doorways entered ready",
+      "unit": "doorways out of 20",
+      "better": "higher"
+     },
+     "link": "aim:discipline"
+    },
+    {
+     "id": "wz-hajin-farmland-range",
+     "name": "Farmland distance guess",
+     "map": "wz-hajin",
+     "people": 1,
+     "minutes": 19,
+     "trains": "Judging how far away gunfire and vehicles are.",
+     "setup": "Join Battle Royale Casual on Hajin and find a safe building on the edge of Imjin Farmland.",
+     "steps": [
+      {
+       "do": "Listen to the first five fights. Mark each one on the map with a ping where you think it is.",
+       "minutes": 5,
+       "check": "You placed the ping before opening the map wide."
+      },
+      {
+       "do": "Use the map scale or a ping distance to estimate each new sound in metres before checking.",
+       "minutes": 6,
+       "check": "You say one number and do not give a range."
+      },
+      {
+       "do": "Make 10 guesses you can check by sight or by a teammate's marker.",
+       "minutes": 8,
+       "check": "A guess counts if it is within a quarter of the real distance."
+      }
+     ],
+     "measure": {
+      "what": "Distance guesses within a quarter",
+      "unit": "guesses out of 10",
+      "better": "higher"
+     },
+     "link": "audio:distance"
+    },
+    {
+     "id": "wz-hajin-gulag-opening",
+     "name": "Gulag opening three seconds",
+     "map": "wz-hajin",
+     "people": 2,
+     "minutes": 18,
+     "trains": "Starting a one against one with a plan.",
+     "setup": "Use a private match if you can, with each player at one end of a small open area with cover. If not, use the Hajin Gulag when a Battle Royale match sends you there and share notes.",
+     "steps": [
+      {
+       "do": "Agree on three openings, go left, go right or hold. Practise each one without firing.",
+       "minutes": 3,
+       "check": "You reach the first cover without looking at the ground."
+      },
+      {
+       "do": "Play ten rounds. Choose your opening before the start and do not change it for the first three seconds.",
+       "minutes": 9,
+       "check": "You can say afterwards which opening the other player used."
+      },
+      {
+       "do": "Play five more rounds where you must mantle or change height once.",
+       "minutes": 6,
+       "check": "The mantle happens behind cover and not in the open."
+      }
+     ],
+     "roles": [
+      "Player 1: call the start and write down both openings.",
+      "Player 2: keep the score and choose the first side."
+     ],
+     "measure": {
+      "what": "Rounds won by each player",
+      "unit": "rounds out of 15",
+      "better": "higher"
+     },
+     "link": "aim:movement"
+    },
+    {
+     "id": "wz-rebirth-prison-corridors",
+     "name": "Prison block switch",
+     "map": "wz-rebirth-island",
+     "people": 1,
+     "minutes": 19,
+     "trains": "Switching between a near and a far target in corridors.",
+     "setup": "Use this only when Rebirth Island is in the playlist. Join a Casual or Resurgence match there and drop at the prison block.",
+     "steps": [
+      {
+       "do": "Walk one corridor and one stairwell. Pick the near and far spots where people appear.",
+       "minutes": 4,
+       "check": "You know which spot to look at first."
+      },
+      {
+       "do": "Hold a spot that covers both. Move your crosshair from near to far whenever you hear a new sound.",
+       "minutes": 6,
+       "check": "The crosshair travels at chest height."
+      },
+      {
+       "do": "Take 12 fights or shots at passing players. Note each time you hit the correct target first.",
+       "minutes": 9,
+       "check": "The closer threat was dealt with first unless it was behind cover."
+      }
+     ],
+     "measure": {
+      "what": "Fights where the right target was hit first",
+      "unit": "fights out of 12",
+      "better": "higher"
+     },
+     "link": "aim:switching"
+    },
+    {
+     "id": "wz-verdansk-overlook-lift",
+     "name": "Overlook, top or bottom",
+     "map": "wz-verdansk",
+     "people": 1,
+     "minutes": 18,
+     "trains": "Tracking footsteps through a tall building while alone.",
+     "setup": "Use this only when Verdansk is in the playlist. Join a Casual or Battle Royale match there and enter the Overlook skyscraper after the first fights are over.",
+     "steps": [
+      {
+       "do": "Find a stairwell and listen for a full minute without moving.",
+       "minutes": 3,
+       "check": "You noticed at least one sound you would have missed while running."
+      },
+      {
+       "do": "Each time you hear steps, say top, bottom or this floor. Then move to a safe place to check.",
+       "minutes": 7,
+       "check": "You did not fire just to test your guess."
+      },
+      {
+       "do": "Reach 10 checked calls, or stop when you leave the building.",
+       "minutes": 8,
+       "check": "Calls you could not check are left out."
+      }
+     ],
+     "measure": {
+      "what": "Checked calls that were right",
+      "unit": "calls out of 10",
+      "better": "higher"
+     },
+     "link": "audio:floor"
+    }
+   ]
+  },
+  {
+   "id": "fortnite",
+   "name": "Fortnite",
+   "tools": "Launch Fortnite, choose Creative and start your own island, which stays private unless you publish it. Place simple walls, floors and ramps from the Creative inventory, give yourself the weapons you need, and invite friends through your party. For the island itself, use a normal match and run the routine in the quiet minutes after landing.",
+   "unsure": "We could not confirm the exact Creative menu names in the December 2026 version, or a way to load the battle royale island privately without other players. Snow from Winterfest covers part of the map and places may change before the season ends in March 2027.",
+   "sources": [
+    {
+     "id": "fn-map",
+     "url": "https://timesaver.gg/blog/fortnite-infinite-map",
+     "kind": "guide",
+     "claim": "Lists the 14 named places on Barrier Bay in Infinite Season 1 and the planned end on 3 March 2027.",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "fn-winter",
+     "url": "https://www.theclick.gg/fortnite-winterfest-map-changes/",
+     "kind": "guide",
+     "claim": "Winterfest changes arrived on 17 December 2026.",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "fn-creative",
+     "url": "https://dev.epicgames.com/documentation/fortnite/fortnite-creative",
+     "kind": "official",
+     "claim": "Epic's documentation for Fortnite Creative.",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "maps": [
+    {
+     "id": "fn-hungry-heights",
+     "name": "Hungry Heights on Barrier Bay",
+     "status": "On the current island in December 2026",
+     "note": "The largest town, with tall buildings for fights above and below you."
+    },
+    {
+     "id": "fn-flaming-fields",
+     "name": "Flaming Fields on Barrier Bay",
+     "status": "On the current island in December 2026",
+     "note": "Red barns and silos stand apart, so you cross open ground between them."
+    }
+   ],
+   "plans": [
+    {
+     "id": "fn-ramp-ladder-aim",
+     "name": "Three heights, one crosshair",
+     "map": "any",
+     "people": 1,
+     "minutes": 13,
+     "trains": "Aiming up and down as your own height changes.",
+     "setup": "On your own Creative island, build a ramp three levels high beside a wall. Put one coloured wall piece or prop at each level as a target.",
+     "steps": [
+      {
+       "do": "Walk up and down the ramp and keep your crosshair on the middle target.",
+       "minutes": 3,
+       "check": "The crosshair stays on it through every step."
+      },
+      {
+       "do": "Climb while firing single shots at the target on your level.",
+       "minutes": 4,
+       "check": "You hit before you reach the next level."
+      },
+      {
+       "do": "Jump off the top and hit the lowest target before you land. Count 20 jumps.",
+       "minutes": 6,
+       "check": "You aimed during the fall and not after it."
+      }
+     ],
+     "measure": {
+      "what": "Jumps where the lowest target was hit in the air",
+      "unit": "hits out of 20",
+      "better": "higher"
+     },
+     "link": "aim:movement"
+    },
+    {
+     "id": "fn-pump-and-swap",
+     "name": "One shell, then swap",
+     "map": "any",
+     "people": 1,
+     "minutes": 11,
+     "trains": "Following a shotgun hit with an instant weapon change.",
+     "setup": "On your own Creative island, give yourself a shotgun and a submachine gun. Set up two targets, one very close and one ten steps back.",
+     "steps": [
+      {
+       "do": "Fire one shell at the near target and stop. Check that the crosshair was in the middle.",
+       "minutes": 2,
+       "check": "You did not move the mouse as you fired."
+      },
+      {
+       "do": "Fire one shell, change weapon and fire a short burst at the same target.",
+       "minutes": 4,
+       "check": "The burst starts as soon as the second weapon is up."
+      },
+      {
+       "do": "Fire at the near target, swap, then burst the far one. Do 25 counted swaps.",
+       "minutes": 5,
+       "check": "Both targets must be hit for the swap to count."
+      }
+     ],
+     "measure": {
+      "what": "Swaps with both targets hit",
+      "unit": "swaps out of 25",
+      "better": "higher"
+     },
+     "link": "aim:switching"
+    },
+    {
+     "id": "fn-window-peek",
+     "name": "Edit, peek, close",
+     "map": "any",
+     "people": 2,
+     "minutes": 18,
+     "trains": "Close precision through a small opening.",
+     "setup": "Start a private Creative island with a friend and turn building on. Place one wall between you, with each player five steps from it.",
+     "steps": [
+      {
+       "do": "The builder edits a window, looks through and resets it. The target stands still.",
+       "minutes": 3,
+       "check": "The crosshair is on the target when the window opens."
+      },
+      {
+       "do": "The target moves left and right. The builder opens the window, fires one shell and closes it.",
+       "minutes": 5,
+       "check": "The builder waits when the target is not in the window."
+      },
+      {
+       "do": "Count 20 openings, then exchange jobs for 20 more.",
+       "minutes": 10,
+       "check": "Shots into the wall frame count as misses."
+      }
+     ],
+     "roles": [
+      "Builder: open, fire once and close every time.",
+      "Target: change direction often and stay within the width of two walls."
+     ],
+     "measure": {
+      "what": "Openings that hit, by each player",
+      "unit": "hits out of 20",
+      "better": "higher"
+     },
+     "link": "aim:precision"
+    },
+    {
+     "id": "fn-launch-tracking",
+     "name": "Up and over",
+     "map": "any",
+     "people": 2,
+     "minutes": 16,
+     "trains": "Tracking a player who is launched into the air.",
+     "setup": "Start a private Creative island with a friend. Place a jump or launch device in the middle of open ground.",
+     "steps": [
+      {
+       "do": "The jumper uses the device five times. The tracker follows without firing.",
+       "minutes": 3,
+       "check": "The tracker's crosshair slows down near the top of the jump."
+      },
+      {
+       "do": "The tracker fires an automatic weapon from the highest point down to the landing.",
+       "minutes": 5,
+       "check": "The spray follows the body and does not wait at the ground."
+      },
+      {
+       "do": "Do 12 counted jumps each.",
+       "minutes": 8,
+       "check": "A jump counts when the tracker hits at least three times."
+      }
+     ],
+     "roles": [
+      "Jumper: steer a different way on every jump.",
+      "Tracker: stand still and start firing only after the highest point."
+     ],
+     "measure": {
+      "what": "Jumps with three hits, by each player",
+      "unit": "jumps out of 12",
+      "better": "higher"
+     },
+     "link": "aim:tracking"
+    },
+    {
+     "id": "fn-hungry-heights-floors",
+     "name": "Hungry Heights floor check",
+     "map": "fn-hungry-heights",
+     "people": 1,
+     "minutes": 20,
+     "trains": "Knowing whether footsteps are above or below you.",
+     "setup": "Turn Visualize Sound Effects off for this routine if you use it only out of habit. In a normal match, land at Hungry Heights and enter a tall building.",
+     "steps": [
+      {
+       "do": "Loot one floor and call every sound as above, below or level.",
+       "minutes": 4,
+       "check": "You called it before turning the camera."
+      },
+      {
+       "do": "Move one floor toward the sound and listen again.",
+       "minutes": 5,
+       "check": "Your second call agrees with the first or corrects it."
+      },
+      {
+       "do": "Keep going over one or two matches until you have 12 checked calls.",
+       "minutes": 11,
+       "check": "You counted only sounds you could confirm."
+      }
+     ],
+     "measure": {
+      "what": "Checked calls that were right",
+      "unit": "calls out of 12",
+      "better": "higher"
+     },
+     "link": "audio:floor"
+    },
+    {
+     "id": "fn-flaming-fields-crossing",
+     "name": "Barn to barn",
+     "map": "fn-flaming-fields",
+     "people": 1,
+     "minutes": 17,
+     "trains": "Crossing open ground and being ready to shoot on arrival.",
+     "setup": "In a normal match, land at Flaming Fields and pick up any two weapons before you start.",
+     "steps": [
+      {
+       "do": "Choose a path from one barn to the next that uses the most cover.",
+       "minutes": 3,
+       "check": "You named each piece of cover before leaving."
+      },
+      {
+       "do": "Cross, and look at the likely window or door as you arrive.",
+       "minutes": 5,
+       "check": "Your weapon is up before you reach the wall."
+      },
+      {
+       "do": "Make 10 crossings between buildings and mark the ones where you had cover and a ready weapon.",
+       "minutes": 9,
+       "check": "Crossings where you sprinted straight in are misses."
+      }
+     ],
+     "measure": {
+      "what": "Crossings done with cover and a ready weapon",
+      "unit": "crossings out of 10",
+      "better": "higher"
+     },
+     "link": "aim:discipline"
+    }
+   ]
+  },
+  {
+   "id": "tarkov",
+   "name": "Escape from Tarkov",
+   "tools": "For maps, choose Escape from Tarkov, pick your PMC, choose a map and time, then turn on the offline or practice option for the raid. Turn on PvE there if you want Scavs, and set their number and difficulty. Gear you take into a practice raid is returned and nothing you find is kept. For shooting alone, build the shooting range in your hideout and enter it with a weapon.",
+   "unsure": "The practice raid steps come from a guide last updated in October 2024, before version 1.0, so labels may differ. Co-op practice needed an Edge of Darkness account or a co-op upgrade that is no longer sold, and we could not confirm who can use it now. The patch 1.4 notes we read did not name Factory or Reserve, so check that both are in your map list.",
+   "sources": [
+    {
+     "id": "tk-offline",
+     "url": "https://gameslikefinder.com/article/tarkov-offline-mode/",
+     "kind": "guide",
+     "claim": "Describes the steps, Scav settings and co-op requirement for offline raids, as of October 2024.",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "tk-14",
+     "url": "https://patched.gg/games/escape-from-tarkov/update-1400",
+     "kind": "guide",
+     "claim": "The patch 1.4.0.0 notes name Customs, Interchange, Woods and Streets of Tarkov, and add End of the Line.",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "tk-loading",
+     "url": "https://insider-gaming.com/escape-from-tarkov-1-4-untar-control-update-patch-notes",
+     "kind": "guide",
+     "claim": "Since 1.4 magazines can be loaded on the move with a full animation.",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "maps": [
+    {
+     "id": "tk-customs",
+     "name": "Customs",
+     "status": "Playable, named in the December 2026 patch notes",
+     "note": "The dorm buildings have many small rooms for hearing through walls."
+    },
+    {
+     "id": "tk-factory",
+     "name": "Factory",
+     "status": "Long standing map, not named in the December 2026 patch notes",
+     "note": "The main hall and side offices give constant close fights."
+    },
+    {
+     "id": "tk-interchange",
+     "name": "Interchange",
+     "status": "Playable, named in the December 2026 patch notes",
+     "note": "The Goshan store has long aisles for clearing corners with a lean."
+    },
+    {
+     "id": "tk-reserve",
+     "name": "Reserve",
+     "status": "Long standing map, not named in the December 2026 patch notes",
+     "note": "The underground bunker carries sound a long way."
+    },
+    {
+     "id": "tk-woods",
+     "name": "Woods",
+     "status": "Playable, named in the December 2026 patch notes",
+     "note": "The sawmill in the middle draws Scavs you can hear before you see them."
+    },
+    {
+     "id": "tk-streets",
+     "name": "Streets of Tarkov",
+     "status": "Playable, named in the December 2026 patch notes",
+     "note": "The Concordia building has stairs and flats for floor calls."
+    }
+   ],
+   "plans": [
+    {
+     "id": "tk-low-ready",
+     "name": "From low ready",
+     "map": "any",
+     "people": 1,
+     "minutes": 12,
+     "trains": "Raising the sights and landing the first shot.",
+     "setup": "Enter the hideout shooting range with your usual rifle set to single fire.",
+     "steps": [
+      {
+       "do": "Aim, pause, and fire one shot at a time. Learn where the shot lands compared with your sight.",
+       "minutes": 3,
+       "check": "Three shots in a row land close together."
+      },
+      {
+       "do": "Start with the sights down and pointing below the target. Raise them and fire once.",
+       "minutes": 4,
+       "check": "You fire when the sight settles and not on a count."
+      },
+      {
+       "do": "Take 20 counted shots from the lowered position.",
+       "minutes": 5,
+       "check": "Only hits near the middle of the target count."
+      }
+     ],
+     "measure": {
+      "what": "First shots near the middle of the target",
+      "unit": "hits out of 20",
+      "better": "higher"
+     },
+     "link": "aim:precision"
+    },
+    {
+     "id": "tk-four-and-stop",
+     "name": "Four and stop",
+     "map": "any",
+     "people": 1,
+     "minutes": 12,
+     "trains": "Short automatic bursts that end before recoil takes over.",
+     "setup": "Enter the hideout shooting range with an automatic weapon and at least four magazines.",
+     "steps": [
+      {
+       "do": "Fire one long burst and see where the bullets go.",
+       "minutes": 2,
+       "check": "You know after how many bullets the group opens up."
+      },
+      {
+       "do": "Fire bursts of about four bullets while sighted. Let the weapon come back before the next.",
+       "minutes": 4,
+       "check": "You count the bullets and do not hold the trigger."
+      },
+      {
+       "do": "Fire 15 counted bursts and check the target after each one.",
+       "minutes": 6,
+       "check": "A burst counts when every bullet stayed on the target."
+      }
+     ],
+     "measure": {
+      "what": "Bursts fully on target",
+      "unit": "bursts out of 15",
+      "better": "higher"
+     },
+     "link": "aim:burst"
+    },
+    {
+     "id": "tk-noise-budget",
+     "name": "Noise budget",
+     "map": "any",
+     "people": 1,
+     "minutes": 14,
+     "trains": "Moving without giving yourself away.",
+     "setup": "Start a practice raid with PvE off on any map you know. Wear your usual rig and backpack, because weight and gear matter.",
+     "steps": [
+      {
+       "do": "Walk at the slowest speed, then raise it a little at a time. Find the fastest speed that is still quiet to you.",
+       "minutes": 4,
+       "check": "You can return to that speed without looking at the indicator."
+      },
+      {
+       "do": "Cross grass, a hard floor and a room with rubbish or glass at that speed.",
+       "minutes": 4,
+       "check": "You know which surface forces you to slow down."
+      },
+      {
+       "do": "Walk a route of about five minutes from one building to another. Count every bush you brush, sprint you start or loud floor you step on.",
+       "minutes": 6,
+       "check": "You counted mistakes when they happened and not at the end."
+      }
+     ],
+     "measure": {
+      "what": "Loud mistakes on the route",
+      "unit": "mistakes",
+      "better": "lower"
+     },
+     "link": "audio:moving"
+    },
+    {
+     "id": "tk-kit-sounds",
+     "name": "What are they doing",
+     "map": "any",
+     "people": 2,
+     "minutes": 16,
+     "trains": "Recognising equipment sounds.",
+     "setup": "Use co-op practice if both accounts have it, with PvE off. Stand on two sides of a thin wall in any building.",
+     "steps": [
+      {
+       "do": "The maker reloads, loads a magazine, raises the sights, changes fire mode and uses a medical item, naming each.",
+       "minutes": 4,
+       "check": "The listener has a word for every sound."
+      },
+      {
+       "do": "The maker does fifteen actions in mixed order. The listener names each one.",
+       "minutes": 6,
+       "check": "The listener waits for the whole sound before answering."
+      },
+      {
+       "do": "Trade sides for fifteen more actions.",
+       "minutes": 6,
+       "check": "You agree which sound means it is safe to push."
+      }
+     ],
+     "roles": [
+      "Maker: do one action at a time and stand still during it.",
+      "Listener: name the action, then say whether you would push or wait."
+     ],
+     "measure": {
+      "what": "Actions named correctly by each player",
+      "unit": "actions out of 15",
+      "better": "higher"
+     },
+     "link": "audio:direction"
+    },
+    {
+     "id": "tk-customs-dorm-walls",
+     "name": "Next door or upstairs",
+     "map": "tk-customs",
+     "people": 2,
+     "minutes": 20,
+     "trains": "Placing a sound through walls and ceilings.",
+     "setup": "Use co-op practice on Customs if both accounts have it, with PvE off. The listener stands in a middle room of the three storey dorm.",
+     "steps": [
+      {
+       "do": "The walker visits the room to each side, the room above and the corridor, and says where they are.",
+       "minutes": 4,
+       "check": "The listener hears a difference between a wall and a ceiling."
+      },
+      {
+       "do": "The walker makes twelve stops in mixed order and takes three steps at each. The listener names the place.",
+       "minutes": 8,
+       "check": "Doors are left open so the hinge does not give it away."
+      },
+      {
+       "do": "Change places for twelve more stops.",
+       "minutes": 8,
+       "check": "Wrong calls are sorted into wrong side and wrong floor."
+      }
+     ],
+     "roles": [
+      "Walker: use normal walking speed and stop after three steps.",
+      "Listener: say left, right, above or corridor without moving."
+     ],
+     "measure": {
+      "what": "Correct place calls by each player",
+      "unit": "calls out of 12",
+      "better": "higher"
+     },
+     "link": "audio:floor"
+    },
+    {
+     "id": "tk-factory-next-threat",
+     "name": "Factory next threat",
+     "map": "tk-factory",
+     "people": 1,
+     "minutes": 18,
+     "trains": "Changing from one close target to the next.",
+     "setup": "Choose Factory if your practice list shows it. Turn PvE on with a medium number of Scavs, and bring a weapon you can afford to use often.",
+     "steps": [
+      {
+       "do": "Hold a position by a wall in the main hall and let Scavs come to you.",
+       "minutes": 4,
+       "check": "You turned toward each voice before the Scav was visible."
+      },
+      {
+       "do": "Move to the side offices and back. After each kill, look at the next entrance before reloading.",
+       "minutes": 6,
+       "check": "The reload happens behind cover."
+      },
+      {
+       "do": "Continue to 15 kills. Mark each one where you had checked the next threat before reloading.",
+       "minutes": 8,
+       "check": "You stop the count if you die and start a new raid."
+      }
+     ],
+     "measure": {
+      "what": "Kills followed by a check before the reload",
+      "unit": "kills out of 15",
+      "better": "higher"
+     },
+     "link": "aim:switching"
+    },
+    {
+     "id": "tk-interchange-lean-aisles",
+     "name": "Goshan aisle ends",
+     "map": "tk-interchange",
+     "people": 1,
+     "minutes": 19,
+     "trains": "Showing as little as possible while clearing a corner.",
+     "setup": "Start a practice raid on Interchange with PvE off. Go to the Goshan store in the mall.",
+     "steps": [
+      {
+       "do": "At one aisle end, lean out slowly with the sights up and stop as soon as you see down the aisle.",
+       "minutes": 4,
+       "check": "Your sight is at chest height along the shelf edge."
+      },
+      {
+       "do": "Clear a row of aisles, leaning left and right as needed.",
+       "minutes": 5,
+       "check": "You used the lean that kept your body behind the shelf."
+      },
+      {
+       "do": "Turn PvE on in a new raid and clear 16 aisle ends the same way.",
+       "minutes": 10,
+       "check": "Mark any aisle where you stepped out before looking."
+      }
+     ],
+     "measure": {
+      "what": "Aisle ends cleared with a lean first",
+      "unit": "aisles out of 16",
+      "better": "higher"
+     },
+     "link": "aim:discipline"
+    },
+    {
+     "id": "tk-reserve-bunker-echo",
+     "name": "Bunker distance",
+     "map": "tk-reserve",
+     "people": 2,
+     "minutes": 17,
+     "trains": "Judging distance where sound echoes.",
+     "setup": "Choose Reserve if your practice list shows it and use co-op practice if both accounts have it, with PvE off. Go into the underground bunker and stand in a long corridor.",
+     "steps": [
+      {
+       "do": "Agree on three marks, close, middle and far. The walker runs a few steps at each and names it.",
+       "minutes": 4,
+       "check": "The listener notices how the echo changes with distance."
+      },
+      {
+       "do": "The walker picks a mark twelve times. The listener calls it with their back turned.",
+       "minutes": 6,
+       "check": "The walker waits for the echo to end between runs."
+      },
+      {
+       "do": "Swap for twelve calls. Then repeat your three worst ones.",
+       "minutes": 7,
+       "check": "Repeated calls are not added to the score."
+      }
+     ],
+     "roles": [
+      "Walker: run the same number of steps at each mark.",
+      "Listener: answer close, middle or far, and trust the first impression."
+     ],
+     "measure": {
+      "what": "Correct distance calls by each player",
+      "unit": "calls out of 12",
+      "better": "higher"
+     },
+     "link": "audio:distance"
+    },
+    {
+     "id": "tk-woods-sawmill-approach",
+     "name": "Sawmill by ear",
+     "map": "tk-woods",
+     "people": 1,
+     "minutes": 20,
+     "trains": "Finding Scavs by voice and steps before you see them.",
+     "setup": "Start a practice raid on Woods with PvE on. Approach the sawmill from the trees at a slow walk.",
+     "steps": [
+      {
+       "do": "Stop about every thirty steps and listen for ten seconds.",
+       "minutes": 5,
+       "check": "You move only when you have nothing new to hear."
+      },
+      {
+       "do": "When you hear a voice or steps, point your weapon at it and guess a distance in metres.",
+       "minutes": 6,
+       "check": "The guess is made before you use a sight to look."
+      },
+      {
+       "do": "Check with your sight. Continue to 10 Scavs or the end of the raid.",
+       "minutes": 9,
+       "check": "A call counts when the Scav is within your view as you raise the sight."
+      }
+     ],
+     "measure": {
+      "what": "Scavs found where you pointed",
+      "unit": "Scavs out of 10",
+      "better": "higher"
+     },
+     "link": "audio:direction"
+    },
+    {
+     "id": "tk-streets-stair-pause",
+     "name": "Concordia landing pause",
+     "map": "tk-streets",
+     "people": 1,
+     "minutes": 20,
+     "trains": "Listening for floors in a building full of stairs.",
+     "setup": "Start a practice raid on Streets of Tarkov with PvE on. Make your way to the Concordia building and enter quietly.",
+     "steps": [
+      {
+       "do": "Climb one flight, stop, and listen before the next.",
+       "minutes": 4,
+       "check": "You were still for at least five seconds on each landing."
+      },
+      {
+       "do": "When you hear someone, say above, below or this floor, then wait for a second sound to confirm.",
+       "minutes": 7,
+       "check": "You did not move between the two sounds."
+      },
+      {
+       "do": "Go and check slowly. Record up to 8 checked calls.",
+       "minutes": 9,
+       "check": "You arrived ready and did not rush the last stairs."
+      }
+     ],
+     "measure": {
+      "what": "Checked floor calls that were right",
+      "unit": "calls out of 8",
+      "better": "higher"
+     },
+     "link": "audio:floor"
+    },
+    {
+     "id": "tk-moving-scav",
+     "name": "Walking Scav, single fire",
+     "map": "any",
+     "people": 1,
+     "minutes": 20,
+     "trains": "Leading a moving target at medium distance.",
+     "setup": "Start a practice raid with PvE on, on any map with open ground. Use a semi automatic rifle and stay behind cover.",
+     "steps": [
+      {
+       "do": "Find a Scav who is walking and follow the chest through your sight without firing.",
+       "minutes": 4,
+       "check": "The sight moves smoothly and stays level."
+      },
+      {
+       "do": "Fire one shot while the sight is still moving with the target.",
+       "minutes": 5,
+       "check": "You did not stop the rifle as you fired."
+      },
+      {
+       "do": "Record your first shot at 12 moving Scavs.",
+       "minutes": 11,
+       "check": "Standing Scavs are not counted."
+      }
+     ],
+     "measure": {
+      "what": "Moving Scavs hit by the first shot",
+      "unit": "hits out of 12",
+      "better": "higher"
+     },
+     "link": "aim:tracking"
+    },
+    {
+     "id": "tk-grandmothers-footsteps",
+     "name": "How close can you get",
+     "map": "any",
+     "people": 2,
+     "minutes": 17,
+     "trains": "Quiet approach for one player and early detection for the other.",
+     "setup": "Use co-op practice with PvE off if both accounts have it. Choose a flat area with mixed ground, and start fifty steps apart with the listener facing away.",
+     "steps": [
+      {
+       "do": "The stalker walks in at a normal pace. The listener says heard at the first sound, and you count the steps between you.",
+       "minutes": 3,
+       "check": "You have a starting distance to compare with."
+      },
+      {
+       "do": "The stalker makes four slow approaches from different directions. Count the steps at each heard call.",
+       "minutes": 7,
+       "check": "The listener must also point to the right side."
+      },
+      {
+       "do": "Reverse the jobs for four approaches.",
+       "minutes": 7,
+       "check": "The average of the four is written down for each stalker."
+      }
+     ],
+     "roles": [
+      "Stalker: change speed and path on every approach.",
+      "Listener: look at the ground and call heard only when you are sure."
+     ],
+     "measure": {
+      "what": "Average steps away when heard, as the stalker",
+      "unit": "steps",
+      "better": "lower"
+     },
+     "link": "audio:distance"
+    }
+   ]
+  },
+  {
+   "id": "overwatch2",
+   "name": "Overwatch 2",
+   "tools": "For aim, open the Practice Range from the training options in the Play menu. For anything else, create a Custom Game, set it to friends or invite only, choose the map, and add AI players to either team. The host can change damage, health and cooldowns in the settings. Workshop codes made by players also work in Custom Games, but older ones may have stopped working.",
+   "unsure": "The December 2026 patch notes do not list which maps are in the Quick Play or Competitive pool, so statuses here say only what the notes mention. We could not confirm which heroes the AI players can use now, so the flying routine uses a friend. The official game name no longer uses the 2.",
+   "sources": [
+    {
+     "id": "ow-dec",
+     "url": "https://overwatch.blizzard.com/en-us/news/patch-notes/live/2026/12",
+     "kind": "official",
+     "claim": "The December 2026 notes rework Blizzard World and mention Kings Row and Lijiang Tower for a seasonal mode until 4 January 2027.",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "ow-codes",
+     "url": "https://www.esports.net/wiki/guides/overwatch-custom-game-codes/",
+     "kind": "guide",
+     "claim": "Lists Workshop codes for aim practice in custom games.",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "ow-bots",
+     "url": "https://workshop.codes/Y5CM4",
+     "kind": "community",
+     "claim": "A Workshop mode for practising against a team of six AI players.",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "maps": [
+    {
+     "id": "ow-kings-row",
+     "name": "King's Row",
+     "status": "Named in the December 2026 patch notes, normal rotation not confirmed",
+     "note": "The street to the first point has high windows and corners for choosing targets."
+    },
+    {
+     "id": "ow-lijiang-tower",
+     "name": "Lijiang Tower",
+     "status": "Named in the December 2026 patch notes, normal rotation not confirmed",
+     "note": "The Control Center point is enclosed, so close targets cross in front of you quickly."
+    },
+    {
+     "id": "ow-blizzard-world",
+     "name": "Blizzard World",
+     "status": "Reworked on 8 December 2026",
+     "note": "The first point has high ground around it, which suits checking above before you walk in."
+    }
+   ],
+   "plans": [
+    {
+     "id": "ow-range-beam",
+     "name": "Follow the walking bot",
+     "map": "any",
+     "people": 1,
+     "minutes": 12,
+     "trains": "Smooth tracking at close and middle range.",
+     "setup": "Open the Practice Range with Soldier: 76, Tracer or Zarya. Use the bots that walk along a path.",
+     "steps": [
+      {
+       "do": "Follow a moving bot for ten seconds without firing.",
+       "minutes": 2,
+       "check": "The crosshair does not run ahead when the bot turns."
+      },
+      {
+       "do": "Fire while strafing yourself. Keep the same distance from the bot.",
+       "minutes": 4,
+       "check": "Your strafe and your mouse work against each other smoothly."
+      },
+      {
+       "do": "Fire 15 full magazines or full beam charges at moving bots. Note how many kept hitting from start to finish.",
+       "minutes": 6,
+       "check": "One clear break in the hits means it does not count."
+      }
+     ],
+     "measure": {
+      "what": "Magazines with no clear break",
+      "unit": "magazines out of 15",
+      "better": "higher"
+     },
+     "link": "aim:tracking"
+    },
+    {
+     "id": "ow-friend-in-the-air",
+     "name": "Friend in the air",
+     "map": "any",
+     "people": 2,
+     "minutes": 18,
+     "trains": "Hitting a flying hero.",
+     "setup": "Create an invite only Custom Game on any open map. One player takes Pharah or Echo, and the other takes a hitscan hero such as Cassidy, Ashe or Soldier: 76.",
+     "steps": [
+      {
+       "do": "The flyer hovers and drifts slowly. The shooter only follows.",
+       "minutes": 2,
+       "check": "The shooter notices when the flyer starts to fall."
+      },
+      {
+       "do": "The flyer moves freely. The shooter fires when the flyer is falling or at the top of a rise.",
+       "minutes": 6,
+       "check": "Shots are timed to the slow parts of the flight."
+      },
+      {
+       "do": "Count 30 single shots or short bursts, then swap heroes and count 30 more.",
+       "minutes": 10,
+       "check": "Both players used the same distance."
+      }
+     ],
+     "roles": [
+      "Flyer: change height often and do not hide behind buildings.",
+      "Shooter: stay on the ground and call falling when you see it."
+     ],
+     "measure": {
+      "what": "Shots or bursts that hit, by each player",
+      "unit": "hits out of 30",
+      "better": "higher"
+     },
+     "link": "aim:tracking"
+    },
+    {
+     "id": "ow-jump-reader",
+     "name": "Read the jump",
+     "map": "any",
+     "people": 2,
+     "minutes": 16,
+     "trains": "Hitting a target that jumps, by aiming where it will land.",
+     "setup": "Create an invite only Custom Game on any map. The jumper takes Lucio, Genji or Kiriko, and the shooter takes a hero with single accurate shots.",
+     "steps": [
+      {
+       "do": "The jumper jumps on the spot. The shooter fires once as the feet touch the ground.",
+       "minutes": 3,
+       "check": "The shot is late enough to meet the landing."
+      },
+      {
+       "do": "The jumper moves and jumps in any direction. The shooter watches the first half of the jump and picks the landing spot.",
+       "minutes": 5,
+       "check": "The crosshair waits at the landing spot."
+      },
+      {
+       "do": "Take 20 shots at landings, then change jobs and take 20 more.",
+       "minutes": 8,
+       "check": "Shots fired at the top of the jump are misses."
+      }
+     ],
+     "roles": [
+      "Jumper: mix jumps and pauses, and use a double jump if your hero has one.",
+      "Shooter: fire once for each landing and no more."
+     ],
+     "measure": {
+      "what": "Landings hit by each player",
+      "unit": "hits out of 20",
+      "better": "higher"
+     },
+     "link": "aim:flick"
+    },
+    {
+     "id": "ow-kings-row-priority",
+     "name": "Street priorities",
+     "map": "ow-kings-row",
+     "people": 1,
+     "minutes": 18,
+     "trains": "Choosing the right target before firing.",
+     "setup": "Create a Custom Game on King's Row with AI players on the other team. Play a damage hero on attack and stay around the street before the first point.",
+     "steps": [
+      {
+       "do": "Look at the enemy team for three seconds each time they appear and say who is easiest to kill.",
+       "minutes": 3,
+       "check": "You named one target and one reason."
+      },
+      {
+       "do": "Fight, but fire only at the named target until it dies or hides.",
+       "minutes": 7,
+       "check": "You ignored a full health tank in front of you."
+      },
+      {
+       "do": "Count 20 target choices. Mark each one that was low, alone or a support.",
+       "minutes": 8,
+       "check": "Choices are marked straight after the fight."
+      }
+     ],
+     "measure": {
+      "what": "Good target choices",
+      "unit": "choices out of 20",
+      "better": "higher"
+     },
+     "link": "aim:switching"
+    },
+    {
+     "id": "ow-lijiang-point-hold",
+     "name": "Control Center close work",
+     "map": "ow-lijiang-tower",
+     "people": 1,
+     "minutes": 17,
+     "trains": "Close tracking when targets cross at high speed.",
+     "setup": "Create a Custom Game on Lijiang Tower with AI players on the other team. Start on the Control Center stage and hold the point.",
+     "steps": [
+      {
+       "do": "Stand with a wall behind you and track the closest enemy only.",
+       "minutes": 4,
+       "check": "You turned with your mouse and did not lose the target behind you."
+      },
+      {
+       "do": "Leave the wall and circle the target while you fire.",
+       "minutes": 5,
+       "check": "You kept the same distance through the circle."
+      },
+      {
+       "do": "Take 15 close fights and note each one where you kept the target on screen until the end.",
+       "minutes": 8,
+       "check": "You did not let go of the target to look for another."
+      }
+     ],
+     "measure": {
+      "what": "Fights where the target never left the screen",
+      "unit": "fights out of 15",
+      "better": "higher"
+     },
+     "link": "aim:movement"
+    },
+    {
+     "id": "ow-blizzard-world-look-up",
+     "name": "Look up first",
+     "map": "ow-blizzard-world",
+     "people": 1,
+     "minutes": 18,
+     "trains": "Checking high ground before entering an objective.",
+     "setup": "Create a Custom Game on the new Blizzard World with AI players defending. The map changed on 8 December, so treat every old habit as unproven.",
+     "steps": [
+      {
+       "do": "Walk to the first point with no enemies nearby and list every high place that looks onto it.",
+       "minutes": 5,
+       "check": "You found at least three, and you checked them on foot."
+      },
+      {
+       "do": "Enter the point 12 times, aiming at a high place before stepping in. Change your order every time.",
+       "minutes": 8,
+       "check": "The crosshair reaches the ledge before your body leaves cover."
+      },
+      {
+       "do": "Mark each entry where you saw a high defender before they hit you, or where the high places were empty.",
+       "minutes": 5,
+       "check": "You wrote down the place that surprised you most."
+      }
+     ],
+     "measure": {
+      "what": "Entries where high ground was checked in time",
+      "unit": "entries out of 12",
+      "better": "higher"
+     },
+     "link": "aim:discipline"
+    },
+    {
+     "id": "ow-five-one-target",
+     "name": "Five players, one name",
+     "map": "any",
+     "people": 5,
+     "minutes": 21,
+     "trains": "Agreeing on one target and switching together.",
+     "setup": "Create a Custom Game with your team of five against AI players. Pick one caller and any map you all know.",
+     "steps": [
+      {
+       "do": "Practise the call without a fight. The caller says a hero name and everyone aims at it.",
+       "minutes": 3,
+       "check": "All five crosshairs arrive within about a second."
+      },
+      {
+       "do": "Play normal fights. The caller names one target at a time and changes only when it dies or escapes.",
+       "minutes": 9,
+       "check": "Nobody else gives a target name."
+      },
+      {
+       "do": "Count 15 calls and note how many ended with a kill.",
+       "minutes": 9,
+       "check": "The next name comes straight after the kill."
+      }
+     ],
+     "roles": [
+      "Tank: make space toward the named target and block its team.",
+      "Damage 1: call the target name and fire first.",
+      "Damage 2: attack the same target from a second angle.",
+      "Support 1: keep the tank alive and add damage when it is safe.",
+      "Support 2: watch behind the team and call anyone who arrives."
+     ],
+     "measure": {
+      "what": "Calls that ended with a kill",
+      "unit": "kills from 15 calls",
+      "better": "higher"
+     },
+     "link": "aim:switching"
+    }
+   ]
+  },
+  {
+   "id": "hunt",
+   "name": "Hunt Showdown 1896",
+   "tools": "Open the Shooting Range alone or with a group of up to three. It has short, medium and long shooting galleries, an area for throwables and an area for testing bullets through materials, and nothing you do there affects your hunters. For map routines, use a normal mission with a cheap loadout, or Soul Survivor if it is offered, because there is no confirmed private match for bounty maps.",
+   "unsure": "We could not confirm which of the four bounty maps are in rotation at the end of December 2026. Each map routine says to use it when that map is offered. We found no current replacement for the old Trials, and we could not confirm whether group members can hurt each other in the Shooting Range.",
+   "sources": [
+    {
+     "id": "hunt-modes",
+     "url": "https://huntshowdown.fandom.com/wiki/Game_Modes",
+     "kind": "community",
+     "claim": "Lists Bounty Hunt, Bounty Clash, Soul Survivor, Tutorial and Shooting Range.",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "hunt-still",
+     "url": "https://www.ginx.tv/en/stillwater-bayou-1896",
+     "kind": "guide",
+     "claim": "Stillwater Bayou came back in a reworked version.",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "hunt-update-22",
+     "url": "https://www.ginx.tv/en/2-2-update-patch-notes-details",
+     "kind": "guide",
+     "claim": "Update 2.2 brought back Lawson Delta.",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "hunt-update-24",
+     "url": "https://worthplaying.com/article/2025/6/3/news/146274-hunt-showdown-1896-v24-update-brings-back-desalle-map-and-more-this-summer-coincides-with-judgement-of-the-fool-event/",
+     "kind": "guide",
+     "claim": "Update 2.4 brought back DeSalle in June 2025.",
+     "accessed": "2026-12-31"
+    },
+    {
+     "id": "hunt-news",
+     "url": "https://www.huntshowdown.com/news",
+     "kind": "official",
+     "claim": "Carrion's Call was announced on 7 December 2026.",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "maps": [
+    {
+     "id": "hunt-stillwater",
+     "name": "Stillwater Bayou",
+     "status": "Returned in 2024, December 2026 rotation not confirmed",
+     "note": "The water around Healing-Waters Church makes movement easy to hear."
+    },
+    {
+     "id": "hunt-lawson",
+     "name": "Lawson Delta",
+     "status": "Returned with update 2.2, December 2026 rotation not confirmed",
+     "note": "Fort Carmick is a clear landmark for judging where far shots come from."
+    },
+    {
+     "id": "hunt-desalle",
+     "name": "DeSalle",
+     "status": "Returned in June 2025, December 2026 rotation not confirmed",
+     "note": "Upper DeSalle has streets and houses for close listening."
+    },
+    {
+     "id": "hunt-mammons",
+     "name": "Mammon's Gulch",
+     "status": "Added in August 2024, December 2026 rotation not confirmed",
+     "note": "The mine tunnels under the mountains carry sound from below."
+    }
+   ],
+   "plans": [
+    {
+     "id": "hunt-one-shot-gallery",
+     "name": "Cycle, breathe, fire",
+     "map": "any",
+     "people": 1,
+     "minutes": 13,
+     "trains": "Making each slow shot count.",
+     "setup": "Open the Shooting Range with a bolt action or lever action rifle and go to the short gallery.",
+     "steps": [
+      {
+       "do": "Fire ten slow shots and keep the sight on the target while you work the action.",
+       "minutes": 3,
+       "check": "The sight is still near the target when the next round is ready."
+      },
+      {
+       "do": "Move to the medium gallery and aim for the head each time.",
+       "minutes": 4,
+       "check": "You waited for the sway to settle."
+      },
+      {
+       "do": "Fire 20 counted shots at medium range with no follow up on the same target.",
+       "minutes": 6,
+       "check": "Body hits are noted but not counted."
+      }
+     ],
+     "measure": {
+      "what": "Head hits at medium range",
+      "unit": "hits out of 20",
+      "better": "higher"
+     },
+     "link": "aim:precision"
+    },
+    {
+     "id": "hunt-near-far-drop",
+     "name": "Near, far, near",
+     "map": "any",
+     "people": 1,
+     "minutes": 16,
+     "trains": "Changing between distances and allowing for bullet drop.",
+     "setup": "Open the Shooting Range and find a place where you can see the medium and long galleries, or walk between them.",
+     "steps": [
+      {
+       "do": "Fire at one long target until you know how high to aim.",
+       "minutes": 4,
+       "check": "You can hit it twice in a row with the same aim point."
+      },
+      {
+       "do": "Fire once at a medium target and once at a long one, and repeat.",
+       "minutes": 5,
+       "check": "You say the distance before each shot."
+      },
+      {
+       "do": "Do 12 counted pairs, starting with the long target on half of them.",
+       "minutes": 7,
+       "check": "Both shots must hit for the pair to count."
+      }
+     ],
+     "measure": {
+      "what": "Pairs with both targets hit",
+      "unit": "pairs out of 12",
+      "better": "higher"
+     },
+     "link": "aim:switching"
+    },
+    {
+     "id": "hunt-rare-sounds",
+     "name": "Wait for it",
+     "map": "any",
+     "people": 2,
+     "minutes": 13,
+     "trains": "Staying alert when sounds are few and far apart.",
+     "setup": "Enter the Shooting Range together. The listener faces a wall, and the maker stays out of sight within hearing distance.",
+     "steps": [
+      {
+       "do": "The maker makes a step, a reload, a weapon swap and a jump, and names each one.",
+       "minutes": 3,
+       "check": "The listener could hear all four from that place."
+      },
+      {
+       "do": "For five minutes the maker makes only eight sounds, with long uneven gaps. The listener says the sound and the direction.",
+       "minutes": 5,
+       "check": "The listener did not call a sound that was not there."
+      },
+      {
+       "do": "Change over for another five minutes and eight sounds.",
+       "minutes": 5,
+       "check": "False calls are taken off the score."
+      }
+     ],
+     "roles": [
+      "Maker: keep a tally and leave between ten seconds and a minute between sounds.",
+      "Listener: speak only when you are sure of the sound and the side."
+     ],
+     "measure": {
+      "what": "Sounds called correctly by each player, minus false calls",
+      "unit": "sounds out of 8",
+      "better": "higher"
+     },
+     "link": "audio:direction"
+    },
+    {
+     "id": "hunt-floor-words",
+     "name": "Name that floor",
+     "map": "any",
+     "people": 2,
+     "minutes": 15,
+     "trains": "Building a shared set of words for surfaces.",
+     "setup": "Enter the Shooting Range together and find as many different floors as you can. Use at least three.",
+     "steps": [
+      {
+       "do": "Walk and run on every surface while both of you listen.",
+       "minutes": 3,
+       "check": "You agree on one word for each."
+      },
+      {
+       "do": "The walker crosses one surface at a time, fifteen times. The listener names it with eyes away from the screen.",
+       "minutes": 6,
+       "check": "The walker stops between crossings so each one is separate."
+      },
+      {
+       "do": "Change roles for fifteen crossings.",
+       "minutes": 6,
+       "check": "You know which surface is quietest when walking."
+      }
+     ],
+     "roles": [
+      "Walker: mix walking and running and never crouch.",
+      "Listener: name the surface, then say walking or running."
+     ],
+     "measure": {
+      "what": "Surfaces named correctly by each player",
+      "unit": "surfaces out of 15",
+      "better": "higher"
+     },
+     "link": "audio:moving"
+    },
+    {
+     "id": "hunt-stillwater-church-water",
+     "name": "Water around the church",
+     "map": "hunt-stillwater",
+     "people": 1,
+     "minutes": 20,
+     "trains": "Noticing distant movement through water.",
+     "setup": "Use this when Stillwater Bayou is offered. Bring a cheap loadout, go to the area of Healing-Waters Church and find a dry, covered place.",
+     "steps": [
+      {
+       "do": "Stand still for a minute and separate insects, monsters and water sounds.",
+       "minutes": 4,
+       "check": "You can say which sounds repeat on their own."
+      },
+      {
+       "do": "Listen for splashing. Decide whether each source moves like a hunter or like a monster.",
+       "minutes": 7,
+       "check": "You waited for a change of pace before deciding."
+      },
+      {
+       "do": "Check from cover where you can. Stop at 8 checked decisions.",
+       "minutes": 9,
+       "check": "You stayed out of the water yourself while listening."
+      }
+     ],
+     "measure": {
+      "what": "Checked decisions that were right",
+      "unit": "decisions out of 8",
+      "better": "higher"
+     },
+     "link": "audio:moving"
+    },
+    {
+     "id": "hunt-lawson-carmick-shots",
+     "name": "Shots from Fort Carmick",
+     "map": "hunt-lawson",
+     "people": 1,
+     "minutes": 20,
+     "trains": "Judging direction and distance of far gunfire.",
+     "setup": "Use this when Lawson Delta is offered. Bring a cheap loadout and start at Fort Carmick or the closest compound you can reach safely.",
+     "steps": [
+      {
+       "do": "At the first shot you hear, open the map and mark the compound you think it came from.",
+       "minutes": 5,
+       "check": "You marked one compound and not a whole side of the map."
+      },
+      {
+       "do": "For later shots, also say if the fight is moving toward you or away.",
+       "minutes": 6,
+       "check": "You used at least two shots before saying it moves."
+      },
+      {
+       "do": "Move toward one fight and check your mark on the way. Collect up to 8 checked marks across missions.",
+       "minutes": 9,
+       "check": "Shots you never checked are left out."
+      }
+     ],
+     "measure": {
+      "what": "Marks that were right or one compound off",
+      "unit": "marks out of 8",
+      "better": "higher"
+     },
+     "link": "audio:distance"
+    },
+    {
+     "id": "hunt-desalle-street-route",
+     "name": "Quiet street route",
+     "map": "hunt-desalle",
+     "people": 1,
+     "minutes": 18,
+     "trains": "Planning a path that avoids noise traps.",
+     "setup": "Use this when DeSalle is offered. Bring a cheap loadout and approach Upper DeSalle from outside the town.",
+     "steps": [
+      {
+       "do": "Stop outside and look for glass, chains, birds and animals on your path.",
+       "minutes": 4,
+       "check": "You named each trap before moving."
+      },
+      {
+       "do": "Cross to one house by the quietest path you can find.",
+       "minutes": 5,
+       "check": "You changed course for a trap and did not try to rush past it."
+      },
+      {
+       "do": "Make 6 moves between buildings. Count every noise trap you set off.",
+       "minutes": 9,
+       "check": "Traps set off by others are not counted."
+      }
+     ],
+     "measure": {
+      "what": "Noise traps you set off in six moves",
+      "unit": "traps",
+      "better": "lower"
+     },
+     "link": "audio:route"
+    },
+    {
+     "id": "hunt-mammons-mine-below",
+     "name": "Someone in the mine",
+     "map": "hunt-mammons",
+     "people": 1,
+     "minutes": 19,
+     "trains": "Telling sounds in a tunnel below from sounds at ground level.",
+     "setup": "Use this when Mammon's Gulch is offered. Bring a cheap loadout and find a mine entrance with a building or slope above it.",
+     "steps": [
+      {
+       "do": "Listen above the entrance, then a few steps inside, and compare how the same noise changes.",
+       "minutes": 4,
+       "check": "You can describe the tunnel version in a few words."
+      },
+      {
+       "do": "Stay above ground and call each new sound as mine or surface.",
+       "minutes": 7,
+       "check": "You gave the call before walking to the entrance."
+      },
+      {
+       "do": "Go and look when it is safe. Finish at 8 checked calls.",
+       "minutes": 8,
+       "check": "You left by a different way than you came in."
+      }
+     ],
+     "measure": {
+      "what": "Checked calls that were right",
+      "unit": "calls out of 8",
+      "better": "higher"
+     },
+     "link": "audio:floor"
+    }
+   ]
+  }
+ ]
+}

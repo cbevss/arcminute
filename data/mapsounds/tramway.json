@@ -1,0 +1,38 @@
+{
+ "env": "tramway",
+ "game": "overwatch2",
+ "audio": [
+  {
+   "id": "hear-follow",
+   "name": "Tram Crossing Prowler",
+   "kind": "follow",
+   "stand": "crossing"
+  },
+  {
+   "id": "hear-heading",
+   "name": "Fountain Court Traffic",
+   "kind": "heading",
+   "stand": "court"
+  },
+  {
+   "id": "hear-signal",
+   "name": "Tram Avenue Bustle",
+   "kind": "signal",
+   "stand": "avenue"
+  }
+ ],
+ "both": [
+  {
+   "id": "hear-trail",
+   "name": "Fountain Shadow",
+   "kind": "trail",
+   "stand": "court"
+  },
+  {
+   "id": "hear-compete",
+   "name": "Tram Stop Clues",
+   "kind": "compete",
+   "stand": "start"
+  }
+ ]
+}

@@ -1,0 +1,4792 @@
+{
+ "schema": "arcminute.siege-map/1",
+ "id": "oregon",
+ "name": "Oregon",
+ "about": "Oregon is a survivalist compound with a basement, two floors, a roof and two towers. Narrow entries and long staircases make each site a small fortress, so attackers win by arriving through several of them at the same moment. White, Main and the towers let defenders appear on a different floor within seconds.",
+ "version": "Modernized version of March 2026 (Y11S1), on the Operation Void Edge layout",
+ "floors": [
+  {
+   "id": "B",
+   "name": "Basement",
+   "rooms": [
+    {
+     "name": "Laundry Room",
+     "alt": [
+      "Laundry"
+     ],
+     "note": "Bomb room at the bottom of Laundry Stairs."
+    },
+    {
+     "name": "Supply Room",
+     "alt": [
+      "Supply"
+     ],
+     "note": "Bomb room on the Bunker and Meeting Hall side."
+    },
+    {
+     "name": "Freezer",
+     "alt": [],
+     "note": "Room added in Operation Void Edge, reached by Freezer Stairs."
+    },
+    {
+     "name": "Freezer Stairs",
+     "alt": [],
+     "note": "Stairs between Freezer and the first floor, the lower part of the White side stairwell."
+    },
+    {
+     "name": "Pillar",
+     "alt": [
+      "Basement Corridor"
+     ],
+     "note": "Middle of the basement between Freezer and Supply Room."
+    },
+    {
+     "name": "Bunker",
+     "alt": [
+      "Blue Bunker",
+      "Construction Tunnel"
+     ],
+     "note": "Entry from outside on the Construction Site side."
+    },
+    {
+     "name": "Electric Room",
+     "alt": [
+      "E-Box"
+     ],
+     "note": "Small room near the Bunker way in."
+    },
+    {
+     "name": "Laundry Stairs",
+     "alt": [],
+     "note": "From Lobby down to Laundry Room."
+    },
+    {
+     "name": "Tower Stairs",
+     "alt": [
+      "Boiler side"
+     ],
+     "note": "Basement end of Big Tower."
+    }
+   ]
+  },
+  {
+   "id": "1F",
+   "name": "First floor",
+   "rooms": [
+    {
+     "name": "Kitchen",
+     "alt": [],
+     "note": "Bomb room in both ground floor sites."
+    },
+    {
+     "name": "Dining Hall",
+     "alt": [
+      "Dining"
+     ],
+     "note": "Bomb room beside Small Tower, with an outside wall."
+    },
+    {
+     "name": "Meeting Hall",
+     "alt": [
+      "Meeting"
+     ],
+     "note": "Large bomb room under Attic."
+    },
+    {
+     "name": "Stage",
+     "alt": [
+      "Rear Stage"
+     ],
+     "note": "Raised end of Meeting Hall near Big Tower."
+    },
+    {
+     "name": "Kitchen Corridor",
+     "alt": [],
+     "note": "Hallway from Big Tower to Kitchen that avoids Meeting Hall."
+    },
+    {
+     "name": "Security Corridor",
+     "alt": [
+      "Bathroom Corridor"
+     ],
+     "note": "Corridor near Kitchen and White Stairs."
+    },
+    {
+     "name": "Showers",
+     "alt": [],
+     "note": "Side room near Dining Hall."
+    },
+    {
+     "name": "Lobby",
+     "alt": [
+      "Main Lobby"
+     ],
+     "note": "Entrance hall by Main Stairs and Laundry Stairs."
+    },
+    {
+     "name": "White Stairs",
+     "alt": [
+      "White",
+      "Dorm Stairs"
+     ],
+     "note": "Stairs between the first floor and Dorms Main Hall."
+    },
+    {
+     "name": "Small Tower",
+     "alt": [],
+     "note": "Western tower, joined to Dining Hall since Operation Void Edge."
+    },
+    {
+     "name": "Big Tower",
+     "alt": [],
+     "note": "Northern tower, joined to Kitchen Corridor, Attic and the basement."
+    },
+    {
+     "name": "Garage",
+     "alt": [],
+     "note": "East of Lobby."
+    }
+   ]
+  },
+  {
+   "id": "2F",
+   "name": "Second floor",
+   "rooms": [
+    {
+     "name": "Kids' Dorms",
+     "alt": [
+      "Kids"
+     ],
+     "note": "Bomb room with Big Window."
+    },
+    {
+     "name": "Dorms Main Hall",
+     "alt": [
+      "Dorms",
+      "Bunks",
+      "Games"
+     ],
+     "note": "Bomb room beside White Stairs and Attic."
+    },
+    {
+     "name": "Attic",
+     "alt": [],
+     "note": "Long room over Meeting Hall between Big Tower and Dorms."
+    },
+    {
+     "name": "Master Bedroom",
+     "alt": [
+      "Master"
+     ],
+     "note": "Bedroom at the front of the house."
+    },
+    {
+     "name": "Trophy",
+     "alt": [],
+     "note": "Room near Master Bedroom."
+    },
+    {
+     "name": "Armory",
+     "alt": [],
+     "note": "Eastern room near Main Stairs."
+    },
+    {
+     "name": "Armory Corridor",
+     "alt": [],
+     "note": "Hall between Main Stairs, Armory and Dorms."
+    },
+    {
+     "name": "Main Stairs",
+     "alt": [
+      "Armory Stairs"
+     ],
+     "note": "Stairs from Lobby to Armory Corridor."
+    }
+   ]
+  },
+  {
+   "id": "3F",
+   "name": "Tower top",
+   "rooms": [
+    {
+     "name": "Watch Tower",
+     "alt": [
+      "Big Tower top"
+     ],
+     "note": "Highest point of Big Tower."
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": "Meeting Hall",
+   "to": "Attic",
+   "kind": "above",
+   "note": "Ubisoft describes Attic as the connector above the meeting hall."
+  },
+  {
+   "from": "Kitchen",
+   "to": "Kids' Dorms",
+   "kind": "above",
+   "note": "The dorms are over the kitchen side of the house."
+  },
+  {
+   "from": "Supply Room",
+   "to": "Meeting Hall",
+   "kind": "above",
+   "note": "Meeting Hall floor pressure reaches the Supply side."
+  },
+  {
+   "from": "Pillar",
+   "to": "Kitchen",
+   "kind": "above",
+   "note": "Kitchen feeds pressure into the middle of the basement."
+  },
+  {
+   "from": "Freezer",
+   "to": "Freezer Stairs",
+   "kind": "stairs",
+   "note": "Added in Operation Void Edge."
+  },
+  {
+   "from": "Freezer Stairs",
+   "to": "White Stairs",
+   "kind": "stairs",
+   "note": "The dorm stairs were extended down one level."
+  },
+  {
+   "from": "White Stairs",
+   "to": "Dorms Main Hall",
+   "kind": "stairs",
+   "note": "The quickest way from Kitchen to the dorms."
+  },
+  {
+   "from": "Laundry Room",
+   "to": "Laundry Stairs",
+   "kind": "stairs",
+   "note": "Up to Lobby."
+  },
+  {
+   "from": "Lobby",
+   "to": "Main Stairs",
+   "kind": "stairs",
+   "note": "Up to Armory Corridor."
+  },
+  {
+   "from": "Tower Stairs",
+   "to": "Big Tower",
+   "kind": "stairs",
+   "note": "Big Tower reaches the basement."
+  },
+  {
+   "from": "Big Tower",
+   "to": "Attic",
+   "kind": "stairs",
+   "note": "Big Tower also reaches the second floor beside Attic."
+  },
+  {
+   "from": "Big Tower",
+   "to": "Watch Tower",
+   "kind": "stairs",
+   "note": "Ladder to the top."
+  }
+ ],
+ "spawns": [
+  "Junkyard",
+  "Street",
+  "Construction Site"
+ ],
+ "sites": [
+  {
+   "key": [
+    "Freezer: The choke added in 2020. It ends close to Pillar, so holding it splits the defence from White Stairs.",
+    "Bunker: The outside way in from the Construction Site. It hits the Supply side and is often left to one defender.",
+    "Pillar: The middle of the basement. A defender here can turn to Freezer, Supply Room or a late plant within a second.",
+    "Laundry Stairs: The attackers' third angle and the defenders' road home from Lobby.",
+    "Meeting hatch and Laundry hatch: Open hatches take away safe corners. The Laundry hatch has not been in the centre of the room since the 2020 rework."
+   ],
+   "id": "oregon-laundry-supply",
+   "name": "Laundry Room / Supply Room",
+   "floor": "B",
+   "rooms": [
+    "Laundry Room",
+    "Supply Room"
+   ],
+   "overview": "Five ways lead down here and none of them is wide. Freezer, Bunker, Laundry Stairs, Tower Stairs and the hatches each beat you if you use them alone. The round goes to the side that controls when two of them open together.",
+   "attack": {
+    "plan": "Clear Kitchen and Meeting Hall, open one hatch, then push Freezer and Bunker in the same moment. Laundry Stairs belongs to whoever stops the flank.",
+    "intel": "Drones go through Bunker and down Freezer Stairs. Learn how many hold Pillar. One player means two routes at once will break it, two players mean you should first pull them with a hatch.",
+    "entry": "Spawn at Construction Site for Bunker and Big Tower. The others walk through Dining Hall or Lobby to reach Kitchen and White Stairs.",
+    "utility": "Freezer usually holds wire, a shield or traps in a room with one line. Clear it with a rolling charge or a drone, never with your body.",
+    "breach": "A hatch is worth more than a wall here. If you bring only one hard breacher, open the hatch over the side where Bunker will arrive.",
+    "vertical": "Meeting Hall floor reaches the Supply side and Kitchen reaches the middle. Shots near Pillar push a defender out just before Freezer is pushed.",
+    "flank": "Close Main Stairs and Lobby with one gadget, White Stairs with another. Roamers above come home through one of those two.",
+    "time": "First floor by 1:55, hatch by 1:30, both ground routes at 0:55. Freezer needs ten clean seconds, so do not start it at 0:20.",
+    "plant": "The Supply side is close to Bunker and easy to watch from there. A Laundry plant needs somebody on the stairs, or the first retake arrives behind the planter.",
+    "post": "Leave by Bunker or Freezer and hold long lines. The hatch player stays above and calls feet near the defuser.",
+    "switch": "If Freezer has cost one player and all your flashes, turn it into noise and send the rest to Bunker. If Bunker is shut, use Tower Stairs as the second route.",
+    "solo": "Say you are taking Bunker and drone it well. It is a job that needs no help until the push, and it makes everyone else's work easier.",
+    "mistakes": [
+     "Sending three people into Freezer while Bunker is empty.",
+     "Opening both hatches and having nobody below to use the moment.",
+     "Planting in Laundry Room with Laundry Stairs unwatched."
+    ],
+    "counter": [
+     {
+      "if": "Tachanka or Goyo burn Freezer",
+      "do": "Show a drone and a shoulder, wait for the fire to end and push while he reloads."
+     },
+     {
+      "if": "Kaid protects both hatches",
+      "do": "Scan for the claws from the floor above, or let Maverick cut the hatch."
+     },
+     {
+      "if": "A player lives by Electric Room",
+      "do": "Ask for a grenade from Bunker side before the first step inside."
+     },
+     {
+      "if": "Roamers in Attic and Dorms",
+      "do": "Clear Meeting Hall and Kitchen only, then block the stairs. Chasing them upstairs gives them their minute."
+     }
+    ]
+   },
+   "defend": {
+    "plan": "Give each route a price instead of a player. Traps in Freezer, a gun that can see Bunker, sound on both stairs and one free defender around Pillar who goes where the noise is.",
+    "walls": [
+     {
+      "what": "Walls between the Bunker side and Supply Room",
+      "why": "An opening there lets attackers plant without entering the room.",
+      "who": "The Supply anchor"
+     },
+     {
+      "what": "Freezer facing panels near Pillar",
+      "why": "They keep the choke a choke.",
+      "who": "The Pillar player"
+     },
+     {
+      "what": "Both hatches",
+      "why": "Open hatches remove the corners you rely on late.",
+      "who": "The denial player and one helper"
+     }
+    ],
+    "openings": "Link Laundry Room and Supply Room with a hole you can crawl through, plus a line from Pillar to each. Stay away from holes that can be seen from Freezer.",
+    "hatches": "Reinforce both. If you have one claw, use it on the hatch over the bomb you plan to hold at the end.",
+    "vertical": "Attackers must stop in Meeting Hall or Kitchen to hurt you. A Nitro Cell is a fair answer when the steps above stay in one place.",
+    "intel": "Cameras at Lobby and in Meeting Hall tell you which hatch is next. Inside, one view of the Freezer door is enough.",
+    "deny": "Slow the breach, then forget it. One hatch that opens at 0:40 is fine if five of you are alive.",
+    "area": "Fire, gas and Banshees do their best work in Freezer. Keep something for Supply Room, which is where many plants happen.",
+    "roam": "Dorms, Attic and Kitchen. White Stairs brings you down to Freezer Stairs, Main and Laundry Stairs bring you to Laundry Room, so agree who uses which.",
+    "anchor": "Laundry anchor faces the stairs, Supply anchor faces Bunker. The free player keeps Freezer and never settles.",
+    "late": "When two routes open together, pick one and win it. Trying to hold both with two guns each is how this site falls.",
+    "retake": "From Laundry Stairs and Freezer Stairs at once. Both reach the middle quickly and neither can be watched from Bunker.",
+    "solo": "Own Freezer with traps and distance. Tell the others when it falls and move to Pillar.",
+    "mistakes": [
+     "Two defenders inside Freezer who both die to one grenade.",
+     "Nobody listening to Bunker because it has been quiet for two minutes.",
+     "A roamer who returns by Freezer Stairs while the attackers are already on them."
+    ],
+    "adapt": [
+     {
+      "if": "They open the Meeting hatch",
+      "do": "Leave the Supply corner under it and hold the room from Pillar."
+     },
+     {
+      "if": "They show only in Freezer",
+      "do": "Send the free player to Bunker. The noise is meant for you."
+     },
+     {
+      "if": "They stop upstairs for a long time",
+      "do": "Use a Nitro Cell at the hatch, and bring the roamer home by the quiet stairs."
+     },
+     {
+      "if": "Bunker falls first",
+      "do": "Close Supply Room with area gadgets and move the hold to Laundry Room."
+     }
+    ]
+   },
+   "ops": {
+    "attack": [
+     {
+      "op": "hibana",
+      "why": "Opens a hatch from across Meeting Hall and has pellets for the second."
+     },
+     {
+      "op": "sledge",
+      "why": "Makes holes in Kitchen and Meeting Hall floors and clears Freezer with grenades."
+     },
+     {
+      "op": "maverick",
+      "why": "Cuts a hatch or a line toward Supply Room in silence."
+     },
+     {
+      "op": "nomad",
+      "why": "Two staircases feed this site, and Airjabs shut both."
+     },
+     {
+      "op": "flores",
+      "why": "A rolling charge is the cheapest way to empty Freezer."
+     },
+     {
+      "op": "capitao",
+      "why": "Fire around the Pillar corner opens the path from either route."
+     }
+    ],
+    "defend": [
+     {
+      "op": "tachanka",
+      "why": "He can burn Freezer again and again from a safe distance."
+     },
+     {
+      "op": "kaid",
+      "why": "Two hatches with two claws mean the attackers need two answers."
+     },
+     {
+      "op": "melusi",
+      "why": "A Banshee in Freezer tells everyone when it is being crossed."
+     },
+     {
+      "op": "smoke",
+      "why": "Supply Room and Freezer are both small, and gas fills them."
+     },
+     {
+      "op": "oryx",
+      "why": "Climbs an open hatch and appears behind the people who opened it."
+     },
+     {
+      "op": "rook",
+      "why": "Fights here are short and close, so extra health often wins them."
+     }
+    ]
+   },
+   "audio": [
+    {
+     "hear": "Metal steps and an echo from outside the east side",
+     "means": "Someone is walking in Bunker",
+     "do": "The Supply anchor turns to it and the free player leaves Freezer."
+    },
+    {
+     "hear": "Steps on the stairs behind Freezer that stop",
+     "means": "A drone is going in first",
+     "do": "Shoot the drone only if you are hidden, or let it pass and move."
+    },
+    {
+     "hear": "A dragging or cutting noise above Supply Room",
+     "means": "The Meeting hatch is being opened",
+     "do": "Step out from under it and call the time left on the clock."
+    },
+    {
+     "hear": "Fast steps from Lobby down to Laundry Room",
+     "means": "A flank by either side",
+     "do": "Ask your team in one word, then hold the last stair and not the top."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Which stairs connect the Freezer directly with the floor above?",
+     "options": [
+      "Main Stairs, through Armory",
+      "The Big Tower ladder",
+      "Freezer Stairs, below the White Stairs side",
+      "Laundry Stairs, through Lobby"
+     ],
+     "right": 2,
+     "why": "The rework extended the dorm stairs down one level, so the same stairwell runs from Dorms Main Hall past the first floor to Freezer."
+    },
+    {
+     "q": "The attackers have made noise in Freezer for a minute and nobody has appeared. What should the free defender check?",
+     "options": [
+      "Watch Tower, because it sees the whole yard",
+      "Bunker, because it hits the other end of the basement",
+      "The Attic door to Dorms",
+      "Small Tower, because Dining Hall is near"
+     ],
+     "right": 1,
+     "why": "Long noise in one choke is usually cover for the second route. Bunker is the one that defenders stop watching."
+    },
+    {
+     "q": "You hold an open hatch in Meeting Hall. Which part of the basement do you threaten most directly?",
+     "options": [
+      "The bottom of Laundry Stairs",
+      "Freezer Stairs",
+      "The outside end of Bunker",
+      "The Supply Room side"
+     ],
+     "right": 3,
+     "why": "Meeting Hall lies over the Supply side. Kitchen is the better floor for the middle around Pillar."
+    },
+    {
+     "q": "Why is a plant in Laundry Room with four attackers in Freezer and Bunker still risky?",
+     "options": [
+      "Laundry Stairs let a roamer arrive behind the planter from Lobby",
+      "The bomb cannot be seen from Pillar",
+      "The Laundry hatch is always open",
+      "Tower Stairs end inside Laundry Room"
+     ],
+     "right": 0,
+     "why": "Laundry Stairs lead straight up to Lobby. Someone must block them before the defuser goes down."
+    }
+   ],
+   "sense": [
+    {
+     "side": "attack",
+     "state": "0:58 left, four against three. The Meeting hatch is open. One defender is known at Pillar, one was seen in Laundry Room, the third is unknown. You have two smokes and one flash.",
+     "ask": "Which pair of routes do you use?",
+     "options": [
+      {
+       "do": "Freezer with two, Bunker with one, hatch gun above",
+       "good": "Pillar is attacked from three sides",
+       "bad": "The unknown player may be alone against your Bunker player",
+       "mark": 3
+      },
+      {
+       "do": "Bunker with three while the hatch player shoots at Pillar",
+       "good": "Strong push onto the Supply side with trades",
+       "bad": "Freezer stays quiet, so Pillar can back away",
+       "mark": 2
+      },
+      {
+       "do": "Laundry Stairs with three",
+       "good": "Avoids Freezer and its traps",
+       "bad": "Walks into the known anchor with no help from the hatch",
+       "mark": 1
+      },
+      {
+       "do": "Wait for the unknown player to show",
+       "good": "Might save a life",
+       "bad": "You need fifteen seconds for the plant and its approach",
+       "mark": 0
+      }
+     ],
+     "more": "Sound from Lobby, which tells you if the unknown player is upstairs.",
+     "flip": "If he is heard above, Bunker with three becomes safe and faster."
+    },
+    {
+     "side": "defend",
+     "state": "1:20 left, four against five. You are the free player at Pillar. Freezer's trap just went off. Your Supply anchor hears one person in Bunker. Your roamer is in Dorms.",
+     "ask": "Where do you go?",
+     "options": [
+      {
+       "do": "Stay at Pillar and slow Freezer while the anchor holds Bunker",
+       "good": "You can still help either side",
+       "bad": "Two attackers may trade you if they rush",
+       "mark": 3
+      },
+      {
+       "do": "Move to Supply Room and win Bunker two against one",
+       "good": "An even count and a clear target",
+       "bad": "Freezer is open for a few seconds",
+       "mark": 3
+      },
+      {
+       "do": "Push into Freezer to finish the trapped player",
+       "good": "A quick kill if he is alone",
+       "bad": "The second player in line is waiting for that",
+       "mark": 1
+      },
+      {
+       "do": "Call the roamer to come through Freezer Stairs behind them",
+       "good": "Hits their back",
+       "bad": "He needs time and arrives after the fight has ended",
+       "mark": 2
+      }
+     ],
+     "more": "Whether the trap caught a player or a drone.",
+     "flip": "If the Banshee or trap only caught a drone, go to Bunker at once."
+    }
+   ],
+   "strategies": [
+    {
+     "id": "oregon-laundry-supply-a-freezer-meets-bunker",
+     "name": "Freezer Meets Bunker",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "beginner",
+     "level": 1,
+     "evidence": "ranked",
+     "refs": [
+      "alviran",
+      "timesaver"
+     ],
+     "team": [
+      {
+       "op": "hibana",
+       "role": "breach",
+       "also": "Hatch gun",
+       "gear": "Stun Grenade",
+       "job": "Open the Meeting hatch and stay",
+       "prep": "Drone Meeting Hall",
+       "early": "Follow Sledge through Meeting Hall",
+       "mid": "Pellets from the side of the room",
+       "late": "Shoot around Pillar and the Supply side",
+       "say": "Hatch open, Pillar moved left",
+       "alt": "ace",
+       "swap": "He throws and then backs away from the hole"
+      },
+      {
+       "op": "sledge",
+       "role": "entry",
+       "also": "Opens floor early",
+       "gear": "Frag Grenade",
+       "job": "Lead through Freezer",
+       "prep": "Drone Kitchen",
+       "early": "Clear Meeting Hall and Kitchen first",
+       "mid": "Break floor over Pillar, then go to White",
+       "late": "Frag Freezer and walk in",
+       "say": "Frag Freezer, in after it",
+       "alt": "buck",
+       "swap": "Slower through walls and no frag, so use a stun"
+      },
+      {
+       "op": "nomad",
+       "role": "flank",
+       "also": "Second in Freezer",
+       "gear": "Breach Charge",
+       "job": "Close Lobby and follow Sledge",
+       "prep": "Drone Lobby",
+       "early": "Airjab the way from Main Stairs",
+       "mid": "Airjab the top of White Stairs",
+       "late": "Trade Sledge in Freezer",
+       "say": "Both stairs closed",
+       "alt": "gridlock",
+       "swap": "Trax only warn you, so check behind once more"
+      },
+      {
+       "op": "lion",
+       "role": "intel",
+       "also": "Second in Bunker",
+       "gear": "Claymore",
+       "job": "Give the start signal",
+       "prep": "Drone Bunker",
+       "early": "Hold the Bunker entrance from outside",
+       "mid": "Claymore on the stairs behind you",
+       "late": "Scan, then trade Striker",
+       "say": "Scanning now, go go",
+       "alt": "iana",
+       "swap": "The hologram walks before the push instead"
+      },
+      {
+       "op": "striker",
+       "role": "support",
+       "also": "Planter",
+       "gear": "Smoke Grenade",
+       "job": "Enter Bunker and plant on the Supply side",
+       "prep": "Drone Electric Room",
+       "early": "Stay outside with the bomb",
+       "mid": "Smoke once to pull a look",
+       "late": "Smoke Supply door and plant near Bunker",
+       "say": "Supply plant, look at Laundry side",
+       "alt": "finka",
+       "swap": "A surge replaces one smoke"
+      }
+     ],
+     "basis": "Both guides ask for a clear first floor, hatch pressure, Freezer or Bunker and a guard on Laundry Stairs. The five and the timing are ours.",
+     "summary": "Two walk to Freezer, two walk to Bunker, one stays above. Everybody starts moving when the caller says fifty five.",
+     "needs": "A hatch that is open and two pairs who wait for each other.",
+     "prep": "One drone in each route and one in Lobby. The last two stay in Kitchen.",
+     "early": "Hibana, Sledge and Nomad clear Meeting Hall and Kitchen. Lion and Striker hold the outside of Bunker.",
+     "mid": "Hibana opens the Meeting hatch. Nomad blocks Lobby and joins Sledge near White Stairs.",
+     "late": "Lion scans at 0:55. Freezer and Bunker are entered while the defenders are still.",
+     "turns": [
+      {
+       "if": "Bunker is stacked",
+       "do": "Striker keeps smoking it and Lion goes around to the hatch"
+      },
+      {
+       "if": "Freezer burns",
+       "do": "Sledge waits with a frag and lets Bunker go first"
+      },
+      {
+       "if": "The hatch will not open",
+       "do": "Hibana shoots the floor open with Sledge and pushes Freezer as a third gun"
+      }
+     ],
+     "say": [
+      "Fifty five, scan, both sides walk",
+      "One at Pillar, turned to Freezer"
+     ],
+     "mistakes": [
+      "The Bunker pair going at 1:30 because it looks empty",
+      "Sledge using his grenades upstairs"
+     ],
+     "beat": "Hold one side with four for the last minute and leave one trap player on the other.",
+     "planb": "If either pair dies, the other holds its door and Hibana makes noise until the clock forces a plant.",
+     "why": "Hatch and hammer open the floor, Nomad guards the back, and the scan starts two pushes at once.",
+     "weak": "No removal for claws and only one smoke player.",
+     "good": "Defences with a single free player at Pillar.",
+     "bans": [
+      {
+       "op": "hibana",
+       "swap": "ace",
+       "change": "He must stand near the hatch, so clear Meeting Hall completely first"
+      },
+      {
+       "op": "lion",
+       "swap": "iana",
+       "change": "Her hologram walks Freezer first and there is no scan to start the push"
+      }
+     ]
+    },
+    {
+     "id": "oregon-laundry-supply-a-meeting-hall-drill",
+     "name": "Meeting Hall Drill",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "coordinated",
+     "level": 3,
+     "evidence": "original",
+     "refs": [],
+     "team": [
+      {
+       "op": "maverick",
+       "role": "breach",
+       "also": "Second gun on Tower Stairs",
+       "gear": "Stun Grenade",
+       "job": "Cut the hatch quietly",
+       "prep": "Drone the hatch",
+       "early": "Enter Meeting Hall behind Ram",
+       "mid": "Cut the edges and leave no noise",
+       "late": "Go down Tower Stairs with Capitão",
+       "say": "Hatch is through, no noise",
+       "alt": "thermite",
+       "swap": "One loud charge, so tell the team before it"
+      },
+      {
+       "op": "ram",
+       "role": "vertical",
+       "also": "Guards the holes",
+       "gear": "Smoke Grenade",
+       "job": "Tear the floor over Supply Room",
+       "prep": "Drone Meeting Hall",
+       "early": "Clear Stage",
+       "mid": "Machine along the Supply side",
+       "late": "Second machine toward Pillar",
+       "say": "Machine out, watch the left wall",
+       "alt": "sledge",
+       "swap": "Hammer holes need you to stand close"
+      },
+      {
+       "op": "zero",
+       "role": "intel",
+       "also": "Attic guard",
+       "gear": "Claymore",
+       "job": "See Supply Room and Pillar",
+       "prep": "Drone Attic",
+       "early": "Take Big Tower with Gridlock",
+       "mid": "Shoot a camera through the first hole",
+       "late": "Call positions and use the camera laser",
+       "say": "Two shields, one body at Pillar",
+       "alt": "twitch",
+       "swap": "Drones see and break, but can be caught"
+      },
+      {
+       "op": "capitao",
+       "role": "support",
+       "also": "Planter",
+       "gear": "Claymore",
+       "job": "Burn Pillar and plant",
+       "prep": "Drone Tower Stairs",
+       "early": "Hold Kitchen Corridor",
+       "mid": "Fire down where Zero says",
+       "late": "Go down the tower side, smoke, plant",
+       "say": "Pillar burning, going down",
+       "alt": "grim",
+       "swap": "Bees chase people but do not cover the plant"
+      },
+      {
+       "op": "gridlock",
+       "role": "flank",
+       "also": "Lobby gun",
+       "gear": "Frag Grenade",
+       "job": "Protect Meeting Hall",
+       "prep": "Drone Lobby",
+       "early": "Trax at the Attic side",
+       "mid": "Trax at Lobby and Kitchen Corridor",
+       "late": "Stay above as last guard",
+       "say": "One tried Lobby, held",
+       "alt": "nomad",
+       "swap": "Airjabs throw one person, then you must refill the gap"
+      }
+     ],
+     "basis": "Our own plan. Guides confirm hatch and floor pressure from the first floor, but nobody describes this order.",
+     "summary": "Take the ceiling away from Supply Room bit by bit until the only safe place left is Laundry Room.",
+     "needs": "Meeting Hall held for ninety seconds and a quiet Tower.",
+     "prep": "Drone the Supply corners and mark shields, claws and barriers.",
+     "early": "Gridlock and Zero take Big Tower and Attic. Ram, Maverick and Capitão take Meeting Hall.",
+     "mid": "Maverick cuts the hatch in silence. Ram sends one machine across the floor and Zero watches from below by camera.",
+     "late": "Capitão drops fire near Pillar, then plants in Supply Room from Tower Stairs or Bunker.",
+     "turns": [
+      {
+       "if": "They shoot up from below",
+       "do": "Stop walking, use Zero's view and answer from another hole"
+      },
+      {
+       "if": "Attic is held",
+       "do": "Gridlock blocks it and nobody goes up"
+      },
+      {
+       "if": "They leave Supply Room early",
+       "do": "Go down at once and plant"
+      }
+     ],
+     "say": [
+      "Line over Supply, two ran to Laundry",
+      "Camera sees Pillar, burn it"
+     ],
+     "mistakes": [
+      "Cutting floor above empty shelves",
+      "All five in Meeting Hall when a Nitro Cell comes up"
+     ],
+     "beat": "Fight for Attic and Stage early, since the plan needs two calm minutes there.",
+     "planb": "Take the open hatch as gun position and send three through Bunker with Capitão's smoke.",
+     "why": "Silent and loud openings, a camera to use them, fire to finish and Trax to protect the workers.",
+     "weak": "Slow and visible, with little against a brave roamer in Attic.",
+     "good": "Anchors who trust shields and corners in Supply Room.",
+     "bans": [
+      {
+       "op": "maverick",
+       "swap": "thermite",
+       "change": "The hatch opens with a bang, so do it last"
+      },
+      {
+       "op": "ram",
+       "swap": "fuze",
+       "change": "Charges hurt people below but the floor stays mostly closed"
+      }
+     ]
+    },
+    {
+     "id": "oregon-laundry-supply-a-tower-underpass",
+     "name": "Tower Underpass",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "ranked",
+     "level": 2,
+     "evidence": "original",
+     "refs": [],
+     "team": [
+      {
+       "op": "blitz",
+       "role": "entry",
+       "also": "Shield for the plant",
+       "gear": "Smoke Grenade",
+       "job": "First down Tower Stairs",
+       "prep": "Drone the stairs",
+       "early": "Run Big Tower with Ash close",
+       "mid": "Go down step by step, flash at the bottom",
+       "late": "Stand between the planter and Pillar",
+       "say": "Flash, one left by the pipes",
+       "alt": "montagne",
+       "swap": "He covers more and hunts less"
+      },
+      {
+       "op": "ash",
+       "role": "second",
+       "also": "Trap breaker",
+       "gear": "Claymore",
+       "job": "Kill what Blitz blinds",
+       "prep": "Drone the first room below",
+       "early": "Clear the tower landing",
+       "mid": "Shoot traps from the stairs",
+       "late": "Take the Supply side",
+       "say": "Trap gone, move",
+       "alt": "zofia",
+       "swap": "Her blasts work as well, with a slower run"
+      },
+      {
+       "op": "sens",
+       "role": "support",
+       "also": "Planter",
+       "gear": "Hard Breach Charge",
+       "job": "Cut the room in half with light",
+       "prep": "Drone Supply Room",
+       "early": "Carry the bomb into the tower",
+       "mid": "Roll light toward Pillar",
+       "late": "Plant behind it",
+       "say": "Light left, planting right",
+       "alt": "capitao",
+       "swap": "Smoke in place of light, and it drifts"
+      },
+      {
+       "op": "thatcher",
+       "role": "clear",
+       "also": "Late Freezer gun",
+       "gear": "Claymore",
+       "job": "Fake the hatch attack",
+       "prep": "Drone Meeting Hall",
+       "early": "Walk loudly in Meeting Hall",
+       "mid": "Scan and blast the hatch gadget",
+       "late": "Join Jackal at Freezer",
+       "say": "Claw off, they looked up",
+       "alt": "hibana",
+       "swap": "She can really open the hatch, so the lie becomes true"
+      },
+      {
+       "op": "jackal",
+       "role": "flank",
+       "also": "Freezer threat",
+       "gear": "Frag Grenade",
+       "job": "Hold White and find roamers",
+       "prep": "Drone White Stairs",
+       "early": "Scan the first print in Kitchen",
+       "mid": "Hold the stairs from Security Corridor",
+       "late": "Push Freezer if they left it",
+       "say": "One above in Dorms, he is stuck",
+       "alt": "nomad",
+       "swap": "Airjabs hold White while she watches Lobby"
+      }
+     ],
+     "basis": "Our own plan. A current guide lists Tower Stairs as one of the basement's routes, and the rest is our idea.",
+     "summary": "Use the route everybody forgets. Go down Big Tower in the first minute and turn the basement around.",
+     "needs": "Speed, a clear tower and a shield for the first corner.",
+     "prep": "Two drones on Tower Stairs, one in Freezer and one in Kitchen.",
+     "early": "Blitz, Ash and Sens enter Big Tower from Construction Site. Thatcher and Jackal show themselves at Kitchen.",
+     "mid": "Thatcher switches off the hatch denial as a lie, Jackal keeps roamers off White Stairs.",
+     "late": "At 1:30 Blitz leads down Tower Stairs, Ash follows and Sens closes the left side with light.",
+     "turns": [
+      {
+       "if": "Tower Stairs are trapped",
+       "do": "Ash blows the trap and the group waits five seconds"
+      },
+      {
+       "if": "They turn everyone to you",
+       "do": "Jackal walks through Freezer"
+      },
+      {
+       "if": "Blitz falls",
+       "do": "Sens lights the door and the plant goes to the closest bomb"
+      }
+     ],
+     "say": [
+      "Tower going down, shield first",
+      "All on us, Freezer is free"
+     ],
+     "mistakes": [
+      "Stopping halfway down the stairs",
+      "Jackal chasing into Armory instead of holding White"
+     ],
+     "beat": "One gadget and one gun on Tower Stairs from the start of the round.",
+     "planb": "Hold the bottom of the tower as a second Bunker and play the normal attack at 0:55.",
+     "why": "Shield, fast rifle and light for the push, with two players who make the rest of the house look busy.",
+     "weak": "No vertical work and no hard breach.",
+     "good": "Teams that send their free player to Freezer every round.",
+     "bans": [
+      {
+       "op": "blitz",
+       "swap": "montagne",
+       "change": "Safer but slower, so start ten seconds earlier"
+      },
+      {
+       "op": "sens",
+       "swap": "ying",
+       "change": "Candelas blind for a moment and the left side opens again"
+      }
+     ]
+    },
+    {
+     "id": "oregon-laundry-supply-d-one-pillar",
+     "name": "One Pillar",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "beginner",
+     "level": 1,
+     "evidence": "ranked",
+     "refs": [
+      "alviran"
+     ],
+     "team": [
+      {
+       "op": "kaid",
+       "role": "deny",
+       "also": "Hatch cell",
+       "gear": "Nitro Cell",
+       "job": "Keep both hatches shut",
+       "prep": "One claw for each hatch",
+       "early": "Stand in Laundry Room and listen",
+       "mid": "Nitro Cell at feet that stop above",
+       "late": "Hold Laundry Room from the corner",
+       "say": "Meeting hatch hot, two above",
+       "alt": "bandit",
+       "swap": "Choose the hatch over Supply Room and stay near"
+      },
+      {
+       "op": "lesion",
+       "role": "area",
+       "also": "Second Pillar",
+       "gear": "Bulletproof Camera",
+       "job": "Mine Freezer",
+       "prep": "Mines on Freezer Stairs and inside",
+       "early": "Hold Freezer's door from far away",
+       "mid": "Add mines behind the first ones",
+       "late": "Fall back to Pillar",
+       "say": "Two mines hit, still coming",
+       "alt": "frost",
+       "swap": "Mats catch one player and then show themselves"
+      },
+      {
+       "op": "rook",
+       "role": "flex",
+       "also": "Trades everybody",
+       "gear": "Nitro Cell",
+       "job": "Free player at Pillar",
+       "prep": "Armour in Laundry Room, crawl hole between bombs",
+       "early": "Stay at Pillar and move on calls",
+       "mid": "Fight the first side that opens",
+       "late": "Hold the plant",
+       "say": "Leaving Pillar for Bunker",
+       "alt": "doc",
+       "swap": "No armour for all, so take fewer early fights"
+      },
+      {
+       "op": "mute",
+       "role": "anchor2",
+       "also": "Drone stop at Bunker",
+       "gear": "Bulletproof Camera",
+       "job": "Hold Supply Room",
+       "prep": "Jam Bunker and Tower Stairs",
+       "early": "Watch Lobby by camera",
+       "mid": "Hold the Bunker door from cover",
+       "late": "Trade the planter",
+       "say": "Drone died in Bunker",
+       "alt": "mozzie",
+       "swap": "Pests give you their drone for the late round"
+      },
+      {
+       "op": "smoke",
+       "role": "anchor",
+       "also": "Late gas",
+       "gear": "Barbed Wire",
+       "job": "Hold Laundry Room",
+       "prep": "Wire on Laundry Stairs",
+       "early": "Listen for Lobby",
+       "mid": "One canister at most before 0:40",
+       "late": "Gas the bomb they pick",
+       "say": "Gas on Supply, eight seconds",
+       "alt": "goyo",
+       "swap": "Place one fire by each bomb in prep"
+      }
+     ],
+     "basis": "The guide says basement needs Freezer, Bunker, Pillar and hatch awareness. The five players and their places are ours.",
+     "summary": "One anchor in each bomb room, one trap player for Freezer, one denial player and one free player at Pillar.",
+     "needs": "The Pillar player saying out loud where he is going.",
+     "prep": "Reinforce hatches and the Bunker side. Mines in Freezer, claws on the hatches, armour in Laundry Room.",
+     "early": "Everyone waits below. Mute's camera watches Lobby.",
+     "mid": "Lesion calls Freezer, Mute calls Bunker, Rook moves between them.",
+     "late": "The site shrinks to one bomb. Smoke gasses the other way in.",
+     "turns": [
+      {
+       "if": "Freezer is cleared",
+       "do": "Lesion joins Pillar and Rook goes to Supply"
+      },
+      {
+       "if": "Both hatches open",
+       "do": "Hold the walls and stay out of the middle"
+      },
+      {
+       "if": "They come by Laundry Stairs",
+       "do": "Smoke gasses the last steps"
+      }
+     ],
+     "say": [
+      "Mine Freezer, two of them",
+      "Rook going to Supply, watch Laundry"
+     ],
+     "mistakes": [
+      "Rook and Lesion both leaving Pillar",
+      "Kaid standing below the hatch he protects"
+     ],
+     "beat": "Attack Freezer and Bunker in the same second, since only one free player exists.",
+     "planb": "If one bomb is lost, move three to the other and leave one to hear the defuser.",
+     "why": "Every route has an owner and only one player must think about where to go.",
+     "weak": "Attackers have the whole house above.",
+     "good": "Teams that come through one route at a time.",
+     "bans": [
+      {
+       "op": "kaid",
+       "swap": "bandit",
+       "change": "He protects a wall or a hatch by staying near it, so the other hatch is given up"
+      },
+      {
+       "op": "smoke",
+       "swap": "thorn",
+       "change": "Shells work without a throw but only once each"
+      }
+     ]
+    },
+    {
+     "id": "oregon-laundry-supply-d-cold-store",
+     "name": "Cold Store",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "coordinated",
+     "level": 3,
+     "evidence": "original",
+     "refs": [],
+     "team": [
+      {
+       "op": "tachanka",
+       "role": "area",
+       "also": "Freezer gun",
+       "gear": "Deployable Shield",
+       "job": "Burn Freezer again and again",
+       "prep": "Shield at Pillar facing the choke",
+       "early": "Wait until two are inside",
+       "mid": "Fire in the middle, then at the stairs",
+       "late": "Last fire for the plant",
+       "say": "Fire in Freezer, two hurt",
+       "alt": "goyo",
+       "swap": "One or two fires only, shot by you"
+      },
+      {
+       "op": "melusi",
+       "role": "intel",
+       "also": "Listens to Tower",
+       "gear": "Bulletproof Camera",
+       "job": "Tell when Freezer is crossed",
+       "prep": "Banshee inside Freezer, one on Tower Stairs",
+       "early": "Stay near the tower side",
+       "mid": "Call the hum and shoot late",
+       "late": "Hold Supply Room",
+       "say": "Hum Freezer, hum Freezer, two",
+       "alt": "lesion",
+       "swap": "Mines count people but do not slow them much"
+      },
+      {
+       "op": "azami",
+       "role": "support",
+       "also": "Laundry gun",
+       "gear": "Impact Grenade",
+       "job": "Shape and close the exit",
+       "prep": "Half barrier at the Freezer exit",
+       "early": "Hold the gap with a long look",
+       "mid": "Fill the gap when Tachanka stops",
+       "late": "Barrier for the plant swing",
+       "say": "Exit closed, turning",
+       "alt": "castle",
+       "swap": "He can only open or close, never half"
+      },
+      {
+       "op": "echo",
+       "role": "flex",
+       "also": "Plant stop",
+       "gear": "Deployable Shield",
+       "job": "Watch Bunker and the bombs",
+       "prep": "Yokai at Bunker and in Supply Room",
+       "early": "Say how many wait outside",
+       "mid": "Blast the first one through",
+       "late": "Save a blast for the plant",
+       "say": "Three in Bunker, one blasted",
+       "alt": "valkyrie",
+       "swap": "She sees the same and cannot stop them"
+      },
+      {
+       "op": "bandit",
+       "role": "anchor",
+       "also": "Bunker gun",
+       "gear": "Nitro Cell",
+       "job": "Hold Supply Room",
+       "prep": "Battery on the wall facing Bunker",
+       "early": "Stay in cover, do not trick alone",
+       "mid": "Trade Echo's blast",
+       "late": "Nitro Cell to the plant",
+       "say": "Bunker side mine, no help yet",
+       "alt": "kaid",
+       "swap": "He charges the wall and can also watch a hatch"
+      }
+     ],
+     "basis": "Our own plan around Freezer. No match or guide is claimed.",
+     "summary": "Invite the attack into Freezer, then keep it there with sound, fire and a barrier behind it.",
+     "needs": "Bunker held by someone who never leaves, and Tachanka with fire at 1:00.",
+     "prep": "Azami narrows the Freezer exit. Melusi hides a Banshee there. Bandit chooses the Bunker side wall.",
+     "early": "Nobody shoots the first drone in Freezer. Echo watches Bunker with one Yokai.",
+     "mid": "When two are inside, Melusi calls the hum and Tachanka burns the middle of the room.",
+     "late": "Azami closes the exit with the last barrier and everyone turns to Bunker.",
+     "turns": [
+      {
+       "if": "They ignore Freezer",
+       "do": "Tachanka moves to the Bunker door and Melusi listens alone"
+      },
+      {
+       "if": "They burn through all fire by baiting",
+       "do": "Azami closes the exit early"
+      },
+      {
+       "if": "The hatch opens over Supply",
+       "do": "Echo protects the plant from Laundry side"
+      }
+     ],
+     "say": [
+      "Hum in Freezer, two, burn it",
+      "Exit shut, all eyes Bunker"
+     ],
+     "mistakes": [
+      "Shooting before the second attacker is inside",
+      "Forgetting that Tower Stairs exist"
+     ],
+     "beat": "Send only a drone and one gun to Freezer and win through Bunker and the hatch.",
+     "planb": "If Freezer falls quickly, give them Pillar and hold both rooms from their far walls.",
+     "why": "Banshee, fire and barrier turn one room into a jail while Echo and Bandit hold the rest.",
+     "weak": "Four gadgets are spent on one route.",
+     "good": "Squads that always start with Freezer.",
+     "bans": [
+      {
+       "op": "azami",
+       "swap": "castle",
+       "change": "A panel on the Freezer door closes it fully, so nobody is lured in"
+      },
+      {
+       "op": "tachanka",
+       "swap": "goyo",
+       "change": "Fire is placed before the round and cannot be repeated"
+      }
+     ]
+    },
+    {
+     "id": "oregon-laundry-supply-d-white-elevator",
+     "name": "White Elevator",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "ranked",
+     "level": 2,
+     "evidence": "original",
+     "refs": [],
+     "team": [
+      {
+       "op": "vigil",
+       "role": "roam",
+       "also": "Late Lobby flank",
+       "gear": "Impact Grenade",
+       "job": "Move between Dorms and Attic",
+       "prep": "Open a hole from Dorms to Attic",
+       "early": "Be heard once, then leave",
+       "mid": "Come down White behind the hatch team",
+       "late": "Flank from Lobby after the plant",
+       "say": "In Attic, they think Dorms",
+       "alt": "caveira",
+       "swap": "She waits in one room and does not run"
+      },
+      {
+       "op": "oryx",
+       "role": "shallow",
+       "also": "Hatch climber",
+       "gear": "Barbed Wire",
+       "job": "Punish Meeting Hall and Kitchen",
+       "prep": "Weaken a wall by Kitchen Corridor",
+       "early": "Wait behind it without moving",
+       "mid": "Dash through and hit the hatch player",
+       "late": "Drop down or climb up behind them",
+       "say": "Through the wall, one down",
+       "alt": "ela",
+       "swap": "Stay near mines and fight at doors"
+      },
+      {
+       "op": "pulse",
+       "role": "intel",
+       "also": "Supply anchor",
+       "gear": "Nitro Cell",
+       "job": "Read the floor above",
+       "prep": "Stand on the Supply side",
+       "early": "Scan Meeting Hall every few seconds",
+       "mid": "Nitro Cell when Oryx goes",
+       "late": "Scan Bunker for the push",
+       "say": "Three hearts by the hatch",
+       "alt": "solis",
+       "swap": "She sees their gadgets and not their bodies"
+      },
+      {
+       "op": "smoke",
+       "role": "anchor",
+       "also": "Freezer hold",
+       "gear": "Deployable Shield",
+       "job": "Keep Freezer shut",
+       "prep": "Shield across the Freezer exit",
+       "early": "Hold from Pillar",
+       "mid": "One canister at the first group",
+       "late": "Two for the plant",
+       "say": "Freezer gassed, wait",
+       "alt": "tachanka",
+       "swap": "He repeats fire but reloads between"
+      },
+      {
+       "op": "mute",
+       "role": "anchor2",
+       "also": "Laundry hold",
+       "gear": "Bulletproof Camera",
+       "job": "Watch Laundry Stairs",
+       "prep": "Jam Lobby and Laundry Stairs",
+       "early": "Hold Laundry Room",
+       "mid": "Move a jammer under a hatch",
+       "late": "Cover Smoke",
+       "say": "Lobby drones dead, quiet here",
+       "alt": "mozzie",
+       "swap": "Stolen drones find the hatch team for Oryx"
+      }
+     ],
+     "basis": "Our own plan. It uses the official fact that one stairwell now links Dorms, the first floor and Freezer.",
+     "summary": "Two roamers ride White Stairs between three floors and hit the people who work on the hatch.",
+     "needs": "Two roamers who never fight on the same floor as each other for long.",
+     "prep": "Mute jams Lobby. Pulse picks a place under Meeting Hall. Smoke takes Freezer.",
+     "early": "Vigil shows in Dorms, Oryx waits near Kitchen. Pulse reads the ceiling.",
+     "mid": "As the hatch is prepared, Oryx dashes in from Kitchen side and Vigil comes down White.",
+     "late": "Oryx climbs or drops, Vigil flanks by Lobby and three below hold one bomb.",
+     "turns": [
+      {
+       "if": "They guard White Stairs with a gadget",
+       "do": "Vigil uses Attic and Big Tower instead"
+      },
+      {
+       "if": "Oryx is hurt",
+       "do": "He drops through the open hatch if it is behind him"
+      },
+      {
+       "if": "They go straight for Bunker",
+       "do": "Both roamers come down at once"
+      }
+     ],
+     "say": [
+      "Hatch team is two, hitting in three",
+      "White is blocked, going tower"
+     ],
+     "mistakes": [
+      "Both roamers dying in Dorms",
+      "Pulse using his Nitro Cell before Oryx is in place"
+     ],
+     "beat": "Put two trap players on White and Lobby in the first forty seconds and stay grouped.",
+     "planb": "If a roamer dies, the other stays hidden until the defuser is down.",
+     "why": "Speed and secrecy above, eyes through the floor and enough gas and jammers to last without them.",
+     "weak": "Bombs are held by three, with no denial on the hatches.",
+     "good": "Teams that leave two people alone in Meeting Hall.",
+     "bans": [
+      {
+       "op": "vigil",
+       "swap": "caveira",
+       "change": "She is quiet but drones find her, so stay in one place"
+      },
+      {
+       "op": "oryx",
+       "swap": "ela",
+       "change": "Mines cover the escape instead of a dash"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": [
+    "Attic: A long room from Big Tower to a doorway into Dorms Main Hall. If defenders live in it, half of the attack is stuck in the tower.",
+    "Master Bedroom and Trophy: The front half of the floor. Attackers who own it can open walls toward Dorms and never use a door.",
+    "Big Window: The outside look into Kids' Dorms. It fixes one defender for the whole round and kills people who jump through it alone.",
+    "White Stairs: They come up beside Dorms Main Hall. Every fast retake uses them.",
+    "Armory Corridor: Joins Main Stairs, Armory and Dorms. It is the defenders' second way home and the attackers' cut."
+   ],
+   "id": "oregon-kids-dorms-main-hall",
+   "name": "Kids' Dorms / Dorms Main Hall",
+   "floor": "2F",
+   "rooms": [
+    "Kids' Dorms",
+    "Dorms Main Hall"
+   ],
+   "overview": "The bombs sit in the middle of the second floor with Attic on one side and Master Bedroom, Trophy and Armory on the other. Big Window looks like the way in, but it only works once one of those two sides is taken.",
+   "attack": {
+    "plan": "Pick a first side, Attic or Master Bedroom, and take it with three. Leave one rifle on Big Window and one gadget on White Stairs. Plant in Kids' Dorms when both sides can shoot into the room.",
+    "intel": "The question is how far they extend. Drone Attic, Trophy and Armory before the bomb rooms, and count bodies there. Three outside means Kids' Dorms has almost nobody.",
+    "entry": "Construction Site is close to Big Tower and Attic. Street faces the front of the house with Master Bedroom. Junkyard gives the long look at Big Window.",
+    "utility": "Attic often hides wire, a shield or traps on its long floor. Dorms Main Hall holds the electronics. Clear the first with explosives and the second with drones.",
+    "breach": "Expect reinforcements between Armory Corridor, Master Bedroom and Dorms. One charge there opens the bombs from the side that cannot see Big Window.",
+    "vertical": "Kitchen is below. A shotgun or hammer there makes the floor of Kids' Dorms unsafe, and it also covers White Stairs.",
+    "flank": "White first, Main second. A player who holds Lobby and hears both stairs is worth more than two claymores.",
+    "time": "One side taken by 1:50. Both sides touching the bombs by 1:00. If Attic is still theirs at 1:10, leave it and make Master Bedroom the real push.",
+    "plant": "The corner by Big Window can be protected from outside. A Dorms Main Hall plant is only for rounds where White Stairs is closed.",
+    "post": "Get out of the room. Use Big Window from outside, Attic from its doorway and one gun looking at White.",
+    "switch": "If two die in Attic, do not send a third. Smoke that doorway for noise, and go through Trophy.",
+    "solo": "Take Big Window from range and stay alive. You hold one defender, see the plant spot and can call rotations between the bombs.",
+    "mistakes": [
+     "Swinging in through Big Window because it looks empty for a second.",
+     "Clearing Attic and then leaving it, so defenders walk back in.",
+     "All five on the front of the house with nobody listening to White Stairs."
+    ],
+    "counter": [
+     {
+      "if": "Defenders fill Attic",
+      "do": "Use Big Tower and the Dorms end only as noise, and take Master Bedroom with full numbers."
+     },
+     {
+      "if": "A Mira window protects Dorms Main Hall",
+      "do": "Open the wall next to it from Armory Corridor, or shoot its canister from below in Kitchen."
+     },
+     {
+      "if": "Castle closes Kids' Dorms",
+      "do": "Break the panel you will not use, then enter by the other door."
+     },
+     {
+      "if": "They run out of the front",
+      "do": "A claymore near the Street side doors is enough. Do not change the plan for one runout."
+     }
+    ]
+   },
+   "defend": {
+    "plan": "Hold a layer outside the bombs on both sides and keep White Stairs open for yourselves. Give up Attic or Master Bedroom after a minute, but never both.",
+    "walls": [
+     {
+      "what": "Dorms walls toward Master Bedroom and Armory Corridor",
+      "why": "They stop the attackers from skipping every door.",
+      "who": "The denial player and the Dorms anchor"
+     },
+     {
+      "what": "Attic wall on the Dorms side",
+      "why": "It leaves one doorway to watch in place of a whole wall.",
+      "who": "The Attic player"
+     },
+     {
+      "what": "Kids' Dorms side panels near Big Window",
+      "why": "They reduce what the outside rifle can see.",
+      "who": "The Kids' anchor"
+     }
+    ],
+    "openings": "Make a hole between the two bomb rooms away from Big Window. Add a line from Dorms Main Hall into Attic for a player who lies down behind the doorway.",
+    "hatches": "Check the ceiling hatches between Kitchen, Meeting Hall and this floor. Leave one usable for a drop if your team plans to play below.",
+    "vertical": "Kitchen under you can be your room. One defender there protects the floor and comes up White at the end.",
+    "intel": "Attic, Trophy and Lobby are the three camera spots. Two of them show nearly every plan before it starts.",
+    "deny": "Jam or electrify the wall toward Master Bedroom. It is the one that lets them plant with cover.",
+    "area": "Fire or gas fits the Attic doorway and the space under Big Window. Traps belong in Trophy, which attackers cross in a hurry.",
+    "roam": "Armory, Trophy and Kitchen. A roamer who stays in Watch Tower is out of the round.",
+    "anchor": "The Kids' anchor sits where Big Window cannot see him and listens. The Dorms anchor faces the Attic doorway and White Stairs.",
+    "late": "At 0:25 the outside rifle must come closer. Swing then, with gas or fire already under the window.",
+    "retake": "White Stairs with two and Armory Corridor with one. If White is trapped, use the hole in Kitchen's ceiling to shoot and not to climb.",
+    "solo": "Pick Attic with something slow. Fall back through the doorway after the second fight, and you have done the most valuable job on the floor.",
+    "mistakes": [
+     "Answering every shot from Big Window until you lose the duel.",
+     "Two defenders deep in Attic with Big Tower and Dorms both open behind them.",
+     "Leaving Trophy and Master Bedroom without a sound or a camera."
+    ],
+    "adapt": [
+     {
+      "if": "Attic falls",
+      "do": "Close its doorway with fire and move your spare gun to Armory Corridor."
+     },
+     {
+      "if": "Master Bedroom falls",
+      "do": "Keep Attic, since you now need it as the second angle on Kids' Dorms."
+     },
+     {
+      "if": "They stay outside until 1:00",
+      "do": "Bring everyone home. They need both windows and doors at once and you can prepare for that."
+     },
+     {
+      "if": "They work from Kitchen",
+      "do": "Leave the floor over it, hold White Stairs and send one down Main."
+     }
+    ]
+   },
+   "ops": {
+    "attack": [
+     {
+      "op": "jackal",
+      "why": "The floor is a ring of rooms, and prints tell you where the ring is occupied."
+     },
+     {
+      "op": "ace",
+      "why": "Throws a breach at the Dorms wall from Trophy without stepping into Armory Corridor."
+     },
+     {
+      "op": "glaz",
+      "why": "Big Window from range with smoke in the room is his kind of angle."
+     },
+     {
+      "op": "buck",
+      "why": "Moves from Kitchen to Attic and opens floor and walls in both."
+     },
+     {
+      "op": "nomad",
+      "why": "Airjabs for White Stairs and Armory Corridor hold two retakes."
+     },
+     {
+      "op": "solid-snake",
+      "why": "Once he is on the second floor, his radar warns of defenders around Attic and Trophy."
+     }
+    ],
+    "defend": [
+     {
+      "op": "kaid",
+      "why": "The wall toward Master Bedroom stays live while he sits safe in Dorms."
+     },
+     {
+      "op": "smoke",
+      "why": "Gas in the Attic doorway or under Big Window stops the final step."
+     },
+     {
+      "op": "valkyrie",
+      "why": "Trophy, Attic and Lobby are three cameras with three answers."
+     },
+     {
+      "op": "lesion",
+      "why": "Mines in Trophy and Attic make a fast clear cost health."
+     },
+     {
+      "op": "castle",
+      "why": "Panels hide movement between the bombs from the outside rifle."
+     },
+     {
+      "op": "vigil",
+      "why": "There are four ways off this floor, so he is hard to trap."
+     }
+    ]
+   },
+   "audio": [
+    {
+     "hear": "Ladder or tower steps far beyond Attic",
+     "means": "A group is climbing Big Tower",
+     "do": "The Attic player gets ready, and the others look at Trophy because the front may follow."
+    },
+    {
+     "hear": "Glass breaking at the front",
+     "means": "Master Bedroom is being entered",
+     "do": "Trophy's trap player calls. The Kids' anchor stays, since Big Window is waiting for him to turn."
+    },
+    {
+     "hear": "Shots or cracks from the floor in Kids' Dorms",
+     "means": "Someone is in Kitchen",
+     "do": "Move toward the wall and send the White Stairs player down one flight."
+    },
+    {
+     "hear": "Running on White Stairs behind the attack",
+     "means": "A retake or a returning roamer",
+     "do": "The flank player shoots first and speaks second."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What did the 2020 rework change about Attic that matters on this site?",
+     "options": [
+      "It got a ladder down to Meeting Hall",
+      "It got a doorway into Dorms Main Hall and lost its ladder",
+      "It was closed off from Big Tower",
+      "It became one of the bomb rooms"
+     ],
+     "right": 1,
+     "why": "Before that, defenders used a ladder. Now Attic feeds straight into Dorms, so holding its doorway matters on both sides."
+    },
+    {
+     "q": "Your team owns Master Bedroom and Trophy but not Attic. Which retake is still open?",
+     "options": [
+      "One through Big Window",
+      "One from Watch Tower",
+      "One from Bunker",
+      "One from White Stairs and one from the Attic doorway"
+     ],
+     "right": 3,
+     "why": "Both of those meet Dorms Main Hall on the side you have not cleared. A gadget on White and a gun on the doorway answer them."
+    },
+    {
+     "q": "What does a player at range on Big Window mostly give the attack?",
+     "options": [
+      "He fixes a defender and guards a plant near the window",
+      "He can hold White Stairs",
+      "He stops the drop from Attic",
+      "He opens the wall to Master Bedroom"
+     ],
+     "right": 0,
+     "why": "He rarely gets the kills that win the round. His value is that one defender must always think about him."
+    },
+    {
+     "q": "Which room under this site lets a defender protect the bombs and still return quickly?",
+     "options": [
+      "Laundry Room",
+      "Garage",
+      "Kitchen, beside White Stairs",
+      "Small Tower"
+     ],
+     "right": 2,
+     "why": "Kitchen lies below the dorms and White Stairs is next to it, so the player can shoot up, hold the stairs and come back."
+    }
+   ],
+   "sense": [
+    {
+     "side": "attack",
+     "state": "1:10 left, five against four. Attic was cleared, with one kill. Your player there wants to push the doorway into Dorms. Master Bedroom has not been touched and a mine went off near Trophy earlier.",
+     "ask": "What do you tell him?",
+     "options": [
+      {
+       "do": "Hold the doorway, and send three to Trophy with a drone",
+       "good": "Keeps the side you won and builds the second one",
+       "bad": "Slower, and Trophy is trapped",
+       "mark": 3
+      },
+      {
+       "do": "Push now with a second player while Big Window shoots",
+       "good": "They are one short and still moving",
+       "bad": "If it fails, you lose Attic and the lead",
+       "mark": 2
+      },
+      {
+       "do": "Leave Attic and join everybody at the front",
+       "good": "Full numbers in one place",
+       "bad": "Attic is theirs again within seconds",
+       "mark": 0
+      },
+      {
+       "do": "Drop to Kitchen and work the floor",
+       "good": "Pressures Kids' Dorms from below",
+       "bad": "Only one minute left, and White Stairs are not closed",
+       "mark": 1
+      }
+     ],
+     "more": "Where the last known Dorms anchor stands.",
+     "flip": "If a drone shows the anchor facing Trophy, push the doorway at once."
+    },
+    {
+     "side": "defend",
+     "state": "1:35 left, four against four. You are in Attic with half health. Two attackers are in Big Tower. Your teammate in Armory says that Master Bedroom is quiet.",
+     "ask": "How do you use the next twenty seconds?",
+     "options": [
+      {
+       "do": "Fall back to the doorway and hold it from Dorms",
+       "good": "You keep the angle that matters and get help",
+       "bad": "They take Attic for nothing",
+       "mark": 3
+      },
+      {
+       "do": "Stay for one shot and then leave",
+       "good": "May cost them health and ten seconds",
+       "bad": "Half health loses most trades",
+       "mark": 2
+      },
+      {
+       "do": "Ask Armory to join you in Attic",
+       "good": "Two against two in a long room",
+       "bad": "The front of the house is empty",
+       "mark": 1
+      },
+      {
+       "do": "Climb to Watch Tower and get behind them",
+       "good": "Unexpected",
+       "bad": "You are far from the bombs with one way back",
+       "mark": 0
+      }
+     ],
+     "more": "Whether the tower pair has a drone in front of them.",
+     "flip": "With full health and a trap left, staying for one shot becomes the best use."
+    }
+   ],
+   "strategies": [
+    {
+     "id": "oregon-kids-dorms-main-hall-a-attic-and-master",
+     "name": "Attic and Master",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "ranked",
+     "level": 2,
+     "evidence": "ranked",
+     "refs": [
+      "alviran",
+      "timesaver",
+      "stratbook"
+     ],
+     "team": [
+      {
+       "op": "buck",
+       "role": "vertical",
+       "also": "Attic guard",
+       "gear": "Stun Grenade",
+       "job": "Win Attic and keep its doorway",
+       "prep": "Drone the long side of Attic",
+       "early": "Climb Big Tower first",
+       "mid": "Open the wall beside the doorway",
+       "late": "Shoot across Dorms Main Hall",
+       "say": "Doorway held, one behind beds",
+       "alt": "sledge",
+       "swap": "Frag the far end instead of shooting through"
+      },
+      {
+       "op": "nomad",
+       "role": "flank",
+       "also": "Trades Buck",
+       "gear": "Breach Charge",
+       "job": "Close White Stairs",
+       "prep": "Drone White Stairs",
+       "early": "Follow Buck and cover the tower",
+       "mid": "Airjab the top of White from Attic side",
+       "late": "Hold between Attic and the stairs",
+       "say": "White shut, tower clean",
+       "alt": "gridlock",
+       "swap": "Trax from the doorway, then watch by gun"
+      },
+      {
+       "op": "jackal",
+       "role": "entry",
+       "also": "Hunts Armory",
+       "gear": "Smoke Grenade",
+       "job": "Lead through Master Bedroom",
+       "prep": "Drone Trophy",
+       "early": "Enter the front and scan prints",
+       "mid": "Clear Trophy and Armory",
+       "late": "Swing into Dorms on Ace's hole",
+       "say": "Armory empty, prints to White",
+       "alt": "iana",
+       "swap": "Check with the hologram, then walk"
+      },
+      {
+       "op": "ace",
+       "role": "breach",
+       "also": "Holds Armory Corridor",
+       "gear": "Claymore",
+       "job": "Open the Dorms wall",
+       "prep": "Drone Armory Corridor",
+       "early": "Claymore toward Main Stairs",
+       "mid": "Throw the charge from Trophy",
+       "late": "Shoot through the opening",
+       "say": "Hole in Dorms, chest high",
+       "alt": "thermite",
+       "swap": "Needs smoke in the corridor to place"
+      },
+      {
+       "op": "finka",
+       "role": "support",
+       "also": "Planter",
+       "gear": "Smoke Grenade",
+       "job": "Keep them healthy and plant",
+       "prep": "Drone Kids' Dorms",
+       "early": "Stay in Master Bedroom",
+       "mid": "Surge before Jackal's swing",
+       "late": "Smoke the window corner and plant",
+       "say": "Surge, swing, I plant",
+       "alt": "striker",
+       "swap": "No surge, but one more smoke type to use"
+      }
+     ],
+     "basis": "All three guides ask for Attic, the Master Bedroom side, a watch on White Stairs and a covered plant. Who does what and when is ours.",
+     "summary": "Take Attic with two and the front with two, then open one wall so both groups see the same bomb.",
+     "needs": "Both groups alive at 1:15 and White Stairs closed.",
+     "prep": "Two drones in Attic, two in Trophy and Armory, one in Kitchen.",
+     "early": "Buck and Nomad climb Big Tower. Jackal and Ace enter Master Bedroom. Finka stays with Ace.",
+     "mid": "Buck holds the doorway. Nomad drops an Airjab on White Stairs. Ace opens the Dorms wall.",
+     "late": "Jackal pushes from Trophy, Finka plants near Big Window and Buck stops the Attic side.",
+     "turns": [
+      {
+       "if": "Attic is held by two",
+       "do": "Buck and Nomad only make noise, and the front goes faster"
+      },
+      {
+       "if": "The Dorms wall is live",
+       "do": "Buck shoots the claw from Attic's side"
+      },
+      {
+       "if": "Someone goes down to Kitchen",
+       "do": "Nomad follows with her last Airjab"
+      }
+     ],
+     "say": [
+      "Attic ours, doorway held",
+      "Dorms wall open, plant at window"
+     ],
+     "mistakes": [
+      "Both groups waiting for the other to go first",
+      "Finka planting while Attic is empty"
+     ],
+     "beat": "Attack one of the pairs with three defenders in the first minute.",
+     "planb": "If one pair dies, the other plants with Finka's surge from its own side.",
+     "why": "Buck and Jackal win rooms, Nomad closes the back, Ace opens and Finka keeps people in the fight.",
+     "weak": "No rifle outside, so the Kids' anchor can move freely.",
+     "good": "Defences that place one player on each side.",
+     "bans": [
+      {
+       "op": "jackal",
+       "swap": "iana",
+       "change": "Her hologram checks Trophy and nobody tracks the runner"
+      },
+      {
+       "op": "ace",
+       "swap": "thermite",
+       "change": "He has to stand in Armory Corridor to place it"
+      }
+     ]
+    },
+    {
+     "id": "oregon-kids-dorms-main-hall-a-big-window-lie",
+     "name": "Big Window Lie",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "coordinated",
+     "level": 3,
+     "evidence": "original",
+     "refs": [],
+     "team": [
+      {
+       "op": "glaz",
+       "role": "intel",
+       "also": "Post plant rifle",
+       "gear": "Smoke Grenade",
+       "job": "Sell the window attack",
+       "prep": "Drone Kids' Dorms",
+       "early": "Shoot the frame and shelves",
+       "mid": "Call every rotation past the window",
+       "late": "See through the smoke and stop swings",
+       "say": "He turned to me, wall free",
+       "alt": "kali",
+       "swap": "Hold the shot longer and skip the smoke"
+      },
+      {
+       "op": "osa",
+       "role": "support",
+       "also": "Front door guard",
+       "gear": "Claymore",
+       "job": "Make the lie look real",
+       "prep": "Drone outside doors",
+       "early": "Shield on Big Window, rope beside it",
+       "mid": "Leave the shield and go to the front",
+       "late": "Second shield for the planter",
+       "say": "Shield on window, they love it",
+       "alt": "montagne",
+       "swap": "He stands at the front door instead"
+      },
+      {
+       "op": "twitch",
+       "role": "clear",
+       "also": "Trades Iana",
+       "gear": "Smoke Grenade",
+       "job": "Clean the Dorms wall",
+       "prep": "Hide a drone in Armory",
+       "early": "Walk up Main Stairs quietly",
+       "mid": "Shock the claw or battery",
+       "late": "Second drone finds the last anchor",
+       "say": "Wall is dead, place it",
+       "alt": "thatcher",
+       "swap": "He scans from Armory Corridor himself"
+      },
+      {
+       "op": "iana",
+       "role": "entry",
+       "also": "Hologram for corners",
+       "gear": "Impact EMP Grenade",
+       "job": "Scout and enter",
+       "prep": "Drone Main Stairs",
+       "early": "Hologram up the stairs first",
+       "mid": "Hologram past the Armory door",
+       "late": "Enter one second after the wall",
+       "say": "Armory empty, corridor yours",
+       "alt": "ash",
+       "swap": "She has no decoy, so go at full speed"
+      },
+      {
+       "op": "thermite",
+       "role": "breach",
+       "also": "Planter",
+       "gear": "Stun Grenade",
+       "job": "Open the Dorms wall and plant",
+       "prep": "Drone the wall",
+       "early": "Stay behind Iana",
+       "mid": "Place when Twitch calls",
+       "late": "Plant in the first safe corner",
+       "say": "Charge set, look away",
+       "alt": "hibana",
+       "swap": "Pellets from the end of the corridor"
+      }
+     ],
+     "basis": "Our own plan. Guides warn that Big Window alone fails, so we use it as the lie and not as the door.",
+     "summary": "Make them believe in Big Window. The real hole is on the Armory Corridor side.",
+     "needs": "Glaz alive and noisy, and a wall that opens on a count.",
+     "prep": "Drones find the Kids' anchor and the denial on the Dorms wall.",
+     "early": "Glaz shoots the window from Junkyard side. Osa places a shield there. Three go quietly to Garage and Main Stairs.",
+     "mid": "Twitch clears the denial with a drone. Thermite walks up behind Iana's hologram.",
+     "late": "Smoke lands under Big Window, the wall opens and Iana and Thermite walk in from the side.",
+     "turns": [
+      {
+       "if": "Nobody looks at the window",
+       "do": "Glaz and Osa enter Master Bedroom as a second group"
+      },
+      {
+       "if": "Armory is held",
+       "do": "Iana's hologram pulls him and Twitch trades"
+      },
+      {
+       "if": "The wall is lost",
+       "do": "Osa's shield covers a real window plant"
+      }
+     ],
+     "say": [
+      "Two on window, wall in five",
+      "Smoke window, wall now"
+     ],
+     "mistakes": [
+      "Glaz going silent after the first miss",
+      "Thermite placing while the drone is still on its way"
+     ],
+     "beat": "Keep one anchor who does not care about the window and one gun in Armory.",
+     "planb": "Glaz and the smoke hold Kids' Dorms while the team moves to Trophy.",
+     "why": "Glaz and Osa act, Twitch cleans, Iana scouts and Thermite makes the real door.",
+     "weak": "White Stairs and Attic are never cleared.",
+     "good": "Setups with two players glued to Big Window.",
+     "bans": [
+      {
+       "op": "glaz",
+       "swap": "kali",
+       "change": "Same long look, but smoke blinds her too"
+      },
+      {
+       "op": "thermite",
+       "swap": "hibana",
+       "change": "Pellets from further away, and the hole is lower"
+      }
+     ]
+    },
+    {
+     "id": "oregon-kids-dorms-main-hall-a-straight-up-the-tower",
+     "name": "Straight Up the Tower",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "beginner",
+     "level": 1,
+     "evidence": "ranked",
+     "refs": [
+      "alviran",
+      "timesaver"
+     ],
+     "team": [
+      {
+       "op": "montagne",
+       "role": "entry",
+       "also": "Doorway plug",
+       "gear": "Smoke Grenade",
+       "job": "Lead the walk through Attic",
+       "prep": "Drone the first half of Attic",
+       "early": "Go up Big Tower first",
+       "mid": "Move only when Ash is ready",
+       "late": "Stand in the doorway toward White",
+       "say": "Shield at beds, one left",
+       "alt": "blackbeard",
+       "swap": "He fights more and covers less"
+      },
+      {
+       "op": "ash",
+       "role": "second",
+       "also": "Opens the Dorms side",
+       "gear": "Breach Charge",
+       "job": "Shoot over the shield",
+       "prep": "Drone the Attic end",
+       "early": "Stay two steps behind",
+       "mid": "Round into the wall by the doorway",
+       "late": "Clear left of the door",
+       "say": "Left side down, move",
+       "alt": "sledge",
+       "swap": "Use the hammer when the shield touches the wall"
+      },
+      {
+       "op": "thatcher",
+       "role": "clear",
+       "also": "Third gun",
+       "gear": "Claymore",
+       "job": "Turn off traps in Attic",
+       "prep": "Drone cameras",
+       "early": "Scan the length of Attic",
+       "mid": "Blast when two devices are close",
+       "late": "Scan Dorms before the smoke",
+       "say": "Attic has two, both off",
+       "alt": "iq",
+       "swap": "She sees them and shoots, one after the other"
+      },
+      {
+       "op": "gridlock",
+       "role": "flank",
+       "also": "Tower guard",
+       "gear": "Frag Grenade",
+       "job": "Hold Big Tower and the stairs",
+       "prep": "Drone White Stairs",
+       "early": "Trax at the tower's ground door",
+       "mid": "Follow and throw Trax near White",
+       "late": "Watch the way you came",
+       "say": "Tower quiet, White has Trax",
+       "alt": "nomad",
+       "swap": "Airjabs do not need watching"
+      },
+      {
+       "op": "striker",
+       "role": "support",
+       "also": "Planter",
+       "gear": "Smoke Grenade",
+       "job": "Carry the bomb to the end",
+       "prep": "Drone Dorms Main Hall",
+       "early": "Stay in the middle of the group",
+       "mid": "Prepare a smoke at the doorway",
+       "late": "Plant close to the Attic side",
+       "say": "Planting by the door",
+       "alt": "finka",
+       "swap": "Give the surge when the shield moves"
+      }
+     ],
+     "basis": "The guides name Big Tower as the route to Attic and say that no plant is safe while Attic is held. The single direction plan is ours.",
+     "summary": "One road for five friends. Big Tower, Attic, doorway, plant. The gadgets are there to keep that road open.",
+     "needs": "Everyone staying together and a shield in front.",
+     "prep": "Three drones along Attic, one at White Stairs, one in Kids' Dorms.",
+     "early": "All five climb Big Tower. Gridlock leaves Trax at the bottom.",
+     "mid": "Montagne walks Attic and Ash shoots what looks at him. Thatcher turns off traps and cameras.",
+     "late": "The shield stands in the doorway. Striker smokes Dorms Main Hall and plants.",
+     "turns": [
+      {
+       "if": "Fire fills Attic",
+       "do": "Step back, wait and go again"
+      },
+      {
+       "if": "They leave Attic empty",
+       "do": "Walk fast and use the time at the doorway"
+      },
+      {
+       "if": "Someone climbs the tower behind you",
+       "do": "Gridlock holds the ladder side"
+      }
+     ],
+     "say": [
+      "Shield up, two steps, stop",
+      "Doorway is ours, smoke left"
+     ],
+     "mistakes": [
+      "Standing in a line behind Montagne",
+      "Forgetting that White Stairs opens beside the plant"
+     ],
+     "beat": "Put slow gadgets in the whole length of Attic and take the bombs' far side.",
+     "planb": "If Attic cannot be crossed, send Ash and Striker to Big Window and use Montagne as noise.",
+     "why": "A shield, a gun, a gadget finder, a back guard and a planter. Nobody needs to know the whole house.",
+     "weak": "Only one direction, so good defenders can stack it.",
+     "good": "New teams who get lost on this map.",
+     "bans": [
+      {
+       "op": "montagne",
+       "swap": "blackbeard",
+       "change": "His shield opens soft walls, but it covers fewer people behind him"
+      },
+      {
+       "op": "thatcher",
+       "swap": "iq",
+       "change": "She sees traps and must shoot them herself"
+      }
+     ]
+    },
+    {
+     "id": "oregon-kids-dorms-main-hall-d-attic-toll-booth",
+     "name": "Attic Toll Booth",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "beginner",
+     "level": 1,
+     "evidence": "ranked",
+     "refs": [
+      "alviran"
+     ],
+     "team": [
+      {
+       "op": "lesion",
+       "role": "shallow",
+       "also": "White Stairs later",
+       "gear": "Bulletproof Camera",
+       "job": "Hold Attic with mines",
+       "prep": "Three mines along Attic when ready",
+       "early": "One look down the room, then back",
+       "mid": "Out through the doorway at 1:40",
+       "late": "Hold White beside Bandit",
+       "say": "Mine at tower end, two behind",
+       "alt": "kapkan",
+       "swap": "One trap at each door, then leave earlier"
+      },
+      {
+       "op": "aruni",
+       "role": "anchor2",
+       "also": "Covers the exit",
+       "gear": "Barbed Wire",
+       "job": "Keep the Attic doorway",
+       "prep": "Gates on Attic and Armory Corridor doors",
+       "early": "Look through the gate",
+       "mid": "Trade Lesion as he leaves",
+       "late": "Long gun toward Armory",
+       "say": "Gate hit, he is at the door",
+       "alt": "melusi",
+       "swap": "Hum on the doorway instead of light"
+      },
+      {
+       "op": "bandit",
+       "role": "deny",
+       "also": "White guard",
+       "gear": "Nitro Cell",
+       "job": "Keep the Dorms wall shut",
+       "prep": "Batteries on the wall toward Master",
+       "early": "Listen in Dorms",
+       "mid": "Leave if grenades come",
+       "late": "Hold White from above",
+       "say": "Wall is live, front quiet",
+       "alt": "kaid",
+       "swap": "He can be further from the wall"
+      },
+      {
+       "op": "doc",
+       "role": "anchor",
+       "also": "Health for the team",
+       "gear": "Bulletproof Camera",
+       "job": "Hold Kids' Dorms",
+       "prep": "Sit out of Big Window's line",
+       "early": "Start a heal on whoever comes back hurt from Attic",
+       "mid": "Do not peek the window",
+       "late": "Guard the corner by the window",
+       "say": "Window has one, not looking",
+       "alt": "rook",
+       "swap": "Armour at the start instead of help later"
+      },
+      {
+       "op": "maestro",
+       "role": "intel",
+       "also": "Plant damage",
+       "gear": "Impact Grenade",
+       "job": "See both bomb rooms",
+       "prep": "Evil Eyes in Kids' Dorms and Dorms Main Hall",
+       "early": "Call drones",
+       "mid": "Open the eye only for real targets",
+       "late": "Shoot the planter through the eye",
+       "say": "He is planting at the window",
+       "alt": "echo",
+       "swap": "He stops the plant without hurting anyone"
+      }
+     ],
+     "basis": "The guide asks defenders to keep Attic useful for as long as possible. The gadgets and the fallback line are our choice.",
+     "summary": "One player holds Attic from behind slow gadgets, one covers his way out and three hold the rooms.",
+     "needs": "The Attic player leaving when he is told, not when he is dead.",
+     "prep": "Lesion mines Attic. Aruni gates its doorway. Bandit takes the Dorms wall. Doc and Maestro settle by the bombs.",
+     "early": "Lesion shoots down Attic once and steps back. Everybody else is still.",
+     "mid": "He leaves through the gate at 1:40 and joins Aruni.",
+     "late": "Maestro's camera looks at Big Window's corner, Bandit plays White and Doc stays with him.",
+     "turns": [
+      {
+       "if": "They come from the front",
+       "do": "Aruni turns to Armory Corridor and Lesion stays longer"
+      },
+      {
+       "if": "The gate is off",
+       "do": "Hold the doorway by gun until it returns"
+      },
+      {
+       "if": "The Dorms wall opens",
+       "do": "Everyone moves toward Kids' Dorms"
+      }
+     ],
+     "say": [
+      "Two mines Attic, leaving now",
+      "Gate down, hold with me"
+     ],
+     "mistakes": [
+      "Lesion going back in to finish somebody",
+      "Maestro using both eyes in Attic"
+     ],
+     "beat": "Enter through Master Bedroom with four while one player rattles Big Tower.",
+     "planb": "If the front falls first, keep Attic as your exit and retake through its doorway.",
+     "why": "Mines, a gate and a camera do the slow work, with a wall denier and health behind them.",
+     "weak": "Trophy and Master Bedroom are almost free.",
+     "good": "Attacks that always start at Big Tower.",
+     "bans": [
+      {
+       "op": "aruni",
+       "swap": "castle",
+       "change": "A panel in the doorway cannot be shot through, so Lesion needs another way home"
+      },
+      {
+       "op": "lesion",
+       "swap": "kapkan",
+       "change": "Doors only, so trap both ends of Attic"
+      }
+     ]
+    },
+    {
+     "id": "oregon-kids-dorms-main-hall-d-front-of-house",
+     "name": "Front of House",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "ranked",
+     "level": 2,
+     "evidence": "original",
+     "refs": [],
+     "team": [
+      {
+       "op": "thorn",
+       "role": "area",
+       "also": "Attic reserve",
+       "gear": "Observation Blocker",
+       "job": "Make Trophy slow",
+       "prep": "Shell in Trophy, one in Armory",
+       "early": "Hold Trophy with Jäger",
+       "mid": "Keep one shell for the corridor",
+       "late": "Shell the White side doorway",
+       "say": "Shell in Trophy, they backed out",
+       "alt": "lesion",
+       "swap": "Mines are smaller but there are more"
+      },
+      {
+       "op": "jager",
+       "role": "shallow",
+       "also": "Trades Thorn",
+       "gear": "Bulletproof Camera",
+       "job": "Protect the front group",
+       "prep": "Devices in Trophy and Armory",
+       "early": "Take the first duel, not the second",
+       "mid": "Cover the walk to Main",
+       "late": "Come up White",
+       "say": "Moving to Main, cover Armory",
+       "alt": "wamai",
+       "swap": "Magnets take longer, so start with fewer fights"
+      },
+      {
+       "op": "frost",
+       "role": "roam",
+       "also": "Behind the push",
+       "gear": "Bulletproof Camera",
+       "job": "Trap the front windows",
+       "prep": "Mats under Master windows",
+       "early": "Wait in Armory",
+       "mid": "Finish trapped players only",
+       "late": "Hold Armory if cut off",
+       "say": "Mat in Master, he is down",
+       "alt": "ela",
+       "swap": "Mines stun and do not hold him"
+      },
+      {
+       "op": "skopos",
+       "role": "flex",
+       "also": "Attic guard",
+       "gear": "Proximity Alarm",
+       "job": "Be in two places",
+       "prep": "Shells in Trophy and Dorms",
+       "early": "Use the front shell with the others",
+       "mid": "Switch when Attic makes noise",
+       "late": "Hold the Attic doorway",
+       "say": "Switching, Attic has two",
+       "alt": "alibi",
+       "swap": "Copies buy a second look and nothing more"
+      },
+      {
+       "op": "kaid",
+       "role": "anchor",
+       "also": "Kids' anchor",
+       "gear": "Barbed Wire",
+       "job": "Hold both bombs early",
+       "prep": "Claw on the Dorms wall",
+       "early": "Stay near the crawl hole",
+       "mid": "Second claw if the first dies",
+       "late": "Play the window corner",
+       "say": "Dorms wall fine, still alone",
+       "alt": "bandit",
+       "swap": "Batteries keep him in one room"
+      }
+     ],
+     "basis": "Our own plan. A current guide stresses Master Bedroom and Armory on this site, and we defend from there.",
+     "summary": "Fight in Master Bedroom, Trophy and Armory with three, and let Attic be guarded by gadgets.",
+     "needs": "Main Stairs open behind the three and a camera in Attic.",
+     "prep": "Frost and Thorn prepare the front rooms. Skopós puts one shell in Trophy. Kaid claws the Dorms wall.",
+     "early": "Jäger and Thorn trade in Trophy. Frost listens to the front windows.",
+     "mid": "At 1:30 they fall back past Armory. Skopós changes to the shell in Dorms.",
+     "late": "Kaid and Skopós own the bombs while the front group returns by White Stairs from below.",
+     "turns": [
+      {
+       "if": "Attic is entered",
+       "do": "Skopós switches and slows them alone for ten seconds"
+      },
+      {
+       "if": "The front is quiet",
+       "do": "Thorn moves to Attic"
+      },
+      {
+       "if": "They run past into Dorms",
+       "do": "Jäger and Frost shoot them in the back from Armory"
+      }
+     ],
+     "say": [
+      "Glass in Master, mat in place",
+      "Out of Armory, taking Main down"
+     ],
+     "mistakes": [
+      "All three leaving by Armory Corridor in a line",
+      "Nobody telling Kaid that Trophy is lost"
+     ],
+     "beat": "Use Big Tower with three and pin the front with one rifle.",
+     "planb": "If Main Stairs are cut, the front group uses Armory as its last room and draws people there.",
+     "why": "Two trap users for busy rooms, projectile safety, a second body and a safe wall holder.",
+     "weak": "One camera and one shell are all that Attic gets.",
+     "good": "Attacks from Street through Master Bedroom.",
+     "bans": [
+      {
+       "op": "skopos",
+       "swap": "alibi",
+       "change": "False bodies hold Attic but cannot shoot"
+      },
+      {
+       "op": "kaid",
+       "swap": "mute",
+       "change": "The wall will open later but not never"
+      }
+     ]
+    },
+    {
+     "id": "oregon-kids-dorms-main-hall-d-below-the-bunks",
+     "name": "Below the Bunks",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "coordinated",
+     "level": 3,
+     "evidence": "original",
+     "refs": [],
+     "team": [
+      {
+       "op": "valkyrie",
+       "role": "intel",
+       "also": "Dorms gun",
+       "gear": "Nitro Cell",
+       "job": "Be the eyes for Pulse",
+       "prep": "Cameras in Kids' Dorms, Attic, Trophy",
+       "early": "Watch from Dorms behind cover",
+       "mid": "Name the plant corner early",
+       "late": "Swing after the cell",
+       "say": "Plant left of the window",
+       "alt": "echo",
+       "swap": "One drone must stay over the window corner"
+      },
+      {
+       "op": "pulse",
+       "role": "shallow",
+       "also": "White guard",
+       "gear": "Nitro Cell",
+       "job": "Kill the plant from Kitchen",
+       "prep": "Learn the window corner from below",
+       "early": "Scan up and stay behind the counter",
+       "mid": "Move with the heartbeat",
+       "late": "Cell at the ceiling under the planter",
+       "say": "Heart is still, throwing",
+       "alt": "rook",
+       "swap": "He must trust Valkyrie's call completely"
+      },
+      {
+       "op": "mozzie",
+       "role": "flex",
+       "also": "Late White swing",
+       "gear": "Impact Grenade",
+       "job": "Keep Kitchen unseen",
+       "prep": "Pests at Kitchen and Security Corridor",
+       "early": "Shoot or take every drone",
+       "mid": "Hold the Dining side door",
+       "late": "Go up White on the bang",
+       "say": "Kitchen still hidden, one drone ours",
+       "alt": "mute",
+       "swap": "Jammers tell them that you are there"
+      },
+      {
+       "op": "smoke",
+       "role": "anchor",
+       "also": "Corridor stop",
+       "gear": "Proximity Alarm",
+       "job": "Hold Kids' Dorms",
+       "prep": "Alarm in Armory Corridor",
+       "early": "Stay out of the window line",
+       "mid": "One canister in the corridor",
+       "late": "Two for the plant",
+       "say": "Gas on window, five seconds",
+       "alt": "tachanka",
+       "swap": "Fire also stops your own swing"
+      },
+      {
+       "op": "azami",
+       "role": "anchor2",
+       "also": "Closes holes",
+       "gear": "Barbed Wire",
+       "job": "Hold Dorms Main Hall",
+       "prep": "Barrier near the Attic doorway",
+       "early": "Watch White from the bunks",
+       "mid": "Fill the doorway when they knock",
+       "late": "Barrier in front of the swing",
+       "say": "Attic doorway shut again",
+       "alt": "castle",
+       "swap": "A panel does it once and in prep"
+      }
+     ],
+     "basis": "Our own plan. It uses Kitchen below the dorms and White Stairs beside it, both described by current guides.",
+     "summary": "Put two players in Kitchen and answer the plant through its own floor.",
+     "needs": "A caller above who sees the plant spot and two players who stay hidden below.",
+     "prep": "Valkyrie places cameras in Kids' Dorms and Attic. Smoke and Azami keep the bombs. Mozzie hunts drones.",
+     "early": "Pulse and Mozzie sit in Kitchen and shoot only drones. The upstairs three give space slowly.",
+     "mid": "Azami closes the Attic doorway for a while. Smoke uses one canister in Armory Corridor.",
+     "late": "Pulse sends his cell under the planter, Smoke gasses and Mozzie climbs White.",
+     "turns": [
+      {
+       "if": "Attackers enter Kitchen",
+       "do": "Fight there with two and send Valkyrie's call to White"
+      },
+      {
+       "if": "The plant is in Dorms Main Hall",
+       "do": "Pulse moves toward White Stairs side"
+      },
+      {
+       "if": "They never plant early",
+       "do": "Smoke and Azami pull back and wait for the rush"
+      }
+     ],
+     "say": [
+      "Planter by window, two steps left",
+      "Cell in three, gas after, White swing"
+     ],
+     "mistakes": [
+      "Pulse shooting the floor open too soon",
+      "Valkyrie watching cameras while Attic is entered"
+     ],
+     "beat": "Clear Kitchen with two on the way in, or leave a drone beside White Stairs.",
+     "planb": "If Kitchen is lost, the pair goes down to Freezer and comes back behind the attackers.",
+     "why": "Eyes above, a sensor below, and gas with barriers to hold them where the cell can reach.",
+     "weak": "No wall denial and only three bodies on the bombs.",
+     "good": "Careful teams who plant near Big Window every round.",
+     "bans": [
+      {
+       "op": "pulse",
+       "swap": "solis",
+       "change": "She sees their gadgets through the floor but not hearts, so Valkyrie must name the exact spot"
+      },
+      {
+       "op": "valkyrie",
+       "swap": "echo",
+       "change": "Yokai sees the plant and stops it, so Pulse has more time"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": [
+    "Dining outside wall: A direct breach from the yard into the bomb room. It wins space at once but gives no cover from inside.",
+    "Small Tower: Joined to Dining Hall since the 2020 rework. The owner sees the breach from the side.",
+    "Showers: A side pocket near Dining Hall where one defender can wait for the plant.",
+    "Kids' Dorms and Dorms Main Hall floor: They lie over Kitchen. Attackers want it, and defenders should fight for it.",
+    "White Stairs and Kitchen Corridor: The two roads into Kitchen from the back. One leads up to the dorms, the other to Big Tower."
+   ],
+   "id": "oregon-kitchen-dining-hall",
+   "name": "Kitchen / Dining Hall",
+   "floor": "1F",
+   "rooms": [
+    "Kitchen",
+    "Dining Hall"
+   ],
+   "overview": "Dining Hall can be opened straight from outside, which makes this look easy for the attack. It is not, because Small Tower, Showers and the dorms above all look into the place where you want to plant. Kitchen is the stronger room and usually the last one standing.",
+   "attack": {
+    "plan": "Take Small Tower or the dorm floor first, open the Dining wall second and enter when the player in Showers has been found. Kitchen is only attacked if Dining Hall is locked.",
+    "intel": "Look for the three hidden places, which are Small Tower, Showers and the bunks above. An empty Dining Hall at the start means that all three are in use.",
+    "entry": "Junkyard is the short way to Small Tower and the Dining wall. Construction Site leads to Big Tower and Kitchen Corridor. Splitting across the two stretches the defence most.",
+    "utility": "Save explosives for whatever protects the inside of the Dining wall. Kitchen has many places for a shield, which floor shots solve better than grenades.",
+    "breach": "Open the outside wall in one piece if you can. A half open wall gives defenders a slit that is easier to hold than a door.",
+    "vertical": "From the dorms you reach most of Kitchen. Dining Hall has a roof and not a second floor above it, so do not plan on shooting down there.",
+    "flank": "White Stairs matters most. Next is the yard behind the breach team, where a runout from the front can arrive.",
+    "time": "This is a fast site. Small Tower by 2:10, wall by 1:45, plant before 0:50. If the wall is denied twice, go upstairs instead of asking for a third try.",
+    "plant": "In Dining Hall near the breach with one player outside. The Kitchen plant is good only when the floor above is yours.",
+    "post": "Everybody outside or in Small Tower. The defenders must come through the Kitchen doorway or Showers, and both can be watched from there.",
+    "switch": "If Small Tower is full of traps, leave a claymore and use the dorms. If the dorms are defended, everyone is above and the wall is open for you.",
+    "solo": "Hold the yard and the wall from outside. You stop runouts, see the plant and give your team a safe way out.",
+    "mistakes": [
+     "Entering through the new hole while Small Tower still belongs to them.",
+     "Shooting the dorm floor open over Dining Hall, where there is no dorm.",
+     "Planting beside Showers without looking inside."
+    ],
+    "counter": [
+     {
+      "if": "Kaid or Mute guards the outside wall",
+      "do": "Send Thatcher to the yard, or open a line with Maverick at the edge of the panel."
+     },
+     {
+      "if": "Two defenders hold Small Tower",
+      "do": "Attack it from the yard and from Dining side together, or lock them in and breach further along."
+     },
+     {
+      "if": "Kitchen is full of shields",
+      "do": "Take the dorms above and remove them through the floor."
+     },
+     {
+      "if": "Everybody is in the dorms above",
+      "do": "Open the wall now. They need about ten seconds to come down White."
+     }
+    ]
+   },
+   "defend": {
+    "plan": "Make Dining Hall a place attackers can reach but not use. Keep one player in Small Tower or Showers, two in Kitchen and two upstairs who come back by White Stairs.",
+    "walls": [
+     {
+      "what": "Dining outside wall",
+      "why": "It decides whether they need Small Tower and the doors at all.",
+      "who": "The denial player and the Dining anchor"
+     },
+     {
+      "what": "Kitchen side of Dining Hall",
+      "why": "After Dining Hall is lost it becomes the edge of your site.",
+      "who": "The Kitchen anchor"
+     },
+     {
+      "what": "Kitchen wall toward Security Corridor",
+      "why": "It protects the road from White Stairs.",
+      "who": "The roamer before going up"
+     }
+    ],
+    "openings": "One line from Showers or Kitchen to the plant spot, and one hole between the bomb rooms. Do not open the corner that the breach can see.",
+    "hatches": "Check the floor hatches that lead to the basement and the ceiling hatch on the Kitchen side. An open floor hatch is also your way out.",
+    "vertical": "Hold the dorms for the first minute. Later, a player in Freezer or Pillar can hear and disturb feet in Kitchen from below.",
+    "intel": "A camera facing the yard near the Dining wall and one in the dorms. Together they show the two plans that nearly everyone uses.",
+    "deny": "The outside wall is worth your batteries, claws or jammers. If it falls, the attackers have saved a whole minute.",
+    "area": "Fire or shells just inside the breach. Mines at the Small Tower doorway and a canister for the plant.",
+    "roam": "Dorms, Trophy and Big Tower. The task is to delay the floor team, and the way back is White Stairs or Kitchen Corridor.",
+    "anchor": "The Kitchen anchor avoids places under the dorms and sees the doorway to Dining Hall. The second anchor sits in Showers with sound only.",
+    "late": "Under 0:30 push from Kitchen and Showers at once. The attackers outside need a clean line, so make them look at two exits.",
+    "retake": "Small Tower or Showers must be part of it. Coming only through the Kitchen doorway gives the player outside an easy shot.",
+    "solo": "Hide in Showers with a slow gadget and wait. It sounds dull, and it stops more Dining Hall plants than a roam in the attic.",
+    "mistakes": [
+     "Fighting at the outside wall after it has opened.",
+     "Leaving Small Tower empty from the first second.",
+     "Two anchors standing under Kids' Dorms with no idea who is above."
+    ],
+    "adapt": [
+     {
+      "if": "They open the wall at once",
+      "do": "Leave Dining Hall, hold its doorways and count how many really come in."
+     },
+     {
+      "if": "They go to the dorms",
+      "do": "Bring one player down to Kitchen and send another behind them by Armory Corridor."
+     },
+     {
+      "if": "Small Tower is lost",
+      "do": "Close its doorway to Dining Hall with fire or a panel and use Showers."
+     },
+     {
+      "if": "They wait outside",
+      "do": "Stay hidden. Runouts here meet guns from the yard and from the tower."
+     }
+    ]
+   },
+   "ops": {
+    "attack": [
+     {
+      "op": "thermite",
+      "why": "The outside wall opens as one wide door."
+     },
+     {
+      "op": "sledge",
+      "why": "Goes from Small Tower to the dorms and has an answer for shields in both."
+     },
+     {
+      "op": "kali",
+      "why": "Breaks denial behind the outside wall and holds the yard line."
+     },
+     {
+      "op": "buck",
+      "why": "The dorm floor over Kitchen is the quickest way to move an anchor."
+     },
+     {
+      "op": "gridlock",
+      "why": "Trax in Showers and at White Stairs turn the retake loud."
+     },
+     {
+      "op": "osa",
+      "why": "A clear shield in the breach covers the planter from the side of Small Tower."
+     }
+    ],
+    "defend": [
+     {
+      "op": "bandit",
+      "why": "The yard wall can be tricked from inside Dining Hall while Showers gives a way out."
+     },
+     {
+      "op": "frost",
+      "why": "Mats wait well in Small Tower and behind the breach."
+     },
+     {
+      "op": "caveira",
+      "why": "Dorms, Trophy and White Stairs give her a loop around the floor team."
+     },
+     {
+      "op": "goyo",
+      "why": "Fire on the inside of the breach stops the first two attackers."
+     },
+     {
+      "op": "maestro",
+      "why": "An Evil Eye in Dining Hall watches the plant after the room is empty."
+     },
+     {
+      "op": "tubarao",
+      "why": "Freezing the charge on the wall buys the seconds a roamer needs."
+     }
+    ]
+   },
+   "audio": [
+    {
+     "hear": "Boots on gravel outside Dining Hall, then a hard thump",
+     "means": "A charge is on the outside wall",
+     "do": "Trick or freeze it if you are ready, else step out of its line."
+    },
+    {
+     "hear": "A door or barricade breaking in the west",
+     "means": "Small Tower is being entered",
+     "do": "The Showers player stays quiet, and Kitchen looks at the Dining doorway."
+    },
+    {
+     "hear": "Floor cracking over the stoves",
+     "means": "The dorm team has begun",
+     "do": "Leave the open middle of Kitchen and call the hole by the nearest furniture."
+    },
+    {
+     "hear": "Steps coming down White Stairs in a hurry",
+     "means": "Either your roamers, or attackers who won upstairs",
+     "do": "Ask for a name before you turn your back on Dining Hall."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What did the rework put in place of the old outside door into Dining Hall?",
+     "options": [
+      "A hatch to the basement",
+      "A second window above the stage",
+      "A connection between Dining Hall and Small Tower",
+      "A staircase to Trophy"
+     ],
+     "right": 2,
+     "why": "Small Tower now feeds straight into Dining Hall. A breach team that ignores it can be shot from the side."
+    },
+    {
+     "q": "You want to shoot down at the anchor from above. For which bomb room does that work?",
+     "options": [
+      "Dining Hall, from Small Tower roof",
+      "Kitchen, from the dorms",
+      "Both rooms equally",
+      "Neither, because the floors are solid"
+     ],
+     "right": 1,
+     "why": "The dorms are above the kitchen side. Dining Hall has a roof over it, so it needs the wall or the doors."
+    },
+    {
+     "q": "The outside wall is open, Dining Hall is quiet and the camera shows nobody. Where is the most common hidden gun?",
+     "options": [
+      "Showers",
+      "Garage",
+      "Watch Tower",
+      "Bunker"
+     ],
+     "right": 0,
+     "why": "Showers sit beside the room and hear everything. A silent player there waits for the defuser."
+    },
+    {
+     "q": "Which pair of routes brings defenders back into Kitchen from the rest of the house?",
+     "options": [
+      "Bunker and Tower Stairs",
+      "Big Window and Garage",
+      "Laundry Stairs and Main Stairs",
+      "White Stairs and Kitchen Corridor"
+     ],
+     "right": 3,
+     "why": "White Stairs come from the dorms, and Kitchen Corridor comes from Big Tower. Attackers who plant should block at least one."
+    }
+   ],
+   "sense": [
+    {
+     "side": "attack",
+     "state": "1:30 left, five against five. Your wall charge is ready and denial is gone. A drone saw one defender in Small Tower and lost sight of him. Two were heard in the dorms.",
+     "ask": "When do you open the wall?",
+     "options": [
+      {
+       "do": "Now, and send two at Small Tower in the same moment",
+       "good": "The upstairs pair is far, and the side gun has his own problem",
+       "bad": "One defender may still be in Showers",
+       "mark": 3
+      },
+      {
+       "do": "Clear Small Tower first, then open",
+       "good": "A much safer breach",
+       "bad": "Twenty seconds later, both upstairs players are home",
+       "mark": 2
+      },
+      {
+       "do": "Go up to the dorms and fight the two there",
+       "good": "Removes their roamers",
+       "bad": "A fair fight on their ground with an open choice left unused",
+       "mark": 1
+      },
+      {
+       "do": "Open the wall and wait for them to look",
+       "good": "Easy shots if they are careless",
+       "bad": "They leave Dining Hall and lose nothing",
+       "mark": 1
+      }
+     ],
+     "more": "Whether the player from Small Tower went to Showers.",
+     "flip": "If the upstairs pair is heard on White Stairs, clear Small Tower first and wait for the next calm moment."
+    },
+    {
+     "side": "defend",
+     "state": "0:45 left, three against four. The attackers planted nothing yet. Dining wall is open. You are in Showers, one friend is in Kitchen and one is coming down White Stairs.",
+     "ask": "What is your next move?",
+     "options": [
+      {
+       "do": "Stay silent and let the planter start, then swing with Kitchen",
+       "good": "The best time is when one attacker holds the defuser",
+       "bad": "You depend on hearing it over the noise",
+       "mark": 3
+      },
+      {
+       "do": "Throw your last impact grenade at the entrance now",
+       "good": "May hurt or push them back a few seconds",
+       "bad": "Tells everyone where you are",
+       "mark": 2
+      },
+      {
+       "do": "Leave Showers and join Kitchen",
+       "good": "Three together can trade",
+       "bad": "All three now stand behind one doorway",
+       "mark": 1
+      },
+      {
+       "do": "Go through Small Tower to the yard",
+       "good": "Could reach their backs",
+       "bad": "Two guns outside are watching for that",
+       "mark": 1
+      }
+     ],
+     "more": "How many stand in Dining Hall and how many stay in the yard.",
+     "flip": "If only one attacker is inside the room, swing now and do not wait for the plant."
+    }
+   ],
+   "strategies": [
+    {
+     "id": "oregon-kitchen-dining-hall-a-dining-wall",
+     "name": "Dining Wall",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "beginner",
+     "level": 1,
+     "evidence": "ranked",
+     "refs": [
+      "stratbook"
+     ],
+     "team": [
+      {
+       "op": "sledge",
+       "role": "entry",
+       "also": "Showers guard",
+       "gear": "Frag Grenade",
+       "job": "Win Small Tower",
+       "prep": "Drone Small Tower",
+       "early": "Enter it from the yard",
+       "mid": "Frag Showers if somebody is there",
+       "late": "Look at Showers until the end",
+       "say": "Tower is ours, one in Showers",
+       "alt": "buck",
+       "swap": "No frag, so use a stun and shoot the wall"
+      },
+      {
+       "op": "finka",
+       "role": "second",
+       "also": "Planter",
+       "gear": "Smoke Grenade",
+       "job": "Trade Sledge and plant",
+       "prep": "Drone Showers",
+       "early": "Follow Sledge",
+       "mid": "Surge when the wall opens",
+       "late": "Smoke Showers and plant",
+       "say": "Planting, two smokes gone",
+       "alt": "striker",
+       "swap": "No surge, but she can bring other grenades"
+      },
+      {
+       "op": "thermite",
+       "role": "breach",
+       "also": "Yard gun",
+       "gear": "Stun Grenade",
+       "job": "Open the outside wall",
+       "prep": "Drone the wall base",
+       "early": "Wait behind cover in the yard",
+       "mid": "Place in the middle of the wall",
+       "late": "Hold the hole from far away",
+       "say": "Three seconds, step back",
+       "alt": "ace",
+       "swap": "Throw from the yard and stay there"
+      },
+      {
+       "op": "thatcher",
+       "role": "clear",
+       "also": "Yard gun two",
+       "gear": "Claymore",
+       "job": "Turn off wall denial",
+       "prep": "Drone the inside of the wall for denial",
+       "early": "Watch upper windows",
+       "mid": "Blast and count out loud",
+       "late": "Scan the room for a camera",
+       "say": "Off for a few seconds, now",
+       "alt": "kali",
+       "swap": "One lance through the wall ends it for good"
+      },
+      {
+       "op": "nomad",
+       "role": "flank",
+       "also": "Runout guard",
+       "gear": "Stun Grenade",
+       "job": "Block the Kitchen side",
+       "prep": "Drone the front yard",
+       "early": "Airjab the runout path",
+       "mid": "Shoot an Airjab at the Kitchen doorway",
+       "late": "Stay in Small Tower",
+       "say": "Kitchen doorway blocked",
+       "alt": "gridlock",
+       "swap": "More area, and no throw"
+      }
+     ],
+     "basis": "The guide calls the outside Dining wall the direct route and warns that Small Tower, Showers and the floor above still cover the room. The five and the steps are ours.",
+     "summary": "Open the big wall, but only after one player has taken Small Tower. Then smoke Showers and plant by the hole.",
+     "needs": "Small Tower cleared and one player who stays in the yard.",
+     "prep": "Drones in Small Tower, Showers and at the inside of the wall.",
+     "early": "Sledge and Finka take Small Tower. Thermite, Thatcher and Nomad wait in the yard.",
+     "mid": "Thatcher scans the wall, Thermite opens it. Nomad blocks the doorway to Kitchen from the tower side.",
+     "late": "Finka smokes Showers and plants. Sledge watches Showers and the others hold from outside.",
+     "turns": [
+      {
+       "if": "Small Tower is full of mats and mines",
+       "do": "Thatcher leaves the wall and helps there"
+      },
+      {
+       "if": "Nobody defends Dining Hall",
+       "do": "Plant at once and guard the Kitchen doorway"
+      },
+      {
+       "if": "A runout comes from the front",
+       "do": "Nomad turns and the rest carry on"
+      }
+     ],
+     "say": [
+      "Small Tower clear, open it",
+      "Smoke on Showers, plant by the wall"
+     ],
+     "mistakes": [
+      "Going through the hole before Small Tower answers",
+      "Everyone standing in the same line outside"
+     ],
+     "beat": "Hold Small Tower with two in the first minute and keep gas for the wall.",
+     "planb": "If the wall is lost, plant from Small Tower's doorway with the last smoke.",
+     "why": "One room clearer, one health and smoke player, a breacher, his helper and one guard.",
+     "weak": "Nothing is done about the dorms or White Stairs until late.",
+     "good": "Defences that go upstairs with three players.",
+     "bans": [
+      {
+       "op": "thermite",
+       "swap": "ace",
+       "change": "His charge can be thrown from across the yard, so nobody needs to walk close"
+      },
+      {
+       "op": "nomad",
+       "swap": "gridlock",
+       "change": "Trax in the Kitchen doorway slow the retake"
+      }
+     ]
+    },
+    {
+     "id": "oregon-kitchen-dining-hall-a-dorm-floor",
+     "name": "Dorm Floor",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "ranked",
+     "level": 2,
+     "evidence": "original",
+     "refs": [],
+     "team": [
+      {
+       "op": "buck",
+       "role": "vertical",
+       "also": "Kitchen gun from above",
+       "gear": "Stun Grenade",
+       "job": "Open the floor over Kitchen",
+       "prep": "Drone Kids' Dorms",
+       "early": "Clear the front with Jackal",
+       "mid": "Cut lines over the counters",
+       "late": "Hold the Dining doorway from above",
+       "say": "Three lines open, he went left",
+       "alt": "sledge",
+       "swap": "Holes are round and wide, so avoid standing near"
+      },
+      {
+       "op": "jackal",
+       "role": "entry",
+       "also": "Holds White",
+       "gear": "Claymore",
+       "job": "Lead through Trophy to Dorms",
+       "prep": "Drone Trophy",
+       "early": "Scan and clear the front",
+       "mid": "Hold the top of White",
+       "late": "Come down when Kitchen is entered",
+       "say": "White top is ours",
+       "alt": "nokk",
+       "swap": "She must listen instead of scanning"
+      },
+      {
+       "op": "zofia",
+       "role": "second",
+       "also": "Attic gun",
+       "gear": "Claymore",
+       "job": "Trade and hold the Attic side",
+       "prep": "Drone Attic",
+       "early": "Concussion into Armory",
+       "mid": "Keep the Attic doorway",
+       "late": "Throw a round down a hole",
+       "say": "Attic doorway quiet",
+       "alt": "ash",
+       "swap": "No concussion, but a faster first fight"
+      },
+      {
+       "op": "capitao",
+       "role": "support",
+       "also": "Planter",
+       "gear": "Impact EMP Grenade",
+       "job": "Hold the corridor and plant",
+       "prep": "Drone Kitchen Corridor",
+       "early": "Stay in Big Tower with Lion",
+       "mid": "Fire at the corner that Buck names",
+       "late": "Smoke the corridor side and plant",
+       "say": "Corner burning, walking in",
+       "alt": "ying",
+       "swap": "Candelas go first, then a smoke"
+      },
+      {
+       "op": "lion",
+       "role": "intel",
+       "also": "Corridor guard",
+       "gear": "Stun Grenade",
+       "job": "Scan for the final entry",
+       "prep": "Drone Security Corridor",
+       "early": "Hold Big Tower",
+       "mid": "Tell Buck who moves",
+       "late": "Scan, then trade Capitão",
+       "say": "Scan running, he is still",
+       "alt": "iana",
+       "swap": "Send the hologram into Kitchen first"
+      }
+     ],
+     "basis": "Our own plan. Guides describe pressure from above on this site, and the order is our choice.",
+     "summary": "Take the dorms like a bomb site, then remove Kitchen from above and plant there.",
+     "needs": "Attic or Master Bedroom gained quickly and White Stairs under your control.",
+     "prep": "Drones in Dorms, Kids' Dorms and White Stairs. One waits in Kitchen.",
+     "early": "Buck, Jackal and Zofia enter by Master Bedroom. Capitão and Lion stay at Kitchen Corridor.",
+     "mid": "Buck opens the floor over the stoves. Jackal keeps White Stairs. Zofia looks at Attic.",
+     "late": "Capitão burns the last corner, Lion scans and both enter Kitchen by the corridor to plant.",
+     "turns": [
+      {
+       "if": "The dorms are held by three",
+       "do": "Zofia and Buck stop there, and Capitão tests an almost empty Kitchen"
+      },
+      {
+       "if": "Defenders leave Kitchen",
+       "do": "Plant while Buck covers the doorway from above"
+      },
+      {
+       "if": "White Stairs are lost",
+       "do": "Jackal falls back into the dorms and keeps shooting down"
+      }
+     ],
+     "say": [
+      "Floor open over stoves, one in the corner",
+      "Burn corner, walk corridor"
+     ],
+     "mistakes": [
+      "Opening floor before White Stairs is safe",
+      "The corridor pair pushing without the call"
+     ],
+     "beat": "Hold White Stairs with a slow gadget and fight for the dorms with Main Stairs behind you.",
+     "planb": "Use the open floor as a gun and plant in Dining Hall through Small Tower.",
+     "why": "Two strong room takers, a floor opener, fire and a scan for the last rush.",
+     "weak": "No hard breach at all, so reinforced ways stay shut.",
+     "good": "Kitchen setups with shields and barriers.",
+     "bans": [
+      {
+       "op": "buck",
+       "swap": "sledge",
+       "change": "Fewer holes, so place them after a drone"
+      },
+      {
+       "op": "capitao",
+       "swap": "ying",
+       "change": "Candelas move them for two seconds only"
+      }
+     ]
+    },
+    {
+     "id": "oregon-kitchen-dining-hall-a-small-tower-swing",
+     "name": "Small Tower Swing",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "coordinated",
+     "level": 3,
+     "evidence": "original",
+     "refs": [],
+     "team": [
+      {
+       "op": "maverick",
+       "role": "breach",
+       "also": "Second gun outside",
+       "gear": "Frag Grenade",
+       "job": "Quiet line in the outside wall",
+       "prep": "Drone the wall base",
+       "early": "Cut at the edge, knee high",
+       "mid": "Wait at the line without shooting",
+       "late": "Shoot whoever turns to Ace",
+       "say": "Line ready, holding",
+       "alt": "hibana",
+       "swap": "Pellets are loud, so join Ace's count"
+      },
+      {
+       "op": "ace",
+       "role": "second",
+       "also": "Planter",
+       "gear": "Claymore",
+       "job": "Open the main hole",
+       "prep": "Drone Dining Hall",
+       "early": "Claymore for the runout",
+       "mid": "Throw on Kali's shot",
+       "late": "Enter and plant behind Osa",
+       "say": "Wall going, two seconds",
+       "alt": "thermite",
+       "swap": "Stand closer and trust Kali"
+      },
+      {
+       "op": "kali",
+       "role": "clear",
+       "also": "Yard long gun",
+       "gear": "Smoke Grenade",
+       "job": "Break the denial",
+       "prep": "Mark the denial",
+       "early": "Watch upper windows with the scope",
+       "mid": "Lance on the count",
+       "late": "Smoke Showers",
+       "say": "Lance out, wall is clean",
+       "alt": "thatcher",
+       "swap": "Switches off, so Ace must throw at once"
+      },
+      {
+       "op": "osa",
+       "role": "support",
+       "also": "Tower guard",
+       "gear": "Impact EMP Grenade",
+       "job": "Hold the tower doorway",
+       "prep": "Drone Small Tower",
+       "early": "Clear it slowly",
+       "mid": "Shield in the doorway to Dining Hall",
+       "late": "Second shield toward Showers",
+       "say": "Shield on Showers side",
+       "alt": "rauora",
+       "swap": "Panels close the whole doorway instead"
+      },
+      {
+       "op": "amaru",
+       "role": "flank",
+       "also": "White guard",
+       "gear": "Stun Grenade",
+       "job": "Stop the way down from the dorms",
+       "prep": "Drone Kids' Dorms",
+       "early": "Wait below a dorm window",
+       "mid": "Hook in when the wall opens",
+       "late": "Hold White Stairs",
+       "say": "In dorms, nobody on White",
+       "alt": "nokk",
+       "swap": "She walks up quietly, so she starts earlier"
+      }
+     ],
+     "basis": "Our own plan. It relies on the official connection from Small Tower to Dining Hall and nothing else.",
+     "summary": "Three openings in one breath. The yard wall, the Small Tower doorway and a quiet cut near Kitchen.",
+     "needs": "A shared count and a defender who still believes the wall is the plan.",
+     "prep": "Look for the player in Showers and mark gadgets by the wall.",
+     "early": "Maverick starts a cut near the edge of the yard wall. Ace, Kali and Amaru wait. Osa is in Small Tower.",
+     "mid": "Kali breaks the denial. Osa puts a shield in the tower doorway and makes noise there.",
+     "late": "Ace opens the wall as Amaru goes in by a window on the dorm side and Maverick shoots through his line.",
+     "turns": [
+      {
+       "if": "Showers is occupied",
+       "do": "Osa turns her shield to it and Amaru waits"
+      },
+      {
+       "if": "Denial is on the whole wall",
+       "do": "Use Maverick's line for guns and enter by the tower"
+      },
+      {
+       "if": "The dorms are empty",
+       "do": "Amaru holds White Stairs for the plant"
+      }
+     ],
+     "say": [
+      "Lance, wall, hook, in that order",
+      "Shield at tower door, plant behind it"
+     ],
+     "mistakes": [
+      "Amaru going before the wall has opened",
+      "Maverick finishing too early and showing the line"
+     ],
+     "beat": "Spread five players into five rooms, since every opening then meets one gun and one trade.",
+     "planb": "Hold the wall and the tower and starve them, then plant behind Osa's second shield at 0:30.",
+     "why": "Three breaching styles at once, a long gun and a movable cover.",
+     "weak": "Very little to stop a flank from Showers or the front.",
+     "good": "One denial player with four helpers around the wall.",
+     "bans": [
+      {
+       "op": "ace",
+       "swap": "thermite",
+       "change": "He must place by hand while Osa's noise holds their eyes"
+      },
+      {
+       "op": "amaru",
+       "swap": "blitz",
+       "change": "He enters by Small Tower with Osa in place of the window"
+      }
+     ]
+    },
+    {
+     "id": "oregon-kitchen-dining-hall-d-small-tower-stays",
+     "name": "Small Tower Stays",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "ranked",
+     "level": 2,
+     "evidence": "ranked",
+     "refs": [
+      "stratbook"
+     ],
+     "team": [
+      {
+       "op": "ela",
+       "role": "shallow",
+       "also": "Showers gun",
+       "gear": "Impact Grenade",
+       "job": "Hold Small Tower, then Showers",
+       "prep": "Mines on the tower door and its Dining side",
+       "early": "Stay above the entry and wait",
+       "mid": "Move to Showers on the second mine",
+       "late": "Swing when the plant sounds",
+       "say": "Mine tower, moving Showers",
+       "alt": "frost",
+       "swap": "Mats give no stun but keep one player there"
+      },
+      {
+       "op": "wamai",
+       "role": "projectile",
+       "also": "Tower trade",
+       "gear": "Proximity Alarm",
+       "job": "Protect claws and fires",
+       "prep": "Magnet near the wall",
+       "early": "Trade Ela from Dining Hall",
+       "mid": "New magnet near Showers",
+       "late": "Hold the Kitchen doorway",
+       "say": "Frag gone, wall fine",
+       "alt": "jager",
+       "swap": "Devices work at once but can be shot"
+      },
+      {
+       "op": "goyo",
+       "role": "area",
+       "also": "Dining anchor",
+       "gear": "Bulletproof Camera",
+       "job": "Burn the breach",
+       "prep": "One canister left, one right of the wall",
+       "early": "Stay off the wall line",
+       "mid": "First fire when two step in",
+       "late": "Second fire on the plant",
+       "say": "Left fire on",
+       "alt": "thorn",
+       "swap": "Shells also cover both sides, but start by themselves"
+      },
+      {
+       "op": "kaid",
+       "role": "deny",
+       "also": "Kitchen anchor",
+       "gear": "Barbed Wire",
+       "job": "Keep the outside wall shut",
+       "prep": "Claw high on the wall",
+       "early": "Watch from Kitchen's doorway",
+       "mid": "Replace the claw once",
+       "late": "Hold Kitchen",
+       "say": "Claw two is up",
+       "alt": "bandit",
+       "swap": "Trick the wall, then leave by Showers"
+      },
+      {
+       "op": "valkyrie",
+       "role": "intel",
+       "also": "White guard",
+       "gear": "Nitro Cell",
+       "job": "Tell yard and dorms apart",
+       "prep": "Cameras in yard, Dorms, Small Tower",
+       "early": "Count people outside",
+       "mid": "Hold White from Kitchen",
+       "late": "Nitro Cell in Dining Hall",
+       "say": "Three yard, two going up",
+       "alt": "maestro",
+       "swap": "Eyes inside only, so sound must tell you about the yard"
+      }
+     ],
+     "basis": "The guide says defenders extend into Small Tower and Showers to keep crossfires on the plant. The operators and fallback are ours.",
+     "summary": "Two players keep Small Tower and Showers all round. Three keep Kitchen and the way back.",
+     "needs": "A safe crossing between the tower and Showers and someone who counts the yard.",
+     "prep": "Kaid claws the outside wall. Goyo hides fires by it. Wamai protects both.",
+     "early": "Ela and Wamai hold Small Tower. Valkyrie watches the yard from Kitchen.",
+     "mid": "Ela falls back to Showers when the tower opens. Goyo burns the inside of the breach.",
+     "late": "Ela, Goyo and Kaid swing from three doors after the last fire.",
+     "turns": [
+      {
+       "if": "Nobody touches the tower",
+       "do": "Ela stays, because she sees the breach from the side"
+      },
+      {
+       "if": "They take the dorms",
+       "do": "Valkyrie leaves Kitchen for White Stairs"
+      },
+      {
+       "if": "Both fires are used",
+       "do": "Wamai and Kaid keep the doorway to Kitchen"
+      }
+     ],
+     "say": [
+      "Tower two, going Showers",
+      "Breach on fire, wait, now swing"
+     ],
+     "mistakes": [
+      "Ela trying to win the tower alone at 2:30",
+      "Goyo burning the wall before it opens"
+     ],
+     "beat": "Attack from the dorms and White Stairs, where this setup has one player.",
+     "planb": "With the tower and Showers lost, all go to Kitchen and use the doorway as the only door.",
+     "why": "Stun mines and fire near the breach, magnets and claws to keep it closed, and cameras for the yard.",
+     "weak": "The floor above is nearly empty.",
+     "good": "Yard attacks with one breacher.",
+     "bans": [
+      {
+       "op": "kaid",
+       "swap": "mute",
+       "change": "Jammers sit low and lose to a drone from below"
+      },
+      {
+       "op": "goyo",
+       "swap": "smoke",
+       "change": "Gas is thrown late, so somebody must live in Showers"
+      }
+     ]
+    },
+    {
+     "id": "oregon-kitchen-dining-hall-d-above-the-stove",
+     "name": "Above the Stove",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "aggressive",
+     "level": 2,
+     "evidence": "original",
+     "refs": [],
+     "team": [
+      {
+       "op": "caveira",
+       "role": "roam",
+       "also": "Stair ambush",
+       "gear": "Impact Grenade",
+       "job": "Stalk the dorm team",
+       "prep": "Learn the hole from Kids' to Dorms",
+       "early": "Hide in Trophy with no sound",
+       "mid": "Take the last player in the line",
+       "late": "Come down White behind them",
+       "say": "One left behind in Armory",
+       "alt": "vigil",
+       "swap": "Use his cloak on drones and keep moving"
+      },
+      {
+       "op": "alibi",
+       "role": "shallow",
+       "also": "White guard",
+       "gear": "Proximity Alarm",
+       "job": "Confuse the dorms",
+       "prep": "Copies near beds and at Attic doorway",
+       "early": "Wait for a ping",
+       "mid": "Fall back down White",
+       "late": "Hold Security Corridor",
+       "say": "Copy pinged one at beds",
+       "alt": "melusi",
+       "swap": "Banshees slow them and give a sound"
+      },
+      {
+       "op": "mute",
+       "role": "deny",
+       "also": "Dining gun",
+       "gear": "Nitro Cell",
+       "job": "Slow the outside wall",
+       "prep": "Jam the wall and Small Tower",
+       "early": "Hold Dining Hall from the doorway",
+       "mid": "Move to Kitchen when the wall opens",
+       "late": "Nitro Cell at the plant",
+       "say": "Wall jammed, one drone out",
+       "alt": "kaid",
+       "swap": "Claw it and stand far away"
+      },
+      {
+       "op": "warden",
+       "role": "anchor2",
+       "also": "Smoke gun",
+       "gear": "Deployable Shield",
+       "job": "Hold the doorway to Dining Hall",
+       "prep": "Shield facing the breach",
+       "early": "Keep the glasses off",
+       "mid": "Glasses when smoke lands",
+       "late": "Shoot the planter in smoke",
+       "say": "Glasses on, planter left",
+       "alt": "mira",
+       "swap": "A window sees the room until smoke covers it"
+      },
+      {
+       "op": "smoke",
+       "role": "anchor",
+       "also": "Plant stop",
+       "gear": "Barbed Wire",
+       "job": "Hold Kitchen and gas Dining Hall",
+       "prep": "Wire the doorway",
+       "early": "Move whenever steps stop above",
+       "mid": "One canister at Small Tower",
+       "late": "Two on the plant",
+       "say": "Gas on breach, eight seconds",
+       "alt": "goyo",
+       "swap": "Choose the fire spot by the wall in prep"
+      }
+     ],
+     "basis": "Our own plan. Nothing here is claimed from a match or a guide.",
+     "summary": "Own the dorms and White Stairs for as long as possible, because the floor team is the only one that can hurt Kitchen.",
+     "needs": "Two duelists upstairs who trade and one alarm in Armory Corridor.",
+     "prep": "Open a view between Dorms and Kids' Dorms. Mute guards the yard wall. Warden and Smoke stay low.",
+     "early": "Caveira hides near Trophy. Alibi puts copies in the dorms and holds Attic's doorway.",
+     "mid": "Alibi goes down White at 1:20. Caveira goes on alone.",
+     "late": "Smoke gasses the Dining plant, Warden looks through smoke and Caveira arrives from the stairs.",
+     "turns": [
+      {
+       "if": "The dorms are ignored",
+       "do": "Alibi comes down and Caveira waits near White Stairs for the plant"
+      },
+      {
+       "if": "Two chase Caveira",
+       "do": "She leads them to Attic and away"
+      },
+      {
+       "if": "The wall opens before 1:45",
+       "do": "Everybody comes home now"
+      }
+     ],
+     "say": [
+      "They shot a copy in dorms, two there",
+      "Wall open, coming down White"
+     ],
+     "mistakes": [
+      "Alibi and Caveira in the same room",
+      "Smoke gassing the hole with no one in it"
+     ],
+     "beat": "Bring drones for the dorms and trap both stairs so the pair cannot come back.",
+     "planb": "If the upstairs pair falls, Kitchen closes itself and plays only sound and gas.",
+     "why": "Two who make the upstairs unpleasant, then smoke, glasses and jammers for the last stand.",
+     "weak": "If upstairs is lost early, three players have two bombs.",
+     "good": "Vertical teams with Buck, Sledge or Ram.",
+     "bans": [
+      {
+       "op": "caveira",
+       "swap": "vigil",
+       "change": "No silence, but drones do not find him"
+      },
+      {
+       "op": "smoke",
+       "swap": "tachanka",
+       "change": "Fire in Dining Hall blocks your own swing"
+      }
+     ]
+    },
+    {
+     "id": "oregon-kitchen-dining-hall-d-empty-dining",
+     "name": "Empty Dining",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "beginner",
+     "level": 1,
+     "evidence": "original",
+     "refs": [],
+     "team": [
+      {
+       "op": "castle",
+       "role": "support",
+       "also": "Door opener",
+       "gear": "Bulletproof Camera",
+       "job": "Close Dining Hall's inner doors",
+       "prep": "Panels on the two Kitchen side doorways",
+       "early": "Stay behind the first one",
+       "mid": "Listen to the room",
+       "late": "Take the panel down on the count",
+       "say": "Panel open in three",
+       "alt": "aruni",
+       "swap": "Gates instead of panels, so stay further back"
+      },
+      {
+       "op": "azami",
+       "role": "anchor2",
+       "also": "Swing cover",
+       "gear": "Barbed Wire",
+       "job": "Shape the third exit",
+       "prep": "Barrier in the Showers doorway",
+       "early": "Watch Showers from the side",
+       "mid": "Barrier against floor shots",
+       "late": "Barrier in front of Rook's path",
+       "say": "Cover is up, go left of it",
+       "alt": "thunderbird",
+       "swap": "Healing after the swing, with no cover before it"
+      },
+      {
+       "op": "rook",
+       "role": "anchor",
+       "also": "First swing",
+       "gear": "Impact Grenade",
+       "job": "Health and the first fight",
+       "prep": "Armour down in Kitchen",
+       "early": "Avoid the space under the dorms",
+       "mid": "Stay beside Castle",
+       "late": "Impact through the wall and swing",
+       "say": "Swinging right, trade me",
+       "alt": "doc",
+       "swap": "He helps after the fight and not before"
+      },
+      {
+       "op": "kapkan",
+       "role": "area",
+       "also": "Small Tower ear",
+       "gear": "Barbed Wire",
+       "job": "Guard Small Tower and White",
+       "prep": "Traps on tower doors and one on White",
+       "early": "Wait near Showers",
+       "mid": "New trap where they passed",
+       "late": "Enter from the tower side",
+       "say": "Tower trap went off",
+       "alt": "lesion",
+       "swap": "Mines in open floor, not on doors"
+      },
+      {
+       "op": "solis",
+       "role": "intel",
+       "also": "White guard",
+       "gear": "Proximity Alarm",
+       "job": "Count gadgets in the yard",
+       "prep": "Hold a safe spot near Security Corridor",
+       "early": "Scan the yard side",
+       "mid": "Call charges and drones",
+       "late": "Leave the gadget and use the gun",
+       "say": "Two drones, one charge at wall",
+       "alt": "pulse",
+       "swap": "He must stand closer to count"
+      }
+     ],
+     "basis": "Our own simple plan for groups that lose fights at the wall.",
+     "summary": "Give them the room and keep all its exits. Five players look into Dining Hall and nobody stands in it.",
+     "needs": "Patience. No shot is fired at the breach itself.",
+     "prep": "Panels on two doorways, barriers at the third. Traps in Small Tower.",
+     "early": "Castle, Rook and Azami stay in Kitchen. Kapkan hears the tower. Solis reads gadgets in the yard.",
+     "mid": "The wall opens and nobody reacts. Solis says how many gadgets come in.",
+     "late": "When they plant, Castle opens his own way, Azami covers it and Rook goes first.",
+     "turns": [
+      {
+       "if": "They pass Dining Hall and attack Kitchen",
+       "do": "Fight at the panels, where they have no cover"
+      },
+      {
+       "if": "They use the dorms",
+       "do": "Solis and Kapkan take White Stairs"
+      },
+      {
+       "if": "They plant deep",
+       "do": "Kapkan goes through Small Tower"
+      }
+     ],
+     "say": [
+      "Let them in, two inside, wait",
+      "Panel down, Rook first"
+     ],
+     "mistakes": [
+      "Peeking the breach because it looks easy",
+      "Taking down a panel before the plant starts"
+     ],
+     "beat": "Do not plant. Use the time to clear the dorms and drop the floor of Kitchen.",
+     "planb": "If two panels are lost early, leave Dining Hall fully and defend only Kitchen.",
+     "why": "Panels, barriers and traps hide everybody until one shared moment.",
+     "weak": "The attackers choose when that moment comes.",
+     "good": "Quick plants by teams with little information.",
+     "bans": [
+      {
+       "op": "castle",
+       "swap": "aruni",
+       "change": "Gates let you see and shoot, but drones enter"
+      },
+      {
+       "op": "solis",
+       "swap": "pulse",
+       "change": "He reads bodies in the room and not their gear"
+      }
+     ]
+    },
+    {
+     "id": "oregon-kitchen-dining-hall-d-three-bells",
+     "name": "Three Bells",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "coordinated",
+     "level": 3,
+     "evidence": "original",
+     "refs": [],
+     "team": [
+      {
+       "op": "echo",
+       "role": "intel",
+       "also": "Kitchen gun",
+       "gear": "Impact Grenade",
+       "job": "Call the first signal",
+       "prep": "One Yokai over the dorms, one over Dining Hall",
+       "early": "Hide in Kitchen away from the open floor",
+       "mid": "Name one direction and one number",
+       "late": "Blast the planter and call the swing",
+       "say": "Three in dorms, that is the one",
+       "alt": "valkyrie",
+       "swap": "More cameras, but the plant is stopped by a gun"
+      },
+      {
+       "op": "bandit",
+       "role": "deny",
+       "also": "Dining anchor",
+       "gear": "Barbed Wire",
+       "job": "Hold the yard wall alone",
+       "prep": "Battery on the wall and wire at the breach",
+       "early": "Wait beside the Dining doorway",
+       "mid": "Trick once when the charge lands",
+       "late": "Fall back to Kitchen when it opens",
+       "say": "Trick worked, they lost one",
+       "alt": "kaid",
+       "swap": "Set the claw and stand in Kitchen"
+      },
+      {
+       "op": "melusi",
+       "role": "area",
+       "also": "Showers gun",
+       "gear": "Bulletproof Camera",
+       "job": "Tell when Small Tower is entered",
+       "prep": "Banshee in Small Tower, one at White Stairs",
+       "early": "Watch the yard by camera",
+       "mid": "Hold the tower doorway from Showers",
+       "late": "Swing from Showers on the blast",
+       "say": "Hum in the tower, one inside",
+       "alt": "ela",
+       "swap": "A mine dazes one player and is then gone"
+      },
+      {
+       "op": "tubarao",
+       "role": "flex",
+       "also": "First to move",
+       "gear": "Nitro Cell",
+       "job": "Freeze what the signal shows",
+       "prep": "Learn the walk from Kitchen to the dorms",
+       "early": "Stay at the foot of White Stairs",
+       "mid": "Canister on the charge or the dorm door",
+       "late": "Freeze the breach side during the plant",
+       "say": "Frozen, you have a few seconds",
+       "alt": "smoke",
+       "swap": "Gas keeps them out, and it hurts your own swing"
+      },
+      {
+       "op": "jager",
+       "role": "projectile",
+       "also": "Second to move",
+       "gear": "Observation Blocker",
+       "job": "Trade Tubarão everywhere",
+       "prep": "One device in Kitchen, one at the dorm end",
+       "early": "Stay two steps from him",
+       "mid": "Take the dorm fight together",
+       "late": "Hold White Stairs from below",
+       "say": "With you, right side",
+       "alt": "wamai",
+       "swap": "Magnets cover one place well, so choose the dorms"
+      }
+     ],
+     "basis": "Our own plan. The yard wall, Small Tower and the dorm floor are the known directions, and the timing is our idea.",
+     "summary": "Give each direction a signal and move four players as one group to the signal that sounds first.",
+     "needs": "One caller, and nobody leaving Kitchen before a signal is real.",
+     "prep": "Echo watches the dorms with one Yokai and Dining Hall with the other. Bandit takes the yard wall. Melusi puts a Banshee in Small Tower.",
+     "early": "Tubarão and Jäger stay between Kitchen and White Stairs. Nobody fights outside Kitchen.",
+     "mid": "The first signal moves Tubarão and Jäger there. Bandit and Melusi close the gap behind them.",
+     "late": "Echo keeps both blasts for the plant and Tubarão freezes the breach side.",
+     "turns": [
+      {
+       "if": "Two signals sound together",
+       "do": "Go to the dorms, because Dining Hall can be retaken"
+      },
+      {
+       "if": "No signal by 1:15",
+       "do": "Echo moves a Yokai to look at the yard doorway"
+      },
+      {
+       "if": "The Banshee is destroyed",
+       "do": "Treat that as the Small Tower signal"
+      }
+     ],
+     "say": [
+      "Dorms first, both up White",
+      "Wall is frozen, back to Kitchen"
+     ],
+     "mistakes": [
+      "Moving on one drone in the dorms",
+      "Bandit following the group and leaving his wall"
+     ],
+     "beat": "Make noise in the dorms with one player, wait for the move and then open the wall.",
+     "planb": "If the moving pair is lost, Bandit gives up the wall and all three hold Kitchen.",
+     "why": "Echo and Melusi tell you where, Bandit and Tubarão buy seconds, and Jäger keeps the moving pair safe from grenades.",
+     "weak": "A good lie can move four players the wrong way.",
+     "good": "Slow teams that show one direction at a time.",
+     "bans": [
+      {
+       "op": "echo",
+       "swap": "valkyrie",
+       "change": "Cameras give the signals, but nothing interrupts the plant"
+      },
+      {
+       "op": "bandit",
+       "swap": "kaid",
+       "change": "The claw works alone, so he may join the group"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": [
+    "Attic: The ceiling of Meeting Hall. Attackers with floor holes there can protect a plant without entering the room.",
+    "Big Tower: Joins Attic, Stage, Kitchen Corridor and the basement. It is the attackers' best base and the defenders' best early fight.",
+    "Kitchen Corridor: Built in 2020 so players can skip Meeting Hall. It opens a direct way to Kitchen.",
+    "Stage: The raised end of Meeting Hall. One defender there sees most of the room and can be shot from the tower side.",
+    "Lobby side: The front approach to Meeting Hall, next to Main Stairs and Laundry Stairs."
+   ],
+   "id": "oregon-meeting-hall-kitchen",
+   "name": "Meeting Hall / Kitchen",
+   "floor": "1F",
+   "rooms": [
+    "Meeting Hall",
+    "Kitchen"
+   ],
+   "overview": "The two bombs share a floor but not a view. Meeting Hall is large and lies under Attic, Kitchen is tight and lies under the dorms. Kitchen Corridor runs past both from Big Tower, so whoever controls it chooses which bomb the round is about.",
+   "attack": {
+    "plan": "Win Big Tower, then Attic. Open the ceiling over Meeting Hall and send the ground group along Kitchen Corridor so that Kitchen cannot help. Plant in Meeting Hall under your own guns.",
+    "intel": "Drone Stage and the corners by it, then Attic. A defender behind Stage is the usual reason why a clean looking Meeting Hall plant fails.",
+    "entry": "Construction Site is next to Big Tower. Send one or two from Street to Lobby, because a defence that hears only the tower can turn everyone to it.",
+    "utility": "Clear Stage and the corridor doorway. Barbed wire and shields in the middle of Meeting Hall can stay if you shoot from above.",
+    "breach": "You rarely need a hard breach. Attic's floor and the soft walls around Meeting Hall do more, and one Hard Breach Charge handles a reinforced doorway wall.",
+    "vertical": "Attic over Meeting Hall and dorms over Kitchen. Use the first to plant and the second to stop help. Basement players can also hurt you from below, so do not stand still in Meeting Hall.",
+    "flank": "Main Stairs and White Stairs feed the second floor behind the Attic team. Tower Stairs feed Big Tower from the basement and are forgotten most often.",
+    "time": "Tower by 2:15, Attic by 1:45, corridor closed by 1:10. If Attic is still theirs at 1:20, enter by Lobby and Stage together.",
+    "plant": "Pick the part of Meeting Hall that your Attic holes can see. Kitchen is a good second choice once the corridor is yours and the dorms are empty.",
+    "post": "Stay above. A defender who walks to the defuser crosses open floor under your holes. Keep one gun in the corridor for Kitchen.",
+    "switch": "If the Attic fight goes badly, hold the tower with one and send four through Lobby. If Stage cannot be moved, plant in Kitchen.",
+    "solo": "Take Big Tower and keep it. You block the basement stairs, protect Attic and can drop into the corridor when needed.",
+    "mistakes": [
+     "Clearing Attic and then walking down to plant with nobody left above.",
+     "Entering Meeting Hall from the tower while Kitchen can still shoot down the corridor.",
+     "Ignoring Tower Stairs because the site is not in the basement."
+    ],
+    "counter": [
+     {
+      "if": "Attic is packed",
+      "do": "Shoot its floor from Meeting Hall side or attack it from Big Tower and Dorms at the same time."
+     },
+     {
+      "if": "Stage has a shield and a defender",
+      "do": "Go around by Lobby, or open the ceiling above him."
+     },
+     {
+      "if": "Kitchen Corridor is gated or burning",
+      "do": "Leave a noisy gadget there and use Security Corridor on the other side."
+     },
+     {
+      "if": "They fall back to the basement and return",
+      "do": "Put a claymore on Tower Stairs and one on Laundry Stairs before you plant."
+     }
+    ]
+   },
+   "defend": {
+    "plan": "Start tall and finish small. Keep Attic and Big Tower for a minute, hold Stage and the corridor in the middle of the round, and end with a crossfire from Kitchen and Lobby on Meeting Hall.",
+    "walls": [
+     {
+      "what": "Meeting Hall wall on the Lobby side",
+      "why": "It stops the front group from joining the plant without a door.",
+      "who": "The Meeting anchor"
+     },
+     {
+      "what": "Kitchen wall along Kitchen Corridor",
+      "why": "It keeps the corridor a corridor and not a window into Kitchen.",
+      "who": "The Kitchen anchor"
+     },
+     {
+      "what": "Attic's wall toward Big Tower",
+      "why": "It gives your upstairs player one direction less to worry about.",
+      "who": "The Attic player"
+     }
+    ],
+    "openings": "Open a line from Kitchen to Meeting Hall over the corridor if the walls allow it, and a rotation behind Stage. Test both in preparation.",
+    "hatches": "The hatch to the basement in this area is an escape and a risk. Reinforce it if nobody plans to use it.",
+    "vertical": "Attic is the first line. When it falls, stay near the walls of Meeting Hall and out of the open middle.",
+    "intel": "One camera in Big Tower tells you their choice at once. The next one belongs in Attic.",
+    "deny": "Few reinforced walls decide this site. A jammer in Big Tower or a claw on the Lobby wall is enough, and a second denial player is wasted.",
+    "area": "Kitchen Corridor and the tower doorway into Meeting Hall are made for fire and mines. Save gas for the open middle where they plant.",
+    "roam": "Attic, Dorms and Armory above, Freezer below. Going down by Tower Stairs and coming back up by White is a loop few attackers watch.",
+    "anchor": "One at Stage for the first half, then behind the Lobby side. One in Kitchen for the full round. They should shoot across each other.",
+    "late": "At 0:30 they are above the plant. Do not run to the defuser. Gas it first, then shoot the holes and swing from two doors.",
+    "retake": "Clear the ceiling with your ears and Attic with one player by Dorms. A ground only retake dies in the middle of Meeting Hall.",
+    "solo": "Hold Kitchen Corridor from Kitchen. You protect one bomb and can always see who goes to the other.",
+    "mistakes": [
+     "Leaving Attic without a fight, a camera or a trap.",
+     "Two defenders on Stage who both get shot from above.",
+     "Treating Kitchen as safe when the dorms have been quiet too long."
+    ],
+    "adapt": [
+     {
+      "if": "The tower is taken in twenty seconds",
+      "do": "Do not retake it. Hold Attic from the Dorms doorway and the corridor from Kitchen."
+     },
+     {
+      "if": "Holes open over Meeting Hall",
+      "do": "Leave Stage, play Kitchen and Lobby and make the planter cross alone."
+     },
+     {
+      "if": "They come from Lobby",
+      "do": "Bring the Attic player down Main Stairs behind them."
+     },
+     {
+      "if": "Nobody plays above",
+      "do": "Expect four in Kitchen Corridor. Move the fire there and call the roamer."
+     }
+    ]
+   },
+   "ops": {
+    "attack": [
+     {
+      "op": "ram",
+      "why": "Attic is long and straight, so one machine opens the whole ceiling of Meeting Hall."
+     },
+     {
+      "op": "sledge",
+      "why": "Fights in the tower, breaks Attic floor and throws a frag at Stage."
+     },
+     {
+      "op": "zofia",
+      "why": "Concussion around Stage and blasts for wire and shields in the corridor."
+     },
+     {
+      "op": "gridlock",
+      "why": "Trax in the corridor cut Kitchen away from the plant."
+     },
+     {
+      "op": "nokk",
+      "why": "Big Tower and Attic are full of cameras that she can pass unseen."
+     },
+     {
+      "op": "rauora",
+      "why": "A panel in the corridor doorway removes Kitchen from the fight."
+     }
+    ],
+    "defend": [
+     {
+      "op": "noor",
+      "why": "Lances down Kitchen Corridor pass through a shield and burn behind it."
+     },
+     {
+      "op": "aruni",
+      "why": "Gates on the tower doorway and Attic slow both parts of the split."
+     },
+     {
+      "op": "thunderbird",
+      "why": "Fights happen in small groups, and a station near Stage gives them another life."
+     },
+     {
+      "op": "warden",
+      "why": "Smoke plants in the big hall are common, and he sees through them."
+     },
+     {
+      "op": "denari",
+      "why": "Lasers across the corridor make each crossing slow and painful."
+     },
+     {
+      "op": "mozzie",
+      "why": "Drones must come through the tower or Lobby, which two pests can cover."
+     }
+    ]
+   },
+   "audio": [
+    {
+     "hear": "Heavy steps going round and up on the north side",
+     "means": "A group climbs Big Tower",
+     "do": "The Attic player leaves its middle, and Stage steps back from the tower doorway."
+    },
+    {
+     "hear": "Cracks in the ceiling over the benches",
+     "means": "Attic floor is being opened",
+     "do": "Leave the middle of Meeting Hall, count the holes and tell Kitchen which side they see."
+    },
+    {
+     "hear": "A single pair of feet in the hallway behind Kitchen",
+     "means": "A flanker or a decoy in Kitchen Corridor",
+     "do": "Fire once to stop him, and do not follow."
+    },
+    {
+     "hear": "Steps on Tower Stairs from below",
+     "means": "A defender returns from the basement",
+     "do": "Attackers in Big Tower must turn now. Defenders should hold their shots."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Which room lies over Meeting Hall and gives attackers holes above the plant?",
+     "options": [
+      "Attic",
+      "Master Bedroom",
+      "Kids' Dorms",
+      "Trophy"
+     ],
+     "right": 0,
+     "why": "Ubisoft describes Attic as the connector above the meeting hall. The dorms are over Kitchen instead."
+    },
+    {
+     "q": "Why was Kitchen Corridor a big change for this site?",
+     "options": [
+      "It connects the basement to the roof",
+      "It gives attackers a second hatch to Attic",
+      "It lets players go from Big Tower to Kitchen without crossing Meeting Hall",
+      "It joins Lobby to Garage"
+     ],
+     "right": 2,
+     "why": "Before the rework, the hall itself was the way. Now either side can move past the large room."
+    },
+    {
+     "q": "You have planted in Meeting Hall and own Attic. What is the most useful place for your fifth player?",
+     "options": [
+      "On Stage beside the defuser",
+      "In Watch Tower",
+      "Outside Big Window",
+      "Kitchen Corridor, facing Kitchen"
+     ],
+     "right": 3,
+     "why": "Holes above already protect the floor of the hall. The gun missing is the one that stops Kitchen from walking in along the corridor."
+    },
+    {
+     "q": "The attack holds Big Tower but forgot one road into it. Which one?",
+     "options": [
+      "Big Window",
+      "Tower Stairs from the basement",
+      "Small Tower",
+      "Freezer Stairs"
+     ],
+     "right": 1,
+     "why": "Big Tower reaches the basement. A defender can go down White to Freezer, cross the basement and come up behind them."
+    }
+   ],
+   "sense": [
+    {
+     "side": "attack",
+     "state": "1:00 left, four against three. You own Attic with two open holes. One defender is behind Stage, one in Kitchen and the third was last heard near Lobby.",
+     "ask": "How do you start the plant?",
+     "options": [
+      {
+       "do": "Trax or a panel for Kitchen Corridor, then plant away from Stage under the holes",
+       "good": "Cuts off one helper and uses your ceiling",
+       "bad": "The Lobby player is still free",
+       "mark": 3
+      },
+      {
+       "do": "Kill the Stage player first with a frag from above and a push from the tower",
+       "good": "Two on one with good angles",
+       "bad": "Uses twenty seconds and maybe the last grenade",
+       "mark": 3
+      },
+      {
+       "do": "Move all four to Lobby and find the third",
+       "good": "Safe numbers",
+       "bad": "Gives away the ceiling, which is your real advantage",
+       "mark": 0
+      },
+      {
+       "do": "Plant in Kitchen instead",
+       "good": "Surprises the two near the hall",
+       "bad": "You do not own the floor over Kitchen",
+       "mark": 1
+      }
+     ],
+     "more": "Whether the Stage player can see the plant spot from his cover.",
+     "flip": "With no grenade left, closing the corridor and planting is clearly better."
+    },
+    {
+     "side": "defend",
+     "state": "1:15 left, four against four. Attic has just fallen. You are on Stage, a teammate is in Kitchen, one is in Armory upstairs and one is in the basement by Tower Stairs.",
+     "ask": "What do you call?",
+     "options": [
+      {
+       "do": "Leave Stage for the Lobby side and keep the other two as flanks",
+       "good": "Nobody is under the holes, and two attackers' backs are open",
+       "bad": "The hall is empty for some seconds",
+       "mark": 3
+      },
+      {
+       "do": "Armory and Tower Stairs hit Attic and the tower together now",
+       "good": "They are still arranging themselves",
+       "bad": "Hard to time, and a failure leaves two",
+       "mark": 2
+      },
+      {
+       "do": "Everybody comes to Kitchen",
+       "good": "Strong room, one team",
+       "bad": "They plant in Meeting Hall for free",
+       "mark": 1
+      },
+      {
+       "do": "Stay on Stage and shoot at the holes",
+       "good": "Might hit a careless player",
+       "bad": "They see you and you do not see them",
+       "mark": 0
+      }
+     ],
+     "more": "How many are in Attic. If three are there, the tower is nearly empty.",
+     "flip": "If the Tower Stairs player reports nobody in Big Tower, the double attack becomes best."
+    }
+   ],
+   "strategies": [
+    {
+     "id": "oregon-meeting-hall-kitchen-a-attic-rain",
+     "name": "Attic Rain",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "ranked",
+     "level": 2,
+     "evidence": "ranked",
+     "refs": [
+      "stratbook",
+      "alviran"
+     ],
+     "team": [
+      {
+       "op": "sledge",
+       "role": "entry",
+       "also": "Stage hunter",
+       "gear": "Frag Grenade",
+       "job": "Win the tower and Attic",
+       "prep": "Drone the first Attic half",
+       "early": "Lead up Big Tower",
+       "mid": "Break floor near Stage",
+       "late": "Frag Stage, shoot the hall",
+       "say": "Stage hit, he is hurt",
+       "alt": "buck",
+       "swap": "No frag, so bring Zofia closer"
+      },
+      {
+       "op": "ram",
+       "role": "vertical",
+       "also": "Second gun in Attic",
+       "gear": "Stun Grenade",
+       "job": "Open the hall's ceiling",
+       "prep": "Drone the hall from above",
+       "early": "Follow Sledge",
+       "mid": "Machine from the tower end to Dorms",
+       "late": "Hold the Lobby side from the holes",
+       "say": "Machine moving, four holes",
+       "alt": "fuze",
+       "swap": "Charges clear the hall and leave few holes"
+      },
+      {
+       "op": "zofia",
+       "role": "second",
+       "also": "Doorway guard",
+       "gear": "Claymore",
+       "job": "Hold Attic against Dorms",
+       "prep": "Drone the Dorms doorway",
+       "early": "Trade Sledge",
+       "mid": "Claymore behind you, gun on the doorway",
+       "late": "Concussion for the swing",
+       "say": "Dorms door quiet",
+       "alt": "ash",
+       "swap": "No concussion for the retake"
+      },
+      {
+       "op": "gridlock",
+       "role": "flank",
+       "also": "Tower guard",
+       "gear": "Smoke Grenade",
+       "job": "Shut the corridor and Tower Stairs",
+       "prep": "Drone Kitchen Corridor",
+       "early": "Trax on Tower Stairs",
+       "mid": "Trax through the corridor",
+       "late": "Hold the corridor by gun",
+       "say": "Corridor full, one stuck in Kitchen",
+       "alt": "nomad",
+       "swap": "Airjabs there are shot more easily"
+      },
+      {
+       "op": "striker",
+       "role": "support",
+       "also": "Planter",
+       "gear": "Smoke Grenade",
+       "job": "Carry and plant",
+       "prep": "Drone Stage",
+       "early": "Stay at the tower's lower door",
+       "mid": "Wait for two holes",
+       "late": "Smoke Lobby side and plant",
+       "say": "Planting under the big hole",
+       "alt": "capitao",
+       "swap": "His bolts can also burn Stage"
+      }
+     ],
+     "basis": "The guides describe Big Tower and Attic, pressure from above and control around Meeting Hall and Kitchen. The five and the clock are ours.",
+     "summary": "Climb, cut and cover. The plant goes down in Meeting Hall while three guns look at it from Attic.",
+     "needs": "Big Tower and Attic by 1:45 and Trax in the corridor.",
+     "prep": "Drones in Attic, Big Tower and behind Stage.",
+     "early": "Sledge, Ram and Zofia take Big Tower and Attic. Gridlock and Striker follow in the lower tower.",
+     "mid": "Ram opens the floor lengthwise. Zofia holds the Dorms doorway. Gridlock throws Trax down the corridor.",
+     "late": "Striker plants under the holes with smoke toward Lobby.",
+     "turns": [
+      {
+       "if": "Attic costs a player",
+       "do": "Zofia stays, and the other three use the tower doorway at once"
+      },
+      {
+       "if": "Stage is held",
+       "do": "Sledge drops a frag through the nearest hole"
+      },
+      {
+       "if": "Kitchen pushes the corridor",
+       "do": "Gridlock and Striker shoot that first"
+      }
+     ],
+     "say": [
+      "Attic ours, floor open along the benches",
+      "Corridor has Trax, plant now"
+     ],
+     "mistakes": [
+      "Ram working before Zofia holds the doorway",
+      "Striker planting where no hole can see"
+     ],
+     "beat": "Fight for Attic from Dorms and Big Tower at once, before Ram has started.",
+     "planb": "If the plant fails, stay above and make them come for the dropped defuser.",
+     "why": "Two room takers, a floor opener, Trax to cut help and a carrier with free choice of grenades.",
+     "weak": "Main Stairs and Lobby are only heard.",
+     "good": "Defenders who anchor in the open hall.",
+     "bans": [
+      {
+       "op": "ram",
+       "swap": "buck",
+       "change": "Smaller lines but quicker, so open them near the plant only"
+      },
+      {
+       "op": "gridlock",
+       "swap": "nomad",
+       "change": "One Airjab for the corridor and one for Tower Stairs"
+      }
+     ]
+    },
+    {
+     "id": "oregon-meeting-hall-kitchen-a-corridor-lock",
+     "name": "Corridor Lock",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "coordinated",
+     "level": 3,
+     "evidence": "original",
+     "refs": [],
+     "team": [
+      {
+       "op": "rauora",
+       "role": "support",
+       "also": "Corridor gun",
+       "gear": "Smoke Grenade",
+       "job": "Close the corridor",
+       "prep": "Drone both corridor ends",
+       "early": "Enter the lower tower",
+       "mid": "Panel on the Meeting Hall end",
+       "late": "Second panel for Security Corridor",
+       "say": "Hall side shut",
+       "alt": "osa",
+       "swap": "Her clear shield covers part of the doorway, so a gun must watch the rest"
+      },
+      {
+       "op": "montagne",
+       "role": "entry",
+       "also": "Kitchen plug",
+       "gear": "Hard Breach Charge",
+       "job": "Walk into Kitchen",
+       "prep": "Drone the corridor",
+       "early": "Shield for Rauora",
+       "mid": "Stand at the Kitchen door and call",
+       "late": "Go in as Buck fires",
+       "say": "Two in Kitchen, both low",
+       "alt": "blitz",
+       "swap": "Quick entry in place of a slow one"
+      },
+      {
+       "op": "buck",
+       "role": "vertical",
+       "also": "Dorm holder",
+       "gear": "Claymore",
+       "job": "Open Kitchen from above",
+       "prep": "Drone the dorms",
+       "early": "Enter by Master Bedroom",
+       "mid": "Lines over stoves and doorway",
+       "late": "Shoot who turns to the shield",
+       "say": "He is looking at shield, down",
+       "alt": "sledge",
+       "swap": "One hole near the corridor door"
+      },
+      {
+       "op": "iana",
+       "role": "flank",
+       "also": "White entry",
+       "gear": "Impact EMP Grenade",
+       "job": "Come down White",
+       "prep": "Drone White Stairs",
+       "early": "Hologram through Dorms",
+       "mid": "Hologram down White first",
+       "late": "Enter Kitchen from Security Corridor",
+       "say": "White free, in behind",
+       "alt": "nomad",
+       "swap": "Airjab White and stay above"
+      },
+      {
+       "op": "brava",
+       "role": "intel",
+       "also": "Planter",
+       "gear": "Smoke Grenade",
+       "job": "Steal gadgets in Kitchen",
+       "prep": "Hide a Kludge drone in Kitchen",
+       "early": "Follow Buck's group",
+       "mid": "Hack a trap or camera",
+       "late": "Plant by the stoves",
+       "say": "Their camera is ours, plant",
+       "alt": "twitch",
+       "swap": "Shock instead of steal"
+      }
+     ],
+     "basis": "Our own plan built on the official Kitchen Corridor. No source describes this use.",
+     "summary": "Put a cork in the corridor, so that Meeting Hall and Kitchen become two separate rounds, and win Kitchen.",
+     "needs": "Rauora's panels standing and a second group that has the dorms.",
+     "prep": "Find the Kitchen anchor and look at the dorms.",
+     "early": "Rauora and Montagne take Big Tower's ground floor. Buck and Brava go up by the front. Iana follows them.",
+     "mid": "A panel closes the corridor at the Meeting Hall end. Buck opens the Kitchen ceiling.",
+     "late": "Montagne walks into Kitchen from the corridor, Iana comes from White and Brava plants.",
+     "turns": [
+      {
+       "if": "Meeting Hall is empty",
+       "do": "Take the panel away and plant there"
+      },
+      {
+       "if": "The dorms are held",
+       "do": "Buck holds them there and Iana uses Security Corridor"
+      },
+      {
+       "if": "The panel is destroyed",
+       "do": "Montagne turns around and becomes the panel"
+      }
+     ],
+     "say": [
+      "Corridor shut, Kitchen is alone",
+      "Ceiling open, shield in, plant by stoves"
+     ],
+     "mistakes": [
+      "Rauora closing the end that Montagne needs",
+      "Going slow after the panel is up"
+     ],
+     "beat": "Leave through Security Corridor and White at once and take the dorm team from behind.",
+     "planb": "Use the lock the other way. Hold Kitchen from the corridor and plant in Meeting Hall with Brava's smoke.",
+     "why": "Panels, a shield and floor shots on one small room, with Iana and Brava solving traps and cameras.",
+     "weak": "No hard breach and few guns on Attic.",
+     "good": "Defences that rotate all round between the bombs.",
+     "bans": [
+      {
+       "op": "rauora",
+       "swap": "gridlock",
+       "change": "Trax slow the corridor but can be shot through"
+      },
+      {
+       "op": "montagne",
+       "swap": "osa",
+       "change": "A standing shield at the corridor door, and nobody walks with it"
+      }
+     ]
+    },
+    {
+     "id": "oregon-meeting-hall-kitchen-a-front-and-back",
+     "name": "Front and Back",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "beginner",
+     "level": 1,
+     "evidence": "original",
+     "refs": [],
+     "team": [
+      {
+       "op": "blackbeard",
+       "role": "second",
+       "also": "Holds Main Stairs",
+       "gear": "Claymore",
+       "job": "Take Lobby",
+       "prep": "Drone Lobby",
+       "early": "Enter Lobby with Glaz",
+       "mid": "Claymore on Main Stairs",
+       "late": "Break the hall's soft wall and stay outside",
+       "say": "Lobby ours, not going in",
+       "alt": "montagne",
+       "swap": "He cannot open the wall"
+      },
+      {
+       "op": "glaz",
+       "role": "intel",
+       "also": "Smoke plant cover",
+       "gear": "Smoke Grenade",
+       "job": "Pin Stage from the front",
+       "prep": "Drone Stage",
+       "early": "Look through the Lobby side",
+       "mid": "Shoot around Stage",
+       "late": "Smoke the middle and see through it",
+       "say": "Stage is hiding, go",
+       "alt": "dokkaebi",
+       "swap": "No scope for smoke, so throw it later"
+      },
+      {
+       "op": "flores",
+       "role": "clear",
+       "also": "Attic check",
+       "gear": "Stun Grenade",
+       "job": "Clear the tower doorway",
+       "prep": "Drone the doorway",
+       "early": "Climb one floor and look at Attic",
+       "mid": "Roll charges at wire and shields",
+       "late": "Follow Finka in",
+       "say": "Doorway free, no trap",
+       "alt": "zofia",
+       "swap": "Blasts instead of rolling charges"
+      },
+      {
+       "op": "finka",
+       "role": "entry",
+       "also": "Health boost",
+       "gear": "Stun Grenade",
+       "job": "Go in by the tower doorway",
+       "prep": "Drone behind Stage",
+       "early": "Clear the lower tower",
+       "mid": "Stun Stage",
+       "late": "Surge and turn right in the hall",
+       "say": "Surge, in, Stage first",
+       "alt": "ash",
+       "swap": "No surge, so wait for Glaz to fire"
+      },
+      {
+       "op": "thermite",
+       "role": "breach",
+       "also": "Planter",
+       "gear": "Smoke Grenade",
+       "job": "Open what is reinforced and plant",
+       "prep": "Drone the walls of the hall",
+       "early": "Stay behind Flores",
+       "mid": "Charge on the wall beside the doorway",
+       "late": "Smoke and plant at the tower end",
+       "say": "Second way open",
+       "alt": "ace",
+       "swap": "Throw it from the stairs"
+      }
+     ],
+     "basis": "Our own easy plan. Current guides name Lobby, Stage and Big Tower as the places to use.",
+     "summary": "Two at the front, three at the tower. When the front shoots, the tower walks in.",
+     "needs": "Someone in Lobby who shoots without going in.",
+     "prep": "One drone for Stage, one for Attic, one for Lobby and two for the tower.",
+     "early": "Blackbeard and Glaz take Lobby. Finka, Thermite and Flores enter Big Tower.",
+     "mid": "Flores clears the tower doorway. Glaz fires at Stage from the front.",
+     "late": "Thermite opens a reinforced part if needed, Finka surges and three enter by Stage.",
+     "turns": [
+      {
+       "if": "Attic shoots down at the tower group",
+       "do": "Finka and Flores go up and clear it first"
+      },
+      {
+       "if": "Stage runs to Kitchen",
+       "do": "Plant at once near the tower side"
+      },
+      {
+       "if": "Lobby is attacked",
+       "do": "Blackbeard holds and Glaz steps back"
+      }
+     ],
+     "say": [
+      "Glaz is on Stage, tower go",
+      "Hall clear on the left, planting"
+     ],
+     "mistakes": [
+      "Lobby pair walking into the hall too early",
+      "Tower group stopping to look at Kitchen"
+     ],
+     "beat": "Leave Stage empty, put slow gadgets there and shoot from Attic.",
+     "planb": "If the tower stalls, the front pair moves to Main Stairs and takes Attic from Dorms.",
+     "why": "A tough player and a long gun distract, while a clearer, a breacher and a surge make one strong entry.",
+     "weak": "No flank gadget except claymores.",
+     "good": "Teams that put everyone at the tower door.",
+     "bans": [
+      {
+       "op": "flores",
+       "swap": "twitch",
+       "change": "Drones clear the doorway more slowly"
+      },
+      {
+       "op": "glaz",
+       "swap": "capitao",
+       "change": "Fire makes Stage move and leaves no long gun"
+      }
+     ]
+    },
+    {
+     "id": "oregon-meeting-hall-kitchen-d-attic-shift",
+     "name": "Attic Shift",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "ranked",
+     "level": 2,
+     "evidence": "ranked",
+     "refs": [
+      "stratbook"
+     ],
+     "team": [
+      {
+       "op": "azami",
+       "role": "shallow",
+       "also": "Swing cover",
+       "gear": "Impact Grenade",
+       "job": "Hold Attic with barriers",
+       "prep": "Two barriers across the length of Attic",
+       "early": "Shoot between them",
+       "mid": "Leave by Main at 1:40",
+       "late": "Barrier near the plant for the swing",
+       "say": "Attic held, one hit",
+       "alt": "castle",
+       "swap": "Shut one end and watch the other"
+      },
+      {
+       "op": "jager",
+       "role": "projectile",
+       "also": "Trades Azami",
+       "gear": "Bulletproof Camera",
+       "job": "Keep the barriers alive",
+       "prep": "One device in Attic, two at Stage",
+       "early": "Stay near the Dorms doorway",
+       "mid": "Go first down Main",
+       "late": "Hold Lobby's side of the hall",
+       "say": "One frag stopped upstairs",
+       "alt": "wamai",
+       "swap": "Magnets cover less at the start"
+      },
+      {
+       "op": "vigil",
+       "role": "roam",
+       "also": "Last flank",
+       "gear": "Impact Grenade",
+       "job": "Hide and return",
+       "prep": "Learn the hole from Armory to Dorms",
+       "early": "Shoot from Dorms once",
+       "mid": "Stay silent in Armory",
+       "late": "Hit Attic when the plant starts",
+       "say": "They passed me, waiting",
+       "alt": "oryx",
+       "swap": "He breaks a wall to arrive, which is loud"
+      },
+      {
+       "op": "fenrir",
+       "role": "area",
+       "also": "Stage gun",
+       "gear": "Observation Blocker",
+       "job": "Blind the hall",
+       "prep": "Mines at Stage, tower doorway, benches",
+       "early": "Hold Lobby side and look at Stage",
+       "mid": "Wake the doorway mine",
+       "late": "Wake the one next to the plant",
+       "say": "Bench mine on, two blind",
+       "alt": "ela",
+       "swap": "Every mine is always awake and works once"
+      },
+      {
+       "op": "kaid",
+       "role": "anchor",
+       "also": "Tower Stairs flank",
+       "gear": "Nitro Cell",
+       "job": "Hold Kitchen",
+       "prep": "Claw on the Lobby wall",
+       "early": "Watch Kitchen Corridor",
+       "mid": "Go down if they sit in the tower",
+       "late": "Nitro Cell on the plant",
+       "say": "Corridor quiet, wall fine",
+       "alt": "mute",
+       "swap": "Jammers in the tower stop drones instead"
+      }
+     ],
+     "basis": "The guide names the upper extension, nearby rotations and late plant denial as the defence of this site. The timetable is ours.",
+     "summary": "Three work a first shift in Attic and Big Tower. At 1:40 the shift ends and the site gets five players.",
+     "needs": "A clock caller and a clear way down by Main or White Stairs.",
+     "prep": "Barriers in Attic, camera in the tower, claws on the Lobby wall and mines at Stage.",
+     "early": "Azami, Vigil and Jäger hold Attic and the Dorms end. Kaid and Fenrir settle below.",
+     "mid": "At 1:40 Azami and Jäger go down Main Stairs. Vigil hides in Dorms.",
+     "late": "Fenrir wakes the mine by the plant, Azami covers the swing and Vigil shoots the Attic team from behind.",
+     "turns": [
+      {
+       "if": "Attic is not attacked by 1:50",
+       "do": "Go down early and leave Vigil"
+      },
+      {
+       "if": "Azami's barriers break in the first minute",
+       "do": "End the shift at once"
+      },
+      {
+       "if": "They stay in Big Tower",
+       "do": "Kaid goes down and up by Tower Stairs"
+      }
+     ],
+     "say": [
+      "Shift over, Main is clear",
+      "Vigil in Dorms, two backs in Attic"
+     ],
+     "mistakes": [
+      "The shift ending with everyone dead",
+      "Fenrir waking all mines at the start"
+     ],
+     "beat": "Pin Attic with one gun and walk into Meeting Hall by Lobby while three defenders are upstairs.",
+     "planb": "If Attic falls at once, all play below and Vigil becomes the only flank.",
+     "why": "Cover, projectile safety and a ghost upstairs. A wall holder and hidden mines downstairs.",
+     "weak": "Two players hold two large rooms for the first minute.",
+     "good": "Attic Rain and other plans that need a calm ceiling.",
+     "bans": [
+      {
+       "op": "azami",
+       "swap": "castle",
+       "change": "A panel closes the Dorms doorway but gives no cover in Attic"
+      },
+      {
+       "op": "vigil",
+       "swap": "pulse",
+       "change": "He reads hearts from Dorms and cannot hide from drones"
+      }
+     ]
+    },
+    {
+     "id": "oregon-meeting-hall-kitchen-d-stage-fright",
+     "name": "Stage Fright",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "beginner",
+     "level": 1,
+     "evidence": "original",
+     "refs": [],
+     "team": [
+      {
+       "op": "tachanka",
+       "role": "area",
+       "also": "Kitchen helper",
+       "gear": "Barbed Wire",
+       "job": "Burn the corridor and the hall",
+       "prep": "Wire the middle of the hall",
+       "early": "Watch Kitchen Corridor from Kitchen",
+       "mid": "Fire when two step in",
+       "late": "Fire on the plant",
+       "say": "Corridor burning, wait",
+       "alt": "smoke",
+       "swap": "Gas ends sooner, but can be saved for later"
+      },
+      {
+       "op": "maestro",
+       "role": "intel",
+       "also": "Plant damage",
+       "gear": "Observation Blocker",
+       "job": "Watch the hall",
+       "prep": "Eyes at Stage and Lobby side",
+       "early": "Stay in Security Corridor",
+       "mid": "Call left or right side of the hall",
+       "late": "Shoot the planter by eye",
+       "say": "He is under the benches side",
+       "alt": "echo",
+       "swap": "Yokai stops the plant without damage"
+      },
+      {
+       "op": "kapkan",
+       "role": "shallow",
+       "also": "Attic listener",
+       "gear": "Barbed Wire",
+       "job": "Trap the tower and Attic",
+       "prep": "Traps on tower doorway and Attic doors",
+       "early": "Listen in Dorms",
+       "mid": "Trap the Lobby door on the way back",
+       "late": "Look in from Main side",
+       "say": "Trap Attic, they are above",
+       "alt": "frost",
+       "swap": "Mats behind windows and doors instead"
+      },
+      {
+       "op": "rook",
+       "role": "anchor",
+       "also": "Kitchen gun",
+       "gear": "Proximity Alarm",
+       "job": "Hold Kitchen",
+       "prep": "Armour next to Kitchen",
+       "early": "Stay out of the middle under the dorms",
+       "mid": "Turn to the corridor on noise",
+       "late": "Swing through the corridor",
+       "say": "Kitchen is fine, one in corridor",
+       "alt": "thunderbird",
+       "swap": "Station by Kitchen, no armour"
+      },
+      {
+       "op": "doc",
+       "role": "anchor2",
+       "also": "Lobby gun",
+       "gear": "Barbed Wire",
+       "job": "Hold the Lobby side",
+       "prep": "Wire the front door",
+       "early": "Watch Lobby and Main",
+       "mid": "Heal Rook or Tachanka from where you stand",
+       "late": "Shoot into the hall from the side",
+       "say": "Lobby has one, stepping back",
+       "alt": "lesion",
+       "swap": "Mines in Lobby and no health help"
+      }
+     ],
+     "basis": "Our own plan for a team without set roles. No source is claimed.",
+     "summary": "Nobody stands in the open hall. Slow gadgets fill it and five players look in from the sides.",
+     "needs": "Everyone knowing his one door.",
+     "prep": "Traps at the tower doorway, wire in the middle, a shield on Stage that nobody uses.",
+     "early": "Listen. Rook plays Kitchen, Doc plays Lobby, Tachanka looks at the corridor.",
+     "mid": "Tachanka burns the corridor or Stage as needed. Maestro calls who enters.",
+     "late": "Kapkan returns from Attic, and all five shoot into the hall when the plant begins.",
+     "turns": [
+      {
+       "if": "Holes open above",
+       "do": "Stay by the doors and let Maestro's eyes watch"
+      },
+      {
+       "if": "Kitchen is attacked",
+       "do": "Rook holds and Tachanka helps from the corridor"
+      },
+      {
+       "if": "Lobby is attacked",
+       "do": "Doc steps back to Main Stairs"
+      }
+     ],
+     "say": [
+      "Two in hall, nobody shoot yet",
+      "Plant started, everyone look in"
+     ],
+     "mistakes": [
+      "Using the shield on Stage as real cover",
+      "Leaving Kitchen because the hall is noisy"
+     ],
+     "beat": "Take the corridor and split the watchers, then plant with only one side able to look.",
+     "planb": "If two doors are lost, make Kitchen the last room and wait for sound.",
+     "why": "Health, armour and three slow or watching gadgets forgive mistakes.",
+     "weak": "Attic is only trapped and not defended.",
+     "good": "Impatient teams that run into the big room.",
+     "bans": [
+      {
+       "op": "tachanka",
+       "swap": "goyo",
+       "change": "One corridor fire and one hall fire, both placed early"
+      },
+      {
+       "op": "maestro",
+       "swap": "valkyrie",
+       "change": "More views, no damage"
+      }
+     ]
+    },
+    {
+     "id": "oregon-meeting-hall-kitchen-d-corridor-cork",
+     "name": "Corridor Cork",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "coordinated",
+     "level": 3,
+     "evidence": "original",
+     "refs": [],
+     "team": [
+      {
+       "op": "clash",
+       "role": "shallow",
+       "also": "Stage reserve",
+       "gear": "Impact Grenade",
+       "job": "Hold the lower tower",
+       "prep": "Learn the way back to Stage",
+       "early": "Slow the first group with the shield",
+       "mid": "Anchor the shield and fall back",
+       "late": "Hold Stage's corner with a gun",
+       "say": "Three slowed in tower",
+       "alt": "melusi",
+       "swap": "Banshee slows them without risk to a person"
+      },
+      {
+       "op": "noor",
+       "role": "area",
+       "also": "Hall gun",
+       "gear": "Barbed Wire",
+       "job": "Break the tower group",
+       "prep": "Wire below the tower doorway",
+       "early": "Stand where you see past Clash",
+       "mid": "Lances into the group",
+       "late": "Last lances on the plant",
+       "say": "Lances through shield, two burning",
+       "alt": "tachanka",
+       "swap": "His fire arcs over Clash's shield, but it does not pass through theirs"
+      },
+      {
+       "op": "denari",
+       "role": "support",
+       "also": "Kitchen gun",
+       "gear": "Deployable Shield",
+       "job": "Lock Kitchen Corridor",
+       "prep": "Links at both ends of the corridor",
+       "early": "Hold Kitchen and watch one link",
+       "mid": "Repair the gap with a new link",
+       "late": "Join the hall last",
+       "say": "Link cut near tower, one there",
+       "alt": "thorn",
+       "swap": "Shells hurt once and then the way is free"
+      },
+      {
+       "op": "skopos",
+       "role": "intel",
+       "also": "Dorms gun",
+       "gear": "Impact Grenade",
+       "job": "Guard Attic without living there",
+       "prep": "Shells in Attic and Lobby side",
+       "early": "Look through the Attic shell",
+       "mid": "Change when floor breaks",
+       "late": "Shoot the plant from the free shell",
+       "say": "Attic two, changing now",
+       "alt": "valkyrie",
+       "swap": "Cameras in both rooms, but no second gun"
+      },
+      {
+       "op": "mozzie",
+       "role": "flex",
+       "also": "Lobby guard",
+       "gear": "Nitro Cell",
+       "job": "Catch drones in Lobby and tower",
+       "prep": "Pests in Lobby and tower",
+       "early": "Hold the front door",
+       "mid": "Use a caught drone in the tower",
+       "late": "Nitro Cell on the plant",
+       "say": "Got a drone under their feet",
+       "alt": "mute",
+       "swap": "Drones stop, and nobody gets to use them"
+      }
+     ],
+     "basis": "Our own plan. Kitchen Corridor is official, and the use of Noor, Denari and Clash in it is our idea.",
+     "summary": "Fill the corridor and the lower tower with things nobody can walk through, then defend the hall from one side.",
+     "needs": "Clash safe behind her anchored shield and Noor saving two shots.",
+     "prep": "Denari links lasers in the corridor. Clash picks the tower doorway. Mozzie guards Lobby.",
+     "early": "Clash holds the lower tower and slows people. Skopós watches Attic with one shell.",
+     "mid": "Clash anchors her shield and leaves it. Noor fires past it at the group.",
+     "late": "The corridor is still closed, so Kitchen's player walks to the hall and four guns meet the plant.",
+     "turns": [
+      {
+       "if": "They leave the tower for Lobby",
+       "do": "Clash comes back to Stage and Mozzie falls back"
+      },
+      {
+       "if": "Attic opens over the hall",
+       "do": "Skopós changes shell and hits them from Dorms"
+      },
+      {
+       "if": "Lasers are cleared",
+       "do": "Noor burns the corridor for the last push"
+      }
+     ],
+     "say": [
+      "Tower has three, slowed, Noor go",
+      "Corridor still shut, all to hall"
+     ],
+     "mistakes": [
+      "Clash staying until she is surrounded",
+      "Noor firing at a single player"
+     ],
+     "beat": "Use Lobby and Attic only, and let four defenders guard an empty corridor.",
+     "planb": "If the tower doorway breaks, give up Meeting Hall and keep Kitchen with lasers on one side.",
+     "why": "Slowing, burning and blocking in one narrow place, with drones caught and a second body upstairs.",
+     "weak": "No denial for walls and little against holes from Attic.",
+     "good": "Shield walks and tower rushes.",
+     "bans": [
+      {
+       "op": "noor",
+       "swap": "smoke",
+       "change": "Gas fills the corridor and does not pass a shield"
+      },
+      {
+       "op": "denari",
+       "swap": "lesion",
+       "change": "Mines hurt but do not hold the way shut"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "ubi-map",
+   "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/maps/oregon",
+   "kind": "official",
+   "claim": "Oregon is in Ranked, and its last update was March 2026.",
+   "accessed": "2026-12-31"
+  },
+  {
+   "id": "ubi-silenthunt",
+   "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/seasons/silenthunt",
+   "kind": "official",
+   "claim": "The March 2026 version brought new graphics and lighting, destructible objects and a general health pass. No layout change is listed.",
+   "accessed": "2026-12-31"
+  },
+  {
+   "id": "ubi-voidedge",
+   "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/seasons/voidedge",
+   "kind": "official",
+   "claim": "Current layout: Kitchen Corridor from Big Tower, Freezer and Freezer Stairs, Dining Hall joined to Small Tower, a doorway from Attic to Dorms Main Hall, no ladder from Attic, and Meeting Hall and Kitchen in place of the old Tower site.",
+   "accessed": "2026-12-31"
+  },
+  {
+   "id": "ubi-guide",
+   "url": "https://news.ubisoft.com/en-us/article/7jpjTlTV0IuZAhvGXnYgDW/rainbow-six-siege-operation-void-edge-operator-and-map-guide",
+   "kind": "official",
+   "claim": "The dorm stairs go down one more level through Freezer, Attic is above Meeting Hall, and a hallway joins Big Tower to Kitchen.",
+   "accessed": "2026-12-31"
+  },
+  {
+   "id": "pcgamer",
+   "url": "https://www.pcgamer.com/oregons-rework-in-rainbow-six-siege-void-edge-is-a-lot-to-take-in/",
+   "kind": "guide",
+   "claim": "The Laundry hatch was moved to a less central place and the basement was widened.",
+   "accessed": "2026-12-31"
+  },
+  {
+   "id": "stratbook",
+   "url": "https://stratbook.gg/maps/oregon",
+   "kind": "guide",
+   "claim": "What decides each current site: Bunker, Freezer, Laundry, Tower Stairs and hatches in the basement, Master, Armory, Attic and Big Window for Dorms, the outside Dining wall, and Big Tower with Attic for Meeting Hall.",
+   "accessed": "2026-12-31"
+  },
+  {
+   "id": "alviran",
+   "url": "https://alviran.net/blog/r6-oregon-callouts-guide-2026/",
+   "kind": "guide",
+   "claim": "Callouts and simple attack and defence plans for Laundry, Dorms and Meeting Hall on the 2026 version.",
+   "accessed": "2026-12-31"
+  },
+  {
+   "id": "timesaver",
+   "url": "https://timesaver.gg/blog/rainbow-six-siege-oregon-callouts-y11s3",
+   "kind": "guide",
+   "claim": "Y11S3 callouts, the four sites, and step by step attacks on Laundry and Dorms.",
+   "accessed": "2026-12-31"
+  }
+ ],
+ "unsure": [
+  "Which room each basement hatch opens from was not confirmed for the current version. Plans say Laundry hatch and Meeting hatch as players do, and tell you to drone the ceiling first.",
+  "The vertical links for Kitchen and Supply Room come from room positions on an older community map together with current guides. Exact cut positions were not checked.",
+  "Ubisoft lists only visual changes, destructible objects and a health pass for March 2026. Small changes to walls or props may exist without being listed.",
+  "Whether Small Tower still sees the backs of players on Big Window was not checked on the March 2026 version. Plans treat it as a possible danger only.",
+  "The exact number of panels in the Dining outside wall and in the basement walls was not confirmed.",
+  "There were no Oregon rounds in the professional matches we reviewed, so no plan here claims professional support."
+ ],
+ "checked": "2026-12-31"
+}

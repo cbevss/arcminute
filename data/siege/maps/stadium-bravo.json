@@ -1,0 +1,4495 @@
+{
+ "schema": "arcminute.siege-map/1",
+ "id": "stadium-bravo",
+ "name": "Stadium Bravo",
+ "about": "Stadium Bravo is a two-floor arena map that joins parts of Border and Coastline. Armory, Archives and Offices recall Border, while Penthouse, VIP and Hookah recall Coastline. Only two inside staircases link the floors, so hatches and the open floors in the middle carry most attacks on the lower sites.",
+ "version": "September 2026 modernized version. The layout changes we could confirm come from June 2024",
+ "floors": [
+  {
+   "id": "1F",
+   "name": "First floor",
+   "rooms": [
+    {
+     "name": "Servers",
+     "alt": [
+      "Server Room"
+     ],
+     "note": "Bomb site under Armory and Archives. Hatch in the ceiling from Armory Desk."
+    },
+    {
+     "name": "Showers",
+     "alt": [
+      "Shower"
+     ],
+     "note": "Bomb site under Offices. Hatch in the ceiling added in 2024."
+    },
+    {
+     "name": "Kitchen",
+     "alt": [],
+     "note": "Bomb site under VIP. Largest room in the south half."
+    },
+    {
+     "name": "Supply",
+     "alt": [
+      "Supply Room"
+     ],
+     "note": "Bomb site between Kitchen, Toilets and Delivery."
+    },
+    {
+     "name": "Lobby",
+     "alt": [],
+     "note": "Centre room that touches Servers, Supply and Main Stairs."
+    },
+    {
+     "name": "Shower Hallway",
+     "alt": [],
+     "note": "Between Showers, Servers, Tellers and Kitchen Hallway."
+    },
+    {
+     "name": "Kitchen Hallway",
+     "alt": [],
+     "note": "Between Kitchen, Lobby and Shower Hallway, under VIP Hallway."
+    },
+    {
+     "name": "Sunrise Hallway",
+     "alt": [],
+     "note": "Between Kitchen, Sunrise and Blue Stairs."
+    },
+    {
+     "name": "Sunrise",
+     "alt": [
+      "Sunrise Bar"
+     ],
+     "note": "East room under Hookah, with a hatch in the ceiling."
+    },
+    {
+     "name": "Sunrise Entrance",
+     "alt": [],
+     "note": "Outside door area beside Sunrise."
+    },
+    {
+     "name": "Tellers",
+     "alt": [],
+     "note": "Beside Showers, under Offices and Hookah Connector."
+    },
+    {
+     "name": "Tellers Entrance",
+     "alt": [],
+     "note": "Outside door area beside Tellers."
+    },
+    {
+     "name": "Toilets",
+     "alt": [],
+     "note": "Beside Supply and Main Stairs, under Penthouse."
+    },
+    {
+     "name": "Delivery",
+     "alt": [],
+     "note": "Corner room beside Supply and Toilets."
+    },
+    {
+     "name": "Ventilation",
+     "alt": [
+      "Vent Room"
+     ],
+     "note": "Beside Servers, under Armory."
+    },
+    {
+     "name": "Ventilation Hallway",
+     "alt": [],
+     "note": "Small link between Ventilation and Main Stairs."
+    }
+   ]
+  },
+  {
+   "id": "2F",
+   "name": "Second floor",
+   "rooms": [
+    {
+     "name": "Armory",
+     "alt": [
+      "Armory Lockers"
+     ],
+     "note": "Bomb site above Servers and Ventilation."
+    },
+    {
+     "name": "Archives",
+     "alt": [],
+     "note": "Bomb site above Servers. Beside Offices and Fountain."
+    },
+    {
+     "name": "Armory Desk",
+     "alt": [],
+     "note": "Corner of Armory at Main Stairs, with a hatch down to Servers."
+    },
+    {
+     "name": "Penthouse",
+     "alt": [],
+     "note": "Bomb site above Toilets and Supply. Hatch down beside Main Stairs."
+    },
+    {
+     "name": "VIP",
+     "alt": [
+      "VIP Lounge"
+     ],
+     "note": "Bomb site above Kitchen."
+    },
+    {
+     "name": "VIP Hallway",
+     "alt": [],
+     "note": "Between VIP, Penthouse, Fountain and Offices."
+    },
+    {
+     "name": "Fountain",
+     "alt": [],
+     "note": "Centre room beside Archives, Offices and Main Stairs."
+    },
+    {
+     "name": "Offices",
+     "alt": [
+      "Office"
+     ],
+     "note": "Above Showers and Tellers, with a hatch down to Showers."
+    },
+    {
+     "name": "Hookah",
+     "alt": [
+      "Hookah Lounge"
+     ],
+     "note": "Above Sunrise, with a hatch in its floor."
+    },
+    {
+     "name": "Hookah Hallway",
+     "alt": [],
+     "note": "Between Hookah, VIP and Blue Stairs."
+    },
+    {
+     "name": "Hookah Connector",
+     "alt": [],
+     "note": "Links Offices and Hookah. Hatch in the ceiling from the roof."
+    },
+    {
+     "name": "Guitar",
+     "alt": [],
+     "note": "Between Penthouse and VIP on the south side."
+    },
+    {
+     "name": "Bathroom",
+     "alt": [],
+     "note": "Beside Penthouse and Guitar. Hatch in the ceiling from the roof."
+    },
+    {
+     "name": "Main Stairs",
+     "alt": [],
+     "note": "West staircase between the two floors."
+    },
+    {
+     "name": "Blue Stairs",
+     "alt": [],
+     "note": "Southeast staircase between the two floors, beside Kitchen and VIP."
+    },
+    {
+     "name": "Armory Balcony",
+     "alt": [],
+     "note": "Outside, next to Armory, Archives, Offices and Penthouse."
+    },
+    {
+     "name": "Penthouse Balcony",
+     "alt": [],
+     "note": "Outside, next to Penthouse and Bathroom."
+    },
+    {
+     "name": "Guitar Balcony",
+     "alt": [],
+     "note": "Outside, next to Guitar."
+    },
+    {
+     "name": "VIP Balcony",
+     "alt": [],
+     "note": "Outside, next to VIP and Blue Stairs."
+    },
+    {
+     "name": "Hookah Balcony",
+     "alt": [],
+     "note": "Outside, next to Hookah."
+    },
+    {
+     "name": "East Balcony",
+     "alt": [],
+     "note": "Outside, next to Hookah Connector."
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "from": "Servers",
+   "to": "Armory",
+   "kind": "above",
+   "note": "R6Calls marks the floor as one that opens a line of sight."
+  },
+  {
+   "from": "Servers",
+   "to": "Archives",
+   "kind": "above",
+   "note": "Same marked floor on the east half of Servers."
+  },
+  {
+   "from": "Servers",
+   "to": "Armory Desk",
+   "kind": "hatch",
+   "note": "Hatch in the Armory Desk floor."
+  },
+  {
+   "from": "Showers",
+   "to": "Offices",
+   "kind": "hatch",
+   "note": "Hatch that Ubisoft added in June 2024."
+  },
+  {
+   "from": "Showers",
+   "to": "Offices",
+   "kind": "above",
+   "note": "Offices covers most of Showers. The plan does not mark this floor as opening."
+  },
+  {
+   "from": "Kitchen",
+   "to": "VIP",
+   "kind": "above",
+   "note": "R6Calls marks the VIP floor as one that opens a line of sight."
+  },
+  {
+   "from": "Supply",
+   "to": "Penthouse",
+   "kind": "above",
+   "note": "The marked floor also covers Supply under Penthouse and Guitar."
+  },
+  {
+   "from": "Supply",
+   "to": "Guitar",
+   "kind": "above",
+   "note": "Guitar covers the south part of Supply."
+  },
+  {
+   "from": "Lobby",
+   "to": "Fountain",
+   "kind": "above",
+   "note": "Fountain, Main Stairs and Penthouse share the space over Lobby."
+  },
+  {
+   "from": "Kitchen Hallway",
+   "to": "VIP Hallway",
+   "kind": "above",
+   "note": "VIP Hallway runs over Kitchen Hallway."
+  },
+  {
+   "from": "Toilets",
+   "to": "Penthouse",
+   "kind": "hatch",
+   "note": "The Penthouse hatch drops at the edge of Main Stairs and Toilets."
+  },
+  {
+   "from": "Sunrise",
+   "to": "Hookah",
+   "kind": "hatch",
+   "note": "Hatch in the Hookah floor."
+  },
+  {
+   "from": "Tellers",
+   "to": "Offices",
+   "kind": "above",
+   "note": "Offices covers most of Tellers."
+  },
+  {
+   "from": "Lobby",
+   "to": "Main Stairs",
+   "kind": "stairs",
+   "note": "First to second floor in the west."
+  },
+  {
+   "from": "Main Stairs",
+   "to": "Fountain",
+   "kind": "stairs",
+   "note": "Second floor side, behind a soft wall."
+  },
+  {
+   "from": "Kitchen",
+   "to": "Blue Stairs",
+   "kind": "stairs",
+   "note": "First to second floor in the southeast."
+  },
+  {
+   "from": "Blue Stairs",
+   "to": "Hookah Hallway",
+   "kind": "stairs",
+   "note": "Second floor side, close to VIP."
+  }
+ ],
+ "spawns": [
+  "West Spawn",
+  "East Spawn",
+  "Gantry",
+  "Basement"
+ ],
+ "sites": [
+  {
+   "id": "stadium-bravo-servers-showers",
+   "name": "Servers and Showers",
+   "floor": "1F",
+   "rooms": [
+    "Servers",
+    "Showers"
+   ],
+   "overview": "Both bombs are in the north half with a door between them that was added in 2024. Servers is under Armory and Archives, whose floor opens, and it has a hatch. Showers has a hatch from Offices, so the attackers want the whole second floor above you.",
+   "key": [
+    "Armory and Archives, above Servers. Almost every angle on that bomb starts here.",
+    "Offices, above Showers. The hatch drops close to the bomb.",
+    "Shower Hallway. It touches both bombs, Tellers and Kitchen Hallway.",
+    "Tellers. It is the flat way into Showers from the east.",
+    "Ventilation. A side room with a soft wall to Servers and a small link to Main Stairs."
+   ],
+   "attack": {
+    "plan": "Take Offices and Archives as one area and open Servers from above. Then use the Offices hatch or Tellers to threaten Showers on the same call.",
+    "intel": "Drone Armory, Archives and Offices for defenders who start upstairs. Put a drone in Shower Hallway, since it sees who changes bomb.",
+    "entry": "Armory Balcony reaches Armory, Archives and Offices. East Balcony gives a second pair Hookah Connector, which leads into Offices from the side.",
+    "utility": "Save a flash or fire bolt for the door between the two bombs. That is where the last anchor stands.",
+    "breach": "The Offices hatch is the best hard breach. The wall from Tellers into Showers is the next one, because it opens the same room at ground level.",
+    "vertical": "Open the Archives floor for the bomb side of Servers and the Armory floor for the Ventilation side. Offices is not marked as opening, so use only its hatch.",
+    "flank": "Main Stairs come up beside Armory Desk. One trap there and one at VIP Hallway protect everybody working on the floor.",
+    "time": "Own Archives and Offices by 1:55. The floor should be open by 1:20.",
+    "plant": "Plant in Servers near Shower Hallway with a gun in Archives. Plant in Showers on the Tellers side if you broke that wall.",
+    "post": "Stay above. Defenders have to stand on the defuser under open floor or come through one door.",
+    "switch": "If Showers is full, keep the hatch loud and plant Servers from Lobby or Ventilation.",
+    "solo": "Work in Archives. Small holes over Servers force one anchor to leave without a duel.",
+    "mistakes": [
+     "Opening the Armory Desk hatch first, when Servers can already be opened from Archives.",
+     "Dropping into Showers while the door to Servers is still held.",
+     "Leaving Fountain unwatched behind the people in Archives."
+    ],
+    "counter": [
+     {
+      "if": "They hold Archives with two",
+      "do": "Enter Offices first and cross through the wall between the rooms"
+     },
+     {
+      "if": "They electrify the Offices hatch",
+      "do": "Break the Tellers wall instead of spending more tools"
+     },
+     {
+      "if": "They stack Shower Hallway",
+      "do": "Drop a frag through Archives and open Tellers at the same moment"
+     }
+    ]
+   },
+   "defend": {
+    "plan": "Delay in Offices and Archives, protect the Showers hatch and finish the round in Showers and Shower Hallway. Servers is the bomb you can afford to leave.",
+    "walls": [
+     {
+      "what": "Offices hatch into Showers",
+      "why": "It is the shortest way into the safer bomb",
+      "who": "Showers anchor"
+     },
+     {
+      "what": "Tellers wall into Showers",
+      "why": "It gives a flat view of the room",
+      "who": "Second reinforcement"
+     },
+     {
+      "what": "Ventilation wall into Servers",
+      "why": "It closes a quiet side entry",
+      "who": "Servers anchor"
+     },
+     {
+      "what": "Armory Desk hatch into Servers",
+      "why": "It stops a drop beside Main Stairs",
+      "who": "Any player who starts upstairs"
+     }
+    ],
+    "openings": "Open the soft part between Servers and Showers beside the door. One door is easy to block, two gaps are not.",
+    "hatches": "Offices first, Armory Desk second. If Archives is lost, the second hatch matters less.",
+    "vertical": "Once Archives is open, stand near Shower Hallway or leave the room. A nitro cell on that ceiling can still win a fight.",
+    "intel": "One camera in Archives and one in Tellers tell you if the attack is from above or level.",
+    "deny": "Throw plant denial into Servers from Showers. The attackers above cannot protect the planter from fire.",
+    "area": "Slow Tellers and the Lobby side. Both give a push straight into the hallway.",
+    "roam": "Play in Offices and leave through Fountain and Main Stairs, or drop your own hatch before it is reinforced for good.",
+    "anchor": "The Showers anchor should not stand below the hatch. The Servers anchor plays by the door and leaves early.",
+    "late": "All players hold Showers, the door and Shower Hallway. Make them plant Servers and hit it together.",
+    "retake": "Enter Servers from Showers and Lobby at once. Clear the ceiling with a gun while another player touches the defuser.",
+    "solo": "Hold Shower Hallway. It is the one place that helps both bombs and does not sit under a marked open floor for long.",
+    "mistakes": [
+     "Two anchors in Servers after Archives is lost.",
+     "Reinforcing the wall between the bombs without leaving a second gap.",
+     "Forgetting Tellers because the noise is upstairs."
+    ],
+    "adapt": [
+     {
+      "if": "They always open Archives first",
+      "do": "Start with a stronger hold there and leave after the first trade"
+     },
+     {
+      "if": "They come through Tellers",
+      "do": "Add wall denial or a trap and hold from the hallway"
+     },
+     {
+      "if": "They use Main Stairs",
+      "do": "Shift the Ventilation player to Lobby"
+     },
+     {
+      "if": "They plant only in Servers",
+      "do": "Prepare fire and a second gap for the retake."
+     }
+    ]
+   },
+   "ops": {
+    "attack": [
+     {
+      "op": "ram",
+      "why": "The robot opens a long strip over Servers from Archives."
+     },
+     {
+      "op": "hibana",
+      "why": "Opens the Offices hatch without standing on it."
+     },
+     {
+      "op": "kali",
+      "why": "Lances reach devices behind the hatch and Tellers wall."
+     },
+     {
+      "op": "iq",
+      "why": "Finds electronics below while standing in Archives."
+     },
+     {
+      "op": "zero",
+      "why": "A camera in the floor watches the door between bombs."
+     },
+     {
+      "op": "capitao",
+      "why": "Fire bolts remove an anchor from the door frame."
+     }
+    ],
+    "defend": [
+     {
+      "op": "kaid",
+      "why": "One claw protects the Offices hatch and its neighbours."
+     },
+     {
+      "op": "mute",
+      "why": "Jammers stop drones and charges at Tellers."
+     },
+     {
+      "op": "goyo",
+      "why": "Canisters in Servers turn it into a trap."
+     },
+     {
+      "op": "melusi",
+      "why": "Slows a push from Lobby or Tellers."
+     },
+     {
+      "op": "valkyrie",
+      "why": "Archives and Offices are ideal rooms for cameras."
+     },
+     {
+      "op": "tubarao",
+      "why": "Freezes a hatch charge or a robot over Servers."
+     }
+    ]
+   },
+   "audio": [
+    {
+     "hear": "Floor breaking near the middle of Servers",
+     "means": "Archives has been taken",
+     "do": "Walk to the door and call which half of the ceiling is still whole."
+    },
+    {
+     "hear": "A charge or pellets above Showers",
+     "means": "The Offices hatch is next",
+     "do": "Step to the Shower Hallway side and wait for the drop."
+    },
+    {
+     "hear": "Wood breaking on the east side",
+     "means": "Tellers Entrance is open",
+     "do": "Hold the Showers wall and ask the hallway player to look there."
+    },
+    {
+     "hear": "Steps on the west stairs beside Lobby",
+     "means": "A flank or a second group at Main Stairs",
+     "do": "Keep one gun on Servers from Lobby and do not chase upstairs."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Which second-floor rooms sit over the Servers bomb?",
+     "options": [
+      "Offices and Fountain",
+      "VIP and Guitar",
+      "Armory and Archives",
+      "Penthouse and Hookah"
+     ],
+     "right": 2,
+     "why": "Armory and Archives cover almost all of Servers, and their floor is marked as opening."
+    },
+    {
+     "q": "Which hatch was added in June 2024 and changed this site?",
+     "options": [
+      "Offices to Showers",
+      "Hookah to Sunrise",
+      "Armory Desk to Servers",
+      "Penthouse to Main Stairs"
+     ],
+     "right": 0,
+     "why": "Ubisoft named the Offices hatch in its June 2024 notes. The others were there before."
+    },
+    {
+     "q": "The hatch over Showers is electrified. Which flat route attacks the same bomb?",
+     "options": [
+      "Lobby",
+      "Ventilation",
+      "Kitchen",
+      "Tellers"
+     ],
+     "right": 3,
+     "why": "Tellers shares a soft wall with Showers. Lobby and Ventilation face Servers."
+    },
+    {
+     "q": "You must give up one bomb room when both ceilings are under attack. Which is usually cheaper to leave?",
+     "options": [
+      "Showers",
+      "Servers",
+      "Neither can be left",
+      "Both are the same"
+     ],
+     "right": 1,
+     "why": "Servers can be opened across most of its ceiling, while Showers has only the hatch marked."
+    }
+   ],
+   "sense": [
+    {
+     "side": "attack",
+     "state": "4v3, 1:05 left. Archives is open and Servers looks empty. Two defenders are in Showers, one is unknown.",
+     "ask": "Where do you commit?",
+     "options": [
+      {
+       "do": "Plant Servers from Lobby under the Archives guns",
+       "good": "The guns above cover the plant",
+       "bad": "The unknown player may be close to Lobby",
+       "mark": 3
+      },
+      {
+       "do": "Open the Offices hatch and fight for Showers",
+       "good": "It removes the main anchors",
+       "bad": "It costs time and a tool you may need",
+       "mark": 1
+      },
+      {
+       "do": "Break Tellers with two and plant when they turn",
+       "good": "It keeps both bombs in question",
+       "bad": "The team is split in three places",
+       "mark": 2
+      }
+     ],
+     "more": "Whether Lobby has been droned.",
+     "flip": "If the Offices hatch were already open, Showers could be hit from two sides."
+    },
+    {
+     "side": "defend",
+     "state": "3v4, 0:40 left. The defuser is going down in Servers. Your fire is still ready. Attackers stand in Archives.",
+     "ask": "How do you respond?",
+     "options": [
+      {
+       "do": "Fire on the planter, then swing from Showers",
+       "good": "It stops the plant or forces him to move",
+       "bad": "The swing meets guns from above",
+       "mark": 3
+      },
+      {
+       "do": "Let them plant, then burn the defuser and retake together",
+       "good": "You choose the moment and all three arrive at once",
+       "bad": "The defuser lies under their holes and time runs for them",
+       "mark": 2
+      },
+      {
+       "do": "Swing at once while keeping the fire",
+       "good": "You may surprise him",
+       "bad": "You fight before the fire has done its work",
+       "mark": 1
+      }
+     ],
+     "more": "How many attackers are below.",
+     "flip": "If the planter were still in Lobby, saving the fire would be right."
+    }
+   ],
+   "strategies": [
+    {
+     "id": "stadium-bravo-servers-showers-a-paper-rain",
+     "name": "Paper Rain",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "ranked",
+     "level": 2,
+     "evidence": "original",
+     "refs": [],
+     "basis": "Our own plan. R6Calls marks the Archives and Armory floor as opening a line of sight, and both rooms cover Servers.",
+     "summary": "Take Offices and Archives with four players, tear the floor over Servers and open the Offices hatch as a second threat.",
+     "needs": "Fountain and Main Stairs watched from the start.",
+     "prep": "Drones find players in Offices, Archives and Fountain. One waits in Shower Hallway.",
+     "early": "Three enter from Armory Balcony, one from East Balcony. One guards Main Stairs.",
+     "mid": "The robot opens Archives while Hibana works on the hatch.",
+     "late": "The planter enters Servers from Lobby or drops the Armory Desk side.",
+     "turns": [
+      {
+       "if": "Offices is held hard",
+       "do": "Cross from Archives through the wall and trap them"
+      },
+      {
+       "if": "Showers empties",
+       "do": "Drop the hatch and plant there"
+      }
+     ],
+     "say": [
+      "Archives floor open, Servers empty",
+      "Hatch ready, two in Showers"
+     ],
+     "mistakes": [
+      "Using the robot before the room is cleared.",
+      "Nobody carrying the defuser toward the ground floor."
+     ],
+     "beat": "A defender who stays in Fountain and shoots both groups.",
+     "planb": "Drop to Tellers with two and break the Showers wall.",
+     "why": "A strip cutter, a hatch opener, a drone hunter, a flank trap and a quick gun.",
+     "weak": "The planter needs a separate route downstairs.",
+     "good": "Defences that hold Servers from inside.",
+     "bans": [
+      {
+       "op": "ram",
+       "swap": "buck",
+       "change": "Buck opens the same floor by hand"
+      },
+      {
+       "op": "hibana",
+       "swap": "ace",
+       "change": "Ace throws onto the hatch from the Offices doorway"
+      }
+     ],
+     "team": [
+      {
+       "op": "ram",
+       "role": "vertical",
+       "gear": "Smoke Grenade",
+       "job": "Tear open the Archives floor over the bomb.",
+       "also": "Smoke Lobby for the planter from above.",
+       "prep": "Drone Archives and mark any device.",
+       "early": "Enter Archives second, after Zofia clears it.",
+       "mid": "Send the robot along the bomb side of the room.",
+       "late": "Aim down at the defuser and call the retake.",
+       "say": "Strip is open, Servers is empty.",
+       "alt": "buck",
+       "swap": "Buck cuts smaller holes, so place them near the bomb first."
+      },
+      {
+       "op": "hibana",
+       "role": "breach",
+       "gear": "Claymore",
+       "job": "Open the Offices hatch into Showers.",
+       "also": "Keep pellets for the Tellers wall.",
+       "prep": "Drone Showers for a claw or jammer.",
+       "early": "Enter Offices from the balcony side.",
+       "mid": "Shoot the hatch and stay off its edge.",
+       "late": "Hold Showers so that nobody crosses to Servers.",
+       "say": "Offices hatch goes in three seconds.",
+       "alt": "ace",
+       "swap": "Throw a canister from the doorway and then hold the drop."
+      },
+      {
+       "op": "zofia",
+       "role": "entry",
+       "gear": "Claymore",
+       "job": "Clear Archives and Offices for the cutters.",
+       "also": "Stun the door between the bombs.",
+       "prep": "Drone Offices and the corner toward Fountain.",
+       "early": "Break the balcony door and go in first.",
+       "mid": "Hold Fountain until the floor is open.",
+       "late": "Drop to the ground floor with the planter.",
+       "say": "Archives clear, turning to Fountain.",
+       "alt": "finka",
+       "swap": "Boost the first entry and use a frag in Offices."
+      },
+      {
+       "op": "brava",
+       "role": "intel",
+       "gear": "Smoke Grenade",
+       "job": "Take over the devices that guard the site.",
+       "also": "Smoke Servers for the plant.",
+       "prep": "Drive a Kludge drone through Shower Hallway.",
+       "early": "Stay near Main Stairs with your drone.",
+       "mid": "Turn a camera or jammer to your side.",
+       "late": "Plant in Servers near Shower Hallway.",
+       "say": "I own the camera in Showers.",
+       "alt": "twitch",
+       "swap": "Shock the claw or jammer instead of taking it over."
+      },
+      {
+       "op": "nomad",
+       "role": "flank",
+       "gear": "Breach Charge",
+       "job": "Guard Main Stairs and VIP Hallway.",
+       "also": "Open the Archives to Offices wall.",
+       "prep": "Leave a drone at the bottom of Main Stairs.",
+       "early": "Clear Main Stairs side with Brava.",
+       "mid": "Put one Airjab on the stairs and one in Fountain.",
+       "late": "Follow the planter down and hold Lobby.",
+       "say": "Airjab in Fountain popped, one there.",
+       "alt": "gridlock",
+       "swap": "Stingers across Fountain give the same warning."
+      }
+     ]
+    },
+    {
+     "id": "stadium-bravo-servers-showers-a-bank-teller",
+     "name": "Bank Teller",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "coordinated",
+     "level": 3,
+     "evidence": "original",
+     "refs": [],
+     "basis": "Our own plan. Tellers shares a soft wall with Showers on the R6Calls plan and has its own outside entrance area.",
+     "summary": "Attack Showers level from Tellers while one player opens the hatch above. The bomb room gets shot from the side and the ceiling together.",
+     "needs": "The wall and the hatch opened inside three seconds.",
+     "prep": "Drones look for wall denial in Showers and traps in Tellers.",
+     "early": "Four enter Tellers and Shower Hallway side. One goes to Offices alone.",
+     "mid": "Remove denial, open both holes and close the hallway with a panel.",
+     "late": "Plant in Showers on the Tellers side behind the panel.",
+     "turns": [
+      {
+       "if": "They leave Showers for Servers",
+       "do": "Hold the door between the rooms and plant"
+      },
+      {
+       "if": "Tellers is trapped",
+       "do": "Clear it with explosive drones from the entrance"
+      }
+     ],
+     "say": [
+      "Wall and hatch in three, two, one",
+      "Hallway panel is up, planting"
+     ],
+     "mistakes": [
+      "The Offices player opening the hatch alone and early.",
+      "Forgetting that Servers defenders can still use the door."
+     ],
+     "beat": "Gas or fire on the Tellers side of Showers.",
+     "planb": "Turn left in Shower Hallway and plant Servers.",
+     "why": "Two breaches, a gadget clearer, a door blocker and fast drones.",
+     "weak": "Only one player is upstairs, so he can be hunted.",
+     "good": "Teams that give everything to Archives.",
+     "bans": [
+      {
+       "op": "thermite",
+       "swap": "maverick",
+       "change": "Maverick can cut the wall without any warning"
+      },
+      {
+       "op": "rauora",
+       "swap": "montagne",
+       "change": "Montagne holds the hallway with his shield"
+      }
+     ],
+     "team": [
+      {
+       "op": "thermite",
+       "role": "breach",
+       "gear": "Smoke Grenade",
+       "job": "Open the Tellers wall into Showers.",
+       "also": "Smoke Shower Hallway if it is hot.",
+       "prep": "Drone the wall from inside Showers.",
+       "early": "Enter Tellers behind Flores and find the wall.",
+       "mid": "Place the charge when the denial is gone.",
+       "late": "Hold the wall opening and watch the door.",
+       "say": "Tellers wall burning in three.",
+       "alt": "maverick",
+       "swap": "Cut a line at chest height, then a door."
+      },
+      {
+       "op": "thatcher",
+       "role": "clear",
+       "gear": "Breach Charge",
+       "job": "Shut off denial on the wall and hatch.",
+       "also": "Open a second gap in the wall.",
+       "prep": "Drone Showers from the hallway for devices.",
+       "early": "Stay in Tellers behind the first pair.",
+       "mid": "Scan both devices and fire the disruptor.",
+       "late": "Watch the hatch side for a drop of help.",
+       "say": "Two devices off, open it.",
+       "alt": "kali",
+       "swap": "A lance reaches the wall device from outside."
+      },
+      {
+       "op": "grim",
+       "role": "flank",
+       "gear": "Hard Breach Charge",
+       "job": "Open the Offices hatch on the call.",
+       "also": "Send bees into Showers.",
+       "prep": "Drone Offices for a roamer before you enter.",
+       "early": "Enter from East Balcony and stay quiet.",
+       "mid": "Blow the hatch with the wall and shoot down.",
+       "late": "Stay above and block the retake.",
+       "say": "Hatch charge set, waiting for you.",
+       "alt": "striker",
+       "swap": "Bring the hard breach charge and a claymore for Fountain."
+      },
+      {
+       "op": "rauora",
+       "role": "support",
+       "gear": "Smoke Grenade",
+       "job": "Close Shower Hallway with a bulletproof panel.",
+       "also": "Smoke the bomb for the planter.",
+       "prep": "Drone Shower Hallway for a shield.",
+       "early": "Follow Thermite into Tellers and watch the hallway.",
+       "mid": "Fire a panel into the hallway door.",
+       "late": "Plant in Showers beside the wall.",
+       "say": "Panel closed, plant is safe from the hallway.",
+       "alt": "sens",
+       "swap": "A light screen hides the hallway but does not stop bullets."
+      },
+      {
+       "op": "flores",
+       "role": "entry",
+       "gear": "Stun Grenade",
+       "job": "Clear traps and shields before the entry.",
+       "also": "Flash the door between the bombs.",
+       "prep": "Drive a drone through Tellers for traps.",
+       "early": "Break the entrance and explode the first trap.",
+       "mid": "Send a drone through the open wall.",
+       "late": "Hold the door to Servers during the plant.",
+       "say": "Shield in Showers is destroyed.",
+       "alt": "ash",
+       "swap": "A breaching round breaks the shield, but not the traps."
+      }
+     ]
+    },
+    {
+     "id": "stadium-bravo-servers-showers-a-lobby-call",
+     "name": "Lobby Call",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "beginner",
+     "level": 1,
+     "evidence": "original",
+     "refs": [],
+     "basis": "Our own plan. Lobby, Main Stairs and Ventilation all touch the west side of Servers on the R6Calls plan.",
+     "summary": "A ground-floor attack for a team that does not like hatches. Clear Main Stairs, take Lobby and Ventilation and squeeze Servers.",
+     "needs": "One player above who makes noise in Archives.",
+     "prep": "Drones go to Lobby, Ventilation and Servers.",
+     "early": "Clear Main Stairs on both floors. One player stays above it.",
+     "mid": "Two take Lobby, two take Ventilation. The upper player breaks the floor.",
+     "late": "Flash from both doors, enter Servers and plant close to Lobby.",
+     "turns": [
+      {
+       "if": "The ceiling player gets attacked",
+       "do": "The Lobby pair pushes at once"
+      },
+      {
+       "if": "Ventilation is reinforced",
+       "do": "Both pairs go through Lobby with smoke"
+      }
+     ],
+     "say": [
+      "Lobby set, Ventilation set",
+      "Ceiling is loud, go in"
+     ],
+     "mistakes": [
+      "Four players in Lobby looking the same way.",
+      "Entering before the ceiling makes them move."
+     ],
+     "beat": "Defenders in Showers who wait for the plant with a grenade or fire.",
+     "planb": "Send the Ventilation pair up and attack from Armory.",
+     "why": "Rifles, simple grenades and a shield for the first step.",
+     "weak": "Showers is never touched.",
+     "good": "Teams with three players upstairs.",
+     "bans": [
+      {
+       "op": "blackbeard",
+       "swap": "blitz",
+       "change": "Blitz enters faster and flashes the first corner"
+      },
+      {
+       "op": "lion",
+       "swap": "jackal",
+       "change": "Prints replace the scan before the push"
+      }
+     ],
+     "team": [
+      {
+       "op": "blackbeard",
+       "role": "entry",
+       "gear": "Frag Grenade",
+       "job": "Lead from Lobby behind the shield.",
+       "also": "Break the soft Lobby wall if it helps.",
+       "prep": "Drone Servers from the Lobby door.",
+       "early": "Clear the bottom of Main Stairs.",
+       "mid": "Hold the Servers door and take the first fight.",
+       "late": "Stand between the planter and Showers.",
+       "say": "Shield at the Lobby door, one left side.",
+       "alt": "blitz",
+       "swap": "Go in close behind a flash."
+      },
+      {
+       "op": "lion",
+       "role": "intel",
+       "gear": "Frag Grenade",
+       "job": "Scan before the two pairs enter.",
+       "also": "Frag the corner behind the bomb.",
+       "prep": "Leave a drone at the door to Showers.",
+       "early": "Clear Lobby with Blackbeard in front.",
+       "mid": "Scan when Sledge breaks the ceiling.",
+       "late": "Watch Shower Hallway for a flank.",
+       "say": "Scan in two seconds, stand still.",
+       "alt": "jackal",
+       "swap": "Track who walked from Servers to Showers."
+      },
+      {
+       "op": "sledge",
+       "role": "vertical",
+       "gear": "Impact EMP Grenade",
+       "job": "Break the Archives floor as a distraction.",
+       "also": "EMP a device in Servers.",
+       "prep": "Drone Archives before you enter alone.",
+       "early": "Take Main Stairs and stay on the second floor.",
+       "mid": "Hammer two holes over the bomb.",
+       "late": "Shoot at anyone who comes for the defuser.",
+       "say": "Two holes open over the bomb.",
+       "alt": "buck",
+       "swap": "Open the floor from further away with shells."
+      },
+      {
+       "op": "striker",
+       "role": "second",
+       "gear": "Breach Charge",
+       "job": "Open the Ventilation wall into Servers.",
+       "also": "Bring a flash for the entry.",
+       "prep": "Drone Ventilation and its small hallway.",
+       "early": "Clear Ventilation from Main Stairs with a flash.",
+       "mid": "Blow the soft wall when the scan starts.",
+       "late": "Hold the Ventilation side of the bomb.",
+       "say": "Ventilation wall is open.",
+       "alt": "ash",
+       "swap": "Shoot a breaching round at the wall from the hallway."
+      },
+      {
+       "op": "gridlock",
+       "role": "support",
+       "gear": "Smoke Grenade",
+       "job": "Protect Lobby and plant the defuser.",
+       "also": "Smoke the door to Showers.",
+       "prep": "Leave a drone in Kitchen Hallway.",
+       "early": "Follow the first pair into Lobby.",
+       "mid": "Throw stingers toward Supply and Kitchen Hallway.",
+       "late": "Plant near Lobby with smoke on Showers.",
+       "say": "Stingers behind us, planting now.",
+       "alt": "deimos",
+       "swap": "Track the last defender before you plant."
+      }
+     ]
+    },
+    {
+     "id": "stadium-bravo-servers-showers-d-cold-room",
+     "name": "Cold Room",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "ranked",
+     "level": 2,
+     "evidence": "original",
+     "refs": [],
+     "basis": "Our own plan. The door between the bombs was confirmed in Ubisoft's June 2024 notes, and Showers has less open ceiling than Servers.",
+     "summary": "Use Servers as a trap room and play the end of the round from Showers and its hallway.",
+     "needs": "Patience to leave Servers on time.",
+     "prep": "Reinforce the Offices hatch and Tellers wall. Hide fire in Servers.",
+     "early": "One player delays in Archives, one in Offices. Three stay on site.",
+     "mid": "Both come home by Main Stairs or Fountain. Servers empties.",
+     "late": "Fire the first plant and swing from two sides.",
+     "turns": [
+      {
+       "if": "They come through Tellers",
+       "do": "The hallway player holds it and Servers becomes the way out"
+      },
+      {
+       "if": "The hatch falls early",
+       "do": "Move to the door and shoot the drop"
+      }
+     ],
+     "say": [
+      "Leaving Servers, stay in Showers",
+      "Fire on the defuser, swing after"
+     ],
+     "mistakes": [
+      "Lighting the canister at the first footstep.",
+      "Standing in the door between the rooms."
+     ],
+     "beat": "A team that opens the hatch and Tellers and ignores Servers.",
+     "planb": "Swap rooms. Hold Servers from Lobby and Ventilation and burn Showers.",
+     "why": "Hatch protection, fire, quick intel and one loud delay player.",
+     "weak": "The upper floor is lost by the middle of the round.",
+     "good": "Teams who plant as soon as Servers looks empty.",
+     "bans": [
+      {
+       "op": "goyo",
+       "swap": "smoke",
+       "change": "Gas is thrown from the door instead of hidden"
+      },
+      {
+       "op": "kaid",
+       "swap": "bandit",
+       "change": "Bandit guards the Tellers wall and leaves the hatch to a trap"
+      }
+     ],
+     "team": [
+      {
+       "op": "kaid",
+       "role": "support",
+       "gear": "Barbed Wire",
+       "job": "Electrify the hatch and the Tellers wall.",
+       "also": "Wire the hallway door.",
+       "prep": "Claw near the hatch, claw near Tellers.",
+       "early": "Hold Tellers with the long gun.",
+       "mid": "Step into the hallway if the wall opens.",
+       "late": "Hold the hatch drop from the door.",
+       "say": "Hatch claw is still alive.",
+       "alt": "bandit",
+       "swap": "Put batteries on Tellers and hold the hatch by eye."
+      },
+      {
+       "op": "goyo",
+       "role": "deny",
+       "gear": "Impact Grenade",
+       "job": "Burn Servers when they plant there.",
+       "also": "Open the second gap between the bombs.",
+       "prep": "Two canisters in Servers, one in the hallway.",
+       "early": "Stay in Showers out of sight.",
+       "mid": "Call if a canister is found or shot.",
+       "late": "Shoot the canister when the planter kneels.",
+       "say": "Fire is still hidden in Servers.",
+       "alt": "smoke",
+       "swap": "Keep two canisters of gas for Servers."
+      },
+      {
+       "op": "skopos",
+       "role": "roam",
+       "gear": "Impact Grenade",
+       "job": "Delay in Archives with one shell.",
+       "also": "Break a view hole toward Offices.",
+       "prep": "Leave the second shell in Showers.",
+       "early": "Hold Archives until the first breach.",
+       "mid": "Switch to the Showers shell before they reach you.",
+       "late": "Hold Showers with the second shell.",
+       "say": "Archives shell is parked, I am in Showers.",
+       "alt": "vigil",
+       "swap": "Leave Archives by Fountain before the balcony is lost."
+      },
+      {
+       "op": "melusi",
+       "role": "area",
+       "gear": "Bulletproof Camera",
+       "job": "Slow Lobby and Tellers for the hallway gun.",
+       "also": "Camera over the hallway.",
+       "prep": "Banshees at Lobby, Tellers and Ventilation.",
+       "early": "Hold Shower Hallway and listen to both sides.",
+       "mid": "Shoot the slowed player from the hallway.",
+       "late": "Fall back into Showers for the end.",
+       "say": "Lobby Banshee is humming.",
+       "alt": "lesion",
+       "swap": "Mines do the same work and give damage."
+      },
+      {
+       "op": "warden",
+       "role": "anchor",
+       "gear": "Nitro Cell",
+       "job": "Hold Showers and see through smoke.",
+       "also": "Nitro the plant or the hatch drop.",
+       "prep": "Reinforce Tellers and the hatch above Showers.",
+       "early": "Stay on the Servers side of Showers.",
+       "mid": "Use the glasses when flashes come in.",
+       "late": "Swing the door after the fire ends.",
+       "say": "Smoke in Servers, I can see him.",
+       "alt": "rook",
+       "swap": "Armor first, then the same corner with a nitro cell."
+      }
+     ]
+    },
+    {
+     "id": "stadium-bravo-servers-showers-d-filing-cabinet",
+     "name": "Filing Cabinet",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "coordinated",
+     "level": 3,
+     "evidence": "original",
+     "refs": [],
+     "basis": "Our own plan. Armory, Archives and Offices sit side by side above both bombs on the R6Calls plan.",
+     "summary": "Hold the rooms above as a second site. Three defenders use the walls between them and drop back one after another.",
+     "needs": "Good trading and an early call when Fountain is lost.",
+     "prep": "Open Archives to Offices and Archives to Armory. Reinforce both hatches.",
+     "early": "One each in Armory, Archives and Offices. Two on the bombs.",
+     "mid": "Fall back toward Fountain and Main Stairs, never through the hatches.",
+     "late": "Rebuild a hold in Showers with the remaining players.",
+     "turns": [
+      {
+       "if": "Offices falls first",
+       "do": "Archives closes the hole and moves to Armory"
+      },
+      {
+       "if": "Attackers go to Lobby",
+       "do": "The Armory player drops behind them by Main Stairs"
+      }
+     ],
+     "say": [
+      "Balcony, two on Offices",
+      "Fountain lost, all go down"
+     ],
+     "mistakes": [
+      "Making a hole that faces a balcony.",
+      "Using the same staircase as the attackers."
+     ],
+     "beat": "A push from Fountain that splits the three rooms from the stairs.",
+     "planb": "Give up the floor at 1:45 and play Cold Room.",
+     "why": "Blocks, blinding mines and a scanner fit three connected rooms.",
+     "weak": "Tellers can be opened with only two defenders below.",
+     "good": "Floor cutters who enter from one balcony.",
+     "bans": [
+      {
+       "op": "azami",
+       "swap": "mira",
+       "change": "A mirror between Archives and Offices holds the same line"
+      },
+      {
+       "op": "fenrir",
+       "swap": "ela",
+       "change": "Ela's mines stun the balcony entries"
+      }
+     ],
+     "team": [
+      {
+       "op": "azami",
+       "role": "shallow",
+       "gear": "Impact Grenade",
+       "job": "Shape Archives with barriers before the first push.",
+       "also": "Open the Offices wall with an impact.",
+       "prep": "Barriers near the balcony doors and one spare.",
+       "early": "Hold Archives from the Armory side.",
+       "mid": "Close the hole to Offices when it falls.",
+       "late": "Block the Showers hatch if it opens.",
+       "say": "Offices hole is closed now.",
+       "alt": "mira",
+       "swap": "Put the mirror where the barrier would stand."
+      },
+      {
+       "op": "fenrir",
+       "role": "area",
+       "gear": "Bulletproof Camera",
+       "job": "Blind entries from both balcony doors.",
+       "also": "Camera in Hookah Connector.",
+       "prep": "Mines in Offices, Archives and on Main Stairs.",
+       "early": "Hold Offices near Fountain, close to your exit.",
+       "mid": "Turn on the stair mine when you leave.",
+       "late": "Hold Lobby at the bottom of the stairs.",
+       "say": "Offices mine is on.",
+       "alt": "ela",
+       "swap": "Place mines by the doors and leave when they pop."
+      },
+      {
+       "op": "solis",
+       "role": "flex",
+       "gear": "Proximity Alarm",
+       "job": "Scan the balconies and call gadgets.",
+       "also": "Alarm in Fountain for the way home.",
+       "prep": "Scan drones during preparation and shoot them.",
+       "early": "Hold Armory and look at the balcony.",
+       "mid": "Call when the breacher moves to Offices.",
+       "late": "Scan the defuser from below and call the room.",
+       "say": "Breacher is on the Offices side.",
+       "alt": "valkyrie",
+       "swap": "Cameras on both balconies replace the scan."
+      },
+      {
+       "op": "thunderbird",
+       "role": "support",
+       "gear": "Barbed Wire",
+       "job": "Heal the upper trio between fights.",
+       "also": "Wire the bottom of Main Stairs.",
+       "prep": "Two stations upstairs and two on site.",
+       "early": "Hold Servers near Lobby and listen above.",
+       "mid": "Protect the stairs while they come down.",
+       "late": "Hold Showers near a station with Mute.",
+       "say": "Station in Fountain is ready.",
+       "alt": "doc",
+       "swap": "Use the monitor from Servers when someone is hit."
+      },
+      {
+       "op": "mute",
+       "role": "anchor",
+       "gear": "Nitro Cell",
+       "job": "Hold Showers and jam Tellers against breaches.",
+       "also": "Nitro under the hatch.",
+       "prep": "Jam the Tellers wall, hatch and hallway.",
+       "early": "Listen for charges at Tellers from the hallway.",
+       "mid": "Hold the wall from the hallway side.",
+       "late": "Nitro the plant in Showers from the door.",
+       "say": "Tellers is jammed and quiet.",
+       "alt": "tubarao",
+       "swap": "Freeze the first charge instead of jamming it."
+      }
+     ]
+    },
+    {
+     "id": "stadium-bravo-servers-showers-d-locker-room-talk",
+     "name": "Locker Room Talk",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "beginner",
+     "level": 1,
+     "evidence": "original",
+     "refs": [],
+     "basis": "Our own plan. Showers, Servers and Shower Hallway touch each other on the R6Calls plan, so nobody has to walk far.",
+     "summary": "Five players on the ground floor in three rooms. Traps watch the doors and everybody talks.",
+     "needs": "Reinforcements in the right order.",
+     "prep": "Reinforce the Offices hatch, Tellers wall, Ventilation wall and Armory Desk hatch.",
+     "early": "Two in Showers, two in Servers, one in the hallway.",
+     "mid": "When the ceiling opens, the Servers pair walks to the hallway.",
+     "late": "Hold Showers with four and watch the Servers bomb through the door.",
+     "turns": [
+      {
+       "if": "Lobby is attacked first",
+       "do": "The Servers pair fights with the hallway player"
+      },
+      {
+       "if": "Tellers opens",
+       "do": "One Showers player moves to the hallway for a crossfire"
+      }
+     ],
+     "say": [
+      "Ceiling open, Servers pair to hallway",
+      "Trap at Tellers, one hurt"
+     ],
+     "mistakes": [
+      "Staying in Servers to save a trap.",
+      "Everyone hiding in the same Showers corner."
+     ],
+     "beat": "Fire and flashes through the hatch into a packed room.",
+     "planb": "Go out through Tellers and return behind them.",
+     "why": "Traps, armor and a shield that need little timing.",
+     "weak": "No information from upstairs.",
+     "good": "Teams that rush Lobby or Tellers.",
+     "bans": [
+      {
+       "op": "clash",
+       "swap": "castle",
+       "change": "A panel on the hallway door buys the same time"
+      },
+      {
+       "op": "kapkan",
+       "swap": "frost",
+       "change": "Mats behind the doors replace the traps"
+      }
+     ],
+     "team": [
+      {
+       "op": "clash",
+       "role": "shallow",
+       "gear": "Barbed Wire",
+       "job": "Hold Shower Hallway with the anchored shield.",
+       "also": "Wire the Kitchen Hallway side.",
+       "prep": "Choose a shield spot facing Lobby.",
+       "early": "Anchor it and stand to the side.",
+       "mid": "Shock whoever walks in and count them.",
+       "late": "Block the hallway during the last push.",
+       "say": "Two in the hallway, slowed.",
+       "alt": "castle",
+       "swap": "Panel the hallway door and shoot when it opens."
+      },
+      {
+       "op": "kapkan",
+       "role": "area",
+       "gear": "Bulletproof Camera",
+       "job": "Trap Tellers, Lobby and Ventilation doors.",
+       "also": "Camera facing Tellers Entrance.",
+       "prep": "One trap on each entry door.",
+       "early": "Hold Servers by the hallway with Clash.",
+       "mid": "Leave when the first hole opens above.",
+       "late": "Hold Showers from the door side.",
+       "say": "Trap in Ventilation went off.",
+       "alt": "frost",
+       "swap": "Mats just inside the same doors."
+      },
+      {
+       "op": "rook",
+       "role": "anchor",
+       "gear": "Nitro Cell",
+       "job": "Give armor and hold Showers until the end.",
+       "also": "Nitro the Servers bomb through the door.",
+       "prep": "Armor first, then the hatch reinforcement.",
+       "early": "Watch the Tellers wall with Jäger.",
+       "mid": "Move off the wall if it is breached.",
+       "late": "Throw the nitro at the defuser.",
+       "say": "Armor is by the Showers door.",
+       "alt": "doc",
+       "swap": "Heal the first player who is hurt."
+      },
+      {
+       "op": "jager",
+       "role": "anchor2",
+       "gear": "Observation Blocker",
+       "job": "Catch grenades in Showers and at the door.",
+       "also": "Block a drone view of the door.",
+       "prep": "One ADS under the hatch, one at the door.",
+       "early": "Hold Showers beside Rook and watch the hatch.",
+       "mid": "Shoot drones that touch the ADS.",
+       "late": "Hold the door to Servers with a second gun.",
+       "say": "ADS under the hatch caught one.",
+       "alt": "wamai",
+       "swap": "Stick magnets near the hatch and replace them."
+      },
+      {
+       "op": "pulse",
+       "role": "flex",
+       "gear": "Observation Blocker",
+       "job": "Say how many are upstairs and where.",
+       "also": "Block the camera view of the hallway.",
+       "prep": "Reinforce the Ventilation wall into Servers.",
+       "early": "Scan the Servers ceiling from the hallway.",
+       "mid": "Tell the Servers pair when to leave.",
+       "late": "Scan Tellers and Lobby for the last push.",
+       "say": "Three above Servers, leave now.",
+       "alt": "solis",
+       "swap": "Scan for gadgets above and read the plan from them."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "stadium-bravo-kitchen-supply",
+   "name": "Kitchen and Supply",
+   "floor": "1F",
+   "rooms": [
+    "Kitchen",
+    "Supply"
+   ],
+   "overview": "Kitchen is a wide room under VIP, and Supply is a small one under Penthouse and Guitar. The whole ceiling can be opened from above. Blue Stairs touch Kitchen on one end and Main Stairs reach Lobby on the other.",
+   "key": [
+    "VIP, above Kitchen. Its floor opens over the bomb.",
+    "Penthouse and Guitar, above Supply. They finish the job on the smaller bomb.",
+    "Blue Stairs. They come down right beside Kitchen.",
+    "Lobby. It touches Supply and Kitchen Hallway, so it cuts the defenders from Main Stairs.",
+    "Toilets and Delivery. Two small rooms on the outer side of Supply that can hide a defender or an attacker."
+   ],
+   "attack": {
+    "plan": "Take VIP, then choose. Holes over Kitchen force the defenders into Supply, which is small and can be opened from Penthouse.",
+    "intel": "Drone VIP, Guitar and Hookah Hallway. Below, look at Sunrise Hallway, because a hidden player there watches Blue Stairs.",
+    "entry": "VIP Balcony and Guitar Balcony lead straight above the site. A second group can enter Hookah and hold Blue Stairs.",
+    "utility": "Bring frags for Supply. The room is small and a grenade from above leaves no safe corner.",
+    "breach": "The soft walls from Lobby into Supply and from Kitchen Hallway into Kitchen are the ground entries. One reinforced wall there is worth a hard breach.",
+    "vertical": "Open VIP near the wall to Penthouse, because the Kitchen bomb is close to that side. Then open Guitar or Penthouse for Supply.",
+    "flank": "Defenders climb Main Stairs into Penthouse. A trap at Main Stairs protects the people in VIP better than one on Blue Stairs.",
+    "time": "VIP by 2:05, holes by 1:30, ground entry at 1:00.",
+    "plant": "Plant in Kitchen under VIP if Sunrise Hallway is clear. Supply is a good plant only when Lobby is yours.",
+    "post": "Hold from VIP and Blue Stairs. Every way to the Kitchen bomb crosses open floor.",
+    "switch": "If VIP is held to the death, take Lobby and break into Supply on the ground.",
+    "solo": "Hold Blue Stairs from the top. You stop rotations and can shoot into Kitchen when they are pushed out.",
+    "mistakes": [
+     "Cutting VIP in the far corner where nobody plants.",
+     "Going down Blue Stairs before Sunrise Hallway is clear.",
+     "Leaving Toilets unchecked while planting Supply."
+    ],
+    "counter": [
+     {
+      "if": "They hold VIP with three",
+      "do": "Enter Penthouse and use the soft wall between the rooms"
+     },
+     {
+      "if": "They put a shield at Blue Stairs",
+      "do": "Use Sunrise and Kitchen Hallway"
+     },
+     {
+      "if": "They hide in Delivery",
+      "do": "Open Guitar above and throw a grenade"
+     }
+    ]
+   },
+   "defend": {
+    "plan": "Fight for VIP first, then hold Kitchen from its edges. Supply is a pocket, not a stronghold, so do not finish the round there.",
+    "walls": [
+     {
+      "what": "Kitchen wall toward Kitchen Hallway",
+      "why": "It opens a long view of the bomb",
+      "who": "Kitchen anchor"
+     },
+     {
+      "what": "Supply wall toward Lobby",
+      "why": "It stops a flat attack from Main Stairs",
+      "who": "Supply anchor"
+     },
+     {
+      "what": "VIP wall toward VIP Hallway",
+      "why": "It helps the player above hold one door less",
+      "who": "VIP player"
+     }
+    ],
+    "openings": "Open Supply to Kitchen. The wall is soft and the small room needs a second exit.",
+    "hatches": "Neither bomb has a hatch. The Penthouse hatch drops at the west stairs, so keep it for a quick return.",
+    "vertical": "Expect every part of the ceiling to break. Move along the walls and use the noise to see where they stand.",
+    "intel": "One camera in VIP and one in Lobby show the two real threats.",
+    "deny": "Gas, fire or a drone burst works well in Kitchen because the planter has few corners to hide in.",
+    "area": "Trap Blue Stairs and the Sunrise side. Those doors are used even when the attack is vertical.",
+    "roam": "Use Penthouse and Main Stairs. You arrive behind VIP and can drop back through the hatch.",
+    "anchor": "Kitchen anchors use the Sunrise Hallway side. The Supply anchor keeps the opening to Kitchen behind him.",
+    "late": "Hold the Kitchen bomb from Sunrise Hallway, Kitchen Hallway and Supply at once.",
+    "retake": "Come from Kitchen Hallway and Supply together. Blue Stairs is the worst way back when they hold VIP.",
+    "solo": "Stay in Sunrise Hallway. It is outside the marked open floor of VIP and sees the stairs and Kitchen.",
+    "mistakes": [
+     "Standing in the centre of Kitchen after VIP is lost.",
+     "Three defenders in Supply.",
+     "Reinforcing Supply off from Kitchen and trapping your anchor."
+    ],
+    "adapt": [
+     {
+      "if": "They open VIP every round",
+      "do": "Start with two in VIP and one in Penthouse"
+     },
+     {
+      "if": "They rush Blue Stairs",
+      "do": "Block them and hold from Sunrise Hallway"
+     },
+     {
+      "if": "They come from Lobby",
+      "do": "Bring the Penthouse player down the hatch"
+     },
+     {
+      "if": "They plant Supply",
+      "do": "Leave fire there and hold the opening."
+     }
+    ]
+   },
+   "ops": {
+    "attack": [
+     {
+      "op": "buck",
+      "why": "Opens VIP over Kitchen and Guitar over Supply in one round."
+     },
+     {
+      "op": "sledge",
+      "why": "The hammer and frags suit the small Supply room."
+     },
+     {
+      "op": "gridlock",
+      "why": "Stingers keep Main Stairs quiet."
+     },
+     {
+      "op": "glaz",
+      "why": "Holds the length of Kitchen through smoke."
+     },
+     {
+      "op": "fuze",
+      "why": "Clusters through the VIP floor empty Kitchen."
+     },
+     {
+      "op": "jackal",
+      "why": "Finds the player who hides between Toilets and Delivery."
+     }
+    ],
+    "defend": [
+     {
+      "op": "pulse",
+      "why": "Reads the players walking in VIP."
+     },
+     {
+      "op": "jager",
+      "why": "Stops frags dropped into Supply."
+     },
+     {
+      "op": "castle",
+      "why": "A panel at Blue Stairs changes the timing of a push."
+     },
+     {
+      "op": "echo",
+      "why": "Yokai can watch the big Kitchen from above."
+     },
+     {
+      "op": "tachanka",
+      "why": "Fire covers the open part of Kitchen."
+     },
+     {
+      "op": "caveira",
+      "why": "Penthouse, Guitar and Bathroom give many corners to wait in."
+     }
+    ]
+   },
+   "audio": [
+    {
+     "hear": "Drilling or shots above the middle of Kitchen",
+     "means": "VIP is being opened",
+     "do": "Move to Sunrise Hallway or the Supply opening."
+    },
+    {
+     "hear": "A door near the southeast stairs",
+     "means": "Someone is on Blue Stairs",
+     "do": "Hold the Kitchen side of the stairs and warn Sunrise Hallway."
+    },
+    {
+     "hear": "Steps over Supply",
+     "means": "Guitar or Penthouse is lost",
+     "do": "Leave Supply before the first grenade."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Which room is above the Kitchen bomb?",
+     "options": [
+      "Guitar",
+      "VIP",
+      "Hookah",
+      "Fountain"
+     ],
+     "right": 1,
+     "why": "VIP covers most of Kitchen. Guitar is over Supply and Delivery."
+    },
+    {
+     "q": "Where is a Kitchen anchor less exposed to holes in VIP?",
+     "options": [
+      "Sunrise Hallway",
+      "Beside the bomb",
+      "The middle of Kitchen",
+      "Under the Penthouse wall"
+     ],
+     "right": 0,
+     "why": "Sunrise Hallway sits mostly under Hookah Hallway."
+    },
+    {
+     "q": "Which ground room attacks Supply through a soft wall from the Main Stairs side?",
+     "options": [
+      "Sunrise",
+      "Tellers",
+      "Lobby",
+      "Ventilation"
+     ],
+     "right": 2,
+     "why": "Lobby and Supply share a soft wall, and Main Stairs end in Lobby."
+    },
+    {
+     "q": "Which staircase ends right beside Kitchen?",
+     "options": [
+      "Main Stairs",
+      "Blue Stairs",
+      "Both",
+      "Neither"
+     ],
+     "right": 1,
+     "why": "Blue Stairs touch Kitchen and Sunrise Hallway. Main Stairs end at Lobby."
+    }
+   ],
+   "sense": [
+    {
+     "side": "attack",
+     "state": "4v4, 1:20 left. VIP is yours and Kitchen has two holes. Nobody has seen Sunrise Hallway.",
+     "ask": "How do you start the ground attack?",
+     "options": [
+      {
+       "do": "Drone the hallway and keep shooting from above",
+       "good": "You learn where the last anchors stand",
+       "bad": "The clock keeps running",
+       "mark": 3
+      },
+      {
+       "do": "Send two down Blue Stairs now",
+       "good": "It uses the pressure from the holes",
+       "bad": "A hidden player can trade twice",
+       "mark": 1
+      },
+      {
+       "do": "Send two round through Lobby and open Supply",
+       "good": "It pinches from the other side",
+       "bad": "VIP is left with two players",
+       "mark": 2
+      }
+     ],
+     "more": "Whether Blue Stairs has a trap.",
+     "flip": "If a teammate already stood in Sunrise, going down at once would be fine."
+    },
+    {
+     "side": "defend",
+     "state": "4v4, 1:00 left. VIP is lost. You are in Supply with a teammate. Kitchen is empty.",
+     "ask": "Do you stay?",
+     "options": [
+      {
+       "do": "Leave to Lobby and hold Supply and Kitchen Hallway",
+       "good": "You are free to move and not under Guitar",
+       "bad": "You may meet attackers from Main Stairs",
+       "mark": 2
+      },
+      {
+       "do": "One stays at the opening, one goes to Toilets",
+       "good": "You keep a crossfire on Supply",
+       "bad": "Both rooms are under Penthouse",
+       "mark": 1
+      },
+      {
+       "do": "Move through Kitchen to Sunrise Hallway now",
+       "good": "You reach the safest side",
+       "bad": "You must cross under the holes",
+       "mark": 2
+      }
+     ],
+     "more": "Whether someone is walking in Guitar.",
+     "flip": "If Guitar were still held, Supply would be the best room."
+    }
+   ],
+   "strategies": [
+    {
+     "id": "stadium-bravo-kitchen-supply-a-glass-ceiling",
+     "name": "Glass Ceiling",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "ranked",
+     "level": 2,
+     "evidence": "original",
+     "refs": [],
+     "basis": "Our own plan. The R6Calls plan marks one large open floor over Kitchen and Supply, under VIP, Guitar and Penthouse.",
+     "summary": "Take VIP and Guitar, open both bombs from above and walk the defuser down Blue Stairs last.",
+     "needs": "Main Stairs trapped or watched.",
+     "prep": "Drones check VIP, Guitar and Hookah Hallway for roamers.",
+     "early": "Three enter by VIP Balcony and Guitar Balcony. Two clear Hookah and the top of Blue Stairs.",
+     "mid": "Buck cuts over Kitchen, then over Supply. The others hold the hallway doors.",
+     "late": "Clear Sunrise Hallway, plant in Kitchen and keep two guns above.",
+     "turns": [
+      {
+       "if": "VIP is empty at the start",
+       "do": "Use the time to open Supply as well"
+      },
+      {
+       "if": "Two defenders stay in Penthouse",
+       "do": "Push them out through the soft wall first"
+      }
+     ],
+     "say": [
+      "Kitchen open, two went to Supply",
+      "Blue Stairs clear, going down"
+     ],
+     "mistakes": [
+      "All five players in VIP.",
+      "Cutting Supply first and leaving Kitchen dark."
+     ],
+     "beat": "A strong Penthouse roamer who never leaves the VIP group alone.",
+     "planb": "Drop through Hookah into Sunrise and enter Kitchen on foot.",
+     "why": "A fast cutter, an intel tool, a stair trap and two good rifles.",
+     "weak": "No hard breach if the ground walls decide the round.",
+     "good": "Defences that hold from inside Kitchen.",
+     "bans": [
+      {
+       "op": "buck",
+       "swap": "sledge",
+       "change": "The hammer needs a clear room but also brings frags"
+      },
+      {
+       "op": "gridlock",
+       "swap": "nomad",
+       "change": "Airjabs cover Main Stairs"
+      }
+     ],
+     "team": [
+      {
+       "op": "buck",
+       "role": "vertical",
+       "gear": "Stun Grenade",
+       "job": "Open VIP over Kitchen, then Guitar over Supply.",
+       "also": "Flash anchors who hide below the wall.",
+       "prep": "Drone VIP and the Guitar corner.",
+       "early": "Enter VIP from the balcony second.",
+       "mid": "Cut near the Penthouse wall, where the bomb is.",
+       "late": "Hold the defuser from two different holes.",
+       "say": "Kitchen open near the bomb.",
+       "alt": "sledge",
+       "swap": "Hammer over the bomb and drop a frag into Supply."
+      },
+      {
+       "op": "iana",
+       "role": "entry",
+       "gear": "Smoke Grenade",
+       "job": "Clear VIP for the cutter and watch Penthouse.",
+       "also": "Smoke Sunrise Hallway for the crossing.",
+       "prep": "Send a drone into Penthouse and leave it.",
+       "early": "Use the hologram at the balcony door.",
+       "mid": "Hold the Penthouse wall from VIP.",
+       "late": "Lead down Blue Stairs with the hologram.",
+       "say": "Hologram sees nobody in VIP.",
+       "alt": "ying",
+       "swap": "Blind VIP and Guitar together, then enter."
+      },
+      {
+       "op": "gridlock",
+       "role": "flank",
+       "gear": "Frag Grenade",
+       "job": "Cover Main Stairs and VIP Hallway.",
+       "also": "Frag Supply through a hole.",
+       "prep": "Leave a drone in Fountain to watch the stairs.",
+       "early": "Follow Iana and turn to VIP Hallway.",
+       "mid": "Throw stingers toward Main Stairs and VIP Hallway.",
+       "late": "Stay above and watch your stingers.",
+       "say": "Stingers in VIP Hallway, one stepped on them.",
+       "alt": "nomad",
+       "swap": "Airjabs at Main Stairs and VIP Hallway."
+      },
+      {
+       "op": "osa",
+       "role": "second",
+       "gear": "Claymore",
+       "job": "Hold the top of Blue Stairs safely.",
+       "also": "Claymore Hookah Hallway.",
+       "prep": "Drone Blue Stairs to the bottom.",
+       "early": "Clear Hookah with Glaz and check its hatch.",
+       "mid": "Put a clear shield on the landing and look down.",
+       "late": "Move the shield to the bottom for the plant.",
+       "say": "Blue Stairs are mine from the top.",
+       "alt": "blackbeard",
+       "swap": "Hold the stairs with the folding shield."
+      },
+      {
+       "op": "glaz",
+       "role": "support",
+       "gear": "Smoke Grenade",
+       "job": "Carry the defuser and shoot through smoke.",
+       "also": "Smoke Kitchen before you cross.",
+       "prep": "Drone Sunrise Hallway and Kitchen Hallway.",
+       "early": "Clear Hookah and keep the defuser safe.",
+       "mid": "Wait on the landing behind Osa.",
+       "late": "Smoke the bomb and plant under VIP.",
+       "say": "Smoke is down, I can see through it.",
+       "alt": "sens",
+       "swap": "Roll a screen across Kitchen and plant behind it."
+      }
+     ]
+    },
+    {
+     "id": "stadium-bravo-kitchen-supply-a-supply-and-demand",
+     "name": "Supply and Demand",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "coordinated",
+     "level": 3,
+     "evidence": "original",
+     "refs": [],
+     "basis": "Our own plan. Supply touches Lobby, Kitchen, Toilets and Delivery on the R6Calls plan, and it lies under Guitar and Penthouse.",
+     "summary": "Take the small bomb first. Empty Supply with grenades from above and break in from Lobby.",
+     "needs": "Penthouse and Lobby held at the same time.",
+     "prep": "Drones watch Supply, Toilets and Lobby. Note any grenade catchers.",
+     "early": "Three take Penthouse by its balcony. Two walk down Main Stairs to Lobby.",
+     "mid": "Remove catchers, then frag from above and open the Lobby wall.",
+     "late": "Plant in Supply and hold the opening to Kitchen.",
+     "turns": [
+      {
+       "if": "Kitchen players rush through the opening",
+       "do": "The Lobby pair shoots the gap"
+      },
+      {
+       "if": "Supply has fire waiting",
+       "do": "Trigger it from above first"
+      }
+     ],
+     "say": [
+      "Catcher gone, frags in",
+      "Lobby wall open, Supply clear"
+     ],
+     "mistakes": [
+      "Throwing frags before the catchers are gone.",
+      "Forgetting Delivery behind the planter."
+     ],
+     "beat": "Defenders who leave Supply empty and shoot from Kitchen after the plant.",
+     "planb": "Shift one room and plant Kitchen from Supply.",
+     "why": "Many explosives, a drone destroyer and a wall breaker for one small room.",
+     "weak": "Hard if Penthouse cannot be taken in the first minute.",
+     "good": "Anchors who think Supply is safe.",
+     "bans": [
+      {
+       "op": "kali",
+       "swap": "iq",
+       "change": "IQ shoots catchers through the floor holes"
+      },
+      {
+       "op": "sledge",
+       "swap": "ram",
+       "change": "The robot opens the floor and the team adds the frags"
+      }
+     ],
+     "team": [
+      {
+       "op": "sledge",
+       "role": "vertical",
+       "gear": "Frag Grenade",
+       "job": "Open Penthouse and Guitar over Supply.",
+       "also": "Drop the first frag into the corner.",
+       "prep": "Drone Penthouse and Bathroom for a camper.",
+       "early": "Enter from Penthouse Balcony and clear Bathroom.",
+       "mid": "Hammer two holes away from the hatch.",
+       "late": "Hold the Supply bomb from above.",
+       "say": "Supply hole ready, wait for frags.",
+       "alt": "ram",
+       "swap": "Drive the robot from Guitar to Penthouse."
+      },
+      {
+       "op": "kali",
+       "role": "clear",
+       "gear": "Smoke Grenade",
+       "job": "Destroy catchers and mirrors around Supply.",
+       "also": "Smoke Lobby for the group below.",
+       "prep": "Drone Supply and count devices on the walls.",
+       "early": "Clear Guitar with the long gun.",
+       "mid": "Lance the wall or floor beside a device.",
+       "late": "Hold Kitchen through the Supply opening.",
+       "say": "Catcher destroyed, throw now.",
+       "alt": "iq",
+       "swap": "Find the device from above and shoot it through a hole."
+      },
+      {
+       "op": "finka",
+       "role": "second",
+       "gear": "Frag Grenade",
+       "job": "Add frags and boost the ground pair.",
+       "also": "Heal a hurt player in Penthouse.",
+       "prep": "Leave a drone in VIP to guard your side.",
+       "early": "Enter Penthouse with Sledge and face VIP.",
+       "mid": "Throw your frag after his through the second hole.",
+       "late": "Boost when the Lobby pair enters.",
+       "say": "Second frag in, boost on.",
+       "alt": "deimos",
+       "swap": "Track the anchor and frag his new corner."
+      },
+      {
+       "op": "ace",
+       "role": "breach",
+       "gear": "Claymore",
+       "job": "Open the Lobby wall into Supply.",
+       "also": "Claymore Main Stairs behind you.",
+       "prep": "Drone the wall for reinforcement from Lobby.",
+       "early": "Go down Main Stairs with Capitão.",
+       "mid": "Throw a canister when the second frag lands.",
+       "late": "Hold Kitchen Hallway from Lobby while they plant.",
+       "say": "Lobby wall is open.",
+       "alt": "hibana",
+       "swap": "Pellets open the wall while you watch Kitchen Hallway."
+      },
+      {
+       "op": "capitao",
+       "role": "support",
+       "gear": "Impact EMP Grenade",
+       "job": "Burn Toilets and plant in Supply.",
+       "also": "EMP a trap in Supply.",
+       "prep": "Drone Toilets and Delivery for hidden players.",
+       "early": "Clear Lobby with Ace and look at Kitchen Hallway.",
+       "mid": "Burn the Toilets door to stop a swing.",
+       "late": "Enter Supply and plant beside the Lobby wall.",
+       "say": "Fire on Toilets, planting Supply.",
+       "alt": "zofia",
+       "swap": "Stun Toilets and carry the defuser."
+      }
+     ]
+    },
+    {
+     "id": "stadium-bravo-kitchen-supply-a-blue-line-express",
+     "name": "Blue Line Express",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "beginner",
+     "level": 1,
+     "evidence": "original",
+     "refs": [],
+     "basis": "Our own plan. Blue Stairs and Sunrise Hallway both touch Kitchen on the R6Calls plan.",
+     "summary": "Everybody goes through the east side. Take Hookah, use its hatch or Blue Stairs and enter Kitchen as one group.",
+     "needs": "Simple grenades and a shield in front.",
+     "prep": "Drones look at Sunrise, Blue Stairs and Kitchen.",
+     "early": "All five take Hookah and Hookah Hallway.",
+     "mid": "Two open the Hookah hatch and drop into Sunrise. Three go down Blue Stairs.",
+     "late": "Meet in Sunrise Hallway, smoke Kitchen and plant near the stairs.",
+     "turns": [
+      {
+       "if": "Blue Stairs are blocked",
+       "do": "All five use the hatch side"
+      },
+      {
+       "if": "Kitchen is empty",
+       "do": "Plant first and clear Supply after"
+      }
+     ],
+     "say": [
+      "Hatch open, dropping Sunrise",
+      "Sunrise Hallway ours, smoke Kitchen"
+     ],
+     "mistakes": [
+      "Spreading across the map after the first kill.",
+      "Planting in the middle of Kitchen."
+     ],
+     "beat": "Defenders who hold VIP and drop behind on Blue Stairs.",
+     "planb": "Climb back and take VIP with the time left.",
+     "why": "A shield, smoke, a drone tool and a breach charge.",
+     "weak": "All pressure comes from one side.",
+     "good": "Teams that leave only traps in the east.",
+     "bans": [
+      {
+       "op": "montagne",
+       "swap": "blitz",
+       "change": "Blitz clears the stairs faster"
+      },
+      {
+       "op": "amaru",
+       "swap": "striker",
+       "change": "Striker drops the hatch with a hard breach charge"
+      }
+     ],
+     "team": [
+      {
+       "op": "montagne",
+       "role": "entry",
+       "gear": "Smoke Grenade",
+       "job": "Lead down Blue Stairs with the shield.",
+       "also": "Smoke Kitchen when you reach it.",
+       "prep": "Drone Blue Stairs for wire and traps.",
+       "early": "Clear Hookah Hallway in front of the group.",
+       "mid": "Extend at the bottom and face Kitchen.",
+       "late": "Stand between Supply and the planter.",
+       "say": "Shield at the bottom, one in Kitchen.",
+       "alt": "blitz",
+       "swap": "Rush the bottom step and flash."
+      },
+      {
+       "op": "amaru",
+       "role": "flank",
+       "gear": "Hard Breach Charge",
+       "job": "Open the Hookah hatch and drop first.",
+       "also": "Climb back up if it goes wrong.",
+       "prep": "Drone Sunrise and Sunrise Entrance before the drop.",
+       "early": "Enter Hookah by hook from outside.",
+       "mid": "Blow the hatch and drop with Lion.",
+       "late": "Hold Sunrise Hallway toward Kitchen Hallway.",
+       "say": "Down in Sunrise, it is clear.",
+       "alt": "striker",
+       "swap": "Set the charge and drop without a hook."
+      },
+      {
+       "op": "lion",
+       "role": "intel",
+       "gear": "Frag Grenade",
+       "job": "Scan when both groups are down.",
+       "also": "Frag the Supply opening.",
+       "prep": "Leave a drone in Kitchen near the bomb.",
+       "early": "Clear Hookah with Amaru and cover the hatch.",
+       "mid": "Drop second and scan Kitchen at once.",
+       "late": "Watch Kitchen Hallway during the plant.",
+       "say": "Both groups down, scan now.",
+       "alt": "dokkaebi",
+       "swap": "Send a payload toward Supply instead."
+      },
+      {
+       "op": "twitch",
+       "role": "clear",
+       "gear": "Smoke Grenade",
+       "job": "Break traps on the stairs and in Kitchen.",
+       "also": "Smoke the plant from the stairs.",
+       "prep": "Drive the shock drone down Blue Stairs.",
+       "early": "Follow Montagne with a drone ready.",
+       "mid": "Shock the first trap or camera.",
+       "late": "Plant close to Blue Stairs behind the shield.",
+       "say": "Stairs are clear of traps.",
+       "alt": "thatcher",
+       "swap": "Switch devices off from the landing above."
+      },
+      {
+       "op": "ash",
+       "role": "second",
+       "gear": "Breach Charge",
+       "job": "Fight behind the shield and call targets.",
+       "also": "Break the Supply wall from Kitchen.",
+       "prep": "Drone Supply for an anchor or a trap.",
+       "early": "Cover the hallway behind Montagne on the way.",
+       "mid": "Step past the shield after a flash.",
+       "late": "Clear Supply and hold it during the plant.",
+       "say": "Supply is clear.",
+       "alt": "sledge",
+       "swap": "Hammer the Supply wall and use a frag."
+      }
+     ]
+    },
+    {
+     "id": "stadium-bravo-kitchen-supply-d-vip-only",
+     "name": "VIP Only",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "coordinated",
+     "level": 2,
+     "evidence": "original",
+     "refs": [],
+     "basis": "Our own plan. VIP sits over Kitchen and touches Penthouse, Guitar and Blue Stairs on the R6Calls plan.",
+     "summary": "Start in the room above. Attackers cannot cut a floor that is full of defenders.",
+     "needs": "A sure way back by Blue Stairs and the Penthouse hatch.",
+     "prep": "Open VIP to Penthouse and Guitar. Reinforce VIP toward the hallway.",
+     "early": "Two in VIP, one in Penthouse. Two on the ground.",
+     "mid": "Hold until one side is entered, then swing it through the holes once.",
+     "late": "Come down and hold Kitchen from Sunrise Hallway and Supply.",
+     "turns": [
+      {
+       "if": "Hookah is taken quietly",
+       "do": "VIP steps back into Penthouse"
+      },
+      {
+       "if": "Two attackers die on the balcony",
+       "do": "Stay upstairs for thirty more seconds"
+      }
+     ],
+     "say": [
+      "Balcony VIP, one on glass",
+      "Dropping hatch, coming to Lobby"
+     ],
+     "mistakes": [
+      "Everyone leaving by Blue Stairs, where Hookah can shoot.",
+      "Letting the Penthouse player die alone."
+     ],
+     "beat": "A slow entry through Hookah and Fountain that closes both exits.",
+     "planb": "Give VIP up and put a nitro cell on its floor from below.",
+     "why": "Mines, magnets and a silent hunter for three linked rooms.",
+     "weak": "Lobby has almost no defence early.",
+     "good": "Balcony entries.",
+     "bans": [
+      {
+       "op": "ela",
+       "swap": "thorn",
+       "change": "Thorn's shells punish the same balcony door"
+      },
+      {
+       "op": "caveira",
+       "swap": "oryx",
+       "change": "Oryx uses the holes and the hatch faster"
+      }
+     ],
+     "team": [
+      {
+       "op": "ela",
+       "role": "shallow",
+       "gear": "Deployable Shield",
+       "job": "Hold VIP with mines at the balcony.",
+       "also": "Shield the hole to Penthouse.",
+       "prep": "Mines beside both VIP Balcony entries.",
+       "early": "Wait on the Blue Stairs side of VIP.",
+       "mid": "Swing when the mine pops, then step back.",
+       "late": "Go down and hold Sunrise Hallway.",
+       "say": "Mine popped, one on the balcony.",
+       "alt": "thorn",
+       "swap": "Shells explode later, so wait before you swing."
+      },
+      {
+       "op": "caveira",
+       "role": "roam",
+       "gear": "Impact Grenade",
+       "job": "Wait in Guitar or Bathroom for a lone entry.",
+       "also": "Open Guitar to VIP with an impact.",
+       "prep": "Open the wall and wait off the balcony line.",
+       "early": "Let the first attacker pass into Penthouse.",
+       "mid": "Attack from behind when VIP fights.",
+       "late": "Drop the hatch and hold Lobby.",
+       "say": "Behind them in Guitar.",
+       "alt": "oryx",
+       "swap": "Dash through the wall and climb back by the hatch."
+      },
+      {
+       "op": "wamai",
+       "role": "support",
+       "gear": "Nitro Cell",
+       "job": "Protect VIP and later Supply from grenades.",
+       "also": "Nitro the ceiling of Kitchen.",
+       "prep": "Magnets in VIP and one below.",
+       "early": "Hold Penthouse and trade for Ela.",
+       "mid": "Drop the hatch after the first trade.",
+       "late": "Nitro a planter in Kitchen from Supply.",
+       "say": "Magnet took the frag in VIP.",
+       "alt": "jager",
+       "swap": "Set two ADS in VIP and leave them."
+      },
+      {
+       "op": "tachanka",
+       "role": "deny",
+       "gear": "Deployable Shield",
+       "job": "Hold Kitchen with fire and the stairs shield.",
+       "also": "Shield the bottom of Blue Stairs.",
+       "prep": "Shield the stairs and open Supply.",
+       "early": "Stay in Sunrise Hallway and hear the fight above.",
+       "mid": "Burn Blue Stairs if they follow the team.",
+       "late": "Fire on the Kitchen plant from the hallway.",
+       "say": "Fire on Blue Stairs, use the hatch.",
+       "alt": "goyo",
+       "swap": "Hide canisters in Kitchen and at the stairs."
+      },
+      {
+       "op": "alibi",
+       "role": "anchor",
+       "gear": "Proximity Alarm",
+       "job": "Hold Lobby and Supply with holograms.",
+       "also": "Alarm at Main Stairs.",
+       "prep": "Holograms at the Lobby door and Toilets.",
+       "early": "Hold Supply near the opening to Kitchen.",
+       "mid": "Call who shoots at the holograms.",
+       "late": "Hold Kitchen from the Supply opening.",
+       "say": "One pinged in Lobby.",
+       "alt": "lesion",
+       "swap": "Mines in Lobby slow the same push."
+      }
+     ]
+    },
+    {
+     "id": "stadium-bravo-kitchen-supply-d-edge-of-the-plate",
+     "name": "Edge of the Plate",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "ranked",
+     "level": 2,
+     "evidence": "original",
+     "refs": [],
+     "basis": "Our own plan. Sunrise Hallway and Kitchen Hallway lie beside Kitchen but mostly outside the VIP floor on the R6Calls plan.",
+     "summary": "Defend Kitchen without standing in it. Three players hold the edges, one drone watches the bomb and one player bothers VIP.",
+     "needs": "Belief that an empty bomb room is fine.",
+     "prep": "Reinforce Lobby toward Supply. Open Supply to Kitchen and Kitchen to Kitchen Hallway.",
+     "early": "One in VIP, one in each hallway, two around Supply.",
+     "mid": "VIP comes down Blue Stairs and joins Sunrise Hallway.",
+     "late": "Stop the planter and swing from two edges at once.",
+     "turns": [
+      {
+       "if": "Sunrise is entered",
+       "do": "The hallway player steps to the stairs side and calls for help"
+      },
+      {
+       "if": "Lobby is taken",
+       "do": "Leave Supply through Kitchen Hallway"
+      }
+     ],
+     "say": [
+      "Kitchen is empty, stay on the edges",
+      "Plant stopped, swing both sides"
+     ],
+     "mistakes": [
+      "Peeking the hole player above.",
+      "Both hallway players watching the same door."
+     ],
+     "beat": "Attackers who clear the hallways one after another before planting.",
+     "planb": "Hold Supply and Lobby as a pair and retake.",
+     "why": "A plant stopper, a fast healer and tools that hold hallways.",
+     "weak": "Needs calm players in the last twenty seconds.",
+     "good": "Teams that trust their holes over Kitchen.",
+     "bans": [
+      {
+       "op": "echo",
+       "swap": "maestro",
+       "change": "Evil Eyes burn the planter from a corner"
+      },
+      {
+       "op": "denari",
+       "swap": "frost",
+       "change": "Mats behind doors keep the hallways busy"
+      }
+     ],
+     "team": [
+      {
+       "op": "echo",
+       "role": "deny",
+       "gear": "Impact Grenade",
+       "job": "Watch Kitchen and stop the plant.",
+       "also": "Open Kitchen Hallway for a view.",
+       "prep": "One Yokai in Kitchen, one in Lobby.",
+       "early": "Sit in Kitchen Hallway with the drone view.",
+       "mid": "Move the drone when VIP is opened.",
+       "late": "Burst the planter and count the swing.",
+       "say": "Stopped him, swing in two.",
+       "alt": "maestro",
+       "swap": "Use the laser on the planter and call his place."
+      },
+      {
+       "op": "denari",
+       "role": "area",
+       "gear": "Observation Blocker",
+       "job": "Laser both hallway doors on the east side.",
+       "also": "Hide connectors behind an observation blocker.",
+       "prep": "Lasers at Sunrise and Blue Stairs.",
+       "early": "Hold Sunrise Hallway behind the lasers.",
+       "mid": "Reset a laser after it breaks.",
+       "late": "Swing Kitchen with Vigil after the burst.",
+       "say": "Laser cut at Blue Stairs.",
+       "alt": "frost",
+       "swap": "Place mats just inside Sunrise and the stairs door."
+      },
+      {
+       "op": "vigil",
+       "role": "roam",
+       "gear": "Bulletproof Camera",
+       "job": "Annoy the cutters in VIP and return alive.",
+       "also": "Camera in Hookah Hallway.",
+       "prep": "Hide in Guitar without being droned.",
+       "early": "Shoot once, then go to Hookah Hallway.",
+       "mid": "Take Blue Stairs before they are closed.",
+       "late": "Hold the stairs side of Kitchen.",
+       "say": "Hit one in VIP, going down.",
+       "alt": "solis",
+       "swap": "Track their drones and leave earlier."
+      },
+      {
+       "op": "doc",
+       "role": "support",
+       "gear": "Barbed Wire",
+       "job": "Heal the hallway players from Supply.",
+       "also": "Wire Lobby near Supply.",
+       "prep": "Wire the Lobby door and open the wall.",
+       "early": "Hold Supply with the monitor nearby.",
+       "mid": "Heal Denari after the first contact.",
+       "late": "Leave Supply when Guitar is loud.",
+       "say": "Healing Sunrise Hallway.",
+       "alt": "rook",
+       "swap": "Armor makes the first contact safer."
+      },
+      {
+       "op": "warden",
+       "role": "anchor",
+       "gear": "Deployable Shield",
+       "job": "Hold Kitchen Hallway through smoke and flashes.",
+       "also": "Shield the hallway toward Lobby.",
+       "prep": "Shield the hallway and check the view.",
+       "early": "Watch Lobby and the bomb by turns.",
+       "mid": "Turn on the glasses when smoke falls.",
+       "late": "Swing with Denari after the burst.",
+       "say": "I see him in the smoke, left of the bomb.",
+       "alt": "aruni",
+       "swap": "Gates on the hallway doors replace the glasses."
+      }
+     ]
+    },
+    {
+     "id": "stadium-bravo-kitchen-supply-d-closed-kitchen",
+     "name": "Closed Kitchen",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "beginner",
+     "level": 1,
+     "evidence": "original",
+     "refs": [],
+     "basis": "Our own plan. Blue Stairs, Lobby, Sunrise Hallway and Kitchen Hallway are the ground entries on the R6Calls plan.",
+     "summary": "Five players on the ground floor, a trap at every door and one agreed place to go when the ceiling opens.",
+     "needs": "Everybody knows the way to Sunrise Hallway.",
+     "prep": "Reinforce Lobby and Kitchen Hallway. Open Supply to Kitchen. Trap the doors.",
+     "early": "Two in Kitchen, two in Supply, one in Sunrise Hallway.",
+     "mid": "The first hole sends the Kitchen pair to Sunrise Hallway.",
+     "late": "Hold Kitchen from the hallway and Supply.",
+     "turns": [
+      {
+       "if": "Supply gets a grenade from above",
+       "do": "That pair leaves through Kitchen Hallway"
+      },
+      {
+       "if": "Blue Stairs trap goes off",
+       "do": "The hallway player holds and calls"
+      }
+     ],
+     "say": [
+      "Hole in VIP, go to the hallway",
+      "Trap on Blue Stairs, one"
+     ],
+     "mistakes": [
+      "Shooting at the ceiling for a whole minute.",
+      "Leaving Supply one by one."
+     ],
+     "beat": "A team that opens VIP and Guitar at the same time.",
+     "planb": "Walk out through Lobby and retake as five.",
+     "why": "Door traps, catchers, gas and cameras are easy to use.",
+     "weak": "The attackers choose the time.",
+     "good": "Rushes down Blue Stairs.",
+     "bans": [
+      {
+       "op": "kapkan",
+       "swap": "thorn",
+       "change": "Shells above the doors replace the traps"
+      },
+      {
+       "op": "mozzie",
+       "swap": "valkyrie",
+       "change": "Cameras in VIP and Lobby give the same warnings"
+      }
+     ],
+     "team": [
+      {
+       "op": "kapkan",
+       "role": "area",
+       "gear": "Barbed Wire",
+       "job": "Trap Blue Stairs, Lobby and Sunrise.",
+       "also": "Wire Blue Stairs.",
+       "prep": "Three traps on three doors, none in the bomb rooms.",
+       "early": "Hold Kitchen near Sunrise Hallway with Smoke.",
+       "mid": "Shoot whoever sets off a trap.",
+       "late": "Hold the stairs from the hallway.",
+       "say": "Blue Stairs trap is gone.",
+       "alt": "thorn",
+       "swap": "Place shells above the same doors and wait for the bang."
+      },
+      {
+       "op": "jager",
+       "role": "anchor",
+       "gear": "Bulletproof Camera",
+       "job": "Catch grenades in Supply and Kitchen.",
+       "also": "Camera facing Lobby.",
+       "prep": "One ADS in each bomb room.",
+       "early": "Hold Supply and keep the opening clear.",
+       "mid": "Leave when both ADS are used.",
+       "late": "Hold the bomb from Kitchen Hallway.",
+       "say": "Supply ADS still has a charge.",
+       "alt": "wamai",
+       "swap": "Magnets need replacing, so stay near them."
+      },
+      {
+       "op": "smoke",
+       "role": "deny",
+       "gear": "Barbed Wire",
+       "job": "Gas Kitchen when they plant under VIP.",
+       "also": "Wire the Lobby door.",
+       "prep": "Reinforce Kitchen Hallway toward the Kitchen bomb.",
+       "early": "Hold Supply with the shotgun beside Jäger.",
+       "mid": "Move to Sunrise Hallway when told.",
+       "late": "Gas the bomb and wait before you swing.",
+       "say": "Gas on Kitchen, hold.",
+       "alt": "tachanka",
+       "swap": "Burn the planter from the hallway."
+      },
+      {
+       "op": "mozzie",
+       "role": "intel",
+       "gear": "Nitro Cell",
+       "job": "Take a drone and watch VIP.",
+       "also": "Nitro the ceiling under VIP.",
+       "prep": "Pests at Blue Stairs and Lobby.",
+       "early": "Send the captured drone to VIP.",
+       "mid": "Tell the team where they cut.",
+       "late": "Nitro the planter if Smoke is dead.",
+       "say": "Drone in VIP sees two.",
+       "alt": "valkyrie",
+       "swap": "Hide cameras in VIP and Lobby."
+      },
+      {
+       "op": "sentry",
+       "role": "flex",
+       "gear": "Impact Grenade",
+       "job": "Hold Sunrise Hallway and connect rooms.",
+       "also": "Bring an alarm for the Sunrise door.",
+       "prep": "Alarm in Sunrise, impact for Supply.",
+       "early": "Watch Blue Stairs from the hallway.",
+       "mid": "Make room for the Kitchen pair.",
+       "late": "Hold the Kitchen door for the swing.",
+       "say": "Sunrise is quiet.",
+       "alt": "pulse",
+       "swap": "Read the stairs and VIP with the sensor."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "stadium-bravo-armory-archives",
+   "name": "Armory and Archives",
+   "floor": "2F",
+   "rooms": [
+    "Armory",
+    "Archives"
+   ],
+   "overview": "The bombs sit next to each other on the northwest side of the top floor with two soft walls between them. There is only roof above, so the attack comes level from balconies, Offices, Fountain and Main Stairs, or from below through the open floor. The site is easy to rotate in and easy to surround.",
+   "key": [
+    "Offices. It touches Archives through a soft wall and gives attackers a calm base.",
+    "Fountain. It has two soft walls to Archives and sits at the top of Main Stairs.",
+    "Armory Desk. This corner looks at Main Stairs and has a hatch down to Servers.",
+    "Armory Balcony. It runs outside Armory, Archives and Offices, so one player can threaten three rooms.",
+    "Servers, below both bombs. The floor opens, so guns can also come from under you."
+   ],
+   "attack": {
+    "plan": "Win Offices and Fountain, open Archives from both and hold Armory Balcony so nobody can lean on the outside wall. The bombs are close, so once one falls the other is weak.",
+    "intel": "Drone Offices, Hookah Connector and Fountain. Then look into Servers, because a defender down there will climb Main Stairs late.",
+    "entry": "East Balcony into Hookah Connector is the safest start. The roof hatch into Hookah Connector is an option for the second pair.",
+    "utility": "Mirrors and electricity on the Offices wall are the usual problem. Bring one tool for each.",
+    "breach": "The Offices wall into Archives is the main breach. The exterior wall between Armory and its balcony is the second, and the two together cross the whole site.",
+    "vertical": "Open the ceiling of Servers under Archives to move an anchor, not to win the round. Two players below is too many.",
+    "flank": "Defenders leave by the Desk hatch and return by Blue Stairs through VIP. A trap in VIP Hallway covers that long walk.",
+    "time": "Offices by 2:00, first breach at 1:25, second at 1:00.",
+    "plant": "Plant in Archives beside the Offices wall. In Armory the best place is the side covered from the balcony opening.",
+    "post": "Keep one player in Offices and one on Armory Balcony. They see both bombs through your holes.",
+    "switch": "If Offices is heavily held, take Main Stairs and the Desk corner. It splits Armory from the hatch.",
+    "solo": "Hold Armory Balcony and break the outside wall late. Defenders cannot ignore you.",
+    "mistakes": [
+     "Breaching Archives before Fountain is under control.",
+     "Leaning over the balcony edge while a player waits in Servers or outside.",
+     "Sending everyone to Offices and leaving Main Stairs free."
+    ],
+    "counter": [
+     {
+      "if": "The Offices wall is electrified",
+      "do": "Remove the device, or open the balcony wall of Armory first"
+     },
+     {
+      "if": "A mirror looks into Offices",
+      "do": "Open a second hole beside it, or go through Fountain"
+     },
+     {
+      "if": "They drop to Servers when pressed",
+      "do": "Place one player at Main Stairs downstairs"
+     }
+    ]
+   },
+   "defend": {
+    "plan": "Hold Offices for time and Fountain for safety. When both are gone, defend from inside with the middle walls open and use the hatch to change floor.",
+    "walls": [
+     {
+      "what": "Offices wall into Archives",
+      "why": "It is the longest view of the bomb",
+      "who": "Archives anchor"
+     },
+     {
+      "what": "Armory wall toward Armory Balcony",
+      "why": "It opens the other end of the site",
+      "who": "Armory anchor"
+     },
+     {
+      "what": "Fountain walls into Archives",
+      "why": "They give a second angle beside Main Stairs",
+      "who": "Any helper"
+     }
+    ],
+    "openings": "Open both walls between Armory and Archives. One at each end gives you a circle to walk in.",
+    "hatches": "Keep the Desk hatch as an exit. If nobody plans to use it, reinforce it so that no attacker climbs in with a hook.",
+    "vertical": "Attackers in Servers can open the floor. Put a camera or alarm there and move along walls when it breaks.",
+    "intel": "Watch Hookah Connector and Armory Balcony. One is the calm entry and the other the breach point.",
+    "deny": "The space beside the Offices wall is where they plant. Aim gas and fire there from Armory.",
+    "area": "Slow Main Stairs and Fountain. That keeps the exit open for your Offices player.",
+    "roam": "Offices and Hookah are good for one player. Going as far as VIP is only worth it if they always start there.",
+    "anchor": "In Archives stay near the Armory wall. In Armory stay near the Desk so you can leave or watch the stairs.",
+    "late": "Gather at the two middle holes and cross fire. The bombs are close enough for every gun to matter.",
+    "retake": "Go down the Desk hatch before you are trapped and come back through Fountain. Or hold both middle holes and squeeze.",
+    "solo": "Play the Desk corner. You guard Main Stairs, Armory and your own way out.",
+    "mistakes": [
+     "Reinforcing the walls between the two bombs.",
+     "Holding Offices after Hookah Connector is lost.",
+     "Forgetting the floor because this is a top-floor site."
+    ],
+    "adapt": [
+     {
+      "if": "They always open the balcony wall",
+      "do": "Put wall denial there and leave Offices to a trap"
+     },
+     {
+      "if": "They push Main Stairs",
+      "do": "Move the Archives helper to the Desk"
+     },
+     {
+      "if": "They work from Servers",
+      "do": "Send one player down the hatch behind them"
+     },
+     {
+      "if": "They wait outside until 1:00",
+      "do": "Take more space in Offices and Fountain."
+     }
+    ]
+   },
+   "ops": {
+    "attack": [
+     {
+      "op": "ace",
+      "why": "Opens the Offices wall or the balcony wall with little exposure."
+     },
+     {
+      "op": "maverick",
+      "why": "Cuts quiet lines while the enemy listens for a blast."
+     },
+     {
+      "op": "twitch",
+      "why": "Drones reach mirrors and batteries from Offices."
+     },
+     {
+      "op": "montagne",
+      "why": "Offices to Archives is a short walk behind a shield."
+     },
+     {
+      "op": "osa",
+      "why": "Clear shields on Armory Balcony make a safe angle."
+     },
+     {
+      "op": "nokk",
+      "why": "Enters Hookah Connector and Offices unseen."
+     }
+    ],
+    "defend": [
+     {
+      "op": "bandit",
+      "why": "The Offices wall is a classic place for his batteries."
+     },
+     {
+      "op": "mira",
+      "why": "A mirror toward Offices or Fountain controls the breach."
+     },
+     {
+      "op": "azami",
+      "why": "Seals holes between the bombs and the floor."
+     },
+     {
+      "op": "clash",
+      "why": "Holds the narrow top of Main Stairs."
+     },
+     {
+      "op": "castle",
+      "why": "A panel to Offices or Fountain buys time."
+     },
+     {
+      "op": "vigil",
+      "why": "Offices, Hookah and VIP are linked enough to hide in."
+     }
+    ]
+   },
+   "audio": [
+    {
+     "hear": "Glass on the east side",
+     "means": "Somebody enters Hookah Connector",
+     "do": "Tell Offices to choose between a fight and a walk home."
+    },
+    {
+     "hear": "Gadgets fixed on an outside wall",
+     "means": "Armory Balcony is preparing a breach",
+     "do": "Clear the line from the balcony and get the middle holes ready."
+    },
+    {
+     "hear": "Shots under your feet",
+     "means": "Servers has an attacker",
+     "do": "Move to a wall and tell the hatch player."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Which room shares a soft wall with Archives and is the main base for the attack?",
+     "options": [
+      "VIP",
+      "Penthouse",
+      "Offices",
+      "Hookah"
+     ],
+     "right": 2,
+     "why": "Offices touches Archives directly. Hookah is further away behind Hookah Connector."
+    },
+    {
+     "q": "Where does the hatch at Armory Desk lead?",
+     "options": [
+      "Showers",
+      "Servers",
+      "Lobby",
+      "Sunrise"
+     ],
+     "right": 1,
+     "why": "It drops into Servers. The Offices hatch leads to Showers."
+    },
+    {
+     "q": "Which walls are better opened than reinforced?",
+     "options": [
+      "Armory to Archives",
+      "Armory to its balcony",
+      "Archives to Offices",
+      "Archives to Fountain"
+     ],
+     "right": 0,
+     "why": "Those two inner walls let the anchors help each other. The others face attacker rooms."
+    },
+    {
+     "q": "Attackers own Offices. Which second position splits the site from its stairs?",
+     "options": [
+      "Hookah",
+      "East Balcony",
+      "Guitar",
+      "Fountain"
+     ],
+     "right": 3,
+     "why": "Fountain lies beside Archives and Main Stairs."
+    }
+   ],
+   "sense": [
+    {
+     "side": "attack",
+     "state": "4v4, 1:10 left. Offices is yours. The Archives wall has batteries. You have one hard breach and a flash.",
+     "ask": "How do you use them?",
+     "options": [
+      {
+       "do": "Walk out and open the balcony wall of Armory",
+       "good": "It opens the side without denial",
+       "bad": "One player leaves Offices",
+       "mark": 3
+      },
+      {
+       "do": "Force the Offices wall while baiting the batteries",
+       "good": "A win gives the best view",
+       "bad": "You may lose the only breach",
+       "mark": 1
+      },
+      {
+       "do": "Go through Fountain with the flash",
+       "good": "It needs no breach",
+       "bad": "The hallway beside the stairs is a natural trap",
+       "mark": 2
+      }
+     ],
+     "more": "Whether Armory Balcony has been checked.",
+     "flip": "If a teammate could remove the batteries, the Offices wall would be best."
+    },
+    {
+     "side": "defend",
+     "state": "3v3, 0:50 left. The Offices wall is open. You are in Armory with a teammate, the third is in Servers.",
+     "ask": "What do you ask the third player to do?",
+     "options": [
+      {
+       "do": "Climb Main Stairs and hit Fountain when they plant",
+       "good": "It attacks the planters from behind",
+       "bad": "He might meet a trap",
+       "mark": 3
+      },
+      {
+       "do": "Return through the hatch to Armory",
+       "good": "Three guns on two holes",
+       "bad": "Oryx can climb an open hatch, most other defenders cannot",
+       "mark": 0
+      },
+      {
+       "do": "Stay below and shoot the floor under the defuser",
+       "good": "It annoys the planter",
+       "bad": "He may hit nothing and cannot help fast",
+       "mark": 2
+      }
+     ],
+     "more": "How many attackers stand in Offices.",
+     "flip": "If attackers were already in Fountain, Main Stairs would be closed for him."
+    }
+   ],
+   "strategies": [
+    {
+     "id": "stadium-bravo-armory-archives-a-border-control",
+     "name": "Border Control",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "ranked",
+     "level": 2,
+     "evidence": "original",
+     "refs": [],
+     "basis": "Our own plan. Offices shares a soft wall with Archives on the R6Calls plan, and the outer rooms lead into it.",
+     "summary": "Take Hookah Connector and Offices with four players, clear the wall and open Archives. The fifth holds Armory Balcony.",
+     "needs": "Denial removed before the breach is spent.",
+     "prep": "Drones check Offices, Fountain and the Archives wall.",
+     "early": "Four enter from East Balcony. One goes to Armory Balcony.",
+     "mid": "Remove the battery or mirror, open the wall and hold it.",
+     "late": "Plant beside the wall with the balcony player covering Armory.",
+     "turns": [
+      {
+       "if": "The wall is saved again and again",
+       "do": "Use the balcony wall with the second breach"
+      },
+      {
+       "if": "Fountain is empty",
+       "do": "Two walk there and open its wall by hand"
+      }
+     ],
+     "say": [
+      "Battery gone, breach",
+      "Wall open, balcony holds Armory"
+     ],
+     "mistakes": [
+      "Standing in a line behind the breacher.",
+      "Forgetting the hallway from VIP behind you."
+     ],
+     "beat": "A player in Fountain who swings Offices during the breach.",
+     "planb": "Hold Offices and send three around through Main Stairs.",
+     "why": "Two breaches, two ways to stop denial, a guard for VIP Hallway and an outside gun.",
+     "weak": "Slow if the first gadget is lost.",
+     "good": "Defences that give Offices away.",
+     "bans": [
+      {
+       "op": "ace",
+       "swap": "hibana",
+       "change": "Hibana opens the same wall from the far side of Offices"
+      },
+      {
+       "op": "twitch",
+       "swap": "kali",
+       "change": "Kali shoots the battery through the wall"
+      }
+     ],
+     "team": [
+      {
+       "op": "ace",
+       "role": "breach",
+       "gear": "Claymore",
+       "job": "Open the Offices wall into Archives.",
+       "also": "Claymore Hookah Connector behind you.",
+       "prep": "Drone the wall and look for batteries.",
+       "early": "Enter Hookah Connector as the third player.",
+       "mid": "Throw a canister when Twitch calls it clear.",
+       "late": "Hold the hole and stop the walk between bombs.",
+       "say": "Canister on the Archives wall.",
+       "alt": "hibana",
+       "swap": "Shoot pellets from the back of Offices."
+      },
+      {
+       "op": "twitch",
+       "role": "clear",
+       "gear": "Smoke Grenade",
+       "job": "Shock the batteries behind the wall.",
+       "also": "Smoke Fountain for the planter.",
+       "prep": "Keep one shock drone alive in Archives.",
+       "early": "Follow Ace into Offices with a drone ready.",
+       "mid": "Drive to the wall and shoot the device.",
+       "late": "Smoke the Fountain side of Archives.",
+       "say": "Battery is dead, open it.",
+       "alt": "kali",
+       "swap": "Lance the wall and keep the rifle on Fountain."
+      },
+      {
+       "op": "ash",
+       "role": "entry",
+       "gear": "Breach Charge",
+       "job": "Take the first fight in Offices.",
+       "also": "Open the small wall from Hookah Connector.",
+       "prep": "Drone Offices for the delay player.",
+       "early": "Go in first from East Balcony.",
+       "mid": "Clear toward Fountain and stop at its door.",
+       "late": "Enter Archives after the breach and clear Armory side.",
+       "say": "Offices clear, one ran to Fountain.",
+       "alt": "zofia",
+       "swap": "Stun Offices before you enter."
+      },
+      {
+       "op": "jackal",
+       "role": "flank",
+       "gear": "Claymore",
+       "job": "Track the player who left Offices.",
+       "also": "Trap VIP Hallway.",
+       "prep": "Drone VIP Hallway for a flank.",
+       "early": "Scan prints in Hookah Connector and Offices.",
+       "mid": "Leave a claymore and hold VIP Hallway.",
+       "late": "Carry the defuser into Archives behind Ash.",
+       "say": "Prints go to VIP, one player.",
+       "alt": "gridlock",
+       "swap": "Stingers fill VIP Hallway if you cannot trap it."
+      },
+      {
+       "op": "osa",
+       "role": "support",
+       "gear": "Frag Grenade",
+       "job": "Hold Armory Balcony behind a clear shield.",
+       "also": "Frag Armory after the outside wall opens.",
+       "prep": "Drone Armory from the balcony side.",
+       "early": "Place the shield and watch the door.",
+       "mid": "Force them to keep one gun on you.",
+       "late": "Shoot anyone who swings through Armory.",
+       "say": "Balcony shield is up, I see Armory.",
+       "alt": "blackbeard",
+       "swap": "Use the folding shield and break the soft wall."
+      }
+     ]
+    },
+    {
+     "id": "stadium-bravo-armory-archives-a-double-cross",
+     "name": "Double Cross",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "coordinated",
+     "level": 3,
+     "evidence": "original",
+     "refs": [],
+     "basis": "Our own plan. Armory has a soft outside wall to its balcony and Archives has one to Offices on the R6Calls plan.",
+     "summary": "Open the west and east walls together. The two lines cross at the middle, where the bombs meet.",
+     "needs": "Two breachers who count together and nobody inside the crossfire.",
+     "prep": "Drones check both walls for denial.",
+     "early": "Two on Armory Balcony, two in Offices, one at Main Stairs.",
+     "mid": "Clear devices, open both walls and shoot for ten seconds without entering.",
+     "late": "Enter from Offices and plant in Archives.",
+     "turns": [
+      {
+       "if": "One wall is still protected",
+       "do": "Open the other and use the first breacher as a guard"
+      },
+      {
+       "if": "Everyone hides at the Desk",
+       "do": "The Main Stairs player calls it and throws his grenade"
+      }
+     ],
+     "say": [
+      "West ready, east ready, breach",
+      "Hold fire, planter in Archives"
+     ],
+     "mistakes": [
+      "Walking through the hole into your teammate's line.",
+      "Opening the walls ten seconds apart."
+     ],
+     "beat": "Barriers in the middle that block both lines.",
+     "planb": "Turn it into a balcony attack and plant Armory.",
+     "why": "Two hard breachers, two device removers and a stair guard with radar.",
+     "weak": "Few tools for anything but the walls.",
+     "good": "Sites with one wall-denial player.",
+     "bans": [
+      {
+       "op": "hibana",
+       "swap": "maverick",
+       "change": "Maverick opens a line in the west wall quietly"
+      },
+      {
+       "op": "thermite",
+       "swap": "ace",
+       "change": "Ace needs two throws but stays further away"
+      }
+     ],
+     "team": [
+      {
+       "op": "hibana",
+       "role": "breach",
+       "gear": "Stun Grenade",
+       "job": "Open the west wall from Armory Balcony.",
+       "also": "Flash Armory before the crossfire.",
+       "prep": "Drone Armory near the outside wall.",
+       "early": "Climb to Armory Balcony with IQ.",
+       "mid": "Shoot pellets on the count and look away.",
+       "late": "Hold Armory from the balcony and never enter.",
+       "say": "West wall ready on your count.",
+       "alt": "maverick",
+       "swap": "Start the torch ten seconds earlier and stay low."
+      },
+      {
+       "op": "iq",
+       "role": "clear",
+       "gear": "Claymore",
+       "job": "Find and shoot devices from the balcony.",
+       "also": "Trap Penthouse Balcony behind you.",
+       "prep": "Drone the outside wall from Armory.",
+       "early": "Scan Armory from the balcony side of the wall.",
+       "mid": "Shoot the device through a small hole.",
+       "late": "Watch the Desk corner through the west hole.",
+       "say": "Device next to the wall, shooting it.",
+       "alt": "twitch",
+       "swap": "Drive a shock drone through Armory and hit the same device."
+      },
+      {
+       "op": "thermite",
+       "role": "breach",
+       "gear": "Smoke Grenade",
+       "job": "Open the east wall from Offices.",
+       "also": "Smoke Fountain before the plant.",
+       "prep": "Drone Offices and Fountain for a swing.",
+       "early": "Enter Offices behind Thatcher and look at Fountain.",
+       "mid": "Place the charge and wait for the count.",
+       "late": "Hold Archives while the planter enters.",
+       "say": "East charge set, ready.",
+       "alt": "ace",
+       "swap": "Two canisters open the same wall."
+      },
+      {
+       "op": "thatcher",
+       "role": "support",
+       "gear": "Breach Charge",
+       "job": "Turn off denial on the east wall.",
+       "also": "Open the Fountain side by charge.",
+       "prep": "Drone Archives and count devices near the wall.",
+       "early": "Clear Offices and scan the wall.",
+       "mid": "Disrupt the wall before the count.",
+       "late": "Carry the defuser into Archives when shots stop.",
+       "say": "East wall is free.",
+       "alt": "twitch",
+       "swap": "Use a drone from Hookah Connector."
+      },
+      {
+       "op": "solid-snake",
+       "role": "flank",
+       "gear": "Frag Grenade",
+       "job": "Guard Main Stairs and read the site by radar.",
+       "also": "Frag the Desk corner.",
+       "prep": "Drone Lobby and Main Stairs for a trap.",
+       "early": "Take Main Stairs from below, quietly.",
+       "mid": "Tell both groups who stands in the middle.",
+       "late": "Stop anyone dropping to Servers or climbing back.",
+       "say": "Radar shows two at the Desk.",
+       "alt": "deimos",
+       "swap": "Track one anchor and guard the same stairs."
+      }
+     ]
+    },
+    {
+     "id": "stadium-bravo-armory-archives-a-fountain-of-youth",
+     "name": "Fountain of Youth",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "beginner",
+     "level": 1,
+     "evidence": "original",
+     "refs": [],
+     "basis": "Our own plan. Main Stairs lead to Fountain and the Desk corner on the R6Calls plan, so the route is short and easy to remember.",
+     "summary": "Walk up Main Stairs together, take Fountain and break into Archives through the soft wall there.",
+     "needs": "One player who watches behind.",
+     "prep": "Drones go to Lobby, Main Stairs and Fountain.",
+     "early": "Clear Lobby and leave one player below the Desk hatch in Servers.",
+     "mid": "Climb behind the shield and take Fountain. Break a small hole into Archives.",
+     "late": "Flash and plant in Archives near Fountain.",
+     "turns": [
+      {
+       "if": "The stairs are blocked",
+       "do": "Send two up Blue Stairs through VIP Hallway"
+      },
+      {
+       "if": "Someone drops the hatch",
+       "do": "The Servers player gets him"
+      }
+     ],
+     "say": [
+      "Fountain ours, breaking the wall",
+      "Hatch drop, got him"
+     ],
+     "mistakes": [
+      "Climbing in a line without flashes.",
+      "Forgetting Offices on the far side."
+     ],
+     "beat": "Fire or a shield at the top of Main Stairs.",
+     "planb": "Hold the stairs and use a balcony with two.",
+     "why": "A shield, breach charges, noise makers and a guard for the hatch.",
+     "weak": "Offices stays with the defenders.",
+     "good": "Teams that expect only the balconies.",
+     "bans": [
+      {
+       "op": "blitz",
+       "swap": "montagne",
+       "change": "Montagne is slower and safer on the stairs"
+      },
+      {
+       "op": "dokkaebi",
+       "swap": "lion",
+       "change": "The scan stops people from leaving"
+      }
+     ],
+     "team": [
+      {
+       "op": "blitz",
+       "role": "entry",
+       "gear": "Breach Charge",
+       "job": "Lead up Main Stairs behind the shield.",
+       "also": "Break the Fountain wall by charge.",
+       "prep": "Drone the top of Main Stairs.",
+       "early": "Clear Lobby with the shield up.",
+       "mid": "Climb, flash and hold Fountain for the others.",
+       "late": "Enter Archives first and flash the bomb.",
+       "say": "Top of stairs, one flashed.",
+       "alt": "montagne",
+       "swap": "Extend at the top step and hold the angle."
+      },
+      {
+       "op": "fuze",
+       "role": "clear",
+       "gear": "Smoke Grenade",
+       "job": "Send a cluster through the Archives wall.",
+       "also": "Smoke Offices side for the plant.",
+       "prep": "Drone the Fountain walls for reinforcement.",
+       "early": "Follow the shield to the landing.",
+       "mid": "Place a cluster on the soft wall.",
+       "late": "Hold Offices door from Fountain for the planter.",
+       "say": "Cluster through the Fountain wall.",
+       "alt": "flores",
+       "swap": "Send a drone through the small hole and explode it."
+      },
+      {
+       "op": "dokkaebi",
+       "role": "intel",
+       "gear": "Breach Charge",
+       "job": "Push anchors out of corners with a payload.",
+       "also": "Carry a charge for the second wall.",
+       "prep": "Leave a drone in Offices to see a flank.",
+       "early": "Clear Lobby and watch Supply behind the shield.",
+       "mid": "Send a payload when the cluster starts.",
+       "late": "Plant in Archives near Fountain behind Blitz.",
+       "say": "Payload on the anchor, he must move.",
+       "alt": "lion",
+       "swap": "Scan and flash instead of the payload."
+      },
+      {
+       "op": "finka",
+       "role": "second",
+       "gear": "Stun Grenade",
+       "job": "Trade for the shield and boost.",
+       "also": "Flash Archives before the plant.",
+       "prep": "Drone VIP Hallway from Fountain for a flank.",
+       "early": "Climb second and look to VIP Hallway.",
+       "mid": "Boost before entering Archives with Blitz.",
+       "late": "Hold Fountain against VIP Hallway and Offices.",
+       "say": "Boost on, go with Blitz.",
+       "alt": "ash",
+       "swap": "Break the wall with a round and enter."
+      },
+      {
+       "op": "striker",
+       "role": "flank",
+       "gear": "Claymore",
+       "job": "Hold Servers under the Desk hatch.",
+       "also": "Bring a frag to throw through the floor.",
+       "prep": "Drone Servers and Ventilation before the climb.",
+       "early": "Clear Servers and place a claymore at Lobby.",
+       "mid": "Listen under the hatch and keep your aim up.",
+       "late": "Walk up Main Stairs after the plant.",
+       "say": "Nobody dropped, hatch is closed.",
+       "alt": "nomad",
+       "swap": "An Airjab in Lobby replaces the claymore."
+      }
+     ]
+    },
+    {
+     "id": "stadium-bravo-armory-archives-d-customs-desk",
+     "name": "Customs Desk",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "ranked",
+     "level": 2,
+     "evidence": "original",
+     "refs": [],
+     "basis": "Our own plan. The site has soft walls to Offices, Fountain and Armory Balcony on the R6Calls plan.",
+     "summary": "Deny the two outside breaches, keep the middle open and hold Main Stairs from the Desk corner.",
+     "needs": "Wall denial that is not wasted on the first fake.",
+     "prep": "Reinforce the Offices and balcony walls. Open both walls between the bombs.",
+     "early": "One in Offices, one at the Desk, three on site.",
+     "mid": "Offices comes back through Fountain when Hookah Connector is lost.",
+     "late": "Cross fire through the middle holes and burn the Offices side.",
+     "turns": [
+      {
+       "if": "The balcony wall opens",
+       "do": "Stay in Archives and hold Armory through the holes"
+      },
+      {
+       "if": "The Desk is flashed",
+       "do": "Close the stairs with fire"
+      }
+     ],
+     "say": [
+      "Denial still up on Offices",
+      "Balcony breaching, move to Archives"
+     ],
+     "mistakes": [
+      "Putting both denial tools on one wall.",
+      "Three players in Armory during a balcony breach."
+     ],
+     "beat": "Two breaches at the same time with a gun in Fountain.",
+     "planb": "Drop to Servers and retake by Main Stairs with two.",
+     "why": "Electricity, a mirror, fire and a player who enjoys Offices.",
+     "weak": "The floor under the site is unwatched.",
+     "good": "Single-wall attacks from Offices.",
+     "bans": [
+      {
+       "op": "bandit",
+       "swap": "kaid",
+       "change": "One claw covers a wall and stays hidden more easily"
+      },
+      {
+       "op": "tachanka",
+       "swap": "smoke",
+       "change": "Gas stops the push from Offices for a shorter time"
+      }
+     ],
+     "team": [
+      {
+       "op": "bandit",
+       "role": "support",
+       "gear": "Nitro Cell",
+       "job": "Electrify the Offices wall and the balcony wall.",
+       "also": "Nitro the Fountain side.",
+       "prep": "Two batteries on Offices, one on the balcony.",
+       "early": "Hold Archives beside the wall and listen.",
+       "mid": "Move a battery when they change wall.",
+       "late": "Hold the middle hole from Armory.",
+       "say": "Batteries live on both walls.",
+       "alt": "kaid",
+       "swap": "Place claws high where drones cannot see them."
+      },
+      {
+       "op": "mira",
+       "role": "anchor",
+       "gear": "Proximity Alarm",
+       "job": "Watch Fountain through a mirror in the Archives wall.",
+       "also": "Alarm in Servers under the bomb.",
+       "prep": "Mirror from Archives toward Fountain, low if you can.",
+       "early": "Call the stairs and hallway side.",
+       "mid": "Stay near the Armory hole and keep talking.",
+       "late": "Drop the glass and swing the planter.",
+       "say": "Two in Fountain, mirror is safe.",
+       "alt": "maestro",
+       "swap": "An Eye above the door watches Fountain."
+      },
+      {
+       "op": "tachanka",
+       "role": "deny",
+       "gear": "Proximity Alarm",
+       "job": "Burn the Offices side and Main Stairs.",
+       "also": "Alarm at the bottom of the stairs.",
+       "prep": "Reinforce the balcony wall of Armory.",
+       "early": "Hold Armory near the Desk with the turret gun.",
+       "mid": "Fire at Main Stairs if two climb.",
+       "late": "Burn beside the Offices wall for the plant.",
+       "say": "Fire on the wall side, hold.",
+       "alt": "smoke",
+       "swap": "Keep one canister for the wall and one for the stairs."
+      },
+      {
+       "op": "oryx",
+       "role": "roam",
+       "gear": "Barbed Wire",
+       "job": "Delay in Offices and return fast.",
+       "also": "Wire Hookah Connector.",
+       "prep": "Open Offices toward Hookah Connector for a view.",
+       "early": "Fight once in Offices and do not reload there.",
+       "mid": "Dash back and go through Fountain.",
+       "late": "Climb the Desk hatch if you dropped earlier.",
+       "say": "Leaving Offices, three inside.",
+       "alt": "vigil",
+       "swap": "Hide in Offices and leave before the flash."
+      },
+      {
+       "op": "rook",
+       "role": "flex",
+       "gear": "Nitro Cell",
+       "job": "Hold the Desk corner and give armor.",
+       "also": "Nitro Main Stairs from above.",
+       "prep": "Armor, then the middle walls between the bombs.",
+       "early": "Hold the stairs from the Desk.",
+       "mid": "Step into Armory after contact on the stairs.",
+       "late": "Trade for Mira through the middle hole.",
+       "say": "Main Stairs are quiet.",
+       "alt": "clash",
+       "swap": "Anchor her shield at the top of the stairs."
+      }
+     ]
+    },
+    {
+     "id": "stadium-bravo-armory-archives-d-lost-luggage",
+     "name": "Lost Luggage",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "coordinated",
+     "level": 3,
+     "evidence": "original",
+     "refs": [],
+     "basis": "Our own plan. Offices, Hookah and VIP link in a loop around the site on the R6Calls plan, with two staircases down.",
+     "summary": "Make the attackers clear a big loop. Eyes and drones choose the moment when two roamers strike the back of the breach.",
+     "needs": "Clear information and patience.",
+     "prep": "Hide cameras in Hookah Connector, Offices and Lobby. Reinforce the main walls.",
+     "early": "Two roam in VIP and Hookah. Three hold the site quietly.",
+     "mid": "Let the attackers settle in Offices, then hit them from VIP Hallway.",
+     "late": "The survivors close Fountain and Main Stairs.",
+     "turns": [
+      {
+       "if": "They leave a trap in VIP Hallway",
+       "do": "Go down Blue Stairs and return by Main Stairs"
+      },
+      {
+       "if": "The breach starts early",
+       "do": "Hit at once, even alone"
+      }
+     ],
+     "say": [
+      "Four in Offices, backs turned",
+      "Hitting now, site swing too"
+     ],
+     "mistakes": [
+      "Roamers fighting before the breach.",
+      "The site team going quiet when it should speak."
+     ],
+     "beat": "Airjabs, stingers or claymores on every way into Offices.",
+     "planb": "Bring both roamers to Fountain and play five on site.",
+     "why": "Cameras, a second body, a cloak and two calm anchors.",
+     "weak": "Weak against a fast entry by Main Stairs.",
+     "good": "Slow wall attacks from Offices.",
+     "bans": [
+      {
+       "op": "valkyrie",
+       "swap": "echo",
+       "change": "Yokai drones see Offices and disturb the breacher"
+      },
+      {
+       "op": "vigil",
+       "swap": "caveira",
+       "change": "She must get closer but makes no steps"
+      }
+     ],
+     "team": [
+      {
+       "op": "valkyrie",
+       "role": "intel",
+       "gear": "Nitro Cell",
+       "job": "Show Offices and Hookah Connector to the roamers.",
+       "also": "Nitro the wall when they group.",
+       "prep": "Cameras in Offices, Connector and Lobby.",
+       "early": "Hold Archives and call the count.",
+       "mid": "Say when their backs are turned.",
+       "late": "Watch for the defuser and name its carrier.",
+       "say": "Offices camera sees four.",
+       "alt": "echo",
+       "swap": "Fly a Yokai into Offices and stun the breacher."
+      },
+      {
+       "op": "vigil",
+       "role": "roam",
+       "gear": "Impact Grenade",
+       "job": "Hit Offices from VIP Hallway during the breach.",
+       "also": "Open Hookah to its hallway for speed.",
+       "prep": "Open one wall in Hookah for a shortcut.",
+       "early": "Stay in VIP and let them pass.",
+       "mid": "Attack when the breach begins, not before.",
+       "late": "Return through Fountain if you get a kill.",
+       "say": "Behind them in VIP Hallway.",
+       "alt": "caveira",
+       "swap": "Wait in Hookah Hallway with silent steps."
+      },
+      {
+       "op": "skopos",
+       "role": "flex",
+       "gear": "Proximity Alarm",
+       "job": "Play one shell in Hookah and one on site.",
+       "also": "Alarm in Hookah Connector.",
+       "prep": "Leave the site shell at the Desk.",
+       "early": "Hold Hookah until the balcony is entered.",
+       "mid": "Switch to the Desk shell before they reach you.",
+       "late": "Hold Armory from the Desk side with that shell.",
+       "say": "Hookah shell is behind them.",
+       "alt": "alibi",
+       "swap": "Holograms in Hookah hold their attention."
+      },
+      {
+       "op": "castle",
+       "role": "area",
+       "gear": "Bulletproof Camera",
+       "job": "Slow Fountain and the Offices door.",
+       "also": "Camera above Main Stairs.",
+       "prep": "Panel the Fountain door and one Offices door.",
+       "early": "Hold Fountain from Archives through a small gap.",
+       "mid": "Shoot when a panel is hit.",
+       "late": "Keep the way open for the roamers.",
+       "say": "Fountain panel is under attack.",
+       "alt": "azami",
+       "swap": "Barriers leave a gap for the roamers."
+      },
+      {
+       "op": "lesion",
+       "role": "anchor",
+       "gear": "Observation Blocker",
+       "job": "Hold Armory and trap the balcony.",
+       "also": "Block a drone view near the Desk.",
+       "prep": "Mines on the balcony side and the stairs.",
+       "early": "Stay in Armory and collect mines.",
+       "mid": "Mine Archives when the wall opens.",
+       "late": "Call mine hits during the plant.",
+       "say": "Mine hit on Armory Balcony.",
+       "alt": "frost",
+       "swap": "Mats behind the Armory Balcony entries."
+      }
+     ]
+    },
+    {
+     "id": "stadium-bravo-armory-archives-d-two-rooms-one-team",
+     "name": "Two Rooms, One Team",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "beginner",
+     "level": 1,
+     "evidence": "original",
+     "refs": [],
+     "basis": "Our own plan. Two soft walls join Armory and Archives on the R6Calls plan, which lets the bombs act as one room.",
+     "summary": "Join the bomb rooms, stay inside with four players and keep one at the stairs.",
+     "needs": "Both middle walls open before the round starts.",
+     "prep": "Open the two middle walls. Reinforce Offices and the balcony wall.",
+     "early": "Two in Archives, two in Armory, one at the Desk.",
+     "mid": "When one wall opens, that pair crosses to the other room.",
+     "late": "Four guns look at the holes and the planter.",
+     "turns": [
+      {
+       "if": "Fountain is lost",
+       "do": "The Desk player steps into Armory"
+      },
+      {
+       "if": "Shots come from below",
+       "do": "Everybody moves to a wall"
+      }
+     ],
+     "say": [
+      "Offices wall open, cross to Armory",
+      "One in Fountain"
+     ],
+     "mistakes": [
+      "Hiding in the corner behind a reinforced wall.",
+      "Leaving through the hatch one by one."
+     ],
+     "beat": "Grenades from two openings into the same room.",
+     "planb": "Drop to Servers together and climb Main Stairs as four.",
+     "why": "Grenade catchers, healing, a jammer and slowing tools.",
+     "weak": "Offices is given for free.",
+     "good": "Fast balcony entries.",
+     "bans": [
+      {
+       "op": "thunderbird",
+       "swap": "doc",
+       "change": "Doc must watch the monitor"
+      },
+      {
+       "op": "melusi",
+       "swap": "thorn",
+       "change": "Shells punish the stairs instead of slowing them"
+      }
+     ],
+     "team": [
+      {
+       "op": "thunderbird",
+       "role": "support",
+       "gear": "Barbed Wire",
+       "job": "Put healing between the two rooms.",
+       "also": "Wire Fountain.",
+       "prep": "Stations at both middle holes and one spare.",
+       "early": "Hold Archives from the Armory side.",
+       "mid": "Cross when Offices opens and keep the hole covered.",
+       "late": "Trade beside a station until the timer ends.",
+       "say": "Stations at both holes.",
+       "alt": "doc",
+       "swap": "Heal the player nearest the breach."
+      },
+      {
+       "op": "wamai",
+       "role": "anchor",
+       "gear": "Proximity Alarm",
+       "job": "Catch grenades at the holes between the bombs.",
+       "also": "Alarm on the Main Stairs steps.",
+       "prep": "Magnets by both middle holes, out of balcony view.",
+       "early": "Hold Armory with a view of Archives.",
+       "mid": "Replace the magnet that is used.",
+       "late": "Hold the bomb from the Desk side.",
+       "say": "One magnet left in Archives.",
+       "alt": "jager",
+       "swap": "ADS at each hole."
+      },
+      {
+       "op": "melusi",
+       "role": "area",
+       "gear": "Impact Grenade",
+       "job": "Slow the stairs, Fountain and balcony.",
+       "also": "Open the middle walls with impacts.",
+       "prep": "One Banshee in each approach to the site.",
+       "early": "Hold the Desk beside Main Stairs.",
+       "mid": "Shoot slowed players on the stairs.",
+       "late": "Move to Armory for the end.",
+       "say": "Stairs Banshee is humming.",
+       "alt": "thorn",
+       "swap": "Shells above the stairs and the balcony door."
+      },
+      {
+       "op": "mute",
+       "role": "flex",
+       "gear": "Nitro Cell",
+       "job": "Jam the Offices wall and drones.",
+       "also": "Nitro through the middle hole.",
+       "prep": "Jammers on Offices and the balcony wall.",
+       "early": "Hold Archives near the jammed wall.",
+       "mid": "Cross to Armory if it opens.",
+       "late": "Nitro the planter near the Offices wall.",
+       "say": "Offices wall is jammed.",
+       "alt": "bandit",
+       "swap": "Electrify the wall instead of jamming it."
+      },
+      {
+       "op": "pulse",
+       "role": "intel",
+       "gear": "Deployable Shield",
+       "job": "Find players outside the walls before they breach.",
+       "also": "Shield the Desk corner.",
+       "prep": "Reinforce the Offices wall while others open the middle.",
+       "early": "Scan Offices from Archives every few seconds.",
+       "mid": "Scan the floor when you hear steps below.",
+       "late": "Tell the team where the planter is.",
+       "say": "Two behind the Offices wall.",
+       "alt": "solis",
+       "swap": "Scan the breach gadgets on the wall."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "stadium-bravo-penthouse-vip",
+   "name": "Penthouse and VIP",
+   "floor": "2F",
+   "rooms": [
+    "Penthouse",
+    "VIP"
+   ],
+   "overview": "Penthouse and VIP share a soft wall and are both ringed by balconies. In 2024 Ubisoft replaced the old door between them with a breakable wall and added a doorway elsewhere. Defenders have two staircases, a hatch in Penthouse and Guitar as a side pocket.",
+   "key": [
+    "The wall between Penthouse and VIP. It is the door you design yourself.",
+    "Hookah Hallway and Blue Stairs. They lead into VIP from the east.",
+    "Fountain and Main Stairs. They face the north side of Penthouse.",
+    "Guitar. It joins both bombs and has a balcony outside.",
+    "Bathroom. The roof hatch drops here, one wall away from Penthouse and Guitar."
+   ],
+   "attack": {
+    "plan": "Take Hookah and Fountain to close both staircases, then break VIP from the hallway or Guitar. Penthouse is easier to plant when VIP cannot help.",
+    "intel": "Drone Hookah, Hookah Hallway and Fountain. A quick look into Bathroom and Guitar finds the traps that catch balcony players.",
+    "entry": "Hookah is the big safe start. A second pair can use the roof hatch into Bathroom or the Guitar Balcony.",
+    "utility": "Balcony doors are often trapped. Send a drone through each before you swing in.",
+    "breach": "The wall from VIP Hallway into VIP and the soft wall from Main Stairs into Penthouse are worth your breaches. Both can be hit without touching a balcony.",
+    "vertical": "The roof offers only the hatch into Bathroom. From below, the floors of both bombs open, so one player in Kitchen or Supply can bother the anchors.",
+    "flank": "They drop the Penthouse hatch and climb Blue Stairs. Leave a trap at Blue Stairs after Hookah is clear.",
+    "time": "Hookah by 2:10, Fountain by 1:35, first wall at 1:10.",
+    "plant": "Plant VIP on the Hookah Hallway side. Plant Penthouse beside the Main Stairs wall if you opened it.",
+    "post": "Hold VIP from Hookah Hallway and the balcony. Hold Penthouse from Fountain and Main Stairs.",
+    "switch": "When Hookah Hallway is blocked, swing round by Fountain. It takes about fifteen seconds and hits the other bomb.",
+    "solo": "Play Fountain. You see who runs between Penthouse and VIP Hallway and you guard Main Stairs.",
+    "mistakes": [
+     "Dropping into Bathroom alone.",
+     "Leaving Hookah with all five players and no trap.",
+     "Planting in the middle of VIP with Guitar still alive."
+    ],
+    "counter": [
+     {
+      "if": "They hold Hookah with two roamers",
+      "do": "Drop the roof hatch into Hookah Connector and cut them off"
+     },
+     {
+      "if": "They block Hookah Hallway",
+      "do": "Break the hallway wall into VIP from Fountain side"
+     },
+     {
+      "if": "They hide in Guitar",
+      "do": "Burn it from the balcony or shoot up from Supply"
+     }
+    ]
+   },
+   "defend": {
+    "plan": "Take Hookah for the first minute, then form a line at Blue Stairs and Fountain. Inside, use Guitar and the shared wall to answer whichever side breaks.",
+    "walls": [
+     {
+      "what": "VIP wall toward VIP Hallway",
+      "why": "It gives a direct look at the bomb from Fountain side",
+      "who": "VIP anchor"
+     },
+     {
+      "what": "Penthouse wall toward Main Stairs",
+      "why": "It opens right beside the bomb",
+      "who": "Penthouse anchor"
+     },
+     {
+      "what": "Hookah walls toward Hookah Hallway",
+      "why": "Slow the approach if you do not play there",
+      "who": "Hookah player"
+     }
+    ],
+    "openings": "Open Penthouse to VIP at body height. Open Guitar to VIP so the pocket has a second door.",
+    "hatches": "The hatch in Penthouse leads beside Main Stairs. Keep it open for your own drop if someone guards Lobby.",
+    "vertical": "Shots can come from Kitchen and Supply. A simple alarm down there is enough warning.",
+    "intel": "One camera in Hookah and one in Fountain. Add a trap or alarm in Bathroom for the roof hatch.",
+    "deny": "Throw denial from Guitar. It reaches both bombs through the soft walls and is hard to clear.",
+    "area": "Blue Stairs, Bathroom and the two balcony doors need traps more than guns.",
+    "roam": "Hookah is the right place. Return by Hookah Hallway early or go down the Hookah hatch late.",
+    "anchor": "In Penthouse stay on the Guitar side. In VIP keep away from the balcony and close to the shared wall.",
+    "late": "Meet in Guitar and Penthouse and give VIP. The attackers then plant in front of three guns.",
+    "retake": "Hit VIP from Guitar and Blue Stairs. Hit Penthouse from VIP and Main Stairs.",
+    "solo": "Play Guitar. It is close to both bombs and few attackers clear it well.",
+    "mistakes": [
+     "Holding a balcony door from straight in front.",
+     "Leaving Fountain empty because Hookah is loud.",
+     "Closing the shared wall and splitting the anchors."
+    ],
+    "adapt": [
+     {
+      "if": "They always start in Hookah",
+      "do": "Trap it and wait in Hookah Hallway"
+     },
+     {
+      "if": "They come down the roof hatch",
+      "do": "Put an alarm and a gun on Bathroom"
+     },
+     {
+      "if": "They break the VIP Hallway wall",
+      "do": "Electrify it or move VIP's anchor to Guitar"
+     },
+     {
+      "if": "They ignore Penthouse",
+      "do": "Shift its anchor to Fountain."
+     }
+    ]
+   },
+   "ops": {
+    "attack": [
+     {
+      "op": "thermite",
+      "why": "The hallway wall into VIP deserves a wide door."
+     },
+     {
+      "op": "capitao",
+      "why": "Fire bolts clear Guitar from outside."
+     },
+     {
+      "op": "zero",
+      "why": "A camera in the shared wall watches both bombs."
+     },
+     {
+      "op": "ying",
+      "why": "Candelas in VIP blind the pocket in Guitar too."
+     },
+     {
+      "op": "nomad",
+      "why": "Airjabs at Blue Stairs and Main Stairs keep help away."
+     },
+     {
+      "op": "amaru",
+      "why": "The roof hatch and balconies suit a hook."
+     }
+    ],
+    "defend": [
+     {
+      "op": "thorn",
+      "why": "Shells near the balcony doors hurt swinging attackers."
+     },
+     {
+      "op": "frost",
+      "why": "Mats fit behind the balcony doors."
+     },
+     {
+      "op": "goyo",
+      "why": "A canister in VIP covers the plant spot near the hallway."
+     },
+     {
+      "op": "aruni",
+      "why": "Gates on balcony doors and Bathroom drain attackers."
+     },
+     {
+      "op": "azami",
+      "why": "Barriers rebuild the shared wall in the middle of the round."
+     },
+     {
+      "op": "mozzie",
+      "why": "Pests in Hookah steal the first drones."
+     }
+    ]
+   },
+   "audio": [
+    {
+     "hear": "Glass breaking far to the east",
+     "means": "Hookah has been entered",
+     "do": "Decide at once if the Hookah player stays or walks."
+    },
+    {
+     "hear": "A hatch breaking near Bathroom",
+     "means": "Someone drops from the roof",
+     "do": "Turn Guitar toward Bathroom and keep the others still."
+    },
+    {
+     "hear": "Rope sounds outside",
+     "means": "A balcony swing is near",
+     "do": "Step off the door line and count to three."
+    },
+    {
+     "hear": "Shots below Penthouse",
+     "means": "An attacker works in Supply or Toilets",
+     "do": "Move to the wall near Guitar."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What did Ubisoft change between Penthouse and VIP in 2024?",
+     "options": [
+      "It added a hatch",
+      "It closed the rooms off",
+      "A breakable wall replaced the old door",
+      "It added a staircase"
+     ],
+     "right": 2,
+     "why": "The June 2024 notes describe a breakable wall in place of the door and a new doorway elsewhere."
+    },
+    {
+     "q": "Where does the roof hatch near this site drop?",
+     "options": [
+      "Penthouse",
+      "Bathroom",
+      "VIP",
+      "Guitar"
+     ],
+     "right": 1,
+     "why": "It drops into Bathroom, which touches Penthouse and Guitar. No roof hatch opens straight into a bomb room."
+    },
+    {
+     "q": "Which room lets one defender help both bombs through soft walls or doors?",
+     "options": [
+      "Guitar",
+      "Hookah",
+      "Fountain",
+      "Offices"
+     ],
+     "right": 0,
+     "why": "Guitar touches Penthouse and VIP."
+    },
+    {
+     "q": "You trap one inside staircase to protect a VIP plant from the east. Which one?",
+     "options": [
+      "Main Stairs",
+      "The Hookah hatch",
+      "Blue Stairs",
+      "Lobby"
+     ],
+     "right": 2,
+     "why": "Blue Stairs reach Hookah Hallway and VIP. Main Stairs face Penthouse and Fountain."
+    }
+   ],
+   "sense": [
+    {
+     "side": "attack",
+     "state": "4v3, 0:55 left. You hold Hookah Hallway and Fountain. VIP is empty, Guitar has not been checked.",
+     "ask": "What comes first?",
+     "options": [
+      {
+       "do": "Clear Guitar from the balcony, then plant",
+       "good": "It removes the best retake spot",
+       "bad": "It needs a player outside for some seconds",
+       "mark": 3
+      },
+      {
+       "do": "Plant VIP on the hallway side with smoke",
+       "good": "It is fast and close to cover",
+       "bad": "Guitar can shoot through its wall",
+       "mark": 2
+      },
+      {
+       "do": "Go for Penthouse through Main Stairs",
+       "good": "Fountain is ready to help",
+       "bad": "You give up an empty bomb room",
+       "mark": 1
+      }
+     ],
+     "more": "Whether a fire tool or grenade is left.",
+     "flip": "If Guitar had been burned, planting at once would be right."
+    },
+    {
+     "side": "defend",
+     "state": "4v4, 1:25 left. Hookah is lost with nobody dead. You are in Guitar. Fountain has one teammate.",
+     "ask": "How do you set up?",
+     "options": [
+      {
+       "do": "Keep Guitar and send the Hookah player to Blue Stairs",
+       "good": "It gives VIP two angles",
+       "bad": "Penthouse has one gun",
+       "mark": 3
+      },
+      {
+       "do": "Everyone into Penthouse and Guitar",
+       "good": "Strong crossfire on VIP",
+       "bad": "The balconies and stairs are free for them",
+       "mark": 2
+      },
+      {
+       "do": "Retake Hookah with two",
+       "good": "They may still be clearing",
+       "bad": "You fight in a room they own",
+       "mark": 1
+      }
+     ],
+     "more": "Whether Blue Stairs is blocked.",
+     "flip": "If the attackers left Hookah again, Fountain would need the help."
+    }
+   ],
+   "strategies": [
+    {
+     "id": "stadium-bravo-penthouse-vip-a-smoke-in-the-lounge",
+     "name": "Smoke in the Lounge",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "ranked",
+     "level": 2,
+     "evidence": "original",
+     "refs": [],
+     "basis": "Our own plan. Hookah, Hookah Hallway and VIP follow each other on the R6Calls plan, with Blue Stairs between them.",
+     "summary": "Take Hookah as a group, lock Blue Stairs and break VIP open from the hallway.",
+     "needs": "Hookah clear by two minutes.",
+     "prep": "Drones watch Hookah, Hookah Hallway and Guitar.",
+     "early": "Four enter Hookah. One holds Fountain from Offices.",
+     "mid": "Lock the stairs, burn Guitar and open the VIP Hallway wall.",
+     "late": "Plant in VIP on the hallway side.",
+     "turns": [
+      {
+       "if": "The wall is electrified",
+       "do": "Use the Hookah Hallway door and flash instead"
+      },
+      {
+       "if": "Fountain is pushed",
+       "do": "The planter group waits and trades there first"
+      }
+     ],
+     "say": [
+      "Hookah clear, stairs locked",
+      "Guitar burning, open VIP"
+     ],
+     "mistakes": [
+      "Leaving Hookah in small groups.",
+      "Burning Guitar too early."
+     ],
+     "beat": "Two defenders in Hookah who trade and go down the hatch.",
+     "planb": "Move to Fountain and use the breach on Penthouse.",
+     "why": "A lock for the stairs, a fire tool, one wide breach and two entries.",
+     "weak": "No tool against wall denial except waiting for a mistake.",
+     "good": "Defences with one Hookah player.",
+     "bans": [
+      {
+       "op": "thermite",
+       "swap": "ace",
+       "change": "Ace opens the wall from the Fountain side"
+      },
+      {
+       "op": "nomad",
+       "swap": "gridlock",
+       "change": "Stingers cover Blue Stairs"
+      }
+     ],
+     "team": [
+      {
+       "op": "thermite",
+       "role": "breach",
+       "gear": "Stun Grenade",
+       "job": "Open the VIP Hallway wall into VIP.",
+       "also": "Flash Hookah before the entry.",
+       "prep": "Drone the wall and the Fountain door.",
+       "early": "Enter Hookah as the third player.",
+       "mid": "Place the charge after the fire lands.",
+       "late": "Hold VIP through the wide opening.",
+       "say": "VIP wall is going in three.",
+       "alt": "ace",
+       "swap": "Throw from the corner near Offices."
+      },
+      {
+       "op": "nomad",
+       "role": "flank",
+       "gear": "Breach Charge",
+       "job": "Lock Blue Stairs and the Hookah hatch.",
+       "also": "Open the Hookah wall for a faster path.",
+       "prep": "Leave a drone on Blue Stairs.",
+       "early": "Break Hookah's outer door with Ying.",
+       "mid": "Put Airjabs on Blue Stairs and in Hookah.",
+       "late": "Stay in Hookah Hallway during the plant.",
+       "say": "Airjab on Blue Stairs is set.",
+       "alt": "gridlock",
+       "swap": "Cover the top step with stingers."
+      },
+      {
+       "op": "capitao",
+       "role": "support",
+       "gear": "Claymore",
+       "job": "Burn Guitar and smoke the plant.",
+       "also": "Claymore the VIP Balcony door.",
+       "prep": "Drone Guitar for a camper or a magnet.",
+       "early": "Follow the entry through Hookah with the defuser.",
+       "mid": "Shoot a fire bolt into Guitar from VIP Balcony.",
+       "late": "Smoke the shared wall and plant.",
+       "say": "Guitar is on fire, plant.",
+       "alt": "zofia",
+       "swap": "Stun Guitar when fire is gone."
+      },
+      {
+       "op": "ying",
+       "role": "entry",
+       "gear": "Smoke Grenade",
+       "job": "Blind Hookah and later VIP for the entries.",
+       "also": "Smoke the Penthouse side.",
+       "prep": "Drone Hookah and the corner by its hatch.",
+       "early": "Throw a candela in and enter Hookah.",
+       "mid": "Send one more into VIP as the wall opens.",
+       "late": "Clear VIP and face the shared wall.",
+       "say": "Candela in VIP, go.",
+       "alt": "ash",
+       "swap": "Break the hallway wall and enter fast."
+      },
+      {
+       "op": "jackal",
+       "role": "second",
+       "gear": "Smoke Grenade",
+       "job": "Clear Fountain and track the runner.",
+       "also": "Smoke Main Stairs if pushed.",
+       "prep": "Drone Offices and Fountain on your own.",
+       "early": "Enter Offices alone and stay careful.",
+       "mid": "Hold Fountain from Offices and read prints.",
+       "late": "Cut the way from Penthouse to the hallway.",
+       "say": "One ran down Main Stairs.",
+       "alt": "deimos",
+       "swap": "Track him from Offices before you enter Fountain."
+      }
+     ]
+    },
+    {
+     "id": "stadium-bravo-penthouse-vip-a-room-service-bell",
+     "name": "Room Service Bell",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "coordinated",
+     "level": 3,
+     "evidence": "original",
+     "refs": [],
+     "basis": "Our own plan. The Bathroom roof hatch, Guitar and the Main Stairs wall all surround Penthouse on the R6Calls plan.",
+     "summary": "Hit Penthouse from three small doors at once and leave VIP alone.",
+     "needs": "Three groups on one countdown.",
+     "prep": "Drones inspect Bathroom, Guitar and the Main Stairs wall.",
+     "early": "Two go to the roof hatch, two to Fountain, one to Guitar Balcony.",
+     "mid": "Open the hatch, the Main Stairs wall and the balcony door on the same call.",
+     "late": "Plant in Penthouse by the stairs wall while the balcony gun holds the shared wall.",
+     "turns": [
+      {
+       "if": "Bathroom is trapped",
+       "do": "The roof pair shoots down and stays up while the others enter"
+      },
+      {
+       "if": "VIP swings through the wall",
+       "do": "The Guitar gun already looks there"
+      }
+     ],
+     "say": [
+      "Three groups, on one",
+      "Penthouse clear, wall side covered"
+     ],
+     "mistakes": [
+      "Dropping into Bathroom before the wall opens.",
+      "All three groups watching the same corner."
+     ],
+     "beat": "An alarm in Bathroom and a defender in Guitar who reacts first.",
+     "planb": "The Fountain pair opens VIP Hallway and turns it into a pinch.",
+     "why": "A quick hook, a quiet entry, a silent cutter, a camera and a screen.",
+     "weak": "Each group is alone if the timing breaks.",
+     "good": "Defences with three players in Hookah.",
+     "bans": [
+      {
+       "op": "amaru",
+       "swap": "iana",
+       "change": "Her hologram checks Bathroom before she drops"
+      },
+      {
+       "op": "maverick",
+       "swap": "hibana",
+       "change": "Pellets open the stairs wall from Fountain"
+      }
+     ],
+     "team": [
+      {
+       "op": "amaru",
+       "role": "entry",
+       "gear": "Stun Grenade",
+       "job": "Drop through the Bathroom hatch first.",
+       "also": "Flash Penthouse from Bathroom.",
+       "prep": "Drone Bathroom for traps from the roof.",
+       "early": "Climb to the roof and wait.",
+       "mid": "Enter after the hatch opens and face Guitar.",
+       "late": "Hold Guitar from Bathroom while they plant.",
+       "say": "In Bathroom, flashing Penthouse.",
+       "alt": "iana",
+       "swap": "Send the hologram down the hatch first."
+      },
+      {
+       "op": "zero",
+       "role": "breach",
+       "gear": "Hard Breach Charge",
+       "job": "Open the Bathroom roof hatch for Amaru.",
+       "also": "Place a camera in the shared wall.",
+       "prep": "Drone Penthouse from Bathroom and find the anchor.",
+       "early": "Go to the roof with Amaru.",
+       "mid": "Blow the hatch on the call.",
+       "late": "Watch VIP by camera and shoot a device.",
+       "say": "Hatch is open, go down.",
+       "alt": "striker",
+       "swap": "Bring the hard breach charge and smoke."
+      },
+      {
+       "op": "maverick",
+       "role": "breach",
+       "gear": "Frag Grenade",
+       "job": "Cut the Main Stairs wall into Penthouse.",
+       "also": "Frag the Penthouse bomb corner.",
+       "prep": "Drone the wall for batteries at Main Stairs.",
+       "early": "Clear Fountain with Sens and stay quiet.",
+       "mid": "Cut a low line before the call.",
+       "late": "Open the line into a door and hold it.",
+       "say": "Line is open into Penthouse.",
+       "alt": "hibana",
+       "swap": "Shoot pellets and step back to Fountain."
+      },
+      {
+       "op": "sens",
+       "role": "support",
+       "gear": "Claymore",
+       "job": "Hide the plant from VIP with a light screen.",
+       "also": "Claymore VIP Hallway.",
+       "prep": "Drone VIP Hallway and Fountain before entering.",
+       "early": "Hold Fountain with Maverick until the call.",
+       "mid": "Keep one screen for the stairs.",
+       "late": "Roll a screen along the shared wall and plant.",
+       "say": "Screen on the shared wall, planting.",
+       "alt": "glaz",
+       "swap": "Smoke the wall side and look through it."
+      },
+      {
+       "op": "nokk",
+       "role": "flank",
+       "gear": "Impact EMP Grenade",
+       "job": "Enter Guitar from its balcony without being seen.",
+       "also": "EMP devices in Guitar.",
+       "prep": "Drone Guitar and its balcony door.",
+       "early": "Wait outside on Guitar Balcony off the door line.",
+       "mid": "Enter as the hatch opens and clear Guitar.",
+       "late": "Shoot through the shared wall side.",
+       "say": "Guitar is mine, VIP is quiet.",
+       "alt": "osa",
+       "swap": "A clear shield on the balcony holds the same view."
+      }
+     ]
+    },
+    {
+     "id": "stadium-bravo-penthouse-vip-a-checking-in",
+     "name": "Checking In",
+     "named": "arcminute",
+     "side": "attack",
+     "style": "beginner",
+     "level": 1,
+     "evidence": "original",
+     "refs": [],
+     "basis": "Our own plan. Main Stairs, Fountain and VIP Hallway give one simple inside route to both bombs on the R6Calls plan.",
+     "summary": "Go up Main Stairs, take Fountain and Offices and push VIP Hallway behind a shield.",
+     "needs": "Lobby checked, one gun left at the bottom.",
+     "prep": "Drones go up both staircases.",
+     "early": "Clear Lobby and climb as four. One stays by the hatch drop near Toilets.",
+     "mid": "Take Fountain and Offices. Soften VIP with explosives.",
+     "late": "Plant in VIP by the hallway or in Penthouse by the stairs.",
+     "turns": [
+      {
+       "if": "The top of the stairs is held",
+       "do": "Shoot from Lobby and use smoke to cross"
+      },
+      {
+       "if": "A defender drops the hatch",
+       "do": "The bottom player kills him or calls it"
+      }
+     ],
+     "say": [
+      "Fountain clear, shield to VIP",
+      "One dropped by Toilets"
+     ],
+     "mistakes": [
+      "Skipping Offices behind you.",
+      "Pulling the bottom player up before the hatch is quiet."
+     ],
+     "beat": "Strong traps on Main Stairs.",
+     "planb": "Walk through Offices to Hookah and enter from there.",
+     "why": "Shield, scan, drones that explode, smoke and a safe guard.",
+     "weak": "Balconies are not used, so anchors can look one way.",
+     "good": "Teams that stack the balcony doors.",
+     "bans": [
+      {
+       "op": "montagne",
+       "swap": "rauora",
+       "change": "Panels cover the hallway instead of a shield"
+      },
+      {
+       "op": "flores",
+       "swap": "fuze",
+       "change": "Clusters go through the VIP wall"
+      }
+     ],
+     "team": [
+      {
+       "op": "montagne",
+       "role": "entry",
+       "gear": "Impact EMP Grenade",
+       "job": "Lead from Fountain to VIP Hallway.",
+       "also": "EMP a trap in the hallway.",
+       "prep": "Drone Fountain from the stairs for a trap.",
+       "early": "Climb first with the shield up.",
+       "mid": "Extend at the VIP Hallway corner.",
+       "late": "Cover the planter from the shared wall.",
+       "say": "Shield in VIP Hallway.",
+       "alt": "rauora",
+       "swap": "Fire a panel into the VIP door and open it on call."
+      },
+      {
+       "op": "flores",
+       "role": "clear",
+       "gear": "Stun Grenade",
+       "job": "Explode shields and traps in VIP.",
+       "also": "Flash the VIP door.",
+       "prep": "Drone VIP for a mirror or shield.",
+       "early": "Climb third and stay in Fountain.",
+       "mid": "Send two drones into VIP along the wall.",
+       "late": "Hold Penthouse's hallway door for the planter.",
+       "say": "Drone under the shield, exploding.",
+       "alt": "fuze",
+       "swap": "Place a cluster on the VIP Hallway wall."
+      },
+      {
+       "op": "lion",
+       "role": "intel",
+       "gear": "Claymore",
+       "job": "Scan the step from Fountain to VIP.",
+       "also": "Claymore Offices behind you.",
+       "prep": "Leave a drone in Guitar for later.",
+       "early": "Clear Offices with Blackbeard and trap it.",
+       "mid": "Scan when the drones explode in VIP.",
+       "late": "Scan again for the plant in VIP.",
+       "say": "Scan on, shield moves.",
+       "alt": "dokkaebi",
+       "swap": "Send a payload to the last anchor."
+      },
+      {
+       "op": "blackbeard",
+       "role": "second",
+       "gear": "Claymore",
+       "job": "Hold long angles and trade the shield.",
+       "also": "Claymore Hookah Connector.",
+       "prep": "Drone Offices for a roamer and the Connector.",
+       "early": "Clear Offices and look to Hookah Hallway.",
+       "mid": "Fight the VIP door from Offices side.",
+       "late": "Hold Hookah Hallway for the planter.",
+       "say": "Hookah Hallway is mine.",
+       "alt": "finka",
+       "swap": "Boost the shield player and trade him."
+      },
+      {
+       "op": "solid-snake",
+       "role": "support",
+       "gear": "Smoke Grenade",
+       "job": "Guard the hatch drop, then plant.",
+       "also": "Collect useful gadgets on the way.",
+       "prep": "Drone Toilets and Lobby near the hatch drop.",
+       "early": "Hold the bottom of Main Stairs.",
+       "mid": "Use the radar to see who drops.",
+       "late": "Climb with the defuser and smoke VIP.",
+       "say": "Nobody below, coming up.",
+       "alt": "striker",
+       "swap": "Bring a claymore for the drop and smoke for the plant."
+      }
+     ]
+    },
+    {
+     "id": "stadium-bravo-penthouse-vip-d-lounge-members",
+     "name": "Lounge Members",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "coordinated",
+     "level": 2,
+     "evidence": "original",
+     "refs": [],
+     "basis": "Our own plan. Hookah has its own hatch and two soft walls to the hallway on the R6Calls plan, so a trio can hold it and leave.",
+     "summary": "Hold Hookah and its hallway with three players. The attackers lose their safest start.",
+     "needs": "A planned retreat through the hatch and the hallway.",
+     "prep": "Open the Hookah walls. Trap the outer doors. Open Penthouse to VIP.",
+     "early": "Three in Hookah and its hallway, one in Fountain, one in Penthouse.",
+     "mid": "Trade once, then one goes down the hatch and two walk to VIP.",
+     "late": "Hold VIP from Blue Stairs, Guitar and Penthouse.",
+     "turns": [
+      {
+       "if": "Attackers go to Fountain",
+       "do": "Hookah crosses the hallway and hits their side"
+      },
+      {
+       "if": "The balcony is spammed with grenades",
+       "do": "Leave one minute earlier"
+      }
+     ],
+     "say": [
+      "Hookah door, two flashed",
+      "Hatch down, come back by Blue Stairs"
+     ],
+     "mistakes": [
+      "Dying in Hookah with the exit open behind you.",
+      "Forgetting to close Blue Stairs after the retreat."
+     ],
+     "beat": "A roof drop into Hookah Connector behind the trio.",
+     "planb": "Play Hookah with one and Fountain with two.",
+     "why": "Shells, a speedy trader and holograms punish the first door.",
+     "weak": "Penthouse has a single anchor.",
+     "good": "Teams with one plan through Hookah.",
+     "bans": [
+      {
+       "op": "thorn",
+       "swap": "ela",
+       "change": "Ela's mines give a stun in place of damage"
+      },
+      {
+       "op": "oryx",
+       "swap": "caveira",
+       "change": "Caveira waits in Hookah Hallway and lets them come"
+      }
+     ],
+     "team": [
+      {
+       "op": "thorn",
+       "role": "area",
+       "gear": "Observation Blocker",
+       "job": "Guard Hookah's outer door with shells.",
+       "also": "Hide a shell behind an observation blocker.",
+       "prep": "Shells above the outer door and beside it.",
+       "early": "Stand back in Hookah Hallway and wait.",
+       "mid": "Swing when a shell opens and leave after one kill.",
+       "late": "Leave the last shell at Blue Stairs.",
+       "say": "Shell opened, one hurt in Hookah.",
+       "alt": "ela",
+       "swap": "Mines at the same door and swing at once."
+      },
+      {
+       "op": "oryx",
+       "role": "roam",
+       "gear": "Proximity Alarm",
+       "job": "Trade in Hookah and use every wall.",
+       "also": "Alarm in Hookah Connector.",
+       "prep": "Open Hookah's walls by dash or gun.",
+       "early": "Wait beside the outer door of Hookah.",
+       "mid": "Knock a player down and leave.",
+       "late": "Climb the hatch behind them later.",
+       "say": "Trading, then hatch.",
+       "alt": "caveira",
+       "swap": "Hold still in the hallway and take the last one."
+      },
+      {
+       "op": "alibi",
+       "role": "flex",
+       "gear": "Proximity Alarm",
+       "job": "Place false targets in Hookah for the first push.",
+       "also": "Alarm on Hookah Balcony.",
+       "prep": "Holograms in Hookah and the hallway.",
+       "early": "Hold the hallway side of Hookah.",
+       "mid": "Shoot who fires at the hologram.",
+       "late": "Hold VIP from the shared wall.",
+       "say": "Pinged two in Hookah.",
+       "alt": "vigil",
+       "swap": "Use an impact for a new angle and hide from drones."
+      },
+      {
+       "op": "aruni",
+       "role": "support",
+       "gear": "Barbed Wire",
+       "job": "Gate Fountain and the stairs side.",
+       "also": "Wire the top of Main Stairs.",
+       "prep": "Gates in Fountain, Bathroom and VIP Hallway.",
+       "early": "Hold Fountain from Penthouse side with a long gun.",
+       "mid": "Listen for a destroyed gate and call it.",
+       "late": "Hold Penthouse near Guitar with Rook.",
+       "say": "Fountain gate is down.",
+       "alt": "melusi",
+       "swap": "Banshees slow the same three doors."
+      },
+      {
+       "op": "rook",
+       "role": "anchor",
+       "gear": "Impact Grenade",
+       "job": "Hold Penthouse and give armor early.",
+       "also": "Open the shared wall with impacts.",
+       "prep": "Armor before anyone goes to Hookah.",
+       "early": "Hold Penthouse and hear Bathroom on your side.",
+       "mid": "Move to Guitar when Hookah returns.",
+       "late": "Hold VIP through the wall from Penthouse.",
+       "say": "Armor is in VIP, take it now.",
+       "alt": "doc",
+       "swap": "Heal the Hookah players on the monitor."
+      }
+     ]
+    },
+    {
+     "id": "stadium-bravo-penthouse-vip-d-guitar-solo",
+     "name": "Guitar Solo",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "ranked",
+     "level": 2,
+     "evidence": "original",
+     "refs": [],
+     "basis": "Our own plan. Guitar touches Penthouse, VIP and Bathroom on the R6Calls plan, so it can feed both bombs.",
+     "summary": "Build the defence around the pocket. The strongest gun stays in Guitar, and both bombs are bait for him.",
+     "needs": "Guitar protected from fire and grenades.",
+     "prep": "Open Guitar to VIP and Penthouse to VIP. Trap both balcony doors.",
+     "early": "One in Hookah Hallway, one in Fountain, three around Guitar.",
+     "mid": "The outside players step back when the wall or hallway opens.",
+     "late": "Let them plant and swing from Guitar with a second gun.",
+     "turns": [
+      {
+       "if": "Guitar is burned",
+       "do": "Move to Penthouse and return when the fire ends"
+      },
+      {
+       "if": "Bathroom hatch opens",
+       "do": "Two guns turn, the third keeps VIP"
+      }
+     ],
+     "say": [
+      "Guitar still fine, plant VIP is ours",
+      "Bathroom drop, turning"
+     ],
+     "mistakes": [
+      "Shooting early and showing Guitar.",
+      "Two magnets on the same side of the door."
+     ],
+     "beat": "Capitão or a careful balcony clear before the plant.",
+     "planb": "Use Penthouse as the pocket and give VIP.",
+     "why": "Grenade catchers, mats, smoke and a sensor for a small room.",
+     "weak": "Hookah falls fast.",
+     "good": "Teams that plant VIP as soon as it is empty.",
+     "bans": [
+      {
+       "op": "wamai",
+       "swap": "jager",
+       "change": "ADS need no replacement by hand"
+      },
+      {
+       "op": "frost",
+       "swap": "kapkan",
+       "change": "Traps on the balcony frames"
+      }
+     ],
+     "team": [
+      {
+       "op": "wamai",
+       "role": "support",
+       "gear": "Deployable Shield",
+       "job": "Keep Guitar safe from grenades and fire bolts.",
+       "also": "Shield the hole into VIP.",
+       "prep": "Magnets in Guitar and near VIP.",
+       "early": "Stay in Guitar with Warden and stay silent.",
+       "mid": "Throw a new magnet when one is used.",
+       "late": "Hold the hole into VIP during the plant.",
+       "say": "Magnet took a fire bolt.",
+       "alt": "jager",
+       "swap": "One ADS in Guitar and one in VIP."
+      },
+      {
+       "op": "warden",
+       "role": "anchor",
+       "gear": "Nitro Cell",
+       "job": "Be the strong gun in Guitar.",
+       "also": "Nitro the VIP plant.",
+       "prep": "Open Guitar to VIP at chest height.",
+       "early": "Stay quiet and look at VIP.",
+       "mid": "Put on the glasses when smoke comes.",
+       "late": "Swing the planter after the call.",
+       "say": "He is planting, swinging now.",
+       "alt": "maestro",
+       "swap": "Open an Eye in Guitar and shoot from Penthouse."
+      },
+      {
+       "op": "frost",
+       "role": "area",
+       "gear": "Bulletproof Camera",
+       "job": "Trap the balcony doors of VIP and Guitar.",
+       "also": "Camera facing Fountain.",
+       "prep": "Mats behind VIP and Guitar balcony doors.",
+       "early": "Hold Penthouse and hear the mats.",
+       "mid": "Finish the trapped player with care.",
+       "late": "Hold Main Stairs wall from Penthouse.",
+       "say": "Someone is in the VIP mat.",
+       "alt": "kapkan",
+       "swap": "Trap the same frames and stay out of the line."
+      },
+      {
+       "op": "smoke",
+       "role": "deny",
+       "gear": "Proximity Alarm",
+       "job": "Gas VIP from Guitar or Penthouse.",
+       "also": "Alarm at Blue Stairs.",
+       "prep": "Reinforce VIP toward the hallway before you go out.",
+       "early": "Hold Hookah Hallway for a short time.",
+       "mid": "Gas Hookah Hallway once when they group.",
+       "late": "Gas the VIP plant through the shared wall.",
+       "say": "Gas on the hallway, coming back.",
+       "alt": "goyo",
+       "swap": "Hide a canister at the VIP plant spot."
+      },
+      {
+       "op": "pulse",
+       "role": "flex",
+       "gear": "Nitro Cell",
+       "job": "Read Fountain, VIP Hallway and the floor below.",
+       "also": "Nitro the hallway wall.",
+       "prep": "Reinforce Penthouse toward Main Stairs first.",
+       "early": "Scan Fountain from Penthouse through the wall.",
+       "mid": "Call when two stand at the wall.",
+       "late": "Nitro a planter in Penthouse from Guitar.",
+       "say": "Two behind the VIP wall.",
+       "alt": "solis",
+       "swap": "Scan breach gadgets on the walls."
+      }
+     ]
+    },
+    {
+     "id": "stadium-bravo-penthouse-vip-d-family-suite",
+     "name": "Family Suite",
+     "named": "arcminute",
+     "side": "defend",
+     "style": "beginner",
+     "level": 1,
+     "evidence": "original",
+     "refs": [],
+     "basis": "Our own plan. The shared wall and Guitar connect the two bombs on the R6Calls plan, so nobody needs a long rotation.",
+     "summary": "Stay in three connected rooms, block the stairs with tools and use cameras to know where to look.",
+     "needs": "A large hole in the shared wall.",
+     "prep": "Open the shared wall. Reinforce VIP Hallway and Main Stairs sides.",
+     "early": "Two in VIP, two in Penthouse, one in Guitar.",
+     "mid": "The pair that hears breaching steps back, the other pair helps.",
+     "late": "Everybody defends the bomb with the defuser on it.",
+     "turns": [
+      {
+       "if": "Blue Stairs jammer is destroyed",
+       "do": "VIP pair moves to the shared wall"
+      },
+      {
+       "if": "Bathroom is entered",
+       "do": "Guitar and Penthouse swing together"
+      }
+     ],
+     "say": [
+      "VIP hallway loud, step back",
+      "Bathroom, one, swing"
+     ],
+     "mistakes": [
+      "Standing on the balcony.",
+      "Leaving Guitar to help and forgetting Bathroom."
+     ],
+     "beat": "Flashes from both sides at once.",
+     "planb": "Drop the hatch as a group and come up Main Stairs.",
+     "why": "Cameras, healing, barriers and fire that anyone can use.",
+     "weak": "Attackers get Hookah and Fountain at no cost.",
+     "good": "Single-door rushes.",
+     "bans": [
+      {
+       "op": "goyo",
+       "swap": "tachanka",
+       "change": "Launched fire needs no preparation"
+      },
+      {
+       "op": "azami",
+       "swap": "castle",
+       "change": "Panels on the balcony doors"
+      }
+     ],
+     "team": [
+      {
+       "op": "goyo",
+       "role": "deny",
+       "gear": "Bulletproof Camera",
+       "job": "Burn VIP and Bathroom when they are entered.",
+       "also": "Camera facing Hookah Hallway.",
+       "prep": "Canisters in VIP, Bathroom and Penthouse.",
+       "early": "Hold VIP near the shared wall.",
+       "mid": "Shoot the one near the hallway when they enter.",
+       "late": "Save the last for the plant.",
+       "say": "VIP canister still hidden.",
+       "alt": "tachanka",
+       "swap": "Fire at the door in place of canisters."
+      },
+      {
+       "op": "azami",
+       "role": "support",
+       "gear": "Barbed Wire",
+       "job": "Block balcony doors with barriers before the round.",
+       "also": "Wire Blue Stairs.",
+       "prep": "Barriers on two balcony doors, keep three.",
+       "early": "Hold Guitar behind a barrier and watch Bathroom.",
+       "mid": "Repair the shared wall if it is too open.",
+       "late": "Block the view of the defuser.",
+       "say": "Barrier on the VIP balcony door.",
+       "alt": "castle",
+       "swap": "Panel the balcony doors and listen."
+      },
+      {
+       "op": "valkyrie",
+       "role": "intel",
+       "gear": "Impact Grenade",
+       "job": "See Hookah, Fountain and Bathroom for the pairs.",
+       "also": "Open the shared wall with impacts.",
+       "prep": "Cameras in Hookah, Fountain and Bathroom.",
+       "early": "Hold Penthouse and check cameras often.",
+       "mid": "Call the bigger group and its next door.",
+       "late": "Call the planter's place from the closest camera.",
+       "say": "Bathroom camera sees one.",
+       "alt": "mozzie",
+       "swap": "Use captured drones to look at Hookah and Fountain."
+      },
+      {
+       "op": "doc",
+       "role": "anchor",
+       "gear": "Bulletproof Camera",
+       "job": "Hold Penthouse and heal from a distance.",
+       "also": "Camera at Main Stairs.",
+       "prep": "Reinforce the Main Stairs wall into Penthouse.",
+       "early": "Hold Penthouse beside Guitar and check health.",
+       "mid": "Heal the pair under attack before you shoot.",
+       "late": "Keep one heal for the end.",
+       "say": "Healing VIP.",
+       "alt": "thunderbird",
+       "swap": "Stations in Guitar and by the shared wall."
+      },
+      {
+       "op": "mute",
+       "role": "anchor2",
+       "gear": "Nitro Cell",
+       "job": "Hold VIP and jam its wall.",
+       "also": "Nitro the hallway side.",
+       "prep": "Jammers at VIP Hallway and Blue Stairs.",
+       "early": "Hold VIP beside the shared wall.",
+       "mid": "Step into Penthouse when it opens.",
+       "late": "Nitro the VIP planter from Penthouse.",
+       "say": "VIP wall is jammed.",
+       "alt": "bandit",
+       "swap": "Batteries on the VIP Hallway wall."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "ubi-bravo",
+   "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/maps/stadium-bravo",
+   "kind": "official",
+   "claim": "Stadium Bravo was updated in September 2026 and is played in Quick Match and Unranked.",
+   "accessed": "2026-12-31"
+  },
+  {
+   "id": "ubi-splitfire",
+   "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/seasons/splitfire",
+   "kind": "official",
+   "claim": "The September 2026 season lists Stadium Bravo under modernized maps and names no layout change.",
+   "accessed": "2026-12-31"
+  },
+  {
+   "id": "ubi-brutalswarm",
+   "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/seasons/brutalswarm",
+   "kind": "official",
+   "claim": "Stadium Bravo combines parts of Border and Coastline. Older than the later changes.",
+   "accessed": "2026-12-31"
+  },
+  {
+   "id": "ubi-newblood",
+   "url": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/seasons/newblood",
+   "kind": "official",
+   "claim": "In June 2024 a door between Servers and Showers, a hatch from Offices to Showers and new entries around VIP and Penthouse were added. Older than the 2026 refresh.",
+   "accessed": "2026-12-31"
+  },
+  {
+   "id": "sense-map",
+   "url": "https://senseos.gg/wiki/rainbow-six-siege/interactive-map/",
+   "kind": "community",
+   "claim": "Floor plans from R6Calls with the four site pairs, hatches, breakable walls and floors that open. The page says its Stadium plans predate the September 2026 refresh.",
+   "accessed": "2026-12-31"
+  },
+  {
+   "id": "sense-reworks",
+   "url": "https://senseos.gg/guides/rainbow-six-siege/map-reworks/",
+   "kind": "guide",
+   "claim": "A modernization keeps a map's layout and changes textures, lighting and some destructible objects. Stadium Bravo got one in September 2026.",
+   "accessed": "2026-12-31"
+  }
+ ],
+ "unsure": [
+  "Ubisoft published no list of small changes for the September 2026 refresh, so single walls and windows should be checked in a custom game.",
+  "The way out of the Basement spawn under the building was not confirmed. No plan depends on it.",
+  "The Offices floor over Showers and the Hookah floor over Sunrise are not marked as opening a line of sight, apart from their hatches.",
+  "Second-floor sites have only the roof above. Two roof hatches are marked, but none opens straight into a bomb room.",
+  "The exact places of gas pipes and fire extinguishers were not confirmed."
+ ],
+ "checked": "2026-12-31"
+}

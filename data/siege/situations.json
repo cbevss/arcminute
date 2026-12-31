@@ -1,0 +1,2304 @@
+{
+ "schema": "arcminute.siege-situations/1",
+ "checked": "2026-12-31",
+ "words": {
+  "way|way": [
+   "about to be cut off",
+   "open"
+  ],
+  "foes|be": [
+   "are",
+   "is",
+   "are"
+  ],
+  "mates|be": [
+   "are",
+   "is",
+   "are"
+  ],
+  "walls|verb": [
+   "",
+   "s",
+   ""
+  ],
+  "known|known": [
+   "do not know",
+   "know"
+  ],
+  "breach|alive": [
+   "down",
+   "alive"
+  ],
+  "left|it": [
+   "them",
+   "it",
+   "them"
+  ],
+  "mine|are": [
+   "are",
+   "is",
+   "are"
+  ],
+  "sure|told": [
+   "could not say",
+   "told you"
+  ],
+  "steps|heard": [
+   "nothing",
+   "steps"
+  ],
+  "near|hear": [
+   "hear nothing",
+   "hear steps"
+  ],
+  "stop|stopped": [
+   "had not stopped",
+   "had stopped"
+  ],
+  "wall|has": [
+   "does not have",
+   "has"
+  ],
+  "found|found": [
+   "do not know",
+   "know"
+  ]
+ },
+ "situations": [
+  {
+   "id": "drone-or-go",
+   "side": "attack",
+   "topic": "attacking",
+   "name": "One drone, one door",
+   "vars": [
+    {
+     "id": "time",
+     "lo": 25,
+     "hi": 145,
+     "step": 20
+    },
+    {
+     "id": "drones",
+     "lo": 1,
+     "hi": 2,
+     "step": 1
+    }
+   ],
+   "state": "You are first in line outside the last room before site. {time} seconds are left and your team has {drones|word} drone{drones|s} left. Nobody has looked into the room since preparation.",
+   "ask": "What do you do first?",
+   "moves": [
+    {
+     "do": "Send a drone in, then swing on what it shows",
+     "mark": 3,
+     "good": "You fight one known angle instead of three guesses.",
+     "bad": "It costs about ten seconds and the drone may be shot.",
+     "rules": [
+      {
+       "when": "time<=45",
+       "mark": 1,
+       "good": "You would know the angle.",
+       "bad": "With {time} seconds left there is no time to act on what you learn."
+      },
+      {
+       "when": "time<=65",
+       "mark": 2,
+       "good": "You fight a known angle.",
+       "bad": "The clock is tight, so the team has to move the moment the drone calls it."
+      }
+     ]
+    },
+    {
+     "do": "Swing now while a teammate trades",
+     "mark": 1,
+     "good": "It saves the drone and the seconds.",
+     "bad": "You are giving a defender the first shot for free when you did not have to.",
+     "rules": [
+      {
+       "when": "time<=45",
+       "mark": 3,
+       "good": "At {time} seconds the clock hurts you more than an unknown angle. A close trade turns a loss into an even fight.",
+       "bad": "If the trade is late you lose a player for nothing."
+      },
+      {
+       "when": "time<=65",
+       "mark": 2,
+       "good": "It keeps the pressure on while there is still time to plant.",
+       "bad": "The first player takes a blind fight."
+      }
+     ]
+    },
+    {
+     "do": "Throw a gadget through the door and hold the exit",
+     "mark": 2,
+     "good": "Defenders have to move, and you hear them do it.",
+     "bad": "It spends a gadget the plant may need.",
+     "rules": [
+      {
+       "when": "time<=25",
+       "mark": 1,
+       "good": "It may push someone off the angle.",
+       "bad": "Holding the exit does not get you closer to a plant."
+      }
+     ]
+    },
+    {
+     "do": "Wait for the other side of the attack to make noise",
+     "mark": 1,
+     "good": "A second noise can pull a defender off your door.",
+     "bad": "Nothing says that noise is coming.",
+     "rules": [
+      {
+       "when": "time<=65",
+       "mark": 0,
+       "good": "It costs no gadgets.",
+       "bad": "The clock is on the defenders' side. Waiting helps them."
+      }
+     ]
+    }
+   ],
+   "more": "Knowing how many defenders are alive, and whether anyone has heard steps in the room.",
+   "assume": "Nobody has called a trap on the door and at least one teammate is close enough to trade.",
+   "flips": [
+    {
+     "if": "time<=45",
+     "do": "Under 45 seconds, going at once with a trade becomes the best move."
+    },
+    {
+     "if": "time>65",
+     "do": "With more than a minute left, the drone comes first."
+    }
+   ]
+  },
+  {
+   "id": "hold-or-rotate-atk",
+   "side": "attack",
+   "topic": "attacking",
+   "name": "The wall did not open",
+   "vars": [
+    {
+     "id": "time",
+     "lo": 50,
+     "hi": 140,
+     "step": 15
+    },
+    {
+     "id": "charges",
+     "lo": 0,
+     "hi": 1,
+     "step": 1
+    }
+   ],
+   "state": "The main wall charge was destroyed before it went off. {time} seconds are left. Your team still has {charges|word} hard breach charge{charges|s}. Two teammates already hold a door on the other side of site.",
+   "ask": "What should the breacher call?",
+   "moves": [
+    {
+     "do": "Clear the denial gadget first, then use the last charge here",
+     "mark": 0,
+     "good": "The plan was built around this wall.",
+     "bad": "There is no charge left to use.",
+     "rules": [
+      {
+       "when": "charges==1&&time>=80",
+       "mark": 3,
+       "good": "There is time to do it properly, and the team is already set up for this wall.",
+       "bad": "Defenders know exactly where you want to open."
+      },
+      {
+       "when": "charges==1",
+       "mark": 2,
+       "good": "The wall is still the plan everyone knows.",
+       "bad": "At {time} seconds one more delay ends the round."
+      }
+     ]
+    },
+    {
+     "do": "Join the two at the door and make it a three-player entry",
+     "mark": 3,
+     "good": "It uses the ground you already hold and does not need the wall.",
+     "bad": "You give up the second angle the wall would have given.",
+     "rules": [
+      {
+       "when": "charges==1&&time>=80",
+       "mark": 2,
+       "good": "It keeps the pace up.",
+       "bad": "You leave a charge unused while there was time for it."
+      }
+     ]
+    },
+    {
+     "do": "Stay at the wall and make noise so they keep people there",
+     "mark": 2,
+     "good": "Defenders who watch a closed wall are not watching the door.",
+     "bad": "You are one player short in the real fight.",
+     "rules": [
+      {
+       "when": "time<=65",
+       "mark": 1,
+       "good": "It may hold one defender.",
+       "bad": "Time is short and the door needs numbers."
+      }
+     ]
+    },
+    {
+     "do": "Tell everyone to go back outside and restart from the other side",
+     "mark": 0,
+     "good": "It would surprise them.",
+     "bad": "It throws away the control two teammates already have.",
+     "rules": []
+    }
+   ],
+   "more": "Which gadget stopped the charge, and whether you can reach it from outside.",
+   "assume": "The two teammates at the door are alive and not under pressure.",
+   "flips": [
+    {
+     "if": "charges==1&&time>=80",
+     "do": "With a charge and 80 seconds or more, trying the wall again is best."
+    },
+    {
+     "if": "charges==0",
+     "do": "Without a charge, the door is the plan."
+    }
+   ]
+  },
+  {
+   "id": "early-pick",
+   "side": "defend",
+   "topic": "defending",
+   "name": "You won the first fight",
+   "vars": [
+    {
+     "id": "time",
+     "lo": 90,
+     "hi": 170,
+     "step": 20
+    },
+    {
+     "id": "way",
+     "lo": 0,
+     "hi": 1,
+     "step": 1
+    }
+   ],
+   "state": "You are roaming one floor from site. You have just won a fight and it is five against four. {time} seconds are left. Your way back to site is {way|way}.",
+   "ask": "What now?",
+   "moves": [
+    {
+     "do": "Fall back to site at once",
+     "mark": 2,
+     "good": "Your team keeps its lead and the numbers hold the site.",
+     "bad": "You give the attackers the floor for free.",
+     "rules": [
+      {
+       "when": "way==0",
+       "mark": 3,
+       "good": "A lead is only worth something if you live to use it, and your route is closing.",
+       "bad": "You give the attackers the floor for free."
+      }
+     ]
+    },
+    {
+     "do": "Move one room, then hold a new angle on the same route",
+     "mark": 3,
+     "good": "They will look for you where you fired. You keep costing them time from somewhere else.",
+     "bad": "It takes good timing, and you are still alone.",
+     "rules": [
+      {
+       "when": "way==0",
+       "mark": 1,
+       "good": "They would have to look for you again.",
+       "bad": "Your way back is being cut off, so a new angle becomes your last one."
+      }
+     ]
+    },
+    {
+     "do": "Chase the next attacker you can hear",
+     "mark": 0,
+     "good": "A second win would nearly end the round.",
+     "bad": "The other four now know where you are. You turn a lead into an even round.",
+     "rules": []
+    },
+    {
+     "do": "Stay where you are and hold the same angle",
+     "mark": 1,
+     "good": "The angle has just worked.",
+     "bad": "They know it and will clear it with gadgets or two players at once.",
+     "rules": []
+    }
+   ],
+   "more": "Where the other four attackers are, and whether they are droning you.",
+   "assume": "You are not injured and still have your gadget or a full magazine.",
+   "flips": [
+    {
+     "if": "way==1",
+     "do": "With an open route, one more angle is worth it."
+    },
+    {
+     "if": "way==0",
+     "do": "With the route closing, going back now is best."
+    }
+   ]
+  },
+  {
+   "id": "setup-late",
+   "side": "defend",
+   "topic": "defending",
+   "name": "The setup is not finished",
+   "vars": [
+    {
+     "id": "walls",
+     "lo": 1,
+     "hi": 3,
+     "step": 1
+    },
+    {
+     "id": "secs",
+     "lo": 5,
+     "hi": 20,
+     "step": 5
+    }
+   ],
+   "state": "Preparation ends in {secs} seconds. {walls|word} important wall{walls|s} still need{walls|verb} a reinforcement and the opening between the bombs is not made. You are the last player on site.",
+   "ask": "What gets done first?",
+   "moves": [
+    {
+     "do": "Reinforce the wall that looks straight at the plant spot",
+     "mark": 3,
+     "good": "An open wall there decides the round. The opening can still be made after preparation.",
+     "bad": "It takes a few seconds and leaves the opening for later.",
+     "rules": [
+      {
+       "when": "secs<=5",
+       "mark": 2,
+       "good": "It is still the right wall. You will finish it just after attackers may move.",
+       "bad": "You will be seen or heard finishing it if a drone is close."
+      }
+     ]
+    },
+    {
+     "do": "Make the opening between the bombs",
+     "mark": 1,
+     "good": "Teammates can trade each other sooner.",
+     "bad": "It can wait. An unreinforced wall at the plant spot cannot.",
+     "rules": [
+      {
+       "when": "secs<=5",
+       "mark": 3,
+       "good": "Shooting an opening takes a moment, which is all you have. The wall can follow while attackers are still outside.",
+       "bad": "The wall stays soft for the first seconds of the round."
+      }
+     ]
+    },
+    {
+     "do": "Put your own gadget down first",
+     "mark": 0,
+     "good": "It will be ready.",
+     "bad": "A gadget next to an open wall protects nothing.",
+     "rules": []
+    },
+    {
+     "do": "Ask the roamer to come back and do one of them",
+     "mark": 2,
+     "good": "Two players finish both jobs.",
+     "bad": "The roamer loses their place and may be seen on the way.",
+     "rules": [
+      {
+       "when": "secs<=10",
+       "mark": 1,
+       "good": "Two players would finish both.",
+       "bad": "They will not get here in {secs} seconds."
+      }
+     ]
+    }
+   ],
+   "more": "Whether an attacking drone is already watching the room.",
+   "assume": "Your team has reinforcements left and the opening does not depend on another gadget.",
+   "flips": [
+    {
+     "if": "secs>=10",
+     "do": "With ten seconds or more, the wall comes first."
+    },
+    {
+     "if": "secs<=5",
+     "do": "With five seconds, the quick job comes first."
+    }
+   ]
+  },
+  {
+   "id": "clutch-plant",
+   "side": "attack",
+   "topic": "clutch",
+   "name": "Last one, defuser in hand",
+   "vars": [
+    {
+     "id": "time",
+     "lo": 15,
+     "hi": 75,
+     "step": 10
+    },
+    {
+     "id": "foes",
+     "lo": 1,
+     "hi": 3,
+     "step": 1
+    }
+   ],
+   "state": "You are the last attacker and you carry the defuser. {foes|word} defender{foes|s} {foes|be} alive and {time} seconds are left. You are in a room next to site and nobody has heard you.",
+   "ask": "What gives you the best chance?",
+   "moves": [
+    {
+     "do": "Plant in the nearest safe spot now",
+     "mark": 2,
+     "good": "It makes them come to you. The clock changes sides.",
+     "bad": "Planting takes seven seconds and they will hear it.",
+     "rules": [
+      {
+       "when": "time<=25",
+       "mark": 3,
+       "good": "There is no time to look for a fight. The plant is the only thing that wins now.",
+       "bad": "Planting takes seven seconds and they will hear it."
+      },
+      {
+       "when": "foes>=2",
+       "mark": 3,
+       "good": "Against {foes|word} you cannot win a hunt. A plant lets you choose one angle and makes them come.",
+       "bad": "Planting is loud and takes seven seconds."
+      }
+     ]
+    },
+    {
+     "do": "Look for the last defender first",
+     "mark": 2,
+     "good": "One fight against one player who does not know where you are.",
+     "bad": "If it takes too long you have neither the kill nor the plant.",
+     "rules": [
+      {
+       "when": "time<=25",
+       "mark": 0,
+       "good": "You might get lucky.",
+       "bad": "At {time} seconds a search ends the round for them."
+      },
+      {
+       "when": "foes>=2",
+       "mark": 0,
+       "good": "You could surprise one.",
+       "bad": "The first shot tells the others where you are."
+      }
+     ]
+    },
+    {
+     "do": "Listen for ten seconds before you choose",
+     "mark": 2,
+     "good": "Ten seconds of silence may tell you which bomb is empty.",
+     "bad": "Those seconds come out of the plant.",
+     "rules": [
+      {
+       "when": "time<=35",
+       "mark": 0,
+       "good": "You might hear a step.",
+       "bad": "You do not have ten seconds to give."
+      },
+      {
+       "when": "time>=55&&foes>=2",
+       "mark": 3,
+       "good": "You have time, and knowing which side is empty matters most when you are outnumbered.",
+       "bad": "They may move while you wait."
+      }
+     ]
+    },
+    {
+     "do": "Make noise at one door, then plant from the other",
+     "mark": 1,
+     "good": "It can pull somebody off the plant.",
+     "bad": "You also tell them that you are here.",
+     "rules": [
+      {
+       "when": "time<=35",
+       "mark": 0,
+       "good": "It could pull somebody away.",
+       "bad": "There is no time to walk around."
+      }
+     ]
+    }
+   ],
+   "more": "Which bomb the defenders are near, and whether they still have a camera or gadgets that stop a plant.",
+   "assume": "You are not injured and nobody has seen you.",
+   "flips": [
+    {
+     "if": "time<=25",
+     "do": "With 25 seconds or less, planting now is the only good answer."
+    },
+    {
+     "if": "foes==1&&time>25",
+     "do": "Against a single defender, looking for the fight becomes reasonable."
+    }
+   ]
+  },
+  {
+   "id": "clutch-retake",
+   "side": "defend",
+   "topic": "clutch",
+   "name": "The defuser is down",
+   "vars": [
+    {
+     "id": "left",
+     "lo": 12,
+     "hi": 42,
+     "step": 6
+    },
+    {
+     "id": "foes",
+     "lo": 1,
+     "hi": 2,
+     "step": 1
+    }
+   ],
+   "state": "The defuser is planted and will finish in {left} seconds. You are the last defender. {foes|word} attacker{foes|s} {foes|be} alive and you do not know where.",
+   "ask": "What do you do?",
+   "moves": [
+    {
+     "do": "Go for the defuser now and start disabling",
+     "mark": 1,
+     "good": "It forces them to act.",
+     "bad": "They are waiting for that sound. You are still for seven seconds.",
+     "rules": [
+      {
+       "when": "left<=12",
+       "mark": 3,
+       "good": "Disabling takes seven seconds. In {left} seconds there is nothing else left to try.",
+       "bad": "You are still for seven seconds and they will hear you."
+      },
+      {
+       "when": "left<=18",
+       "mark": 2,
+       "good": "Time is nearly gone, and starting may make them show themselves.",
+       "bad": "You cannot move while you do it."
+      }
+     ]
+    },
+    {
+     "do": "Start disabling, stop, and swing where they come from",
+     "mark": 2,
+     "good": "The sound pulls them out of position and you choose the moment.",
+     "bad": "It costs two or three seconds. A calm attacker will not fall for it.",
+     "rules": [
+      {
+       "when": "left>=24",
+       "mark": 3,
+       "good": "There is time for one trick. The sound pulls them out and you choose the moment.",
+       "bad": "A calm attacker will not fall for it."
+      },
+      {
+       "when": "left<=12",
+       "mark": 1,
+       "good": "It might pull somebody out.",
+       "bad": "You no longer have time to stop and start again."
+      }
+     ]
+    },
+    {
+     "do": "Clear the two most likely angles first",
+     "mark": 2,
+     "good": "You cannot disable with an attacker looking at you.",
+     "bad": "It takes time you may not have.",
+     "rules": [
+      {
+       "when": "left>=30",
+       "mark": 3,
+       "good": "With {left} seconds you can clear and still disable. This is the safest order.",
+       "bad": "Every second of care comes off the end."
+      },
+      {
+       "when": "left<=18",
+       "mark": 0,
+       "good": "You would know where they are.",
+       "bad": "You will clear a room and lose to the timer."
+      }
+     ]
+    },
+    {
+     "do": "Hold still and wait for them to make a mistake",
+     "mark": 0,
+     "good": "They do make mistakes.",
+     "bad": "They win by doing nothing. You do not.",
+     "rules": []
+    }
+   ],
+   "more": "Where the last shot came from and whether they can see the defuser from outside.",
+   "assume": "You can reach the defuser and it is not covered by fire or gas.",
+   "flips": [
+    {
+     "if": "left<=12",
+     "do": "With twelve seconds, you have to start disabling."
+    },
+    {
+     "if": "left>=30",
+     "do": "With thirty seconds or more, clearing first is worth it."
+    }
+   ]
+  },
+  {
+   "id": "ahead-atk",
+   "side": "attack",
+   "topic": "ahead",
+   "name": "Two players up",
+   "vars": [
+    {
+     "id": "time",
+     "lo": 40,
+     "hi": 130,
+     "step": 15
+    },
+    {
+     "id": "known",
+     "lo": 0,
+     "hi": 1,
+     "step": 1
+    }
+   ],
+   "state": "It is four attackers against two defenders with {time} seconds left. You {known|known} which rooms they are in. Your team is spread over three rooms.",
+   "ask": "How do you use the lead?",
+   "moves": [
+    {
+     "do": "Move in pairs and take one room at a time",
+     "mark": 3,
+     "good": "They have to win two fights in a row, and every loss gets traded.",
+     "bad": "It is slower than rushing.",
+     "rules": [
+      {
+       "when": "time<=55",
+       "mark": 2,
+       "good": "Trades keep the lead safe.",
+       "bad": "At {time} seconds you may run out of rooms before you run out of clock."
+      }
+     ]
+    },
+    {
+     "do": "Plant behind smoke or cover and make them come",
+     "mark": 2,
+     "good": "Two players have to retake against four.",
+     "bad": "The planter cannot shoot for seven seconds.",
+     "rules": [
+      {
+       "when": "time<=55",
+       "mark": 3,
+       "good": "The plant removes the clock, the only thing still helping them.",
+       "bad": "The planter needs three teammates watching the ways in."
+      }
+     ]
+    },
+    {
+     "do": "Everybody hunts. It is four against two",
+     "mark": 0,
+     "good": "It ends the round quickly when it works.",
+     "bad": "Four single fights are the only way they come back.",
+     "rules": []
+    },
+    {
+     "do": "Hold every exit and wait for them to move",
+     "mark": 1,
+     "good": "They cannot get out without a fight.",
+     "bad": "They do not need to get out. Time wins it for them.",
+     "rules": [
+      {
+       "when": "known==1&&time>=85",
+       "mark": 2,
+       "good": "You know where they are and there is time to make them uncomfortable first.",
+       "bad": "It still gives them the clock."
+      }
+     ]
+    }
+   ],
+   "more": "Whether the last two are together and what gadgets they have left.",
+   "assume": "Somebody on your team has the defuser and is alive.",
+   "flips": [
+    {
+     "if": "time<=55",
+     "do": "Under a minute, planting becomes the better use of a lead."
+    },
+    {
+     "if": "time>55",
+     "do": "With more time, moving in pairs is safest."
+    }
+   ]
+  },
+  {
+   "id": "ahead-def",
+   "side": "defend",
+   "topic": "ahead",
+   "name": "Defending with a lead",
+   "vars": [
+    {
+     "id": "time",
+     "lo": 30,
+     "hi": 120,
+     "step": 15
+    },
+    {
+     "id": "foes",
+     "lo": 1,
+     "hi": 3,
+     "step": 1
+    }
+   ],
+   "state": "Your team has four players and the attackers have {foes|word}. {time} seconds are left. You are on site and a teammate wants to push out and finish it.",
+   "ask": "What do you tell them?",
+   "moves": [
+    {
+     "do": "Stay. Make them come to us",
+     "mark": 3,
+     "good": "They have to act before the clock runs out. Every second makes them take worse fights.",
+     "bad": "You give up the chance to surprise them.",
+     "rules": []
+    },
+    {
+     "do": "Push together, two at once, and only into the room we can hear",
+     "mark": 1,
+     "good": "Two players can trade each other.",
+     "bad": "You leave angles that were winning the round.",
+     "rules": [
+      {
+       "when": "foes==1&&time>=75",
+       "mark": 2,
+       "good": "One attacker cannot cover two of you, and there is time to come back.",
+       "bad": "It is still a risk you do not have to take."
+      }
+     ]
+    },
+    {
+     "do": "One goes, the rest hold",
+     "mark": 0,
+     "good": "It may find somebody.",
+     "bad": "It hands them an even fight they could not have made themselves.",
+     "rules": []
+    },
+    {
+     "do": "Move one player to watch the flank they could use",
+     "mark": 2,
+     "good": "It closes the last surprise while the site stays held.",
+     "bad": "The site has one player fewer.",
+     "rules": [
+      {
+       "when": "foes==1",
+       "mark": 1,
+       "good": "It could catch the last one.",
+       "bad": "Against a single attacker it is safer to keep both bombs covered."
+      }
+     ]
+    }
+   ],
+   "more": "Which of them has the defuser, and where it was last seen.",
+   "assume": "Both bombs are watched and nobody is injured.",
+   "flips": [
+    {
+     "if": "foes>=2",
+     "do": "Against more attackers the answer stays the same, but the flank matters more."
+    },
+    {
+     "if": "foes==1&&time>=75",
+     "do": "Against a single attacker with a lot of time left, a paired push is reasonable."
+    }
+   ]
+  },
+  {
+   "id": "behind-atk",
+   "side": "attack",
+   "topic": "behind",
+   "name": "Two attackers down early",
+   "vars": [
+    {
+     "id": "time",
+     "lo": 70,
+     "hi": 150,
+     "step": 20
+    },
+    {
+     "id": "breach",
+     "lo": 0,
+     "hi": 1,
+     "step": 1
+    }
+   ],
+   "state": "You lost two players in the first fights, so it is three against five. {time} seconds are left. Your hard breacher is {breach|alive}.",
+   "ask": "What is the best way back into the round?",
+   "moves": [
+    {
+     "do": "Stay together and take fights where all three can shoot",
+     "mark": 3,
+     "good": "Three against one is the only kind of fight you can afford.",
+     "bad": "You only threaten one side of site.",
+     "rules": []
+    },
+    {
+     "do": "Go through with the plan as it was",
+     "mark": 0,
+     "good": "Everyone knows it.",
+     "bad": "It was written for five. The jobs of the two you lost are not being done.",
+     "rules": [
+      {
+       "when": "breach==1&&time>=110",
+       "mark": 1,
+       "good": "The breacher is alive and there is time.",
+       "bad": "Two jobs in the plan have nobody doing them."
+      }
+     ]
+    },
+    {
+     "do": "Send one player far away to pull defenders apart",
+     "mark": 2,
+     "good": "Five defenders can be stretched, and roamers love to chase.",
+     "bad": "If the lone player dies it is two against five.",
+     "rules": [
+      {
+       "when": "time<=90",
+       "mark": 1,
+       "good": "It might move somebody.",
+       "bad": "There is little time for them to react to it."
+      }
+     ]
+    },
+    {
+     "do": "Wait and let the defenders get impatient",
+     "mark": 1,
+     "good": "With a lead, some defenders come looking.",
+     "bad": "Good ones will not.",
+     "rules": [
+      {
+       "when": "time>=130",
+       "mark": 2,
+       "good": "There is time to spare, and teams that are ahead often push.",
+       "bad": "You cannot count on it."
+      }
+     ]
+    }
+   ],
+   "more": "Which defenders you have already seen and where they fell back to.",
+   "assume": "Someone still has the defuser, or it can be picked up.",
+   "flips": [
+    {
+     "if": "time<=90",
+     "do": "With less time, the split is worth less."
+    },
+    {
+     "if": "time>=130",
+     "do": "With a lot of time, waiting for a mistake is a real option."
+    }
+   ]
+  },
+  {
+   "id": "behind-def",
+   "side": "defend",
+   "topic": "behind",
+   "name": "Holding with two",
+   "vars": [
+    {
+     "id": "time",
+     "lo": 25,
+     "hi": 95,
+     "step": 10
+    },
+    {
+     "id": "foes",
+     "lo": 3,
+     "hi": 4,
+     "step": 1
+    }
+   ],
+   "state": "You and one teammate are left against {foes|word} attackers. {time} seconds are on the clock. The defuser is not down yet.",
+   "ask": "How do the two of you play it?",
+   "moves": [
+    {
+     "do": "Hold two angles that cover the same plant spot",
+     "mark": 3,
+     "good": "Whoever plants has to beat you both. The clock does the rest.",
+     "bad": "They can plant on the other bomb.",
+     "rules": []
+    },
+    {
+     "do": "One on each bomb",
+     "mark": 1,
+     "good": "Both bombs are watched.",
+     "bad": "Each of you fights {foes|word} alone.",
+     "rules": [
+      {
+       "when": "time<=35",
+       "mark": 2,
+       "good": "At {time} seconds a single delay on either bomb can win it.",
+       "bad": "You cannot help each other."
+      }
+     ]
+    },
+    {
+     "do": "Hide, then retake together after the plant",
+     "mark": 1,
+     "good": "They relax once it is down.",
+     "bad": "You would have to win against {foes|word} and disable in 45 seconds.",
+     "rules": [
+      {
+       "when": "time>=75",
+       "mark": 2,
+       "good": "You cannot hold for {time} seconds. Choosing your own moment may be better.",
+       "bad": "A retake against {foes|word} is still hard."
+      }
+     ]
+    },
+    {
+     "do": "Go forward and try to catch one alone",
+     "mark": 0,
+     "good": "One kill would help.",
+     "bad": "They expect it, and time was on your side.",
+     "rules": [
+      {
+       "when": "time>=75&&foes==4",
+       "mark": 1,
+       "good": "With this much time, you need a kill from somewhere.",
+       "bad": "Losing one of you ends the round."
+      }
+     ]
+    }
+   ],
+   "more": "Where the defuser is and which gadgets they have left to plant behind.",
+   "assume": "The two of you can hear or see each other.",
+   "flips": [
+    {
+     "if": "time<=35",
+     "do": "Close to the end, delaying on both bombs becomes reasonable."
+    },
+    {
+     "if": "time>=75",
+     "do": "With a lot of time left, saving yourselves for the retake becomes reasonable."
+    }
+   ]
+  },
+  {
+   "id": "clock-exec",
+   "side": "attack",
+   "topic": "time",
+   "name": "When to go",
+   "vars": [
+    {
+     "id": "time",
+     "lo": 30,
+     "hi": 100,
+     "step": 10
+    },
+    {
+     "id": "ready",
+     "lo": 2,
+     "hi": 4,
+     "step": 1
+    }
+   ],
+   "state": "{ready|word} of your five are in place for the final push. {time} seconds are left. The last player says they need fifteen seconds.",
+   "ask": "What does the caller say?",
+   "moves": [
+    {
+     "do": "Wait for them, then go together",
+     "mark": 3,
+     "good": "Five at once is much harder to stop than four and then one.",
+     "bad": "Defenders hear nothing for fifteen seconds and may move.",
+     "rules": [
+      {
+       "when": "time<=40",
+       "mark": 0,
+       "good": "All five would go together.",
+       "bad": "What is left after fifteen seconds is not enough to clear and plant."
+      },
+      {
+       "when": "time<=60",
+       "mark": 2,
+       "good": "Five at once is worth a lot.",
+       "bad": "It leaves very little time for anything to go wrong."
+      }
+     ]
+    },
+    {
+     "do": "Go now. The last player comes in behind",
+     "mark": 1,
+     "good": "It keeps the surprise.",
+     "bad": "You are one short in the first fight without needing to be.",
+     "rules": [
+      {
+       "when": "time<=40",
+       "mark": 3,
+       "good": "The clock has decided. Clearing and planting needs most of what is left.",
+       "bad": "You are one short in the first fight."
+      },
+      {
+       "when": "time<=60",
+       "mark": 2,
+       "good": "It leaves time for one thing to go wrong.",
+       "bad": "You are one short in the first fight."
+      }
+     ]
+    },
+    {
+     "do": "Use a gadget now to push them off the angle, then go",
+     "mark": 2,
+     "good": "The defenders give ground while your last player walks.",
+     "bad": "You will not have that gadget for the plant.",
+     "rules": [
+      {
+       "when": "time<=40",
+       "mark": 1,
+       "good": "It clears an angle.",
+       "bad": "It only helps if you go right behind it."
+      }
+     ]
+    },
+    {
+     "do": "Swap the plan to the side where the last player already is",
+     "mark": 1,
+     "good": "Nobody has to walk.",
+     "bad": "Everybody else has to walk.",
+     "rules": [
+      {
+       "when": "ready<=2&&time>=70",
+       "mark": 2,
+       "good": "Only two are in place, so moving costs less than it seems.",
+       "bad": "Defenders hear two groups move."
+      }
+     ]
+    }
+   ],
+   "more": "Whether the defenders have already spent what stops a plant.",
+   "assume": "The late player knows the way and is not being held up by a roamer.",
+   "flips": [
+    {
+     "if": "time<=40",
+     "do": "At 40 seconds or less, you have to go without them."
+    },
+    {
+     "if": "time>60",
+     "do": "With more than a minute, waiting is right."
+    }
+   ]
+  },
+  {
+   "id": "clock-def",
+   "side": "defend",
+   "topic": "time",
+   "name": "Spending the last denial",
+   "vars": [
+    {
+     "id": "time",
+     "lo": 10,
+     "hi": 50,
+     "step": 5
+    },
+    {
+     "id": "left",
+     "lo": 1,
+     "hi": 2,
+     "step": 1
+    }
+   ],
+   "state": "Attackers are at the edge of site with {time} seconds left. You have {left|word} gadget{left|s} that can block the plant spot for a few seconds.",
+   "ask": "When do you use {left|it}?",
+   "moves": [
+    {
+     "do": "The moment you hear the plant start",
+     "mark": 3,
+     "good": "It makes them stop, and starting again costs another seven seconds.",
+     "bad": "You need to hear it and be close enough.",
+     "rules": [
+      {
+       "when": "time<=10",
+       "mark": 2,
+       "good": "It still stops a plant.",
+       "bad": "At {time} seconds even the first attempt must not finish. Going a little earlier is safer."
+      }
+     ]
+    },
+    {
+     "do": "Now, to keep them out of the room",
+     "mark": 1,
+     "good": "It delays them.",
+     "bad": "They wait it out and still have time.",
+     "rules": [
+      {
+       "when": "time<=15",
+       "mark": 3,
+       "good": "They have to enter now or never. Blocking the way in for a few seconds is the whole round.",
+       "bad": "If they stop short, you have nothing left."
+      },
+      {
+       "when": "time<=25&&left==2",
+       "mark": 2,
+       "good": "With a second one in hand, using one now takes a third of their time.",
+       "bad": "Then there is only one for the plant."
+      }
+     ]
+    },
+    {
+     "do": "Keep it and rely on your gun",
+     "mark": 0,
+     "good": "You will have it for the retake.",
+     "bad": "The retake is much harder than a delay.",
+     "rules": []
+    },
+    {
+     "do": "Give up the spot and hold the exit",
+     "mark": 1,
+     "good": "You stay alive.",
+     "bad": "They plant freely.",
+     "rules": [
+      {
+       "when": "time<=15",
+       "mark": 0,
+       "good": "You stay alive.",
+       "bad": "The clock was about to win this."
+      }
+     ]
+    }
+   ],
+   "more": "Which bomb they are heading for and whether they have smoke.",
+   "assume": "Your position lets you reach the spot without showing yourself.",
+   "flips": [
+    {
+     "if": "time<=15",
+     "do": "With fifteen seconds or less, blocking the entrance is best."
+    },
+    {
+     "if": "time>25",
+     "do": "With more time, wait for the plant to start."
+    }
+   ]
+  },
+  {
+   "id": "util-atk",
+   "side": "attack",
+   "topic": "utility",
+   "name": "Two gadgets, one plant",
+   "vars": [
+    {
+     "id": "smokes",
+     "lo": 1,
+     "hi": 3,
+     "step": 1
+    },
+    {
+     "id": "angles",
+     "lo": 1,
+     "hi": 3,
+     "step": 1
+    }
+   ],
+   "state": "Your team controls half of site. {angles|word} defender angle{angles|s} can still see the plant spot. You have {smokes|word} smoke{smokes|s} left and nobody has a flash.",
+   "ask": "How do you use the smoke?",
+   "moves": [
+    {
+     "do": "Smoke only the angles and plant behind it",
+     "mark": 2,
+     "good": "The plant is covered and you keep a view of the way in.",
+     "bad": "It only works if you have a smoke for each angle.",
+     "rules": [
+      {
+       "when": "smokes>=angles",
+       "mark": 3,
+       "good": "You have enough to cover every angle, and you can still shoot anyone who comes through.",
+       "bad": "It has to be thrown before the plant starts."
+      },
+      {
+       "when": "smokes<angles",
+       "mark": 1,
+       "good": "It covers some of the angles.",
+       "bad": "One angle stays open, and that is where the shot comes from."
+      }
+     ]
+    },
+    {
+     "do": "Smoke the plant spot itself",
+     "mark": 2,
+     "good": "One smoke hides the planter from everybody.",
+     "bad": "Your own team cannot see either, and defenders fire into it.",
+     "rules": [
+      {
+       "when": "smokes<angles",
+       "mark": 3,
+       "good": "One smoke cannot cover {angles|word} angles. Hiding the planter is the best you can do.",
+       "bad": "Defenders will fire into it, so plant low and behind something."
+      }
+     ]
+    },
+    {
+     "do": "Clear one angle by force first, then smoke the rest",
+     "mark": 2,
+     "good": "Every angle you remove makes the smoke worth more.",
+     "bad": "It costs time and maybe a player.",
+     "rules": [
+      {
+       "when": "angles==1",
+       "mark": 1,
+       "good": "It would open the spot fully.",
+       "bad": "There is only one angle. A smoke does that job for free."
+      }
+     ]
+    },
+    {
+     "do": "Save it for after the plant",
+     "mark": 0,
+     "good": "You will want it then too.",
+     "bad": "There may be no plant to defend.",
+     "rules": []
+    }
+   ],
+   "more": "Whether the defenders still have something that burns or gasses the spot.",
+   "assume": "The planter has cover from at least one side.",
+   "flips": [
+    {
+     "if": "smokes>=angles",
+     "do": "With a smoke for each angle, cover the angles."
+    },
+    {
+     "if": "smokes<angles",
+     "do": "With fewer smokes than angles, hide the planter instead."
+    }
+   ]
+  },
+  {
+   "id": "util-def",
+   "side": "defend",
+   "topic": "utility",
+   "name": "They are clearing your gadgets",
+   "vars": [
+    {
+     "id": "mine",
+     "lo": 1,
+     "hi": 4,
+     "step": 1
+    },
+    {
+     "id": "time",
+     "lo": 60,
+     "hi": 150,
+     "step": 15
+    }
+   ],
+   "state": "Attackers are shooting out your team's gadgets from a safe distance. {mine|word} {mine|are} left on that side and {time} seconds remain.",
+   "ask": "How do you answer?",
+   "moves": [
+    {
+     "do": "Let them. Each gadget costs them time",
+     "mark": 1,
+     "good": "Time is what you want.",
+     "bad": "When the last one falls the push starts with no warning.",
+     "rules": [
+      {
+       "when": "mine>=3&&time<=90",
+       "mark": 3,
+       "good": "With {mine|word} left and {time} seconds on the clock, they cannot clear it all and still plant.",
+       "bad": "You have to be ready when the last one goes."
+      },
+      {
+       "when": "mine>=3",
+       "mark": 2,
+       "good": "Clearing {mine|word} takes them a while.",
+       "bad": "They have the time for it."
+      }
+     ]
+    },
+    {
+     "do": "Contest once from a new angle, then leave",
+     "mark": 2,
+     "good": "It punishes them for standing still, and they have to drone again.",
+     "bad": "You can lose the fight.",
+     "rules": [
+      {
+       "when": "mine<=2",
+       "mark": 3,
+       "good": "Once these are gone nothing slows them. One quick peek from an unexpected place buys the most.",
+       "bad": "You can lose the fight."
+      }
+     ]
+    },
+    {
+     "do": "Move what is left somewhere they have not looked",
+     "mark": 2,
+     "good": "A gadget they do not know about is worth two they do.",
+     "bad": "It takes you off your angle for a few seconds.",
+     "rules": [
+      {
+       "when": "mine>=3",
+       "mark": 1,
+       "good": "Some of it would survive.",
+       "bad": "Moving that much takes too long."
+      }
+     ]
+    },
+    {
+     "do": "Hold the same angle until they push",
+     "mark": 1,
+     "good": "You are ready for the push.",
+     "bad": "They have been looking at that angle for a while.",
+     "rules": []
+    }
+   ],
+   "more": "Who is doing the clearing and what they have left.",
+   "assume": "You can get back to site from the contest without crossing an open line.",
+   "flips": [
+    {
+     "if": "mine>=3&&time<=90",
+     "do": "With plenty left and little time, letting them clear is best."
+    },
+    {
+     "if": "mine<=2",
+     "do": "With almost nothing left, you have to contest."
+    }
+   ]
+  },
+  {
+   "id": "which-bomb",
+   "side": "attack",
+   "topic": "objective",
+   "name": "Choosing a bomb",
+   "vars": [
+    {
+     "id": "near",
+     "lo": 0,
+     "hi": 2,
+     "step": 1
+    },
+    {
+     "id": "far",
+     "lo": 0,
+     "hi": 2,
+     "step": 1
+    },
+    {
+     "id": "time",
+     "lo": 25,
+     "hi": 65,
+     "step": 10
+    }
+   ],
+   "state": "You can reach both bombs. The last drone saw {near|word} defender{near|s} by the near bomb and {far|word} by the far one. {time} seconds are left.",
+   "ask": "Where do you plant?",
+   "moves": [
+    {
+     "do": "The near bomb, straight away",
+     "mark": 2,
+     "good": "It is quicker, and time is short.",
+     "bad": "It depends on who is watching it.",
+     "rules": [
+      {
+       "when": "near<=far",
+       "mark": 3,
+       "good": "It is closer and no better defended.",
+       "bad": "The drone picture is a few seconds old."
+      },
+      {
+       "when": "near>far&&time>=45",
+       "mark": 1,
+       "good": "It is closer.",
+       "bad": "You walk into the stronger side while there was time for the other."
+      }
+     ]
+    },
+    {
+     "do": "The far bomb, through the room you already hold",
+     "mark": 1,
+     "good": "They may not expect it.",
+     "bad": "It is a longer walk through less known ground.",
+     "rules": [
+      {
+       "when": "near>far&&time>=45",
+       "mark": 3,
+       "good": "Fewer defenders and enough time to get there.",
+       "bad": "They can rotate if they hear you."
+      },
+      {
+       "when": "time<=35",
+       "mark": 0,
+       "good": "Fewer defenders might be there.",
+       "bad": "You will not get there and plant in {time} seconds."
+      }
+     ]
+    },
+    {
+     "do": "Show yourselves at one, plant at the other",
+     "mark": 2,
+     "good": "A defender who moves leaves a bomb open.",
+     "bad": "It takes two groups and good timing.",
+     "rules": [
+      {
+       "when": "time<=35",
+       "mark": 0,
+       "good": "It could move a defender.",
+       "bad": "You do not have the time to split and plant."
+      }
+     ]
+    },
+    {
+     "do": "Decide once you are inside",
+     "mark": 0,
+     "good": "You keep both options open.",
+     "bad": "Half the team goes each way.",
+     "rules": []
+    }
+   ],
+   "more": "How long ago the drone saw them, and whether there is a quick path between the bombs.",
+   "assume": "Both bombs have a spot where the planter has cover.",
+   "flips": [
+    {
+     "if": "near<=far",
+     "do": "If the near bomb is no better defended, take it."
+    },
+    {
+     "if": "near>far&&time>=45",
+     "do": "If the near side is stronger and there is time, the far bomb is better."
+    }
+   ]
+  },
+  {
+   "id": "post-plant",
+   "side": "attack",
+   "topic": "objective",
+   "name": "It is down",
+   "vars": [
+    {
+     "id": "left",
+     "lo": 15,
+     "hi": 40,
+     "step": 5
+    },
+    {
+     "id": "mates",
+     "lo": 1,
+     "hi": 4,
+     "step": 1
+    },
+    {
+     "id": "foes",
+     "lo": 1,
+     "hi": 3,
+     "step": 1
+    }
+   ],
+   "state": "The defuser is planted with {left} seconds to go. {mates|word} of you {mates|be} alive against {foes|word}.",
+   "ask": "Where do you want your team?",
+   "moves": [
+    {
+     "do": "Outside the room, watching the defuser from two sides",
+     "mark": 3,
+     "good": "They have to come into your view, and they cannot find everyone at once.",
+     "bad": "Nobody stops them from getting into the room.",
+     "rules": [
+      {
+       "when": "mates==1",
+       "mark": 2,
+       "good": "You choose the angle and they have to come.",
+       "bad": "Alone you can only watch one side. Pick a place with a way out."
+      }
+     ]
+    },
+    {
+     "do": "On top of the defuser",
+     "mark": 0,
+     "good": "You cannot miss them.",
+     "bad": "It is the first place every defender clears.",
+     "rules": []
+    },
+    {
+     "do": "Go and look for them",
+     "mark": 1,
+     "good": "It could end the round early.",
+     "bad": "They have to come to you. Why help them?",
+     "rules": [
+      {
+       "when": "mates>=3&&foes==1",
+       "mark": 2,
+       "good": "Three against one is safe if you go together.",
+       "bad": "You still do not need to."
+      }
+     ]
+    },
+    {
+     "do": "Listen, and only show yourself when you hear them disable",
+     "mark": 2,
+     "good": "Disabling takes seven seconds and they cannot shoot while they do it.",
+     "bad": "If two come, one of them is waiting for you.",
+     "rules": [
+      {
+       "when": "mates==1",
+       "mark": 3,
+       "good": "Alone, that sound tells you exactly where they are and that their hands are full.",
+       "bad": "If two come, one of them is waiting for you."
+      }
+     ]
+    }
+   ],
+   "more": "Which door they have to use and whether they have smoke or gas.",
+   "assume": "You can see or hear the defuser from where you stand.",
+   "flips": [
+    {
+     "if": "mates==1",
+     "do": "Alone, waiting for the sound is best."
+    },
+    {
+     "if": "mates>=2",
+     "do": "With a teammate, two angles are better than one pair of ears."
+    }
+   ]
+  },
+  {
+   "id": "trade",
+   "side": "attack",
+   "topic": "team",
+   "name": "Your entry just fell",
+   "vars": [
+    {
+     "id": "dist",
+     "lo": 2,
+     "hi": 14,
+     "step": 3
+    },
+    {
+     "id": "sure",
+     "lo": 0,
+     "hi": 1,
+     "step": 1
+    }
+   ],
+   "state": "Your entry player was shot going through the door. You are {dist} metres behind them. They {sure|told} which corner the shot came from.",
+   "ask": "What do you do in the next second?",
+   "moves": [
+    {
+     "do": "Swing the same corner now",
+     "mark": 1,
+     "good": "You may catch the defender still reloading or moving.",
+     "bad": "You are not close enough, so they are ready for you.",
+     "rules": [
+      {
+       "when": "dist<=5&&sure==1",
+       "mark": 3,
+       "good": "You are close, and you know the corner. The defender has just been shot at and has not reset yet.",
+       "bad": "If the call was wrong you are the second loss."
+      },
+      {
+       "when": "dist<=5",
+       "mark": 2,
+       "good": "You are close enough for a trade.",
+       "bad": "You do not know which corner."
+      }
+     ]
+    },
+    {
+     "do": "Stop, flash or drone, then go",
+     "mark": 2,
+     "good": "You get a fair fight instead of a second loss.",
+     "bad": "The defender has time to move or call for help.",
+     "rules": [
+      {
+       "when": "dist>=8",
+       "mark": 3,
+       "good": "The trade is gone at this distance. A second careful entry is worth more.",
+       "bad": "The defender will have moved."
+      }
+     ]
+    },
+    {
+     "do": "Fall back and hold the door",
+     "mark": 1,
+     "good": "You will not lose a second player.",
+     "bad": "The attack has stopped.",
+     "rules": [
+      {
+       "when": "dist>=8&&sure==0",
+       "mark": 2,
+       "good": "You know nothing and you are too far for a trade. Holding while someone drones is sound.",
+       "bad": "It gives the defender a quiet moment."
+      }
+     ]
+    },
+    {
+     "do": "Pick up the defuser first",
+     "mark": 0,
+     "good": "You will need it.",
+     "bad": "The defender is still looking at that door.",
+     "rules": []
+    }
+   ],
+   "more": "Whether the defender is alone and how much they were hurt.",
+   "assume": "There is only one way into the room from where you are.",
+   "flips": [
+    {
+     "if": "dist<=5&&sure==1",
+     "do": "Close and sure of the corner, trade at once."
+    },
+    {
+     "if": "dist>=8",
+     "do": "Further back, the trade is gone and a second entry has to be prepared."
+    }
+   ]
+  },
+  {
+   "id": "team-gap",
+   "side": "defend",
+   "topic": "team",
+   "name": "The breach denier is gone",
+   "vars": [
+    {
+     "id": "time",
+     "lo": 60,
+     "hi": 150,
+     "step": 15
+    },
+    {
+     "id": "charges",
+     "lo": 0,
+     "hi": 2,
+     "step": 1
+    }
+   ],
+   "state": "Your teammate who kept the main wall shut has just been eliminated. {time} seconds are left. Cameras show the attackers carry {charges|word} more hard breach charge{charges|s}.",
+   "ask": "Who does what now?",
+   "moves": [
+    {
+     "do": "Someone else takes over the wall with what is still there",
+     "mark": 2,
+     "good": "Their gadgets may still work.",
+     "bad": "That player leaves another job empty.",
+     "rules": [
+      {
+       "when": "charges==0",
+       "mark": 0,
+       "good": "The wall stays covered.",
+       "bad": "They have nothing left to open it with. The player is wasted there."
+      },
+      {
+       "when": "charges>=1&&time>=105",
+       "mark": 3,
+       "good": "They can still open it and have time to. A shut wall is worth moving for.",
+       "bad": "Say out loud which job you are leaving."
+      }
+     ]
+    },
+    {
+     "do": "Give up the wall and set up on the line it will open",
+     "mark": 2,
+     "good": "The gap is known, and you will be looking at it first.",
+     "bad": "They get the wall for free.",
+     "rules": [
+      {
+       "when": "charges>=1&&time<=90",
+       "mark": 3,
+       "good": "It will open whatever you do. Better to be ready for what comes through.",
+       "bad": "They get the wall for free."
+      },
+      {
+       "when": "charges==0",
+       "mark": 1,
+       "good": "You would be ready.",
+       "bad": "It is not going to open."
+      }
+     ]
+    },
+    {
+     "do": "Keep every position as it was",
+     "mark": 0,
+     "good": "Nobody has to move.",
+     "bad": "The most important job on site has nobody doing it.",
+     "rules": [
+      {
+       "when": "charges==0",
+       "mark": 3,
+       "good": "Without a charge the wall is safe. Nothing needs to change.",
+       "bad": "Watch for a second breacher you have not seen."
+      }
+     ]
+    },
+    {
+     "do": "Bring the roamer back to site",
+     "mark": 2,
+     "good": "It fills the gap in numbers.",
+     "bad": "It gives the attackers the rest of the building.",
+     "rules": [
+      {
+       "when": "time>=120",
+       "mark": 1,
+       "good": "It fills the gap in numbers.",
+       "bad": "With this much time left, the roamer is worth more where they are."
+      }
+     ]
+    }
+   ],
+   "more": "Whether the denial gadgets themselves survived.",
+   "assume": "Your team can still talk to each other and knows who has fallen.",
+   "flips": [
+    {
+     "if": "charges==0",
+     "do": "If they had no charges left, nothing would need to change."
+    },
+    {
+     "if": "charges>=1&&time>=105",
+     "do": "With plenty of time and charges left, keeping the wall shut is worth a player."
+    }
+   ]
+  },
+  {
+   "id": "old-info",
+   "side": "attack",
+   "topic": "information",
+   "name": "An old sighting",
+   "vars": [
+    {
+     "id": "age",
+     "lo": 5,
+     "hi": 65,
+     "step": 15
+    },
+    {
+     "id": "steps",
+     "lo": 0,
+     "hi": 1,
+     "step": 1
+    }
+   ],
+   "state": "{age} seconds ago a drone saw a defender in the room ahead. Since then you have heard {steps|heard} from there.",
+   "ask": "How do you treat that information?",
+   "moves": [
+    {
+     "do": "As true: pre-aim that spot and go",
+     "mark": 1,
+     "good": "You are ready if they are still there.",
+     "bad": "It is old. They have had time to move.",
+     "rules": [
+      {
+       "when": "age<=5",
+       "mark": 3,
+       "good": "It is fresh. Act on it before it goes stale.",
+       "bad": "They may have moved a step or two."
+      },
+      {
+       "when": "age<=20&&steps==0",
+       "mark": 2,
+       "good": "It is recent and nothing suggests that they moved.",
+       "bad": "Silence is not proof."
+      }
+     ]
+    },
+    {
+     "do": "As a hint: check it again before you commit",
+     "mark": 3,
+     "good": "It tells you where to look first, not what is there.",
+     "bad": "It takes a few seconds.",
+     "rules": [
+      {
+       "when": "age<=5",
+       "mark": 1,
+       "good": "You would be surer.",
+       "bad": "You had the answer already, and now it is getting old."
+      }
+     ]
+    },
+    {
+     "do": "Ignore it and clear the room as if you knew nothing",
+     "mark": 1,
+     "good": "You will not be caught by a wrong guess.",
+     "bad": "You throw away the best clue you have.",
+     "rules": [
+      {
+       "when": "age>=50&&steps==1",
+       "mark": 2,
+       "good": "It is old and somebody moved. A full clear is honest.",
+       "bad": "It is slower."
+      }
+     ]
+    },
+    {
+     "do": "Fire through the wall at the spot",
+     "mark": 1,
+     "good": "It may hit or move them.",
+     "bad": "It tells them where you are.",
+     "rules": [
+      {
+       "when": "age<=5",
+       "mark": 2,
+       "good": "The spot is fresh enough to be worth a few bullets.",
+       "bad": "It tells them where you are."
+      }
+     ]
+    }
+   ],
+   "more": "Who saw them, and whether that player is an anchor or a roamer.",
+   "assume": "Nobody else has fought in that room since.",
+   "flips": [
+    {
+     "if": "age<=5",
+     "do": "Fresh information should be acted on at once."
+    },
+    {
+     "if": "age>=50&&steps==1",
+     "do": "Old information with steps since then is worth little."
+    }
+   ]
+  },
+  {
+   "id": "camera-choice",
+   "side": "defend",
+   "topic": "information",
+   "name": "Eyes on the camera",
+   "vars": [
+    {
+     "id": "near",
+     "lo": 0,
+     "hi": 1,
+     "step": 1
+    },
+    {
+     "id": "mates",
+     "lo": 1,
+     "hi": 4,
+     "step": 1
+    }
+   ],
+   "state": "You are on site watching a camera. It shows two attackers setting up outside. You {near|hear} close to your own room. {mates|word} teammate{mates|s} {mates|be} alive.",
+   "ask": "What do you do with your eyes?",
+   "moves": [
+    {
+     "do": "Call what you see and get off the camera now",
+     "mark": 2,
+     "good": "Your team has the information and you have your gun.",
+     "bad": "You lose the next few seconds of picture.",
+     "rules": [
+      {
+       "when": "near==1",
+       "mark": 3,
+       "good": "Someone is near you. The call takes a second, and your gun has to be up after it.",
+       "bad": "You lose the next few seconds of picture."
+      }
+     ]
+    },
+    {
+     "do": "Stay on and call when they start to move",
+     "mark": 3,
+     "good": "The moment they move is worth more than where they stand.",
+     "bad": "You cannot shoot while you watch.",
+     "rules": [
+      {
+       "when": "near==1",
+       "mark": 0,
+       "good": "You would see the push start.",
+       "bad": "The player next to you will arrive first."
+      },
+      {
+       "when": "mates==1",
+       "mark": 2,
+       "good": "The moment they move is useful.",
+       "bad": "With so few players, your gun is needed."
+      }
+     ]
+    },
+    {
+     "do": "Ask who is free and hand the camera over",
+     "mark": 2,
+     "good": "The camera stays watched and you can hold.",
+     "bad": "It only works if someone is safe.",
+     "rules": [
+      {
+       "when": "mates==1",
+       "mark": 1,
+       "good": "The camera stays watched.",
+       "bad": "Your only teammate has a job already."
+      }
+     ]
+    },
+    {
+     "do": "Ping them and say nothing",
+     "mark": 1,
+     "good": "It is quick.",
+     "bad": "A ping gives a place but no number, no operator and no plan.",
+     "rules": []
+    }
+   ],
+   "more": "Whether the camera has been noticed.",
+   "assume": "You are in a spot where you can hear someone come close.",
+   "flips": [
+    {
+     "if": "near==1",
+     "do": "With steps near you, leave the camera after a short call."
+    },
+    {
+     "if": "near==0&&mates>=2",
+     "do": "When you are safe, staying on for the push is worth more."
+    }
+   ]
+  },
+  {
+   "id": "sound-above",
+   "side": "defend",
+   "topic": "audio",
+   "name": "Steps above you",
+   "vars": [
+    {
+     "id": "people",
+     "lo": 1,
+     "hi": 3,
+     "step": 1
+    },
+    {
+     "id": "time",
+     "lo": 30,
+     "hi": 140,
+     "step": 15
+    }
+   ],
+   "state": "You hear {people|word} set{people|s} of steps on the floor above site. {time} seconds are left. You do not know whether a teammate is up there.",
+   "ask": "What is the right first reaction?",
+   "moves": [
+    {
+     "do": "Ask if it is one of yours, then call the count and the place",
+     "mark": 3,
+     "good": "One question stops you from fighting a ghost, and the call helps everybody.",
+     "bad": "It takes two seconds.",
+     "rules": [
+      {
+       "when": "time<=30",
+       "mark": 2,
+       "good": "The team needs to know.",
+       "bad": "At {time} seconds, move first and talk while you do."
+      }
+     ]
+    },
+    {
+     "do": "Leave the spots that can be shot from above",
+     "mark": 2,
+     "good": "The floor may be opened at any moment.",
+     "bad": "You give up a good position on a guess.",
+     "rules": [
+      {
+       "when": "people>=2",
+       "mark": 3,
+       "good": "{people|word} sets of steps above site usually means that the floor is about to be opened.",
+       "bad": "You give up a good position for now."
+      },
+      {
+       "when": "time<=30",
+       "mark": 3,
+       "good": "With {time} seconds left they have to act now. Do not be under it.",
+       "bad": "You give up a good position."
+      }
+     ]
+    },
+    {
+     "do": "Shoot through the ceiling at the sound",
+     "mark": 1,
+     "good": "It may slow them.",
+     "bad": "You show where you are, and could hit a teammate.",
+     "rules": []
+    },
+    {
+     "do": "Go upstairs and fight",
+     "mark": 0,
+     "good": "You would stop it at the source.",
+     "bad": "You leave the site to fight on their ground.",
+     "rules": [
+      {
+       "when": "people==1&&time>=110",
+       "mark": 1,
+       "good": "It is one player and there is time.",
+       "bad": "You leave the site, and you do not know who it is."
+      }
+     ]
+    }
+   ],
+   "more": "Which material you hear the steps on, and whether they stop at one place.",
+   "assume": "Site has soft floor above it in at least one place.",
+   "flips": [
+    {
+     "if": "people>=2",
+     "do": "With several players above, moving out of the line is as important as calling it."
+    },
+    {
+     "if": "time<=30",
+     "do": "Late in the round, move first."
+    }
+   ]
+  },
+  {
+   "id": "sound-count",
+   "side": "attack",
+   "topic": "audio",
+   "name": "One set of steps or two",
+   "vars": [
+    {
+     "id": "gap",
+     "lo": 1,
+     "hi": 9,
+     "step": 2
+    },
+    {
+     "id": "stop",
+     "lo": 0,
+     "hi": 1,
+     "step": 1
+    }
+   ],
+   "state": "You hold a doorway. Steps come from the left. {gap} seconds later steps come from the right. The left steps {stop|stopped} before the right ones began.",
+   "ask": "What do you tell your team?",
+   "moves": [
+    {
+     "do": "\"Two of them, left and right\"",
+     "mark": 1,
+     "good": "If it is right, it changes how you enter.",
+     "bad": "It may be the same player.",
+     "rules": [
+      {
+       "when": "stop==0",
+       "mark": 3,
+       "good": "The left steps were still going when the right ones began, so it has to be two players.",
+       "bad": "You do not know who they are."
+      },
+      {
+       "when": "gap<=1",
+       "mark": 3,
+       "good": "Nobody crosses in one second. It has to be two.",
+       "bad": "You do not know who they are."
+      }
+     ]
+    },
+    {
+     "do": "\"At least one, crossed left to right, maybe two\"",
+     "mark": 3,
+     "good": "It says what you know and how sure you are.",
+     "bad": "It is longer to say.",
+     "rules": [
+      {
+       "when": "stop==0",
+       "mark": 1,
+       "good": "It is careful.",
+       "bad": "It is too careful. The sounds overlapped, so there are two."
+      },
+      {
+       "when": "gap<=1",
+       "mark": 1,
+       "good": "It is careful.",
+       "bad": "Nobody crosses that fast. There are two."
+      }
+     ]
+    },
+    {
+     "do": "Say nothing until you are sure",
+     "mark": 0,
+     "good": "You will not be wrong.",
+     "bad": "Your team enters without knowing anyone is there.",
+     "rules": []
+    },
+    {
+     "do": "\"One, on the right\"",
+     "mark": 1,
+     "good": "It is short and tells them where the last sound was.",
+     "bad": "It leaves out the first sound.",
+     "rules": [
+      {
+       "when": "gap>=7&&stop==1",
+       "mark": 2,
+       "good": "There was time to cross, so one player on the right fits what you heard.",
+       "bad": "You did not say that you are guessing."
+      }
+     ]
+    }
+   ],
+   "more": "Whether both sets of steps sounded the same, in weight and on the same floor.",
+   "assume": "None of your own team is in that room.",
+   "flips": [
+    {
+     "if": "stop==0",
+     "do": "If the sounds overlap there are two players."
+    },
+    {
+     "if": "gap>=7&&stop==1",
+     "do": "With a long gap, one player crossing explains it."
+    }
+   ]
+  },
+  {
+   "id": "solo-lock",
+   "side": "attack",
+   "topic": "team",
+   "name": "Nobody is talking",
+   "vars": [
+    {
+     "id": "picked",
+     "lo": 2,
+     "hi": 4,
+     "step": 1
+    },
+    {
+     "id": "wall",
+     "lo": 0,
+     "hi": 1,
+     "step": 1
+    }
+   ],
+   "state": "You are in ranked alone. {picked|word} teammates have picked and nobody has said a word. The team {wall|has} a hard breacher.",
+   "ask": "What do you pick?",
+   "moves": [
+    {
+     "do": "Something that helps you alone, such as an entry or information operator",
+     "mark": 2,
+     "good": "You do not depend on anyone.",
+     "bad": "The team may lack a job.",
+     "rules": [
+      {
+       "when": "wall==1",
+       "mark": 3,
+       "good": "The one job that is hard to replace is taken, so pick what you can use without help.",
+       "bad": "You will need to drone for yourself."
+      }
+     ]
+    },
+    {
+     "do": "The missing hard breacher",
+     "mark": 1,
+     "good": "Nobody can complain.",
+     "bad": "The team already has one.",
+     "rules": [
+      {
+       "when": "wall==0",
+       "mark": 3,
+       "good": "Many sites cannot be opened without one, and nobody else is going to do it.",
+       "bad": "You have to find your own cover while you breach."
+      }
+     ]
+    },
+    {
+     "do": "Ask one short question, then pick",
+     "mark": 2,
+     "good": "\"I can breach, or does someone want it?\" often gets an answer when silence does not.",
+     "bad": "The timer runs.",
+     "rules": []
+    },
+    {
+     "do": "Whatever you feel like warming up on",
+     "mark": 0,
+     "good": "You will enjoy it.",
+     "bad": "Four people are about to play around it.",
+     "rules": []
+    }
+   ],
+   "more": "Which site the defenders have, and what the others usually play.",
+   "assume": "You can play more than one of these well.",
+   "flips": [
+    {
+     "if": "wall==0",
+     "do": "Without a breacher, take that job yourself."
+    },
+    {
+     "if": "wall==1",
+     "do": "With one in the team, pick what works alone."
+    }
+   ]
+  },
+  {
+   "id": "reinforce-roam",
+   "side": "defend",
+   "topic": "defending",
+   "name": "How long to stay away",
+   "vars": [
+    {
+     "id": "time",
+     "lo": 45,
+     "hi": 165,
+     "step": 20
+    },
+    {
+     "id": "found",
+     "lo": 0,
+     "hi": 1,
+     "step": 1
+    }
+   ],
+   "state": "You are roaming away from site with {time} seconds left. The attackers {found|found} where you are. Site has three teammates.",
+   "ask": "Stay or go back?",
+   "moves": [
+    {
+     "do": "Stay hidden and hit them from behind when they push site",
+     "mark": 2,
+     "good": "A late flank wins rounds.",
+     "bad": "If you misjudge the moment, site was one short all along.",
+     "rules": [
+      {
+       "when": "found==0&&time<=85",
+       "mark": 3,
+       "good": "They forgot about you and have to push soon. This is the moment roaming is for.",
+       "bad": "Go when you hear the push, not before."
+      },
+      {
+       "when": "found==1",
+       "mark": 0,
+       "good": "A flank would hurt.",
+       "bad": "They know where you are and will leave someone for you."
+      }
+     ]
+    },
+    {
+     "do": "Make a noise, then move to a new place",
+     "mark": 2,
+     "good": "They have to check two rooms for one player.",
+     "bad": "You give up being unseen.",
+     "rules": [
+      {
+       "when": "time>=105&&found==0",
+       "mark": 3,
+       "good": "There is a lot of time to waste for them. Every room they check is yours.",
+       "bad": "You give up being unseen."
+      },
+      {
+       "when": "time<=65",
+       "mark": 0,
+       "good": "It could delay them.",
+       "bad": "They no longer have the time to be delayed. They will go straight in."
+      }
+     ]
+    },
+    {
+     "do": "Go back to site now",
+     "mark": 2,
+     "good": "Four on site is solid.",
+     "bad": "They get the building for free.",
+     "rules": [
+      {
+       "when": "found==1",
+       "mark": 3,
+       "good": "Your surprise is gone. On site you are still a full player.",
+       "bad": "They get the rest of the building."
+      },
+      {
+       "when": "time>=125&&found==0",
+       "mark": 1,
+       "good": "Site is safer.",
+       "bad": "You leave before you cost them anything."
+      }
+     ]
+    },
+    {
+     "do": "Fight whoever comes first",
+     "mark": 1,
+     "good": "You might win.",
+     "bad": "Even fights are what the attackers want.",
+     "rules": [
+      {
+       "when": "found==1&&time<=65",
+       "mark": 2,
+       "good": "They have to hurry and you are ready.",
+       "bad": "You may be trading a flank for a coin toss."
+      }
+     ]
+    }
+   ],
+   "more": "How many attackers are looking for you, and whether your way back is open.",
+   "assume": "You have at least two ways out of the room.",
+   "flips": [
+    {
+     "if": "found==1",
+     "do": "If they have found you, going back is best."
+    },
+    {
+     "if": "found==0&&time<=85",
+     "do": "Unseen and late in the round, wait for the push and flank."
+    }
+   ]
+  }
+ ]
+}

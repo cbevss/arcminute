@@ -1,0 +1,68 @@
+{
+ "env": "financial",
+ "game": "r6siege",
+ "audio": [
+  {
+   "id": "hear-partition",
+   "name": "Behind the Counter",
+   "kind": "partition",
+   "stand": "tellers"
+  },
+  {
+   "id": "hear-exit",
+   "name": "Banking Hall Entries",
+   "kind": "exit",
+   "stand": "banking"
+  },
+  {
+   "id": "hear-stair",
+   "name": "Rear Stairs",
+   "kind": "stair",
+   "stand": "rear"
+  },
+  {
+   "id": "hear-gear",
+   "name": "Vault Toolbox",
+   "kind": "gear",
+   "stand": "vault"
+  },
+  {
+   "id": "hear-heading",
+   "name": "Gallery Drift",
+   "kind": "heading",
+   "stand": "gallery"
+  },
+  {
+   "id": "hear-count",
+   "name": "Trading Floor Headcount",
+   "kind": "count",
+   "stand": "traders"
+  }
+ ],
+ "both": [
+  {
+   "id": "hear-enter",
+   "name": "Rear Corridor Read",
+   "kind": "enter",
+   "stand": "rear"
+  },
+  {
+   "id": "hear-trail",
+   "name": "Parking Pursuit",
+   "kind": "trail",
+   "stand": "parking"
+  },
+  {
+   "id": "hear-sight",
+   "name": "Banking Hall Crack",
+   "kind": "sight",
+   "stand": "banking"
+  },
+  {
+   "id": "hear-noise",
+   "name": "Trading Floor Racket",
+   "kind": "noise",
+   "stand": "traders"
+  }
+ ]
+}

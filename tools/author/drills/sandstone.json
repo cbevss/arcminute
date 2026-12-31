@@ -1,0 +1,92 @@
+{
+ "env": "sandstone",
+ "game": "cs2",
+ "aim": [
+  {
+   "id": "head",
+   "name": "Defender Start Heads",
+   "kind": "head",
+   "at": [
+    -1.6,
+    0,
+    25.8,
+    135
+   ],
+   "why": "",
+   "seed": 1,
+   "game": ""
+  },
+  {
+   "id": "hold",
+   "name": "Middle Lane Patience",
+   "kind": "hold",
+   "at": [
+    -1.2,
+    0,
+    4.2,
+    0
+   ],
+   "why": "",
+   "seed": 1,
+   "game": ""
+  },
+  {
+   "id": "stop",
+   "name": "B Site Stops",
+   "kind": "stop",
+   "at": [
+    -15,
+    0,
+    25.2,
+    180
+   ],
+   "why": "",
+   "seed": 1,
+   "game": ""
+  },
+  {
+   "id": "swing",
+   "name": "A Site Swings",
+   "kind": "swing",
+   "at": [
+    12.2,
+    1,
+    30,
+    180
+   ],
+   "why": "",
+   "seed": 1,
+   "game": ""
+  },
+  {
+   "id": "long",
+   "name": "Start to Middle",
+   "kind": "long",
+   "at": [
+    -1.6,
+    0,
+    -29,
+    0
+   ],
+   "why": "",
+   "seed": 1,
+   "game": ""
+  },
+  {
+   "id": "spray",
+   "name": "Tunnel Mouth Spray",
+   "kind": "spray",
+   "at": [
+    -24.4,
+    0,
+    -18.2,
+    45
+   ],
+   "why": "",
+   "seed": 1,
+   "game": ""
+  }
+ ],
+ "audio": [],
+ "both": []
+}
