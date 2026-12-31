@@ -29,7 +29,8 @@ public static partial class Gen
     }
     static readonly double[] Feet = { 0, 1.7 }; static Vec3 Head(Vec3 f) => f + Vec3.Up * Feet[1];
 
-    public static Trial Make(AudioSpec s, int i, double d, Dictionary<string, double>? w)
+    public static Trial Make(AudioSpec s, int i, double d, Dictionary<string, double>? w) { var t = Build(s, i, d, w); if (s.Kit is { Sight.Length: > 0 } k && t.Pop != null) t.Zoom = k.Zoom; return t; }
+    static Trial Build(AudioSpec s, int i, double d, Dictionary<string, double>? w)
     {
         if (s.Source != null) return Vary(s, i); if (s.Scene != null) return SceneGen.Make(s, i); var k = s.Def ?? throw new InvalidDataException($"The audio drill '{s.Drill}' is not installed."); var r = new Rng(Rng.Hash(s.Seed, (ulong)i * 31 + 7)); var c = new Ctx { S = s, K = k, R = r, T = new() { I = i, D = d }, I = i, D = d, W = w };
         var envs = s.Env != "" ? new[] { s.Env } : s.Tune is { Envs.Count: > 0 } t ? t.Envs.ToArray() : k.Envs; string env = envs[(int)(Rng.Hash(s.Seed, 99) % (ulong)envs.Length)]; if (s.Adaptive && !s.Bench && s.Env == "" && s.Tune is not { Envs.Count: > 0 } && envs.Length > 1) { var by = envs.OrderBy(Busy).ToArray(); double near = Math.Clamp(d + (new Rng(Rng.Hash(s.Seed, (ulong)(i / 4) + 900)).Unit() - .5) * .7, 0, .999); env = by[(int)(near * by.Length)]; } c.T.Noise = c.V("noise");

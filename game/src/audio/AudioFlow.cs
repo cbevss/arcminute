@@ -16,12 +16,12 @@ public static class AudioFlow
     {
         level ??= LevelFor(drill); var k = AudioDrills.Find(drill)!; var s = AudioSpec.For(drill, level, seed ?? App.NewSeed()); if (level == "custom" && Set.Custom.TryGetValue(drill, out var t)) s.Tune = Json.Clone(t); s.Answer = k.Choice ? Set.Answer : "aim"; s.Adaptive = Set.Adaptive && level != "custom"; s.Assisted = Set.Assist; if (s.Adaptive) s.Weights = AudioCoach.Weights(St.History); return s;
     }
-    public static AudioSpec Repeat(AudioSpec src, Round r) { var o = src.Source ?? src; bool again = src.Source != null; return new() { Drill = o.Drill, V = o.V, Scene = o.Scene, Level = o.Level, D = again ? src.D : r.D, Answer = o.Answer, Seed = App.NewSeed(), Source = o, SourceTrial = again ? src.SourceTrial : r.I, SourceD = again ? src.SourceD : r.D, SourceW = again ? src.SourceW : r.W, Trials = Gen.Changes.Length, Assisted = Set.Assist }; }
+    public static AudioSpec Repeat(AudioSpec src, Round r) { var o = src.Source ?? src; bool again = src.Source != null; return new() { Drill = o.Drill, V = o.V, Scene = o.Scene, Level = o.Level, D = again ? src.D : r.D, Answer = o.Answer, Seed = App.NewSeed(), Kit = o.Kit, Source = o, SourceTrial = again ? src.SourceTrial : r.I, SourceD = again ? src.SourceD : r.D, SourceW = again ? src.SourceW : r.W, Trials = Gen.Changes.Length, Assisted = Set.Assist }; }
     public static bool Setup() { App.Me(); return true; }
     /// <summary>Plays a run, saves it, then shows the results or calls back.</summary>
-    public static void Play(AudioSpec s, Action back, string title = "", string note = "", Action<AudioResult>? after = null, bool auto = false, string leave = "Leave drill", string go = "Start", string set = "")
+    public static void Play(AudioSpec s, Action back, string title = "", string note = "", Action<AudioResult>? after = null, bool auto = false, string leave = "Leave drill", string go = "Start", string set = "", bool asIs = false)
     {
-        if (!Setup()) return; if (s.Source == null && s.Scene == null && !s.Bench) { Set.Last = s.Copy(); St.Save(); }
+        if (!Setup()) return; if (!asIs && s.Source == null && s.Shoots) { s = s.Copy(); s.Kit = Loadout.For(s); } if (s.Source == null && s.Scene == null && !s.Bench) { Set.Last = s.Copy(); St.Save(); }
         App.Go(new AudioRunner(new() { Spec = s, Aim = App.Aim(App.Me()), Sound = Config(s.Bench), Title = title, Note = note, Leave = back, LeaveText = leave, Go = go, AutoStart = auto, InputKind = App.InputKind, Done = r => { r.Record.Set = set; if (r.Record.Rounds > 0) St.Add(r.Record, App.Store.Settings.SaveReplays ? r.Replay : null); if (after != null) after(r); else App.Go(new AudioResultsScreen(r.Record, r.Replay, back, r), false); } }), false);
     }
     public static void Benchmark(AudioSpec s, Action back, string set = "", Action<AudioResult>? after = null) => Play(s, back, s.Title, "Benchmark. The difficulty is fixed, the walls stay shut after each answer, and this layout counts once.", after, false, "Leave benchmark", "Start benchmark", set);

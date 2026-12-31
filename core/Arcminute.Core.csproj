@@ -9,6 +9,7 @@
     <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
   </PropertyGroup>
   <ItemGroup>
+    <EmbeddedResource Include="../data/guns/*.json" LogicalName="guns/%(Filename).json" />
     <EmbeddedResource Include="../data/games/*.json" LogicalName="games/%(Filename).json" />
     <EmbeddedResource Include="../data/audio/rooms/*.json" LogicalName="rooms/%(Filename).json" />
     <EmbeddedResource Include="../data/maps/*.json" LogicalName="maps/%(Filename).json" />

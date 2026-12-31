@@ -7,7 +7,8 @@ namespace Arcminute.Game;
 public sealed class RunRequest
 {
     public required RunSpec Spec; public required AimSettings Aim; public string Title = "", Note = "", Go = "Click to start"; public bool Blind, Retry; /// <summary>Played against friends: one attempt, and the others go on while this player pauses.</summary>
-    public bool Match; public Replay? Ghost; public required Action<RunResult> Done; public required Action Leave; public string LeaveText = "Leave drill"; public string InputKind = "mouse"; public bool AutoStart;
+    public bool Match; /// <summary>The gun and sight belong to what was agreed, so they cannot be changed.</summary>
+    public bool FixedKit; public Replay? Ghost; public required Action<RunResult> Done; public required Action Leave; public string LeaveText = "Leave drill"; public string InputKind = "mouse"; public bool AutoStart;
 }
 public sealed class RunResult { public required Scenario S; public required List<OppResult> Results; public required RunSummary Summary; public required Replay Replay; public required double Seconds; public required FrameLog Frames; public required RunRequest Request; public long InputSeen, InputLost; public int Late; }
 
@@ -45,8 +46,11 @@ public partial class Runner : Control
     void Ready_()
     {
         st = St.Ready; Input.MouseMode = Input.MouseModeEnum.Visible; var d = s.Def; var c = Ui.Col(18, Ui.Text(q.Title != "" ? q.Title : d.Name, Ui.T.Title)); if (q.Note != "") c.Add(Ui.Text(q.Note, Ui.T.Lead, Look.Muted, true, 760)); c.Add(Ui.Text(d.Cue, Ui.T.Lead, null, true, 760)); var keys = Keys(d); if (keys != "") c.Add(Ui.Text(keys, Ui.T.Body, Look.Muted, true, 760)); if (d.Approx != null) c.Add(Ui.Text("Simplified: " + d.Approx, Ui.T.Small, Look.Muted, true, 760)); if (d.Task.Gate != null) c.Add(Ui.Text("Aim inside the white circle to begin each round.", Ui.T.Body, Look.Muted));
+        if (!q.Blind) { if (q.Match || q.Retry || q.FixedKit) { if (Guns.Say(q.Spec.Kit) is { Length: > 0 } held) c.Add(Ui.Text(held, Ui.T.Body)); } else c.Add(Loadout.Row(d, Picked(), k => { Loadout.Keep(d.Base ?? d, k); q.Spec = q.Spec.With(Loadout.For(d, k)); Build(); Ready_(); })); }
         c.Add(Ui.Gap(0, 8), Ui.Row(14, Ui.Button(q.Go, Begin, "Primary"), Ui.Button(q.LeaveText, Exit, "Outline"))); Sheet(Veil(c)); Focus(c);
     }
+    /// <summary>What this run holds, which can differ from the last choice when an earlier run is repeated.</summary>
+    GunPick Picked() => Loadout.Held(q.Spec.Kit, Loadout.Pick(s.Def.Base ?? s.Def));
     /// <summary>A short look at what comes next, then the run starts by itself. Escape opens the full start screen.</summary>
     double leadAt; void LeadIn() { st = St.Lead; Quiet(); var c = Ui.Col(8, Ui.Text(q.Title != "" ? q.Title : s.Def.Name, Ui.T.Title), Ui.Text(s.Def.Cue, Ui.T.Lead)); Sheet(Veil(c, 0.45f)); leadAt = Time.GetTicksUsec() / 1e6 + Experiment.LeadIn; }
     static void Quiet() { if (!Piloted) Input.MouseMode = Input.MouseModeEnum.Captured; }
@@ -55,8 +59,8 @@ public partial class Runner : Control
 #else
     const bool Piloted = false;
 #endif
-    static void Focus(Node c) { foreach (var n in c.FindChildren("*", "Button", true, false)) if (n is Button b && !b.Disabled) { b.CallDeferred(Control.MethodName.GrabFocus); return; } }
-    static string Keys(DrillDef d) { var l = new List<string>(); string B(string a) => Binds.First(a); if (d.Rig.K == "walk") l.Add($"Move with {B("left")} and {B("right")}" + (d.Rig.Bounds[3] - d.Rig.Bounds[2] > 0.8 ? $", {B("forward")} and {B("back")}" : "")); if (d.Rig.Lean) l.Add($"lean with {B("leanleft")} and {B("leanright")}"); if (d.Rig.Crouch) l.Add($"crouch with {B("crouch")}"); if (d.Rig.Jump) l.Add($"jump with {B("jump")}"); if (d.Weapons.Any(w => w.Ads)) l.Add($"aim down sights with {B("ads")}"); if (d.Weapons.Any(w => w.Zero != null)) l.Add($"set the range with {B("zeroup")} and {B("zerodown")}"); if (l.Count == 0) return ""; var t = string.Join(", ", l) + "."; return char.ToUpper(t[0]) + t[1..]; }
+    static void Focus(Node c) { foreach (var n in c.FindChildren("*", "Button", true, false)) if (n is Button b && n is not OptionButton && !b.Disabled) { b.CallDeferred(Control.MethodName.GrabFocus); return; } }
+    static string Keys(DrillDef d) { var l = new List<string>(); string B(string a) => Binds.First(a); if (d.Rig.K == "walk") l.Add($"Move with {B("left")} and {B("right")}" + (d.Rig.Bounds[3] - d.Rig.Bounds[2] > 0.8 ? $", {B("forward")} and {B("back")}" : "")); if (d.Rig.Lean) l.Add($"lean with {B("leanleft")} and {B("leanright")}"); if (d.Rig.Crouch) l.Add($"crouch with {B("crouch")}"); if (d.Rig.Jump) l.Add($"jump with {B("jump")}"); if (d.Weapons.Any(w => w.Ads)) l.Add($"aim down sights with {B("ads")}{(d.Task.NeedAds ? ", only hits while aiming count" : "")}"); if (d.Weapons.Any(w => w.Zero != null)) l.Add($"set the range with {B("zeroup")} and {B("zerodown")}"); if (l.Count == 0) return ""; var t = string.Join(", ", l) + "."; return char.ToUpper(t[0]) + t[1..]; }
     static Control Veil(Control c, float a = 0.86f) { var bg = new ColorRect { Color = new(Look.Ink, a) }; bg.SetAnchorsPreset(LayoutPreset.FullRect); var m = Ui.Pad(c, 140, 0, 60, 0); c.SizeFlagsVertical = SizeFlags.ShrinkCenter; m.SetAnchorsPreset(LayoutPreset.FullRect); return new Control().Add(bg, m); }
 
     void Begin()

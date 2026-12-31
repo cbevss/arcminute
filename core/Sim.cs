@@ -92,7 +92,7 @@ public sealed class Sim
     public const double Dt = 0.002; const double Eps = 1e-9; public const int Hist = 1024;
     public readonly Scenario S; public readonly AimSettings A; readonly Rng shotRng;
     public double T { get; private set; } public Phase Phase { get; private set; } = Phase.Gate; public int Opp { get; private set; } = -1; public double T0 { get; private set; } double phaseAt, gateHeld;
-    public double Yaw, Pitch; public double PunchY, PunchP; double lagYaw, lagPitch;
+    public double Yaw, Pitch; public readonly Kick Kick = new(); readonly Rng kickRng; public double PunchY { get => Kick.Yaw; set => Kick.Yaw = value; } public double PunchP { get => Kick.Pitch; set => Kick.Pitch = value; } double lagYaw, lagPitch;
     public Vec3 Foot; Vec3 vel; double jumpY, jumpV; public double Crouch, Lean, Ads; Vec3 rideOff;
     readonly bool[] held = new bool[16]; double stickX, stickY, moveX, moveY;
     public int Weapon; double nextShot, bloom, lastShot = -9, reloadEnd = -1, chargeAt = double.NaN; int burstLeft, patternNo; public int Ammo; public int ZeroIndex; bool fireLatch;
@@ -109,7 +109,7 @@ public sealed class Sim
 
     public Sim(Scenario s, AimSettings a)
     {
-        S = s; A = a; shotRng = new Rng(Rng.Hash(s.Seed, 0x51)); Foot = s.StartPos; Yaw = s.StartYaw; Pitch = s.Rig.Pitch; lagYaw = Yaw; lagPitch = Pitch; Ammo = W.Mag; if (s.Opps.Length > 0 && s.Opps[0].Env is { } env) Person = new(env, s.StartPos, new() { Run = s.Rig.Speed, Walk = s.Rig.Speed * .5, Sprint = s.Rig.Speed * 1.45, Crouch = s.Rig.Speed * .45, Accel = s.Rig.Accel, Stop = s.Rig.Stop, Eye = s.Rig.Eye, Low = s.Rig.CrouchEye, CanLean = s.Rig.Lean, CanJump = s.Rig.Jump, CanVault = s.Rig.Jump });
+        S = s; A = a; shotRng = new Rng(Rng.Hash(s.Seed, 0x51)); kickRng = new Rng(Rng.Hash(s.Seed, 0x52)); Foot = s.StartPos; Yaw = s.StartYaw; Pitch = s.Rig.Pitch; lagYaw = Yaw; lagPitch = Pitch; Ammo = W.Mag; if (s.Opps.Length > 0 && s.Opps[0].Env is { } env) Person = new(env, s.StartPos, new() { Run = s.Rig.Speed, Walk = s.Rig.Speed * .5, Sprint = s.Rig.Speed * 1.45, Crouch = s.Rig.Speed * .45, Accel = s.Rig.Accel, Stop = s.Rig.Stop, Eye = s.Rig.Eye, Low = s.Rig.CrouchEye, CanLean = s.Rig.Lean, CanJump = s.Rig.Jump, CanVault = s.Rig.Jump });
         for (int i = 0; i < Hist; i++) eyeHist[i] = Eye; NextOpp();
     }
 
@@ -194,7 +194,7 @@ public sealed class Sim
         if (Person != null && o.Env != null) Person.E = o.Env; Targets = new TargetState[o.Targets.Length]; for (int i = 0; i < Targets.Length; i++) Targets[i] = new() { S = o.Targets[i], Role = o.Targets[i].Role };
         Cur = new() { Index = Opp, Wave = o.Wave, Mirrored = o.Mirrored, Tag = o.Tag, NoShoot = o.NoShoot, Window = o.Window, Start = T, Need = o.Targets.Where(t => t.ValidEver).Sum(t => t.Hp) };
         errSum = errDegSum = turnErrSum = 0; errN = turnErrN = 0; trYaw.Clear(); trPitch.Clear(); trTY.Clear(); trTP.Clear(); seenIdx = -1;
-        if (o.Start is { } st) { Yaw = st.Yaw; Pitch = st.Pitch; lagYaw = Yaw; lagPitch = Pitch; Foot = new(st.X, Person != null ? o.StartY : Foot.Y, st.Z); vel = Vec3.Zero; if (Person != null) { Person.Foot = Foot; Person.Vel = Vec3.Zero; Person.Lift = 0; Person.Ground = true; Array.Fill(eyeHist, Eye); } PunchP = PunchY = 0; }
+        if (o.Start is { } st) { Yaw = st.Yaw; Pitch = st.Pitch; lagYaw = Yaw; lagPitch = Pitch; Foot = new(st.X, Person != null ? o.StartY : Foot.Y, st.Z); vel = Vec3.Zero; if (Person != null) { Person.Foot = Foot; Person.Vel = Vec3.Zero; Person.Lift = 0; Person.Ground = true; Array.Fill(eyeHist, Eye); } Kick.Clear(); }
         if (S.Def.Weapons.Count > 1 && Weapon != 0) SetWeapon(0);
         // Every round starts with a loaded weapon that is ready to fire, however late the last round ended.
         Ammo = W.Mag; reloadEnd = -1; burstLeft = 0; nextShot = Math.Min(nextShot, T); Phase = o.Gate != null ? Phase.Gate : Phase.Delay;
@@ -289,7 +289,7 @@ public sealed class Sim
         }
     }
     (double H, double V) Gains() { if (Ads <= 0) return (A.GainH, A.GainV); var (rh, rv) = A.SightRatio(W.Zoom); return (A.GainH * Num.Lerp(1, rh, Ads), A.GainV * Num.Lerp(1, rv, Ads)); }
-    void Turn(double dy, double dp) { Yaw += dy; Pitch = Math.Clamp(Pitch + dp, -89, 89); }
+    void Turn(double dy, double dp) { if (W.Recoil != null) { dy = Kick.Pull(ref Kick.Yaw, dy); dp = Kick.Pull(ref Kick.Pitch, dp); } Yaw += dy; Pitch = Math.Clamp(Pitch + dp, -89, 89); }
 
     // ---- Weapons ----
     void StartReload(double t) { reloadEnd = t + W.Reload; Fx.Add(new(FxKind.Reload, t, -1, Vec3.Zero)); }
@@ -327,7 +327,7 @@ public sealed class Sim
         }
         if (counted && Phase != Phase.Delay && Cur != null && w.Speed <= 0 && !any) MissShot(first);
         if (counted && Phase == Phase.Delay) { Cur!.Early++; var s = Shots[first]; s.Early = true; Shots[first] = s; }
-        var k = w.Kick; if (k[0] != 0 || k[1] != 0) { PunchP += k[0]; PunchY += k[1] * Math.Sin(patternNo * 0.83 + (S.Seed % 7) * 0.4) * (0.6 + 0.4 * Math.Cos(patternNo * 0.31)); }
+        if (w.Recoil is { } rc) Kick.Shot(rc, t, Pitch + PunchP, kickRng); var k = w.Kick; if (k[0] != 0 || k[1] != 0) { PunchP += k[0]; PunchY += k[1] * Math.Sin(patternNo * 0.83 + (S.Seed % 7) * 0.4) * (0.6 + 0.4 * Math.Cos(patternNo * 0.31)); }
         patternNo++; bloom = Math.Min(bloom + w.Bloom, w.Bloom * 6); if (w.Mag > 0 && Ammo == 0 && reloadEnd < t) StartReload(t);
         if (Phase == Phase.Live) CheckDone(t);
     }
@@ -389,7 +389,7 @@ public sealed class Sim
         var wantRide = S.Ride?.At(t) ?? Vec3.Zero; var o = O!; if (o.Ride != null && Phase == Phase.Live) rideOff = wantRide + o.Ride.At(t - T0); else if (o.Ride != null || (rideOff - wantRide).Length > 1e-6) rideOff = Vec3.Lerp(rideOff, wantRide, S.Ride != null && (rideOff - wantRide).Length < 0.05 ? 1 : 0.02); else rideOff = wantRide;
         moved:
         // Weapon recovery and automatic fire.
-        double rec = Math.Exp(-w.KickBack * Dt); if (t - lastShot > 0.06) { PunchP *= rec; PunchY *= rec; } if (bloom > 0) bloom = Math.Max(0, bloom - w.Bloom * 6 / Math.Max(0.05, w.Settle) * Dt);
+        double rec = Math.Exp(-w.KickBack * Dt); if (w.Recoil is { } rc) Kick.Settle(rc, t, Dt); else if (t - lastShot > 0.06) { PunchP *= rec; PunchY *= rec; } if (bloom > 0) bloom = Math.Max(0, bloom - w.Bloom * 6 / Math.Max(0.05, w.Settle) * Dt);
         if (w.Lag > 0) { double k = 1 - Math.Exp(-Dt * 3 / w.Lag); lagYaw += (Yaw - lagYaw) * k; lagPitch += (Pitch - lagPitch) * k; } else { lagYaw = Yaw; lagPitch = Pitch; }
         if (reloadEnd > 0 && t >= reloadEnd) { reloadEnd = -1; Ammo = w.Mag; }
         eyeHist[tick & (Hist - 1)] = Eye;

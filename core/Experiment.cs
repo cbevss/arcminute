@@ -80,7 +80,7 @@ public static class Experiment
         if (p.MinCm > 0) s.MaxRatio = Math.Min(s.MaxRatio, p.Cm360 / p.MinCm); if (p.MaxCm > 0) s.MinRatio = Math.Max(s.MinRatio, p.Cm360 / p.MaxCm);
         // A half turn has to fit on the pad, or the setting could never be used.
         if (sight == null && p.PadCm > 0) s.MinRatio = Math.Max(s.MinRatio, Math.Min(1, p.Cm360 / (2 * p.PadCm))); s.MaxRatio = Math.Max(1, s.MaxRatio);
-        if (sight != null) { double baseR = p.SightRatioFor(sight); if (!double.IsFinite(baseR)) baseR = 1 / Adapter.ZoomOf(sight, p.VFov); legal = r => { if (sight.Model == "unknown") return (baseR * r, baseR * r, null, null); var n = Adapter.NearestSight(sight, baseR * r, p.VFov); if (Math.Abs(r - 1) < 1e-9) return (baseR, baseR, p.SightValues.GetValueOrDefault(sight.Id, sight.Default), null); return n == null || n.Clamped ? null : (n.Gain, n.Gain, n.Value, null); }; }
+        if (sight != null) { double baseR = p.SightRatioFor(sight); if (!double.IsFinite(baseR)) baseR = 1 / Adapter.ZoomOf(sight, p.VFov); legal = r => { if (sight.Model == "unknown") return (baseR * r, baseR * r, null, null); var n = Adapter.NearestSight(sight, baseR * r, p.VFov); if (Math.Abs(r - 1) < 1e-9) return (baseR, baseR, p.SightValue(sight), null); return n == null || n.Clamped ? null : (n.Gain, n.Gain, n.Value, null); }; }
         legal ??= LegalFor(p); var ratios = kind switch { TestKind.Quick => QuickRatios, TestKind.Retest => new[] { 1.0, retestRatio ?? 1.0 }, _ => FullRatios };
         foreach (var r in ratios.OrderBy(r => r == 1 ? 0 : 1).ThenBy(r => r)) AddCand(s, r, "search", legal, p); s.TargetPairs = kind == TestKind.Quick ? 0 : s.Rules.StartPairs; if (kind == TestKind.Retest && s.Cands.Count > 1) s.Finalist = 1; return s;
     }

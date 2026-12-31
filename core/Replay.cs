@@ -6,14 +6,17 @@ namespace Arcminute.Core;
 /// <summary>What is needed to rebuild a scenario exactly. Drills from imported packs carry their own definition.</summary>
 public sealed class RunSpec
 {
-    public string Drill { get; set; } = ""; public int DrillV { get; set; } = 1; public Level Level { get; set; } = Level.Standard; public ulong Seed { get; set; } public string Variant { get; set; } = "full"; public bool Mirror { get; set; } public DrillDef? Custom { get; set; } public LevelDef? Tune { get; set; }
+    public string Drill { get; set; } = ""; public int DrillV { get; set; } = 1; public Level Level { get; set; } = Level.Standard; public ulong Seed { get; set; } public string Variant { get; set; } = "full"; public bool Mirror { get; set; } public DrillDef? Custom { get; set; } public LevelDef? Tune { get; set; } /// <summary>The gun and sight the player chose, or nothing for the drill's own.</summary>
+    public Kit? Kit { get; set; }
     /// <summary>For a retry: the run it came from, the opportunity, and the view the player had.</summary>
     public RunSpec? Source { get; set; } public int SourceOpp { get; set; } public double[]? SourceStart { get; set; }
+    /// <summary>The same run with another gun or sight. A finished run keeps its own description.</summary>
+    public RunSpec With(Kit? k) { var s = (RunSpec)MemberwiseClone(); s.Kit = k; return s; }
     public DrillDef Def => Custom ?? Catalogue.Find(Drill)?.Drill ?? throw new InvalidDataException($"The drill '{Drill}' is not installed.");
     public Scenario Build()
     {
         if (Source != null) { var a = SourceStart ?? new double[4]; return Scenario.Retry(Source.Build(), SourceOpp, (a[0], a[1], a[2], a[3]), floor: a.Length > 4 ? a[4] : null); }
-        var d = Def; if (d.V != DrillV) throw new InvalidDataException($"This run used version {DrillV} of the drill. Version {d.V} is installed."); return Scenario.Build(d, Level, Seed, Variant, Mirror, Tune);
+        var d = Def; if (d.V != DrillV) throw new InvalidDataException($"This run used version {DrillV} of the drill. Version {d.V} is installed."); return Scenario.Build(Guns.Fit(d, Kit), Level, Seed, Variant, Mirror, Tune);
     }
 }
 
@@ -94,7 +97,7 @@ public sealed class Playback
     }
     /// <summary>State needed to restart one opportunity the way the player met it.</summary>
     public double[] StartOf(int opp) { foreach (var s in Samples) if (s.Opp == opp && s.Phase == (byte)Phase.Delay) return new[] { s.Yaw, s.Pitch, s.Eye.X, (double)0 }; return new double[] { S.StartYaw, S.Rig.Pitch, S.StartPos.X, S.StartPos.Z }; }
-    public RunSpec RetrySpec(int opp) { double[] st; int i = Array.FindIndex(Samples, s => s.Opp == opp && s.Phase == (byte)Phase.Delay); if (i < 0) i = Array.FindIndex(Samples, s => s.Opp == opp); st = i >= 0 && S.Opps[opp].Env != null ? new[] { Samples[i].Yaw, Samples[i].Pitch, Samples[i].Foot.X, Samples[i].Foot.Z, Samples[i].Foot.Y } : i >= 0 ? new[] { Samples[i].Yaw, Samples[i].Pitch, FootAt[i].X, FootAt[i].Z } : new[] { S.StartYaw, S.Rig.Pitch, S.StartPos.X, S.StartPos.Z }; return new() { Drill = R.Spec.Drill, DrillV = R.Spec.DrillV, Level = R.Spec.Level, Seed = R.Spec.Seed, Custom = R.Spec.Custom, Source = R.Spec, SourceOpp = opp, SourceStart = st }; }
+    public RunSpec RetrySpec(int opp) { double[] st; int i = Array.FindIndex(Samples, s => s.Opp == opp && s.Phase == (byte)Phase.Delay); if (i < 0) i = Array.FindIndex(Samples, s => s.Opp == opp); st = i >= 0 && S.Opps[opp].Env != null ? new[] { Samples[i].Yaw, Samples[i].Pitch, Samples[i].Foot.X, Samples[i].Foot.Z, Samples[i].Foot.Y } : i >= 0 ? new[] { Samples[i].Yaw, Samples[i].Pitch, FootAt[i].X, FootAt[i].Z } : new[] { S.StartYaw, S.Rig.Pitch, S.StartPos.X, S.StartPos.Z }; return new() { Drill = R.Spec.Drill, DrillV = R.Spec.DrillV, Level = R.Spec.Level, Seed = R.Spec.Seed, Custom = R.Spec.Custom, Kit = R.Spec.Kit, Source = R.Spec, SourceOpp = opp, SourceStart = st }; }
     Vec3[] FootAt => foot ??= Samples.Select(s => new Vec3(s.Eye.X, 0, s.Eye.Z)).ToArray(); Vec3[]? foot;
 }
 

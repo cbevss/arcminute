@@ -35,7 +35,7 @@ These ways have not been tried between two homes yet.
 
 ## Leaderboards
 
-Every drill, quiz and level has its own leaderboard. Different lengths, ways of answering, and mouse or controller have separate ones, because those scores cannot be compared. Questions answered with friends have their own leaderboard too: ten questions with a time limit. Repeating the same questions right after seeing the answers does not count, and neither does a listening run with another number of rounds. When you edit a drill of your own, it starts a new leaderboard.
+Every drill, quiz and level has its own leaderboard. Different guns, lengths, ways of answering, and mouse or controller have separate ones, because those scores cannot be compared. Questions answered with friends have their own leaderboard too: ten questions with a time limit. Repeating the same questions right after seeing the answers does not count, and neither does a listening run with another number of rounds. When you edit a drill of your own, it starts a new leaderboard.
 
 You see your own best, people who played on your computer, and friends. Friends' scores arrive when you are in a room together, or with a file: "Save my score for a friend" on a leaderboard, and "Open a friend's scores" on the other side. "Checked" means that the score was worked out again from the recorded mouse movement. It cannot show who or what moved the mouse. "As sent" means that the player's own copy reported it.
 

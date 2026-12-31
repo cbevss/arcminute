@@ -17,20 +17,23 @@ public sealed record BoardKey(string Kind, string Id, int V, string Level, strin
     public static BoardKey? Parse(string? s)
     {
         var p = s?.Split('~'); if (p is not { Length: 6 } || s!.Length > 200 || !p.All(x => Word(x, 100)) || p[1] == "" || !int.TryParse(p[2], NumberStyles.None, CultureInfo.InvariantCulture, out int v)) return null;
-        bool ok = p[0] switch { "aim" => Enum.TryParse<Level>(p[3], out var l) && Enum.IsDefined(l) && l.ToString() == p[3] && p[4] is "full" or "short", "ear" => p[4].Split(' ') is [("aim" or "choice"), ("fixed" or "adaptive" or "benchmark")], "quiz" => p[3] == "" && p[4].Length <= 12, _ => false };
+        bool ok = p[0] switch { "aim" => Enum.TryParse<Level>(p[3], out var l) && Enum.IsDefined(l) && l.ToString() == p[3] && AimWay(p[4]), "ear" => p[4].Split(' ') is [("aim" or "choice"), ("fixed" or "adaptive" or "benchmark")] || p[4].Split(' ') is [("aim" or "choice"), ("fixed" or "adaptive"), var g] && Guns.Find(g) != null, "quiz" => p[3] == "" && p[4].Length <= 12, _ => false };
         return ok && (p[0] == "quiz" ? p[5] == "" : p[5] is "mouse" or "pad") ? new(p[0], p[1], v, p[3], p[4], p[5]) : null;
     }
+    /// <summary>Full or short, then the gun when it is not the drill's own. Another gun is another task, so it has its own leaderboard.</summary>
+    static bool AimWay(string w) => w.Split(' ') is ["full" or "short"] || w.Split(' ') is ["full" or "short", var g] && Guns.Find(g) != null;
+    public static string WayOf(string variant, string gun) => gun == "" ? variant : $"{variant} {gun}"; public string Variant => Way.Split(' ')[0]; public string Gun => Way.Split(' ') is var w && Kind == "aim" && w.Length > 1 ? w[1] : Kind == "ear" && w.Length > 2 ? w[2] : "";
     public static BoardKey Aim(string drill, int v, Level level, string variant, string input) => new("aim", drill, v, level.ToString(), variant, input);
     public static BoardKey Quiz(string link, string way = "") => new("quiz", link, 1, "", way, "");
     /// <summary>The board of a finished aim run, or nothing when its settings were changed, because such runs cannot be compared.</summary>
-    public static BoardKey? Of(RunRecord r) => r.Tuned || r.Summary.Trials == 0 ? null : Aim(r.Drill, r.DrillV, r.Level, r.Variant, r.Input);
-    public static BoardKey? Of(RunSpec s, string input) => s.Tune != null || s.Source != null ? null : Aim(s.Drill, s.DrillV, s.Level, s.Variant, input);
-    static string EarWay(string answer, bool bench, bool adaptive) => $"{(answer == "aim" ? "aim" : "choice")} {(bench ? "benchmark" : adaptive ? "adaptive" : "fixed")}";
+    public static BoardKey? Of(RunRecord r) => r.Tuned || r.Summary.Trials == 0 ? null : Aim(r.Drill, r.DrillV, r.Level, WayOf(r.Variant, r.Gun), r.Input);
+    public static BoardKey? Of(RunSpec s, string input) => s.Tune != null || s.Source != null ? null : Aim(s.Drill, s.DrillV, s.Level, WayOf(s.Variant, s.Kit?.Gun ?? ""), input);
+    public static string EarWay(string answer, bool bench, bool adaptive, string gun = "") => $"{(answer == "aim" ? "aim" : "choice")} {(bench ? "benchmark" : adaptive ? "adaptive" : "fixed")}{(gun == "" || bench ? "" : " " + gun)}";
     public static BoardKey? Of(PlayItem i, string input) => i.Aim != null ? Of(i.Aim, input) : i.Ear != null ? Of(i.Ear, input) : Quiz(i.Quiz, Friends(i.N)); /// <summary>Questions played against friends have another number and a time limit, so they have boards of their own.</summary>
     public static string Friends(int n) => $"friends {n}";
     /// <summary>The board of a finished audio run. Runs with the helper ring, changed settings, another number of rounds or a benchmark layout heard before have none.</summary>
-    public static BoardKey? Of(AudioRecord r) => r.Assisted || r.Tuned || r.Odd || r.Rounds == 0 || r.Kind is not ("practice" or "benchmark" or "custom") || r.Kind == "benchmark" && !r.Fresh ? null : new("ear", r.Preset != "" ? r.Preset : r.Drill, r.Kind == "custom" ? Math.Max(1, r.Print) : r.V, r.Level, EarWay(r.Answer, r.Kind == "benchmark", r.Adaptive), r.Input);
-    public static BoardKey? Of(AudioSpec s, string input) => s.Assisted || s.Odd || s.Source != null || s.Preset == "" && (s.Tune != null || s.Room != null) ? null : new("ear", s.Preset != "" ? s.Preset : s.Scene != null ? "custom:" + s.Scene.Id : s.Drill, s.Scene?.Print ?? s.V, s.Level, EarWay(s.Answer, s.Bench, s.Adaptive), input);
+    public static BoardKey? Of(AudioRecord r) => r.Assisted || r.Tuned || r.Odd || r.Rounds == 0 || r.Kind is not ("practice" or "benchmark" or "custom") || r.Kind == "benchmark" && !r.Fresh ? null : new("ear", r.Preset != "" ? r.Preset : r.Drill, r.Kind == "custom" ? Math.Max(1, r.Print) : r.V, r.Level, EarWay(r.Answer, r.Kind == "benchmark", r.Adaptive, r.Kit?.Gun ?? ""), r.Input);
+    public static BoardKey? Of(AudioSpec s, string input) => s.Assisted || s.Odd || s.Source != null || s.Preset == "" && (s.Tune != null || s.Room != null) ? null : new("ear", s.Preset != "" ? s.Preset : s.Scene != null ? "custom:" + s.Scene.Id : s.Drill, s.Scene?.Print ?? s.V, s.Level, EarWay(s.Answer, s.Bench, s.Adaptive, s.Kit?.Gun ?? ""), input);
 }
 
 /// <summary>How far a score is known to be real. A replayed score was worked out again from the player's recorded input.</summary>

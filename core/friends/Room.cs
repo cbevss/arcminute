@@ -17,7 +17,7 @@ public sealed class PlayItem
     public static PlayItem Of(SiegeLibrary lib, string quiz, ulong seed, int n = 10) { var i = new PlayItem { Quiz = quiz, Seed = seed, N = n }; i.Sum = QuizSet.Sum(QuizSet.Make(lib, i)); return i; }
     public PlayItem With(SiegeLibrary lib, ulong seed) { var i = Json.Clone(this); if (i.Aim != null) i.Aim.Seed = seed; else if (i.Ear != null) i.Ear.Seed = seed; else return Of(lib, Quiz, seed, N); return i; }
     public string Title(SiegeLibrary lib) => Aim != null ? Aim.Custom?.Name ?? Catalogue.Find(Aim.Drill)?.Drill.Name ?? Aim.Drill : Ear != null ? Ear.Preset != "" ? AudioGames.Preset(Ear.Preset)?.Name ?? Ear.Title : Ear.Title : QuizSet.Title(lib, Quiz);
-    public string Detail => Aim != null ? $"Aim, {Aim.Level.ToString().ToLowerInvariant()}{(Aim.Variant == "short" ? ", short" : "")}" : Ear != null ? $"Listening, {(Ear.Bench ? "benchmark" : AudioDrills.LevelName(Ear.Level).ToLowerInvariant())}" : $"{N} questions";
+    public string Detail => Aim != null ? $"Aim, {Aim.Level.ToString().ToLowerInvariant()}{(Aim.Variant == "short" ? ", short" : "")}{(Guns.Say(Aim.Kit) is { Length: > 0 } g ? ", " + g : "")}" : Ear != null ? $"Listening, {(Ear.Bench ? "benchmark" : AudioDrills.LevelName(Ear.Level).ToLowerInvariant())}{(Guns.Say(Ear.Kit) is { Length: > 0 } h ? ", " + h : "")}" : $"{N} questions";
     /// <summary>The length without waiting for it: nothing when it still has to be worked out.</summary>
     public double? Known => Ear != null ? Routines.Known(Ear) : Seconds; /// <summary>Good enough for a time limit, and always at once.</summary>
     public double Guess => Known ?? (Ear!.Trials > 0 ? Ear.Trials : Ear.Scene?.Rounds ?? Ear.Def?.Trials ?? 12) * 14;

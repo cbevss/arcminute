@@ -7,7 +7,8 @@ Open the setup file and choose Install. It needs no administrator rights. A newe
 ## First start
 
 1. Pick your game and enter your DPI, in-game sensitivity and field of view. If your game is missing, choose the custom setup and measure a turn with a ruler.
-2. Home shows how far you move the mouse for a full turn. "Practice only" means the game's formula was published by others but not confirmed. A ruler check makes it "calibrated" for your PC.
+2. Enter the sensitivity for each sight as your game has it. For Siege that is Mouse Aim Sensitivity: choose Global for one value, or Custom for a value per magnification.
+3. Home shows how far you move the mouse for a full turn. "Practice only" means the game's formula was published by others but not confirmed. A ruler check makes it "calibrated" for your PC.
 
 ## Finding out whether to change your sensitivity
 
@@ -22,6 +23,22 @@ Open the setup file and choose Install. It needs no administrator rights. A newe
 - After a run, "Worth another try" lists three rounds. Watch the replay in slow motion, or practise that exact round. After a few repeats it changes sides, heights and timing.
 - **Editors** build your own aim drills, audio drills, strategies and maps. Files are plain data and cannot run code, also when they come from others.
 - **Benchmarks** has a daily drill, challenge files for friends and head to head on one PC. Scores from files are marked as unverified.
+
+## Guns and sights
+
+- Before each drill you choose the gun, the sight, the barrel and the grip. Each drill remembers its choice. A drill you have not played yet starts with the last gun you used and with its own sight.
+- There are 97 guns from Rainbow Six Siege with their fire rate, magazine, reload time and recoil. With a Siege setup, drills start with the R4-C. In other games they start with the drill's own weapon, and you can still pick a Siege gun.
+- Pull the mouse against the recoil, as in the game. When you stop firing, the view settles again.
+- With a sight chosen, only hits while aiming count, and your sensitivity for that magnification applies. A round then lasts longer by the time it takes to aim.
+- Listening rounds that end with a shot offer the same choice. Their benchmarks do not, so that benchmark results stay comparable.
+- Drills built around another kind of weapon, such as a bow, a beam or a charged shot, keep it. You can still choose the sight.
+- Every gun has its own leaderboard. The sight stands next to each score.
+- In a room with friends, the host chooses the gun and sight for everybody.
+- The sensitivity test uses plain weapons without Siege recoil, so that only the setting makes a difference.
+
+**Where the numbers come from.** Ubisoft does not publish recoil in numbers. Fire rates, magazines and recoil come from the community site [siegedex.com](https://siegedex.com/weapons) for Y11S4.1. Fire rates and magazines were compared with [siegeradar.com](https://siegeradar.com/weapons), and the few that differ are listed in `data/guns/r6siege.json`. Nobody has checked them against the game for Arcminute. How fast the view settles after a spray is Arcminute's own value. Which attachments fit which gun is not checked. Shotguns that fire pellets are missing, because their spread is not documented.
+
+**Magnification.** The 1.0x and 2.5x sights use a table Ubisoft published in 2020. 3.5x comes from a community calculator, and 8.0x is an estimate.
 
 ## Map training
 

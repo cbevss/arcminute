@@ -84,11 +84,14 @@ public partial class AudioRunner : Control
     // ---- Sheets ----
     void Sheet(Control? c) { sheet?.QueueFree(); sheet = c; if (c != null) { c.SetAnchorsPreset(LayoutPreset.FullRect); AddChild(c); } }
     public static Control Veil(Control c, float a = .86f) { var bg = new ColorRect { Color = new(Look.Ink, a) }; bg.SetAnchorsPreset(LayoutPreset.FullRect); var m = Ui.Pad(c, 140, 0, 60, 0); c.SizeFlagsVertical = SizeFlags.ShrinkCenter; m.SetAnchorsPreset(LayoutPreset.FullRect); return new Control().Add(bg, m); }
-    static void Focus(Node c) { foreach (var n in c.FindChildren("*", "Button", true, false)) if (n is Button b && !b.Disabled) { b.CallDeferred(Control.MethodName.GrabFocus); return; } }
+    static void Focus(Node c) { foreach (var n in c.FindChildren("*", "Button", true, false)) if (n is Button b && n is not OptionButton && !b.Disabled) { b.CallDeferred(Control.MethodName.GrabFocus); return; } }
     void Ready_()
     {
         st = St.Ready; hud.Visible = false; told = Speaker.Doubled; Input.MouseMode = Input.MouseModeEnum.Visible; var s = q.Spec; var d = s.Source?.Def ?? s.Def; var c = Ui.Col(16, Ui.Text(q.Title != "" ? q.Title : s.Title, Ui.T.Title)); if (q.Note != "") c.Add(Ui.Text(q.Note, Ui.T.Lead, Look.Muted, true, 780)); if (d != null) { c.Add(Ui.Text(d.Line, Ui.T.Lead, null, true, 780)); if (!q.Tutorial) c.Add(Ui.Text(Keys(sim.Cur), Ui.T.Body, Look.Muted, true, 780)); } else if (s.Scene is { } sc) c.Add(Ui.Text(sc.About, Ui.T.Lead, null, true, 780), Ui.Text(Keys(sim.Cur), Ui.T.Body, Look.Muted, true, 780));
-        foreach (var w in Warnings(q.Sound, d)) c.Add(Ui.Text(w, Ui.T.Body, Look.Text, true, 780)); c.Add(Ui.Gap(0, 8), Ui.Row(14, Ui.Button(q.Go, Begin, "Primary"), Ui.Button(q.LeaveText, Exit, "Outline"))); Sheet(Veil(c, .8f)); Focus(c);
+        foreach (var w in Warnings(q.Sound, d)) c.Add(Ui.Text(w, Ui.T.Body, Look.Text, true, 780));
+        if (s.Kit is { Sight.Length: > 0 }) c.Add(Ui.Text($"Only hits while you aim down sights with {Binds.First("ads").ToLowerInvariant()} count.", Ui.T.Body, Look.Muted, true, 780));
+        if (s.Shoots && !s.Bench && !q.Tutorial) { if (q.Match || s.Source != null) { if (Guns.Say(s.Kit) is { Length: > 0 } held) c.Add(Ui.Text(held, Ui.T.Body)); } else c.Add(Loadout.Row(null, Loadout.Held(s.Kit, Loadout.Pick(s)), k => { Loadout.Keep(s, k); q.Spec = s.Copy(); q.Spec.Kit = Loadout.For(s, k); Build(); Ready_(); })); }
+        c.Add(Ui.Gap(0, 8), Ui.Row(14, Ui.Button(q.Go, Begin, "Primary"), Ui.Button(q.LeaveText, Exit, "Outline"))); Sheet(Veil(c, .8f)); Focus(c);
     }
     /// <summary>What the chosen output cannot do for this drill, said before it starts.</summary>
     public static IEnumerable<string> Warnings(SoundConfig c, AudioDrill? d) { var (_, rear, high, _) = SoundConfig.Can(c.Mode); if (d != null && d.Vertical && !high) yield return $"Your output mode, {ModeName(c.Mode).ToLowerInvariant()}, carries no height. Above and below will be guesses here."; if (d != null && d.Rear && !rear) yield return "Your output mode carries only left and right. Front and behind sound the same until you turn."; if (Speaker.Doubled && c.Mode == OutMode.Hrtf) yield return Speaker.DoubledText; }

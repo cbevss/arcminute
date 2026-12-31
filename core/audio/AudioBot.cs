@@ -9,7 +9,7 @@ public sealed class AudioBot
     public void Act(AudioSim s, double t, Action<InEvent> send)
     {
         if (s.Finished) return; if (s.Index != trial) { trial = s.Index; ask = -1; cx = cy = 0; } if (s.Phase != AudioPhase.Listen || s.Ask is not { } a) return; double q = t - s.T0; if (ask != s.AskAt) { ask = s.AskAt; sent = false; due = Math.Max(q, a.Open) + react * r.Range(.9, 1.15); ty = Gauss() * miss; tp = Gauss() * miss * .5; }
-        void Turn(Vec3 at, double most) { var d = at - s.Cur.Eye; double dy = Ang.Wrap(Ang.YawOf(d) + ty - s.Yaw), dp = Ang.PitchOf(d) + tp - s.Pitch, l = Math.Sqrt(dy * dy + dp * dp), k = l > most ? most / l : 1; cx += dy * k / s.A.GainH; cy += -dp * k / s.A.GainV; int mx = (int)Math.Round(cx), my = (int)Math.Round(cy); cx = cy = 0; if (mx != 0 || my != 0) send(InEvent.Move(t, mx, my)); }
+        void Turn(Vec3 at, double most) { var d = at - s.Cur.Eye; double dy = Ang.Wrap(Ang.YawOf(d) + ty - s.Yaw), dp = Ang.PitchOf(d) + tp - s.Pitch, l = Math.Sqrt(dy * dy + dp * dp), k = l > most ? most / l : 1; var (gh, gv) = s.Ads > 0 ? s.A.SightRatio(Math.Max(1.001, s.Cur.Zoom)) : (1, 1); cx += dy * k / (s.A.GainH * Num.Lerp(1, gh, s.Ads)); cy += -dp * k / (s.A.GainV * Num.Lerp(1, gv, s.Ads)); int mx = (int)Math.Round(cx), my = (int)Math.Round(cy); cx = cy = 0; if (mx != 0 || my != 0) send(InEvent.Move(t, mx, my)); }
         switch (a.K)
         {
             case AskKind.Aim: if (!s.Cur.Lock) Turn((a.Lo + a.Hi) * .5, 12); if (q >= due && !sent) { sent = true; send(InEvent.Down(t, Btn.Fire)); send(InEvent.Up(t, Btn.Fire)); } break;
@@ -17,7 +17,7 @@ public sealed class AudioBot
             case AskKind.Metres: if (q >= due && !sent) { sent = true; send(new(t, InKind.Value, (float)Math.Round(a.Truth * Math.Exp(Gauss() * miss / 40), 1), 0)); } break;
             case AskKind.Track: { var e = s.Cur.Emits[a.Emit]; Turn(e.Path.At(Math.Max(0, q - react * .4)) + (e.Person ? Vec3.Up * .9 : Vec3.Zero), 3); break; }
             case AskKind.React: if (a.Right >= 0 && q >= due && !sent) { sent = true; var b = a.Right == 0 ? Btn.Fire : Btn.Ads; send(InEvent.Down(t, b)); send(InEvent.Up(t, b)); } break;
-            case AskKind.Shoot: { var p = s.Cur.Pop!; Turn(p.Pos(Math.Max(q, p.At + (q < p.At ? p.Settle : 0))), 8); if (q > p.At + react && !sent) { var c = p.Pos(q); if (Ray.Capsule(s.Cur.Eye, s.Dir, c, p.Half, p.R) is var d && double.IsFinite(d) && d > 0 || q > p.At + p.Stay - .1) { sent = true; send(InEvent.Down(t, Btn.Fire)); send(InEvent.Up(t, Btn.Fire)); sent = false; due = q + .3; } } break; }
+            case AskKind.Shoot: { var p = s.Cur.Pop!; if (s.S.Kit is { Sight.Length: > 0 } && s.Ads == 0) send(InEvent.Down(t, Btn.Ads)); Turn(p.Pos(Math.Max(q, p.At + (q < p.At ? p.Settle : 0))), 8); if (q > p.At + react && !sent) { var c = p.Pos(q); if (Ray.Capsule(s.Cur.Eye, s.Dir, c, p.Half, p.R) is var d && double.IsFinite(d) && d > 0 || q > p.At + p.Stay - .1) { sent = true; send(InEvent.Down(t, Btn.Fire)); send(InEvent.Up(t, Btn.Fire)); sent = false; due = q + .3; } } break; }
         }
     }
     /// <summary>Plays a whole run at a frame rate, the way the game does, and returns the recording.</summary>

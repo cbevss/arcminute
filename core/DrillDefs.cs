@@ -69,6 +69,8 @@ public sealed class DrillDef
     public List<WaveDef> Waves { get; set; } = new();
     public LevelDef? Beginner { get; set; }
     public LevelDef? Advanced { get; set; }
+    /// <summary>The drill as it was written, when this copy holds the player's own gun or sight.</summary>
+    [JsonIgnore] public DrillDef? Base { get; set; }
 }
 
 public sealed class LevelDef
@@ -165,6 +167,8 @@ public sealed class WeaponDef
     /// <summary>Recoil per shot [up, sideways] in degrees, with a seeded original side pattern.</summary>
     public double[] Kick { get; set; } = { 0, 0 };
     public double KickBack { get; set; } = 6;
+    /// <summary>Recoil of a real gun. Only Guns.Fit sets it, so no drill file can hold it.</summary>
+    [JsonIgnore] public Recoil? Recoil { get; set; }
     public double Sway { get; set; }
     public double Breath { get; set; }
     /// <summary>Seconds for the real aim point to settle onto the crosshair. 0 disables it.</summary>

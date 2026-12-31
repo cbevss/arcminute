@@ -30,6 +30,7 @@ public static class ScoreCheck
     {
         if (!Enum.IsDefined(s.Level) || s.Variant is not ("full" or "short") || s.Tune != null || s.Source != null || s.SourceStart != null || s.Mirror) throw Bad("The run was not played with standard settings."); if (s.Custom is { } d) { var e = DrillCheck.Validate(d); if (e.Count > 0) throw Bad(e[0]); if (d.Id != s.Drill || d.V != s.DrillV) throw Bad("The drill does not match its description."); if (Catalogue.Find(d.Id) != null) throw Bad("The drill replaces a built-in one."); }
         else { var f = Catalogue.Find(s.Drill) ?? throw Bad("The drill is not installed here."); if (f.Drill.V != s.DrillV) throw Bad("The drill has another version here."); }
+        if (s.Kit != null && Guns.Problem(s.Kit, s.Def) is { } bad) throw Bad(bad);
     }
     public static Replay ReadAim(byte[] file) { if (file.Length > MaxBytes) throw Bad("The replay is too large."); var r = Replay.FromBytes(file, MaxEvents, MaxRaw, MaxText); Times(r.Events, r.Snaps, r.Length); Settings(r.Aim); Safe(r.Spec); return r; }
     public static AudioReplay ReadEar(byte[] file) { if (file.Length > MaxBytes) throw Bad("The replay is too large."); var r = AudioReplay.FromBytes(file, MaxEvents, MaxRaw, MaxText); Times(r.Events, r.Snaps, r.Length); Settings(r.Aim); if (r.Spec.Source != null || r.Spec.Assisted) throw Bad("The run was not played with standard settings."); return r; }
@@ -50,7 +51,7 @@ public static class ScoreCheck
     /// <summary>Checks the replay of one round of a match against what everybody was asked to play.</summary>
     public static Verdict Round(byte[] file, PlayItem want) => Try(() =>
     {
-        if (want.Aim is { } a) { var r = ReadAim(file); var s = r.Spec; if (s.Drill != a.Drill || s.DrillV != a.DrillV || s.Level != a.Level || s.Variant != a.Variant || s.Seed != a.Seed || Text(s.Custom) != Text(a.Custom)) throw Bad("The replay is of another round."); return Run(r); }
+        if (want.Aim is { } a) { var r = ReadAim(file); var s = r.Spec; if (s.Drill != a.Drill || s.DrillV != a.DrillV || s.Level != a.Level || s.Variant != a.Variant || s.Seed != a.Seed || Text(s.Custom) != Text(a.Custom) || Text(s.Kit) != Text(a.Kit)) throw Bad("The replay is of another round."); return Run(r); }
         if (want.Ear is { } q) { var r = ReadEar(file); if (Text(r.Spec) != Text(q)) throw Bad("The replay is of another round."); return Run(r); }
         throw Bad("Question results have no replay.");
     });

@@ -3,9 +3,9 @@
  "id": "r6siege",
  "name": "Rainbow Six Siege",
  "build": "Y11S4.1 (2026-12-15)",
- "checked": "2026-12-30",
+ "checked": "2026-12-31",
  "hip": {
-  "setting": "Mouse Sensitivity Horizontal",
+  "setting": "Horizontal Mouse Sensitivity",
   "min": 1,
   "max": 100,
   "step": 1,
@@ -13,7 +13,7 @@
   "claim": "practice",
   "model": "linear",
   "yaw": 0.00572958,
-  "verticalSetting": "Mouse Sensitivity Vertical"
+  "verticalSetting": "Vertical Mouse Sensitivity"
  },
  "fov": {
   "kind": "Vertical",
@@ -26,8 +26,8 @@
  "sights": [
   {
    "id": "1.0",
-   "name": "1.0x optics",
-   "setting": "ADS sensitivity 1.0x",
+   "name": "1.0x sight",
+   "setting": "1.0x Magnification",
    "unit": 50,
    "default": 50,
    "min": 1,
@@ -36,12 +36,12 @@
    "model": "fovmult",
    "fovMult": 0.9,
    "zoom": 1.111,
-   "note": "The view multiplier comes from an August 2020 publisher table. It may have changed."
+   "note": "How much this sight magnifies comes from a table Ubisoft published in August 2020. It may have changed."
   },
   {
    "id": "2.5",
-   "name": "2.5x optics",
-   "setting": "ADS sensitivity 2.5x",
+   "name": "2.5x sight",
+   "setting": "2.5x Magnification",
    "unit": 50,
    "default": 50,
    "min": 1,
@@ -50,50 +50,41 @@
    "model": "fovmult",
    "fovMult": 0.42,
    "zoom": 2.381,
-   "note": "The view multiplier comes from an August 2020 publisher table. It may have changed."
+   "note": "How much this sight magnifies comes from a table Ubisoft published in August 2020. It may have changed."
   },
   {
    "id": "3.5",
-   "name": "3.5x optics",
-   "setting": "ADS sensitivity 3.5x",
-   "unit": 50,
-   "default": 50,
-   "min": 1,
-   "max": 200,
-   "step": 1,
-   "model": "unknown",
-   "zoom": 3.5,
-   "note": "No published view multiplier was found for this optic. It is not filled in by guessing from the others."
-  },
-  {
-   "id": "5.0",
-   "name": "5.0x optics",
-   "setting": "ADS sensitivity 5.0x",
+   "name": "3.5x sight",
+   "setting": "3.5x Magnification",
    "unit": 50,
    "default": 50,
    "min": 1,
    "max": 200,
    "step": 1,
    "model": "fovmult",
-   "fovMult": 0.22,
-   "zoom": 4.545,
-   "note": "The view multiplier comes from an August 2020 publisher table. It may have changed."
+   "fovMult": 0.32,
+   "zoom": 3.125,
+   "note": "How much this sight magnifies comes from a community calculator, not from Ubisoft."
   },
   {
-   "id": "12.0",
-   "name": "12.0x optics",
-   "setting": "ADS sensitivity 12.0x",
+   "id": "8.0",
+   "name": "8.0x sight",
+   "setting": "8.0x Magnification",
    "unit": 50,
    "default": 50,
    "min": 1,
    "max": 200,
    "step": 1,
    "model": "fovmult",
-   "fovMult": 0.092,
-   "zoom": 10.87,
-   "note": "The view multiplier comes from an August 2020 publisher table. It may have changed."
+   "fovMult": 0.15,
+   "zoom": 6.667,
+   "note": "How much this sight magnifies is an estimate. The community calculator it comes from calls its own value speculative."
   }
  ],
+ "aimMode": {
+  "setting": "Mouse Aim Sensitivity",
+  "global": "Global Aim Sensitivity"
+ },
  "options": [
   {
    "id": "unit",
@@ -216,19 +207,31 @@
    "kind": "community",
    "claim": "Config key names for per-zoom ADS sliders",
    "accessed": "2026-12-30"
+  },
+  {
+   "url": "https://kurtextrem.de/sens",
+   "kind": "community",
+   "claim": "View multipliers 1.0x 0.9, 2.5x 0.42, 3.5x 0.32 (added February 2024) and 8.0x 0.15 (added September 2026, marked speculative between 0.135 and 0.175)",
+   "accessed": "2026-12-31"
+  },
+  {
+   "url": "",
+   "kind": "player",
+   "claim": "Screenshot of the game's menu from December 2026: Horizontal and Vertical Mouse Sensitivity, Mouse Aim Sensitivity (Global or Custom), Global Aim Sensitivity, then 1.0x, 2.5x, 3.5x and 8.0x Magnification",
+   "accessed": "2026-12-31"
   }
  ],
  "conflicts": [
   "The absolute constant (0.00572958 per slider step at unit 0.02) is not published by Ubisoft; only the formula shape and defaults are. The constant is community/measurement-tool sourced, hence not rated strong.",
   "Hipfire slider maximum: Ubisoft (older) and siegeranks (Dec 2026) say 100; a mouse-sensitivity.com snippet lists 200. Ubisoft's 200 statement is only about the ADS slider.",
-  "Zoom list: setup.gg (Nov 2026) shows five sliders 1.0/2.5/3.5/5.0/12.0; siegeranks (Dec 2026) still lists the eight Y5S3 levels. Y9S1 sight rework supports the shorter list.",
   "One community source quotes a 0.00223-type value; this looks like a multiplier-unit setting mistaken for yaw.",
-  "FOV: some guides call the slider horizontal; Ubisoft documents vertical."
+  "FOV: some guides call the slider horizontal; Ubisoft documents vertical.",
+  "Zoom list: the game's own menu shows 1.0x, 2.5x, 3.5x and 8.0x. Guides from late 2026 still list 5.0x and 12.0x, or the eight levels of 2020."
  ],
  "missing": [
   "No physically measured (sens, DPI, cm/360) pair found from a source independent of the formula; published cm/360 figures seen are calculator outputs and are listed under evidence only.",
-  "FOV multiplier for the 3.5x Telescopic optic.",
-  "Whether the multipliers of 2.5x/5.0x/12.0x changed after Y5S3 (table is from Aug 2020).",
-  "No official statement confirming Siege X left mouse math unchanged; only absence of patch-note mentions."
+  "No official statement confirming Siege X left mouse math unchanged; only absence of patch-note mentions.",
+  "A published view multiplier for 3.5x and 8.0x.",
+  "Whether the multipliers of 1.0x and 2.5x changed after Y5S3 (table is from Aug 2020)."
  ]
 }

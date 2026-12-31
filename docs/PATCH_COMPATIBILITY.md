@@ -14,7 +14,8 @@ Content is written for Y11S4, Operation Vital Signal, released 1 December 2026, 
 2. For each changed operator, the library lists every strategy, site and guide that mentions them (`TouchedByOperator`). For a reworked map it lists every site and strategy on it (`TouchedByMap`).
 3. Give anything in doubt the label `review`, or `historical` when it belongs to an old version. The app shows both plainly.
 4. Update `data/siege/catalogue.json` for the ranked pool.
-5. Run `arcminute-tool siege --write`, `arcminute-tool docs` and the tests.
+5. Compare `data/guns/r6siege.json` with the sources it names, and set `build` and `checked`. Changed recoil makes old replays of that gun play differently, so add a new gun id when the numbers change.
+6. Run `arcminute-tool siege --write`, `arcminute-tool docs` and the tests.
 
 ## App versions
 
@@ -23,6 +24,8 @@ Content is written for Y11S4, Operation Vital Signal, released 1 December 2026, 
 | Aim drills | A changed drill gets a higher `v`. Old results stay and are not compared with new ones |
 | Audio drills and map sounds | The same, with `AudioDrill.V` |
 | Saved files | Each has a `schema`. Unknown ones are refused, never guessed |
-| Settings from 1.0.0, 1.1.0 and 1.2.0 | Open in 1.3.0. New settings take their usual value |
+| Settings from 1.0.0 to 1.3.0 | Open in 1.4.0. New settings take their usual value. Siege sights that the game no longer has are dropped, the others keep their value |
+| Results from before 1.4.0 | Stay, on the leaderboard for the drill's own weapon |
+| Challenge files with a gun or sight | Need 1.4.0 or later |
 | Rooms | Everybody needs the same version of Arcminute. Others are told so when they join |
 | Score files | Open in later versions. A changed drill has its own leaderboard |

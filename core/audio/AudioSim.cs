@@ -36,14 +36,21 @@ public sealed class AudioSim
     int swaps, other = -1; double otherT; double onT, hearT, errSum, wrongT, hushOn, hushT, lockT; readonly List<float> trErr = new(); readonly List<float> trYaw = new(), trAz = new();
     public static bool Practice(AudioSpec s) => !s.Bench;
 
-    public AudioSim(AudioSpec s, AimSettings a) { s.Validate(); S = s; A = a; Want = s.Trials > 0 ? s.Trials : s.Scene?.Rounds ?? s.Def!.Trials; D = s.D; Reveal = !s.Bench; if (s.Adaptive && s.Weights != null) Weak = new(s.Weights); Next(); }
+    public AudioSim(AudioSpec s, AimSettings a) { s.Validate(); S = s; A = a; Want = s.Trials > 0 ? s.Trials : s.Scene?.Rounds ?? s.Def!.Trials; D = s.D; Reveal = !s.Bench; if (s.Kit is { } k) { arm = Guns.Find(k.Gun); if (arm != null) recoil = Guns.Of(arm, k.Barrel, k.Grip); mustAim = k.Sight != ""; } if (s.Adaptive && s.Weights != null) Weak = new(s.Weights); Next(); }
     public Ask? Ask => Phase == AudioPhase.Listen && AskAt < Cur.Asks.Count ? Cur.Asks[AskAt] : null; public bool AskOpen => Ask is { } a && T >= T0 + a.Open - 1e-9; public int Done => Rounds.Count(r => r.Valid); public bool Finished => Phase == AudioPhase.Done;
     public double Tr => T - T0; public Vec3 Dir => Ang.Dir(Yaw, Pitch); public IReadOnlyList<(double T, double Yaw, double Pitch)> Trail => trail;
     public bool PopLive => Cur.Pop is { } p && Phase == AudioPhase.Listen && Tr >= p.At && Tr < p.At + p.Stay && double.IsNaN(popHit);
 
+    // The chosen gun. Recoil moves the view itself, and the kick remembers how much of that has not been pulled back.
+    readonly GunDef? arm; readonly Recoil? recoil; readonly bool mustAim; readonly Kick kick = new(); Rng kickRng = new(1); bool trigger; int ammo; double nextShot; bool Shooting => Phase == AudioPhase.Listen && Ask is { K: AskKind.Shoot };
+    void Shots(double t)
+    {
+        do { double due = nextShot; Fire(t); double y = kick.Yaw, p = kick.Pitch; kick.Shot(recoil!, t, Pitch, kickRng); Yaw += kick.Yaw - y; Pitch = Math.Clamp(Pitch + kick.Pitch - p, -89, 89); nextShot = Math.Max(due, t - Dt) + 60 / arm!.Rpm; if (--ammo <= 0) { ammo = arm.Mag; nextShot = t + arm.Reload; } } while (arm.Auto && trigger && Shooting && nextShot <= t);
+    }
+
     void Next()
     {
-        Index++; Givens.Clear(); AskAt = 0; voided = null; Cut = false; Array.Fill(Heard, double.NaN); trail.Clear(); var w = S.Adaptive && !S.Bench ? new Dictionary<string, double>(Weak) : S.Weights; Cur = Gen.Make(S, Index, Math.Clamp(D, 0, 1.1), w); usedW = w; Yaw = Cur.Yaw; Pitch = 0; StartAt = PhaseAt = T; T0 = Math.Ceiling((T + Cur.Lead) / Dt - 1e-9) * Dt; Phase = AudioPhase.Lead; SkipReveal = false; WorstLate = 0;
+        trigger = false; kick.Clear(); nextShot = 0; ammo = arm?.Mag ?? 0; kickRng = new(Rng.Hash(S.Seed, (ulong)(Index + 1) * 31 + 0x52)); Index++; Givens.Clear(); AskAt = 0; voided = null; Cut = false; Array.Fill(Heard, double.NaN); trail.Clear(); var w = S.Adaptive && !S.Bench ? new Dictionary<string, double>(Weak) : S.Weights; Cur = Gen.Make(S, Index, Math.Clamp(D, 0, 1.1), w); usedW = w; Yaw = Cur.Yaw; Pitch = 0; StartAt = PhaseAt = T; T0 = Math.Ceiling((T + Cur.Lead) / Dt - 1e-9) * Dt; Phase = AudioPhase.Lead; SkipReveal = false; WorstLate = 0;
         moved = double.NaN; popShots = early = 0; popHit = popPre = popVis = popAcq = double.NaN; sight = still = false; swaps = 0; other = -1; otherT = 0; onT = hearT = errSum = wrongT = hushOn = hushT = 0; lockT = double.NaN; trErr.Clear(); trYaw.Clear(); trAz.Clear(); nearMark = -1;
     }
     Dictionary<string, double>? usedW;
@@ -59,23 +66,24 @@ public sealed class AudioSim
         {
             case InKind.Move: { var (h, v) = Gains(); Turn((A.InvertX ? -e.A : e.A) * h, (A.InvertY ? e.B : -e.B) * v, t); break; }
             case InKind.StickLook: stickX = e.A; stickY = e.B; break;
-            case InKind.Down: { var b = (Btn)(int)e.A; if (b == Btn.Ads) ads = true; if (b == Btn.Fire) Fire(t); else if (b == Btn.Ads && Phase != AudioPhase.Done && Cur.Asks.Count > 0 && Cur.Asks[0].K == AskKind.React) React(t, 1); break; }
-            case InKind.Up: if ((Btn)(int)e.A == Btn.Ads) ads = false; break;
+            case InKind.Down: { var b = (Btn)(int)e.A; if (b == Btn.Ads) ads = true; if (b == Btn.Fire) { if (arm == null || !Shooting) Fire(t); else { trigger = true; if (t >= nextShot) Shots(t); } } else if (b == Btn.Ads && Phase != AudioPhase.Done && Cur.Asks.Count > 0 && Cur.Asks[0].K == AskKind.React) React(t, 1); break; }
+            case InKind.Up: if ((Btn)(int)e.A == Btn.Ads) ads = false; else if ((Btn)(int)e.A == Btn.Fire) trigger = false; break;
             case InKind.Pick: if (Ask is { K: AskKind.Pick } a && T0 + a.Open <= t && e.A >= 0 && e.A < a.Options.Length) Answer(new() { A = a, T = t, Yaw = Yaw, Pitch = Pitch, Pick = (int)e.A }); break;
             case InKind.Value: if (Ask is { K: AskKind.Metres } m && T0 + m.Open <= t && float.IsFinite(e.A) && e.A > 0) Answer(new() { A = m, T = t, Yaw = Yaw, Pitch = Pitch, Value = e.A }); break;
             case InKind.Heard: { int id = (int)e.A; if (Phase <= AudioPhase.Listen && id >= 0 && id < Heard.Length && id < Cur.Hears.Count) { Heard[id] = Cur.Hears[id].T + e.B; if (e.B > WorstLate) WorstLate = e.B; if (e.B > 0.04 && Cur.Hears[id].Emit == 0) voided ??= "The sound started late"; } break; }
-            case InKind.Interrupt: Array.Fill(Heard, double.NaN); ads = false; stickX = stickY = 0; if (Phase is AudioPhase.Lead or AudioPhase.Listen) { voided = e.A > 0 ? "Paused" : "Window lost focus"; Finish(t); Phase = AudioPhase.Gap; PhaseAt = t; } break;
+            case InKind.Interrupt: Array.Fill(Heard, double.NaN); ads = trigger = false; stickX = stickY = 0; if (Phase is AudioPhase.Lead or AudioPhase.Listen) { voided = e.A > 0 ? "Paused" : "Window lost focus"; Finish(t); Phase = AudioPhase.Gap; PhaseAt = t; } break;
             case InKind.Stall: if (Phase == AudioPhase.Listen) voided ??= e.A > 1 ? "Sound clock jumped" : e.A > 0 ? "Sound dropped out" : "Frame stall"; break;
         }
     }
     (double H, double V) Gains() { if (Ads <= 0) return (A.GainH, A.GainV); var (rh, rv) = A.SightRatio(Math.Max(1.001, Cur.Zoom)); return (A.GainH * Num.Lerp(1, rh, Ads), A.GainV * Num.Lerp(1, rv, Ads)); }
-    void Turn(double dy, double dp, double t) { if (Cur.Lock && Phase <= AudioPhase.Listen) return; Yaw += dy; Pitch = Math.Clamp(Pitch + dp, -89, 89); if (Phase == AudioPhase.Listen && double.IsNaN(moved) && Math.Abs(Ang.Wrap(Yaw - sYaw)) + Math.Abs(Pitch - sPitch) > 3) moved = t - T0; }
+    void Turn(double dy, double dp, double t) { if (Cur.Lock && Phase <= AudioPhase.Listen) return; if (recoil != null) { Kick.Pull(ref kick.Yaw, dy); Kick.Pull(ref kick.Pitch, dp); } Yaw += dy; Pitch = Math.Clamp(Pitch + dp, -89, 89); if (Phase == AudioPhase.Listen && double.IsNaN(moved) && Math.Abs(Ang.Wrap(Yaw - sYaw)) + Math.Abs(Pitch - sPitch) > 3) moved = t - T0; }
     double sYaw, sPitch;
 
     void Tick(double next)
     {
         tick++; T = next; if (stickX != 0 || stickY != 0) { double m = Math.Sqrt(stickX * stickX + stickY * stickY), k = m <= A.StickDead ? 0 : Math.Pow(Num.Clamp01((m - A.StickDead) / (A.StickOuter - A.StickDead)), A.StickCurve) / Math.Max(m, 1e-9); var (rh, rv) = Ads > 0 ? A.SightRatio(Math.Max(1.001, Cur.Zoom)) : (1, 1); Turn((A.InvertX ? -1 : 1) * stickX * k * A.StickYaw * Num.Lerp(1, rh, Ads) * Dt, (A.InvertY ? -1 : 1) * stickY * k * A.StickPitch * Num.Lerp(1, rv, Ads) * Dt, T); }
-        if (Cur.Zoom > 1) Ads = Num.Clamp01(Ads + (ads ? Dt : -Dt) / 0.2); else Ads = 0;
+        if (Cur.Zoom > 1) Ads = Num.Clamp01(Ads + (ads ? Dt : -Dt) / (arm?.Ads ?? 0.2)); else Ads = 0;
+        if (arm != null) { if (trigger && arm.Auto && Shooting && T >= nextShot) Shots(T); double y = kick.Yaw, p = kick.Pitch; kick.Settle(recoil!, T, Dt); Yaw += kick.Yaw - y; Pitch = Math.Clamp(Pitch + kick.Pitch - p, -89, 89); }
         switch (Phase)
         {
             case AudioPhase.Lead: if (T >= T0 - 1e-9) { Phase = AudioPhase.Listen; PhaseAt = T; Begin(); } break;
@@ -116,7 +124,7 @@ public sealed class AudioSim
     }
     void Pop(double t)
     {
-        var p = Cur.Pop!; double q = t - T0; if (q < p.At) { early++; return; } popShots++; var c = p.Pos(q); double d = Ray.Capsule(Cur.Eye, Dir, c, p.Half, p.R); if (double.IsFinite(d) && d > 0 && Cur.Env.Sees(Cur.Eye, Cur.Eye + Dir * d)) { popHit = q - p.At; sight = Ads > .5; if (double.IsNaN(popAcq)) popAcq = popHit; Fx.Add(new(FxKind.Hit, t, 0, c)); Givens.Add(new() { A = Cur.Asks[AskAt], T = t, Yaw = Yaw, Pitch = Pitch, Ok = true }); AskAt++; }
+        var p = Cur.Pop!; double q = t - T0; if (q < p.At) { early++; return; } popShots++; if (mustAim && Ads < .98) { Fx.Add(new(FxKind.Blocked, t, -1, Vec3.Zero)); return; } var c = p.Pos(q); double d = Ray.Capsule(Cur.Eye, Dir, c, p.Half, p.R); if (double.IsFinite(d) && d > 0 && Cur.Env.Sees(Cur.Eye, Cur.Eye + Dir * d)) { popHit = q - p.At; sight = Ads > .5; if (double.IsNaN(popAcq)) popAcq = popHit; Fx.Add(new(FxKind.Hit, t, 0, c)); Givens.Add(new() { A = Cur.Asks[AskAt], T = t, Yaw = Yaw, Pitch = Pitch, Ok = true }); AskAt++; }
     }
     void React(double t, int button)
     {

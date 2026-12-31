@@ -6,7 +6,9 @@ public sealed class AudioSpec
     public string Drill { get; set; } = ""; public int V { get; set; } = 1; public string Level { get; set; } = "beginner"; public double D { get; set; } = .15; public string Mode { get; set; } = "practice"; public ulong Seed { get; set; } public string Answer { get; set; } = "aim"; public string Env { get; set; } = ""; public EnvTweak? Room { get; set; } public AudioTune? Tune { get; set; } public string Preset { get; set; } = ""; public bool Adaptive { get; set; } public bool Assisted { get; set; } public int Trials { get; set; } public Dictionary<string, double>? Weights { get; set; }
     /// <summary>For repeats of one sound: the run it came from, which round, and the difficulty that round had.</summary>
     public AudioSpec? Source { get; set; } public int SourceTrial { get; set; } public double SourceD { get; set; } public Dictionary<string, double>? SourceW { get; set; } /// <summary>A player-made drill. Carried whole so a replay never depends on another file.</summary>
-    public AudioScene? Scene { get; set; } public bool Mirror { get; set; }
+    public AudioScene? Scene { get; set; } public bool Mirror { get; set; } /// <summary>The gun and sight for rounds that end with a shot, or nothing for the plain weapon.</summary>
+    public Kit? Kit { get; set; } /// <summary>Whether its rounds end with a shot at a target.</summary>
+    public bool Shoots => Source?.Shoots ?? (Scene != null ? Scene.Ask == "shoot" : Def?.Num.ContainsKey("zoom") ?? false);
     public bool Bench => Mode == "benchmark"; public AudioDrill? Def => AudioDrills.Find(Drill); public string Title => Scene?.Name ?? Def?.Name ?? Drill;
     public AudioSpec Copy() => Json.Clone(this); /// <summary>Whether the player chose another number of rounds than the drill normally has. Such runs are not compared on a leaderboard.</summary>
     public bool Odd => Trials > 0 && (Scene?.Rounds ?? (Preset != "" && AudioGames.Preset(Preset) is { Trials: > 0 } p ? p.Trials : Bench ? Def?.Bench : Def?.Trials)) is { } n && n != Trials;
@@ -16,6 +18,7 @@ public sealed class AudioSpec
     public void Validate()
     {
         if (Scene != null) { var e = AudioScene.Check(Scene); if (e.Count > 0) throw new InvalidDataException(e[0]); } else { var k = Def ?? throw new InvalidDataException($"The audio drill '{Drill}' is not installed."); if (k.V != V) throw new InvalidDataException($"This run used version {V} of the drill. Version {k.V} is installed."); }
+        if (Kit != null && (Bench || !Shoots ? "This drill has no gun to choose." : Guns.Problem(Kit)) is { } bad) throw new InvalidDataException(bad);
         if (Tune != null) { var e = AudioTune.Check(Tune); if (e.Count > 0) throw new InvalidDataException(e[0]); } if (Env != "" && EnvLibrary.Find(Env) == null) throw new InvalidDataException($"The environment '{Env}' is not installed."); if (!double.IsFinite(D) || D is < 0 or > 1.2 || Trials is < 0 or > 200) throw new InvalidDataException("The run settings are not valid."); if (Source is { } q) { if (q.Source != null) throw new InvalidDataException("A repeat cannot be made from another repeat."); q.Validate(); }
     }
 }

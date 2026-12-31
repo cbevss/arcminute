@@ -102,18 +102,18 @@ public partial class App : Node
     // ---- Content and running drills ----
     public static IEnumerable<(PackDoc Pack, DrillDef Drill)> Drills() => Catalogue.Packs.Concat(UserPacks).SelectMany(p => p.Drills.Select(d => (p, d)));
     public static (PackDoc Pack, DrillDef Drill)? Find(string id) { if (id.StartsWith("map.")) return Catalogue.Find(id); foreach (var x in Drills()) if (x.Drill.Id == id) return x; return null; }
-    public static RunSpec Spec(DrillDef d, Level l = Level.Standard, string variant = "full", ulong? seed = null, LevelDef? tune = null) => new() { Drill = d.Id, DrillV = d.V, Level = l, Variant = variant, Seed = seed ?? NewSeed(), Custom = Catalogue.Find(d.Id) is { } f && ReferenceEquals(f.Drill, d) ? null : d, Tune = tune };
+    public static RunSpec Spec(DrillDef d, Level l = Level.Standard, string variant = "full", ulong? seed = null, LevelDef? tune = null) { d = d.Base ?? d; return new() { Drill = d.Id, DrillV = d.V, Level = l, Variant = variant, Seed = seed ?? NewSeed(), Custom = Catalogue.Find(d.Id) is { } f && ReferenceEquals(f.Drill, d) ? null : d, Tune = tune, Kit = Loadout.For(d) }; }
     public static ulong NewSeed() => (ulong)Random.Shared.NextInt64(1, long.MaxValue);
     public static AimSettings Aim(PlayerProfile p) { var a = p.Aim(); var i = Store.Settings.Input; a.StickYaw = i.StickYaw; a.StickPitch = i.StickPitch; a.StickDead = i.StickDead; a.StickOuter = i.StickOuter; a.StickCurve = i.StickCurve; return a; }
     public static string InputKind => PadMode && Store.Settings.Input.PadEnabled ? "pad" : "mouse"; public static bool PadMode;
     public static RunRecord Record(RunResult r, string? session = null)
     {
-        var sp = r.Request.Spec; var src = sp.Source ?? sp; var d = r.S.Def; var p = Profile!; bool pad = r.Request.InputKind == "pad"; var rec = new RunRecord { When = DateTime.UtcNow.ToString("o"), Drill = d.Id, DrillV = d.V, DrillName = d.Name, Pack = Find(d.Id)?.Pack.Id ?? "", Skill = d.Skill, Level = sp.Level, Variant = r.S.Variant, Seed = sp.Seed, Profile = p.Name, Game = p.GameId, Input = r.Request.InputKind, Sight = d.Weapons[0].Zoom > 1 ? p.SightId : "", Gain = pad ? 0 : r.Request.Aim.GainH, Cm360 = pad ? double.NaN : Sens.Cm360(r.Request.Aim.GainH, p.Dpi), Seconds = r.Seconds, Summary = r.Summary, Session = session, Tuned = sp.Tune != null }; _ = src; return rec;
+        var sp = r.Request.Spec; var src = sp.Source ?? sp; var d = r.S.Def; var p = Profile!; bool pad = r.Request.InputKind == "pad"; var rec = new RunRecord { When = DateTime.UtcNow.ToString("o"), Drill = d.Id, DrillV = d.V, DrillName = d.Name, Pack = Find(d.Id)?.Pack.Id ?? "", Skill = d.Skill, Level = sp.Level, Variant = r.S.Variant, Seed = sp.Seed, Profile = p.Name, Game = p.GameId, Input = r.Request.InputKind, Sight = sp.Kit?.Sight ?? "", Kit = sp.Kit, Gain = pad ? 0 : r.Request.Aim.GainH, Cm360 = pad ? double.NaN : Sens.Cm360(r.Request.Aim.GainH, p.Dpi), Seconds = r.Seconds, Summary = r.Summary, Session = session, Tuned = sp.Tune != null }; _ = src; return rec;
     }
     /// <summary>Play a drill, save it, then show the results. Practice repeats of one shot are not added to the history.</summary>
-    public static void Play(RunSpec spec, Action back, string title = "", string note = "", Replay? ghost = null, Action<RunResult, RunRecord>? after = null, Action<RunRecord>? tag = null, bool auto = false)
+    public static void Play(RunSpec spec, Action back, string title = "", string note = "", Replay? ghost = null, Action<RunResult, RunRecord>? after = null, Action<RunRecord>? tag = null, bool auto = false, bool fixedKit = false)
     {
-        var p = Me(); bool retry = spec.Source != null; var q = new RunRequest { Spec = spec, Aim = Aim(p), Title = title, Note = note, Leave = back, Ghost = ghost, Retry = retry, InputKind = InputKind, AutoStart = auto, Done = null! };
+        var p = Me(); bool retry = spec.Source != null; var q = new RunRequest { Spec = spec, Aim = Aim(p), Title = title, Note = note, Leave = back, Ghost = ghost, Retry = retry, InputKind = InputKind, AutoStart = auto, FixedKit = fixedKit, Done = null! };
         q.Done = r => { var rec = Record(r); tag?.Invoke(rec); if (!retry) Store.AddRun(rec, r.Results, Store.Settings.SaveReplays ? r.Replay : null); if (after != null) after(r, rec); else Go(new ResultsScreen(r, rec, back), false); }; Go(new Runner(q), false);
     }
 }

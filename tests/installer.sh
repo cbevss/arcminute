@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Installs, updates and removes the built installer in a temporary folder. Refuses to run when Arcminute is already installed for this account.
 cd "$(dirname "$0")/.."; S=$(ls dist/Arcminute-*-setup.exe) || exit 1; K='HKCU\Software\Microsoft\Windows\CurrentVersion\Uninstall\Arcminute'; T=$(mktemp -d); D="$T/A ünï folder/Arcminute"; W=$(cygpath -w "$D"); LNK="$APPDATA/Microsoft/Windows/Start Menu/Programs/Arcminute.lnk"; bad=0; export MSYS2_ARG_CONV_EXCL='*'
-reg query "$K" > /dev/null 2>&1 && { echo "Arcminute is already installed here. Nothing was touched."; exit 1; }
+{ reg query "$K" > /dev/null 2>&1 || [ -e "$LOCALAPPDATA/Programs/Arcminute" ]; } && { echo "Arcminute is already installed here. Nothing was touched."; exit 1; }
 ok() { if eval "$2"; then echo "ok    $1"; else echo "FAIL  $1"; bad=1; fi; }
 gone() { for i in $(seq 40); do [ -e "$D/Uninstall.exe" ] || break; sleep 0.5; done; sleep 1; }
 "$S" /silent /dir "$W"; ok "installs" "[ $? = 0 ]"

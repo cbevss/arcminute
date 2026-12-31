@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # The whole update, from the button in the app to the new version starting. A server on this computer plays GitHub's part and the
 # "new version" is a tiny program inside the real installer. Needs a development build. Refuses to run when Arcminute is installed.
-cd "$(dirname "$0")/.."; K='HKCU\Software\Microsoft\Windows\CurrentVersion\Uninstall\Arcminute'; export MSYS2_ARG_CONV_EXCL='*'; reg query "$K" > /dev/null 2>&1 && { echo "Arcminute is already installed here. Nothing was touched."; exit 1; }
+cd "$(dirname "$0")/.."; K='HKCU\Software\Microsoft\Windows\CurrentVersion\Uninstall\Arcminute'; export MSYS2_ARG_CONV_EXCL='*'; { reg query "$K" > /dev/null 2>&1 || [ -e "$LOCALAPPDATA/Programs/Arcminute" ]; } && { echo "Arcminute is already installed here. Nothing was touched."; exit 1; }
 T=$(mktemp -d); W=$(cygpath -m "$T"); C=/c/Windows/Microsoft.NET/Framework64/v4.0.30319/csc.exe; R="-r:System.IO.Compression.dll -r:System.Windows.Forms.dll -r:System.Drawing.dll -r:System.Core.dll"; F="-nologo -platform:x64 -target:winexe -win32icon:installer\\Arcminute.ico"; D="$T/my app"; bad=0; port=
 ok() { if eval "$2"; then echo "ok    $1"; else echo "FAIL  $1"; bad=1; fi; }
 make() { # make <version>: an installer whose app only notes that it was started

@@ -8,7 +8,7 @@ Hipfire: 0 verified, 0 calibrated, 32 practice only.
 
 | Game | Hipfire | Turn formula | Field of view | Sights verified / calibrated / practice | Drills | Checked |
 | --- | --- | --- | --- | --- | ---: | --- |
-| Rainbow Six Siege | Practice only | Published | Practice only | 0 / 0 / 5 | 6 | 2026-12-30 |
+| Rainbow Six Siege | Practice only | Published | Practice only | 0 / 0 / 4 | 6 | 2026-12-31 |
 | VALORANT | Practice only | Published | Practice only | 0 / 0 / 5 | 6 | 2026-12-30 |
 | Counter-Strike 2 | Practice only | Published | Practice only | 0 / 0 / 4 | 6 | 2026-12-30 |
 | Apex Legends | Practice only | Published | Practice only | 0 / 0 / 3 | 6 | 2026-12-30 |
@@ -47,20 +47,19 @@ Hipfire: 0 verified, 0 calibrated, 32 practice only.
 
 - **Hipfire: Practice only.** Uses a published formula that nobody has confirmed with a measurement we can trace. A ruler check on your PC would calibrate it. No independent measurements were found. Two at different settings are needed.
 - **Field of view: Practice only.** Vertical degrees. HFOV = 2*atan(tan(VFOV/2)*aspect); if HFOV would exceed 150, VFOV = 2*atan(tan(75deg)/aspect). Weapon FOV = FOV * optic FOV multiplier
-- **1.0x optics: Practice only.** The scaling comes from a published description. There are no independent measurements to check it. The view multiplier comes from an August 2020 publisher table. It may have changed.
-- **2.5x optics: Practice only.** The scaling comes from a published description. There are no independent measurements to check it. The view multiplier comes from an August 2020 publisher table. It may have changed.
-- **3.5x optics: Practice only.** No published view multiplier was found for this optic. It is not filled in by guessing from the others.
-- **5.0x optics: Practice only.** The scaling comes from a published description. There are no independent measurements to check it. The view multiplier comes from an August 2020 publisher table. It may have changed.
-- **12.0x optics: Practice only.** The scaling comes from a published description. There are no independent measurements to check it. The view multiplier comes from an August 2020 publisher table. It may have changed.
+- **1.0x sight: Practice only.** The scaling comes from a published description. There are no independent measurements to check it. How much this sight magnifies comes from a table Ubisoft published in August 2020. It may have changed.
+- **2.5x sight: Practice only.** The scaling comes from a published description. There are no independent measurements to check it. How much this sight magnifies comes from a table Ubisoft published in August 2020. It may have changed.
+- **3.5x sight: Practice only.** The scaling comes from a published description. There are no independent measurements to check it. How much this sight magnifies comes from a community calculator, not from Ubisoft.
+- **8.0x sight: Practice only.** The scaling comes from a published description. There are no independent measurements to check it. How much this sight magnifies is an estimate. The community calculator it comes from calls its own value speculative.
 - Missing: No physically measured (sens, DPI, cm/360) pair found from a source independent of the formula; published cm/360 figures seen are calculator outputs and are listed under evidence only.
-- Missing: FOV multiplier for the 3.5x Telescopic optic.
-- Missing: Whether the multipliers of 2.5x/5.0x/12.0x changed after Y5S3 (table is from Aug 2020).
 - Missing: No official statement confirming Siege X left mouse math unchanged; only absence of patch-note mentions.
+- Missing: A published view multiplier for 3.5x and 8.0x.
+- Missing: Whether the multipliers of 1.0x and 2.5x changed after Y5S3 (table is from Aug 2020).
 - Disagreement: The absolute constant (0.00572958 per slider step at unit 0.02) is not published by Ubisoft; only the formula shape and defaults are. The constant is community/measurement-tool sourced, hence not rated strong.
 - Disagreement: Hipfire slider maximum: Ubisoft (older) and siegeranks (Dec 2026) say 100; a mouse-sensitivity.com snippet lists 200. Ubisoft's 200 statement is only about the ADS slider.
-- Disagreement: Zoom list: setup.gg (Nov 2026) shows five sliders 1.0/2.5/3.5/5.0/12.0; siegeranks (Dec 2026) still lists the eight Y5S3 levels. Y9S1 sight rework supports the shorter list.
 - Disagreement: One community source quotes a 0.00223-type value; this looks like a multiplier-unit setting mistaken for yaw.
 - Disagreement: FOV: some guides call the slider horizontal; Ubisoft documents vertical.
+- Disagreement: Zoom list: the game's own menu shows 1.0x, 2.5x, 3.5x and 8.0x. Guides from late 2026 still list 5.0x and 12.0x, or the eight levels of 2020.
 - Source (publisher): https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/6kY6b5JByBY3P6vQWWinla/fov-and-input-sensitivity
 - Source (publisher): https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/6kY6b5JByBY3P6vQWWinla/fov-and-input-sensitivity
 - Source (publisher): https://www.ubisoft.com/en-gb/game/rainbow-six/siege/news-updates/3IMlDGlaRFgdvQNq3BOSFv
@@ -78,6 +77,8 @@ Hipfire: 0 verified, 0 calibrated, 32 practice only.
 - Source (community): https://siegeranks.com/guides/r6-ads-sensitivity/
 - Source (community): https://www.setup.gg/beaulo-rainbow-six-siege-settings/
 - Source (community): https://kurtextrem.de/sens2.html
+- Source (community): https://kurtextrem.de/sens
+- Source (player): Screenshot of the game's menu from December 2026: Horizontal and Vertical Mouse Sensitivity, Mouse Aim Sensitivity (Global or Custom), Global Aim Sensitivity, then 1.0x, 2.5x, 3.5x and 8.0x Magnification
 
 ### VALORANT
 

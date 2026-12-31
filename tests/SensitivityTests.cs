@@ -23,9 +23,17 @@ public class SensitivityTests
     [Fact] public void SiegeOptics()
     {
         var g = Games.Find("r6siege")!; foreach (var s in g.Sights.Where(s => s.Model == "fovmult")) foreach (var v in new[] { 60.0, 75, 90 }) { Assert.Equal(1, Adapter.SightRatio(s, 50, v) * Adapter.ZoomOf(s, v), 9); Assert.Equal(Math.Tan(s.FovMult * v / 2 * Math.PI / 180) / Math.Tan(v / 2 * Math.PI / 180), Adapter.SightRatio(s, 50, v), 9); }
-        Assert.Equal("unknown", g.Sights.First(s => s.Id == "3.5").Model); Assert.InRange(Sens.Cm360(Adapter.Forward(g.Hip, 10, null, g.Options, 60), 800), 19.94, 19.96); Assert.Equal(2 * Adapter.Forward(g.Hip, 10, null, g.Options, 60), Adapter.Forward(g.Hip, 10, new Dictionary<string, double> { ["unit"] = 0.04 }, g.Options, 60), 12);
+        Assert.Equal(new[] { "1.0", "2.5", "3.5", "8.0" }, g.Sights.Select(s => s.Id)); Assert.All(g.Sights, s => Assert.Equal("practice", s.Claim)); Assert.All(g.Sights, s => Assert.NotNull(s.Note)); Assert.InRange(Sens.Cm360(Adapter.Forward(g.Hip, 10, null, g.Options, 60), 800), 19.94, 19.96); Assert.Equal(2 * Adapter.Forward(g.Hip, 10, null, g.Options, 60), Adapter.Forward(g.Hip, 10, new Dictionary<string, double> { ["unit"] = 0.04 }, g.Options, 60), 12);
     }
     [Fact] public void ScopeAnswersStaySeparate() { var p = new PlayerProfile { GameId = "r6siege", Value = 10, ValueV = 10, Fov = 60, FovKind = "Vertical" }; var a = p.SightRatioFor(p.Game!.Sights[1]); p.SightValues["1.0"] = 80; Assert.Equal(a, p.SightRatioFor(p.Game.Sights[1])); Assert.NotEqual(p.SightRatioFor(p.Game.Sights[0]), a); }
+
+    /// <summary>The values of a real menu: each magnification has its own, one value for all replaces them, and changing one splits them again.</summary>
+    [Fact] public void EverySiegeSightHasItsOwnValue()
+    {
+        var p = new PlayerProfile { GameId = "r6siege", Dpi = 800, Value = 12, ValueV = 12, Fov = 90, FovKind = "Vertical", SightValues = { ["1.0"] = 62, ["2.5"] = 64, ["5.0"] = 99 } }; var g = p.Game!; double R(string id) { var s = g.Sights.First(x => x.Id == id); return p.Aim().SightRatio(Adapter.ZoomOf(s, p.VFov)).H * Adapter.ZoomOf(s, p.VFov); }
+        Assert.Equal(1.24, R("1.0"), 9); Assert.Equal(1.28, R("2.5"), 9); Assert.Equal(1, R("3.5"), 9); Assert.Equal(1, R("8.0"), 9); Assert.Equal(4, p.Aim().Sights.Count); p.SightAll = 80; foreach (var s in g.Sights) Assert.Equal(1.6, R(s.Id), 9);
+        p.SetSight(g.Sights[1], 30); Assert.Null(p.SightAll); Assert.Equal(.6, R("2.5"), 9); Assert.Equal(1.6, R("8.0"), 9);
+    }
 
     public static IEnumerable<object[]> AllGames() => Games.All.Select(g => new object[] { g.Id });
     [Theory, MemberData(nameof(AllGames))] public void ForwardAndInverseAgreeAcrossTheSlider(string id)

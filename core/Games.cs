@@ -6,10 +6,12 @@ public enum Cover { PracticeOnly, Calibrated, Verified }
 public sealed class GameProfile
 {
     public string Schema { get; set; } = "arcminute.game/1"; public string Id { get; set; } = ""; public string Name { get; set; } = ""; public string Platform { get; set; } = "Windows PC"; public string Input { get; set; } = "mouse"; public string Build { get; set; } = ""; public string Checked { get; set; } = "";
-    public HipDef Hip { get; set; } = new(); public FovDef Fov { get; set; } = new(); public List<SightDef> Sights { get; set; } = new(); public List<OptionDef> Options { get; set; } = new();
+    public HipDef Hip { get; set; } = new(); public FovDef Fov { get; set; } = new(); public List<SightDef> Sights { get; set; } = new(); /// <summary>The game's choice between one aim sensitivity for every sight and one for each.</summary>
+    public AimModeDef? AimMode { get; set; } public List<OptionDef> Options { get; set; } = new();
     public Dictionary<string, double> Skills { get; set; } = new(); public Dictionary<string, string> TestDrills { get; set; } = new(); public string? ScopeDrill { get; set; } public MoveModel Movement { get; set; } = new();
     public List<Reference> References { get; set; } = new(); public List<Evidence> Evidence { get; set; } = new(); public List<string> Conflicts { get; set; } = new(); public List<string> Missing { get; set; } = new();
 }
+public sealed class AimModeDef { public string Setting { get; set; } = ""; public string Global { get; set; } = ""; }
 public sealed class MoveModel { public double Speed { get; set; } = 4; public bool Lean { get; set; } public bool Jump { get; set; } public string Note { get; set; } = "Approximate training preset, not a measurement of the game."; }
 public sealed class HipDef
 {
@@ -124,7 +126,8 @@ public sealed class PlayerProfile
     /// <summary>Measured gain in degrees per count. Takes priority over the native value when set.</summary>
     public double? MeasuredGain { get; set; } public double? MeasuredGainV { get; set; }
     public double Fov { get; set; } = 90; public string FovKind { get; set; } = "Hor169"; public double Aspect { get; set; } = 16 / 9.0; public bool Stretch { get; set; } public bool InvertX { get; set; } public bool InvertY { get; set; }
-    public string SightId { get; set; } = ""; public Dictionary<string, double> SightValues { get; set; } = new(); public Dictionary<string, string> SightChecked { get; set; } = new();
+    /// <summary>One value for every sight, when the game is set that way. Otherwise each sight has its own.</summary>
+    public double? SightAll { get; set; } public string SightId { get; set; } = ""; public Dictionary<string, double> SightValues { get; set; } = new(); public Dictionary<string, string> SightChecked { get; set; } = new();
     public Dictionary<string, double> Skills { get; set; } = new(); public double PadCm { get; set; } = 40; public double MinCm { get; set; } public double MaxCm { get; set; } public List<SavedValue> Saved { get; set; } = new();
     /// <summary>Ruler checks made at a known slider value, and the correction they imply for the published formula.</summary>
     public List<RulerCheck> Checks { get; set; } = new(); public double Scale { get; set; } = 1; public Dictionary<string, double> SightChecks { get; set; } = new();
@@ -140,7 +143,9 @@ public sealed class PlayerProfile
     public double GainH => MeasuredGain ?? (Game is { } g && Value is double v ? Scale * Adapter.Forward(g.Hip, v, Options, g.Options, Fov) : double.NaN);
     public double GainV => MeasuredGainV ?? (MeasuredGain is double m ? m : Game is { } g && (ValueV ?? Value) is double v ? Scale * Adapter.Forward(g.Hip, v, Options, g.Options, Fov, true) : double.NaN);
     public bool Ready => double.IsFinite(GainH) && GainH > 0 && double.IsFinite(GainV) && GainV > 0; public double Cm360 => Sens.Cm360(GainH, Dpi);
-    public double SightRatioFor(SightDef s) => Adapter.SightRatio(s, SightValues.TryGetValue(s.Id, out var v) ? v : s.Default, VFov);
+    public double SightRatioFor(SightDef s) => Adapter.SightRatio(s, SightValue(s), VFov); public double SightValue(SightDef s) => SightAll ?? (SightValues.TryGetValue(s.Id, out var v) ? v : s.Default);
+    /// <summary>Changes one sight. When one value was used for all, the others keep it as their own.</summary>
+    public void SetSight(SightDef s, double v) { if (SightAll is double all) { foreach (var x in Game?.Sights ?? new()) SightValues[x.Id] = all; SightAll = null; } SightValues[s.Id] = v; }
     public AimSettings Aim()
     {
         if (!Ready) throw new InvalidOperationException("This setup needs a sensitivity value or a measured turn first."); var a = new AimSettings { GainH = GainH, GainV = GainV, InvertX = InvertX, InvertY = InvertY, HFov = HFov, VFov = VFov };
