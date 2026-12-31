@@ -68,4 +68,12 @@ Settings, Comfort has colour-safe targets, a high contrast range, a dim range, n
 
 ## Your data
 
-Everything stays on your PC. Settings, Data shows the folder and has export, backup, restore and delete. The network is used only while you are in a room with friends. [What is sent](FRIENDS.md#what-is-sent).
+Everything stays on your PC. Settings, Data shows the folder and has export, backup, restore and delete. The network is used while you are in a room with friends ([what is sent](FRIENDS.md#what-is-sent)) and to look for a new version.
+
+## Updates
+
+Arcminute asks GitHub for the newest version when it starts and every two hours while it is open, but never during a run. To check at any time, press "Check for updates" in Settings, About.
+
+When there is a new version, "Update available" appears in the top bar. Nothing is downloaded until you press "Update now". Arcminute then downloads the installer from its GitHub releases, checks that it is exactly the file GitHub lists, closes, updates and opens again. Your settings, history and drills stay. The portable version opens the download page instead.
+
+The question contains only the name and version of the program, nothing about you or your results. As with any download, GitHub sees your internet address. Without a connection, everything except rooms works as usual.

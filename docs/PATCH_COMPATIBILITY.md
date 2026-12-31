@@ -23,6 +23,6 @@ Content is written for Y11S4, Operation Vital Signal, released 1 December 2026, 
 | Aim drills | A changed drill gets a higher `v`. Old results stay and are not compared with new ones |
 | Audio drills and map sounds | The same, with `AudioDrill.V` |
 | Saved files | Each has a `schema`. Unknown ones are refused, never guessed |
-| Settings from 1.0.0 and 1.1.0 | Open in 1.2.0. New settings take their usual value |
+| Settings from 1.0.0, 1.1.0 and 1.2.0 | Open in 1.3.0. New settings take their usual value |
 | Rooms | Everybody needs the same version of Arcminute. Others are told so when they join |
 | Score files | Open in later versions. A changed drill has its own leaderboard |

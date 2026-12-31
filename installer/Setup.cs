@@ -1,5 +1,6 @@
 // The Windows installer and, compiled with REMOVE defined, the uninstaller. Built by tools/release.sh with the C# compiler
 // that is part of Windows, so this file is limited to C# 5. Installs for the current user only: no administrator rights, no network.
+// The app starts it with /update /dir <folder> /wait <process> after downloading a new version.
 using System;
 using System.Collections.Generic;
 using System.Diagnostics;
@@ -153,11 +154,12 @@ class Window : Form
 {
     static readonly Color Back = Color.FromArgb(30, 32, 34), Raised = Color.FromArgb(46, 49, 52), Ink = Color.FromArgb(243, 238, 228), Muted = Color.FromArgb(178, 176, 170), Accent = Color.FromArgb(240, 69, 43);
     readonly Label head = new Label(), text = new Label(), error = new Label(); readonly Button go = new Button(), stop = new Button(), browse = new Button(); readonly TextBox path = new TextBox(); readonly CheckBox check = new CheckBox(); readonly ProgressBar bar = new ProgressBar();
-    readonly string dir; bool busy, done; public int Code = 3;
+    readonly string dir; readonly bool auto; bool busy, done; public int Code = 3;
 
-    public Window(string dir)
+    /// <param name="auto">Started by the app itself: installs at once and opens the app again. Problems stay on screen.</param>
+    public Window(string dir, bool auto)
     {
-        this.dir = dir; SuspendLayout(); AutoScaleDimensions = new SizeF(96, 96); AutoScaleMode = AutoScaleMode.Dpi; ClientSize = new Size(560, 330); FormBorderStyle = FormBorderStyle.FixedSingle; MaximizeBox = false; StartPosition = FormStartPosition.CenterScreen; BackColor = Back; ForeColor = Ink; Font = new Font("Segoe UI", 10); Text = Info.Title; Icon = Icon.ExtractAssociatedIcon(Application.ExecutablePath);
+        this.dir = dir; this.auto = auto; if (auto) Shown += delegate { Start(); }; SuspendLayout(); AutoScaleDimensions = new SizeF(96, 96); AutoScaleMode = AutoScaleMode.Dpi; ClientSize = new Size(560, 330); FormBorderStyle = FormBorderStyle.FixedSingle; MaximizeBox = false; StartPosition = FormStartPosition.CenterScreen; BackColor = Back; ForeColor = Ink; Font = new Font("Segoe UI", 10); Text = Info.Title; Icon = Icon.ExtractAssociatedIcon(Application.ExecutablePath);
         Put(head, 32, 26, 496, 40); head.Font = new Font("Segoe UI Semibold", 18); Put(text, 32, 74, 496, 72); text.ForeColor = Muted; Put(path, 32, 156, 380, 28); path.BackColor = Raised; path.ForeColor = Ink; path.BorderStyle = BorderStyle.FixedSingle; path.AccessibleName = "Install folder"; Put(browse, 424, 154, 104, 30); browse.Text = "Change..."; Put(check, 32, 196, 496, 28); Put(bar, 32, 160, 496, 14); Put(error, 32, 228, 496, 44); error.ForeColor = Color.FromArgb(255, 150, 125);
         Put(stop, 274, 278, 104, 34); Put(go, 390, 278, 138, 34); foreach (var b in new[] { go, stop, browse }) { b.FlatStyle = FlatStyle.Flat; b.BackColor = Raised; b.ForeColor = Ink; b.FlatAppearance.BorderColor = Color.FromArgb(92, 96, 99); } go.BackColor = Accent; go.ForeColor = Color.Black; go.FlatAppearance.BorderColor = Accent; bar.Visible = false; AcceptButton = go; CancelButton = stop; stop.Text = "Cancel";
         go.Click += delegate { if (done) Finish(true); else Start(); }; stop.Click += delegate { Close(); }; FormClosing += (s, e) => e.Cancel = busy;
@@ -203,7 +205,7 @@ class Window : Form
 #if REMOVE
         head.Text = "Arcminute is removed"; text.Text = Directory.Exists(Info.DataDir) ? "Your settings and history are still in\r\n" + Info.DataDir : "Your settings and history were deleted too."; if (Directory.Exists(to)) text.Text += "\r\nFiles that Arcminute did not install are still in its folder."; go.Text = "Close"; stop.Visible = false;
 #else
-        head.Text = "Arcminute is ready"; text.Text = "You will find it in the Start menu. To remove it, open Windows Settings, Apps."; path.Text = to; go.Text = "Start Arcminute"; stop.Text = "Close";
+        head.Text = "Arcminute is ready"; text.Text = "You will find it in the Start menu. To remove it, open Windows Settings, Apps."; path.Text = to; go.Text = "Start Arcminute"; stop.Text = "Close"; if (auto) { Finish(true); return; }
 #endif
         go.Focus();
     }
@@ -221,6 +223,9 @@ static class Program
     static string Value(string[] a, string name) { int i = Array.FindIndex(a, x => string.Equals(x, name, StringComparison.OrdinalIgnoreCase)); return i >= 0 && i + 1 < a.Length ? a[i + 1] : null; }
     static bool Has(string[] a, string name) { return a.Any(x => string.Equals(x, name, StringComparison.OrdinalIgnoreCase)); }
 
+    /// <summary>Gives the program that started this one time to close.</summary>
+    static void Wait(string[] a) { int id; if (int.TryParse(Value(a, "/wait"), out id)) try { Process.GetProcessById(id).WaitForExit(15000); } catch (ArgumentException) { } }
+
     [STAThread]
     static int Main(string[] a)
     {
@@ -235,13 +240,13 @@ static class Program
                 dir = AppDomain.CurrentDomain.BaseDirectory.TrimEnd('\\'); var temp = Path.Combine(Path.GetTempPath(), "arcminute-uninstall-" + Guid.NewGuid().ToString("N") + ".exe"); File.Copy(Application.ExecutablePath, temp);
                 Process.Start(new ProcessStartInfo(temp, "/from \"" + dir + "\" /wait " + Process.GetCurrentProcess().Id + (silent ? " /silent" : "") + (Has(a, "/deletedata") ? " /deletedata" : "")) { UseShellExecute = false, WorkingDirectory = Path.GetTempPath() }); return 0;
             }
-            int id; if (int.TryParse(Value(a, "/wait"), out id)) try { Process.GetProcessById(id).WaitForExit(10000); } catch (ArgumentException) { }
+            Wait(a);
             if (silent) { Work.Remove(dir, Has(a, "/deletedata"), x => { }); return 0; }
 #else
-            var dir = Value(a, "/dir") ?? Info.Installed ?? Info.DefaultDir;
+            var dir = Value(a, "/dir") ?? Info.Installed ?? Info.DefaultDir; Wait(a);
             if (silent) { Work.Install(Work.Target(dir), Has(a, "/desktop"), x => { }); return 0; }
 #endif
-            var w = new Window(dir); Application.Run(w); return w.Code;
+            var w = new Window(dir, Has(a, "/update")); Application.Run(w); return w.Code;
         }
         catch (Exception e) { if (silent) Console.Error.WriteLine(e.Message); else MessageBox.Show(e.Message, Info.Title, MessageBoxButtons.OK, MessageBoxIcon.Error); var s = e as SetupException; return s == null ? 1 : s.Code; }
     }

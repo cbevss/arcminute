@@ -1,6 +1,6 @@
 # Arcminute
 
-A free trainer for Windows that works offline: aim, listening, map knowledge and Rainbow Six Siege strategy, with a blind sensitivity test that can tell you to keep the setting you have. No account, no adverts, no server.
+A free trainer for Windows that trains offline: aim, listening, map knowledge and Rainbow Six Siege strategy, with a blind sensitivity test that can tell you to keep the setting you have. No account, no adverts, no server.
 
 **[Download the installer](https://github.com/cbevss/arcminute/releases/latest)**
 
@@ -27,17 +27,17 @@ A free trainer for Windows that works offline: aim, listening, map knowledge and
 
 64-bit Windows with a graphics card that supports Vulkan, and about 190 MB of disk space. Tested on Windows 11 only.
 
-1. Download `Arcminute-1.2.0-setup.exe` from the [latest release](https://github.com/cbevss/arcminute/releases/latest) and open it.
+1. Download `Arcminute-1.3.0-setup.exe` from the [latest release](https://github.com/cbevss/arcminute/releases/latest) and open it.
 2. Windows may say "Windows protected your PC", because the installer is not signed with a paid certificate. Compare the file with `SHA256SUMS.txt` in the release if you want to be sure, then choose More info, Run anyway.
 3. It installs for your account only and does not ask for administrator rights.
 
 To remove it, open Windows Settings, Apps. Your settings and history stay unless you tick the box to delete them.
 
-Prefer not to install? Unpack `Arcminute-1.2.0-portable.zip` and run `Arcminute.exe`. That copy keeps its data in its own folder.
+Prefer not to install? Unpack `Arcminute-1.3.0-portable.zip` and run `Arcminute.exe`. That copy keeps its data in its own folder.
 
 ## Your data
 
-Everything stays on your PC, in `%APPDATA%\Arcminute`. Arcminute uses the network only while you are in a room with friends, and then only between your computers. [What is sent](docs/FRIENDS.md#what-is-sent). Settings, Data has export, backup, restore and delete.
+Everything stays on your PC, in `%APPDATA%\Arcminute`. Arcminute uses the network for two things: rooms with friends, which connect only your computers ([what is sent](docs/FRIENDS.md#what-is-sent)), and [looking for a new version](docs/GUIDE.md#updates) on GitHub. Settings, Data has export, backup, restore and delete.
 
 ## Known limits
 
