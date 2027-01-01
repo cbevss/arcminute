@@ -99,7 +99,8 @@ public sealed class Sim
     public TargetState[] Targets = Array.Empty<TargetState>(); public readonly List<Fx> Fx = new(64); public readonly List<Shot> Shots = new(256); public readonly List<OppResult> Results = new();
     public OppResult? Cur { get; private set; } long tick; readonly Vec3[] eyeHist = new Vec3[Hist]; readonly Queue<InEvent> queue = new(256);
     double shownPose = double.NaN, shownAt = double.NaN; public int LateEvents { get; private set; } public bool FramesSeen => !double.IsNaN(shownPose);
-    double errSum, errDegSum, turnErrSum; int errN, turnErrN; double cueAt = double.PositiveInfinity; bool cued, swapped, shoved; public bool CueOn => T >= cueAt; int lastValidTarget = -1; double handoffAt = double.NaN; public bool Bumping;
+    double errSum, errDegSum, turnErrSum; int errN, turnErrN; /// <summary>Average distance from the target in its radii so far in this round.</summary>
+    public double ErrNow => errN > 0 ? errSum / errN : double.NaN; double cueAt = double.PositiveInfinity; bool cued, swapped, shoved; public bool CueOn => T >= cueAt; int lastValidTarget = -1; double handoffAt = double.NaN; public bool Bumping;
     readonly List<float> trYaw = new(4096), trPitch = new(4096), trTY = new(4096), trTP = new(4096); int seenIdx = -1; double trStart; public Action<Sim>? OnTick;
     public struct Proj { public Vec3 P, V; public double Born; public int ShotIndex; public bool Live; }
     public readonly List<Proj> Projs = new(32);

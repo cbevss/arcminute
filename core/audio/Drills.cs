@@ -22,7 +22,8 @@ public sealed record AudioDrill(string Id, string Name, string Line, string Abou
     public int V { get; init; } = 1; /// <summary>The drill whose scoring this one shares, and which kind of round it builds. Both empty for the twelve main drills.</summary>
     public string Base { get; init; } = ""; public string Kind { get; init; } = ""; /// <summary>Where on a map it is played.</summary>
     public string Stand { get; init; } = ""; public string Map { get; init; } = ""; public string Game { get; init; } = ""; /// <summary>Whether it ends with a shot at a visible target.</summary>
-    public bool Both { get; init; } public string Scores => Base != "" ? Base : Id;
+    public bool Both { get; init; } /// <summary>The game preset it was built from, which brings its own settings.</summary>
+    public string Preset { get; init; } = ""; public string Scores => Base != "" ? Base : Id;
 }
 
 public static class AudioDrills

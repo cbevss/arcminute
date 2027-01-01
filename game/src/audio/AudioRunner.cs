@@ -12,7 +12,8 @@ public sealed class AudioRequest
 {
     public required AudioSpec Spec; public required AimSettings Aim; public required SoundConfig Sound; public string Title = "", Note = "", Go = "Start", LeaveText = "Leave drill", InputKind = "mouse"; public required Action<AudioResult> Done; public required Action Leave; public bool AutoStart; /// <summary>Three guided rounds: one with everything shown, one with a direction ring, one alone.</summary>
     public bool Tutorial; /// <summary>Played against friends: one attempt only.</summary>
-    public bool Match;
+    public bool Match; /// <summary>Where on a Siege map it takes place, and what happens when the player picks another place. Nothing when the place is fixed.</summary>
+    public Core.Maps.Area? Place; public Action<Core.Maps.Area?>? Moved;
 }
 public sealed class AudioResult { public required ASim Sim; public required AudioRecord Record; public required AudioReplay Replay; public required FrameLog Frames; public required AudioRequest Request; public double WorstLate; public int Underruns; }
 
@@ -31,14 +32,14 @@ public partial class AudioHud : Control
         if (over) { Reveal.Draw(g, View(), t, s.Givens, double.NaN, 0, true, s.T0); if (t.Asks[0].K == AskKind.Track) { var trail = s.Trail; Reveal.Strip(g, new(mid.X - 420 * k, mid.Y + half.Y - 210 * k, 840 * k, 150 * k), t, q => { int i = Math.Clamp((int)(q / .02) - 1, 0, trail.Count - 1); return trail.Count == 0 ? double.NaN : trail[i].Yaw; }); } }
         bool dial = t.Asks.Any(a => a.Dial); if (dial) DrawDial(g, mid, s, ask, over); else Hud.Crosshair(this, mid, Cross);
         if (Assist && on || Tutorial && s.Index == 1 && on) Help(g, mid, s, tr);
-        g.Text(new(mid.X, top + 40 * k), $"{Math.Clamp(over ? s.Done : s.Done + 1, 1, s.Want)} of {s.Want}", 20, Look.Text); float y = top + 84 * k;
+        float y = top + 132 * k;
         if (Tutorial && s.Index < Steps.Length && !over) { y += g.Para(new(mid.X, y), new[] { "Watch first: the walls are see-through and the person is shown. ", "Now with help: the ring points at each sound. ", "Now on your own. " }[Math.Min(2, s.Index)] + Steps[s.Index], 21, Look.Text, Math.Min(half.X * 1.7f, 900 * k), false, true); y += 26 * k; }
         if (s.Phase == AudioPhase.Lead) { g.Tag(new(mid.X, y), t.Brief != "" ? t.Brief : t.Asks[0].K == AskKind.React ? t.Asks[0].Text : "Listen", 26, Look.Text); }
         else if (ask != null) { bool wait = !s.AskOpen && ask.K != AskKind.React && ask.K != AskKind.Track; g.Tag(new(mid.X, y), wait ? t.Brief != "" ? t.Brief : "Listen" : ask.Text, 26, Look.Text); double open = Math.Max(ask.Open, s.AskAt > 0 && s.Givens.Count > 0 ? s.Givens[^1].T - s.T0 : 0), left = open + ask.Window - tr; if (!wait && ask.K is AskKind.Aim or AskKind.Pick or AskKind.Metres && left < 3) { float w = 130 * k * (float)Math.Max(0, left / 3); g.Box(new(mid.X - w, y + 14 * k, w * 2, 5 * k), Look.Text); } }
         if (ask is { K: AskKind.Pick, Dial: false } && s.AskOpen) Options(g, mid, ask); if (ask is { K: AskKind.Metres } && s.AskOpen) Slide(g, mid, half);
         if (over && s.Rounds.Count > 0) { var r = s.Rounds[^1]; var what = AudioWords.Round(r); bool react = t.Asks[0].K == AskKind.React; float b = t.Asks[0].K == AskKind.Track ? mid.Y + half.Y - 250 * k : react ? mid.Y + 90 * k : mid.Y + half.Y - 120 * k; if (!react) { float w = Math.Min(half.X * 1.7f, Math.Max(g.Wide(what, 24), 620 * k)) + 60 * k; g.Box(new(mid.X - w / 2, b - 38 * k, w, 84 * k), new(Look.Ink, .86f)); } g.Para(new(mid.X, b), what, react ? 30 : 24, Look.Text, half.X * 1.6f, true); if (!react && r.Valid) { var o = r.Obs[0]; var more = new List<string> { $"{r.Score:0} points" }; if (o.Rt is { } q) more.Add($"answered after {q:0.0} s"); if (o.K is "direction" or "source" or "floor") more.Add("it was " + char.ToLower(AudioWords.Where(o.Az, o.El, o.M)[0]) + AudioWords.Where(o.Az, o.El, o.M)[1..] + " when it began"); if (t.Asks[0].K != AskKind.Track) g.Text(new(mid.X, b + 34 * k), string.Join(", ", more), 18, Look.Muted, .5f, false); if (Now - s.PhaseAt > .5) g.Text(new(mid.X, mid.Y + half.Y - 30 * k), $"Next round in {Math.Max(1, Math.Ceiling(s.RevealLen - (Now - s.PhaseAt))):0} s, or shoot to go on", 16, Look.Text, .5f, false); } }
         else if (s.Phase == AudioPhase.Gap && s.Rounds.Count > 0 && !s.Rounds[^1].Valid) g.Tag(new(mid.X, mid.Y + 80 * k), s.Rounds[^1].Why + ". This round does not count.", 22, Look.Text);
-        if (Now - HintAt < 1.6 && Hint != "") g.Tag(new(mid.X, mid.Y + 74 * k), Hint, 18, Look.Text); if (s.S.Assisted && !Tutorial) g.Tag(new(mid.X - half.X + 24 * k, top + 40 * k), "Direction ring on. Not scored against runs without it.", 15, Look.Text, 0, false);
+        if (Now - HintAt < 1.6 && Hint != "") g.Tag(new(mid.X, mid.Y + 74 * k), Hint, 18, Look.Text); if (s.S.Assisted && !Tutorial) g.Tag(new(mid.X - half.X + 24 * k, top + 190 * k), "Direction ring on. Not scored against runs without it.", 15, Look.Text, 0, false);
         if (dip > 0) g.Box(new(mid - half, half * 2), new(0, 0, 0, dip)); if (Overlay) { var rows = OverlayText.Split('\n'); float wide = rows.Max(q => g.Wide(q, 15, false)); g.Box(new(mid.X - half.X + 14 * k, mid.Y + half.Y - (24 + 21 * rows.Length) * k, wide + 20 * k, (21 * rows.Length + 14) * k), new(0, 0, 0, .72f)); for (int i = 0; i < rows.Length; i++) g.Text(new(mid.X - half.X + 24 * k, mid.Y + half.Y - (24 + 21 * (rows.Length - 1 - i)) * k), rows[i], 15, Look.Text, 0, false); }
     }
     void Options(Pen g, Vector2 mid, AAsk a) { float k = g.K, h = 42 * k, w = 0; foreach (var o in a.Options) w = Math.Max(w, g.Wide(o, 21)); w += 76 * k; var at = new Vector2(mid.X - w / 2, mid.Y + 70 * k); for (int i = 0; i < a.Options.Length; i++) { var r = new Rect2(at + new Vector2(0, i * (h + 4 * k)), new(w, h)); g.Box(r, i == Cursor ? new(Look.Text, .95f) : new(Look.Ink, .8f)); var c = i == Cursor ? Look.Ink : Look.Text; var f = Pen.Face(true); int z = (int)(21 * k); DrawString(f, r.Position + new Vector2(18 * k, h * .68f), (i + 1).ToString(), HorizontalAlignment.Left, -1, z, i == Cursor ? new(Look.Ink, .7f) : Look.Muted); DrawString(f, r.Position + new Vector2(50 * k, h * .68f), a.Options[i], HorizontalAlignment.Left, -1, z, c); } }
@@ -58,21 +59,25 @@ public partial class AudioHud : Control
 /// </summary>
 public partial class AudioRunner : Control
 {
-    enum St { Ready, Load, Run, Pause, Over } St st = St.Ready; readonly AudioRequest q; ASim sim = null!; AudioReplay.Recorder rec = null!; AudioReplay rep = null!; readonly RoomBox box; readonly AudioHud hud = new(); readonly RawMouse? raw; readonly bool useRaw; readonly bool swap = RawMouse.Swapped; readonly FrameLog log = new(); readonly InputSettings inp = App.Store.Settings.Input;
+    public string Drill => (q.Spec.Source ?? q.Spec).Drill;
+    enum St { Ready, Load, Run, Pause, Over } St st = St.Ready; readonly AudioRequest q; ASim sim = null!; AudioReplay.Recorder rec = null!; AudioReplay rep = null!; readonly RoomBox box; readonly AudioHud hud = new(); readonly ScoreHud score; readonly RawMouse? raw; readonly bool useRaw; readonly bool swap = RawMouse.Swapped; readonly FrameLog log = new(); readonly InputSettings inp = App.Store.Settings.Input;
     bool fresh = true; int slip0, slipVoids; long t0; double pausedAt, advanced, overAt, lastSnap; long lastQpc; readonly List<InEvent> pend = new(256); Control? sheet; float lx, ly; Vector2 dial; double metres = double.NaN; int askSeen = -1, roundSeen = -1, next, quiet = -1, under0, open0; double worst, downFor; int underAll; System.Threading.Tasks.Task? fetch; bool adsOn; readonly float[] trig = new float[8]; static readonly double F = Stopwatch.Frequency; const double Horizon = .25;
-    public ASim Sim => sim; /// <summary>How far the run is, and the average so far out of 100.</summary>
-    public (int Done, int Of, double Live) Far => (sim.Done, sim.Want, sim.Score); public string State => st.ToString();
-    public AudioRunner(AudioRequest r) { q = r; SetAnchorsPreset(LayoutPreset.FullRect); MouseFilter = MouseFilterEnum.Ignore; box = new(); box.View.Soon = true; box.SetAnchorsPreset(LayoutPreset.FullRect); hud.SetAnchorsPreset(LayoutPreset.FullRect); hud.Box = box; AddChild(box); AddChild(hud); raw = App.Raw; useRaw = inp.Backend == "raw" && raw != null && q.InputKind == "mouse"; }
+    public ASim Sim => sim; System.Threading.Tasks.Task<ASim>? first; /// <summary>How far the run is, and the average so far out of 100.</summary>
+    public (int Done, int Of, double Live) Far => sim == null ? (0, 1, 0) : (sim.Done, sim.Want, sim.Score); public string State => st.ToString();
+    public AudioRunner(AudioRequest r) { q = r; SetAnchorsPreset(LayoutPreset.FullRect); MouseFilter = MouseFilterEnum.Ignore; box = new(); box.View.Soon = true; box.SetAnchorsPreset(LayoutPreset.FullRect); hud.SetAnchorsPreset(LayoutPreset.FullRect); hud.Box = box; AddChild(box); AddChild(hud); score = new(() => box.Image); AddChild(score); raw = App.Raw; useRaw = inp.Backend == "raw" && raw != null && q.InputKind == "mouse"; }
     double Now(long qpc) => (qpc - t0) / F;
 #if DEBUG
     static bool Piloted => Shots.Pilot; AudioBot? pilot;
 #else
     const bool Piloted = false;
 #endif
-    public override void _Ready() { var p = App.Profile; if (p != null) { box.Aspect = p.Aspect; box.Stretch = p.Stretch; } var ts = App.Audio.Settings; hud.Assist = q.Spec.Assisted; hud.Tutorial = q.Tutorial; hud.Overlay = ts.Overlay; hud.Steps = q.Spec.Def?.Steps ?? Array.Empty<string>(); Speaker.Open(q.Sound); Build(); if (q.AutoStart) Begin(); else Ready_(); }
+    public override void _Ready() { var p = App.Profile; if (p != null) { box.Aspect = p.Aspect; box.Stretch = p.Stretch; } var ts = App.Audio.Settings; hud.Assist = q.Spec.Assisted; hud.Tutorial = q.Tutorial; hud.Overlay = ts.Overlay; hud.Steps = q.Spec.Def?.Steps ?? Array.Empty<string>(); Speaker.Open(q.Sound); if (!Unready()) { Set_(); return; } hud.Visible = score.Visible = false; var c = Ui.Col(14, Ui.Text("Preparing the map", Ui.T.Title), Ui.Text("This is only needed the first time a map is used after starting Arcminute.", Ui.T.Lead, Look.Muted, true, 760), Ui.Gap(0, 8), Ui.Button(q.LeaveText, Exit, "Outline")); Sheet(Veil(c, 1)); Focus(c); first = System.Threading.Tasks.Task.Run(() => new ASim(q.Spec, q.Aim)); }
+    /// <summary>Whether the map of this run still needs its walking network, which would hold up the screen.</summary>
+    bool Unready() => AudioDrills.Find(Drill)?.Map is { Length: > 0 } m && EnvLibrary.Find(m) != null && !EnvInst.Get(m, q.Spec.Room).Walked;
+    void Set_() { Build(); if (q.AutoStart) Begin(); else Ready_(); }
     void Build()
     {
-        sim = new ASim(q.Spec, q.Aim); if (q.Tutorial) sim.Reveal = true; rec = new(); rep = new() { Spec = q.Spec, Aim = q.Aim, Sound = q.Sound.Copy(), When = DateTime.UtcNow.ToString("o"), Events = rec.Events }; hud.Sim = sim; advanced = pausedAt = lastSnap = 0; pend.Clear(); roundSeen = askSeen = quiet = -1; worst = 0; underAll = 0; adsOn = false; hud.Now = 0; hud.Cursor = -1;
+        sim = first is { IsCompletedSuccessfully: true } f ? f.Result : new ASim(q.Spec, q.Aim); first = null; if (q.Tutorial) sim.Reveal = true; rec = new(); rep = new() { Spec = q.Spec, Aim = q.Aim, Sound = q.Sound.Copy(), When = DateTime.UtcNow.ToString("o"), Events = rec.Events }; hud.Sim = sim; advanced = pausedAt = lastSnap = 0; pend.Clear(); roundSeen = askSeen = quiet = -1; worst = 0; underAll = 0; adsOn = false; hud.Now = 0; hud.Cursor = -1; score.Watch(new AudioLive(sim) { Best = q.Tutorial || q.Spec.Source != null ? double.NaN : AudioFlow.Best(sim, q) });
 #if DEBUG
         pilot = null;
 #endif
@@ -87,11 +92,11 @@ public partial class AudioRunner : Control
     static void Focus(Node c) { foreach (var n in c.FindChildren("*", "Button", true, false)) if (n is Button b && n is not OptionButton && !b.Disabled) { b.CallDeferred(Control.MethodName.GrabFocus); return; } }
     void Ready_()
     {
-        st = St.Ready; hud.Visible = false; told = Speaker.Doubled; Input.MouseMode = Input.MouseModeEnum.Visible; var s = q.Spec; var d = s.Source?.Def ?? s.Def; var c = Ui.Col(16, Ui.Text(q.Title != "" ? q.Title : s.Title, Ui.T.Title)); if (q.Note != "") c.Add(Ui.Text(q.Note, Ui.T.Lead, Look.Muted, true, 780)); if (d != null) { c.Add(Ui.Text(d.Line, Ui.T.Lead, null, true, 780)); if (!q.Tutorial) c.Add(Ui.Text(Keys(sim.Cur), Ui.T.Body, Look.Muted, true, 780)); } else if (s.Scene is { } sc) c.Add(Ui.Text(sc.About, Ui.T.Lead, null, true, 780), Ui.Text(Keys(sim.Cur), Ui.T.Body, Look.Muted, true, 780));
+        st = St.Ready; hud.Visible = score.Visible = false; told = Speaker.Doubled; Input.MouseMode = Input.MouseModeEnum.Visible; var s = q.Spec; var d = s.Source?.Def ?? s.Def; var c = Ui.Col(16, Ui.Text(q.Title != "" ? q.Title : s.Title, Ui.T.Title)); if (q.Note != "") c.Add(Ui.Text(q.Note, Ui.T.Lead, Look.Muted, true, 780)); if (d != null) { c.Add(Ui.Text(d.Line, Ui.T.Lead, null, true, 780)); if (!q.Tutorial) c.Add(Ui.Text(Keys(sim.Cur), Ui.T.Body, Look.Muted, true, 780)); } else if (s.Scene is { } sc) c.Add(Ui.Text(sc.About, Ui.T.Lead, null, true, 780), Ui.Text(Keys(sim.Cur), Ui.T.Body, Look.Muted, true, 780));
         foreach (var w in Warnings(q.Sound, d)) c.Add(Ui.Text(w, Ui.T.Body, Look.Text, true, 780));
         if (s.Kit is { Sight.Length: > 0 }) c.Add(Ui.Text($"Only hits while you aim down sights with {Binds.First("ads").ToLowerInvariant()} count.", Ui.T.Body, Look.Muted, true, 780));
         if (s.Shoots && !s.Bench && !q.Tutorial) { if (q.Match || s.Source != null) { if (Guns.Say(s.Kit) is { Length: > 0 } held) c.Add(Ui.Text(held, Ui.T.Body)); } else c.Add(Loadout.Row(null, Loadout.Held(s.Kit, Loadout.Pick(s)), k => { Loadout.Keep(s, k); q.Spec = s.Copy(); q.Spec.Kit = Loadout.For(s, k); Build(); Ready_(); })); }
-        c.Add(Ui.Gap(0, 8), Ui.Row(14, Ui.Button(q.Go, Begin, "Primary"), Ui.Button(q.LeaveText, Exit, "Outline"))); Sheet(Veil(c, .8f)); Focus(c);
+        if (q.Place is { } at) c.Add(q.Moved != null && !q.Match ? InSiege.Row(at.Key, at, q.Moved) : Ui.Text(InSiege.Say(at), Ui.T.Body)); c.Add(Ui.Gap(0, 8), Ui.Row(14, Ui.Button(q.Go, Begin, "Primary"), Ui.Button(q.LeaveText, Exit, "Outline"))); Sheet(q.Place != null ? InSiege.Veil(c, q.Place) : Veil(c, .8f)); Focus(c);
     }
     /// <summary>What the chosen output cannot do for this drill, said before it starts.</summary>
     public static IEnumerable<string> Warnings(SoundConfig c, AudioDrill? d) { var (_, rear, high, _) = SoundConfig.Can(c.Mode); if (d != null && d.Vertical && !high) yield return $"Your output mode, {ModeName(c.Mode).ToLowerInvariant()}, carries no height. Above and below will be guesses here."; if (d != null && d.Rear && !rear) yield return "Your output mode carries only left and right. Front and behind sound the same until you turn."; if (Speaker.Doubled && c.Mode == OutMode.Hrtf) yield return Speaker.DoubledText; }
@@ -101,15 +106,15 @@ public partial class AudioRunner : Control
 
     double loadAt; bool told;
     void Begin() { if (st == St.Over || sim.Finished) Build(); st = St.Load; loadAt = Time.GetTicksMsec() / 1000.0; Sheet(null); if (!Speaker.Ready || fetch is { IsCompleted: false } || Waiting) Sheet(Veil(Ui.Col(8, Ui.Text(Waiting ? "Preparing the map" : "Starting the sound output", Ui.T.Head)), .5f)); }
-    void Start() { Sheet(null); hud.Visible = true; Input.UseAccumulatedInput = false; if (!Piloted) Input.MouseMode = Input.MouseModeEnum.Captured; if (useRaw && !Piloted && !raw!.Start()) App.Toast(raw.Error + " Using the engine's mouse input instead."); long now = Stopwatch.GetTimestamp(); t0 = now - (long)(pausedAt * F); lastQpc = now; st = St.Run; under0 = Speaker.Underruns; slip0 = Speaker.Slips; open0 = Speaker.Reopened; downFor = 0; if (pausedAt == 0) { log.Reset(); fresh = !q.Spec.Bench || App.Audio.Claim(q.Spec); } }
+    void Start() { Sheet(null); hud.Visible = score.Visible = true; Input.UseAccumulatedInput = false; if (!Piloted) Input.MouseMode = Input.MouseModeEnum.Captured; if (useRaw && !Piloted && !raw!.Start()) App.Toast(raw.Error + " Using the engine's mouse input instead."); long now = Stopwatch.GetTimestamp(); t0 = now - (long)(pausedAt * F); lastQpc = now; st = St.Run; under0 = Speaker.Underruns; slip0 = Speaker.Slips; open0 = Speaker.Reopened; downFor = 0; if (pausedAt == 0) { log.Reset(); fresh = !q.Spec.Bench || App.Audio.Claim(q.Spec); } }
     void Leave_() { raw?.Stop(); Input.MouseMode = Input.MouseModeEnum.Visible; Speaker.E?.StopAll(); Speaker.Bed("none", 0); }
-    void Send(InEvent e) => sim.Push(rec.Add(e, sim.T));
+    void Send(InEvent e) => sim.Push(rec.Add(e, Math.Max(sim.T, advanced)));
     void Pause(string why) { if (st != St.Run) return; double t = Now(Stopwatch.GetTimestamp()); Send(new(t, InKind.Interrupt, why == "" ? 1 : 0, 0)); pausedAt = Math.Max(advanced, t); st = St.Pause; Leave_(); Callable.From(() => { if (IsInsideTree() && st == St.Pause) Menu(why); }).CallDeferred(); }
     void Menu(string why) { var c = Ui.Col(14, Ui.Text("Paused", Ui.T.Title), Ui.Text((why != "" ? why + " " : "") + "The round you were in will not count." + (q.Spec.Bench ? " Restarting or leaving uses up this layout, so it cannot change your rating afterwards." : ""), Ui.T.Lead, Look.Muted, true, 760), Ui.Gap(0, 8), q.Match ? Ui.Text("The others go on without you. Two interrupted rounds are replaced, every further one counts as zero.", Ui.T.Lead, Look.Muted, true, 760) : null, Ui.Button("Resume", Begin, "Primary"), q.Match ? null : Ui.Button("Restart", Restart, "Outline"), Ui.Button(q.LeaveText, Exit, "Outline")); Sheet(Veil(c)); Focus(c); }
     void Restart() { if (q.Match) return; Leave_(); Build(); Begin(); } void Exit() { Leave_(); q.Leave(); } public override void _ExitTree() { raw?.Stop(); Input.MouseMode = Input.MouseModeEnum.Visible; Speaker.Rest(); }
     /// <summary>Stops waiting for the map or the sound output and shows the page the player came from.</summary>
     void Back() { if (st != St.Load) return; st = pausedAt > 0 ? St.Pause : St.Ready; Callable.From(() => { if (!IsInsideTree()) return; if (st == St.Pause) Menu(""); else if (st == St.Ready) Ready_(); }).CallDeferred(); }
-    public override void _Notification(int w) { if (w is not ((int)NotificationApplicationFocusOut or (int)NotificationWMWindowFocusOut)) return; if (st == St.Load) Back(); else Pause("The window lost focus."); }
+    public override void _Notification(int w) { if (w is not ((int)NotificationApplicationFocusOut or (int)NotificationWMWindowFocusOut) || sim == null) return; if (st == St.Load) Back(); else Pause("The window lost focus."); }
     /// <summary>A scene can turn a building round between rounds, so both ways are made ready before the run.</summary>
     bool Waiting => box.View.Waiting | (sim.Cur.Env.D.Map != null && RoomMesh.Soon(sim.Cur.Env.Other) == null);
 
@@ -135,7 +140,7 @@ public partial class AudioRunner : Control
     void Nudge(int d) { if (Asking is { K: AskKind.Metres }) Range(d < 0 ? 1.08 : 1 / 1.08); else Move(d); }
     public override void _Input(InputEvent e)
     {
-        if (st == St.Pause && e is InputEventKey { Pressed: true, Echo: false } k0 && Binds.Of("key:" + k0.PhysicalKeycode).Contains("pause")) { GetViewport().SetInputAsHandled(); Begin(); return; } if (st == St.Load) { if (e is InputEventKey { Pressed: true, Echo: false } k2 && Binds.Of("key:" + k2.PhysicalKeycode).Contains("pause")) Back(); GetViewport().SetInputAsHandled(); return; } if (st != St.Run) return; double t = Now(Stopwatch.GetTimestamp());
+        if (sim == null) { if (e is InputEventKey { Pressed: true, Echo: false } k1 && Binds.Of("key:" + k1.PhysicalKeycode).Contains("pause")) { GetViewport().SetInputAsHandled(); Callable.From(Exit).CallDeferred(); } return; } if (st == St.Pause && e is InputEventKey { Pressed: true, Echo: false } k0 && Binds.Of("key:" + k0.PhysicalKeycode).Contains("pause")) { GetViewport().SetInputAsHandled(); Begin(); return; } if (st == St.Load) { if (e is InputEventKey { Pressed: true, Echo: false } k2 && Binds.Of("key:" + k2.PhysicalKeycode).Contains("pause")) Back(); GetViewport().SetInputAsHandled(); return; } if (st != St.Run) return; double t = Now(Stopwatch.GetTimestamp());
         switch (e)
         {
             case InputEventMouseMotion m: if ((!useRaw || !raw!.Active) && q.InputKind == "mouse") Motion(Math.Round(m.ScreenRelative.X), Math.Round(m.ScreenRelative.Y), t); break; case InputEventMouseButton b: if (!useRaw || !raw!.Active) Key("mouse:" + (int)b.ButtonIndex, b.Pressed, t); break;
@@ -153,7 +158,7 @@ public partial class AudioRunner : Control
     // ---- Each frame ----
     public override void _Process(double delta)
     {
-        if (Speaker.E == null) return; if (st == St.Ready && sheet != null && !told && Speaker.Doubled) Ready_(); if (st == St.Load) { double w = Time.GetTicksMsec() / 1000.0 - loadAt; if (Speaker.Ready && fetch is not { IsCompleted: false }) { if (!Waiting) Start(); else if (w > 60) Failed("The map was not ready after a minute. Try again, or choose another exercise.", "The map is not ready"); } else if (Speaker.Error != null && w > 1.5) Failed(Speaker.Error); else if (w > 6) Failed("The sound output did not start within six seconds."); return; }
+        if (sim == null) { if (first is { IsCompleted: true }) Set_(); return; } if (Speaker.E == null) return; if (st == St.Ready && sheet != null && !told && Speaker.Doubled) Ready_(); if (st == St.Load) { double w = Time.GetTicksMsec() / 1000.0 - loadAt; if (Speaker.Ready && fetch is not { IsCompleted: false }) { if (!Waiting) Start(); else if (w > 60) Failed("The map was not ready after a minute. Try again, or choose another exercise.", "The map is not ready"); } else if (Speaker.Error != null && w > 1.5) Failed(Speaker.Error); else if (w > 6) Failed("The sound output did not start within six seconds."); return; }
         if (st == St.Over) { if (Time.GetTicksUsec() / 1e6 - overAt > .4) { st = St.Ready; Finish(); } return; } if (st != St.Run) { if (sheet == null) hud.QueueRedraw(); return; }
         long now = Stopwatch.GetTimestamp(); double ft = (now - lastQpc) / F; lastQpc = now; log.Add(ft); Drain(now); double t = Now(now); if (ft > .12 && advanced > .5) Send(new(advanced, InKind.Stall, 0, (float)ft)); if (q.InputKind == "pad" && Asking is { K: AskKind.Metres } && Math.Abs(ly) > .2f) Range(Math.Exp(-ly * ft * 1.6));
 #if DEBUG
@@ -168,8 +173,8 @@ public partial class AudioRunner : Control
 #endif
         while (Speaker.E!.TryBegun(out var b)) if (b.Tag >= 0 && b.Tag >> 12 == (sim.Index & 0x3ffff)) { double late = Math.Max(0, (b.Actual - b.Asked) / 48000.0); worst = Math.Max(worst, late); pend.Add(new(t, InKind.Heard, b.Tag & 0xfff, (float)late)); }
         for (int i = 1; i < pend.Count; i++) { var e = pend[i]; int j = i - 1; while (j >= 0 && pend[j].T > e.T) { pend[j + 1] = pend[j]; j--; } pend[j + 1] = e; } for (int i = 0; i < pend.Count; i++) Send(pend[i]); pend.Clear(); if (t < advanced) t = advanced; sim.Advance(t); advanced = t; if (t - lastSnap >= 1) { rep.Snaps.Add(ASim.Snap(sim, t)); lastSnap = t; }
-        Show(t); Voice(t); Effects(); hud.Now = t; if (hud.Overlay && Godot.Engine.GetProcessFrames() % 30 == 0) hud.OverlayText = Measure(); hud.QueueRedraw();
-        if (sim.Finished) { log.End(); rep.Length = t; rep.Score = sim.Score; rep.Snaps.Add(ASim.Snap(sim, t)); st = St.Over; overAt = Time.GetTicksUsec() / 1e6; raw?.Stop(); if (!Piloted) Input.MouseMode = Input.MouseModeEnum.Hidden; }
+        Show(t); Voice(t); Effects(); score.Step(t); hud.Now = t; if (hud.Overlay && Godot.Engine.GetProcessFrames() % 30 == 0) hud.OverlayText = Measure(); hud.QueueRedraw();
+        if (sim.Finished) { log.End(); rep.Length = t; rep.Score = sim.Score; if (lastSnap < t) rep.Snaps.Add(ASim.Snap(sim, t)); st = St.Over; overAt = Time.GetTicksUsec() / 1e6; raw?.Stop(); if (!Piloted) Input.MouseMode = Input.MouseModeEnum.Hidden; }
     }
     void Show(double t)
     {

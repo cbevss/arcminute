@@ -10,6 +10,8 @@ Nothing here is promised. The order is by how much it would improve the training
 4. Play with friends over a home network, a private network and the internet, and with a router that opens the port.
 5. Try the app on a slower computer, in full screen, at 240 Hz and above.
 
+6. Play Sixth Sense and adjust its points, levels and sounds. They come from the brief and from scripted players.
+
 ## Then
 
 - Real map layouts, only when someone supplies source material with the right to use it. The importer, the scale check and the verification are ready for it.

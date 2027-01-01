@@ -337,7 +337,7 @@ public static class Catalogue
     public static double WindowShare(string drillId) { int z = drillId.IndexOf(".z", StringComparison.Ordinal); return pace.Value.GetValueOrDefault(z > 0 && !pace.Value.ContainsKey(drillId) ? drillId[..z] : drillId, 0.45); }
     public static (PackDoc Pack, DrillDef Drill)? Find(string drillId)
     {
-        foreach (var p in drillId.StartsWith("map.") ? MapPacks : Packs) foreach (var d in p.Drills) if (d.Id == drillId) return (p, d);
+        if (drillId.StartsWith("map.") && drillId.Contains(Maps.SiegeDrills.Mark)) return Maps.SiegeDrills.Find(drillId); foreach (var p in drillId.StartsWith("map.") ? MapPacks : Packs) foreach (var d in p.Drills) if (d.Id == drillId) return (p, d);
         return null;
     }
 }

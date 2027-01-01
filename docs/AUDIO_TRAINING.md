@@ -39,9 +39,15 @@ While you listen, the picture shows only the room, where you stand and where you
 
 **Direction ring** is a help for players who need one: it draws where sounds are. Runs with it are kept apart.
 
+## Sixth Sense
+
+Six targets round you, one of them makes a sound: turn, shoot it, and go on until the time is up. Unlike the twelve drills it is a game against the clock with points and a streak. Rules, points and levels: [SIXTH_SENSE.md](SIXTH_SENSE.md).
+
 ## Game-specific training
 
 32 games have 155 named drills between them, 16 of them for Rainbow Six Siege. They change the situation, not the sound: which rooms, which movements, how far away, how much noise. Arcminute contains no sounds, maps or names of maps from any game and does not know how a game mixes its audio. A preset is practice for a kind of situation, not a copy of the game.
+
+The 16 for Rainbow Six Siege, and every other listening drill you open from a Siege page, take place on one of six Siege maps. You choose the map, floor and area before you start.
 
 ## Benchmarks and rating
 

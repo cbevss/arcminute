@@ -18,6 +18,8 @@
     <EmbeddedResource Include="../data/siege/maps/*.json" LogicalName="siege-maps/%(Filename).json" />
     <EmbeddedResource Include="../data/mapdrills/*.json" LogicalName="mapdrills/%(Filename).json" />
     <EmbeddedResource Include="../data/mapsounds/*.json" LogicalName="mapsounds/%(Filename).json" />
+    <EmbeddedResource Include="../data/places/*.json" LogicalName="places/%(Filename).json" />
+    <EmbeddedResource Include="../data/siegedrills/*.json" LogicalName="siegedrills/%(Filename).json" />
     <EmbeddedResource Include="../data/practice/games.json" LogicalName="practice/games.json" />
     <EmbeddedResource Include="../data/pace.json" LogicalName="pace.json" />
     <EmbeddedResource Include="../data/packs/*.json" LogicalName="packs/%(Filename).json" />

@@ -13,6 +13,14 @@ Aim, listening and map knowledge inside buildings instead of on an open range. O
 
 The maps are not copies of maps from any game. Nobody supplied source material for a real map, and Arcminute does not take layouts from games. Each map says which kind of game it suits: Siege, CS2, VALORANT, Apex, Call of Duty, Fortnite, Overwatch 2, Hunt or Tarkov.
 
+## Siege drills
+
+Six of the maps are made for Siege: Industrial Compound, Rural Residence, Mountain Retreat, Coastal Resort, Financial Centre and Customs Terminal. Every Siege drill takes place on one of them, in spots that were searched and played by scripted players beforehand: real doorways for Door Transfer, real corners for Corner Slices, rooms with a floor above or below for Which Floor. Before each drill you choose a random map, the last one, your favourite or an exact area.
+
+A map you built or imported joins the list when it is marked as suited to Siege. The first time you start a drill on it, Arcminute looks for suitable spots, which usually takes a few seconds and can take up to a minute. It remembers them until the map changes.
+
+Which drill opens where, from every button that can start it: [SIEGE_COVERAGE.md](SIEGE_COVERAGE.md).
+
 ## On a map's page
 
 - **Overview:** a turning view of the building, your notes, a routine, a quiz about its rooms and free roam.

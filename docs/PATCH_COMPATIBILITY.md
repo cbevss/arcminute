@@ -24,8 +24,11 @@ Content is written for Y11S4, Operation Vital Signal, released 1 December 2026, 
 | Aim drills | A changed drill gets a higher `v`. Old results stay and are not compared with new ones |
 | Audio drills and map sounds | The same, with `AudioDrill.V` |
 | Saved files | Each has a `schema`. Unknown ones are refused, never guessed |
-| Settings from 1.0.0 to 1.3.0 | Open in 1.4.0. New settings take their usual value. Siege sights that the game no longer has are dropped, the others keep their value |
+| Settings from 1.0.0 to 1.4.0 | Open in 1.5.0. New settings take their usual value. Siege sights that the game no longer has are dropped, the others keep their value |
 | Results from before 1.4.0 | Stay, on the leaderboard for the drill's own weapon |
 | Challenge files with a gun or sight | Need 1.4.0 or later |
+| Siege drills from before 1.5.0 | Results and replays stay and open as they were. New runs are on Siege maps and have their own bests and leaderboards |
+| Siege challenge files from before 1.5.0 | Open, and are played on a fixed Siege map. The page says that the scores cannot be compared exactly |
+| Sixth Sense | Each result keeps its scoring version. Versions are never compared |
 | Rooms | Everybody needs the same version of Arcminute. Others are told so when they join |
 | Score files | Open in later versions. A changed drill has its own leaderboard |

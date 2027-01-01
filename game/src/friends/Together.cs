@@ -15,7 +15,7 @@ public static class Together
     /// <summary>Scores and names of friends, read again whenever the data folder was replaced.</summary>
     public static FriendStore Friends { get { if (of != App.Store || store == null) { of = App.Store; store = new(App.Store); } return store; } }
     public static bool Open => P is { Closed: null }; static bool playing; static int round = -1; static (int, double) sent; static double sentAt; public static bool Playing => playing;
-    static List<BoardEntry> Own() => Friends.Me.Share ? Friends.Bests(App.Store.History, App.Audio.History) : new();
+    static List<BoardEntry> Own() => Friends.Me.Share ? Friends.Bests(App.Store.History, App.Audio.History, App.Sixth.History) : new();
 #if DEBUG
     /// <summary>Development only: stay on the loopback address, so that tests never reach the network.</summary>
     static readonly bool local = OS.GetCmdlineUserArgs().Contains("--loopback");
@@ -33,7 +33,7 @@ public static class Together
     public static void StopJoining() { cancel?.Cancel(); cancel = null; Joining = false; Show(); }
     static void Take(Party p)
     {
-        P = p; playing = false; round = -1; p.Said = s => { if (App.Current is not (Runner or AudioRunner)) App.Toast(s); }; p.Began = Begin; p.Changed = Changed; p.GotReplay = Watch; if (p is Guest g) g.Walked = m => { if (App.Current is FriendsScreen) Walk(m); else App.Toast("The walk has started. Open your room to join in."); }; board ??= new LiveBoard(); if (!board.IsInsideTree()) App.Pin(board);
+        P = p; playing = false; round = -1; p.Said = s => { if (!App.Playing) App.Toast(s); }; p.Began = Begin; p.Changed = Changed; p.GotReplay = Watch; if (p is Guest g) g.Walked = m => { if (App.Current is FriendsScreen) Walk(m); else App.Toast("The walk has started. Open your room to join in."); }; board ??= new LiveBoard(); if (!board.IsInsideTree()) App.Pin(board);
     }
     public static void Leave() { cancel?.Cancel(); cancel = null; Joining = false; Router.Close(); P?.Dispose(); P = null; playing = false; board?.Refresh(); }
     /// <summary>Tells the others before the program ends, and closes the port in the router.</summary>
@@ -42,12 +42,12 @@ public static class Together
     public static void Show() { if (App.Current is FriendsScreen f) f.Refresh(); else App.Open("friends"); board?.Refresh(); }
     static void Changed()
     {
-        if (P == null) return; if (playing && P.Closed == null && (P.S.Stage != Stage.Round || P.S.Round != round || P.Mine is { Finished: true })) { playing = false; if (App.Current is Runner or AudioRunner or QuestionRun) { App.Toast("The round ended before you were done."); App.Open("friends"); } } if (P.Closed is { } why && !playing) { Problem = why; P = null; Router.Close(); if (App.Current is not FriendsScreen) App.Toast(why); } if (App.Current is FriendsScreen f) f.Refresh(); board?.Refresh();
+        if (P == null) return; if (playing && P.Closed == null && (P.S.Stage != Stage.Round || P.S.Round != round || P.Mine is { Finished: true })) { playing = false; if (App.Playing || App.Current is QuestionRun) { App.Toast("The round ended before you were done."); App.Open("friends"); } } if (P.Closed is { } why && !playing) { Problem = why; P = null; Router.Close(); if (App.Current is not FriendsScreen) App.Toast(why); } if (App.Current is FriendsScreen f) f.Refresh(); board?.Refresh();
     }
     /// <summary>Called once a frame.</summary>
     public static void Tick()
     {
-        if (P == null) return; P.Pump(Party.Now); if (P == null) return; Router.Tick(); if (!playing || Party.Now - sentAt < .25) return; var far = App.Current switch { Runner r => r.Far, AudioRunner a => a.Far, QuestionRun q => q.Far, _ => default }; if (far.Of > 0 && (far.Done, far.Live) != sent) { sent = (far.Done, far.Live); sentAt = Party.Now; P.Progress(round, far.Done, far.Of, far.Live); }
+        if (P == null) return; P.Pump(Party.Now); if (P == null) return; Router.Tick(); if (!playing || Party.Now - sentAt < .25) return; var far = App.Current switch { Runner r => r.Far, AudioRunner a => a.Far, SixthRunner s => s.Far, QuestionRun q => q.Far, _ => default }; if (far.Of > 0 && (far.Done, far.Live) != sent) { sent = (far.Done, far.Live); sentAt = Party.Now; P.Progress(round, far.Done, far.Of, far.Live); }
     }
 
     // ---- Playing a round ----
@@ -60,6 +60,7 @@ public static class Together
         if (!here) App.I.GetWindow().RequestAttention(); string title = i.Title(Learn.Lib), note = $"Round {r + 1}{(P!.S.Rounds > 1 && P.S.Setup.Mode != "last" ? $" of {P.S.Rounds}" : "")}. Everybody has the same layout. Interrupted rounds count as zero."; bool pad = App.InputKind == "pad"; void Give() => Done(r, new(0, 0, pad, null)); const string leave = "Give up this round";
         if (i.Aim is { } a) App.Go(new Runner(new() { Spec = a, Aim = App.Aim(App.Me()), Title = title, Note = note, Match = true, AutoStart = here, Leave = Give, LeaveText = leave, InputKind = App.InputKind, Done = x => { var rec = App.Record(x, "friends"); App.Store.AddRun(rec, x.Results, App.Store.Settings.SaveReplays ? x.Replay : null); Done(r, new(ScoreCheck.Points(x.Results, x.S), x.Summary.Score, pad, x.Replay.ToBytes())); } }), false);
         else if (i.Ear is { } e) App.Go(new AudioRunner(new() { Spec = e, Aim = App.Aim(App.Me()), Sound = AudioFlow.Config(e.Bench), Title = title, Note = note, Match = true, AutoStart = here, Leave = Give, LeaveText = leave, InputKind = App.InputKind, Done = x => { x.Record.Set = "friends"; if (x.Record.Rounds > 0) App.Audio.Add(x.Record, App.Store.Settings.SaveReplays ? x.Replay : null); Done(r, new(ScoreCheck.Points(x.Sim), x.Record.Score, pad, x.Replay.ToBytes())); } }), false);
+        else if (i.Six is { } six) App.Go(new SixthRunner(new() { Spec = six, Aim = App.Aim(App.Me()), Sound = AudioFlow.Config(false), Place = InSiege.Say(SixthFlow.At(six)), Title = title, Note = note, Match = true, AutoStart = here, Leave = Give, LeaveText = leave, InputKind = App.InputKind, Done = x => { SixthFlow.Keep(x); Done(r, new(ScoreCheck.Points(x.Sim), x.Sim.Pauses > 0 ? 0 : x.Sim.Score, pad, x.Replay.ToBytes())); } }), false);
         else App.Go(new QuestionRun(title, QuizSet.Make(Learn.Lib, i), "", "choose", 40) { Board = BoardKey.Of(i, "mouse"), Match = m => Done(r, new(m, m, false, null)), GiveUp = Give }, false); board?.Refresh();
     }
     static void Done(int r, RoundDone d) { playing = false; if (P is { Closed: null } p) p.Result(r, d); else if (P?.Closed is { } why) { Problem = why; P = null; Router.Close(); } App.Open("friends"); board?.Refresh(); }
@@ -67,9 +68,9 @@ public static class Together
     {
         if (b == null) { App.Toast("This replay is no longer there."); return; } string who = P?.S.Seat(seat)?.Name ?? "Player"; var item = P?.Item(r); void Back() => App.Open("friends");
         // Played through once in the background first, so that a damaged replay never reaches the screen
-        App.Later<object>(() => { if (item == null) throw new InvalidDataException("This replay is no longer there."); var v = ScoreCheck.Round(b, item); if (!v.Ok) throw new InvalidDataException(v.Why == "" ? "The replay could not be played." : v.Why); return item.Aim != null ? ScoreCheck.ReadAim(b) : ScoreCheck.ReadEar(b); }, t =>
+        App.Later<object>(() => { if (item == null) throw new InvalidDataException("This replay is no longer there."); var v = ScoreCheck.Round(b, item); if (!v.Ok) throw new InvalidDataException(v.Why == "" ? "The replay could not be played." : v.Why); return item.Aim != null ? ScoreCheck.ReadAim(b) : item.Six != null ? ScoreCheck.ReadSixth(b) : ScoreCheck.ReadEar(b); }, t =>
         {
-            if (!t.IsCompletedSuccessfully) { App.Toast(t.Exception?.GetBaseException() is InvalidDataException e ? e.Message : "The replay could not be played."); return; } if (playing || App.Current is not FriendsScreen) return; if (t.Result is Replay a) App.Go(new ReplayScreen(a, null, -1, Back), false); else App.Go(new AudioReplayScreen((AudioReplay)t.Result, null, -1, Back), false); App.Toast($"{who}, round {r + 1}");
+            if (!t.IsCompletedSuccessfully) { App.Toast(t.Exception?.GetBaseException() is InvalidDataException e ? e.Message : "The replay could not be played."); return; } if (playing || App.Current is not FriendsScreen) return; if (t.Result is Replay a) App.Go(new ReplayScreen(a, null, -1, Back), false); else if (t.Result is Core.Sixth.SixthReplay x) App.Go(new SixthReplayScreen(x, null, -1, Back), false); else App.Go(new AudioReplayScreen((AudioReplay)t.Result, null, -1, Back), false); App.Toast($"{who}, round {r + 1}");
         });
     }
     /// <summary>Puts a drill on the list of the room, or of the next one.</summary>
@@ -112,7 +113,7 @@ public partial class LiveBoard : PanelContainer
     public override void _Process(double d) { if (App.Current != seen) Refresh(); }
     public void Refresh()
     {
-        seen = App.Current; this.Clear(); var quit = App.I.FindChildren("*", "Button", true, false).OfType<Button>().FirstOrDefault(b => b.Text == "Quit"); if (quit != null) quit.FocusNeighborBottom = ""; if (Together.P is not { Closed: null } p || seen is FriendsScreen or RoamScreen) { Visible = false; return; } bool run = Together.Playing && seen is (Runner or AudioRunner or QuestionRun); if (!run && (seen is Runner or AudioRunner or QuestionRun or ReplayScreen or AudioReplayScreen || quit?.IsVisibleInTree() != true) || run && (!Together.Friends.Me.Live || App.Store.Settings.Access.LowDistraction)) { Visible = false; return; } Visible = true; MouseFilter = run ? MouseFilterEnum.Ignore : MouseFilterEnum.Stop;
+        seen = App.Current; this.Clear(); var quit = App.I.FindChildren("*", "Button", true, false).OfType<Button>().FirstOrDefault(b => b.Text == "Quit"); if (quit != null) quit.FocusNeighborBottom = ""; if (Together.P is not { Closed: null } p || seen is FriendsScreen or RoamScreen) { Visible = false; return; } bool run = Together.Playing && seen is (Runner or AudioRunner or SixthRunner or QuestionRun); if (!run && (seen is Runner or AudioRunner or SixthRunner or QuestionRun or ReplayScreen or AudioReplayScreen or SixthReplayScreen || quit?.IsVisibleInTree() != true) || run && (!Together.Friends.Me.Live || App.Store.Settings.Access.LowDistraction)) { Visible = false; return; } Visible = true; MouseFilter = run ? MouseFilterEnum.Ignore : MouseFilterEnum.Stop;
         if (run) { var c = Ui.Col(4); foreach (var s in p.S.Seats.Where(s => s.Playing).OrderByDescending(s => s.Finished ? s.Points.LastOrDefault() : s.Live).ThenBy(s => s.N)) { double v = s.Finished ? s.Points.LastOrDefault() : s.Live; bool me = s.N == p.My; c.Add(Ui.Row(12, new ColorRect { Color = Together.Of(s), CustomMinimumSize = new(5, 20), SizeFlagsVertical = SizeFlags.ShrinkCenter, MouseFilter = MouseFilterEnum.Ignore }, Name_(s, me), Num(s.Of == 0 && !s.Finished ? "" : $"{v:0}", 44, me), Num(!s.Here ? "left" : s.Finished ? "done" : s.Of > 0 ? $"{s.Done} of {s.Of}" : "", 74, false))); } foreach (var n in c.FindChildren("*", "Control", true, false)) ((Control)n).MouseFilter = MouseFilterEnum.Ignore; c.MouseFilter = MouseFilterEnum.Ignore; AddChild(c); bool low = seen is QuestionRun; SetAnchorsAndOffsetsPreset(low ? LayoutPreset.BottomRight : LayoutPreset.TopRight, LayoutPresetMode.Minsize, 20); GrowHorizontal = GrowDirection.Begin; GrowVertical = low ? GrowDirection.Begin : GrowDirection.End; }
         else { var go = Ui.Button("Open the room", () => App.Open("friends")); AddChild(Ui.Row(16, Ui.Text($"In a room with {Fmt_(p)}", Ui.T.Body), go)); if (quit != null) quit.FocusNeighborBottom = quit.GetPathTo(go); SetAnchorsAndOffsetsPreset(LayoutPreset.BottomRight, LayoutPresetMode.Minsize, 20); GrowHorizontal = GrowDirection.Begin; GrowVertical = GrowDirection.Begin; }
     }

@@ -1,0 +1,59 @@
+#if DEBUG
+using System.Text;
+using Arcminute.Core;
+using Arcminute.Core.Audio;
+using Arcminute.Core.Learn;
+using Arcminute.Core.Maps;
+using Arcminute.Core.Sixth;
+using Godot;
+
+namespace Arcminute.Game;
+
+/// <summary>siegecov=part,file does one part (aim, ear, shared, links, maps, routines, optionally with a slice such as 0/3) and siegerep=file,to.md puts the parts together. Starts every Siege exercise in every way the app offers and notes the environment that really opens. Any other environment than a Siege map is a failure. Development builds only.</summary>
+public static class SiegeCover
+{
+    sealed record Row(string Source, string Id, string Env, string Place, bool Ok);
+    static readonly List<Row> rows = new(); static readonly Dictionary<string, double> took = new(); static int slice, part, of = 1;
+    /// <summary>The environment of what is on the screen now: a run about to start, or a page that shows its place.</summary>
+    static (string Env, string Place) Now() { string id = App.Current switch { Runner r => r.Drill, AudioRunner a => a.Drill, SixthRunner s => "six:" + s.Env, SiegePage p => p.Spot, SixthPage q => q.Spot, _ => "" }; if (id.StartsWith("six:")) return (id[4..], "circle of targets"); if (id.StartsWith("at:")) return (id[3..], "page"); var env = Catalogue.Find(id)?.Drill.Env ?? AudioDrills.Find(id)?.Map ?? ""; return (env, InSiege.Of(id)?.Name ?? id); }
+    static async System.Threading.Tasks.Task Try(string source, string id, Action go) { if (slice++ % of != part) return; ulong t0 = Time.GetTicksMsec(); Home(); string why = ""; try { go(); } catch (Exception e) { why = e.GetBaseException().Message; } await App.I.ToSignal(App.I.GetTree(), SceneTree.SignalName.ProcessFrame); var (env, at) = Now(); rows.Add(new(source, id, env == "" ? "none" : env, why != "" ? why : at, SiegeDrills.IsSiege(env))); took[source] = took.GetValueOrDefault(source) + (Time.GetTicksMsec() - t0) / 1000.0; }
+    static void Home() => App.Go(new Control(), false);
+
+    public static async System.Threading.Tasks.Task Run(string what)
+    {
+        var w = what.Split(','); string p0 = w[0], file = w[1]; if (w.Length > 2) { part = int.Parse(w[2].Split('/')[0]); of = int.Parse(w[2].Split('/')[1]); } rows.Clear(); var aim = Catalogue.Packs.First(p => p.Id == SiegeDrills.Game).Drills; var ear = AudioGames.Find(SiegeDrills.Game)!.Presets; var clock = System.Diagnostics.Stopwatch.StartNew();
+        if (p0 == "aim") foreach (var d in aim)
+        {
+            var q = d; RunSpec S(string v = "full") => App.Spec(q, Level.Standard, v); await Try("Aim library", d.Id, () => App.Play(S(), Home)); await Try("Direct link and search", d.Id, () => Links.Open("drill/" + q.Id)); await Try("Benchmark", d.Id, () => App.Play(App.Spec(q, Level.Standard, "full", MapEx.BenchSeed(q.Id)), Home, fixedPlace: true));
+            await Try("Playlist or warm-up", d.Id, () => Session.Start("t", new() { new(q.Id, Level.Beginner, "short", "Warm-up") }, false)); await Try("Practise this miss, old result", d.Id, () => App.Play(new RunSpec { Drill = q.Id, DrillV = q.V, Level = Level.Standard, Seed = 4, Source = S() }, Home));
+            await Try("Friends", d.Id, () => Item(DrillPicker.Make(new("aim", "", "aim", q.Id, q.Name, ""), 1, "short"))); await Try("Challenge file, old", d.Id, () => App.Play(S(), Home, "", "", null, null, null, false, true, fixedPlace: true)); await Try("Routine step", d.Id, () => RoutineRun.Start(new() { Id = "t", Name = "t", Items = { new() { Kind = "aim", Drill = q.Id, Level = "beginner", Variant = "short" } } }, Home));
+        }
+        if (p0 == "ear") foreach (var p in ear)
+        {
+            var q = p; await Try("Audio library", p.Full, () => AudioFlow.Play(q.Spec(App.NewSeed()), Home)); await Try("Direct link and search", p.Full, () => Links.Open("preset/" + q.Full)); await Try("Friends", p.Full, () => Item(DrillPicker.Make(new("ear", "", "ear", q.Full, q.Name, ""), 1, "short"))); await Try("Routine step", p.Full, () => RoutineRun.Start(new() { Id = "t", Name = "t", Items = { new() { Preset = q.Full, Drill = q.Drill } } }, Home));
+            await Try("Practise this sound, old result", p.Full, () => { var o = q.Spec(5); AudioFlow.Play(new AudioSpec { Drill = o.Drill, V = o.V, Level = o.Level, Mode = "repeat", Seed = 3, Source = o }, Home); });
+        }
+        // Shared exercises that the Siege section offers: they open on a Siege map there and stay as they were elsewhere.
+        if (p0 == "shared") { foreach (var k in SiegeDrills.Keys.Where(k => k != "sixth")) { string id = k[4..]; if (SiegeDrills.Owned(id)) continue; await Try("Siege section, shared exercise", id, () => Links.Open("siege/" + id)); if (k.StartsWith("aim:")) { var d = Catalogue.Find(id)!.Value.Drill; await Try("Siege warm-up with shared drills", id, () => Session.Start("t", new() { new(id, Level.Beginner, "short", "Warm-up"), new(aim[0].Id, Level.Beginner, "short", "Warm-up") }, false)); } }
+        foreach (var l in new[] { "beginner", "intermediate", "advanced", "expert" }) { var v = l; SixthSpec X() => new() { Level = v, Seconds = 30, Seed = App.NewSeed(), Game = SiegeDrills.Game }; await Try("Sixth Sense, " + l, "sixth", () => SixthFlow.Play(X(), Home, true)); await Try("Sixth Sense with friends, " + l, "sixth", () => { var x = X(); x.Env = SiegeDrills.Maps.First().Id; Item(Core.Friends.PlayItem.Of(Training.Placed(x)!)); }); }
+        await Try("Sixth Sense, link", "sixth", () => Links.Open("siege/sixth")); await Try("Sixth Sense, benchmark", "sixth", () => SixthFlow.Bench(Home)); }
+        // Links written into guides, operators, roles and strategies, and the ones search and the coach hand out.
+        if (p0 == "links") {
+        var lib = Learn.Lib; var links = new Dictionary<string, string>(); void Add(string from, string? l) { if (l != null && (l.StartsWith("drill/") || l.StartsWith("audio/") || l.StartsWith("preset/") || l.StartsWith("siege/"))) links.TryAdd(l, from); }
+        foreach (var (_, _, plan) in lib.Plans) foreach (var t in plan.Team) if (RoleKind.Get(t.Role, plan.Attack) is { } r) Add("Role, operator and strategy guides", Learn.Drill(r)?.Link); foreach (var g in Practice.Game(SiegeDrills.Game)?.Plans ?? new()) if (!string.IsNullOrEmpty(g.Link)) Add("In-game practice plans", Exercise.Of(g.Link, SiegeDrills.Game)?.Link); foreach (var goal in Improve.Goals) for (ulong s = 1; s <= 6; s++) foreach (var t in Improve.Plan(new() { Goal = goal.Id, Minutes = 60, Game = SiegeDrills.Game, Map = lib.Maps[0].Id, Site = lib.Maps[0].Sites[0].Id, Op = "ace", Seed = s }, App.Store.History, App.Audio.History, Learn.Shelf.Log, lib)) Add("Custom training and recommendations", t.Link);
+        foreach (var h in Learn.Index.All.Where(h => h.Link.StartsWith("drill/" + SiegeDrills.Game) || h.Link.StartsWith("preset/" + SiegeDrills.Game) || h.Link.StartsWith("siege/"))) Add("Search", h.Link); foreach (var (l, from) in links) if (!l.Contains("/map.")) { await Try(from, l, () => Links.Open(l)); if (App.Current is SiegePage or SixthPage) { var b = App.Current.FindChildren("*", "Button", true, false).OfType<Button>().FirstOrDefault(x => x.Text == "Play"); await Try(from + ", then Play", l, () => { Links.Open(l); App.Current!.FindChildren("*", "Button", true, false).OfType<Button>().First(x => x.Text == "Play").EmitSignal(BaseButton.SignalName.Pressed); }); } } }
+        if (p0 == "maps") foreach (var x in MapEx.All.Where(x => SiegeDrills.IsSiege(x.Env))) { var q = x; await Try("Map training", x.Id, () => q.Play(1, Home)); }
+        if (p0 == "routines") foreach (var r in Routines.Ready.Where(r => SiegeDrills.Together(r.Items.Where(i => i.Kind != "rest").Select(i => i.Preset != "" ? i.Preset : i.Drill)))) for (int i = 0; i < r.Items.Count; i++) { if (r.Items[i].Kind == "rest") continue; var c = Json.Clone(r); c.Items = c.Items.Skip(i).Concat(c.Items.Take(i)).ToList(); await Try("Ready-made routine: " + r.Name, c.Items[0].Preset != "" ? c.Items[0].Preset : c.Items[0].Drill, () => RoutineRun.Start(c, Home)); }
+        Home(); File.AppendAllLines(file, rows.Select(r => Json.Write(r))); int off = rows.Count(r => !r.Ok); foreach (var r in rows.Where(r => !r.Ok).Take(30)) GD.PrintErr($"FAIL siege {r.Source} | {r.Id} | {r.Env} {r.Place}"); GD.Print($"{(off == 0 ? "PASS" : "FAIL")} siege coverage {what}: {rows.Count} starts, {off} not on a Siege map, {clock.Elapsed.TotalSeconds:0} s. " + string.Join(", ", took.OrderByDescending(t => t.Value).Take(4).Select(t => $"{t.Key} {t.Value:0.0} s")));
+    }
+    public static void Report(string what)
+    {
+        var w = what.Split(','); string file = w[1]; rows.Clear(); foreach (var l in File.ReadAllLines(w[0])) if (l != "") rows.Add(Json.Parse<Row>(l)); var bad = rows.Where(r => !r.Ok).ToList(); var b2 = new StringBuilder(); b2.Append($"# Siege coverage\n\nWritten by a development build that starts every Siege exercise in every way the app offers and notes the environment that really opened. Anything else than a Siege map counts as a failure.\n\nStarts checked: {rows.Count}. On a Siege map: {rows.Count - bad.Count}. Elsewhere: {bad.Count}.\n\n");
+        b2.Append("## By way of starting\n\n| Started from | Exercises | Starts | Siege maps used | Elsewhere |\n|---|---|---|---|---|\n"); foreach (var g in rows.GroupBy(r => r.Source)) b2.Append($"| {g.Key} | {g.Select(r => r.Id).Distinct().Count()} | {g.Count()} | {string.Join(", ", g.Where(r => r.Ok).Select(r => r.Env).Distinct().Order())} | {g.Count(r => !r.Ok)} |\n");
+        b2.Append("\n## By exercise\n\nThe number of places on each map, and every way it was started.\n\n| Exercise | Kind | " + string.Join(" | ", SiegeDrills.Maps.Where(e => SiegeDrills.Doc(e.Id) != null).Select(e => e.Name)) + " | Started from |\n|---|---|" + string.Concat(SiegeDrills.Maps.Where(e => SiegeDrills.Doc(e.Id) != null).Select(_ => "---|")) + "---|\n"); foreach (var k in SiegeDrills.Keys) { string id = k == "sixth" ? k : k[4..]; var from = rows.Where(r => r.Ok && (r.Id == id || r.Id.EndsWith("/" + id))).Select(r => r.Source).Distinct().ToList(); b2.Append($"| {SiegeDrills.NameOf(k)} (`{id}`) | {(k == "sixth" ? "Combined" : k.StartsWith("aim:") ? "Aim" : "Listening")} | {string.Join(" | ", SiegeDrills.Maps.Where(e => SiegeDrills.Doc(e.Id) != null).Select(e => SiegeDrills.Areas(k, e.Id).Count))} | {string.Join(", ", from)} |\n"); }
+        b2.Append("\n## Left in the test range on purpose\n\nThese do not train anything. They measure, and need the same plain room every time, so they are not counted above.\n\n- The sensitivity test and the sensitivity study. With a Siege setup the test uses `r6siege.two_heights`, `r6siege.slit_hold` and `shared.crossing_rail`.\n- The preview while a setup is made.\n- The speed check.\n"); if (bad.Count > 0) { b2.Append("\n## Failures\n\n"); foreach (var r in bad) b2.Append($"- {r.Source}, {r.Id}: {r.Env} {r.Place}\n"); } if (file != "") File.WriteAllText(file, b2.ToString().Replace("\r", ""));
+        GD.Print($"{(bad.Count == 0 ? "PASS" : "FAIL")} siege coverage: {rows.Count} starts, {rows.Select(r => r.Id).Distinct().Count()} exercises and links, {bad.Count} not on a Siege map");
+    }
+    static void Item(Core.Friends.PlayItem? i) { if (i == null) throw new InvalidDataException("no item"); if (i.Problem(Learn.Lib) is { } p) throw new InvalidDataException(p); if (i.Aim != null) App.Go(new Runner(new() { Spec = i.Aim, Aim = App.Aim(App.Me()), Match = true, Leave = Home, Done = _ => { } }), false); else if (i.Ear != null) App.Go(new AudioRunner(new() { Spec = i.Ear, Aim = App.Aim(App.Me()), Sound = AudioFlow.Config(false), Match = true, Leave = Home, Done = _ => { } }), false); else App.Go(new SixthRunner(new() { Spec = i.Six!, Aim = App.Aim(App.Me()), Sound = AudioFlow.Config(false), Match = true, Leave = Home, Done = _ => { } }), false); }
+}
+#endif

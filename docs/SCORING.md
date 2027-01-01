@@ -26,6 +26,12 @@ The run score is 1000 times the average of the shooting rounds. If the drill has
 
 Rounds cut short by a pause, lost focus or a frame stall are not scored. They stay in the record with their reason and are shown as "not counted".
 
+## The score while you play
+
+Every drill shows its score at the top of the screen. Questions and matching show it beside their title, out of 100. It is the same score that is saved at the end, filling up as you play: each round adds its share once it is over. Aim drills fill up to 1000, listening drills to 100. While you follow a target, its share grows as you follow it and is marked as not final until the round ends. Listening benchmarks show that share only at the end of a round, because it would tell you whether you are aiming the right way. Only [Sixth Sense](SIXTH_SENSE.md) counts points without an upper limit and multiplies them by a streak.
+
+The score is hidden in the blind blocks of the sensitivity test, where knowing it could change the answer. Size, opacity, position and each part can be changed in Settings, Live score. Replays show the score of every moment.
+
 ## Fairness rules
 
 - **Order grace.** In drills with an order, a target that has just become valid cannot make a shot at another target "wrong" for 0.35 s. That covers reaction time.

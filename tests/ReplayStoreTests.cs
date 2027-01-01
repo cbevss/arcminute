@@ -48,14 +48,14 @@ public class ReplayStoreTests : IDisposable
     [Fact] public void ExercisesOnADeletedMapWaitForItAndTakeNothingElseWithThem()
     {
         var s = new Store(dir);
-        var e = Json.Clone(Arcminute.Core.Audio.EnvLibrary.Maps.First()); e.Id = "own-gone1"; Arcminute.Core.Audio.EnvLibrary.User.Add(e); try
+        var e = Json.Clone(Arcminute.Core.Audio.EnvLibrary.Maps.First()); e.Id = "own-gone1"; Arcminute.Core.Audio.EnvLibrary.Add(e); try
         {
             var a = Json.Clone(Catalogue.Packs.SelectMany(q => q.Drills).First(q => q.Env == null)); a.Id = "own.stay"; var b = Json.Clone(a); b.Id = "own.wait"; b.Env = "own-gone1"; s.SavePack(new() { Id = "my-maps", Name = "Mine", Drills = { a, b } }); Assert.Equal(2, Assert.Single(s.UserPacks()).Drills.Count);
-            Arcminute.Core.Audio.EnvLibrary.User.Remove(e); var p = Assert.Single(s.UserPacks()); Assert.Equal("own.stay", Assert.Single(p.Drills).Id); Assert.Equal(1, s.Away); Assert.Empty(s.Warnings);
+            Arcminute.Core.Audio.EnvLibrary.Remove(e.Id); var p = Assert.Single(s.UserPacks()); Assert.Equal("own.stay", Assert.Single(p.Drills).Id); Assert.Equal(1, s.Away); Assert.Empty(s.Warnings);
             var c = Json.Clone(a); c.Id = "own.new"; p.Drills.Add(c); s.SavePack(p); Assert.Equal(2, Assert.Single(s.UserPacks()).Drills.Count);
-            Arcminute.Core.Audio.EnvLibrary.User.Add(e); Assert.Equal(new[] { "own.new", "own.stay", "own.wait" }, Assert.Single(s.UserPacks()).Drills.Select(q => q.Id).OrderBy(q => q));
+            Arcminute.Core.Audio.EnvLibrary.Add(e); Assert.Equal(new[] { "own.new", "own.stay", "own.wait" }, Assert.Single(s.UserPacks()).Drills.Select(q => q.Id).OrderBy(q => q));
         }
-        finally { Arcminute.Core.Audio.EnvLibrary.User.Remove(e); }
+        finally { Arcminute.Core.Audio.EnvLibrary.Remove(e.Id); }
     }
     [Theory, InlineData("{\"id\":\"a\",\"name\":\"n\",\"script\":\"evil()\",\"drills\":[]}"), InlineData("{\"id\":\"../../x\",\"name\":\"n\",\"drills\":[]}"), InlineData("not json"), InlineData("{\"schema\":\"arcminute.pack/9\",\"id\":\"a\",\"name\":\"n\",\"drills\":[]}"), InlineData("{\"id\":\"a\",\"name\":\"n\",\"drills\":[{\"id\":\"d\",\"name\":\"n\",\"trains\":\"a\",\"cue\":\"a\",\"success\":\"a\",\"fail\":\"a\",\"why\":\"a\",\"waves\":[{\"t\":[{\"path\":{\"k\":\"C:/x.exe\"}}]}]}]}")]
     public void HostilePacksAreRejected(string text) => Assert.Throws<InvalidDataException>(() => Store.ParsePack(text));

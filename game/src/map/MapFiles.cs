@@ -12,10 +12,11 @@ public static class MapFiles
     public static string Folder => Path.Combine(App.Store.Root, "maps"); static string At(string id) => Path.Combine(Folder, id + OwnMap.Ext); static readonly UTF8Encoding U = new(false);
     public static void Load()
     {
-        Directory.CreateDirectory(Folder); foreach (var e in EnvLibrary.User) { EnvLibrary.Forget(e.Id); MapSounds.Forget(e.Id); } EnvLibrary.User.Clear(); foreach (var f in Directory.EnumerateFiles(Folder, "*" + OwnMap.Ext).OrderBy(f => f, StringComparer.Ordinal)) try { Put(Read(f)); } catch (Exception e) { App.Store.Warnings.Add($"{Path.GetFileName(f)}: {e.Message.Split('\n')[0]}"); }
+        Directory.CreateDirectory(Folder); foreach (var e in EnvLibrary.User) { EnvLibrary.Forget(e.Id); MapSounds.Forget(e.Id); SiegeDrills.Forget(e.Id); EnvLibrary.Remove(e.Id); } foreach (var f in Directory.EnumerateFiles(Folder, "*" + OwnMap.Ext).OrderBy(f => f, StringComparer.Ordinal)) try { Put(Read(f)); } catch (Exception e) { App.Store.Warnings.Add($"{Path.GetFileName(f)}: {e.Message.Split('\n')[0]}"); }
     }
     static OwnMap Read(string f) { if (new FileInfo(f).Length > OwnMap.MaxText) throw new InvalidDataException("This map file is too large."); return OwnMap.Parse(File.ReadAllText(f, U)); }
-    static void Put(OwnMap m) { EnvLibrary.Forget(m.Env.Id); MapSounds.Forget(m.Env.Id); EnvLibrary.User.RemoveAll(e => e.Id == m.Env.Id); if (m.Mesh() is { } t) EnvLibrary.AddMesh(m.Env.Id, t); EnvLibrary.User.Add(m.Env); }
+    static readonly object spots = new(); static string Spots(string id) => Path.Combine(Folder, id + ".places");
+    static void Put(OwnMap m) { EnvLibrary.Forget(m.Env.Id); MapSounds.Forget(m.Env.Id); SiegeDrills.Forget(m.Env.Id); if (m.Mesh() is { } t) EnvLibrary.AddMesh(m.Env.Id, t); EnvLibrary.Add(m.Env); SiegeDrills.Forget(m.Env.Id); SiegeDrills.Keep = d => { if (Mine(d.Env)) try { lock (spots) Store.WriteAtomic(Spots(d.Env), U.GetBytes(Json.Write(d))); } catch (Exception e) when (e is IOException or UnauthorizedAccessException) { } }; if (File.Exists(Spots(m.Env.Id)) && new FileInfo(Spots(m.Env.Id)).Length < 1 << 20) try { if (!SiegeDrills.Remember(Json.Parse<PlaceDoc>(File.ReadAllText(Spots(m.Env.Id), U)))) File.Delete(Spots(m.Env.Id)); } catch (Exception e) when (e is System.Text.Json.JsonException or InvalidDataException or IOException or UnauthorizedAccessException) { } }
     public static bool Mine(string id) => EnvLibrary.User.Any(e => e.Id == id);
     /// <summary>The stored file, with its model. An unsaved description can replace the one inside.</summary>
     public static OwnMap Get(string id) => Read(At(id));
@@ -30,7 +31,7 @@ public static class MapFiles
         int bad = 0; foreach (var p in App.UserPacks.Where(p => p.Drills.Any(d => d.Env == id)).ToList()) { var q = Json.Clone(p); foreach (var d in q.Drills.Where(d => d.Env == id)) { OwnMap.Rescale(d, f); d.V++; } try { App.Store.SavePack(q); } catch (Exception e) when (e is InvalidDataException or IOException or UnauthorizedAccessException) { bad += q.Drills.Count(d => d.Env == id); } }
         foreach (var s in App.Audio.Scenes().Where(s => s.Env == id)) { OwnMap.Rescale(s, f); try { App.Audio.SaveScene(s); } catch (Exception e) when (e is InvalidDataException or IOException or UnauthorizedAccessException) { bad++; } } Packs(); Learn.Reindex(); return bad;
     }
-    public static void Delete(string id) { File.Delete(At(id)); File.Delete(At(id) + ".bak"); EnvLibrary.User.RemoveAll(e => e.Id == id); EnvLibrary.Forget(id); MapSounds.Forget(id); Packs(); Learn.Reindex(); }
+    public static void Delete(string id) { File.Delete(At(id)); File.Delete(At(id) + ".bak"); File.Delete(Spots(id)); File.Delete(Spots(id) + ".bak"); EnvLibrary.Remove(id); EnvLibrary.Forget(id); MapSounds.Forget(id); SiegeDrills.Forget(id); Packs(); Learn.Reindex(); }
     /// <summary>Exercises on a map that is gone wait in their pack and come back with the map.</summary>
     static void Packs() => App.UserPacks = App.Store.UserPacks();
     /// <summary>Adds a map file from somebody else under a new id when that id is taken.</summary>

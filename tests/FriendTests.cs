@@ -4,6 +4,7 @@ using Arcminute.Core.Audio;
 using Arcminute.Core.Friends;
 using Arcminute.Core.Learn;
 using Arcminute.Core.Maps;
+using Arcminute.Core.Sixth;
 
 /// <summary>Leaderboards, rooms and the connection between friends. Everything here stays on the loopback address of this computer.</summary>
 public class FriendTests : IDisposable
@@ -150,5 +151,39 @@ public class FriendTests : IDisposable
         // A guest that speaks the protocol but sends nonsense is dropped, and the room goes on
         using var k2 = new TcpClient(); await k2.ConnectAsync(IPAddress.Loopback, h.Port); var w = await Wire.Join(k2.GetStream(), h.Invite.Secret, default); await w.Send(Wire.Pack(new() { K = "hello", Who = eve, Name = "Eve", App = "0.0.1/1/1" }), default); await Until(() => h.S.Seats.Count == 1, "version", h); var no = Read(w); await Until(() => no.IsCompleted, "refusal", h); Assert.Equal("no", (await no).K); static async Task<Msg> Read(Wire w) { w.Limit = Wire.MaxFrame; return (await w.Read(default)).M; }
         using var c = await In(fc); await Until(() => c.S.Seats.Count == 2, "still open", h, c); h.Set(new() { Mode = "walk", Map = EnvLibrary.Maps.First().Id }); string? map = null; c.Walked = m => map = m; Assert.Null(h.Start()); await Until(() => map != null, "walk", h, c); h.Walk(new() { Map = map!, X = 1, Z = 2, Room = "Hall" }); c.Walk(new() { Map = map!, X = 3, Mark = new[] { 1.0, 2, 3 } }); c.Walk(new() { X = 1e9 }); await Until(() => c.Steps.Count == 1 && h.Steps.ContainsKey(c.My), "steps", h, c); Assert.Equal(3, h.Steps[c.My].Step.X); Assert.Equal("Hall", c.Steps[h.My].Step.Room);
+    }
+
+    // ---- Sixth Sense and Siege maps ----
+    static SixthSpec Six(string env = "customs", string level = "intermediate", double secs = 30, ulong seed = 8, string move = "free") { var s = new SixthSpec { Env = env, Level = level, Seconds = secs, Seed = seed, Move = move }; var p = SiegeDrills.Areas("sixth", env, level)[0]; s.At = p.At; s.R = p.R; return s; }
+    [Fact] public void EverySixthSenseSettingHasItsOwnBoard()
+    {
+        var seen = new HashSet<string>(); foreach (var env in new[] { "customs", "rural" }) foreach (var l in SixthSetup.Levels) foreach (var t in SixthSpec.Lengths) foreach (var m in new[] { "free", "still" }) foreach (var i in new[] { "mouse", "pad" }) foreach (var rep in new[] { false, true }) { var s = Six(env, l.Id, t, 1, m); s.Repeat = rep; var k = BoardKey.Of(s, i)!; Assert.True(seen.Add(k.ToString())); Assert.Equal(k, BoardKey.Parse(k.ToString())); Assert.Equal(t, k.Seconds); Assert.True(k.Top >= t); }
+        var own = Six(); own.Level = "custom"; own.Own = new(); Assert.Null(BoardKey.Of(own, "mouse")); var focus = Six(); focus.Focus = 2; Assert.Null(BoardKey.Of(focus, "mouse")); foreach (var bad in new[] { "sixth~customs~1~intermediate~60~mouse", "sixth~customs~1~hard~60 free beep once~mouse", "sixth~customs~1~expert~4 free beep once~mouse", "sixth~customs~1~expert~60 fly beep once~mouse", "sixth~customs~1~expert~60 free horn once~mouse" }) Assert.Null(BoardKey.Parse(bad));
+    }
+    [Fact] public void ASixthSenseScoreIsCheckedFromItsRecording()
+    {
+        var spec = Six(); var rep = new SixthBot().Play(spec, Aim, 144, out var sim); var k = BoardKey.Of(spec, "mouse")!; var v = ScoreCheck.Board(rep.ToBytes(), k); Assert.True(v.Ok, v.Why); Assert.Equal(sim.Score, v.Score); Assert.InRange(v.Points, 1, 100); Assert.Equal(v, ScoreCheck.Round(rep.ToBytes(), PlayItem.Of(spec)));
+        foreach (var other in new[] { Six("rural"), Six(level: "expert"), Six(secs: 60), Six(move: "still") }) Assert.False(ScoreCheck.Board(rep.ToBytes(), BoardKey.Of(other, "mouse")!).Ok); Assert.False(ScoreCheck.Round(rep.ToBytes(), PlayItem.Of(Six(seed: 9))).Ok); rep.Score += 500; Assert.False(ScoreCheck.Board(rep.ToBytes(), k).Ok);
+        var i = PlayItem.Of(spec); Assert.Null(i.Problem(Lib)); Assert.Contains("Customs", i.Title(Lib)); var far = Json.Clone(i); far.Six!.Seconds = 1200; Assert.NotNull(far.Problem(Lib)); var wall = Json.Clone(i); wall.Six!.At = new double[] { 999, 0, 999, 0 }; Assert.NotNull(wall.Problem(Lib));
+    }
+    [Fact] public void ASixthSenseMatchKeepsTheWholeScore()
+    {
+        var (r, n) = Lobby(2, "race", 1); r.Set(new() { Mode = "race", Items = { PlayItem.Of(Six()) } }); foreach (var i in n) r.Ready(i, true); Assert.Null(r.Start(0)); r.Progress(n[0], 0, 10, 30, 41.5); Assert.Equal(41.5, r.S.Seat(n[0])!.Live); Assert.True(r.Result(n[0], 0, 80, 4338, false)); Assert.True(r.Result(n[1], 0, 20, 900, false)); Assert.Equal(4338, r.S.Seat(n[0])!.Scores[0]);
+        var (o, m) = Lobby(2, "race", 1); o.Start(0); o.Result(m[0], 0, 80, 4338, false); Assert.Equal(1000, o.S.Seat(m[0])!.Scores[0]);
+    }
+    [Fact] public void APausedSixthSenseRunIsWorthNothingInAMatch()
+    {
+        var spec = Six(secs: 15); var s = new SixthSim(spec, Aim); var rec = new AudioReplay.Recorder(); var rep = new SixthReplay { Spec = spec.Copy(), Aim = Aim, Events = rec.Events }; double t = 0; bool paused = false;
+        while (!s.Finished) { t += .01; if (!paused && t > 6) { paused = true; s.Push(rec.Add(new(t - .005, InKind.Interrupt, 1, 0), s.T)); } if (s.Phase == SixthPhase.Open && s.Cur!.T + .3 < t) { var d = s.Targets[s.Cur.Target] - s.Eye; s.Push(rec.Add(InEvent.Move(t - .008, Ang.Wrap(Ang.YawOf(d) - s.Yaw) / Aim.GainH, -(Ang.PitchOf(d) - s.Pitch) / Aim.GainV), s.T)); s.Push(rec.Add(InEvent.Down(t - .006, Btn.Fire), s.T)); s.Push(rec.Add(InEvent.Up(t - .004, Btn.Fire), s.T)); } s.Advance(t); }
+        // The last picture can fall on the same moment as the regular one.
+        rep.Length = t; rep.Score = s.Score; rep.Snaps.Add(SixthSim.Snap(s, t)); rep.Snaps.Add(SixthSim.Snap(s, t)); Assert.True(s.Score > 0); Assert.Equal(1, s.Pauses); Assert.Equal(0, ScoreCheck.Points(s)); var v = ScoreCheck.Round(rep.ToBytes(), PlayItem.Of(spec)); Assert.True(v.Ok, v.Why); Assert.Equal(0, v.Points); Assert.Equal(0, v.Score); Assert.False(ScoreCheck.Board(rep.ToBytes(), BoardKey.Of(spec, "mouse")!).Ok);
+    }
+    [Fact] public async Task FriendsPlaySixthSenseAndSiegeExercisesOnTheSameMap()
+    {
+        var fa = Friends("Ann"); var fb = Friends("Bob"); using var h = Open(fa); var t = Guest.Join(fb, () => Lib, h.Invite, new()); await Until(() => t.IsCompleted, "join", h); using var b = await t; var all = new Party[] { h, b }; await Until(() => all.All(p => p.S.Seats.Count == 2), "seats", all);
+        var two = SiegeDrills.Into(new RunSpec { Drill = "r6siege.two_heights", DrillV = Catalogue.Find("r6siege.two_heights")!.Value.Drill.V, Variant = "short", Seed = 2 }, SiegeDrills.Areas("aim:r6siege.two_heights", "rural")[0]); h.Set(new() { Mode = "race", Items = { PlayItem.Of(Six(secs: 15)), PlayItem.Of(two) } }); Assert.NotNull(h.Start()); await Until(() => b.S.Setup.Items.Count == 2, "setup", all); b.Ready(true); await Until(() => h.Blocked == null, "ready", all);
+        var played = new List<string>(); foreach (var p in all) p.Began = (i, r) => { int me = Array.IndexOf(all, p); lock (played) played.Add(i.Six != null ? $"{r} {i.Six.Env} {i.Six.Seed} {string.Join(",", i.Six.At)}" : $"{r} {i.Aim!.Drill} {i.Aim.Seed}"); if (i.Six != null) { var q = new SixthBot { Wrong = me * .4 }.Play(i.Six, Aim, 144, out var s); p.Result(r, new(me == 1 ? 100 : ScoreCheck.Points(s), s.Score, false, q.ToBytes())); } else { var (q, s) = Play(i.Aim!, (ulong)me + 3); p.Result(r, new(ScoreCheck.Points(s.Results, s.S), Scoring.Summarise(s.Results, s.S.Def).Score, false, q.ToBytes())); } };
+        Assert.Null(h.Start()); for (int r = 0; r < 2; r++) { int k = r; await Until(() => all.All(p => p.S.Round == k && p.S.Stage is Stage.Table or Stage.Over), "round " + r, all); if (r < 1) h.Next(); }
+        Assert.Equal(4, played.Count); Assert.Equal(2, played.Distinct().Count()); Assert.Contains(played, x => x.Contains("map.rural")); var bob = h.S.Seat(b.My)!; Assert.Equal(new[] { Seen.ByHost, Seen.ByHost }, bob.Checks); Assert.True(bob.Points[0] < h.S.Seat(h.My)!.Points[0]);
     }
 }

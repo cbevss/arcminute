@@ -3,31 +3,37 @@ using System.Text;
 using System.Text.Json.Serialization;
 using Arcminute.Core.Audio;
 using Arcminute.Core.Learn;
+using Arcminute.Core.Maps;
+using Arcminute.Core.Sixth;
 
 namespace Arcminute.Core.Friends;
 
 /// <summary>One thing everybody plays at the same time: an aim drill, an audio drill or a set of questions. The seed makes the layout the same on every computer.</summary>
 public sealed class PlayItem
 {
-    public RunSpec? Aim { get; set; } public AudioSpec? Ear { get; set; } /// <summary>The address of a set of questions: quiz/site, sense/site, sense/topic/name or callouts/map.</summary>
+    public RunSpec? Aim { get; set; } public AudioSpec? Ear { get; set; } /// <summary>A run of Sixth Sense. Place, sounds and their order are the same for everybody.</summary>
+    public SixthSpec? Six { get; set; } /// <summary>The address of a set of questions: quiz/site, sense/site, sense/topic/name or callouts/map.</summary>
     public string Quiz { get; set; } = ""; public ulong Seed { get; set; } public int N { get; set; } = 10; /// <summary>Tells whether two computers hold the same questions.</summary>
     public string Sum { get; set; } = "";
-    [JsonIgnore] public string Kind => Aim != null ? "aim" : Ear != null ? "ear" : "quiz";
+    [JsonIgnore] public string Kind => Aim != null ? "aim" : Ear != null ? "ear" : Six != null ? "sixth" : "quiz"; public static PlayItem Of(SixthSpec s) => new() { Six = s };
     public static PlayItem Of(RunSpec s) => new() { Aim = s }; public static PlayItem Of(AudioSpec s) { s = s.Copy(); s.Adaptive = false; s.Weights = null; s.Assisted = false; return new() { Ear = s }; }
     public static PlayItem Of(SiegeLibrary lib, string quiz, ulong seed, int n = 10) { var i = new PlayItem { Quiz = quiz, Seed = seed, N = n }; i.Sum = QuizSet.Sum(QuizSet.Make(lib, i)); return i; }
-    public PlayItem With(SiegeLibrary lib, ulong seed) { var i = Json.Clone(this); if (i.Aim != null) i.Aim.Seed = seed; else if (i.Ear != null) i.Ear.Seed = seed; else return Of(lib, Quiz, seed, N); return i; }
-    public string Title(SiegeLibrary lib) => Aim != null ? Aim.Custom?.Name ?? Catalogue.Find(Aim.Drill)?.Drill.Name ?? Aim.Drill : Ear != null ? Ear.Preset != "" ? AudioGames.Preset(Ear.Preset)?.Name ?? Ear.Title : Ear.Title : QuizSet.Title(lib, Quiz);
-    public string Detail => Aim != null ? $"Aim, {Aim.Level.ToString().ToLowerInvariant()}{(Aim.Variant == "short" ? ", short" : "")}{(Guns.Say(Aim.Kit) is { Length: > 0 } g ? ", " + g : "")}" : Ear != null ? $"Listening, {(Ear.Bench ? "benchmark" : AudioDrills.LevelName(Ear.Level).ToLowerInvariant())}{(Guns.Say(Ear.Kit) is { Length: > 0 } h ? ", " + h : "")}" : $"{N} questions";
+    public PlayItem With(SiegeLibrary lib, ulong seed) { var i = Json.Clone(this); if (i.Aim != null) i.Aim.Seed = seed; else if (i.Ear != null) i.Ear.Seed = seed; else if (i.Six != null) i.Six.Seed = seed; else return Of(lib, Quiz, seed, N); return i; }
+    /// <summary>Where a Siege exercise takes place, because its name alone does not say so.</summary>
+    string Map => (Aim?.Drill ?? Ear?.Drill) is { } id && SiegeDrills.KeyOfBuilt(id) != null && EnvLibrary.Find(id[4..id.IndexOf(SiegeDrills.Mark, StringComparison.Ordinal)]) is { } e ? ", " + e.Name : "";
+    public string Title(SiegeLibrary lib) => Name(lib) + Map; string Name(SiegeLibrary lib) => Six != null ? $"{SixthSpec.Title}, {EnvLibrary.Find(Six.Env)?.Name ?? Six.Env}" : Aim != null ? Aim.Custom?.Name ?? Catalogue.Find(Aim.Drill)?.Drill.Name ?? Aim.Drill : Ear != null ? Ear.Preset != "" ? AudioGames.Preset(Ear.Preset)?.Name ?? Ear.Title : Ear.Title : QuizSet.Title(lib, Quiz);
+    public string Detail => Six != null ? $"{SixthSetup.NameOf(Six.Level)}, {Six.Seconds:0} seconds{(Six.Free ? "" : ", stationary")}{(Guns.Say(Six.Kit) is { Length: > 0 } k ? ", " + k : "")}" : Aim != null ? $"Aim, {Aim.Level.ToString().ToLowerInvariant()}{(Aim.Variant == "short" ? ", short" : "")}{(Guns.Say(Aim.Kit) is { Length: > 0 } g ? ", " + g : "")}" : Ear != null ? $"Listening, {(Ear.Bench ? "benchmark" : AudioDrills.LevelName(Ear.Level).ToLowerInvariant())}{(Guns.Say(Ear.Kit) is { Length: > 0 } h ? ", " + h : "")}" : $"{N} questions";
     /// <summary>The length without waiting for it: nothing when it still has to be worked out.</summary>
-    public double? Known => Ear != null ? Routines.Known(Ear) : Seconds; /// <summary>Good enough for a time limit, and always at once.</summary>
+    public double? Known => Six != null ? Seconds : Ear != null ? Routines.Known(Ear) : Seconds; /// <summary>Good enough for a time limit, and always at once.</summary>
     public double Guess => Known ?? (Ear!.Trials > 0 ? Ear.Trials : Ear.Scene?.Rounds ?? Ear.Def?.Trials ?? 12) * 14;
-    public double Seconds => Aim != null ? Playlists.Seconds(Aim.Def, Aim.Variant, Aim.Level) : Ear != null ? Routines.Seconds(Ear) : N * 20;
+    public double Seconds => Six != null ? Six.Seconds + 3 : Aim != null ? Playlists.Seconds(Aim.Def, Aim.Variant, Aim.Level) : Ear != null ? Routines.Seconds(Ear) : N * 20;
     /// <summary>Why this cannot be played here, or nothing. Also the gate for whatever a host sends.</summary>
     public string? Problem(SiegeLibrary lib)
     {
         try
         {
-            if ((Aim != null ? 1 : 0) + (Ear != null ? 1 : 0) + (Quiz != "" ? 1 : 0) != 1) return "The drill is not valid."; if (Aim != null) { ScoreCheck.Safe(Aim); return null; }
+            if ((Aim != null ? 1 : 0) + (Ear != null ? 1 : 0) + (Six != null ? 1 : 0) + (Quiz != "" ? 1 : 0) != 1) return "The drill is not valid."; if ((Aim?.Drill ?? Ear?.Drill) is { } place && SiegeDrills.Strange(place)) return "This place on the map is not known here."; if (Aim != null) { ScoreCheck.Safe(Aim); return null; }
+            if (Six != null) { ScoreCheck.Safe(Six); return null; }
             if (Ear != null) { if (Ear.Source != null || Ear.Assisted || Ear.Adaptive || Ear.Weights != null || Ear.Answer is not ("aim" or "choice")) return "The listening drill is not set up for a match."; Ear.Validate(); if (Ear.Scene == null && !Ear.Bench && !AudioDrills.Levels.Any(l => l.Id == Ear.Level)) return "The listening drill has an unknown level."; if (Ear.Preset != "" && AudioGames.Preset(Ear.Preset) == null) return "The game preset is not installed here."; return null; }
             if (N is < 3 or > 30) return "The number of questions is not valid."; var q = QuizSet.Make(lib, this); return q.Count == 0 ? "These questions are not installed here." : QuizSet.Sum(q) != Sum ? "The Siege notes on this computer differ from the host's." : null;
         }
@@ -153,7 +159,7 @@ public sealed class MatchRoom
     /// <summary>A player's result for the round. With a replay to check, the round waits for the check before anything is decided.</summary>
     public bool Result(int n, int round, double points, double score, bool check, string why = "")
     {
-        if (S.Stage != Stage.Round || round != S.Round || S.Seat(n) is not { Playing: true, Finished: false } s) return false; Pad(s, round); s.Points.Add(double.IsFinite(points) ? Math.Round(Math.Clamp(points, 0, 100), 1) : 0); s.Scores.Add(double.IsFinite(score) ? Math.Clamp(score, 0, 1000) : 0); s.Checks.Add(Seen.No); s.Why.Add(FriendStore.Clean(why, 120)); s.Finished = true; s.Waiting = check; Dirty = true; return true;
+        if (S.Stage != Stage.Round || round != S.Round || S.Seat(n) is not { Playing: true, Finished: false } s) return false; Pad(s, round); s.Points.Add(double.IsFinite(points) ? Math.Round(Math.Clamp(points, 0, 100), 1) : 0); s.Scores.Add(double.IsFinite(score) ? Math.Clamp(score, 0, S.Now?.Six != null ? 1e6 : 1000) : 0); s.Checks.Add(Seen.No); s.Why.Add(FriendStore.Clean(why, 120)); s.Finished = true; s.Waiting = check; Dirty = true; return true;
     }
     static void Pad(Seat s, int round) { while (s.Points.Count < round) Zero(s, "Not there"); }
     /// <summary>What the check of a replay found. A score that was worked out again replaces the one that was sent. Once the round is decided nothing changes any more, so a score that turns out wrong then stays without the mark and says why.</summary>

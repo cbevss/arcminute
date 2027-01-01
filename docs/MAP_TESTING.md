@@ -2,8 +2,12 @@
 
 | Command | What it proves |
 |---|---|
-| `bash tests/run.sh` | All 512 tests, about 90 s |
-| `bash tests/open.sh` | A new player with no history can open every page, exercise and guide, and search finds them. Runs the real app, about 80 s |
+| `bash tests/run.sh` | All tests, a few minutes. `MapTests`, `MapSoundTests` and `OpenAccessTests` need a free computer or a run of their own |
+| `bash tests/siege.sh` | Starts every Siege exercise from every page, list and link that can start it, and fails if one opens anywhere but on a Siege map. Writes [SIEGE_COVERAGE.md](SIEGE_COVERAGE.md) |
+| `arcminute-tool places --part 1/8` | Plays the saved spots of every Siege drill again, in parts because it takes long |
+| `arcminute-tool siegedrills` | Makes the finished Siege aim drills again and compares them with the saved ones |
+| `arcminute-tool sixth` | Shows where the circle of Sixth Sense fits on each map |
+| `bash tests/open.sh` | A new player with no history can open every page, exercise and guide, and search finds them. Runs the real app, two to three minutes |
 | `arcminute-tool maps --write` | Measures every map and writes [MAP_VERIFICATION.md](MAP_VERIFICATION.md) |
 | `arcminute-tool mapdrills` | Rebuilds every aim exercise and plays it at each level on 8 layouts |
 | `arcminute-tool content --pack maps --seeds 20` | Plays the finished exercises on 20 layouts |
@@ -20,15 +24,18 @@
 - **Looks:** none of the three changes a block.
 - **Import:** damaged, oversized, compressed and hostile files are refused with a reason.
 
-## Last results, 31 December 2026
+## Last results, 1 January 2027, version 1.5.0
 
 | Check | Result |
 |---|---|
-| Tests | 512 of 512 |
+| Tests | 617 of 617 |
 | Open access | Passed |
+| Siege exercises on Siege maps | 366 starts, 366 on a Siege map |
+| Saved spots of Siege drills | 6 maps, every spot played again, no problems |
+| Finished Siege aim drills | 468, the same as the maps give |
 | Maps | 21, no errors, no warnings |
-| Aim exercises | 130 exercises, 7800 runs, no problems |
-| Listening and combined | 157 exercises, 1413 runs, no problems |
+| Aim exercises | 130 exercises, 3120 runs, no problems |
+| Listening and combined | 157 exercises, 471 runs, no problems |
 | Every aim drill in the app | 329 drills, 2961 runs, no problems |
 
 Found and fixed along the way: walkers could leave the edge of open maps, eight maps had places the sound network could not reach, and one round in each of three walking exercises was only just possible. Four listening exercises used too few ways through a building, and distant steps could be too quiet to hear.

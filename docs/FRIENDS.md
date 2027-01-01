@@ -19,7 +19,7 @@ A room holds eight players. Everybody needs the same version of Arcminute. Windo
 | Together | One goal for everybody's average |
 | Walk a map | Explore a building together, see each other and point at places with V |
 
-A match can mix aim drills, listening drills, exercises inside maps and questions, up to 12. You each play your own copy at the same time and see the others' scores live. There are no duels in which you shoot at each other.
+A match can mix aim drills, listening drills, Siege drills on a Siege map, [Sixth Sense](SIXTH_SENSE.md), exercises inside maps and questions, up to 12. You each play your own copy at the same time and see the others' scores live. There are no duels in which you shoot at each other.
 
 Everybody has one attempt. Leaving a drill early costs the rounds you did not play. When the first player is done, the others get enough time to finish. After a round, click a score to watch it again.
 

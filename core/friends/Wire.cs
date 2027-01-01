@@ -59,7 +59,7 @@ public static class Ident
 public sealed class Msg
 {
     /// <summary>Goes up whenever messages change.</summary>
-    public const int Proto = 1; public string K { get; set; } = ""; public int N { get; set; } public int Round { get; set; } public bool On { get; set; } public string Text { get; set; } = ""; public string Who { get; set; } = ""; public string Name { get; set; } = ""; public string App { get; set; } = ""; public int P { get; set; } public int Done { get; set; } public int Of { get; set; } public double Live { get; set; } public double Points { get; set; } public double Score { get; set; } public long Stamp { get; set; } public RoomState? State { get; set; } public PlayItem? Item { get; set; } public List<BoardEntry>? Scores { get; set; } public Step? Step { get; set; }
+    public const int Proto = 2; public string K { get; set; } = ""; public int N { get; set; } public int Round { get; set; } public bool On { get; set; } public string Text { get; set; } = ""; public string Who { get; set; } = ""; public string Name { get; set; } = ""; public string App { get; set; } = ""; public int P { get; set; } public int Done { get; set; } public int Of { get; set; } public double Live { get; set; } public double Points { get; set; } public double Score { get; set; } public long Stamp { get; set; } public RoomState? State { get; set; } public PlayItem? Item { get; set; } public List<BoardEntry>? Scores { get; set; } public Step? Step { get; set; }
 }
 
 /// <summary>

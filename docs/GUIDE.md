@@ -24,6 +24,16 @@ Open the setup file and choose Install. It needs no administrator rights. A newe
 - **Editors** build your own aim drills, audio drills, strategies and maps. Files are plain data and cannot run code, also when they come from others.
 - **Benchmarks** has a daily drill, challenge files for friends and head to head on one PC. Scores from files are marked as unverified.
 
+### The score while you play
+
+Every drill shows your score, accuracy, streak, the rounds left and your best so far. Settings, Live score changes the size, opacity and position of each part, or switches it off.
+
+### Siege drills
+
+Everything made for Siege takes place on a Siege map. Before you start you can choose a random map, the last one, your favourite, or one map with its floor and area. The choice is kept for each drill. If an area does not suit a drill, you get another area of the same map, and if the whole map does not, you can pick another Siege map. Playlists and routines can change the map after every drill. The drills for every game stay as they were outside the Siege pages.
+
+Results from before this change stay in your history under "Before it moved to Siege maps". They are not compared with new ones, because the places are different.
+
 ## Guns and sights
 
 - Before each drill you choose the gun, the sight, the barrel and the grip. Each drill remembers its choice. A drill you have not played yet starts with the last gun you used and with its own sight.

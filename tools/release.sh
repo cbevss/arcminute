@@ -9,7 +9,7 @@ export UseSharedCompilation=false MSBUILDDISABLENODEREUSE=1
 rm -rf dist; mkdir -p "$O"
 "$G" --headless --path game --export-release Windows "$(cygpath -w "$PWD/$O/Arcminute.exe")" > dist/export.log 2>&1 || { tail -20 dist/export.log; exit 1; }
 [ -f "$O/Arcminute.exe" ] && ls "$O"/data_*/Arcminute.dll > /dev/null || { echo "Export failed"; tail -20 dist/export.log; exit 1; }
-cp NOTICES.md LICENSE "$O/"; cp docs/GUIDE.md "$O/Player guide.md"; mkdir -p "$O/docs"; cp docs/{SCORING,ALGORITHM,STUDY,INPUT,COVERAGE,AUDIO_TRAINING,AUDIO_BENCHMARKS,AUDIO_ASSETS,MAP_TRAINING,MAP_EDITOR,MAP_FORMAT,SIEGE_ACADEMY,STRATEGY_SOURCES,PERFORMANCE}.md "$O/docs/"
+cp NOTICES.md LICENSE "$O/"; cp docs/GUIDE.md "$O/Player guide.md"; mkdir -p "$O/docs"; cp docs/{SCORING,SIXTH_SENSE,SIEGE_COVERAGE,ALGORITHM,STUDY,INPUT,COVERAGE,AUDIO_TRAINING,AUDIO_BENCHMARKS,AUDIO_ASSETS,MAP_TRAINING,MAP_EDITOR,MAP_FORMAT,SIEGE_ACADEMY,STRATEGY_SOURCES,PERFORMANCE}.md "$O/docs/"
 # Development steps must not be in the release assembly.
 if python tools/has_dev_code.py "$O"/data_*/Arcminute.dll; then echo "Development code is in the release build"; exit 1; fi
 

@@ -1,8 +1,8 @@
 {
  "schema": "arcminute.checklist/1",
- "about": "State of every requirement of the map training and Siege expansion, and of what was added after it. Section numbers follow the brief.",
- "version": "1.2.0",
- "updated": "2026-12-31",
+ "about": "State of every requirement of the map training and Siege expansion, and of what was added after it. Section numbers follow the brief. Sections X1 to X24 belong to the brief on Sixth Sense, live scoring and Siege maps.",
+ "version": "1.5.0",
+ "updated": "2027-01-01",
  "season": "Y11S4 Operation Vital Signal",
  "statuses": {
   "done": "Built and checked by tests or on screen",
@@ -494,9 +494,73 @@
    "gaps": [
     "No worldwide leaderboard. It would need a server and accounts."
    ]
+  },
+  {
+   "section": "X1-X13",
+   "title": "Sixth Sense",
+   "status": "done",
+   "done": "Six targets round the player, one sounds. Score with speed, precision and streak, penalties in time, four levels and custom rules, free or stationary, single or repeating sound. Runs in a training ring or on a Siege map.",
+   "where": [
+    "core/sixth",
+    "game/src/sixth",
+    "tests/SixthTests.cs",
+    "docs/SIXTH_SENSE.md"
+   ],
+   "gaps": [
+    "The reference image of the brief was not supplied. The layout follows its written angles.",
+    "Nobody has played it with headphones. Points, levels and loudness come from the brief and scripted players."
+   ]
+  },
+  {
+   "section": "X14-X17",
+   "title": "Live score in every drill",
+   "status": "done",
+   "done": "One display for aim, listening, combined, map, benchmark, custom and friend runs, and a line for questions and matching. It ends on the saved score. Parts can be moved, resized, faded or hidden.",
+   "where": [
+    "core/Live.cs",
+    "game/src/ScoreHud.cs",
+    "tests/LiveTests.cs"
+   ],
+   "gaps": [
+    "Listening benchmarks show a tracking round only when it is over, and the blind blocks of the sensitivity test show nothing, on purpose."
+   ]
+  },
+  {
+   "section": "X18-X22",
+   "title": "Siege drills on Siege maps",
+   "status": "done",
+   "done": "Every Siege aim drill, listening drill, shared drill opened from a Siege page, Academy link, routine, daily drill and friend match resolves through one place to a checked spot on a Siege map. Map, floor and area can be chosen and are kept for each drill.",
+   "where": [
+    "core/map/SiegeDrills.cs",
+    "game/src/map/InSiege.cs",
+    "game/src/map/SiegePage.cs",
+    "data/places",
+    "data/siegedrills",
+    "tests/SiegeTests.cs",
+    "tests/siege.sh",
+    "docs/SIEGE_COVERAGE.md"
+   ],
+   "gaps": [
+    "The sensitivity test, the performance check and the preview in the setup stay on the plain range."
+   ]
+  },
+  {
+   "section": "X23-X24",
+   "title": "Results, replays and friends for Sixth Sense",
+   "status": "done",
+   "done": "Own results page with a chart of six directions and practice for one of them, replay with every sound, leaderboards, and rooms where the host plays each recording again.",
+   "where": [
+    "game/src/sixth",
+    "core/friends",
+    "tests/FriendTests.cs"
+   ],
+   "gaps": [
+    "Not tried between two computers."
+   ]
   }
  ],
  "needsPeople": [
+  "Play Sixth Sense with headphones and say whether points, levels and sounds feel right",
   "Play the map exercises and adjust the levels",
   "Listen in the maps with headphones",
   "Try the microphone page",

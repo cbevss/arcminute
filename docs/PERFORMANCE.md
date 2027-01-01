@@ -63,6 +63,22 @@ Two Heights on the aim range, both release builds run in turns, three rounds of 
 
 Both swing by about the same amount, so the swing comes from the computer or the window and not from this version. No clear slowdown was found. The 1594 FPS in the 1.0.0 report came from one of the fast runs.
 
+## Live score and Sixth Sense
+
+Version 1.5.0, 1 January 2027, same computer, measured without a picture while other programs were busy. A microsecond is a thousandth of a millisecond.
+
+| | Time |
+|---|---:|
+| One look at the running score, aim drill | 0.17 to 0.23 microseconds |
+| One look at the running score, Sixth Sense | 0.04 to 0.07 microseconds |
+| Sixth Sense rules, movement and the scripted player, for one picture | 0.5 to 11 microseconds |
+
+A look at the score leaves nothing behind for the memory to clean up, which a test checks. The display draws again only when something on it changes.
+
+The same scripted minute of Sixth Sense gives the same score, 17,999 points, at 60, 120, 144, 165, 240, 360 and 500 pictures a second.
+
+Frame times with the new display on screen have not been measured yet.
+
 ## Loading
 
 Development build with optimised code, on the same computer.
@@ -72,6 +88,8 @@ Development build with optimised code, on the same computer.
 | Opening a map page for the first time | up to 1272 ms | up to 109 ms |
 | Audio Training for the first time | 1167 ms | 64 ms |
 | First listening routine | 958 ms | 32 ms |
+| First page of a Siege drill, 1.5.0 | up to 2825 ms | up to 359 ms |
+| Leaderboards for the first time, 1.5.0 | 8 to 11 s on a busy computer | 0.3 to 0.6 s |
 
 Drawing a large map for the first time takes one to two seconds. The exercise shows "Preparing the map" during that time and the window keeps responding.
 

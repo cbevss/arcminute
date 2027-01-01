@@ -8,7 +8,8 @@ public sealed class RunRequest
 {
     public required RunSpec Spec; public required AimSettings Aim; public string Title = "", Note = "", Go = "Click to start"; public bool Blind, Retry; /// <summary>Played against friends: one attempt, and the others go on while this player pauses.</summary>
     public bool Match; /// <summary>The gun and sight belong to what was agreed, so they cannot be changed.</summary>
-    public bool FixedKit; public Replay? Ghost; public required Action<RunResult> Done; public required Action Leave; public string LeaveText = "Leave drill"; public string InputKind = "mouse"; public bool AutoStart;
+    public bool FixedKit; /// <summary>Where on a Siege map it takes place, and what happens when the player picks another place. Nothing when the place is fixed.</summary>
+    public Core.Maps.Area? Place; public Action<Core.Maps.Area?>? Moved; public Replay? Ghost; public required Action<RunResult> Done; public required Action Leave; public string LeaveText = "Leave drill"; public string InputKind = "mouse"; public bool AutoStart;
 }
 public sealed class RunResult { public required Scenario S; public required List<OppResult> Results; public required RunSummary Summary; public required Replay Replay; public required double Seconds; public required FrameLog Frames; public required RunRequest Request; public long InputSeen, InputLost; public int Late; }
 
@@ -26,10 +27,11 @@ public sealed class FrameLog
 /// </summary>
 public partial class Runner : Control
 {
-    enum St { Ready, Lead, Load, Run, Pause, Over } St st = St.Ready; readonly RunRequest q; Scenario s = null!; Sim sim = null!; Replay.Recorder rec = null!; Replay rep = null!; readonly RangeBox box; readonly Hud hud = new(); readonly RawMouse? raw; readonly bool useRaw; readonly bool swap = RawMouse.Swapped; readonly FrameLog log = new();
+    public string Drill => (q.Spec.Source ?? q.Spec).Drill;
+    enum St { Ready, Lead, Load, Run, Pause, Over } St st = St.Ready; readonly RunRequest q; Scenario s = null!; Sim sim = null!; Replay.Recorder rec = null!; Replay rep = null!; readonly RangeBox box; readonly Hud hud = new(); readonly ScoreHud score; readonly RawMouse? raw; readonly bool useRaw; readonly bool swap = RawMouse.Swapped; readonly FrameLog log = new();
     long t0; double pausedAt, advanced, lastSnap, overAt; long lastQpc; readonly List<InEvent> pend = new(256); Control? sheet; readonly bool[] toggled = new bool[16]; readonly InputSettings inp = App.Store.Settings.Input; long seen0, lost0; float lx, ly, mx, my; Callable post; bool hooked; Playback? ghost;
     static readonly double F = Stopwatch.Frequency;
-    public Runner(RunRequest r) { q = r; SetAnchorsPreset(LayoutPreset.FullRect); MouseFilter = MouseFilterEnum.Ignore; box = new(); box.View.Soon = true; box.SetAnchorsPreset(LayoutPreset.FullRect); hud.SetAnchorsPreset(LayoutPreset.FullRect); hud.Box = box; AddChild(box); AddChild(hud); raw = App.Raw; useRaw = inp.Backend == "raw" && raw != null && q.InputKind == "mouse"; if (q.Ghost != null && !q.Blind) try { ghost = new Playback(q.Ghost); } catch (InvalidDataException) { } }
+    public Runner(RunRequest r) { q = r; SetAnchorsPreset(LayoutPreset.FullRect); MouseFilter = MouseFilterEnum.Ignore; box = new(); box.View.Soon = true; box.SetAnchorsPreset(LayoutPreset.FullRect); hud.SetAnchorsPreset(LayoutPreset.FullRect); hud.Box = box; AddChild(box); AddChild(hud); score = new(() => box.Image); AddChild(score); hud.Plain = q.Blind || !App.Store.Settings.Hud.On || !App.Store.Settings.Hud.Feedback; raw = App.Raw; useRaw = inp.Backend == "raw" && raw != null && q.InputKind == "mouse"; if (q.Ghost != null && !q.Blind) try { ghost = new Playback(q.Ghost); } catch (InvalidDataException) { } }
     /// <summary>A retry can switch to the mirrored building, so every building of the run has to be ready before it starts.</summary>
     List<Core.Audio.EnvInst> places = new(); bool Waiting => box.View.Waiting | places.Any(e => RoomMesh.Soon(e) == null);
     double Now(long qpc) => (qpc - t0) / F; /// <summary>How far the run is, and the average so far out of 100.</summary>
@@ -40,14 +42,14 @@ public partial class Runner : Control
 #if DEBUG
         pilot = null;
 #endif
-        s = q.Spec.Build(); places = s.Opps.Select(o => o.Env).OfType<Core.Audio.EnvInst>().Distinct().ToList(); foreach (var e in places) RoomMesh.Start(e); sim = new Sim(s, q.Aim); rec = new(); rep = new() { Spec = q.Spec, Aim = q.Aim, When = DateTime.UtcNow.ToString("o"), Events = rec.Events }; hud.Sim = sim; hud.HitAt = hud.WrongAt = hud.BlockAt = hud.EarlyAt = -9; box.View.Load(s); advanced = 0; lastSnap = 0; pausedAt = 0; pend.Clear(); Array.Clear(toggled); lx = ly = mx = my = 0; hud.Now = 0; box.View.Draw(sim, 0); hud.QueueRedraw(); }
+        s = q.Spec.Build(); places = s.Opps.Select(o => o.Env).OfType<Core.Audio.EnvInst>().Distinct().ToList(); foreach (var e in places) RoomMesh.Start(e); sim = new Sim(s, q.Aim); rec = new(); rep = new() { Spec = q.Spec, Aim = q.Aim, When = DateTime.UtcNow.ToString("o"), Events = rec.Events }; hud.Sim = sim; hud.HitAt = hud.WrongAt = hud.BlockAt = hud.EarlyAt = -9; box.View.Load(s); score.Watch(q.Blind ? null : new AimLive(sim) { Best = App.Best(q.Spec, s, q.InputKind) }); advanced = 0; lastSnap = 0; pausedAt = 0; pend.Clear(); Array.Clear(toggled); lx = ly = mx = my = 0; hud.Now = 0; box.View.Draw(sim, 0); hud.QueueRedraw(); }
     void Sheet(Control? c) { sheet?.QueueFree(); sheet = c; if (c != null) { c.SetAnchorsPreset(LayoutPreset.FullRect); AddChild(c); } }
 
     void Ready_()
     {
-        st = St.Ready; Input.MouseMode = Input.MouseModeEnum.Visible; var d = s.Def; var c = Ui.Col(18, Ui.Text(q.Title != "" ? q.Title : d.Name, Ui.T.Title)); if (q.Note != "") c.Add(Ui.Text(q.Note, Ui.T.Lead, Look.Muted, true, 760)); c.Add(Ui.Text(d.Cue, Ui.T.Lead, null, true, 760)); var keys = Keys(d); if (keys != "") c.Add(Ui.Text(keys, Ui.T.Body, Look.Muted, true, 760)); if (d.Approx != null) c.Add(Ui.Text("Simplified: " + d.Approx, Ui.T.Small, Look.Muted, true, 760)); if (d.Task.Gate != null) c.Add(Ui.Text("Aim inside the white circle to begin each round.", Ui.T.Body, Look.Muted));
+        st = St.Ready; score.Visible = false; Input.MouseMode = Input.MouseModeEnum.Visible; var d = s.Def; var c = Ui.Col(18, Ui.Text(q.Title != "" ? q.Title : d.Name, Ui.T.Title)); if (q.Note != "") c.Add(Ui.Text(q.Note, Ui.T.Lead, Look.Muted, true, 760)); c.Add(Ui.Text(d.Cue, Ui.T.Lead, null, true, 760)); var keys = Keys(d); if (keys != "") c.Add(Ui.Text(keys, Ui.T.Body, Look.Muted, true, 760)); if (d.Approx != null) c.Add(Ui.Text("Simplified: " + d.Approx, Ui.T.Small, Look.Muted, true, 760)); if (d.Task.Gate != null) c.Add(Ui.Text("Aim inside the white circle to begin each round.", Ui.T.Body, Look.Muted));
         if (!q.Blind) { if (q.Match || q.Retry || q.FixedKit) { if (Guns.Say(q.Spec.Kit) is { Length: > 0 } held) c.Add(Ui.Text(held, Ui.T.Body)); } else c.Add(Loadout.Row(d, Picked(), k => { Loadout.Keep(d.Base ?? d, k); q.Spec = q.Spec.With(Loadout.For(d, k)); Build(); Ready_(); })); }
-        c.Add(Ui.Gap(0, 8), Ui.Row(14, Ui.Button(q.Go, Begin, "Primary"), Ui.Button(q.LeaveText, Exit, "Outline"))); Sheet(Veil(c)); Focus(c);
+        if (q.Place is { } at) c.Add(q.Moved != null && !q.Match && !q.Blind ? InSiege.Row(at.Key, at, q.Moved) : Ui.Text(InSiege.Say(at), Ui.T.Body)); c.Add(Ui.Gap(0, 8), Ui.Row(14, Ui.Button(q.Go, Begin, "Primary"), Ui.Button(q.LeaveText, Exit, "Outline"))); Sheet(q.Place != null ? InSiege.Veil(c, q.Place) : Veil(c)); Focus(c);
     }
     /// <summary>What this run holds, which can differ from the last choice when an earlier run is repeated.</summary>
     GunPick Picked() => Loadout.Held(q.Spec.Kit, Loadout.Pick(s.Def.Base ?? s.Def));
@@ -65,7 +67,7 @@ public partial class Runner : Control
 
     void Begin()
     {
-        if (st == St.Over || sim.Finished) Build(); if (Waiting) { st = St.Load; Quiet(); Sheet(Veil(Ui.Col(8, Ui.Text("Preparing the map", Ui.T.Head)), .5f)); return; } Sheet(null); Capture(); long now = Stopwatch.GetTimestamp(); t0 = now - (long)(pausedAt * F); lastQpc = now; st = St.Run; if (pausedAt == 0) { log.Reset(); seen0 = raw?.Received ?? 0; lost0 = raw?.Dropped ?? 0; } GC.Collect(0);
+        if (st == St.Over || sim.Finished) Build(); if (Waiting) { st = St.Load; Quiet(); Sheet(Veil(Ui.Col(8, Ui.Text("Preparing the map", Ui.T.Head)), .5f)); return; } Sheet(null); score.Visible = true; Capture(); long now = Stopwatch.GetTimestamp(); t0 = now - (long)(pausedAt * F); lastQpc = now; st = St.Run; if (pausedAt == 0) { log.Reset(); seen0 = raw?.Received ?? 0; lost0 = raw?.Dropped ?? 0; } GC.Collect(0);
     }
     void Capture() { Input.UseAccumulatedInput = false; Quiet(); if (useRaw && !Piloted && !raw!.Start()) App.Toast(raw.Error + " Using the engine's mouse input instead."); if (!hooked) { post = Callable.From(OnDrawn); RenderingServer.Singleton.Connect(RenderingServer.SignalName.FramePostDraw, post); hooked = true; } }
     void Release() { raw?.Stop(); Input.MouseMode = Input.MouseModeEnum.Visible; if (hooked) { RenderingServer.Singleton.Disconnect(RenderingServer.SignalName.FramePostDraw, post); hooked = false; } }
@@ -132,7 +134,7 @@ public partial class Runner : Control
 #endif
         // Both sources are already in time order. The merge sort is only needed when they overlap inside a frame.
         if (pend.Count > 1) Insertion(); for (int i = 0; i < pend.Count; i++) Send(pend[i]); pend.Clear(); if (t < advanced) t = advanced; sim.Advance(t); advanced = t; if (t - lastSnap >= Replay.SnapEvery) { rep.Snaps.Add(Replay.Snap(sim, t)); lastSnap = t; }
-        Effects(t); box.View.Draw(sim, t); if (ghost != null) Ghost(t); hud.Now = t; hud.QueueRedraw(); if (sim.Finished) { log.End(); rep.Length = t; rep.Snaps.Add(Replay.Snap(sim, t)); st = St.Over; overAt = Time.GetTicksUsec() / 1e6; Release(); if (!Piloted) Input.MouseMode = Input.MouseModeEnum.Hidden; Sfx.Effect("finish"); }
+        Effects(t); box.View.Draw(sim, t); if (ghost != null) Ghost(t); hud.Now = t; hud.QueueRedraw(); score.Step(t); if (sim.Finished) { log.End(); rep.Length = t; if (lastSnap < t) rep.Snaps.Add(Replay.Snap(sim, t)); st = St.Over; overAt = Time.GetTicksUsec() / 1e6; Release(); if (!Piloted) Input.MouseMode = Input.MouseModeEnum.Hidden; Sfx.Effect("finish"); }
     }
 #if DEBUG
     Bot? pilot;

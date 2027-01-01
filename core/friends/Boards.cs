@@ -2,38 +2,45 @@ using System.Globalization;
 using System.Text;
 using System.Text.Json;
 using Arcminute.Core.Audio;
+using Arcminute.Core.Sixth;
 
 namespace Arcminute.Core.Friends;
 
 /// <summary>
 /// Which leaderboard a score belongs to. Scores only share a board when the drill, its version, the level, the length or way of answering and the input type are the same.
-/// Kind is aim, ear or quiz. Id is a drill, a game preset such as cs2/dust, or the address of a set of questions.
+/// Kind is aim, ear, sixth or quiz. Id is a drill, a game preset such as cs2/dust, the environment of a Sixth Sense run, or the address of a set of questions.
 /// </summary>
 public sealed record BoardKey(string Kind, string Id, int V, string Level, string Way, string Input)
 {
     public override string ToString() => string.Join('~', Kind, Id, V.ToString(CultureInfo.InvariantCulture), Level, Way, Input);
-    public double Top => Kind == "aim" ? 1000 : 100;
-    static bool Word(string s, int n) => s.Length <= n && s.All(c => char.IsAsciiLetterOrDigit(c) || c is '.' or '_' or '-' or ':' or '/' or ' ');
+    /// <summary>The highest score a board can hold. In Sixth Sense a new sound comes at most once a second, so the time sets the limit.</summary>
+    public double Top => Kind == "aim" ? 1000 : Kind == "sixth" ? Seconds * SixthScoring.Current.Most : 100;
+    static bool Word(string s, int n) => s.Length <= n && s.All(c => char.IsAsciiLetterOrDigit(c) || c is '.' or '_' or '-' or ':' or '/' or ' ' or '@');
     public static BoardKey? Parse(string? s)
     {
         var p = s?.Split('~'); if (p is not { Length: 6 } || s!.Length > 200 || !p.All(x => Word(x, 100)) || p[1] == "" || !int.TryParse(p[2], NumberStyles.None, CultureInfo.InvariantCulture, out int v)) return null;
-        bool ok = p[0] switch { "aim" => Enum.TryParse<Level>(p[3], out var l) && Enum.IsDefined(l) && l.ToString() == p[3] && AimWay(p[4]), "ear" => p[4].Split(' ') is [("aim" or "choice"), ("fixed" or "adaptive" or "benchmark")] || p[4].Split(' ') is [("aim" or "choice"), ("fixed" or "adaptive"), var g] && Guns.Find(g) != null, "quiz" => p[3] == "" && p[4].Length <= 12, _ => false };
+        bool ok = p[0] switch { "aim" => Enum.TryParse<Level>(p[3], out var l) && Enum.IsDefined(l) && l.ToString() == p[3] && AimWay(p[4]), "ear" => p[4].Split(' ') is [("aim" or "choice"), ("fixed" or "adaptive" or "benchmark")] || p[4].Split(' ') is [("aim" or "choice"), ("fixed" or "adaptive"), var g] && Guns.Find(g) != null, "quiz" => p[3] == "" && p[4].Length <= 12, "sixth" => SixthSetup.Of(p[3]) != null && SixthWay(p[4]), _ => false };
         return ok && (p[0] == "quiz" ? p[5] == "" : p[5] is "mouse" or "pad") ? new(p[0], p[1], v, p[3], p[4], p[5]) : null;
     }
     /// <summary>Full or short, then the gun when it is not the drill's own. Another gun is another task, so it has its own leaderboard.</summary>
     static bool AimWay(string w) => w.Split(' ') is ["full" or "short"] || w.Split(' ') is ["full" or "short", var g] && Guns.Find(g) != null;
-    public static string WayOf(string variant, string gun) => gun == "" ? variant : $"{variant} {gun}"; public string Variant => Way.Split(' ')[0]; public string Gun => Way.Split(' ') is var w && Kind == "aim" && w.Length > 1 ? w[1] : Kind == "ear" && w.Length > 2 ? w[2] : "";
+    public static string WayOf(string variant, string gun) => gun == "" ? variant : $"{variant} {gun}"; public string Variant => Way.Split(' ')[0]; public string Gun => Way.Split(' ') is var w && Kind == "aim" && w.Length > 1 ? w[1] : Kind == "ear" && w.Length > 2 ? w[2] : Kind == "sixth" && w.Length > 4 ? w[4] : "";
+    /// <summary>Seconds, movement, sound, whether it repeats, then the gun when one was chosen.</summary>
+    static bool SixthWay(string w) { var p = w.Split(' '); return p.Length is 4 or 5 && int.TryParse(p[0], NumberStyles.None, CultureInfo.InvariantCulture, out int s) && s is >= 5 and <= 1800 && p[1] is "free" or "still" && (p[2].StartsWith("custom:") ? SixthCue.Allowed(p[2][7..]) : p[2] != "custom" && SixthCue.Known(p[2])) && p[3] is "once" or "repeat" && (p.Length == 4 || Guns.Find(p[4]) != null); }
+    public int Seconds => Kind == "sixth" && int.TryParse(Way.Split(' ')[0], out int s) ? s : 0;
+    /// <summary>The board of a Sixth Sense run. Custom rules, practice for one direction and odd lengths have none.</summary>
+    public static BoardKey? Of(SixthSpec s, string input) => s.Kind != "standard" || s.Seconds % 1 != 0 ? null : new("sixth", s.Env, s.V, s.Level, $"{s.Seconds:0} {s.Move} {s.Cue}{(s.Cue == "custom" ? ":" + s.Sound : "")} {(s.Repeat ? "repeat" : "once")}{(s.Kit is { Gun: { Length: > 0 } g } ? " " + g : "")}", input); public static BoardKey? Of(SixthRecord r) => r.Fair && r.Answers > 0 ? Of(r.Spec, r.Input) : null;
     public static BoardKey Aim(string drill, int v, Level level, string variant, string input) => new("aim", drill, v, level.ToString(), variant, input);
     public static BoardKey Quiz(string link, string way = "") => new("quiz", link, 1, "", way, "");
     /// <summary>The board of a finished aim run, or nothing when its settings were changed, because such runs cannot be compared.</summary>
     public static BoardKey? Of(RunRecord r) => r.Tuned || r.Summary.Trials == 0 ? null : Aim(r.Drill, r.DrillV, r.Level, WayOf(r.Variant, r.Gun), r.Input);
     public static BoardKey? Of(RunSpec s, string input) => s.Tune != null || s.Source != null ? null : Aim(s.Drill, s.DrillV, s.Level, WayOf(s.Variant, s.Kit?.Gun ?? ""), input);
     public static string EarWay(string answer, bool bench, bool adaptive, string gun = "") => $"{(answer == "aim" ? "aim" : "choice")} {(bench ? "benchmark" : adaptive ? "adaptive" : "fixed")}{(gun == "" || bench ? "" : " " + gun)}";
-    public static BoardKey? Of(PlayItem i, string input) => i.Aim != null ? Of(i.Aim, input) : i.Ear != null ? Of(i.Ear, input) : Quiz(i.Quiz, Friends(i.N)); /// <summary>Questions played against friends have another number and a time limit, so they have boards of their own.</summary>
+    public static BoardKey? Of(PlayItem i, string input) => i.Aim != null ? Of(i.Aim, input) : i.Ear != null ? Of(i.Ear, input) : i.Six != null ? Of(i.Six, input) : Quiz(i.Quiz, Friends(i.N)); /// <summary>Questions played against friends have another number and a time limit, so they have boards of their own.</summary>
     public static string Friends(int n) => $"friends {n}";
     /// <summary>The board of a finished audio run. Runs with the helper ring, changed settings, another number of rounds or a benchmark layout heard before have none.</summary>
-    public static BoardKey? Of(AudioRecord r) => r.Assisted || r.Tuned || r.Odd || r.Rounds == 0 || r.Kind is not ("practice" or "benchmark" or "custom") || r.Kind == "benchmark" && !r.Fresh ? null : new("ear", r.Preset != "" ? r.Preset : r.Drill, r.Kind == "custom" ? Math.Max(1, r.Print) : r.V, r.Level, EarWay(r.Answer, r.Kind == "benchmark", r.Adaptive, r.Kit?.Gun ?? ""), r.Input);
-    public static BoardKey? Of(AudioSpec s, string input) => s.Assisted || s.Odd || s.Source != null || s.Preset == "" && (s.Tune != null || s.Room != null) ? null : new("ear", s.Preset != "" ? s.Preset : s.Scene != null ? "custom:" + s.Scene.Id : s.Drill, s.Scene?.Print ?? s.V, s.Level, EarWay(s.Answer, s.Bench, s.Adaptive, s.Kit?.Gun ?? ""), input);
+    public static BoardKey? Of(AudioRecord r) => r.Assisted || r.Tuned || r.Odd || r.Rounds == 0 || r.Kind is not ("practice" or "benchmark" or "custom") || r.Kind == "benchmark" && !r.Fresh ? null : new("ear", r.Preset != "" && !r.Drill.StartsWith("map.") ? r.Preset : r.Drill, r.Kind == "custom" ? Math.Max(1, r.Print) : r.V, r.Level, EarWay(r.Answer, r.Kind == "benchmark", r.Adaptive, r.Kit?.Gun ?? ""), r.Input);
+    public static BoardKey? Of(AudioSpec s, string input) => s.Assisted || s.Odd || s.Source != null || s.Preset == "" && (s.Tune != null || s.Room != null) ? null : new("ear", s.Preset != "" && !s.Drill.StartsWith("map.") ? s.Preset : s.Scene != null ? "custom:" + s.Scene.Id : s.Drill, s.Scene?.Print ?? s.V, s.Level, EarWay(s.Answer, s.Bench, s.Adaptive, s.Kit?.Gun ?? ""), input);
 }
 
 /// <summary>How far a score is known to be real. A replayed score was worked out again from the player's recorded input.</summary>
@@ -115,32 +122,32 @@ public sealed class FriendStore
     public List<(string Who, string Name, int N)> People() => Scores.GroupBy(e => e.Who).Select(g => (g.Key, g.MaxBy(e => e.When, StringComparer.Ordinal)!.Name, g.Count())).OrderBy(x => x.Name, StringComparer.CurrentCultureIgnoreCase).ToList();
 
     /// <summary>Every run of this player that counts on a board, best first. Runs somebody else played on this computer carry that name.</summary>
-    public IEnumerable<BoardRow> Own(BoardKey k, IEnumerable<RunRecord> aim, IEnumerable<AudioRecord> ear)
+    public IEnumerable<BoardRow> Own(BoardKey k, IEnumerable<RunRecord> aim, IEnumerable<AudioRecord> ear, IEnumerable<SixthRecord>? six = null)
     {
-        string mine = MyName; var l = k.Kind switch { "aim" => aim.Where(r => r.Drill == k.Id && k.Equals(BoardKey.Of(r))).Select(r => new BoardRow(r.Player is { Length: > 0 } p ? p : mine, r.Player is not { Length: > 0 }, "", r.Summary.Score, r.When, r.Sight, Seen.No, r.Id)), "ear" => ear.Where(r => (r.Drill == k.Id || r.Preset == k.Id) && k.Equals(BoardKey.Of(r))).Select(r => new BoardRow(mine, true, "", r.Score, r.When, "", Seen.No, r.Id)), _ => Quiz.Where(q => q.Board == k.ToString()).Select(q => new BoardRow(mine, true, "", q.Score, q.When, "", Seen.No, "")) }; return l.OrderByDescending(r => r.Score).ThenBy(r => r.When, StringComparer.Ordinal);
+        string mine = MyName; var l = k.Kind switch { "aim" => aim.Where(r => r.Drill == k.Id && k.Equals(BoardKey.Of(r))).Select(r => new BoardRow(r.Player is { Length: > 0 } p ? p : mine, r.Player is not { Length: > 0 }, "", r.Summary.Score, r.When, r.Sight, Seen.No, r.Id)), "ear" => ear.Where(r => (r.Drill == k.Id || r.Preset == k.Id) && k.Equals(BoardKey.Of(r))).Select(r => new BoardRow(mine, true, "", r.Score, r.When, "", Seen.No, r.Id)), "sixth" => (six ?? Array.Empty<SixthRecord>()).Where(r => r.Spec.Env == k.Id && k.Equals(BoardKey.Of(r))).Select(r => new BoardRow(mine, true, "", r.Score, r.When, r.Spec.Kit?.Sight ?? "", Seen.No, r.Id)), _ => Quiz.Where(q => q.Board == k.ToString()).Select(q => new BoardRow(mine, true, "", q.Score, q.When, "", Seen.No, "")) }; return l.OrderByDescending(r => r.Score).ThenBy(r => r.When, StringComparer.Ordinal);
     }
     public string MyName => Me.Name == "" ? "You" : Me.Name;
     /// <summary>The leaderboard: the best score of every player, or every run of this player beside the best of the others.</summary>
-    public List<BoardRow> Board(BoardKey k, IEnumerable<RunRecord> aim, IEnumerable<AudioRecord> ear, bool every = false)
+    public List<BoardRow> Board(BoardKey k, IEnumerable<RunRecord> aim, IEnumerable<AudioRecord> ear, bool every = false, IEnumerable<SixthRecord>? six = null)
     {
-        var own = Own(k, aim, ear); var l = (every ? own : own.GroupBy(r => (r.Mine, r.Name)).Select(g => g.First())).ToList(); var key = k.ToString(); l.AddRange(Scores.Where(e => e.Board == key).Select(e => new BoardRow(e.Name, false, e.Who, e.Score, e.When, e.Sight, e.Seen, ""))); return l.OrderByDescending(r => r.Score).ThenBy(r => r.When, StringComparer.Ordinal).ToList();
+        var own = Own(k, aim, ear, six); var l = (every ? own : own.GroupBy(r => (r.Mine, r.Name)).Select(g => g.First())).ToList(); var key = k.ToString(); l.AddRange(Scores.Where(e => e.Board == key).Select(e => new BoardRow(e.Name, false, e.Who, e.Score, e.When, e.Sight, e.Seen, ""))); return l.OrderByDescending(r => r.Score).ThenBy(r => r.When, StringComparer.Ordinal).ToList();
     }
     /// <summary>Place of each line. Equal scores, as shown, share a place.</summary>
     public static int[] Places(IReadOnlyList<BoardRow> l) { var p = new int[l.Count]; for (int i = 0; i < l.Count; i++) p[i] = i > 0 && Math.Round(l[i].Score) == Math.Round(l[i - 1].Score) ? p[i - 1] : i + 1; return p; }
     /// <summary>Boards with at least one score, newest first, with how many players are on them.</summary>
-    public List<(BoardKey Key, int Players, string When)> Used(IEnumerable<RunRecord> aim, IEnumerable<AudioRecord> ear) => Every(aim, ear).GroupBy(x => x.Board).Select(g => (BoardKey.Parse(g.Key)!, g.Select(x => x.Who).Distinct().Count(), g.Select(x => x.When).Max(StringComparer.Ordinal)!)).Where(x => x.Item1 != null).OrderByDescending(x => x.Item3, StringComparer.Ordinal).ToList();
-    IEnumerable<(string Board, string Who, string When)> Every(IEnumerable<RunRecord> aim, IEnumerable<AudioRecord> ear) { foreach (var r in aim) if (BoardKey.Of(r) is { } k) yield return (k.ToString(), r.Player ?? "", r.When); foreach (var r in ear) if (BoardKey.Of(r) is { } k) yield return (k.ToString(), "", r.When); foreach (var q in Quiz) yield return (q.Board, "", q.When); foreach (var e in Scores) yield return (e.Board, e.Who, e.When); }
+    public List<(BoardKey Key, int Players, string When)> Used(IEnumerable<RunRecord> aim, IEnumerable<AudioRecord> ear, IEnumerable<SixthRecord>? six = null) => Every(aim, ear, six).GroupBy(x => x.Board).Select(g => (BoardKey.Parse(g.Key)!, g.Select(x => x.Who).Distinct().Count(), g.Select(x => x.When).Max(StringComparer.Ordinal)!)).Where(x => x.Item1 != null).OrderByDescending(x => x.Item3, StringComparer.Ordinal).ToList();
+    IEnumerable<(string Board, string Who, string When)> Every(IEnumerable<RunRecord> aim, IEnumerable<AudioRecord> ear, IEnumerable<SixthRecord>? six) { foreach (var r in six ?? Array.Empty<SixthRecord>()) if (BoardKey.Of(r) is { } k) yield return (k.ToString(), "", r.When); foreach (var r in aim) if (BoardKey.Of(r) is { } k) yield return (k.ToString(), r.Player ?? "", r.When); foreach (var r in ear) if (BoardKey.Of(r) is { } k) yield return (k.ToString(), "", r.When); foreach (var q in Quiz) yield return (q.Board, "", q.When); foreach (var e in Scores) yield return (e.Board, e.Who, e.When); }
 
     /// <summary>This player's best score on every board, to give to friends. Only the score, date, sight and drill go along.</summary>
-    public List<BoardEntry> Bests(IEnumerable<RunRecord> aim, IEnumerable<AudioRecord> ear)
+    public List<BoardEntry> Bests(IEnumerable<RunRecord> aim, IEnumerable<AudioRecord> ear, IEnumerable<SixthRecord>? six = null)
     {
         var best = new Dictionary<string, BoardEntry>(); void Put(BoardKey? k, double score, string when, string sight, string name) { if (k == null || !double.IsFinite(score)) return; var b = k.ToString(); if (BoardKey.Parse(b) == null || best.TryGetValue(b, out var o) && o.Score >= score) return; best[b] = new() { Board = b, Who = Me.Who, Name = CleanName(Me.Name), Score = score, When = when, Sight = sight, Title = name }; }
-        foreach (var r in aim) if (r.Player is not { Length: > 0 }) Put(BoardKey.Of(r), r.Summary.Score, r.When, r.Sight, Catalogue.Find(r.Drill) == null ? r.DrillName : ""); foreach (var r in ear) Put(BoardKey.Of(r), r.Score, r.When, "", r.Kind == "custom" ? r.Name : ""); foreach (var q in Quiz) Put(BoardKey.Parse(q.Board), q.Score, q.When, "", q.Title); return best.Values.OrderByDescending(e => e.When, StringComparer.Ordinal).Take(MaxEach).ToList();
+        foreach (var r in aim) if (r.Player is not { Length: > 0 }) Put(BoardKey.Of(r), r.Summary.Score, r.When, r.Sight, Catalogue.Find(r.Drill) == null ? r.DrillName : ""); foreach (var r in ear) Put(BoardKey.Of(r), r.Score, r.When, "", r.Kind == "custom" ? r.Name : ""); foreach (var r in six ?? Array.Empty<SixthRecord>()) Put(BoardKey.Of(r), r.Score, r.When, r.Spec.Kit?.Sight ?? "", ""); foreach (var q in Quiz) Put(BoardKey.Parse(q.Board), q.Score, q.When, "", q.Title); return best.Values.OrderByDescending(e => e.When, StringComparer.Ordinal).Take(MaxEach).ToList();
     }
     /// <summary>A score file. With a board, only that score and its replay when there is one.</summary>
-    public string Export(IReadOnlyList<RunRecord> aim, AudioStore ear, BoardKey? only = null)
+    public string Export(IReadOnlyList<RunRecord> aim, AudioStore ear, BoardKey? only = null, SixthStore? six = null)
     {
-        var f = new ScoreFile { Who = Me.Who, Name = CleanName(Me.Name), Scores = Bests(aim, ear.History) }; if (only != null) { f.Scores.RemoveAll(e => e.Board != only.ToString()); if (f.Scores.Count == 0) throw new InvalidDataException("You have no score on this leaderboard yet."); var run = Own(only, aim, ear.History).FirstOrDefault(r => r.Mine); try { byte[]? b = run == null || run.Run == "" ? null : only.Kind == "aim" ? st.LoadReplay(run.Run).ToBytes() : ear.Replay(run.Run).ToBytes(); if (b is { Length: <= ScoreCheck.MaxBytes }) f.Replays[only.ToString()] = Convert.ToBase64String(b); } catch (InvalidDataException) { } }
+        var f = new ScoreFile { Who = Me.Who, Name = CleanName(Me.Name), Scores = Bests(aim, ear.History, six?.History) }; if (only != null) { f.Scores.RemoveAll(e => e.Board != only.ToString()); if (f.Scores.Count == 0) throw new InvalidDataException("You have no score on this leaderboard yet."); var run = Own(only, aim, ear.History, six?.History).FirstOrDefault(r => r.Mine); try { byte[]? b = run == null || run.Run == "" ? null : only.Kind == "aim" ? st.LoadReplay(run.Run).ToBytes() : only.Kind == "sixth" ? six!.Replay(run.Run).ToBytes() : ear.Replay(run.Run).ToBytes(); if (b is { Length: <= ScoreCheck.MaxBytes }) f.Replays[only.ToString()] = Convert.ToBase64String(b); } catch (InvalidDataException) { } }
         if (f.Scores.Count == 0) throw new InvalidDataException("There are no scores to send yet. Play a drill first."); return Json.Write(f, true);
     }
     /// <summary>Reads a score file. Scores that come with a replay are worked out again first. Returns whose it was and how many scores were new or better.</summary>

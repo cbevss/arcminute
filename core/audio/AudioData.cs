@@ -15,6 +15,10 @@ public sealed class AudioRecord
     public bool Odd { get; set; }
     public double Score { get; set; } public int Rounds { get; set; } public int Voids { get; set; } public double Seconds { get; set; } public bool Assisted { get; set; } public bool Adaptive { get; set; } public bool Tuned { get; set; } public ulong Seed { get; set; } public bool HasReplay { get; set; } public List<double> Scores { get; set; } = new(); public List<Obs> Obs { get; set; } = new();
     [System.Text.Json.Serialization.JsonIgnore] public DateTime Local => DateTime.TryParse(When, null, System.Globalization.DateTimeStyles.RoundtripKind, out var t) ? t.ToLocalTime() : default;
+    /// <summary>The exercise this belongs to, whichever Siege map it was played on.</summary>
+    [System.Text.Json.Serialization.JsonIgnore] public string Root => Preset != "" ? Preset : Maps.SiegeDrills.Root(Drill);
+    /// <summary>The listening drill behind it, such as blindturn, also when it was played on a Siege map.</summary>
+    [System.Text.Json.Serialization.JsonIgnore] public string Plain => Maps.SiegeDrills.Root(Drill) is var d && AudioGames.Preset(d) is { } p ? p.Drill : d;
     /// <summary>Runs that can be compared with each other: same drill and version, difficulty, way of answering, preset and presentation.</summary>
     [System.Text.Json.Serialization.JsonIgnore] public string Like => $"{Kind}|{Drill}|{V}|{Level}|{Answer}|{Preset}|{Mode}|{Input}|{Adaptive}|{Tuned}|{BenchV}|{Assisted}" + (Kit == null ? "" : $"|{Kit.Gun}|{Kit.Sight}|{Guns.Parts(Kit.Barrel, Kit.Grip)}");
     /// <summary>Practice of one repeated sound and assisted runs say nothing fair about how well someone hears.</summary>

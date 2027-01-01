@@ -12,6 +12,9 @@ A free trainer for Windows that trains offline: aim, listening, map knowledge an
 - **Aim drills.** 192 drills, six for each of 32 games, from Rainbow Six Siege to Team Fortress 2. Replays in slow motion, and a button to practise the exact round you missed.
 - **Siege guns and sights.** Choose one of 97 guns with their fire rate and recoil, and a sight with your own sensitivity for each magnification, before any drill. [Where the numbers come from](docs/GUIDE.md#guns-and-sights).
 - **Audio training.** 12 listening drills and 155 game-specific versions: which side, which floor, through a wall or through a door, near or far. [Guide](docs/AUDIO_TRAINING.md).
+- **Sixth Sense.** Six targets round you, one of them makes a sound. Turn, shoot, and keep your streak until the time is up. [Rules and points](docs/SIXTH_SENSE.md).
+- **Live score** in every drill, with your streak, accuracy and personal best while you play.
+- **Siege drills on Siege maps.** All six Siege aim drills and 16 Siege listening drills take place in six original buildings, behind their real doors, corners and floors. Choose the map, floor and area, or take a random one.
 - **Map training.** 21 original buildings with 287 exercises: aim round real corners, listen through walls, or both in one round. Walk through them freely, build your own or import a model. [Guide](docs/MAP_TRAINING.md).
 - **Siege Academy.** Guides for 27 maps, 103 bomb sites and 78 operators, 625 strategies with a part for each of five players, and 127 rounds from professional matches with sources. [Guide](docs/SIEGE_ACADEMY.md).
 - **Editors** for your own aim and audio drills, a daily drill, challenge files for friends and head to head on one PC.
@@ -28,13 +31,13 @@ A free trainer for Windows that trains offline: aim, listening, map knowledge an
 
 64-bit Windows with a graphics card that supports Vulkan, and about 190 MB of disk space. Tested on Windows 11 only.
 
-1. Download `Arcminute-1.4.0-setup.exe` from the [latest release](https://github.com/cbevss/arcminute/releases/latest) and open it.
+1. Download `Arcminute-1.5.0-setup.exe` from the [latest release](https://github.com/cbevss/arcminute/releases/latest) and open it.
 2. Windows may say "Windows protected your PC", because the installer is not signed with a paid certificate. Compare the file with `SHA256SUMS.txt` in the release if you want to be sure, then choose More info, Run anyway.
 3. It installs for your account only and does not ask for administrator rights.
 
 To remove it, open Windows Settings, Apps. Your settings and history stay unless you tick the box to delete them.
 
-Prefer not to install? Unpack `Arcminute-1.4.0-portable.zip` and run `Arcminute.exe`. That copy keeps its data in its own folder.
+Prefer not to install? Unpack `Arcminute-1.5.0-portable.zip` and run `Arcminute.exe`. That copy keeps its data in its own folder.
 
 ## Your data
 

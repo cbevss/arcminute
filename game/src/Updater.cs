@@ -8,7 +8,7 @@ namespace Arcminute.Game;
 public static class Updater
 {
     static Updates? web; static double next, every = Updates.Every; static bool busy, told, wanted; static string? ready; public static Update? Found { get; private set; } public static string Status { get; private set; } = ""; /// <summary>Raised when the status text or the update found has changed.</summary>
-    public static event Action? Changed; static double Now => System.Environment.TickCount64 / 1000.0; static bool Playing => App.Current is Runner or AudioRunner || Together.Playing;
+    public static event Action? Changed; static double Now => System.Environment.TickCount64 / 1000.0; static bool Playing => App.Playing || Together.Playing;
     static string Folder => Path.Combine(Path.GetTempPath(), "Arcminute update");
     /// <summary>The folder of a copy that the installer put there. The portable version and development builds have none.</summary>
     static string? Home { get; set; }
